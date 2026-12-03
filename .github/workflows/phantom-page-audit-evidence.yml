@@ -6,6 +6,7 @@ on:
       - 'tools/page_audit_evidence.py'
       - 'tools/page_audit_checks.py'
       - 'tools/test_page_audit_checks.py'
+      - '.github/phantom-page-audit-request.json'
       - '.github/workflows/phantom-page-audit-evidence.yml'
   workflow_dispatch:
     inputs:
@@ -41,10 +42,10 @@ jobs:
         run: python -m unittest discover -s tools -p test_page_audit_checks.py -v
       - name: Capture actual page evidence
         env:
-          AUDIT_PAGE: ${{ inputs.page || 'news.html' }}
+          AUDIT_PAGE: ${{ inputs.page || '' }}
           AUDIT_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
-          python tools/page_audit_evidence.py --page "$AUDIT_PAGE" --expected-sha "$AUDIT_SHA" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
+          python tools/page_audit_evidence.py --page "$AUDIT_PAGE" --request-file .github/phantom-page-audit-request.json --expected-sha "$AUDIT_SHA" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
       - name: Upload evidence even on incomplete run
         if: always()
         uses: actions/upload-artifact@v4

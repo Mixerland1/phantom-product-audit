@@ -115,14 +115,20 @@ def exercise(page, initial):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--page",default="news.html")
+    parser.add_argument("--page")
+    parser.add_argument("--request-file",type=Path)
     parser.add_argument("--expected-sha",required=True)
     parser.add_argument("--out",required=True,type=Path)
     parser.add_argument("--axe-js",type=Path)
     parser.add_argument("--chromium-path")
     parser.add_argument("--engines",default="chromium,firefox,webkit")
     args=parser.parse_args()
-    if not re.fullmatch(r"[a-z0-9][a-z0-9-]*\.html",args.page):
+    if args.request_file:
+        request=json.loads(args.request_file.read_text(encoding="utf-8"))
+        if request.get("schema")!=1: parser.error("unsupported audit request schema")
+        if not args.page: args.page=request.get("page")
+    if not args.page: args.page="news.html"
+    if not isinstance(args.page,str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]*\.html",args.page):
         parser.error("root HTML only")
     actual=git("rev-parse","HEAD")
     if actual!=args.expected_sha: parser.error("checkout SHA mismatch")
@@ -177,10 +183,8 @@ def main():
                                 page.wait_for_timeout(800)
                                 case["http"]=response.status if response else None
                                 case["geometry"]=page.evaluate(GEOMETRY)
-                                case["typography"]=page.evaluate(TYPO)
-                                if engine=="chromium" and width==1440 and theme=="light":
-                                    result["rendered_links"]=rendered_links(ROOT,args.page,browser,base,ctx,page,case["geometry"]["links"])
                                 case["performance"]=page.evaluate(PERFORMANCE)
+                                case["phase"]="diagnostics"
                                 case["screenshots"]=[]
                                 for suffix,full in [("viewport",False),("full",True)]:
                                     fn=label+"-"+suffix+".png"
@@ -195,6 +199,9 @@ def main():
                                         case["axe"]={"error":str(exc)[:500]}
                                 else:
                                     case["axe"]={"status":"NOT_RUN","reason":"axe-core JS absent"}
+                                case["typography"]=page.evaluate(TYPO)
+                                if engine=="chromium" and width==1440 and theme=="light":
+                                    result["rendered_links"]=rendered_links(ROOT,args.page,browser,base,ctx,page,case["geometry"]["links"])
                                 case["phase"]="interaction"
                                 case["interactions"]=exercise(page,theme)
                                 if engine=="chromium" and width in (375,1440):

@@ -212,7 +212,7 @@ def form_probe(browser, base, selected, restrict):
     context.route("**/*",restrict)
     captured={"instrumented":False,"status":"NOT_RUN"}
     def intercept(route):
-        if urlsplit(route.request.url).netloc!=urlsplit(base).netloc:
+        if urlsplit(route.request.url).scheme!="http" or urlsplit(route.request.url).netloc!=urlsplit(base).netloc or route.request.method!="GET":
             route.abort();return
         response=route.fetch(max_redirects=0)
         source=response.text()
