@@ -126,7 +126,7 @@ TYPO = r"""() => {
    const rules=[
     ['long_dash',/—/g],
     ['short_word_space',/(?:^|[\s(«])(?:в|с|к|о|у|а|и|на|по|за|из|от|до|об|для|при|под|над|без|про|вне) (?=[А-Яа-яЁёA-Za-z0-9«])/gmi],
-    ['number_unit_space',/\d (?=(?:г(?:од(?:а|у|ов)?)?|канал(?:а|ов)?|линий|линия|мс|ГБ|МБ|кГц|МГц|px)\b)/giu]
+    ['number_unit_space',/\d (?=(?:год(?:а|у|ов)?|г\.?|лет|канал(?:а|ов)?|лини(?:я|и|й|ю)|мс|ГБ|МБ|кГц|МГц|px)(?![\p{L}\p{N}]))/giu]
    ];
    for(const [rule,re] of rules){const matches=[...raw.matchAll(re)];if(matches.length)result.candidates.push({...locate(e),rule,count:matches.length,samples:matches.slice(0,8).map(m=>raw.slice(Math.max(0,m.index-15),m.index+35))});}
    if(/^H[1-6]$|^BUTTON$/.test(e.tagName)&&/\.$/.test(visible.trim()))result.candidates.push({...locate(e),rule:'terminal_dot_review',count:1});
