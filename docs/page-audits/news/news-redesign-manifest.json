@@ -1,0 +1,639 @@
+{
+  "schema": 1,
+  "baselineMain": "11f5f2857b94a06a50f6ed2e4de84c323a698c9e",
+  "newsBlob": "e793d21163f4b9fa38aadb07ba19bc6c8c31e2ec",
+  "sourceAudit": "docs/page-audits/news/2026-12-03-67db4c2.md",
+  "routeStatus": "PROPOSED_OWNER_INTEGRATOR_REVIEW",
+  "sortStatus": "official_source_order_pending_verified_years",
+  "imageSpecStatus": "PROPOSED_PENDING_LAYOUT_QA",
+  "records": [
+    {
+      "sequence": 1,
+      "sourceId": "N01",
+      "anchor": "news-asr",
+      "title": "Переговоры теперь можно читать",
+      "dateLabel": "31 июля",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/mtskrs-fantom-vashi-peregovory-teper-v-tekste/"
+      ],
+      "previewHtml": "news-asr.html",
+      "assetMaster": "assets/news/asr.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Микрофон на рабочем столе диспетчера; звуковая волна переходит в абстрактные горизонтальные линии текста без букв. Не изображать ИИ-аналитику или интерфейс продукта."
+    },
+    {
+      "sequence": 2,
+      "sourceId": "N02",
+      "anchor": "news-minprom",
+      "title": "МЦКРС «Фантом» внесён в реестр Минпромторга",
+      "dateLabel": "22 мая",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/"
+      ],
+      "previewHtml": "news-minprom.html",
+      "assetMaster": "assets/news/minprom.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Нейтральная папка официальных документов на столе, фон из российского промышленного производства. Без герба, печатей, реестровых номеров, флага и поддельных сертификатов."
+    },
+    {
+      "sequence": 3,
+      "sourceId": "N03",
+      "anchor": "news-aviaton",
+      "title": "МДИС разрабатывает новую версию СРДП «Авиатон»",
+      "dateLabel": "6 мая",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/"
+      ],
+      "previewHtml": "news-aviaton.html",
+      "assetMaster": "assets/news/aviaton.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Современная диспетчерская аэропорта, силуэт самолёта на перроне через окно, рабочее место в процессе разработки. Не показывать конкретное изделие или действующую систему как выпущенную."
+    },
+    {
+      "sequence": 4,
+      "sourceId": "N04",
+      "anchor": "news-cross",
+      "title": "Phantom 5.5.0 для Astra Linux",
+      "dateLabel": "30 января",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/fantom-5-5-0/"
+      ],
+      "previewHtml": "news-cross.html",
+      "assetMaster": "assets/news/cross.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Крупный план нейтрального серверного оборудования и световой абстракции программного обновления; не изображать логотип Astra Linux или интерфейс Phantom Cross."
+    },
+    {
+      "sequence": 5,
+      "sourceId": "N05",
+      "anchor": "news-goodwin-eltex",
+      "title": "Подтверждена совместимость «Фантома» с оборудованием Goodwin",
+      "dateLabel": "14 ноября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/"
+      ],
+      "previewHtml": "news-goodwin-eltex.html",
+      "assetMaster": "assets/news/goodwin-eltex.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Абстрактный технический стенд испытаний: нейтральная беспроводная трубка, сетевые кабели и измерительный прибор; без имитации моделей Goodwin/Eltex."
+    },
+    {
+      "sequence": 6,
+      "sourceId": "N06",
+      "anchor": "news-siprec-protei",
+      "title": "SIPREC: интеграция с IP-АТС «Протей ТЛ»",
+      "dateLabel": "9 октября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/"
+      ],
+      "previewHtml": "news-siprec-protei.html",
+      "assetMaster": "assets/news/siprec-protei.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Две группы сетевых соединений сходятся к единой точке записи; визуальная метафора централизованного SIPREC, без псевдосхемы реального подключения и без читаемых надписей."
+    },
+    {
+      "sequence": 7,
+      "sourceId": "N07",
+      "anchor": "news-monitoring",
+      "title": "Система мониторинга МЦКРС «Фантом»",
+      "dateLabel": "6 августа",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/"
+      ],
+      "previewHtml": "news-monitoring.html",
+      "assetMaster": "assets/news/monitoring.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Рабочий монитор инженера с абстрактными графиками состояния и рядом нейтральные стойки; без реальных значений или вымышленного скриншота Phantom."
+    },
+    {
+      "sequence": 8,
+      "sourceId": "N08",
+      "anchor": "news-eltex-phones",
+      "title": "Проверена регистрация телефонов Eltex VP-17P и VP-30P",
+      "dateLabel": "20 мая",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/"
+      ],
+      "previewHtml": "news-eltex-phones.html",
+      "assetMaster": "assets/news/eltex-phones.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Два нейтральных телефонных устройства на лабораторном столе, испытательные кабели; если показаны VP-17P/VP-30P, только проверенные предметные фото. Не генерировать их внешний вид."
+    },
+    {
+      "sequence": 9,
+      "sourceId": "N09",
+      "anchor": "news-voip-trial",
+      "title": "Тестовая запись VoIP-телефонии в 2025 году",
+      "dateLabel": "18 февраля",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/zapis-ip-telefonii-besplatno/"
+      ],
+      "previewHtml": "news-voip-trial.html",
+      "assetMaster": "assets/news/voip-trial.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Сотрудник тестирует офисную связь у настольного IP-телефона и ноутбука, без брендов; историческое предложение 2025 года, не образ действующей акции."
+    },
+    {
+      "sequence": 10,
+      "sourceId": "N10",
+      "anchor": "news-rosseti-northwest",
+      "title": "Поставка МЦКРС «Фантом» для МЭС Северо-Запада",
+      "dateLabel": "13 февраля",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/"
+      ],
+      "previewHtml": "news-rosseti-northwest.html",
+      "assetMaster": "assets/news/rosseti-northwest.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Линии электропередачи и подстанция в северном пейзаже, нейтральный кадр без узнаваемой реальной площадки и корпоративных знаков."
+    },
+    {
+      "sequence": 11,
+      "sourceId": "N11",
+      "anchor": "news-rosseti-inspection",
+      "title": "Проверка МЦКРС «Фантом» для «Россетей»",
+      "dateLabel": "22 ноября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/"
+      ],
+      "previewHtml": "news-rosseti-inspection.html",
+      "assetMaster": "assets/news/rosseti-inspection.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Инженерный лабораторный стенд, измерительные щупы и контрольный лист без читаемого текста; проверка соответствия, не фальшивое заключение."
+    },
+    {
+      "sequence": 12,
+      "sourceId": "N12",
+      "anchor": "news-novovoronezh-npp",
+      "title": "Модернизация системы записи на Нововоронежской АЭС",
+      "dateLabel": "1 октября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/"
+      ],
+      "previewHtml": "news-novovoronezh-npp.html",
+      "assetMaster": "assets/news/novovoronezh-npp.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Условная промышленная диспетчерская энергоблока с акцентом на модернизацию, без визуальной претензии на конкретную АЭС и без поддельного оборудования."
+    },
+    {
+      "sequence": 13,
+      "sourceId": "N13",
+      "anchor": "news-rostov-npp-supply",
+      "title": "Поставка оборудования для Ростовской АЭС",
+      "dateLabel": "1 октября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-rostovskaya-atomnaya-stantsiya/"
+      ],
+      "previewHtml": "news-rostov-npp-supply.html",
+      "assetMaster": "assets/news/rostov-npp-supply.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Закрытая промышленная транспортная тара на нейтральном производственном складе, фон энергообъекта; не изображать фактическую поставку документальным кадром."
+    },
+    {
+      "sequence": 14,
+      "sourceId": "N14",
+      "anchor": "news-rosneft-vankor",
+      "title": "Поставка «Фантома» на объекты «Роснефти»",
+      "dateLabel": "1 октября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/pao-nk-rosneft/",
+        "https://mdis.ru/news/pao-nk-rosneft./"
+      ],
+      "previewHtml": "news-rosneft-vankor.html",
+      "assetMaster": "assets/news/rosneft-vankor.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Северный нефтепромысловый пейзаж с вышками связи и технологическими сооружениями вдали, без логотипов и географически идентифицируемой площадки."
+    },
+    {
+      "sequence": 15,
+      "sourceId": "N15",
+      "anchor": "news-phantom-52",
+      "title": "Выпуск ПО «Фантом» 5.2 для Astra Linux",
+      "dateLabel": "3 июня",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/fantom-5/"
+      ],
+      "previewHtml": "news-phantom-52.html",
+      "assetMaster": "assets/news/phantom-52.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Инженерный ноутбук и нейтральный серверный модуль, визуальная метафора программной версии; композиция отличается от Cross 5.5.0, без цифр и фиктивного UI."
+    },
+    {
+      "sequence": 16,
+      "sourceId": "N16",
+      "anchor": "news-rostov-cross-2023",
+      "title": "Поставка Phantom Cross на Ростовскую АЭС",
+      "dateLabel": "27 октября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/"
+      ],
+      "previewHtml": "news-rostov-cross-2023.html",
+      "assetMaster": "assets/news/rostov-cross-2023.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Нейтральная диспетчерская энергетического предприятия в тёплом рассветном освещении, акцент на программной записи; не повторять складскую сцену N13."
+    },
+    {
+      "sequence": 17,
+      "sourceId": "N17",
+      "anchor": "news-kursk-npp2",
+      "title": "Поставка на Курскую АЭС-2",
+      "dateLabel": "27 октября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/"
+      ],
+      "previewHtml": "news-kursk-npp2.html",
+      "assetMaster": "assets/news/kursk-npp2.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Нейтральное современное административное здание на фоне условного строящегося промышленного комплекса, не выдавать его за реальное здание Курской АЭС-2."
+    },
+    {
+      "sequence": 18,
+      "sourceId": "N18",
+      "anchor": "news-phantom-cross-astra",
+      "title": "Выпуск ПО «Фантом» (Cross) под Astra Linux",
+      "dateLabel": "9 июня",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
+      ],
+      "previewHtml": "news-phantom-cross-astra.html",
+      "assetMaster": "assets/news/phantom-cross-astra.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Программная интеграция как два соединённых абстрактных световых слоя над рабочей станцией, без логотипов Linux и PostgreSQL и без вымышленного UI."
+    },
+    {
+      "sequence": 19,
+      "sourceId": "N19",
+      "anchor": "news-radioelectronic-registry",
+      "title": "«Фантом» включён в реестр радиоэлектронной продукции",
+      "dateLabel": "15 декабря",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/"
+      ],
+      "previewHtml": "news-radioelectronic-registry.html",
+      "assetMaster": "assets/news/radioelectronic-registry.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Макросъёмка нейтральной печатной платы рядом с простой папкой учётных документов; без имитации платы Phantom, реестровой записи, штампов и номеров."
+    },
+    {
+      "sequence": 20,
+      "sourceId": "N20",
+      "anchor": "news-production-confirmation",
+      "title": "Заключение Минпромторга о подтверждении производства",
+      "dateLabel": "17 октября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/minpromtorg-zaklyucheni/"
+      ],
+      "previewHtml": "news-production-confirmation.html",
+      "assetMaster": "assets/news/production-confirmation.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Нейтральная электронная производственная линия и контроль качества, без удостоверений и поддельных официальных знаков."
+    },
+    {
+      "sequence": 21,
+      "sourceId": "N21",
+      "anchor": "news-phantom-astra-development",
+      "title": "Начало перевода ПО «Фантом» на Astra Linux",
+      "dateLabel": "9 июня",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/po-fantom-pod-astra-linux/"
+      ],
+      "previewHtml": "news-phantom-astra-development.html",
+      "assetMaster": "assets/news/phantom-astra-development.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Рабочее место разработчика: экран с нерезким абстрактным кодом, инструментальная среда, незавершённый проект; без обещания готовой версии."
+    },
+    {
+      "sequence": 22,
+      "sourceId": "N22",
+      "anchor": "news-dgk-training",
+      "title": "Выездной практикум для Дальневосточной генерирующей компании",
+      "dateLabel": "13 октября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
+      ],
+      "previewHtml": "news-dgk-training.html",
+      "assetMaster": "assets/news/dgk-training.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Небольшая группа инженеров на очном техническом занятии; нейтральное учебное помещение, не изображать реальных участников."
+    },
+    {
+      "sequence": 23,
+      "sourceId": "N23",
+      "anchor": "news-rosseti-recommendation",
+      "title": "«Фантом» рекомендован для объектов «Россетей»",
+      "dateLabel": "26 августа",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
+      ],
+      "previewHtml": "news-rosseti-recommendation.html",
+      "assetMaster": "assets/news/rosseti-recommendation.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Инженер на фоне условной электроподстанции с планшетом, визуальная метафора испытаний и эксплуатации; не имитировать официальный акт."
+    },
+    {
+      "sequence": 24,
+      "sourceId": "N24",
+      "anchor": "news-rzd-project",
+      "title": "Проект МДИС для Куйбышевской железной дороги",
+      "dateLabel": "3 декабря",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
+      ],
+      "previewHtml": "news-rzd-project.html",
+      "assetMaster": "assets/news/rzd-project.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Железнодорожный узел, рельсы и условная диспетчерская связь, без фирменных логотипов РЖД и привязки к конкретному участку."
+    },
+    {
+      "sequence": 25,
+      "sourceId": "N25",
+      "anchor": "news-ntv-digital-freedom",
+      "title": "«Цифровой мир лишит нас свободы и воли?» – обсуждение на НТВ",
+      "dateLabel": "10 ноября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
+      ],
+      "previewHtml": "news-ntv-digital-freedom.html",
+      "assetMaster": "assets/news/ntv-digital-freedom.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Телестудия с нейтральной камерой и абстрактным экраном, метафора цифровой свободы через полупрозрачную сетку; никаких лиц реального эксперта, логотипа НТВ или кадра передачи."
+    },
+    {
+      "sequence": 26,
+      "sourceId": "N26",
+      "anchor": "news-ntv-internet-future",
+      "title": "Сотрудник МДИС выступил экспертом на НТВ",
+      "dateLabel": "20 октября",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
+      ],
+      "previewHtml": "news-ntv-internet-future.html",
+      "assetMaster": "assets/news/ntv-internet-future.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Телевизионный микрофон и цифровые сетевые линии на фоне нейтральной студии, отличная от N25 композиция; без реального лица и логотипа НТВ."
+    },
+    {
+      "sequence": 27,
+      "sourceId": "N27",
+      "anchor": "news-yarovaya-2018",
+      "title": "Закон Яровой вступает в силу",
+      "dateLabel": "25 июня",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
+      ],
+      "previewHtml": "news-yarovaya-2018.html",
+      "assetMaster": "assets/news/yarovaya-2018.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Нейтральная папка нормативных документов и серверная связь, без поддельного закона, политических портретов и официальных печатей."
+    },
+    {
+      "sequence": 28,
+      "sourceId": "N28",
+      "anchor": "news-software-registry",
+      "title": "ПО «Фантом» включено в Единый реестр российского ПО",
+      "dateLabel": "25 апреля",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
+      ],
+      "previewHtml": "news-software-registry.html",
+      "assetMaster": "assets/news/software-registry.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Абстрактный экран каталога программного обеспечения с пиктограммами и линиями без букв, рядом нейтральная рабочая станция; не подделывать государственный реестр."
+    },
+    {
+      "sequence": 29,
+      "sourceId": "N29",
+      "anchor": "news-selective-upgrade",
+      "title": "Комплексное обновление селективной системы записи",
+      "dateLabel": "27 декабря",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/"
+      ],
+      "previewHtml": "news-selective-upgrade.html",
+      "assetMaster": "assets/news/selective-upgrade.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Условный диспетчерский пульт и группа кабельных подключений с визуальным акцентом на обновление, не создавать фиктивную электрическую схему."
+    },
+    {
+      "sequence": 30,
+      "sourceId": "N30",
+      "anchor": "news-rosseti-east-training",
+      "title": "Обучение службы эксплуатации МЭС Востока",
+      "dateLabel": "27 декабря",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
+      ],
+      "previewHtml": "news-rosseti-east-training.html",
+      "assetMaster": "assets/news/rosseti-east-training.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Практическое занятие инженеров с нейтральным сетевым оборудованием, окно с дальневосточным зимним пейзажем; не повторять N22 и не изображать конкретных участников."
+    },
+    {
+      "sequence": 31,
+      "sourceId": "N32",
+      "anchor": "news-leningrad-npp2",
+      "title": "Поставка станции записи на Ленинградскую АЭС-2",
+      "dateLabel": "25 апреля",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/"
+      ],
+      "previewHtml": "news-leningrad-npp2.html",
+      "assetMaster": "assets/news/leningrad-npp2.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Нейтральная пожарная диспетчерская на промышленном объекте с радиосвязью, не изображать настоящую пожарную часть или станцию Phantom."
+    },
+    {
+      "sequence": 32,
+      "sourceId": "N33",
+      "anchor": "news-kudankulam-spares",
+      "title": "Поставка ЗИП на АЭС «Куданкулам»",
+      "dateLabel": "25 апреля",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
+      ],
+      "previewHtml": "news-kudankulam-spares.html",
+      "assetMaster": "assets/news/kudankulam-spares.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Промышленная тара с запасными компонентами и нейтральный фон морского промышленного порта в тропиках, не выдавать сцену за фото поставки в Индию."
+    },
+    {
+      "sequence": 33,
+      "sourceId": "N34",
+      "anchor": "news-mosenergo-history",
+      "title": "Более пяти лет эксплуатации «Фантома» в «Мосэнерго»",
+      "dateLabel": "25 апреля",
+      "publicationYear": null,
+      "datePrecision": "day_month_only_until_source_confirmed",
+      "legacyUrls": [
+        "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
+      ],
+      "previewHtml": "news-mosenergo-history.html",
+      "assetMaster": "assets/news/mosenergo-history.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "PLANNED_NOT_CREATED",
+      "scene": "Силуэт городской теплоэлектроцентрали в зимнем городе, акцент на долговременной эксплуатации; без логотипов и географически точного здания."
+    }
+  ]
+}
