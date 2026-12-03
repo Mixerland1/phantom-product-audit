@@ -1,6 +1,6 @@
 # Phantom — шаблон доказательной ведомости
 
-Отдельный отчёт по странице: docs/page-audits/<file-stem>/<date>-<short-sha>.md. Не коммитить пустой шаблон как аудит. Реестр: [PHANTOM_PAGE_AUDIT_CHECKLIST.md](PHANTOM_PAGE_AUDIT_CHECKLIST.md). Версия реестра, blob SHA и дополнительные RULE-EXT IDs обязательны. Все 145 базовых строк ниже обязательны; NOT_RUN – исходный статус, не результат. Для delta перенести все ID с доказательствами, указать перепроверенные.
+Отдельный отчёт по странице: docs/page-audits/<file-stem>/<date>-<short-sha>.md. Не коммитить пустой шаблон как аудит. Реестр: [PHANTOM_PAGE_AUDIT_CHECKLIST.md](PHANTOM_PAGE_AUDIT_CHECKLIST.md); локальная доказательная база: [PHANTOM_LOCAL_NORMATIVE_EXCERPTS_2026-12-03.md](PHANTOM_LOCAL_NORMATIVE_EXCERPTS_2026-12-03.md). Версия реестра, blob SHA и дополнительные RULE-EXT IDs обязательны. Все 148 базовых строк ниже обязательны; NOT_RUN – исходный статус, не результат. Для delta перенести все ID с доказательствами, указать перепроверенные.
 
 ## 1. Паспорт и охват
 
@@ -45,6 +45,7 @@
 | FACT-03 | | NOT_RUN | | | |
 | FACT-04 | | NOT_RUN | | | |
 | FACT-05 | | NOT_RUN | | | |
+| FACT-06 | | NOT_RUN | | | |
 | EDIT-01 | | NOT_RUN | | | |
 | EDIT-02 | | NOT_RUN | | | |
 | EDIT-03 | | NOT_RUN | | | |
@@ -102,6 +103,7 @@
 | DESIGN-17 | | NOT_RUN | | | |
 | DESIGN-18 | | NOT_RUN | | | |
 | DESIGN-19 | | NOT_RUN | | | |
+| DESIGN-20 | | NOT_RUN | | | |
 | VIS-01 | | NOT_RUN | | | |
 | VIS-02 | | NOT_RUN | | | |
 | VIS-03 | | NOT_RUN | | | |
@@ -141,6 +143,7 @@
 | SEO-18 | | NOT_RUN | | | |
 | SEO-19 | | NOT_RUN | | | |
 | SEO-20 | | NOT_RUN | | | |
+| SEO-21 | | NOT_RUN | | | |
 | AISEO-01 | | NOT_RUN | | | |
 | AISEO-02 | | NOT_RUN | | | |
 | AISEO-03 | | NOT_RUN | | | |
