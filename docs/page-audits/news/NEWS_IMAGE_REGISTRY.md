@@ -1,0 +1,64 @@
+# Реестр иллюстраций новостей МДИС
+
+Канонический источник: [news-image-registry.json](news-image-registry.json). Список публикаций/путей: [news-redesign-manifest.json](news-redesign-manifest.json). Правила генерации: [phantom-news-image-creator](../../../.agents/skills/phantom-news-image-creator/SKILL.md). Старт: [промпт новой сессии](../../../prompts/NEWS_IMAGE_CREATOR.md).
+
+## Схема 1
+
+Одна запись items на news_id (anchor manifest). N31 не отдельная запись. Порядок задаётся sequence из manifest. Пустой реестр означает отсутствие зафиксированных выбранных концепций, а не доказательство отсутствия изображений в чужих чатах; при восстановлении проверить ветку и прежние утверждённые изображения. Нельзя считать предварительные scene из manifest уже использованными.
+
+Поля записи: news_id, sequence, title, source_urls, expected_asset, status, rounds[], selected (round_id, number, idea_id, fingerprint), generations[], approved_asset, similarity_review, updated_at. Каждый раунд: round_id, created_at, source_evidence, exactly five ideas (id, number, title, concept, fingerprint, logos_planned, differentiation, risk). Отпечаток: scene_type, environment, main_subject, secondary_subjects, metaphor, composition, camera_angle, shot_scale, lighting, palette, logo_placement, logo_entities, visual_formula. История не перезаписывается при коррекциях; изменения в generations (id, prompt_summary, fingerprint_actual_or_intended, result_locator_if_verified, review, logos, created_at). Для логотипов: entity, official_page_url, asset_url, verified_at, version, extraction_method, placement_method, accuracy_status, rights_status, omission_reason. Для принятого файла: path, git_blob_sha, sha256_if_available, width, height, byte_size, format, alt, derivative_paths, owner_acceptance. Неизвестное поле null, не выдумывать.
+
+Статусы:
+- ideas_offered – раунд пяти идей сохранён, выбора нет;
+- selected – номер зафиксирован, генерация ещё не подтверждена;
+- generated – результат действительно создан, ожидается принятие/коррекция;
+- approved_pending_asset – владелец принял, но реальный файл в GitHub не подтверждён;
+- approved – принято владельцем и проверено наличие корректного файла в ветке;
+- deferred – владелец отложил, история сохраняется.
+Не использовать approved для концепции, заготовки или отсутствующего файла. Переходы: ideas_offered → selected → generated → approved_pending_asset → approved (или generated → approved при подтверждённом файле); коррекция возвращает к selected/generated той же новости с сохранением прежних генераций. Deferred не стирает отпечаток. Не переходить самовольно к другой новости.
+
+Перед выдачей пяти вариантов – read registry + manifest; после выбора – записать selected; после генерации – записать подтверждённый результат, если доступен; после принятия – проверить actual asset, обновить статус. Если инструмент генерации заканчивает ответ до записи результата, восстановить на следующем ходе из реально доступного результата, не придумывая его. Записывать через ожидаемый head SHA рабочей ветки; при конфликте перечитать, объединить, не force-push. Сводную таблицу ниже обновлять из JSON, а не наоборот.
+
+## Текущая очередь
+
+33 материала, 34 исходных URL. Принято 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
+
+| № | ID | Файл | Статус |
+| --- | --- | --- | --- |
+| 1 | `news-asr` | `assets/news/asr.webp` | not_started |
+| 2 | `news-minprom` | `assets/news/minprom.webp` | not_started |
+| 3 | `news-aviaton` | `assets/news/aviaton.webp` | not_started |
+| 4 | `news-cross` | `assets/news/cross.webp` | not_started |
+| 5 | `news-goodwin-eltex` | `assets/news/goodwin-eltex.webp` | not_started |
+| 6 | `news-siprec-protei` | `assets/news/siprec-protei.webp` | not_started |
+| 7 | `news-monitoring` | `assets/news/monitoring.webp` | not_started |
+| 8 | `news-eltex-phones` | `assets/news/eltex-phones.webp` | not_started |
+| 9 | `news-voip-trial` | `assets/news/voip-trial.webp` | not_started |
+| 10 | `news-rosseti-northwest` | `assets/news/rosseti-northwest.webp` | not_started |
+| 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | not_started |
+| 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | not_started |
+| 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | not_started |
+| 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | not_started |
+| 15 | `news-phantom-52` | `assets/news/phantom-52.webp` | not_started |
+| 16 | `news-rostov-cross-2023` | `assets/news/rostov-cross-2023.webp` | not_started |
+| 17 | `news-kursk-npp2` | `assets/news/kursk-npp2.webp` | not_started |
+| 18 | `news-phantom-cross-astra` | `assets/news/phantom-cross-astra.webp` | not_started |
+| 19 | `news-radioelectronic-registry` | `assets/news/radioelectronic-registry.webp` | not_started |
+| 20 | `news-production-confirmation` | `assets/news/production-confirmation.webp` | not_started |
+| 21 | `news-phantom-astra-development` | `assets/news/phantom-astra-development.webp` | not_started |
+| 22 | `news-dgk-training` | `assets/news/dgk-training.webp` | not_started |
+| 23 | `news-rosseti-recommendation` | `assets/news/rosseti-recommendation.webp` | not_started |
+| 24 | `news-rzd-project` | `assets/news/rzd-project.webp` | not_started |
+| 25 | `news-ntv-digital-freedom` | `assets/news/ntv-digital-freedom.webp` | not_started |
+| 26 | `news-ntv-internet-future` | `assets/news/ntv-internet-future.webp` | not_started |
+| 27 | `news-yarovaya-2018` | `assets/news/yarovaya-2018.webp` | not_started |
+| 28 | `news-software-registry` | `assets/news/software-registry.webp` | not_started |
+| 29 | `news-selective-upgrade` | `assets/news/selective-upgrade.webp` | not_started |
+| 30 | `news-rosseti-east-training` | `assets/news/rosseti-east-training.webp` | not_started |
+| 31 | `news-leningrad-npp2` | `assets/news/leningrad-npp2.webp` | not_started |
+| 32 | `news-kudankulam-spares` | `assets/news/kudankulam-spares.webp` | not_started |
+| 33 | `news-mosenergo-history` | `assets/news/mosenergo-history.webp` | not_started |
+
+## Проверка целостности
+
+Уникальный news_id; принадлежность manifest; 5 уникальных номеров 1–5 в каждом раунде; selected ссылается на существующую идею; approved требует owner_acceptance и подтверждённый blob, размер и путь; ни одной записи без истории, если она когда-либо генерировалась. Проверять отсутствие дублей файлов между новостями и сходство выбранных отпечатков. Отдельно проверять фактические изображения при их наличии. Реестр не меняет фактический статус страницы, не публикуется на AEZA.
