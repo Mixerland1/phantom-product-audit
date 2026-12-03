@@ -24,10 +24,20 @@
       ]
     },
     {
-      "id": "genetec",
-      "url": "https://www.genetec.com/press-center",
-      "host": "genetec.com",
-      "why": "Enterprise security press center",
+      "id": "verint",
+      "url": "https://www.verint.com/press-room/",
+      "host": "verint.com",
+      "why": "Enterprise interaction recording and analytics press archive",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ]
+    },
+    {
+      "id": "axis",
+      "url": "https://newsroom.axis.com/en-us?post_type%5Bpress-release%5D=press-release",
+      "host": "axis.com",
+      "why": "Network security and recording systems press release listing",
       "asset_hosts": [
         "fonts.googleapis.com",
         "fonts.gstatic.com"
