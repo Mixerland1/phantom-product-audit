@@ -12,6 +12,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
+from page_audit_checks import static_inventory, rendered_links, TYPO, keyboard_trace, edge_modes, form_probe, extra_summary
 
 ROOT = Path(__file__).resolve().parents[1]
 WIDTHS = [(375, 812), (768, 900), (1024, 768), (1440, 900)]
@@ -131,7 +132,14 @@ def main():
     server=ThreadingHTTPServer(("127.0.0.1",0),functools.partial(QuietHandler,directory=str(ROOT)))
     worker=threading.Thread(target=server.serve_forever,daemon=True);worker.start()
     base="http://127.0.0.1:"+str(server.server_port)
-    result={"schema":1,"checkout":actual,"page":args.page,"blob":git("rev-parse",actual+":"+args.page),"cases":[],"engine_errors":{},"scope":"local lab; external requests blocked; no real form submission"}
+    result={"schema":2,"checkout":actual,"page":args.page,"blob":git("rev-parse",actual+":"+args.page),"cases":[],"engine_errors":{},"scope":"local lab; external requests blocked; no real form submission"}
+    result["inventory"]=static_inventory(ROOT,args.page)
+    def restrict(route):
+        u=urlsplit(route.request.url)
+        if u.scheme in ("data","blob") or (u.scheme=="http" and u.netloc==urlsplit(base).netloc and route.request.method in ("GET","HEAD")):
+            route.continue_()
+        else:
+            route.abort()
     def write():
         (out/"report.json").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding="utf-8")
     try:
@@ -162,13 +170,16 @@ def main():
                                 ctx.route("**/*",route_handler)
                                 page.on("pageerror",lambda e:case["errors"].append({"type":"pageerror","message":str(e)}))
                                 page.on("response",lambda r:case["errors"].append({"type":"http","status":r.status,"url":r.url}) if r.status>=400 else None)
-                                page.on("requestfailed",lambda req:case["errors"].append({"type":"requestfailed","url":req.url,"failure":req.failure}) if req.url.startswith(base+"/") else None)
+                                page.on("requestfailed",lambda req:case["errors"].append({"type":"requestfailed","url":req.url,"failure":req.failure,"phase":case.get("phase","initial_load")}) if req.url.startswith(base+"/") else None)
                                 page.add_init_script("("+INIT+")()")
                                 response=page.goto(base+"/"+args.page,wait_until="load",timeout=25000)
                                 page.evaluate("document.fonts.ready")
                                 page.wait_for_timeout(800)
                                 case["http"]=response.status if response else None
                                 case["geometry"]=page.evaluate(GEOMETRY)
+                                case["typography"]=page.evaluate(TYPO)
+                                if engine=="chromium" and width==1440 and theme=="light":
+                                    result["rendered_links"]=rendered_links(ROOT,args.page,browser,base,ctx,page,case["geometry"]["links"])
                                 case["performance"]=page.evaluate(PERFORMANCE)
                                 case["screenshots"]=[]
                                 for suffix,full in [("viewport",False),("full",True)]:
@@ -184,7 +195,10 @@ def main():
                                         case["axe"]={"error":str(exc)[:500]}
                                 else:
                                     case["axe"]={"status":"NOT_RUN","reason":"axe-core JS absent"}
+                                case["phase"]="interaction"
                                 case["interactions"]=exercise(page,theme)
+                                if engine=="chromium" and width in (375,1440):
+                                    case["keyboard"]=keyboard_trace(page)
                                 case["checks"]={"http_200":case["http"]==200,"theme":case["geometry"]["theme"]==theme,"no_horizontal_document_overflow":case["geometry"]["documentWidth"]<=width+2,"no_duplicate_ids":not case["geometry"]["duplicateIds"],"single_h1":sum(h["tag"]=="H1" for h in case["geometry"]["headings"])==1,"local_images_loaded":all(i["loaded"] for i in case["geometry"]["images"] if not (i["src"] or "").startswith(("http:","https:"))),"no_local_runtime_errors":not case["errors"]}
                                 if page.locator("main article details").count():
                                     page.locator("main article details").first.evaluate("(el)=>{el.open=true;el.scrollIntoView({block:'center'})}")
@@ -196,12 +210,17 @@ def main():
                                 write()
                                 summary={"id":label,"version":case["version"],"checks":case.get("checks"),"interactions":case.get("interactions"),"axe":[(v["id"],len(v["nodes"])) for v in case.get("axe",{}).get("violations",[])],"axe_error":case.get("axe",{}).get("error") or case.get("axe",{}).get("status"),"geometry":{k:case.get("geometry",{}).get(k) for k in ("documentWidth","redBar","theme","details")},"performance":case.get("performance",{}).get("observed"),"errors":case["errors"][:8],"screenshots":case.get("screenshots",[]),"exception":case.get("exception")}
                                 print("AUDIT_CASE "+json.dumps(summary,ensure_ascii=False),flush=True)
+                    if engine=="chromium":
+                        result["edge_modes"]=edge_modes(browser,base,args.page,restrict,out)
+                        result["form_probe"]=form_probe(browser,base,args.page,restrict)
+                        write()
+                        print("AUDIT_EXTRA "+json.dumps(extra_summary(result),ensure_ascii=False),flush=True)
                 finally:
                     browser.close()
     finally:
         server.shutdown();server.server_close();write()
     print("AUDIT_SUMMARY "+json.dumps({"checkout":actual,"page":args.page,"blob":result["blob"],"cases":len(result["cases"]),"engine_errors":result["engine_errors"],"complete":sum("checks" in c for c in result["cases"]),"report_sha256":hashlib.sha256((out/"report.json").read_bytes()).hexdigest()},ensure_ascii=False),flush=True)
-    if result["engine_errors"] or any("checks" not in c for c in result["cases"]):
+    if result["engine_errors"] or any("checks" not in c for c in result["cases"]) or ("chromium" in args.engines.split(",") and (len(result.get("edge_modes",[]))!=6 or any("error" in c for c in result.get("edge_modes",[])))):
         raise SystemExit(2)
 
 if __name__=="__main__":
