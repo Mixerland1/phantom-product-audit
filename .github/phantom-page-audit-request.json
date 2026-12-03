@@ -1,4 +1,37 @@
 {
   "schema": 1,
-  "page": "news.html"
+  "page": "news.html",
+  "benchmark": [
+    {
+      "id": "asc",
+      "url": "https://www.asctechnologies.com/press-releases/page-1/",
+      "host": "asctechnologies.com",
+      "why": "Recording/compliance B2B press releases",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ]
+    },
+    {
+      "id": "motorola",
+      "url": "https://www.motorolasolutions.com/newsroom.html",
+      "host": "motorolasolutions.com",
+      "why": "Mission-critical communications newsroom",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "motorola.com"
+      ]
+    },
+    {
+      "id": "genetec",
+      "url": "https://www.genetec.com/press-center",
+      "host": "genetec.com",
+      "why": "Enterprise security press center",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ]
+    }
+  ]
 }

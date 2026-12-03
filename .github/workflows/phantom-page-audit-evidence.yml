@@ -6,14 +6,16 @@ on:
       - 'tools/page_audit_evidence.py'
       - 'tools/page_audit_checks.py'
       - 'tools/test_page_audit_checks.py'
+      - 'tools/page_audit_lighthouse.py'
+      - 'tools/page_audit_benchmark.py'
       - '.github/phantom-page-audit-request.json'
       - '.github/workflows/phantom-page-audit-evidence.yml'
   workflow_dispatch:
     inputs:
       page:
         description: Root HTML filename
-        required: true
-        default: news.html
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -54,3 +56,61 @@ jobs:
           path: qa-page-evidence/
           if-no-files-found: warn
           retention-days: 14
+
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install pinned Lighthouse
+        run: npm install --prefix "$RUNNER_TEMP/phantom-lighthouse" --ignore-scripts --no-audit --no-fund lighthouse@13.6.0
+      - name: Local simulated performance baseline
+        env:
+          AUDIT_PAGE: ${{ inputs.page || '' }}
+          AUDIT_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: python tools/page_audit_lighthouse.py --page "$AUDIT_PAGE" --request-file .github/phantom-page-audit-request.json --expected-sha "$AUDIT_SHA" --out qa-lighthouse --lighthouse "$RUNNER_TEMP/phantom-lighthouse/node_modules/.bin/lighthouse"
+      - name: Upload Lighthouse evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phantom-page-audit-lighthouse
+          path: qa-lighthouse/
+          retention-days: 14
+          if-no-files-found: warn
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned Chromium for public reference capture
+        run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - name: Capture public reference pages without authentication
+        env:
+          AUDIT_PAGE: ${{ inputs.page || '' }}
+          AUDIT_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: python tools/page_audit_benchmark.py --page "$AUDIT_PAGE" --request-file .github/phantom-page-audit-request.json --expected-sha "$AUDIT_SHA" --out qa-benchmark
+      - name: Upload public reference evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phantom-page-audit-benchmark
+          path: qa-benchmark/
+          retention-days: 14
+          if-no-files-found: warn
