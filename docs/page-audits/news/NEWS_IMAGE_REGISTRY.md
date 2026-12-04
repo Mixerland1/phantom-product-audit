@@ -21,7 +21,7 @@
 
 ## Текущая очередь
 
-33 материала, 34 исходных URL. Принято владельцем 13/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
+33 материала, 34 исходных URL. Принято владельцем 14/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
 
 | № | ID | Файл | Статус |
 | --- | --- | --- | --- |
@@ -38,8 +38,8 @@
 | 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | approved_pending_asset |
 | 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | approved_pending_asset |
 | 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | approved_pending_asset |
-| 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | selected |
-| 15 | `news-phantom-52` | `assets/news/phantom-52.webp` | not_started |
+| 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | approved_pending_asset |
+| 15 | `news-phantom-52` | `assets/news/phantom-52.webp` | ideas_offered |
 | 16 | `news-rostov-cross-2023` | `assets/news/rostov-cross-2023.webp` | not_started |
 | 17 | `news-kursk-npp2` | `assets/news/kursk-npp2.webp` | not_started |
 | 18 | `news-phantom-cross-astra` | `assets/news/phantom-cross-astra.webp` | not_started |
@@ -97,3 +97,6 @@
 
 
 04.12.2026: N13 g02 принят, 13/33; мастер WebP подготовлен, передача отложена. N14: пять концепций с реальными фото Ванкора; источники проверены, права и байты не подтверждены.
+
+
+04.12.2026: N14 g02 принят в показанном виде, 14/33; WebP подготовлен, передача отложена. Два знака Phantom и знак Роснефти генеративные, не исправлять принятый кадр без указания владельца. N15 – пять концепций предложены.
