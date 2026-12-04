@@ -736,7 +736,7 @@
         "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/"
       ],
       "expected_asset": "assets/news/minprom.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "rounds": [
         {
           "round_id": "news-minprom-r01",
@@ -1057,30 +1057,38 @@
             "main_subject": "index_card_and_hand",
             "secondary_subjects": [
               "filing_cabinet",
-              "index_cards"
+              "index_cards",
+              "registry_nameplate",
+              "stylized_emblem",
+              "blurred_russian_flag"
             ],
             "metaphor": "inclusion_in_catalog",
             "composition": "depth_of_card_rows",
             "camera_angle": "low_oblique",
             "shot_scale": "close",
-            "lighting": "warm_industrial",
-            "palette": "neutral_warm_gray_red",
+            "lighting": "cool_natural",
+            "palette": "cool_blue_gray_red",
             "logo_placement": "single_editorial_brand_on_card",
             "logo_entities": [
-              "МДИС"
+              "МДИС",
+              "Фантом (надпись, не оригинальный SVG)"
             ],
             "visual_formula": "inserting product into catalog"
           },
           "result_locator_if_verified": {
             "generation_id": "6e2594ee-7aab-4623-bff0-61cac3fe2421",
             "conversation_file_id": "file_00000000ca688210b734d55f72e6a44d",
-            "github_asset": null
+            "github_asset": null,
+            "owner_supplied_file_id": "file_000000002398821097e0b2fa25213941"
           },
           "review": {
-            "owner_acceptance": false,
-            "decision": "revision_requested",
+            "owner_acceptance": true,
+            "decision": "approved_owner_supplied_copy_pending_asset",
             "feedback": "В реестр внесён Фантом, не МДИС; использовать логотип из шапки и подвала сайта.",
-            "visual_observation": "Добавлены неподтверждённая вывеска, герб, флаг и неверные знаки. Не использовать."
+            "visual_observation": "Владелец выбрал загруженный WebP варианта g02 с картотекой, надписями «Фантом», «МЦКРС „Фантом“», «Реестр российской промышленной продукции Минпромторга России», стилизованным гербом и флагом на фоне. Это художественная метафора, не фотография реального реестра. Не заменять на вариант с векторным знаком Phantom без нового согласования.",
+            "reviewed_at": "2026-12-04",
+            "owner_feedback": "Берем вот этот – он лучше",
+            "technical_check": "Вложенный WebP прочитан в контейнере: 1672×941, 101930 байт, SHA256 27bc652615b473ef83eee6524f1160b93fa938b443f871a91fa70c6cb8ca484e. Мастер 1600×900 получен пропорциональным ресайзом с минимальным центральным кропом, без изменения композиции."
           },
           "logos": [
             {
@@ -1121,10 +1129,11 @@
             "github_asset": null
           },
           "review": {
-            "owner_acceptance": null,
-            "decision": "awaiting_owner_review",
+            "owner_acceptance": false,
+            "decision": "not_selected",
             "visual_observation": "Генератор добавил неверный логотип и надписи; устранены локальной ретушью. Из исходного SVG сайта перенесены все восемь path, контроль FNV1a 2201123104 совпал между GitHub и локальным набором контуров; наложены с перспективой карточки. На табличке нет надписей; сцена условная.",
-            "technical_check": "WebP 1600×900, 116344 байт, SHA256 7c678e396687a8908277498000a95747a3adcb130901263b97b88da9559a435c; файл minprom-corrected.webp подготовлен локально, визуально проверен; бинарный файл в GitHub не записан."
+            "technical_check": "WebP 1600×900, 116344 байт, SHA256 7c678e396687a8908277498000a95747a3adcb130901263b97b88da9559a435c; файл minprom-corrected.webp подготовлен локально, визуально проверен; бинарный файл в GitHub не записан.",
+            "owner_feedback": "Владелец предпочёл g02; не добавлять данный файл в assets."
           },
           "logos": [
             {
@@ -1253,7 +1262,7 @@
       },
       "updated_at": "2026-12-04",
       "correction": {
-        "status": "generated",
+        "status": "superseded_by_owner_selection",
         "instruction": "Сохранить концепцию картотеки: одна карточка одинакового формата с остальными, рука вставляет её в ряд. Только оригинальный знак Phantom из assets/logos/phantom-black.svg, без МДИС, герба, флага, надписей и вымышленных реквизитов. Генерация чистой сцены, точное наложение SVG.",
         "reference": {
           "path": "assets/logos/phantom-black.svg",
@@ -1261,7 +1270,41 @@
         },
         "selected_at": "2026-12-04",
         "result_generation_id": "news-minprom-g03"
-      }
+      },
+      "pending_asset": {
+        "path": "assets/news/minprom.webp",
+        "git_blob_sha": null,
+        "sha256_if_available": "d0ce5ce243fbff8aa6a7d145f75e892e2965026c3d35d5c25798d2f472509ae6",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 153140,
+        "format": "webp",
+        "alt": "Иллюстрация внесения комплекса «Фантом» в реестр российской промышленной продукции",
+        "derivative_paths": [],
+        "owner_acceptance": {
+          "date": "2026-12-04",
+          "generation_id": "news-minprom-g02",
+          "accepted": true,
+          "source_file_id": "file_000000002398821097e0b2fa25213941"
+        },
+        "transfer_status": "local_master_prepared_not_uploaded",
+        "source_original": {
+          "filename": "Фантом в реестре российской продукции.webp",
+          "width": 1672,
+          "height": 941,
+          "byte_size": 101930,
+          "sha256": "27bc652615b473ef83eee6524f1160b93fa938b443f871a91fa70c6cb8ca484e"
+        },
+        "note": "Утверждённый владельцем вариант с текстом и стилизованной государственной символикой; исключение только для этой иллюстрации. Подлинность знаков не подтверждена; при публикации указать иллюстративность вне изображения, не представлять как официальный документ. Бинарная передача в GitHub не выполнена: контейнер не разрешает DNS github.com/api.github.com, файловый мост не отдаёт байты для create_blob."
+      },
+      "owner_exceptions": [
+        {
+          "date": "2026-12-04",
+          "scope": "news-minprom only",
+          "rule": "Владелец явно выбрал приложенный вариант g02 вместо очищенной версии. Не изменять его содержание; общие ограничения скилла не отменены.",
+          "limitations": "Стилизованный герб, флаг, надписи и приблизительный знак МДИС не проверены на соответствие официальным оригиналам."
+        }
+      ]
     }
   ],
   "brand_references": {

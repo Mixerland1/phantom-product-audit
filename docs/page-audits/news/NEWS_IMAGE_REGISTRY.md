@@ -21,12 +21,12 @@
 
 ## Текущая очередь
 
-33 материала, 34 исходных URL. Принято владельцем 1/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
+33 материала, 34 исходных URL. Принято владельцем 2/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
 
 | № | ID | Файл | Статус |
 | --- | --- | --- | --- |
 | 1 | `news-asr` | `assets/news/asr.webp` | approved_pending_asset |
-| 2 | `news-minprom` | `assets/news/minprom.webp` | generated |
+| 2 | `news-minprom` | `assets/news/minprom.webp` | approved_pending_asset |
 | 3 | `news-aviaton` | `assets/news/aviaton.webp` | not_started |
 | 4 | `news-cross` | `assets/news/cross.webp` | not_started |
 | 5 | `news-goodwin-eltex` | `assets/news/goodwin-eltex.webp` | not_started |
