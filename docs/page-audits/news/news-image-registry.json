@@ -16180,7 +16180,7 @@
         "https://mdis.ru/news/pao-nk-rosneft./"
       ],
       "expected_asset": "assets/news/rosneft-vankor.webp",
-      "status": "ideas_offered",
+      "status": "selected",
       "rounds": [
         {
           "round_id": "news-rosneft-vankor-r01",
@@ -16490,7 +16490,31 @@
           ]
         }
       ],
-      "selected": null,
+      "selected": {
+        "round_id": "news-rosneft-vankor-r01",
+        "number": 1,
+        "idea_id": "news-rosneft-vankor-r01-1",
+        "fingerprint": {
+          "scene_type": "field_radio_editorial",
+          "environment": "snowy_vankor_photo_backdrop",
+          "main_subject": "gloved_hand_holding_radio",
+          "secondary_subjects": [
+            "actual_vankor_photo"
+          ],
+          "metaphor": "communications_in_remote_industry",
+          "composition": "radio_foreground_site_rear",
+          "camera_angle": "eye_level_close",
+          "shot_scale": "environmental_close",
+          "lighting": "cold_daylight",
+          "palette": "white_blue_graphite",
+          "logo_placement": "clear_sky_margin",
+          "logo_entities": [
+            "Phantom",
+            "Роснефть"
+          ],
+          "visual_formula": "field radio and recognizable Vankor"
+        }
+      },
       "generations": [],
       "approved_asset": null,
       "similarity_review": {
@@ -17775,7 +17799,228 @@
         "conclusion": "Все пять включают фото Ванкорского месторождения. Разные сюжеты: полевая связь, дальность, масштаб проекта, узел связи, северные условия. Не повторять ящик N13, диспетчерскую N12, весы N11. Сравнение по реестру.",
         "missing_fingerprints": 0
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "generation_preflight": {
+        "date": "2026-12-04",
+        "candidate_id": "news-rosneft-vankor-g01",
+        "comparisons": [
+          {
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-r02-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-g02-owner-original",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-monitoring-r01-3",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-monitoring-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-eltex-phones-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-eltex-phones-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g04",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g05",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g06",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g07",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-northwest-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-northwest-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-northwest-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-inspection-r01-4",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-inspection-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-inspection-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-novovoronezh-npp-r01-5",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-novovoronezh-npp-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-novovoronezh-npp-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-novovoronezh-npp-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-npp-supply-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-npp-supply-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-npp-supply-g02",
+            "matching_axes": []
+          }
+        ],
+        "site_photo": {
+          "source_page": "https://dela.ru/news/279290/",
+          "image_url": "https://dela.ru/medianew/img/111-3254052.jpg",
+          "description": "Зимняя фотография Ванкорского месторождения с буровой и тундрой; подпись на открытой странице «на Ванкорском месторождении», публикация 20.03.2023.",
+          "rights_status": "not_established",
+          "local_bytes_verified": false,
+          "asset_access": "Original JPEG bytes not yet verified in this environment; use visual reference only, do not claim documentary photo."
+        },
+        "logos": [
+          {
+            "entity": "Phantom",
+            "reference_path": "assets/news/_references/phantom-owner.svg",
+            "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+            "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+            "asset_access": "SVG fetched; use only deterministic original compositing after first-frame approval"
+          },
+          {
+            "entity": "Роснефть",
+            "accuracy_status": "PENDING_VERIFICATION",
+            "asset_access": "Do not generate logo; original required for overlay."
+          }
+        ],
+        "generation_instruction": "Exactly one photorealistic 16:9 winter industrial editorial scene, close-up of insulated work glove holding generic black handheld radio with distant snowy Vankor oilfield inspired by recorded public visual reference. Natural cold daylight, coherent perspective, sparse industrial silhouette, blank sky for later genuine logos. Absolutely no text, brands, symbols, logos, markings or invented signage. Stop after first displayed frame."
+      }
     }
   ],
   "brand_references": {

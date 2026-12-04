@@ -38,7 +38,7 @@
 | 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | approved_pending_asset |
 | 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | approved_pending_asset |
 | 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | approved_pending_asset |
-| 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | ideas_offered |
+| 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | selected |
 | 15 | `news-phantom-52` | `assets/news/phantom-52.webp` | not_started |
 | 16 | `news-rostov-cross-2023` | `assets/news/rostov-cross-2023.webp` | not_started |
 | 17 | `news-kursk-npp2` | `assets/news/kursk-npp2.webp` | not_started |
