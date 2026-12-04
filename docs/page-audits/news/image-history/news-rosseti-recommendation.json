@@ -1,0 +1,375 @@
+{
+  "news_id": "news-rosseti-recommendation",
+  "sequence": 23,
+  "title": "«Фантом» рекомендован для объектов «Россетей»",
+  "source_urls": [
+    "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
+  ],
+  "expected_asset": "assets/news/rosseti-recommendation.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-rosseti-recommendation-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/",
+        "verified_at": "2026-12-04",
+        "summary": "Аттестационная комиссия ДЗО ПАО Россети положительно оценила МЦКРС ФАНТОМ по требованиям информационной безопасности и качества средств защиты информации; функциональные испытания по стандарту ПАО ФСК ЕЭС; рекомендовано применение на объектах Россетей, сообщается об успешной эксплуатации и положительных отзывах. Конкретный объект и модель не указаны."
+      },
+      "ideas": [
+        {
+          "id": "news-rosseti-recommendation-r01-1",
+          "number": 1,
+          "title": "Открытые ворота",
+          "concept": "Открытые створки въезда на условную современную электроподстанцию, за ними трансформаторы. Симметричный широкий кадр с уровня земли. Метафора открытого пути к применению. Логотипы Phantom и МДИС – прямое наложение SVG на свободное светлое поле.",
+          "fingerprint": {
+            "scene_type": "industrial_gateway_editorial",
+            "environment": "illustrative_substation_entrance",
+            "main_subject": "open_industrial_gate",
+            "secondary_subjects": [
+              "transformers"
+            ],
+            "metaphor": "recommendation_opens_path_to_use",
+            "composition": "symmetrical_open_gate_frames_substation",
+            "camera_angle": "ground_level_front",
+            "shot_scale": "wide_environmental",
+            "lighting": "soft_daylight",
+            "palette": "cool_neutral",
+            "logo_placement": "upper_sky_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "open gate framing power substation"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N10: вход, а не коридор ЛЭП; не N11: результат, а не проверка.",
+          "risk": "Условная сцена, не реальный пропуск или режим доступа."
+        },
+        {
+          "id": "news-rosseti-recommendation-r01-2",
+          "number": 2,
+          "title": "Зелёный сигнал",
+          "concept": "Крупный план светящегося зелёного промышленного индикатора на нейтральной панели; в глубине размыт электросетевой объект. Логотипы Phantom и МДИС – прямое наложение SVG на свободное светлое поле.",
+          "fingerprint": {
+            "scene_type": "industrial_indicator_macro",
+            "environment": "illustrative_industrial_panel",
+            "main_subject": "green_industrial_indicator",
+            "secondary_subjects": [
+              "blurred_substation"
+            ],
+            "metaphor": "positive_recommendation_as_green_signal",
+            "composition": "indicator_right_negative_space_left",
+            "camera_angle": "side_oblique",
+            "shot_scale": "macro_detail",
+            "lighting": "focused_soft_light",
+            "palette": "graphite_green_neutral",
+            "logo_placement": "light_left_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "single green signal as positive recommendation"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N08: не галочка над двумя моделями; не N11: нет весов и испытаний.",
+          "risk": "Символическая иллюстрация, не индикация функции Phantom."
+        },
+        {
+          "id": "news-rosseti-recommendation-r01-3",
+          "number": 3,
+          "title": "Город под напряжением",
+          "concept": "Вечерняя панорама современного города: светящиеся кварталы, улицы, окна; в ближнем плане обобщённая городская подстанция. Высокий ракурс. Логотипы Phantom и МДИС – прямое наложение SVG на свободное светлое поле.",
+          "fingerprint": {
+            "scene_type": "urban_energy_landscape_editorial",
+            "environment": "illustrative_city_at_dusk",
+            "main_subject": "illuminated_city_blocks",
+            "secondary_subjects": [
+              "urban_substation"
+            ],
+            "metaphor": "electric_grid_application_at_city_scale",
+            "composition": "cityscape_with_near_substation",
+            "camera_angle": "elevated_urban_view",
+            "shot_scale": "panoramic_wide",
+            "lighting": "blue_hour",
+            "palette": "blue_amber",
+            "logo_placement": "light_sky_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "illuminated city and urban substation"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N10: городская сеть и потребители, не лес и опоры ЛЭП.",
+          "risk": "Не утверждать, что конкретный город обслуживает Phantom."
+        },
+        {
+          "id": "news-rosseti-recommendation-r01-4",
+          "number": 4,
+          "title": "На объекте энергетики",
+          "concept": "Два инженера в нейтральной спецодежде идут вдоль ряда трансформаторов на условной подстанции. Вид сбоку, средне-широкий репортажный кадр. Без раций и эмблем на одежде. Логотипы Phantom и МДИС – прямое наложение SVG на свободное светлое поле.",
+          "fingerprint": {
+            "scene_type": "field_engineer_editorial",
+            "environment": "illustrative_outdoor_substation",
+            "main_subject": "two_engineers_walking",
+            "secondary_subjects": [
+              "transformer_row"
+            ],
+            "metaphor": "equipment_recommended_for_operational_sites",
+            "composition": "engineers_cross_frame_with_transformer_row",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "medium_wide_environmental",
+            "lighting": "natural_overcast",
+            "palette": "steel_blue_neutral",
+            "logo_placement": "clear_sky_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "two engineers walking past transformers"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N14: нет крупного портрета с рацией; не N22: не обучение.",
+          "risk": "Постановочная иллюстрация, не сотрудники Россетей и не документальный кадр."
+        },
+        {
+          "id": "news-rosseti-recommendation-r01-5",
+          "number": 5,
+          "title": "Фантом для электросетей",
+          "concept": "Оригинальное предметное фото комплекса Phantom в переднем плане, позади – размытой глубиной резкости современное распределительное оборудование. Низкий трёхчетвертной ракурс. Модель не подписывать. Логотипы Phantom и МДИС – прямое наложение SVG на свободное светлое поле.",
+          "fingerprint": {
+            "scene_type": "product_energy_editorial",
+            "environment": "illustrative_switchgear_background",
+            "main_subject": "original_phantom_recorder_photo",
+            "secondary_subjects": [
+              "blurred_switchgear"
+            ],
+            "metaphor": "recommended_recording_equipment_for_grid",
+            "composition": "large_product_foreground_switchgear_rear",
+            "camera_angle": "low_three_quarter",
+            "shot_scale": "large_product_closeup",
+            "lighting": "soft_industrial_light",
+            "palette": "silver_blue_gray",
+            "logo_placement": "clear_light_upper_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "original recorder against switchgear background"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N07: нет лупы; не N11: не испытательная лаборатория; не N17: нет рабочего стола и средств связи.",
+          "risk": "Только оригинальное фото; модель в новости не указана, не подразумевать конкретную поставку."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": {
+    "checked_fingerprints": 84,
+    "method": "All compact used fingerprints compared across seven axes; semantic comparison of prior central subjects and compositions, five ideas distinct by subject and story.",
+    "nearest": [
+      {
+        "number": 1,
+        "nearest": [
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-g02"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-r01-2"
+            ],
+            "matches": 0
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "nearest": [
+          {
+            "n": 6,
+            "ids": [
+              "news-siprec-protei-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 6,
+            "ids": [
+              "news-siprec-protei-g01"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 15,
+            "ids": [
+              "news-phantom-52-r01-3"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "nearest": [
+          {
+            "n": 10,
+            "ids": [
+              "news-rosseti-northwest-r01-2"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 10,
+            "ids": [
+              "news-rosseti-northwest-g01"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 10,
+            "ids": [
+              "news-rosseti-northwest-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "nearest": [
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g01"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "nearest": [
+          {
+            "n": 7,
+            "ids": [
+              "news-monitoring-r01-3"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 7,
+            "ids": [
+              "news-monitoring-g01"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 19,
+            "ids": [
+              "news-radioelectronic-registry-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      }
+    ],
+    "semantic_notes": "N10 forest transmission corridor; N11 scales/testing; N08 paired phones/check; N14 radio portrait; N22 classroom; N07 magnifier; N17 workstation. No repeated main subject + metaphor + composition.",
+    "visual_thumbnail_check": "not performed; ideas only"
+  },
+  "updated_at": "2026-12-04"
+}

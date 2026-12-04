@@ -2537,7 +2537,8 @@
         "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
       ],
       "expected_asset": "assets/news/rosseti-recommendation.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-rosseti-recommendation.json"
     },
     {
       "sequence": 24,
