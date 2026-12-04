@@ -6,7 +6,7 @@
     "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
   ],
   "expected_asset": "assets/news/yarovaya-2018.webp",
-  "status": "selected",
+  "status": "generated",
   "rounds": [
     {
       "round_id": "news-yarovaya-2018-r01",
@@ -192,7 +192,45 @@
     },
     "owner_note": "давай датацентр и от одного сервера крупного с лого фантом вдаль уходят стойки"
   },
-  "generations": [],
+  "generations": [
+    {
+      "id": "news-yarovaya-2018-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "data_center_storage_editorial",
+        "environment": "large_data_center",
+        "main_subject": "generated_reference_based_server_foreground",
+        "secondary_subjects": [
+          "receding_server_racks"
+        ],
+        "metaphor": "large_scale_record_storage",
+        "composition": "large_foreground_server_and_receding_data_center_racks",
+        "camera_angle": "low_three_quarter_aisle",
+        "shot_scale": "wide_environmental",
+        "lighting": "cool_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "generated_on_server_front",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "large reference-based server fitted in rack foreground; blue-lit rows receding to right"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000033c821080ad47b56a4ec7d7",
+        "generation_id": "d01ec71b-3b05-4677-b49f-e2ccd9ff69db",
+        "filename": "a_crisp_high_detail_cinematic_futuristic_data_c.png",
+        "sha256": "fb5fcff50c5fc3b07cb54fbbb138b8cb9660b88806150fa4eda2fb5b68a7298e"
+      },
+      "review": "Owner supplied exact server photo. First visible candidate generated reference-based foreground server and incorrect Phantom logo despite neutral background instruction; PRODUCT_QA_FAIL and LOGO_QA_FAIL. Await composition review; do not claim direct overlay. On correction use original server photo and original logo separately.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "large foreground device and receding aisle",
+        "product": "FAIL; generated approximation",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 99,
@@ -298,23 +336,28 @@
   },
   "updated_at": "2026-12-05",
   "asset_preflight": {
-    "pinned_ref": "0751ba3ba45857c843a27dea1f2f7933f29986e6",
-    "status": "ASSET_ACCESS_BLOCKED",
+    "pinned_ref": "c90992f927a8bb4a4b9b71c654ed979871363461",
+    "status": "SOURCE_BYTES_VERIFIED",
     "assets": [
+      {
+        "entity": "Phantom Pro level 6",
+        "repository_path": "assets/products/phantom-pro-level-6-closed-20261117.webp",
+        "git_blob_sha": "bb70269ff55e9e816ae54011c7bcbf31a2038cd8",
+        "source_sha256": "5ed99b4b65f4b5ad561372cb3fe1ae6d7f70605a1b3b732d436be57c35671a5f",
+        "source_file_id": "file_0000000047308210ab649184594fa531",
+        "source_available_in_compositor": true,
+        "width": 1672,
+        "height": 941,
+        "mode": "RGBA"
+      },
       {
         "entity": "Phantom",
         "repository_path": "assets/news/_references/phantom-owner.svg",
         "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
         "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
         "source_available_in_compositor": true
-      },
-      {
-        "entity": "Phantom Pro level 6",
-        "repository_path": "assets/products/phantom-pro-level-6-closed-20261117.webp",
-        "expected_git_blob_sha": "bb70269ff55e9e816ae54011c7bcbf31a2038cd8",
-        "source_available_in_compositor": false
       }
     ],
-    "blocker": "Archive not accessible via files materialization/library search; direct raw download failed; no server original in container. Ask owner to attach original server photo or prior ZIP. No generated substitute."
+    "note": "Both exact Git blobs match supplied files; direct composite not yet performed."
   }
 }

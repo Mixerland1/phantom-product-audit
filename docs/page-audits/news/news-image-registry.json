@@ -2965,7 +2965,7 @@
         "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
       ],
       "expected_asset": "assets/news/yarovaya-2018.webp",
-      "status": "selected",
+      "status": "generated",
       "history": "docs/page-audits/news/image-history/news-yarovaya-2018.json",
       "selected_id": "news-yarovaya-2018-r01-2",
       "used": [
@@ -2990,6 +2990,28 @@
             "Phantom"
           ],
           "large Phantom server with rows of data center racks receding into distance"
+        ],
+        [
+          [
+            "news-yarovaya-2018-g01"
+          ],
+          "data_center_storage_editorial",
+          "large_data_center",
+          "generated_reference_based_server_foreground",
+          [
+            "receding_server_racks"
+          ],
+          "large_scale_record_storage",
+          "large_foreground_server_and_receding_data_center_racks",
+          "low_three_quarter_aisle",
+          "wide_environmental",
+          "cool_industrial",
+          "blue_graphite",
+          "generated_on_server_front",
+          [
+            "Phantom (generated incorrect)"
+          ],
+          "large reference-based server fitted in rack foreground; blue-lit rows receding to right"
         ]
       ]
     },
