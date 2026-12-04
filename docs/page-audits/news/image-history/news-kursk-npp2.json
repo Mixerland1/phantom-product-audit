@@ -6,7 +6,7 @@
     "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/"
   ],
   "expected_asset": "assets/news/kursk-npp2.webp",
-  "status": "generated",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-kursk-npp2-r01",
@@ -382,6 +382,67 @@
           "entity": "Phantom",
           "accuracy_status": "LOGO_QA_FAIL",
           "note": "Original SVG not directly composited; incorrect markings on equipment."
+        }
+      ]
+    },
+    {
+      "id": "news-kursk-npp2-g03",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Reference-based generated revision using owner-supplied WebP photos as references; generated environment, hardware and mark, not direct compositing. User accepted displayed result.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "headset_construction_poster_editorial",
+        "environment": "illustrative_administrative_workspace",
+        "main_subject": "reference_based_server_and_communications_devices",
+        "secondary_subjects": [
+          "reference_based_Kursk_NPP2_construction_display",
+          "stationary_phone",
+          "dispatcher_microphone",
+          "two_radios"
+        ],
+        "metaphor": "administrative_communications",
+        "composition": "phone_left_microphone_center_radios_and_server_right_display_rear",
+        "camera_angle": "side_three_quarter",
+        "shot_scale": "medium_interior",
+        "lighting": "soft_workplace_daylight",
+        "palette": "graphite_white_blue",
+        "logo_placement": "server_side_generated",
+        "logo_entities": [
+          "Phantom (unverified generated mark)"
+        ],
+        "visual_formula": "construction display and mixed communications devices"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000dd6c8210a796f250036eb6f9",
+        "generation_id": "b9447ea4-11ca-4c1f-95be-31da90502951",
+        "filename": "диспетчерская_курская_аэс_2_и_сервер_phantom.png"
+      },
+      "review": "Owner accepted exact displayed frame: «годится. давай следующий». No direct overlay verified; visual acceptance exception. Background is illustrative, not documentary; actual hardware model of delivery unspecified.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom Pro level 5",
+          "role": "owner_supplied_reference",
+          "source_file_id": "file_00000000c2f8821096d729ad08afb148",
+          "source_sha256": "3d004daca7710d92c9e35803088b1b1869dc8b990d826e8af932247f5dbb10c3",
+          "source_available_in_compositor": true,
+          "placement_method": "reference-based generation, not direct source pixel composite",
+          "accuracy_status": "PRODUCT_QA_FAIL"
+        },
+        {
+          "entity": "Phantom",
+          "role": "brand_logo",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "9c64bb4c72ff81e8cb37df95a585d815308532c8",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "reference-based generation, not verified original overlay",
+          "accuracy_status": "LOGO_QA_FAIL"
+        }
+      ],
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS"
         }
       ]
     }
@@ -2403,5 +2464,20 @@
       "assets/news/_references/phantom-owner.svg"
     ],
     "rule": "Before any further branded revision, obtain actual bytes, inspect original and cutout, composite source pixels/contours, record asset_bindings. If transfer unavailable, report ASSET_ACCESS_BLOCKED. Keep 16/33; do not generate next news."
-  }
+  },
+  "pending_asset": {
+    "path": "assets/news/kursk-npp2.webp",
+    "accepted_generation": "news-kursk-npp2-g03",
+    "owner_acceptance": "годится. давай следующий",
+    "sha256": "ba455aae054df177930384424f824af511ac48212a8d6b5327ded86995aceefd",
+    "width": 1599,
+    "height": 900,
+    "byte_size": 226916,
+    "source_file_id": "file_00000000aa6882108f571b559f8907b5",
+    "transfer_status": "local_master_prepared_not_uploaded"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS",
+    "Reference-based equipment and site illustration; no verified direct source compositing. Preserve accepted image."
+  ]
 }
