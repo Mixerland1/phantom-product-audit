@@ -3052,8 +3052,33 @@
         "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
       ],
       "expected_asset": "assets/news/software-registry.webp",
-      "status": "ideas_offered",
-      "history": "docs/page-audits/news/image-history/news-software-registry.json"
+      "status": "selected",
+      "history": "docs/page-audits/news/image-history/news-software-registry.json",
+      "selected_id": "news-software-registry-r01-1",
+      "used": [
+        [
+          [
+            "news-software-registry-r01-1"
+          ],
+          "digital_registry_symbol_editorial",
+          "minimal_light_technology_studio",
+          "transparent_digital_panel",
+          [
+            "green_check"
+          ],
+          "software_registry_inclusion",
+          "single_panel_centered_with_check",
+          "front_oblique",
+          "large_still_life",
+          "soft_studio",
+          "white_blue_green",
+          "direct_original_svg_in_clean_area",
+          [
+            "Phantom"
+          ],
+          "digital software record and check"
+        ]
+      ]
     },
     {
       "sequence": 29,
