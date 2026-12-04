@@ -4077,7 +4077,7 @@
         "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/"
       ],
       "expected_asset": "assets/news/siprec-protei.webp",
-      "status": "ideas_offered",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-siprec-protei-r01",
@@ -4385,8 +4385,76 @@
           ]
         }
       ],
-      "selected": null,
-      "generations": [],
+      "selected": {
+        "round_id": "news-siprec-protei-r01",
+        "number": 1,
+        "idea_id": "news-siprec-protei-r01-1",
+        "fingerprint": {
+          "scene_type": "optical_experiment",
+          "environment": "optics_lab",
+          "main_subject": "beam_splitter",
+          "secondary_subjects": [
+            "incident_beam",
+            "transmitted_beam",
+            "reflected_beam",
+            "matte_receiver"
+          ],
+          "metaphor": "noninterrupting_signal_copy",
+          "composition": "asymmetric_beam_branch",
+          "camera_angle": "side_oblique",
+          "shot_scale": "macro",
+          "lighting": "controlled_optical_light",
+          "palette": "graphite_cyan_red",
+          "logo_placement": "receiver_plate_and_input_side",
+          "logo_entities": [
+            "Phantom",
+            "ПРОТЕЙ Технологии"
+          ],
+          "visual_formula": "one light beam continues and a copy reaches recording destination"
+        }
+      },
+      "generations": [
+        {
+          "id": "news-siprec-protei-g01",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Оптический куб разделяет голубой луч на прямой и направленный к пустой матовой пластине; чистая сцена без логотипов.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "optical_experiment",
+            "environment": "optics_lab",
+            "main_subject": "beam_splitter",
+            "secondary_subjects": [
+              "incident_beam",
+              "transmitted_beam",
+              "reflected_beam",
+              "matte_receiver"
+            ],
+            "metaphor": "noninterrupting_signal_copy",
+            "composition": "asymmetric_beam_branch",
+            "camera_angle": "side_oblique",
+            "shot_scale": "macro",
+            "lighting": "controlled_optical_light",
+            "palette": "graphite_cyan_red",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "optical beam splitter and blank receiving plate"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "46e56756-e6f2-465e-9da8-e4501ace9bbf",
+            "conversation_file_id": "file_000000000bcc82109185b5d7a9be2043",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": false,
+            "decision": "rejected",
+            "reviewed_at": "2026-12-04",
+            "owner_feedback": "Нет, это неудачно. Нет связи ни с записями, ни с переговорами, лого тоже нет.",
+            "visual_observation": "Оптическая метафора слишком отвлечённая; чистая сцена ошибочно показана без последующего наложения оригинального знака.",
+            "logo_qa": "LOGO_QA_FAIL",
+            "technical_check": "Генератор сообщил 1672×941; мастер не подготовлен и не сохранён."
+          },
+          "logos": []
+        }
+      ],
       "approved_asset": null,
       "similarity_review": {
         "prior_selected_count": 5,
@@ -4945,7 +5013,46 @@
         ],
         "conclusion": "Все пять различаются по предмету, смыслу и композиции. Сравнены выбранные и все зарегистрированные генерации, включая отклонённые. Бинарные мастера не в GitHub; полный визуальный/пиксельный контроль не проведён."
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "revision_options": [
+        {
+          "generation_id": "news-siprec-protei-g01",
+          "created_at": "2026-12-04",
+          "status": "awaiting_owner_choice",
+          "options": [
+            {
+              "number": 1,
+              "title": "Разговор и его копия",
+              "concept": "Фотореалистичный коллаж двух диспетчеров в разных рабочих помещениях, разговаривающих по гарнитурам. Между ними условная звуковая волна, от неё отдельная такая же звуковая дорожка ответвляется вниз к красной точке записи и подлинному знаку Phantom, детерминированно нанесённому на нейтральную матовую область. Оригинальный знак Протей ТЛ при подтверждении исходника. Без экранов с вымышленным интерфейсом, оптических приборов, сетевой аппаратуры и текста.",
+              "fingerprint": {
+                "scene_type": "two_person_editorial_audio_collage",
+                "environment": "two_generic_dispatch_rooms",
+                "main_subject": "two_speaking_dispatchers",
+                "secondary_subjects": [
+                  "headsets",
+                  "branched_audio_waveform",
+                  "record_indicator"
+                ],
+                "metaphor": "conversation_with_parallel_recording",
+                "composition": "opposed_profiles_and_separate_lower_audio_track",
+                "camera_angle": "eye_level_profile",
+                "shot_scale": "medium_portraits",
+                "lighting": "matched_soft_natural_light",
+                "palette": "neutral_blue_gray_red",
+                "logo_placement": "matte_recording_area",
+                "logo_entities": [
+                  "Phantom",
+                  "Протей ТЛ (conditional)"
+                ],
+                "visual_formula": "two people converse while a separate copy of their audio is recorded"
+              }
+            }
+          ],
+          "recommended": 1,
+          "selected": null,
+          "constraints": "Смысл должен читаться без пояснения. Сначала сохранить выбор, затем чистая сцена и наложение проверенных исходных знаков с обязательным просмотром готового результата. Не показывать сцену без логотипа как готовую. Не повторять N01 с монитором и расшифровкой и N05 с оборудованием."
+        }
+      ]
     }
   ],
   "brand_references": {
