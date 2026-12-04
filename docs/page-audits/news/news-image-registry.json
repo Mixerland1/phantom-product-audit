@@ -2292,7 +2292,8 @@
         ],
         [
           [
-            "news-production-confirmation-g03"
+            "news-production-confirmation-g03",
+            "news-production-confirmation-g05"
           ],
           "metal_map_metaphor",
           "blue_digital_platform",
@@ -2311,6 +2312,30 @@
           [
             "Phantom (original SVG direct overlay)",
             "МДИС (original SVG direct overlay)"
+          ],
+          "raised blue Russia map with western location callout and tricolor ribbon"
+        ],
+        [
+          [
+            "news-production-confirmation-g04"
+          ],
+          "metal_map_metaphor",
+          "blue_digital_platform",
+          "metallic_russia_map",
+          [
+            "red_location_marker",
+            "tricolor_ribbon"
+          ],
+          "geography_of_domestic_production",
+          "raised_map_with_western_location_callout_and_upper_left_brand",
+          "front_oblique",
+          "medium_still_life",
+          "directional_studio",
+          "steel_blue_gray",
+          "moscow_callout_and_upper_left",
+          [
+            "Phantom (reference-based generated)",
+            "МДИС (reference-based generated)"
           ],
           "raised blue Russia map with western location callout and tricolor ribbon"
         ]
