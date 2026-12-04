@@ -1,0 +1,2433 @@
+{
+  "news_id": "news-rostov-cross-2023",
+  "sequence": 16,
+  "title": "Поставка Phantom Cross на Ростовскую АЭС",
+  "source_urls": [
+    "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/"
+  ],
+  "expected_asset": "assets/news/rostov-cross-2023.webp",
+  "status": "approved_pending_asset",
+  "rounds": [
+    {
+      "round_id": "news-rostov-cross-2023-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/",
+        "verified_at": "2026-12-04",
+        "summary": "29 сентября 2023 года ООО МДИС поставило оборудование МЦКРС Фантом для Ростовской АЭС в Волгодонске, с новой версией ПО Фантом (Cross) под Astra Linux. Дата события не дата публикации; модели, количество и интерфейс не указаны.",
+        "source_date_label": "27 октября",
+        "publication_year": null,
+        "site_photo_references": [
+          {
+            "source_page": "https://rostov.plus.rbc.ru/pressrelease/64635d757a8aa9e7d97101b7",
+            "image_url": "https://s0.rbk.ru/rbcplus_pics/media/img/5/26/296842335743265.jpg",
+            "description": "Ростовская АЭС, энергоблоки с красно-синими куполами, газон; публикация пресс-релиза РБК. Страница открыта и фото просмотрено 04.12.2026.",
+            "rights_status": "not_established",
+            "local_bytes_verified": false
+          },
+          {
+            "source_page": "https://bloknot-volgodonsk.ru/news/srok-zapuska-predpolagaemoy-vtoroy-aes-v-volgodons-1816720",
+            "image_url": "https://s0.bloknot-volgodonsk.ru/upload/iblock/dc0/qxrj7yvzlkvdbdzp40qk9mkri9v46yjc/2.jpg",
+            "description": "Панорама существующей Ростовской АЭС с полем подсолнухов на переднем плане, две градирни, красно-синие купола. Публикация 19.01.2025; фотография просмотрена, не переносить контекст планируемой второй станции в историческую новость.",
+            "rights_status": "not_established",
+            "local_bytes_verified": false
+          }
+        ],
+        "limitations": "Фото просмотрены в поиске изображений, страницы открыты. Исходные байты и права не подтверждены. Не заявлять, что более поздние фото сняты в день поставки."
+      },
+      "ideas": [
+        {
+          "id": "news-rostov-cross-2023-r01-1",
+          "number": 1,
+          "title": "Программный комплекс на объекте",
+          "concept": "На столе в нейтральной технической студии один открытый ноутбук, на экране – реальная фотография Ростовской АЭС, без вымышленного интерфейса. Подлинные знаки Phantom Cross (только если есть проверенный вариант, иначе Phantom) и Astra Linux рядом с экраном в чистой зоне.",
+          "fingerprint": {
+            "scene_type": "software_laptop_photo_editorial",
+            "environment": "neutral_technical_studio",
+            "main_subject": "open_laptop_displaying_site_photo",
+            "secondary_subjects": [
+              "actual_rostov_npp_photo"
+            ],
+            "metaphor": "new_software_for_named_customer",
+            "composition": "laptop_screen_photo_and_clean_margin",
+            "camera_angle": "front_oblique",
+            "shot_scale": "medium_product",
+            "lighting": "soft_studio_daylight",
+            "palette": "graphite_silver_blue",
+            "logo_placement": "screen_side_margin",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "software delivery represented by laptop displaying actual site photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "§4.0 deterministic original overlay only"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+              "placement_method": "official source or two independent references; original overlay only"
+            }
+          ],
+          "differentiation": "Не N12 с видом из окна и микрофоном; не N13 ящик; экран не интерфейс программы.",
+          "risk": "Ноутбук условный, не фактическая поставленная техника или интерфейс.",
+          "site_photo_references": [
+            {
+              "source_page": "https://rostov.plus.rbc.ru/pressrelease/64635d757a8aa9e7d97101b7",
+              "image_url": "https://s0.rbk.ru/rbcplus_pics/media/img/5/26/296842335743265.jpg",
+              "description": "Ростовская АЭС, энергоблоки с красно-синими куполами, газон; публикация пресс-релиза РБК. Страница открыта и фото просмотрено 04.12.2026.",
+              "rights_status": "not_established",
+              "local_bytes_verified": false
+            }
+          ]
+        },
+        {
+          "id": "news-rostov-cross-2023-r01-2",
+          "number": 2,
+          "title": "Технологии для мирного атома",
+          "concept": "Панорама Ростовской АЭС за полем подсолнухов. Контраст тёплого природного переднего плана и промышленного силуэта, широкая цельная фотография; оригинальные знаки Phantom и Astra Linux в свободном небе.",
+          "fingerprint": {
+            "scene_type": "sunflower_industrial_landscape_editorial",
+            "environment": "actual_rostov_npp_sunflower_photo",
+            "main_subject": "sunflower_field_and_station_panorama",
+            "secondary_subjects": [
+              "actual_rostov_npp_photo"
+            ],
+            "metaphor": "software_for_nuclear_energy",
+            "composition": "sunflower_foreground_station_horizon",
+            "camera_angle": "distant_landscape_eye_level",
+            "shot_scale": "wide_panorama",
+            "lighting": "warm_natural_daylight",
+            "palette": "yellow_green_blue",
+            "logo_placement": "clear_sky_margin",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "Rostov station beyond sunflower field"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "§4.0 deterministic original overlay only"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+              "placement_method": "official source or two independent references; original overlay only"
+            }
+          ],
+          "differentiation": "Новый тёплый природный ракурс, без ЛЭП N10, ящика N13 и интерьера N12.",
+          "risk": "Не выдавать более позднее фото за документальный кадр поставки 2023 года.",
+          "site_photo_references": [
+            {
+              "source_page": "https://bloknot-volgodonsk.ru/news/srok-zapuska-predpolagaemoy-vtoroy-aes-v-volgodons-1816720",
+              "image_url": "https://s0.bloknot-volgodonsk.ru/upload/iblock/dc0/qxrj7yvzlkvdbdzp40qk9mkri9v46yjc/2.jpg",
+              "description": "Панорама существующей Ростовской АЭС с полем подсолнухов на переднем плане, две градирни, красно-синие купола. Публикация 19.01.2025; фотография просмотрена, не переносить контекст планируемой второй станции в историческую новость.",
+              "rights_status": "not_established",
+              "local_bytes_verified": false
+            }
+          ]
+        },
+        {
+          "id": "news-rostov-cross-2023-r01-3",
+          "number": 3,
+          "title": "Две технологии – одна система",
+          "concept": "Две реальные фотографии на одном непрерывном развороте качественного архитектурного альбома: крупная панорама Ростовской АЭС и чистая предметная фотография нейтрального вычислительного модуля; оригинальные знаки в полях. Фотографии крупные, ровные, без нагромождения.",
+          "fingerprint": {
+            "scene_type": "photo_album_technology_editorial",
+            "environment": "minimal_editorial_table",
+            "main_subject": "open_architectural_photo_album",
+            "secondary_subjects": [
+              "large_actual_rostov_photo",
+              "illustrative_computing_module_photo"
+            ],
+            "metaphor": "hardware_and_software_for_site",
+            "composition": "single_open_spread_two_large_images",
+            "camera_angle": "top_oblique",
+            "shot_scale": "tabletop_medium",
+            "lighting": "soft_overhead_daylight",
+            "palette": "paper_white_blue_graphite",
+            "logo_placement": "page_margin",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "open photographic spread linking station and computing"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "§4.0 deterministic original overlay only"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+              "placement_method": "official source or two independent references; original overlay only"
+            }
+          ],
+          "differentiation": "Не набор разрозненных карточек N14 (не принят) и не шестерни N15; единый разворот.",
+          "risk": "Не утверждать модель поставленного модуля; альбом редакционный, не официальный документ.",
+          "site_photo_references": [
+            {
+              "source_page": "https://rostov.plus.rbc.ru/pressrelease/64635d757a8aa9e7d97101b7",
+              "image_url": "https://s0.rbk.ru/rbcplus_pics/media/img/5/26/296842335743265.jpg",
+              "description": "Ростовская АЭС, энергоблоки с красно-синими куполами, газон; публикация пресс-релиза РБК. Страница открыта и фото просмотрено 04.12.2026.",
+              "rights_status": "not_established",
+              "local_bytes_verified": false
+            },
+            {
+              "source_page": "https://bloknot-volgodonsk.ru/news/srok-zapuska-predpolagaemoy-vtoroy-aes-v-volgodons-1816720",
+              "image_url": "https://s0.bloknot-volgodonsk.ru/upload/iblock/dc0/qxrj7yvzlkvdbdzp40qk9mkri9v46yjc/2.jpg",
+              "description": "Панорама существующей Ростовской АЭС с полем подсолнухов на переднем плане, две градирни, красно-синие купола. Публикация 19.01.2025; фотография просмотрена, не переносить контекст планируемой второй станции в историческую новость.",
+              "rights_status": "not_established",
+              "local_bytes_verified": false
+            }
+          ]
+        },
+        {
+          "id": "news-rostov-cross-2023-r01-4",
+          "number": 4,
+          "title": "Cross – пересечение технологий",
+          "concept": "На крупной реальной панораме Ростовской АЭС в свободной области неба пересекаются две тонкие световые полосы, образуя лаконичную графическую букву X как метафору Cross. Фотография остаётся главным объектом; полосы – явно редакционная графика, не физический эффект или логотип.",
+          "fingerprint": {
+            "scene_type": "cross_light_graphic_editorial",
+            "environment": "actual_rostov_npp_photo_backdrop",
+            "main_subject": "station_panorama_with_minimal_crossed_light_lines",
+            "secondary_subjects": [
+              "two_subtle_editorial_light_lines"
+            ],
+            "metaphor": "cross_software_identity",
+            "composition": "panorama_with_crossed_lines_in_negative_space",
+            "camera_angle": "wide_front_landscape",
+            "shot_scale": "panoramic_wide",
+            "lighting": "natural_daylight",
+            "palette": "cool_blue_neutral",
+            "logo_placement": "sky_corner_original_overlays",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "station with understated X-shaped editorial motif"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "§4.0 deterministic original overlay only"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+              "placement_method": "official source or two independent references; original overlay only"
+            }
+          ],
+          "differentiation": "Отличается от N10 и N14: две пересекающиеся линии, не радиосигнал, ЛЭП или схема; не шестерни N15.",
+          "risk": "X не фирменный знак Cross и не фактическая сеть; не генерировать знаки.",
+          "site_photo_references": [
+            {
+              "source_page": "https://rostov.plus.rbc.ru/pressrelease/64635d757a8aa9e7d97101b7",
+              "image_url": "https://s0.rbk.ru/rbcplus_pics/media/img/5/26/296842335743265.jpg",
+              "description": "Ростовская АЭС, энергоблоки с красно-синими куполами, газон; публикация пресс-релиза РБК. Страница открыта и фото просмотрено 04.12.2026.",
+              "rights_status": "not_established",
+              "local_bytes_verified": false
+            }
+          ]
+        },
+        {
+          "id": "news-rostov-cross-2023-r01-5",
+          "number": 5,
+          "title": "Обновление на рабочем месте",
+          "concept": "Крупный план рук специалиста на клавиатуре в условной нейтральной рабочей зоне. Перед ним один монитор с реальной фотографией Ростовской АЭС; никаких вымышленных интерфейсов, текстов или кнопок. Оригинальные Phantom и Astra Linux вне экрана.",
+          "fingerprint": {
+            "scene_type": "keyboard_workflow_editorial",
+            "environment": "generic_technical_workspace",
+            "main_subject": "hands_at_keyboard",
+            "secondary_subjects": [
+              "monitor_with_actual_rostov_npp_photo"
+            ],
+            "metaphor": "software_deployment_for_customer",
+            "composition": "keyboard_foreground_and_site_photo_display",
+            "camera_angle": "over_shoulder_close",
+            "shot_scale": "gesture_medium_close",
+            "lighting": "neutral_workplace_light",
+            "palette": "graphite_blue_white",
+            "logo_placement": "clear_upper_margin",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "software work gesture with station photo on display"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "§4.0 deterministic original overlay only"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+              "placement_method": "official source or two independent references; original overlay only"
+            }
+          ],
+          "differentiation": "В отличие от N14 с радиостанцией – работа с ПО, от N12 – нет микрофона и окна, от N11 – не лабораторный контроль.",
+          "risk": "Не реальное рабочее место АЭС и не конкретная процедура установки.",
+          "site_photo_references": [
+            {
+              "source_page": "https://rostov.plus.rbc.ru/pressrelease/64635d757a8aa9e7d97101b7",
+              "image_url": "https://s0.rbk.ru/rbcplus_pics/media/img/5/26/296842335743265.jpg",
+              "description": "Ростовская АЭС, энергоблоки с красно-синими куполами, газон; публикация пресс-релиза РБК. Страница открыта и фото просмотрено 04.12.2026.",
+              "rights_status": "not_established",
+              "local_bytes_verified": false
+            },
+            {
+              "source_page": "https://bloknot-volgodonsk.ru/news/srok-zapuska-predpolagaemoy-vtoroy-aes-v-volgodons-1816720",
+              "image_url": "https://s0.bloknot-volgodonsk.ru/upload/iblock/dc0/qxrj7yvzlkvdbdzp40qk9mkri9v46yjc/2.jpg",
+              "description": "Панорама существующей Ростовской АЭС с полем подсолнухов на переднем плане, две градирни, красно-синие купола. Публикация 19.01.2025; фотография просмотрена, не переносить контекст планируемой второй станции в историческую новость.",
+              "rights_status": "not_established",
+              "local_bytes_verified": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-rostov-cross-2023-r01",
+    "number": 3,
+    "idea_id": "news-rostov-cross-2023-r01-3",
+    "fingerprint": {
+      "scene_type": "photo_album_technology_editorial",
+      "environment": "minimal_editorial_table",
+      "main_subject": "open_architectural_photo_album",
+      "secondary_subjects": [
+        "large_actual_rostov_photo",
+        "illustrative_computing_module_photo"
+      ],
+      "metaphor": "hardware_and_software_for_site",
+      "composition": "single_open_spread_two_large_images",
+      "camera_angle": "top_oblique",
+      "shot_scale": "tabletop_medium",
+      "lighting": "soft_overhead_daylight",
+      "palette": "paper_white_blue_graphite",
+      "logo_placement": "page_margin",
+      "logo_entities": [
+        "Phantom",
+        "Astra Linux"
+      ],
+      "visual_formula": "open photographic spread linking station and computing"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-rostov-cross-2023-g01",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Generated open album; both station and server were synthesized; logos unexpectedly generated.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "photo_album_technology_editorial",
+        "environment": "woodgrain_table_open_photo_album",
+        "main_subject": "open_premium_photo_album",
+        "secondary_subjects": [
+          "reference_based_Rostov_NPP_depiction",
+          "generated_server_hardware"
+        ],
+        "metaphor": "hardware_and_software_for_site",
+        "composition": "left_station_page_right_hardware_page",
+        "camera_angle": "top_oblique",
+        "shot_scale": "tabletop_medium",
+        "lighting": "soft_warm_studio_daylight",
+        "palette": "paper_white_blue_graphite",
+        "logo_placement": "right_page_lower_margin_and_server_nameplate",
+        "logo_entities": [
+          "Phantom (incorrect generated marks twice)",
+          "Astra Linux (unverified generated mark)"
+        ],
+        "visual_formula": "open photographic spread linking station and computing"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000fc7c8210ab7844af460f3118",
+        "generation_id": "684722d5-0b65-4b1b-a652-e0e0aa6be1f6",
+        "sha256": "8fe6d0c34d06b0d415955f4011a8d38b63352d1da98f61ecabcf38aede15a9da",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 2382799
+      },
+      "review": "Owner supplied actual station photograph, requested correct Phantom logos and much smaller Astra Linux badge beneath Phantom.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "Astra Linux",
+          "accuracy_status": "UNVERIFIED_GENERATED_MARK"
+        }
+      ]
+    },
+    {
+      "id": "news-rostov-cross-2023-g02",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Precise asset compositing in original album; left page replaced with actual owner-supplied photograph mapped to curved paper, preserved panoramic composition; corrected both Phantom signs directly from original SVG; small historical Astra Linux badge beneath primary wordmark; no scene regeneration.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "photo_album_technology_editorial",
+        "environment": "woodgrain_table_open_photo_album",
+        "main_subject": "open_premium_photo_album",
+        "secondary_subjects": [
+          "owner_supplied_actual_Rostov_NPP_photo",
+          "generated_server_hardware"
+        ],
+        "metaphor": "hardware_and_software_for_site",
+        "composition": "left_station_page_right_hardware_page",
+        "camera_angle": "top_oblique",
+        "shot_scale": "tabletop_medium",
+        "lighting": "soft_warm_studio_daylight",
+        "palette": "paper_white_blue_graphite",
+        "logo_placement": "original_main_Phantom_on_right_page_small_Astra_below_and_original_Phantom_on_server_plate",
+        "logo_entities": [
+          "Phantom (original SVG directly composited twice)",
+          "Astra Linux (historical third-party SVG)"
+        ],
+        "visual_formula": "open photographic spread linking station and computing"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000002acc8210bcf988eca208b20b",
+        "filename": "rostov-cross-2023-g02.png",
+        "sha256": "547905d3e915f450469803d6c6687a1f8d09e973271bfed1cee143a7dde984f2",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 2026477,
+        "format": "PNG"
+      },
+      "site_photo": {
+        "file_id": "file_000000006c148210a5d9e82c5250dd14",
+        "filename": "image(2).webp",
+        "sha256": "ed6c04b5a08fbae0d8c3dd512e2e70b02cfa7e079ddb8ccbca1cbeb3f5803552",
+        "width": 968,
+        "height": 544,
+        "source": "owner-supplied Rostov NPP panorama; direct pixel compositing with curved page projection, not regenerated",
+        "rights_status": "not_established"
+      },
+      "review": "Awaiting explicit owner acceptance. Actual panorama directly mapped into printed page, white margins reconstructed. Phantom exact owner SVG (wordmark light adaptation on dark plate); Astra historical third-party SVG scaled subordinate to Phantom. Server remains illustrative generated hardware; official Astra source and publication rights not confirmed.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "reference_path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "placement_method": "SVG rasterization and projective alpha composite twice; dark plate wordmark adapted to #F3F4F6",
+          "accuracy_status": "ORIGINAL_SVG_CONTOURS_VERIFIED",
+          "rights_status": "owner_supplied"
+        },
+        {
+          "entity": "Astra Linux",
+          "source_url": "https://github.com/KseniaAly/Proton/blob/81731cee3aa8b587f5b5b744b433fa4422b50ccb/public/img/astra-linux.svg",
+          "git_blob_sha": "18b40cfccfde4cbde1e36176eadd440f43ae10eb",
+          "source_sha256": "ac5c4c5a79ed9415f75538a8466cea71d8ae4d13b8ec0dfad7011fa8b2005a99",
+          "placement_method": "Direct SVG rasterization and projective alpha overlay at reduced scale below Phantom",
+          "accuracy_status": "DIRECT_THIRD_PARTY_VECTOR_COMPOSITE_OFFICIAL_SOURCE_NOT_VERIFIED",
+          "rights_status": "not_established"
+        }
+      ]
+    },
+    {
+      "id": "news-rostov-cross-2023-g03",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "photo_album_technology_editorial",
+        "environment": "woodgrain_table_open_photo_album",
+        "main_subject": "open_premium_photo_album",
+        "secondary_subjects": [
+          "owner_supplied_actual_Rostov_NPP_photo",
+          "generated_server_hardware"
+        ],
+        "metaphor": "hardware_and_software_for_site",
+        "composition": "left_station_page_right_hardware_page",
+        "camera_angle": "top_oblique",
+        "shot_scale": "tabletop_medium",
+        "lighting": "soft_warm_studio_daylight",
+        "palette": "paper_white_blue_graphite",
+        "logo_placement": "large_Phantom_on_right_page_small_Astra_below",
+        "logo_entities": [
+          "Phantom (generated)",
+          "Astra Linux (generated)"
+        ],
+        "visual_formula": "open photographic spread linking station and computing"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000006408210b19a109cdae3b5d2",
+        "generation_id": "29b40b47-7820-450a-a1a4-b0dc952b546f",
+        "filename": "фотокнига_ростовская_аэс_и_phantom_cross.png",
+        "sha256": "9acad6efe54777f2a401e3e92d5622870165118e1fd720ebda1c2677353e3903",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 2214977
+      },
+      "review": "Owner requested equal photo sizes, logo on server, and captions Ростовская АЭС and Phantom Cross."
+    },
+    {
+      "id": "news-rostov-cross-2023-g04",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "photo_album_technology_editorial",
+        "environment": "woodgrain_table_open_photo_album",
+        "main_subject": "open_premium_photo_album",
+        "secondary_subjects": [
+          "reference_based_Rostov_NPP_panorama",
+          "generated_server_hardware",
+          "two_page_captions"
+        ],
+        "metaphor": "hardware_and_software_for_site",
+        "composition": "balanced_two_page_photo_spread",
+        "camera_angle": "top_oblique",
+        "shot_scale": "tabletop_medium",
+        "lighting": "soft_warm_studio_daylight",
+        "palette": "paper_white_blue_graphite",
+        "logo_placement": "server_nameplate_only",
+        "logo_entities": [
+          "Phantom (generated, not exact SVG overlay)"
+        ],
+        "visual_formula": "open photographic spread linking station and computing"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000a4b88210a3b0f177a896e962",
+        "generation_id": "da7c1c32-3a64-40d7-b90a-7ee602ac2d17",
+        "filename": "премиальный_разворот_аэс_и_phantom_cross.png",
+        "sha256": "a014120024d13581c024eabb5aea087bf9f0ede90b194ac5eb3386f99b46e517",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 2334067,
+        "format": "PNG"
+      },
+      "review": "Owner explicitly accepted g04: «отлично. этот берем. дальше». Preserve exact frame. The final image is a generated revision based on supplied photo, not proof of direct original photo compositing; equipment generic; Phantom mark not verified as original overlay. Astra logo omitted by accepted layout.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "UNVERIFIED_GENERATED_MARK",
+          "note": "Single server nameplate, accepted as displayed."
+        }
+      ]
+    }
+  ],
+  "approved_asset": null,
+  "similarity_review": {
+    "prior_selected_count": 15,
+    "prior_fingerprints_compared": 60,
+    "pairwise": [
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          4,
+          5
+        ],
+        "matching_axes": []
+      }
+    ],
+    "prior_comparisons": [
+      {
+        "idea": 1,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 1,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-novovoronezh-npp-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-novovoronezh-npp-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-novovoronezh-npp-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-novovoronezh-npp-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rostov-npp-supply-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rostov-npp-supply-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rostov-npp-supply-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosneft-vankor-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosneft-vankor-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosneft-vankor-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-phantom-52-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-phantom-52-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-phantom-52-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-phantom-52-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-phantom-52-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-phantom-52-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-phantom-52-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-phantom-52-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-phantom-52-g08",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-novovoronezh-npp-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-novovoronezh-npp-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-novovoronezh-npp-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-novovoronezh-npp-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rostov-npp-supply-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rostov-npp-supply-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rostov-npp-supply-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosneft-vankor-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosneft-vankor-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosneft-vankor-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-phantom-52-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-phantom-52-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-phantom-52-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-phantom-52-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-phantom-52-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-phantom-52-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-phantom-52-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-phantom-52-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-phantom-52-g08",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-novovoronezh-npp-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-novovoronezh-npp-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-novovoronezh-npp-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-novovoronezh-npp-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rostov-npp-supply-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rostov-npp-supply-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rostov-npp-supply-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosneft-vankor-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosneft-vankor-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosneft-vankor-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-phantom-52-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-phantom-52-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-phantom-52-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-phantom-52-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-phantom-52-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-phantom-52-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-phantom-52-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-phantom-52-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-phantom-52-g08",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-novovoronezh-npp-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-novovoronezh-npp-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-novovoronezh-npp-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-novovoronezh-npp-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rostov-npp-supply-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rostov-npp-supply-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rostov-npp-supply-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosneft-vankor-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosneft-vankor-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosneft-vankor-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-phantom-52-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-phantom-52-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-phantom-52-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-phantom-52-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-phantom-52-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-phantom-52-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-phantom-52-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-phantom-52-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-phantom-52-g08",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-novovoronezh-npp-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-novovoronezh-npp-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-novovoronezh-npp-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-novovoronezh-npp-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rostov-npp-supply-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rostov-npp-supply-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rostov-npp-supply-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosneft-vankor-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosneft-vankor-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosneft-vankor-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-phantom-52-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-phantom-52-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-phantom-52-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-phantom-52-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-phantom-52-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-phantom-52-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-phantom-52-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-phantom-52-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-phantom-52-g08",
+        "matching_axes": []
+      }
+    ],
+    "conclusion": "Все пять включают фото Ростовской АЭС; различаются центральные объекты и принципы композиции. Не повторять ящик N13, диспетчерскую N12, шестерни N15, радиостанцию N14. Сравнение по реестру.",
+    "missing_fingerprints": 0
+  },
+  "updated_at": "2026-12-04",
+  "generation_preflight": {
+    "date": "2026-12-04",
+    "candidate_id": "news-rostov-cross-2023-g01",
+    "comparisons": [
+      {
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-novovoronezh-npp-r01-5",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-novovoronezh-npp-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-novovoronezh-npp-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-novovoronezh-npp-g03",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rostov-npp-supply-r01-1",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rostov-npp-supply-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rostov-npp-supply-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rosneft-vankor-r01-1",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rosneft-vankor-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-rosneft-vankor-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-phantom-52-r01-3",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-phantom-52-g01",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-phantom-52-g02",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-phantom-52-g03",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-phantom-52-g04",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-phantom-52-g05",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-phantom-52-g06",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-phantom-52-g07",
+        "matching_axes": []
+      },
+      {
+        "prior": "news-phantom-52-g08",
+        "matching_axes": []
+      }
+    ],
+    "site_photo": {
+      "source_page": "https://rostov.plus.rbc.ru/pressrelease/64635d757a8aa9e7d97101b7",
+      "image_url": "https://s0.rbk.ru/rbcplus_pics/media/img/5/26/296842335743265.jpg",
+      "description": "Ростовская АЭС, энергоблоки с красно-синими куполами, газон; публикация пресс-релиза РБК. Страница открыта и фото просмотрено 04.12.2026.",
+      "rights_status": "not_established",
+      "local_bytes_verified": false,
+      "source_credit": "Фото предоставлено РАЭС; пресс-релиз от 16.05.2023",
+      "asset_access": "ASSET_ACCESS_BLOCKED: local curl DNS resolution failed. Reference-based illustration only, not original photo pixels."
+    },
+    "equipment_reference": {
+      "path": "assets/products/phantom-pro-level-6.jpg",
+      "git_blob_sha": "eca8782eb0f4557a9d830c539b266bfa435e41e0",
+      "asset_access": "Original JPEG retrieved base64 and visually inspected. Actual supplied configuration unknown. Distinguish generated depiction from directly composited photo."
+    },
+    "logos": [
+      {
+        "entity": "Phantom",
+        "reference_path": "assets/news/_references/phantom-owner.svg",
+        "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+        "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+        "placement_method": "Original SVG compositing only."
+      },
+      {
+        "entity": "Astra Linux",
+        "accuracy_status": "PENDING_OFFICIAL_SOURCE_VERIFICATION",
+        "note": "N15 historical third-party SVG available but official provenance not established; do not generate logo."
+      }
+    ],
+    "generation_instruction": "Exactly one photorealistic 16:9 open premium photo album on clean neutral tabletop, one large photograph per page: left recognizable Rostov NPP inspired by credited 2023 press release, right black rackmount recorder inspired by repository photo, no model claim. Subtle curved paper, believable shadows and perspective. Blank page margins. No logos, lettering, captions, text or graphic symbols. First visible frame for composition approval only; original logos added programmatically after approval."
+  },
+  "pending_asset": {
+    "path": "assets/news/rostov-cross-2023.webp",
+    "git_blob_sha": null,
+    "sha256_if_available": "8401d94e461e8ad1ccc5a33552be4c4b35abad600a494fdf43d1f01447833b3d",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 245298,
+    "format": "webp",
+    "alt": "Разворот фотоальбома с Ростовской АЭС и иллюстрацией оборудования Phantom Cross",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-rostov-cross-2023-g04",
+      "accepted": true,
+      "source_file_id": "file_00000000a4b88210a3b0f177a896e962"
+    },
+    "transfer_status": "local_master_prepared_not_uploaded",
+    "source_original": {
+      "filename": "премиальный_разворот_аэс_и_phantom_cross.png",
+      "source_file_id": "file_00000000a4b88210a3b0f177a896e962",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 2334067,
+      "sha256": "a014120024d13581c024eabb5aea087bf9f0ede90b194ac5eb3386f99b46e517"
+    },
+    "local_master_filename": "rostov-cross-2023.webp",
+    "note": "WebP q90, minimal center crop, no visual retouch. Exact accepted g04, not earlier g02. Logo and hardware not independently verified."
+  },
+  "owner_exceptions": [
+    {
+      "date": "2026-12-04",
+      "scope": "N16 only",
+      "rule": "Explicit acceptance of g04, do not edit.",
+      "limitations": "Generated final revision, not exact original photograph or verified SVG overlay."
+    }
+  ]
+}

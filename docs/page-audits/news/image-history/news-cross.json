@@ -1,0 +1,992 @@
+{
+  "news_id": "news-cross",
+  "sequence": 4,
+  "title": "Phantom 5.5.0 для Astra Linux",
+  "source_urls": [
+    "https://mdis.ru/news/fantom-5-5-0/"
+  ],
+  "expected_asset": "assets/news/cross.webp",
+  "status": "approved_pending_asset",
+  "rounds": [
+    {
+      "round_id": "news-cross-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/fantom-5-5-0/",
+        "verified_at": "2026-12-04",
+        "summary": "Выпущена версия ПО Фантом 5.5.0. Компоненты Phantom Cross устанавливаются и работают на Astra Linux 1.8.3 с ядром 6.12.34-1-generic и 1.7.8 с ядром 6.1.141-1-generic; предложена тестовая эксплуатация. Не изображать сертификат совместимости.",
+        "source_date_label": "30 января",
+        "publication_year": null
+      },
+      "ideas": [
+        {
+          "id": "news-cross-r01-1",
+          "number": 1,
+          "title": "Два слоя одной системы",
+          "concept": "На светлом столе две толстые прозрачные стеклянные пластины, верхняя с оригинальным знаком Phantom, нижняя с оригинальным знаком Astra Linux. Пластины совмещены одна над другой на нейтральной металлической подставке. Предметная фотография с боковым светом, без надписей кроме логотипов.",
+          "fingerprint": {
+            "scene_type": "glass_layer_still_life",
+            "environment": "neutral_design_studio",
+            "main_subject": "stacked_transparent_glass_slabs",
+            "secondary_subjects": [
+              "metal_base"
+            ],
+            "metaphor": "application_on_operating_system",
+            "composition": "vertical_layer_stack",
+            "camera_angle": "three_quarter",
+            "shot_scale": "medium_close",
+            "lighting": "soft_studio",
+            "palette": "silver_blue_red",
+            "logo_placement": "one_brand_on_each_layer",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "Phantom on Astra Linux foundation"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": "https://github.com/Mixerland1/phantom-product-audit/blob/9154f6a6d6b65d5bc73a1d7d0b6a957342eaca5a/assets/logos/phantom-black.svg",
+              "verified_at": "2026-12-04",
+              "version": "existing_site_logo",
+              "extraction_method": null,
+              "placement_method": "one_brand_on_each_layer",
+              "accuracy_status": "source_svg_available",
+              "rights_status": "owner_authorized_existing_site_logo",
+              "reference_path": "assets/logos/phantom-black.svg",
+              "omission_reason": null
+            },
+            {
+              "entity": "Astra Linux",
+              "official_page_url": "https://astralinux.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "product_logo_variant_pending_verification",
+              "extraction_method": null,
+              "placement_method": "one_brand_on_each_layer",
+              "accuracy_status": "official_asset_pending_verification",
+              "rights_status": "RIGHTS_REVIEW",
+              "reference_path": null,
+              "omission_reason": null
+            }
+          ],
+          "differentiation": "Визуализирует программные уровни физическими предметами; не повторяет металлическую волну, диспетчерский экран, картотеку или аэропорт.",
+          "risk": "Не изображать реальные аппаратные изделия; условная модель программных слоёв."
+        },
+        {
+          "id": "news-cross-r01-2",
+          "number": 2,
+          "title": "Совместимость без разрывов",
+          "concept": "Две части аккуратного механического соединения – плоские металлические элементы с точно подходящими сопрягаемыми краями – сходятся в единую конструкцию. Оригинальные знаки Phantom и Astra Linux на отдельных поверхностях. Макрофотография с акцентом на стык.",
+          "fingerprint": {
+            "scene_type": "mechanical_macro_still_life",
+            "environment": "industrial_photo_studio",
+            "main_subject": "interlocking_metal_components",
+            "secondary_subjects": [
+              "precise_joint"
+            ],
+            "metaphor": "software_compatibility",
+            "composition": "centered_join_two_objects",
+            "camera_angle": "low_oblique",
+            "shot_scale": "macro",
+            "lighting": "directional_studio",
+            "palette": "steel_blue_red",
+            "logo_placement": "one_brand_on_each_component",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "two compatible pieces forming one assembly"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": "https://github.com/Mixerland1/phantom-product-audit/blob/9154f6a6d6b65d5bc73a1d7d0b6a957342eaca5a/assets/logos/phantom-black.svg",
+              "verified_at": "2026-12-04",
+              "version": "existing_site_logo",
+              "extraction_method": null,
+              "placement_method": "one_brand_on_each_component",
+              "accuracy_status": "source_svg_available",
+              "rights_status": "owner_authorized_existing_site_logo",
+              "reference_path": "assets/logos/phantom-black.svg",
+              "omission_reason": null
+            },
+            {
+              "entity": "Astra Linux",
+              "official_page_url": "https://astralinux.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "product_logo_variant_pending_verification",
+              "extraction_method": null,
+              "placement_method": "one_brand_on_each_component",
+              "accuracy_status": "official_asset_pending_verification",
+              "rights_status": "RIGHTS_REVIEW",
+              "reference_path": null,
+              "omission_reason": null
+            }
+          ],
+          "differentiation": "Метафора совместимости через стык, а не стеклянные уровни, документы, аэропорт или экран.",
+          "risk": "Не подразумевать конкретное аппаратное соединение или сертификацию."
+        },
+        {
+          "id": "news-cross-r01-3",
+          "number": 3,
+          "title": "Новое ПО в серверной",
+          "concept": "Фотография нейтрального серверного зала: холодные световые полосы, перспектива стоек, свободная центральная область. Два оригинальных знака в аккуратном редакционном слое на переднем плане, не на реальных корпусах. Широкий кадр.",
+          "fingerprint": {
+            "scene_type": "infrastructure_editorial",
+            "environment": "generic_server_room",
+            "main_subject": "server_rack_aisle",
+            "secondary_subjects": [
+              "status_lights"
+            ],
+            "metaphor": "software_release_infrastructure",
+            "composition": "central_aisle_vanishing_point",
+            "camera_angle": "eye_level",
+            "shot_scale": "wide",
+            "lighting": "cool_industrial",
+            "palette": "dark_blue_gray_red",
+            "logo_placement": "paired_editorial_marks_in_negative_space",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "server infrastructure plus two software brands"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": "https://github.com/Mixerland1/phantom-product-audit/blob/9154f6a6d6b65d5bc73a1d7d0b6a957342eaca5a/assets/logos/phantom-black.svg",
+              "verified_at": "2026-12-04",
+              "version": "existing_site_logo",
+              "extraction_method": null,
+              "placement_method": "paired_editorial_marks_in_negative_space",
+              "accuracy_status": "source_svg_available",
+              "rights_status": "owner_authorized_existing_site_logo",
+              "reference_path": "assets/logos/phantom-black.svg",
+              "omission_reason": null
+            },
+            {
+              "entity": "Astra Linux",
+              "official_page_url": "https://astralinux.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "product_logo_variant_pending_verification",
+              "extraction_method": null,
+              "placement_method": "paired_editorial_marks_in_negative_space",
+              "accuracy_status": "official_asset_pending_verification",
+              "rights_status": "RIGHTS_REVIEW",
+              "reference_path": null,
+              "omission_reason": null
+            }
+          ],
+          "differentiation": "Отраслевой инфраструктурный пейзаж, без диспетчерского монитора или аэропорта.",
+          "risk": "Условная серверная, не фотография конкретного оборудования или внедрения."
+        },
+        {
+          "id": "news-cross-r01-4",
+          "number": 4,
+          "title": "Проверка новой версии",
+          "concept": "Сверху виден рабочий стол инженера-программиста: руки у клавиатуры, нейтральный ноутбук частично в кадре, рядом две распечатанные карточки с подлинными логотипами программ. Спокойный естественный свет; экран не читается, без фиктивных команд, документов испытаний и сертификатов.",
+          "fingerprint": {
+            "scene_type": "overhead_workbench_editorial",
+            "environment": "software_engineering_desk",
+            "main_subject": "hands_and_keyboard",
+            "secondary_subjects": [
+              "laptop",
+              "two_brand_reference_cards"
+            ],
+            "metaphor": "software_testing",
+            "composition": "diagonal_flat_lay",
+            "camera_angle": "overhead",
+            "shot_scale": "medium",
+            "lighting": "window_daylight",
+            "palette": "neutral_gray_red_blue",
+            "logo_placement": "brand_cards_in_scene",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "engineer testing supported software platform"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": "https://github.com/Mixerland1/phantom-product-audit/blob/9154f6a6d6b65d5bc73a1d7d0b6a957342eaca5a/assets/logos/phantom-black.svg",
+              "verified_at": "2026-12-04",
+              "version": "existing_site_logo",
+              "extraction_method": null,
+              "placement_method": "brand_cards_in_scene",
+              "accuracy_status": "source_svg_available",
+              "rights_status": "owner_authorized_existing_site_logo",
+              "reference_path": "assets/logos/phantom-black.svg",
+              "omission_reason": null
+            },
+            {
+              "entity": "Astra Linux",
+              "official_page_url": "https://astralinux.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "product_logo_variant_pending_verification",
+              "extraction_method": null,
+              "placement_method": "brand_cards_in_scene",
+              "accuracy_status": "official_asset_pending_verification",
+              "rights_status": "RIGHTS_REVIEW",
+              "reference_path": null,
+              "omission_reason": null
+            }
+          ],
+          "differentiation": "В центре работа инженера, а не монитор с транскриптом, металлическая картотека или макро соединение.",
+          "risk": "Не утверждать, что изображены реальные испытания, сотрудники или конкретный протокол."
+        },
+        {
+          "id": "news-cross-r01-5",
+          "number": 5,
+          "title": "Две версии ОС – одно приложение",
+          "concept": "Предметная композиция: устойчивый нейтральный постамент с двумя одинаковыми параллельными опорами, каждая с логотипом Astra Linux; на общей верхней плоскости – знак Phantom. Фронтальный ракурс, архитектурная симметрия, чёткое считывание в миниатюре. Без номеров версий на изображении, если отдельно не согласованы.",
+          "fingerprint": {
+            "scene_type": "architectural_miniature_still_life",
+            "environment": "architectural_model_studio",
+            "main_subject": "two_supports_and_single_top_platform",
+            "secondary_subjects": [
+              "brand_marks"
+            ],
+            "metaphor": "single_application_two_supported_os_versions",
+            "composition": "bilateral_symmetry_bridge",
+            "camera_angle": "frontal",
+            "shot_scale": "medium_wide",
+            "lighting": "diffuse_daylight",
+            "palette": "stone_gray_blue_red",
+            "logo_placement": "astra_marks_on_supports_phantom_on_top",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "one application supported by two OS variants"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": "https://github.com/Mixerland1/phantom-product-audit/blob/9154f6a6d6b65d5bc73a1d7d0b6a957342eaca5a/assets/logos/phantom-black.svg",
+              "verified_at": "2026-12-04",
+              "version": "existing_site_logo",
+              "extraction_method": null,
+              "placement_method": "astra_marks_on_supports_phantom_on_top",
+              "accuracy_status": "source_svg_available",
+              "rights_status": "owner_authorized_existing_site_logo",
+              "reference_path": "assets/logos/phantom-black.svg",
+              "omission_reason": null
+            },
+            {
+              "entity": "Astra Linux",
+              "official_page_url": "https://astralinux.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "product_logo_variant_pending_verification",
+              "extraction_method": null,
+              "placement_method": "astra_marks_on_supports_phantom_on_top",
+              "accuracy_status": "official_asset_pending_verification",
+              "rights_status": "RIGHTS_REVIEW",
+              "reference_path": null,
+              "omission_reason": null
+            }
+          ],
+          "differentiation": "Отдельная метафора именно двух поддерживаемых веток ОС, а не последовательных слоёв или стыковки.",
+          "risk": "Условный архитектурный объект, не схема архитектуры ПО. Версии раскрыть в тексте новости."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-cross-r01",
+    "number": 1,
+    "idea_id": "news-cross-r01-1",
+    "fingerprint": {
+      "scene_type": "glass_layer_still_life",
+      "environment": "neutral_design_studio",
+      "main_subject": "stacked_transparent_glass_slabs",
+      "secondary_subjects": [
+        "metal_base"
+      ],
+      "metaphor": "application_on_operating_system",
+      "composition": "vertical_layer_stack",
+      "camera_angle": "three_quarter",
+      "shot_scale": "medium_close",
+      "lighting": "soft_studio",
+      "palette": "silver_blue_red",
+      "logo_placement": "one_brand_on_each_layer",
+      "logo_entities": [
+        "Phantom",
+        "Astra Linux"
+      ],
+      "visual_formula": "Phantom on Astra Linux foundation"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-cross-g01",
+      "created_at": "2026-12-04",
+      "prompt_summary": "На светлом столе две толстые прозрачные стеклянные пластины, верхняя с оригинальным знаком Phantom, нижняя с оригинальным знаком Astra Linux. Пластины совмещены одна над другой на нейтральной металлической подставке. Предметная фотография с боковым светом, без надписей кроме логотипов.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "glass_layer_still_life",
+        "environment": "generic_server_room",
+        "main_subject": "stacked_transparent_glass_slabs",
+        "secondary_subjects": [
+          "metal_table",
+          "background_monitor",
+          "server_racks"
+        ],
+        "metaphor": "application_on_operating_system",
+        "composition": "vertical_layer_stack",
+        "camera_angle": "three_quarter",
+        "shot_scale": "medium_close",
+        "lighting": "blue_rim_lighting",
+        "palette": "blue_red_black",
+        "logo_placement": "one_brand_on_each_layer",
+        "logo_entities": [
+          "Phantom (inaccurate generated mark)",
+          "Astra Linux (inaccurate generated mark)",
+          "МДИС (extra generated mark)"
+        ],
+        "visual_formula": "Phantom on Astra Linux foundation"
+      },
+      "result_locator_if_verified": {
+        "generation_id": "c38b11b6-e1b9-4015-a64e-b9f77e620c4d",
+        "conversation_file_id": "file_00000000a6b08210861afdd4be4f8608",
+        "github_asset": null
+      },
+      "review": {
+        "owner_acceptance": false,
+        "decision": "revision_requested",
+        "visual_observation": "Две стеклянные пластины передают программные слои. Генератор добавил лишний монитор с версиями, знак МДИС и номер версии на стекле; логотипы Phantom и Astra Linux искажены. Не соответствует стандарту оригинальных логотипов и отсутствия лишних надписей; перед окончательной приёмкой нужна коррекция либо явное решение владельца. Технические параметры оригинала и WebP не проверены.",
+        "blockers": [
+          "Точный оригинальный знак Astra Linux недоступен",
+          "Неверные сгенерированные логотипы",
+          "Лишние надписи и знак МДИС",
+          "Нет утверждения владельца и файла в GitHub"
+        ],
+        "owner_feedback": "Исправь скилл и потом сделай нормальную иллюстрацию. Не использовать выдуманный логотип Phantom."
+      },
+      "logos": [
+        {
+          "entity": "Phantom",
+          "official_page_url": "https://mdis.ru/",
+          "asset_url": "https://github.com/Mixerland1/phantom-product-audit/blob/9154f6a6d6b65d5bc73a1d7d0b6a957342eaca5a/assets/logos/phantom-black.svg",
+          "verified_at": "2026-12-04",
+          "version": "existing_site_logo",
+          "extraction_method": null,
+          "placement_method": "generated_approximation",
+          "accuracy_status": "incorrect_generated_mark",
+          "rights_status": "owner_authorized_existing_site_logo",
+          "reference_path": "assets/logos/phantom-black.svg",
+          "omission_reason": "Заменить на assets/logos/phantom-black.svg"
+        },
+        {
+          "entity": "Astra Linux",
+          "official_page_url": "https://astralinux.ru/",
+          "asset_url": null,
+          "verified_at": null,
+          "version": "product_logo_variant_pending_verification",
+          "extraction_method": null,
+          "placement_method": "generated_approximation",
+          "accuracy_status": "incorrect_generated_mark",
+          "rights_status": "RIGHTS_REVIEW",
+          "reference_path": null,
+          "omission_reason": "Нужен оригинальный файл из пресс-кита Astra Linux"
+        },
+        {
+          "entity": "МДИС",
+          "accuracy_status": "extra_generated_mark",
+          "omission_reason": "Удалить; не входит в выбранную концепцию"
+        }
+      ]
+    },
+    {
+      "id": "news-cross-g02",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Сохранить две стеклянные пластины. Генератор снова самовольно добавил знаки, которые удалены программной ретушью. Точное наложение Phantom из восьми SVG path сайта. Нижняя пластина оставлена пустой до получения оригинала Astra Linux.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "glass_layer_still_life",
+        "environment": "generic_server_room",
+        "main_subject": "stacked_transparent_glass_slabs",
+        "secondary_subjects": [
+          "metal_base"
+        ],
+        "metaphor": "application_on_operating_system",
+        "composition": "vertical_layer_stack",
+        "camera_angle": "three_quarter",
+        "shot_scale": "medium_close",
+        "lighting": "blue_rim_lighting",
+        "palette": "silver_blue_red",
+        "logo_placement": "upper_glass_plane",
+        "logo_entities": [
+          "Phantom"
+        ],
+        "visual_formula": "Phantom on Astra Linux foundation"
+      },
+      "result_locator_if_verified": {
+        "generation_id": "a520c9fe-e2c7-479b-b3f9-75ecb0fbff32",
+        "conversation_file_id": "file_00000000488882109c66d658796dc039",
+        "local_preview_filename": "cross-preview.webp",
+        "github_asset": null
+      },
+      "review": {
+        "owner_acceptance": null,
+        "decision": "blocked_pending_original_astra_logo",
+        "visual_observation": "Вымышленные знаки и надписи удалены. Phantom наложен программно с перспективной проекцией, проверены контуры и миниатюра 343 px. Нижняя пластина пустая. Это промежуточный вариант, не готовая иллюстрация и не утверждённый мастер.",
+        "technical_check": "Локальный WebP 1600×900, 107458 байт, SHA256 db58fd6b8973733e8ccafb6cd16f987626bc8e1b0d208ea9e2c4faa65a67f7d1; бинарный файл не загружен в GitHub.",
+        "logo_qa": "LOGO_SOURCE_BLOCKED",
+        "blockers": [
+          "Исходник Astra Linux недоступен: официальный пресс-кит найден, прямое скачивание не выполнено. Попытки получить изображения с официальной страницы/материалов и партнёрского сайта не дали байтов. Не генерировать знак."
+        ]
+      },
+      "logos": [
+        {
+          "entity": "Phantom",
+          "source_path": "assets/logos/phantom-black.svg",
+          "git_blob_sha": "c1e8ecd75945321db3b240beb581396d86492ad9",
+          "extraction_method": "Проверенный локальный набор восьми SVG path, FNV1a 2201123104 совпал с GitHub",
+          "placement_method": "CairoSVG rasterization, deterministic perspective alpha compositing",
+          "accuracy_status": "source_geometry_verified",
+          "rights_status": "owner_authorized_existing_site_logo"
+        },
+        {
+          "entity": "Astra Linux",
+          "official_page_url": "https://astra.ru/about/press-center/press-kit/",
+          "accuracy_status": "LOGO_SOURCE_BLOCKED",
+          "rights_status": "RIGHTS_REVIEW",
+          "omission_reason": "Нет подтверждённых исходных байтов, оставлена пустая поверхность."
+        }
+      ]
+    },
+    {
+      "id": "news-cross-g03",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Сохранить две стеклянные пластины, вернуть номер 5.5.0, восстановить обозначение Astra Linux, накладывать Phantom из нового исходника владельца с перспективой стекла.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "glass_layer_still_life",
+        "environment": "generic_server_room",
+        "main_subject": "stacked_transparent_glass_slabs",
+        "secondary_subjects": [
+          "metal_base"
+        ],
+        "metaphor": "application_on_operating_system",
+        "composition": "vertical_layer_stack",
+        "camera_angle": "three_quarter",
+        "shot_scale": "medium_close",
+        "lighting": "blue_rim_lighting",
+        "palette": "silver_blue_red",
+        "logo_placement": "one_brand_on_each_layer",
+        "logo_entities": [
+          "Phantom (owner SVG)",
+          "Astra Linux (unverified generated approximation)"
+        ],
+        "visual_formula": "Phantom on Astra Linux foundation"
+      },
+      "result_locator_if_verified": {
+        "generation_id": "f7728580-533a-4e3a-8cda-7d8b6cf712e6",
+        "conversation_file_id": "file_0000000042f08210a2296e34740ccd0d",
+        "local_preview_filename": "cross-5.5.0-preview.webp",
+        "github_asset": null,
+        "final_file_id": "file_00000000e0e08210931de77d9cfb4004"
+      },
+      "review": {
+        "owner_acceptance": true,
+        "decision": "approved_by_owner_pending_asset",
+        "owner_feedback": "оставляем этот и переходим к следующему; именно вот этот финальный (указанное пользователем изображение)",
+        "visual_observation": "Верхний знак из сгенерированного кадра удалён ретушью и заменён точным исходным SVG владельца, спроецирован на плоскость стекла; номер 5.5.0 сохранён. Нижний знак пока генеративный, не оригинал. Не считать готовым мастером, LOGO_SOURCE_BLOCKED / LOGO_QA_FAIL до замены Astra Linux.",
+        "technical_check": "Локальный WebP 1600×900, 142104 байт, SHA256 76c575ac9b380bc95437170d2d7a8fa2d928f050c5fe6202cc152bd25d0d85e8.",
+        "logo_qa": "OWNER_ACCEPTED_EXCEPTION_ASTRA_UNVERIFIED",
+        "reviewed_at": "2026-12-04"
+      },
+      "logos": [
+        {
+          "entity": "Phantom",
+          "source_path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "placement_method": "CairoSVG rasterization and perspective alpha compositing",
+          "accuracy_status": "source_geometry_verified",
+          "rights_status": "owner_supplied_reference"
+        },
+        {
+          "entity": "Astra Linux",
+          "accuracy_status": "unverified_generated_approximation",
+          "rights_status": "RIGHTS_REVIEW",
+          "omission_reason": "Подлинный исходник пока не получен; не использовать как готовый мастер."
+        }
+      ]
+    }
+  ],
+  "approved_asset": null,
+  "similarity_review": {
+    "prior_selected_count": 3,
+    "prior_fingerprints_compared": 12,
+    "pairwise": [
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          4,
+          5
+        ],
+        "matching_axes": []
+      }
+    ],
+    "prior_comparisons": [
+      {
+        "idea": 1,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g02",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g03",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g04",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g05",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-r01-2",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g01",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g01",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g02",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g03",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 2,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 3,
+        "prior": "news-aviaton-g01",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      }
+    ],
+    "conclusion": "Все пять существенно отличаются от предыдущих выбранных и сгенерированных концепций; сравнены отпечатки, а не все бинарные файлы."
+  },
+  "updated_at": "2026-12-04",
+  "selected_logos_review": {
+    "phantom": {
+      "path": "assets/logos/phantom-black.svg",
+      "git_blob_sha": "c1e8ecd75945321db3b240beb581396d86492ad9",
+      "status": "source_available"
+    },
+    "astra": {
+      "official_press_kit": "https://astra.ru/about/press-center/materials/logotipy-gk-astra/",
+      "official_product_page": "https://astra.ru/software-services/os/",
+      "visual_reference": "https://cdn.forbes.ru/forbes-static/new/2024/02/Astra-Linux-copy-65d4b144067f3.jpg",
+      "status": "official download page found, direct original bytes unavailable; visual reference not proof of exact geometry",
+      "rights_status": "RIGHTS_REVIEW"
+    }
+  },
+  "correction": {
+    "status": "accepted_by_owner_exception",
+    "instruction": "Сохранить две стеклянные пластины, убрать все сгенерированные логотипы, номер версии и монитор с надписями. Накладывать оригиналы отдельным негenerative этапом. Phantom: assets/logos/phantom-black.svg. Astra Linux: официальный пресс-кит; при отсутствии исходных байтов оставить место пустым и указать LOGO_SOURCE_BLOCKED.",
+    "selected_at": "2026-12-04",
+    "result_generation_id": "news-cross-g03"
+  },
+  "owner_exceptions": [
+    {
+      "date": "2026-12-04",
+      "scope": "news-cross only",
+      "rule": "Владелец явно просит оставить номер версии 5.5.0 на верхней пластине."
+    },
+    {
+      "date": "2026-12-04",
+      "scope": "news-cross only",
+      "rule": "Владелец принял показанный вариант после явного сообщения, что логотип Astra Linux не проверен, и уточнил, что нужен именно показанный кадр. Не менять согласованный кадр и не распространять исключение на последующие новости."
+    }
+  ],
+  "pending_asset": {
+    "path": "assets/news/cross.webp",
+    "git_blob_sha": null,
+    "sha256_if_available": "0959b7ac44a400f3d9d2753ab736439e33b1d205848e7669c5ad3b6ebfc3b59d",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 134552,
+    "format": "webp",
+    "alt": "Две стеклянные пластины с обозначениями Phantom 5.5.0 и Astra Linux",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-cross-g03",
+      "accepted": true,
+      "source_note": "Найден именно файл, прикреплённый владельцем с указанием «именно вот этот финальный»; мастер изготовлен пропорциональным ресайзом с минимальным кропом, без изменения содержания.",
+      "source_file_id": "file_0000000034e48210b2f7d12da53fab51"
+    },
+    "transfer_status": "local_master_prepared_not_uploaded",
+    "note": "Именно выбранный владельцем кадр. Подлинность обоих начертаний в данном вложении не подтверждена; исключение только для этой новости. Бинарная передача в GitHub не выполнена.",
+    "source_original": {
+      "filename": "Стеклянные плакетки Phantom и Astra Linux.webp",
+      "source_file_id": "file_0000000034e48210b2f7d12da53fab51",
+      "width": 1670,
+      "height": 941,
+      "byte_size": 88894,
+      "sha256": "187e9e7c6c6ac3f9ff2397e8130bb29a1c8fb9117599a6c22a41fd7693d73bab"
+    },
+    "local_master_filename": "cross-owner-final.webp"
+  }
+}

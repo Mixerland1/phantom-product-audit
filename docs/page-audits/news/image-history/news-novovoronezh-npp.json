@@ -1,0 +1,1527 @@
+{
+  "news_id": "news-novovoronezh-npp",
+  "sequence": 12,
+  "title": "Модернизация системы записи на Нововоронежской АЭС",
+  "source_urls": [
+    "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/"
+  ],
+  "expected_asset": "assets/news/novovoronezh-npp.webp",
+  "status": "approved_pending_asset",
+  "rounds": [
+    {
+      "round_id": "news-novovoronezh-npp-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/",
+        "verified_at": "2026-12-04",
+        "summary": "МДИС реализовало проект модернизации системы документальной записи переговоров Нововоронежской АЭС филиала Росэнергоатома в рамках модернизации телекоммуникационного оборудования. Поставленное оборудование внесено в реестр Минпромторга и соответствует 3-му классу безопасности. Конкретная конфигурация не указана.",
+        "source_date_label": "1 октября",
+        "publication_year": null
+      },
+      "ideas": [
+        {
+          "id": "news-novovoronezh-npp-r01-1",
+          "number": 1,
+          "title": "Новая система – новый уровень",
+          "concept": "В светлой технической комнате на переднем плане крупный старый нейтральный металлический модуль на тележке, в глубине современная аккуратная стойка с новым оборудованием. Композиция ведёт взгляд от старого к новому; не изображать реальные помещения АЭС.",
+          "fingerprint": {
+            "scene_type": "technology_transition_editorial",
+            "environment": "generic_equipment_room",
+            "main_subject": "legacy_module_on_service_cart",
+            "secondary_subjects": [
+              "modern_equipment_rack"
+            ],
+            "metaphor": "replacement_of_legacy_equipment",
+            "composition": "foreground_to_background_transition",
+            "camera_angle": "diagonal_room_view",
+            "shot_scale": "environmental_medium_wide",
+            "lighting": "soft_industrial_daylight",
+            "palette": "neutral_gray_steel_blue",
+            "logo_placement": "clear_wall_margin",
+            "logo_entities": [
+              "Phantom",
+              "Росэнергоатом"
+            ],
+            "visual_formula": "old module to modern equipment rack"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "§4.0 deterministic original overlay only"
+            },
+            {
+              "entity": "Росэнергоатом",
+              "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+              "placement_method": "official source or two independent references; original overlay only"
+            }
+          ],
+          "differentiation": "Не лаборатория N11 и не поставка N10: визуальный переход поколений.",
+          "risk": "Модели и способ замены неизвестны; не утверждать факт демонтажа конкретного корпуса."
+        },
+        {
+          "id": "news-novovoronezh-npp-r01-2",
+          "number": 2,
+          "title": "Связь нового поколения",
+          "concept": "Фотореалистичный макрокадр: аккуратно уложенный толстый старый кабель переходит визуально в световод с мягким светящимся торцом на единой тёмной металлической поверхности. Смысл – обновление коммуникаций, без букв и схем.",
+          "fingerprint": {
+            "scene_type": "cable_transition_macro_photo",
+            "environment": "dark_metal_surface",
+            "main_subject": "legacy_cable_and_modern_optical_fiber",
+            "secondary_subjects": [
+              "soft_light_at_fiber_end"
+            ],
+            "metaphor": "modernization_of_communications",
+            "composition": "diagonal_material_transition",
+            "camera_angle": "low_macro_oblique",
+            "shot_scale": "macro_closeup",
+            "lighting": "controlled_side_light",
+            "palette": "graphite_cool_blue",
+            "logo_placement": "uncluttered_upper_margin",
+            "logo_entities": [
+              "Phantom",
+              "Росэнергоатом"
+            ],
+            "visual_formula": "old cable to optical fiber metaphor"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "§4.0 deterministic original overlay only"
+            },
+            {
+              "entity": "Росэнергоатом",
+              "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+              "placement_method": "official source or two independent references; original overlay only"
+            }
+          ],
+          "differentiation": "Новая материальная метафора, не ASR волна/текст и не N04 стеклянные слои.",
+          "risk": "Не заявлять переход именно на оптоволокно: только метафора модернизации."
+        },
+        {
+          "id": "news-novovoronezh-npp-r01-3",
+          "number": 3,
+          "title": "Надёжность в атомной энергетике",
+          "concept": "Фотографический натюрморт: один объёмный металлический защитный щит с гладкой поверхностью, за ним на устойчивом техническом столе корпус регистратора из проверенного фото при доступности. Позади мягко размытый индустриальный интерьер, единый свет.",
+          "fingerprint": {
+            "scene_type": "protective_shield_product_still_life",
+            "environment": "neutral_technical_room",
+            "main_subject": "large_metal_protective_shield",
+            "secondary_subjects": [
+              "illustrative_recorder"
+            ],
+            "metaphor": "safety_class_and_recording_equipment",
+            "composition": "shield_foreground_recorder_behind",
+            "camera_angle": "front_three_quarter_low",
+            "shot_scale": "medium_still_life",
+            "lighting": "soft_directional_studio_light",
+            "palette": "steel_blue_gray",
+            "logo_placement": "clear_background_margin",
+            "logo_entities": [
+              "Phantom",
+              "Росэнергоатом"
+            ],
+            "visual_formula": "physical shield protects recording equipment"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "§4.0 deterministic original overlay only"
+            },
+            {
+              "entity": "Росэнергоатом",
+              "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+              "placement_method": "official source or two independent references; original overlay only"
+            }
+          ],
+          "differentiation": "Не повторяет лупу N07 или весы N11; главный объект – защитный щит.",
+          "risk": "Щит не означает физическую защиту оборудования или подтверждение класса сверх исходной новости; не маркировать сертификатом."
+        },
+        {
+          "id": "news-novovoronezh-npp-r01-4",
+          "number": 4,
+          "title": "Новый виток",
+          "concept": "Макрофотография металлической спирали с тремя широкими витками, поднимающейся вверх на цельном основании; в отражении или мягком фоне – условная индустриальная среда. Элегантная физическая метафора перехода на новый уровень, без техногенных голограмм.",
+          "fingerprint": {
+            "scene_type": "sculptural_upgrade_metaphor_photo",
+            "environment": "industrial_design_studio",
+            "main_subject": "ascending_brushed_metal_helix",
+            "secondary_subjects": [
+              "solid_base"
+            ],
+            "metaphor": "upward_modernization",
+            "composition": "ascending_spiral_single_object",
+            "camera_angle": "low_upward_three_quarter",
+            "shot_scale": "large_sculpture_medium",
+            "lighting": "soft_rim_and_key_light",
+            "palette": "silver_dark_blue",
+            "logo_placement": "empty_side_margin",
+            "logo_entities": [
+              "Phantom",
+              "Росэнергоатом"
+            ],
+            "visual_formula": "ascending metal helix as upgrade"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "§4.0 deterministic original overlay only"
+            },
+            {
+              "entity": "Росэнергоатом",
+              "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+              "placement_method": "official source or two independent references; original overlay only"
+            }
+          ],
+          "differentiation": "Отличается от временных часов N09, стеклянных плит N04 и волны N01; вертикальное развитие.",
+          "risk": "Абстрактный физический объект; не компонент системы и не символ класса безопасности."
+        },
+        {
+          "id": "news-novovoronezh-npp-r01-5",
+          "number": 5,
+          "title": "Запись в атомной отрасли",
+          "concept": "Реалистичная редакционная композиция: крупный настольный диспетчерский микрофон на спокойном переднем плане, через широкое окно видны условные силуэты атомной электростанции в дневной дымке. Нейтральная комната связи, без вымышленных интерфейсов.",
+          "fingerprint": {
+            "scene_type": "communications_window_editorial",
+            "environment": "generic_communications_room_overlooking_industrial_landscape",
+            "main_subject": "dispatcher_microphone",
+            "secondary_subjects": [
+              "distant_generic_nuclear_power_station_silhouette"
+            ],
+            "metaphor": "documentary_recording_for_nuclear_energy",
+            "composition": "foreground_microphone_and_window_depth",
+            "camera_angle": "side_window_eye_level",
+            "shot_scale": "medium_environmental",
+            "lighting": "soft_daylight",
+            "palette": "cool_neutral_blue",
+            "logo_placement": "clear_window_side_margin",
+            "logo_entities": [
+              "Phantom",
+              "Росэнергоатом"
+            ],
+            "visual_formula": "microphone against nuclear industry setting"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "§4.0 deterministic original overlay only"
+            },
+            {
+              "entity": "Росэнергоатом",
+              "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+              "placement_method": "official source or two independent references; original overlay only"
+            }
+          ],
+          "differentiation": "В отличие от N01 без экрана и преобразования речи в текст, от N10 – интерьер и средство связи, не ЛЭП.",
+          "risk": "Не выдавать вид из окна за реальные помещения/фото Нововоронежской АЭС."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-novovoronezh-npp-r01",
+    "number": 5,
+    "idea_id": "news-novovoronezh-npp-r01-5",
+    "fingerprint": {
+      "scene_type": "communications_window_editorial",
+      "environment": "generic_communications_room_overlooking_industrial_landscape",
+      "main_subject": "dispatcher_microphone",
+      "secondary_subjects": [
+        "user_supplied_novovoronezh_npp_photo_reference",
+        "illustrative_recorder",
+        "headphones"
+      ],
+      "metaphor": "documentary_recording_for_nuclear_energy",
+      "composition": "wide_window_view_microphone_recorder_foreground",
+      "camera_angle": "side_window_eye_level",
+      "shot_scale": "medium_environmental",
+      "lighting": "soft_daylight",
+      "palette": "cool_neutral_blue",
+      "logo_placement": "bottom_left_corner",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "recognizable Novovoronezh plant reference through illustrative communications room window"
+    },
+    "owner_instruction": "Используй это фото чтоб сделать иллюстрацию; все идеи должны включать реальный объект, если он указан в новости.",
+    "reference": {
+      "file_id": "file_00000000000882108a98a1e371319760",
+      "filename": "image(1).webp",
+      "sha256": "d28a91344481ff61c7642b1741b66ccef56e3d79632550173f61106de0a2ea05",
+      "width": 1920,
+      "height": 1080,
+      "source": "owner identified as Novovoronezh NPP; independent attribution and rights not yet established"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-novovoronezh-npp-g01",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Owner photo reference used for panorama through window; generated room, generic recorder, microphone and headset; no logos.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "communications_window_editorial",
+        "environment": "illustrative_communications_room_with_reference_based_exterior",
+        "main_subject": "plant_view_and_dispatcher_microphone",
+        "secondary_subjects": [
+          "user_supplied_novovoronezh_npp_photo_reference",
+          "illustrative_recorder",
+          "headphones"
+        ],
+        "metaphor": "documentary_recording_for_nuclear_energy",
+        "composition": "wide_window_view_microphone_recorder_foreground",
+        "camera_angle": "side_window_eye_level",
+        "shot_scale": "medium_environmental",
+        "lighting": "natural_window_daylight",
+        "palette": "blue_green_neutral_gray",
+        "logo_placement": "bottom_left_corner",
+        "logo_entities": [],
+        "visual_formula": "recognizable Novovoronezh plant reference through illustrative communications room window"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000ddb48210b3c9ce271716de02",
+        "generation_id": "8ce65e9b-87d2-4d5d-98d9-7b48033a26bb",
+        "sha256": "17dd9dbf2ec63da877a10b829d3b8e4782426e7603e43afac48436f2657ac133",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner liked composition and requested Phantom bottom left. Background based on owner photo, not direct original pixels; no claim of actual dispatch room or equipment.",
+      "logos": []
+    },
+    {
+      "id": "news-novovoronezh-npp-g02",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Attempted generated logo insertion; wrong sign and position.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "communications_window_editorial",
+        "environment": "illustrative_communications_room_with_reference_based_exterior",
+        "main_subject": "plant_view_and_dispatcher_microphone",
+        "secondary_subjects": [
+          "user_supplied_novovoronezh_npp_photo_reference",
+          "illustrative_recorder",
+          "headphones"
+        ],
+        "metaphor": "documentary_recording_for_nuclear_energy",
+        "composition": "wide_window_view_microphone_recorder_foreground",
+        "camera_angle": "side_window_eye_level",
+        "shot_scale": "medium_environmental",
+        "lighting": "natural_window_daylight",
+        "palette": "blue_green_neutral_gray",
+        "logo_placement": "lower_left_over_water",
+        "logo_entities": [
+          "Phantom (incorrect generated mark)"
+        ],
+        "visual_formula": "recognizable Novovoronezh plant reference through illustrative communications room window"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000067d88210911c08e4f5d70338",
+        "generation_id": "7b61adbb-46ac-47aa-920a-97a91a41a569",
+        "sha256": "2ad78245e0e052968169eda39839d0fcdd3fc0a0e3e185be27ec5e6fb573c090",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Rejected wrong logo, owner requested true logo at bottom left corner, twice as large.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "LOGO_QA_FAIL"
+        }
+      ]
+    },
+    {
+      "id": "news-novovoronezh-npp-g03",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Deterministic original SVG compositing on clean g01, no generator. 444×108px at x45 y791, 42px bottom margin, original red wave, light wordmark #F3F4F6 for contrast.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "communications_window_editorial",
+        "environment": "illustrative_communications_room_with_reference_based_exterior",
+        "main_subject": "plant_view_and_dispatcher_microphone",
+        "secondary_subjects": [
+          "user_supplied_novovoronezh_npp_photo_reference",
+          "illustrative_recorder",
+          "headphones"
+        ],
+        "metaphor": "documentary_recording_for_nuclear_energy",
+        "composition": "wide_window_view_microphone_recorder_foreground",
+        "camera_angle": "side_window_eye_level",
+        "shot_scale": "medium_environmental",
+        "lighting": "natural_window_daylight",
+        "palette": "blue_green_neutral_gray",
+        "logo_placement": "bottom_left_corner_on_desk",
+        "logo_entities": [
+          "Phantom (original contours, light wordmark)"
+        ],
+        "visual_formula": "recognizable Novovoronezh plant reference through illustrative communications room window"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000007fc8210ad14516d97293f67",
+        "filename": "novovoronezh-npp-g03.png",
+        "sha256": "ab0de25a0d43066b55e31aa89b2eeee39e54bcefeb8addd38e6f2e9fe08fc346",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 2277772,
+        "format": "PNG"
+      },
+      "review": "Awaiting acceptance. Clean g01 used; all pixels outside actual overlay bbox x45–487 y791–898 unchanged. Visually inspected. Владелец явно принял g03: «да. следующий». Не переделывать.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "reference_path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "placement_method": "CairoSVG rasterization of verified original; light wordmark from repository dark-theme palette; alpha composited",
+          "accuracy_status": "ORIGINAL_CONTOURS_VERIFIED_COLOR_ADAPTED",
+          "rights_status": "owner_supplied"
+        }
+      ]
+    }
+  ],
+  "approved_asset": null,
+  "similarity_review": {
+    "prior_selected_count": 11,
+    "prior_fingerprints_compared": 41,
+    "pairwise": [
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          4,
+          5
+        ],
+        "matching_axes": []
+      }
+    ],
+    "prior_comparisons": [
+      {
+        "idea": 1,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-eltex-phones-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-eltex-phones-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g06",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-voip-trial-g07",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-northwest-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-northwest-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-northwest-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-inspection-r01-4",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-inspection-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-rosseti-inspection-g02",
+        "matching_axes": []
+      }
+    ],
+    "conclusion": "Все пять имеют разные центральные объекты/композиции; учтены N01, N04, N07, N09, N10, N11. Сравнение по реестру, предыдущие мастера не в GitHub.",
+    "missing_fingerprints": 0
+  },
+  "updated_at": "2026-12-04",
+  "pending_asset": {
+    "path": "assets/news/novovoronezh-npp.webp",
+    "git_blob_sha": null,
+    "sha256_if_available": "40426c7f48587c2b73a09d082a2c33d394e2af67c0c1b8ac4a83f575f7db064f",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 288298,
+    "format": "webp",
+    "alt": "Микрофон и регистратор у окна с видом на Нововоронежскую АЭС, иллюстрация на основе фотографии станции",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-novovoronezh-npp-g03",
+      "accepted": true,
+      "source_file_id": "file_000000008f3c821085de43a517bde62d"
+    },
+    "transfer_status": "local_master_prepared_not_uploaded",
+    "source_original": {
+      "filename": "novovoronezh-npp-g03.png",
+      "source_file_id": "file_000000008f3c821085de43a517bde62d",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 2277772,
+      "sha256": "ab0de25a0d43066b55e31aa89b2eeee39e54bcefeb8addd38e6f2e9fe08fc346"
+    },
+    "local_master_filename": "novovoronezh-npp.webp",
+    "note": "Принят g03. Мастер 1600×900 WebP q90, минимальный центрированный кроп. Фон перерисован по фото владельца; права на фото не установлены, корпус и интерьер иллюстративные. Прямое наложение контуров Phantom с адаптированным светлым цветом."
+  }
+}

@@ -1,0 +1,1033 @@
+{
+  "news_id": "news-monitoring",
+  "sequence": 7,
+  "title": "Система мониторинга МЦКРС «Фантом»",
+  "source_urls": [
+    "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/"
+  ],
+  "expected_asset": "assets/news/monitoring.webp",
+  "status": "approved_pending_asset",
+  "rounds": [
+    {
+      "round_id": "news-monitoring-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/",
+        "verified_at": "2026-12-04",
+        "summary": "МДИС сообщила о релизе Phantom на Astra Linux с модулем мониторинга, который работает отдельно либо интегрируется в систему мониторинга заказчика; контроль работоспособности регистратора в реальном времени по более чем 15 параметрам.",
+        "source_date_label": "6 августа",
+        "publication_year": null
+      },
+      "ideas": [
+        {
+          "id": "news-monitoring-r01-1",
+          "number": 1,
+          "title": "Пульс системы",
+          "concept": "Большой круглый стрелочный прибор на тёмной металлической поверхности, стрелка в зелёной зоне. Без цифр и подписей; рядом на той же поверхности оригинальный Phantom. Макрофотография выразительного крупного объекта.",
+          "fingerprint": {
+            "scene_type": "physical_gauge_editorial",
+            "environment": "industrial_matte_surface",
+            "main_subject": "large_analog_status_gauge",
+            "secondary_subjects": [
+              "needle",
+              "green_range"
+            ],
+            "metaphor": "recorder_health_at_a_glance",
+            "composition": "single_dial_center_left",
+            "camera_angle": "front_close",
+            "shot_scale": "large_object_detail",
+            "lighting": "controlled_side_light",
+            "palette": "graphite_steel_green",
+            "logo_placement": "adjacent_matte_surface",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "recorder_health_at_a_glance"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_svg",
+              "extraction_method": null,
+              "placement_method": "deterministic overlay after clean scene if feasible; stop after first visible frame",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "rights_status": "owner_supplied_reference",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "omission_reason": null
+            }
+          ],
+          "differentiation": "Метафора контроля состояния, а не аудиозаписи или преобразования речи. Не повторяет предыдущие сцены с оборудованием, стеклом, людьми, картотекой, речевыми символами и оптическим опытом.",
+          "risk": "Не выдавать стрелочный прибор за реальный интерфейс или конкретный измеряемый параметр."
+        },
+        {
+          "id": "news-monitoring-r01-2",
+          "number": 2,
+          "title": "Зелёный сигнал",
+          "concept": "Крупная промышленная сигнальная колонна: зелёный сегмент горит, жёлтый и красный выключены. Позади мягко размытый технический шкаф, без телефонов и устройств на столе. Оригинальный Phantom в свободной области кадра.",
+          "fingerprint": {
+            "scene_type": "industrial_status_light_photo",
+            "environment": "generic_technical_installation",
+            "main_subject": "large_industrial_signal_tower",
+            "secondary_subjects": [
+              "unlit_amber_red_segments",
+              "blurred_cabinet"
+            ],
+            "metaphor": "operational_health_signal",
+            "composition": "single_vertical_light_off_center",
+            "camera_angle": "low_side_view",
+            "shot_scale": "large_subject_medium",
+            "lighting": "soft_industrial_light",
+            "palette": "muted_steel_green",
+            "logo_placement": "editorial_clear_space",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "operational_health_signal"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_svg",
+              "extraction_method": null,
+              "placement_method": "deterministic overlay after clean scene if feasible; stop after first visible frame",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "rights_status": "owner_supplied_reference",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "omission_reason": null
+            }
+          ],
+          "differentiation": "Самостоятельная метафора статуса, не трёхсторонняя интеграция N05 или запись N06.",
+          "risk": "Не утверждать, что модуль управляет конкретной сигнальной колонной; изображение условное."
+        },
+        {
+          "id": "news-monitoring-r01-3",
+          "number": 3,
+          "title": "Регистратор под контролем",
+          "concept": "Крупный реальный регистратор Phantom с оригинального фото производителя; перед ним большая лупа, визуально выделяющая часть передней панели. Светлая нейтральная среда, одна узнаваемая модель только при наличии подтверждённого фото; Phantom рядом на чистом фоне.",
+          "fingerprint": {
+            "scene_type": "product_photo_magnifier_collage",
+            "environment": "minimal_product_photo_background",
+            "main_subject": "verified_recorder_photo_and_large_magnifying_glass",
+            "secondary_subjects": [
+              "magnified_front_panel"
+            ],
+            "metaphor": "equipment_health_inspection",
+            "composition": "single_product_with_magnifier_foreground",
+            "camera_angle": "three_quarter_side",
+            "shot_scale": "large_product_closeup",
+            "lighting": "soft_daylight",
+            "palette": "silver_blue_gray",
+            "logo_placement": "editorial_negative_space",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "equipment_health_inspection"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_svg",
+              "extraction_method": null,
+              "placement_method": "deterministic overlay after clean scene if feasible; stop after first visible frame",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "rights_status": "owner_supplied_reference",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "omission_reason": null
+            }
+          ],
+          "differentiation": "Не набор аппаратуры N05 и не оптическое разделение сигнала N06: крупный регистратор и непосредственный контроль его состояния.",
+          "risk": "Использовать точное фото оборудования с сайта МДИС; при недоступности оригинала не генерировать похожую модель, согласовать замену."
+        },
+        {
+          "id": "news-monitoring-r01-4",
+          "number": 4,
+          "title": "Центр мониторинга",
+          "concept": "Большой настенный экран в тёмной пустой технической комнате. На нём несколько крупных графиков состояния и цветовых индикаторов, без текста, чисел и мелких элементов. Phantom на свободной светлой зоне экрана как редакционный знак; не скриншот продукта.",
+          "fingerprint": {
+            "scene_type": "wall_display_editorial",
+            "environment": "empty_technical_control_room",
+            "main_subject": "large_wall_monitor",
+            "secondary_subjects": [
+              "abstract_status_charts",
+              "large_status_indicators"
+            ],
+            "metaphor": "real_time_multi_parameter_overview",
+            "composition": "single_wall_display_fills_frame",
+            "camera_angle": "straight_front",
+            "shot_scale": "wide_display_close",
+            "lighting": "ambient_dark_room",
+            "palette": "navy_cyan_green",
+            "logo_placement": "clear_display_margin",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "real_time_multi_parameter_overview"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_svg",
+              "extraction_method": null,
+              "placement_method": "deterministic overlay after clean scene if feasible; stop after first visible frame",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "rights_status": "owner_supplied_reference",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "omission_reason": null
+            }
+          ],
+          "differentiation": "В отличие от N01, не настольный монитор с расшифровкой речи; крупный обзор состояния нескольких параметров без текста и гарнитур.",
+          "risk": "Не имитировать реальные показания, точный интерфейс или конкретные неподтверждённые параметры."
+        },
+        {
+          "id": "news-monitoring-r01-5",
+          "number": 5,
+          "title": "Контроль по нескольким направлениям",
+          "concept": "Четыре крупные физические матовые панели-индикатора в едином модульном блоке: зелёная галочка, условный график состояния, зелёный круг и жёлтый символ внимания. Съёмка под небольшим углом, без мелких объектов, чисел и текста. Phantom на общей нижней панели.",
+          "fingerprint": {
+            "scene_type": "physical_status_panel_still_life",
+            "environment": "neutral_design_gallery",
+            "main_subject": "four_large_matte_status_tiles",
+            "secondary_subjects": [
+              "check_symbol",
+              "status_trend",
+              "status_circle",
+              "attention_symbol"
+            ],
+            "metaphor": "multi_parameter_diagnostics",
+            "composition": "two_by_two_modular_status_grid",
+            "camera_angle": "high_front_oblique",
+            "shot_scale": "large_prop_medium",
+            "lighting": "diffuse_daylight",
+            "palette": "white_graphite_green_amber",
+            "logo_placement": "shared_lower_panel",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "multi_parameter_diagnostics"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_svg",
+              "extraction_method": null,
+              "placement_method": "deterministic overlay after clean scene if feasible; stop after first visible frame",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "rights_status": "owner_supplied_reference",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "omission_reason": null
+            }
+          ],
+          "differentiation": "Модульная сетка статусов, а не речевые плашки и красная запись N06, не стеклянная стопка N04 и не экран N01.",
+          "risk": "Символы условны, не реальные результаты диагностики и не точный перечень параметров."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-monitoring-r01",
+    "number": 3,
+    "idea_id": "news-monitoring-r01-3",
+    "fingerprint": {
+      "scene_type": "product_photo_magnifier_collage",
+      "environment": "minimal_product_photo_background",
+      "main_subject": "verified_recorder_photo_and_large_magnifying_glass",
+      "secondary_subjects": [
+        "magnified_front_panel"
+      ],
+      "metaphor": "equipment_health_inspection",
+      "composition": "single_product_with_magnifier_foreground",
+      "camera_angle": "three_quarter_side",
+      "shot_scale": "large_product_closeup",
+      "lighting": "soft_daylight",
+      "palette": "silver_blue_gray",
+      "logo_placement": "editorial_negative_space",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "equipment_health_inspection"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-monitoring-g01",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Сервер под большим увеличительным стеклом, выделены индикаторы состояния. Генератор показал кадр сразу; пользователь явно принял его без коррекции.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "illustrative_server_magnifier_photo",
+        "environment": "light_studio",
+        "main_subject": "generic_rackmount_server_and_large_magnifier",
+        "secondary_subjects": [
+          "green_status_lights",
+          "blue_status_light"
+        ],
+        "metaphor": "equipment_health_inspection",
+        "composition": "single_product_with_magnifier_foreground",
+        "camera_angle": "straight_front",
+        "shot_scale": "large_product_closeup",
+        "lighting": "soft_daylight",
+        "palette": "silver_blue_gray",
+        "logo_placement": "none",
+        "logo_entities": [],
+        "visual_formula": "large magnifying glass in front of generic rackmount chassis with status lights"
+      },
+      "result_locator_if_verified": {
+        "generation_id": "18a9e2ee-8fea-4f00-b14b-37d90a0073d8",
+        "conversation_file_id": "file_0000000067708210a33957288509fd03",
+        "github_asset": null
+      },
+      "review": {
+        "owner_acceptance": true,
+        "decision": "approved_by_owner_pending_asset",
+        "reviewed_at": "2026-12-04",
+        "owner_feedback": "годится. дальше",
+        "visual_observation": "Крупный условный стоечный сервер и увеличительное стекло с индикаторами. Нет логотипа. Реальная модель Phantom не подтверждена; это метафора мониторинга, не предметная фотография продукции МДИС.",
+        "logo_qa": "NOT_PRESENT_OWNER_ACCEPTED",
+        "technical_check": "Исходник PNG 1672×941, 2207227 байт, SHA256 5ff090fe066156803027cf9930672dd63c5857466f16468b7c65f52bc4d70fe7; мастер WebP 1600×900, 188956 байт, SHA256 2bf774e152af617482515df1c60eb0c7ff2725d8c788691af92ebca4536987d8. Только пропорциональное масштабирование, минимальный центральный кроп и кодирование. Бинарная передача в GitHub не выполнена."
+      },
+      "logos": []
+    }
+  ],
+  "approved_asset": null,
+  "similarity_review": {
+    "prior_selected_count": 6,
+    "prior_fingerprints_compared": 24,
+    "pairwise": [
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          4,
+          5
+        ],
+        "matching_axes": []
+      }
+    ],
+    "prior_comparisons": [
+      {
+        "idea": 1,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      }
+    ],
+    "conclusion": "Все пять различаются предметом, средой и композиционным принципом; N01 и N05 требуют особого внимания при вариантах 3–4. Принятые бинарные мастера пока не в GitHub, контроль по отпечаткам. Astra Linux относится к платформе, но не центральной теме новости, поэтому запланирован Phantom без лишних логотипов."
+  },
+  "updated_at": "2026-12-04",
+  "pending_asset": {
+    "path": "assets/news/monitoring.webp",
+    "git_blob_sha": null,
+    "sha256_if_available": "2bf774e152af617482515df1c60eb0c7ff2725d8c788691af92ebca4536987d8",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 188956,
+    "format": "webp",
+    "alt": "Увеличительное стекло выделяет индикаторы состояния условного стоечного сервера",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-monitoring-g01",
+      "accepted": true,
+      "source_file_id": "file_0000000067708210a33957288509fd03"
+    },
+    "transfer_status": "local_master_prepared_not_uploaded",
+    "source_original": {
+      "filename": "сервер_под_увеличительным_стеклом.png",
+      "source_file_id": "file_0000000067708210a33957288509fd03",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 2207227,
+      "sha256": "5ff090fe066156803027cf9930672dd63c5857466f16468b7c65f52bc4d70fe7"
+    },
+    "local_master_filename": "monitoring.webp",
+    "note": "Кадр принят без логотипа, изображение условное. Не представлять как фотографию конкретной модели Phantom. Не переделывать."
+  },
+  "owner_exceptions": [
+    {
+      "date": "2026-12-04",
+      "scope": "news-monitoring only",
+      "rule": "Владелец принял показанный кадр без логотипа; не заменять или ретушировать.",
+      "limitations": "Сервер иллюстративный, не проверенная модель Phantom; исходная идея требовала официального фото, но фактический кадр принят отдельно."
+    }
+  ]
+}

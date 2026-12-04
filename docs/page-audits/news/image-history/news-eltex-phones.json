@@ -1,0 +1,1143 @@
+{
+  "news_id": "news-eltex-phones",
+  "sequence": 8,
+  "title": "Проверена регистрация телефонов Eltex VP-17P и VP-30P",
+  "source_urls": [
+    "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/"
+  ],
+  "expected_asset": "assets/news/eltex-phones.webp",
+  "status": "approved_pending_asset",
+  "rounds": [
+    {
+      "round_id": "news-eltex-phones-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/",
+        "verified_at": "2026-12-04",
+        "summary": "По итогам испытаний МДИС подтвердила корректную регистрацию в МЦКРС «Фантом» IP-телефонов Eltex VP-17P (2 SIP-аккаунта) и VP-30P (6 SIP-аккаунтов) в описанных конфигурациях.",
+        "source_date_label": "20 мая",
+        "publication_year": null,
+        "product_photo_reference_page": "https://docs.eltex-co.ru/pages/viewpage.action?pageId=26284888"
+      },
+      "ideas": [
+        {
+          "id": "news-eltex-phones-r01-1",
+          "number": 1,
+          "title": "Две модели – один результат",
+          "concept": "Два крупных официальных предметных фото VP-17P и VP-30P на белом фоне, как парный портрет. Над ними одна большая зелёная галочка, внизу знаки Eltex и Phantom. Никаких дополнительных устройств.",
+          "fingerprint": {
+            "scene_type": "paired_product_photo_editorial",
+            "environment": "bright_split_studio",
+            "main_subject": "two_verified_phone_product_photos",
+            "secondary_subjects": [
+              "large_check_symbol"
+            ],
+            "metaphor": "two_models_passed_registration_test",
+            "composition": "two_equal_product_portraits_under_one_check",
+            "camera_angle": "front_three_quarter",
+            "shot_scale": "large_product_pair",
+            "lighting": "soft_diffuse_light",
+            "palette": "white_graphite_green",
+            "logo_placement": "shared_footer_clear_space",
+            "logo_entities": [
+              "Phantom",
+              "Eltex"
+            ],
+            "visual_formula": "two_models_passed_registration_test"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original reference; preserve first visible frame"
+            },
+            {
+              "entity": "Eltex",
+              "official_page_url": "https://docs.eltex-co.ru/pages/viewpage.action?pageId=26284888",
+              "verified_at": null,
+              "version": "official_site_visual_reference_to_check_before_generation",
+              "accuracy_status": "pending_visual_verification",
+              "placement_method": "verified original image if available; no fabricated mark"
+            }
+          ],
+          "differentiation": "Только две конкретные модели и результат испытания; не трёхсторонняя выкладка телефонов и сетевого оборудования N05.",
+          "risk": "Требуются фактические фотографии обеих моделей, а не сгенерированные копии."
+        },
+        {
+          "id": "news-eltex-phones-r01-2",
+          "number": 2,
+          "title": "Совместимость без лишних деталей",
+          "concept": "Один крупный металлический символ сцепления – два соединённых звена на нейтральной поверхности, по сторонам оригинальные знаки Eltex и Phantom. Без телефонных аппаратов и световых линий. Реалистичная предметная фотография.",
+          "fingerprint": {
+            "scene_type": "physical_link_still_life",
+            "environment": "neutral_metal_studio",
+            "main_subject": "two_interlocking_metal_links",
+            "secondary_subjects": [
+              "brand_reference_areas"
+            ],
+            "metaphor": "confirmed_interoperability",
+            "composition": "central_interlocked_pair",
+            "camera_angle": "low_three_quarter",
+            "shot_scale": "large_object_closeup",
+            "lighting": "directional_soft_light",
+            "palette": "silver_blue_gray",
+            "logo_placement": "left_and_right_negative_space",
+            "logo_entities": [
+              "Phantom",
+              "Eltex"
+            ],
+            "visual_formula": "confirmed_interoperability"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original reference; preserve first visible frame"
+            },
+            {
+              "entity": "Eltex",
+              "official_page_url": "https://docs.eltex-co.ru/pages/viewpage.action?pageId=26284888",
+              "verified_at": null,
+              "version": "official_site_visual_reference_to_check_before_generation",
+              "accuracy_status": "pending_visual_verification",
+              "placement_method": "verified original image if available; no fabricated mark"
+            }
+          ],
+          "differentiation": "Метафора подтверждённой совместимости вместо устройств, лупы, стеклянных слоёв или речевых плашек.",
+          "risk": "Не выдавать за сертификат или официальную сертификацию; смысл уточняют логотипы."
+        },
+        {
+          "id": "news-eltex-phones-r01-3",
+          "number": 3,
+          "title": "Проверка пройдена",
+          "concept": "Крупная зелёная объёмная галочка на матовом круглом основании; позади неё один реальный IP-телефон Eltex VP-30P, взятый из каталога производителя, с фронтальным ракурсом. Знаки Phantom и Eltex в свободной области. Без второго телефона и сетевой техники.",
+          "fingerprint": {
+            "scene_type": "single_product_check_editorial",
+            "environment": "minimal_light_product_stage",
+            "main_subject": "large_checkmark_and_verified_vp30p_photo",
+            "secondary_subjects": [
+              "matte_round_base"
+            ],
+            "metaphor": "successful_registration_test",
+            "composition": "foreground_check_and_background_product",
+            "camera_angle": "low_front_view",
+            "shot_scale": "large_subject_medium",
+            "lighting": "soft_daylight",
+            "palette": "white_green_graphite",
+            "logo_placement": "clear_side_margin",
+            "logo_entities": [
+              "Phantom",
+              "Eltex"
+            ],
+            "visual_formula": "successful_registration_test"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original reference; preserve first visible frame"
+            },
+            {
+              "entity": "Eltex",
+              "official_page_url": "https://docs.eltex-co.ru/pages/viewpage.action?pageId=26284888",
+              "verified_at": null,
+              "version": "official_site_visual_reference_to_check_before_generation",
+              "accuracy_status": "pending_visual_verification",
+              "placement_method": "verified original image if available; no fabricated mark"
+            }
+          ],
+          "differentiation": "Не две группы устройств N05, не лупа контроля N07: визуальный акцент на результате испытания.",
+          "risk": "Не утверждать, что проверена только одна модель; текст новости раскрывает обе. Фото модели обязательно."
+        },
+        {
+          "id": "news-eltex-phones-r01-4",
+          "number": 4,
+          "title": "Два и шесть подключений",
+          "concept": "Две крупные группы светящихся кругов на одной тёмной матовой плоскости: два слева и шесть справа, объединены общей спокойной рамкой. Знаки Eltex и Phantom внизу. Фотографическая световая инсталляция без цифр, надписей, проводов и экранов.",
+          "fingerprint": {
+            "scene_type": "physical_light_installation",
+            "environment": "minimal_dark_gallery",
+            "main_subject": "two_groups_of_large_luminous_discs",
+            "secondary_subjects": [
+              "shared_outer_frame"
+            ],
+            "metaphor": "historical_two_and_six_sip_accounts",
+            "composition": "two_asymmetric_groups",
+            "camera_angle": "straight_front",
+            "shot_scale": "wide_installation_close",
+            "lighting": "controlled_emissive_light",
+            "palette": "navy_cyan_white",
+            "logo_placement": "lower_clear_band",
+            "logo_entities": [
+              "Phantom",
+              "Eltex"
+            ],
+            "visual_formula": "historical_two_and_six_sip_accounts"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original reference; preserve first visible frame"
+            },
+            {
+              "entity": "Eltex",
+              "official_page_url": "https://docs.eltex-co.ru/pages/viewpage.action?pageId=26284888",
+              "verified_at": null,
+              "version": "official_site_visual_reference_to_check_before_generation",
+              "accuracy_status": "pending_visual_verification",
+              "placement_method": "verified original image if available; no fabricated mark"
+            }
+          ],
+          "differentiation": "Отдельная метафора многоканальности, не речевые плашки N06, не оптический луч и не набор устройств N05.",
+          "risk": "Число 2/6 относится к описанным в новости испытанным конфигурациям, не ко всем версиям ПО телефонов. Не изображать схему подключения."
+        },
+        {
+          "id": "news-eltex-phones-r01-5",
+          "number": 5,
+          "title": "Два рабочих места",
+          "concept": "Вид из пустого современного офиса: две крупные плоскости рабочих столов на переднем плане, на каждой – отдельная модель телефона из подтверждённых фотографий производителя, без людей и прочих предметов. Между столами свободное пространство с двумя фирменными знаками.",
+          "fingerprint": {
+            "scene_type": "architectural_product_photo_collage",
+            "environment": "minimal_empty_office",
+            "main_subject": "two_separate_workstations_with_verified_phone_photos",
+            "secondary_subjects": [
+              "large_desk_surfaces"
+            ],
+            "metaphor": "two_supported_endpoint_models_in_use_context",
+            "composition": "separate_desks_in_spatial_depth",
+            "camera_angle": "eye_level_oblique",
+            "shot_scale": "wide_interior",
+            "lighting": "natural_window_light",
+            "palette": "warm_gray_blue",
+            "logo_placement": "editorial_center_wall_space",
+            "logo_entities": [
+              "Phantom",
+              "Eltex"
+            ],
+            "visual_formula": "two_supported_endpoint_models_in_use_context"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "official_page_url": "https://mdis.ru/",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original reference; preserve first visible frame"
+            },
+            {
+              "entity": "Eltex",
+              "official_page_url": "https://docs.eltex-co.ru/pages/viewpage.action?pageId=26284888",
+              "verified_at": null,
+              "version": "official_site_visual_reference_to_check_before_generation",
+              "accuracy_status": "pending_visual_verification",
+              "placement_method": "verified original image if available; no fabricated mark"
+            }
+          ],
+          "differentiation": "Контекст эксплуатации вместо лабораторной предметной выкладки N05; отдельные пространства, без сетевой аппаратуры, лупы и символа записи.",
+          "risk": "Иллюстративный интерьер, не фото конкретного внедрения; использовать только подтверждённые фото аппаратов."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-eltex-phones-r01",
+    "number": 1,
+    "idea_id": "news-eltex-phones-r01-1",
+    "fingerprint": {
+      "scene_type": "paired_product_photo_editorial",
+      "environment": "bright_split_studio",
+      "main_subject": "two_verified_phone_product_photos",
+      "secondary_subjects": [
+        "large_check_symbol"
+      ],
+      "metaphor": "two_models_passed_registration_test",
+      "composition": "two_equal_product_portraits_under_one_check",
+      "camera_angle": "front_three_quarter",
+      "shot_scale": "large_product_pair",
+      "lighting": "soft_diffuse_light",
+      "palette": "white_graphite_green",
+      "logo_placement": "shared_footer_clear_space",
+      "logo_entities": [
+        "Phantom",
+        "Eltex"
+      ],
+      "visual_formula": "two_models_passed_registration_test"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-eltex-phones-g01",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Два аппарата по фото-референсам VP-30P и VP-17P, зелёная галочка и два знака снизу.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "paired_phone_reference_based_generated_illustration",
+        "environment": "white_studio",
+        "main_subject": "two_eltex_phone_reference_based_renderings",
+        "secondary_subjects": [
+          "large_green_check",
+          "two_brand_marks",
+          "divider"
+        ],
+        "metaphor": "two_models_passed_registration_test",
+        "composition": "two_equal_product_portraits_under_one_check",
+        "camera_angle": "front_and_three_quarter",
+        "shot_scale": "large_product_pair",
+        "lighting": "soft_diffuse_light",
+        "palette": "white_graphite_green",
+        "logo_placement": "footer_pair_with_divider",
+        "logo_entities": [
+          "Eltex (unverified generated mark)",
+          "Phantom (nonmatching generated mark)"
+        ],
+        "visual_formula": "two recognizable reference-based desk phones below green check with footer marks"
+      },
+      "result_locator_if_verified": {
+        "generation_id": "5fdfdce7-f0b1-4dfa-b888-270d713d95d2",
+        "conversation_file_id": "file_000000008c5882108fa9a3253716b002",
+        "github_asset": null
+      },
+      "review": {
+        "owner_acceptance": true,
+        "decision": "approved_by_owner_pending_asset",
+        "reviewed_at": "2026-12-04",
+        "owner_feedback": "годится - дальше",
+        "visual_observation": "Два аппарата по фото-референсам, галочка, фирменные знаки снизу. Генеративный результат, не точное пиксельное наложение. Нижний Phantom не соответствует сохранённому оригиналу; Eltex отдельно не проверен.",
+        "logo_qa": "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS",
+        "technical_check": "Исходник PNG 1672×941, 1855191 байт, SHA256 83804fcf3739ea30c8763155ee797329ed7ce8da06d9262f69f3986d603432d1; мастер WebP 1600×900, 110902 байт, SHA256 3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572. Пропорциональное масштабирование, минимальный центрированный кроп, без ретуши."
+      },
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "LOGO_QA_FAIL",
+          "reference_path": "assets/news/_references/phantom-owner.svg"
+        },
+        {
+          "entity": "Eltex",
+          "accuracy_status": "unverified_generated_approximation"
+        }
+      ]
+    }
+  ],
+  "approved_asset": null,
+  "similarity_review": {
+    "prior_selected_count": 7,
+    "prior_fingerprints_compared": 26,
+    "pairwise": [
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          4,
+          5
+        ],
+        "matching_axes": []
+      }
+    ],
+    "prior_comparisons": [
+      {
+        "idea": 1,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 1,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-monitoring-g01",
+        "matching_axes": [
+          "camera_angle"
+        ]
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-aviaton-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-aviaton-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-cross-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-r01-5",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-goodwin-eltex-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-r02-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-r01-1",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-siprec-protei-g02-owner-original",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-monitoring-r01-3",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-monitoring-g01",
+        "matching_axes": []
+      }
+    ],
+    "conclusion": "Все пять различаются; варианты с телефонами не повторяют три группы устройств N05. Сравнение по реестровым отпечаткам, предыдущие мастера не в GitHub. Фотографии моделей и знак Eltex проверить до генерации."
+  },
+  "updated_at": "2026-12-04",
+  "asset_preflight": {
+    "checked_at": "2026-12-04",
+    "status": "REFERENCES_SUPPLIED",
+    "product_photo_references": [
+      {
+        "model": "VP-17P",
+        "official_page": "https://eltex.ru/product/ip-telefon_vp-17p/",
+        "image_url": "https://eltex.ru/_ipx/w_3072%26f_png/https%3A/eltex.ru/storage/catalog/goods/190/vp-17P_front.png",
+        "visual_verified": true,
+        "bytes_available": true,
+        "owner_supplied_file_id": "file_000000008b448210bb7d3efbf7d5f1f8"
+      },
+      {
+        "model": "VP-30P",
+        "official_page": "https://eltex.ru/product/ip-telefon_vp-30p/",
+        "image_url": "https://docs.eltex-co.ru/download/attachments/26284888/VP-30p_fr_left.png?api=v2&modificationDate=1726471460000&version=2",
+        "visual_verified": true,
+        "bytes_available": true,
+        "owner_supplied_file_id": "file_000000003f60821091defb1d10709fd8"
+      }
+    ],
+    "source_evidence": "Официальный текст МДИС от 20 мая подтверждает регистрацию двух моделей в испытанных конфигурациях 2/6 SIP-аккаунтов. Актуальные характеристики не подменяют исторический текст.",
+    "blocker": "Ссылки на фотографии подтверждены визуально, контейнер не разрешает DNS внешних сайтов; скачивание инструментом также не удалось. В дереве GitHub фотографии этих моделей не найдены.",
+    "next_action": "Файлы предоставлены владельцем; генерация выполнена, кадр принят."
+  },
+  "pending_asset": {
+    "path": "assets/news/eltex-phones.webp",
+    "git_blob_sha": null,
+    "sha256_if_available": "3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 110902,
+    "format": "webp",
+    "alt": "Два IP-телефона Eltex, изображённые по предметным фотографиям, под зелёной галочкой",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-eltex-phones-g01",
+      "accepted": true,
+      "source_file_id": "file_000000008c5882108fa9a3253716b002"
+    },
+    "transfer_status": "local_master_prepared_not_uploaded",
+    "source_original": {
+      "filename": "совместимость_телефонов_eltex_и_phantom.png",
+      "source_file_id": "file_000000008c5882108fa9a3253716b002",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 1855191,
+      "sha256": "83804fcf3739ea30c8763155ee797329ed7ce8da06d9262f69f3986d603432d1"
+    },
+    "local_master_filename": "eltex-phones.webp",
+    "note": "Не переделывать принятый кадр; знак Phantom отличается от оригинала."
+  },
+  "owner_exceptions": [
+    {
+      "date": "2026-12-04",
+      "scope": "news-eltex-phones only",
+      "rule": "Владелец принял первый показанный кадр. Не ретушировать и не заменять.",
+      "limitations": "Знак Phantom не совпадает с исходником; отдельная визуальная сверка нижнего знака Eltex не проведена."
+    }
+  ]
+}
