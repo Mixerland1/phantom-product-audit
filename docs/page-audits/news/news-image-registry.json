@@ -736,7 +736,7 @@
         "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/"
       ],
       "expected_asset": "assets/news/minprom.webp",
-      "status": "selected",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-minprom-r01",
@@ -1089,6 +1089,58 @@
               "rights_status": "owner_supplied_reference"
             }
           ]
+        },
+        {
+          "id": "news-minprom-g03",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Картотека, карточка одного формата с остальными; исправление лишних знаков и надписей, затем наложение векторных контуров Phantom из сайта.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "documentary_metaphor",
+            "environment": "archive_room",
+            "main_subject": "index_card_and_hand",
+            "secondary_subjects": [
+              "filing_cabinet",
+              "index_cards"
+            ],
+            "metaphor": "inclusion_in_catalog",
+            "composition": "depth_of_card_rows",
+            "camera_angle": "low_oblique",
+            "shot_scale": "close",
+            "lighting": "cool_natural",
+            "palette": "cool_blue_gray_red",
+            "logo_placement": "center_on_file_card",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "inserting product into catalog"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "ac2605b4-f84e-4db2-bda5-7b0ffb8f2780",
+            "conversation_file_id": "file_00000000c044821094c9406f7a24d19b",
+            "corrected_file_id": "file_00000000128c8210a6c03d5f9d3acfaf",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": null,
+            "decision": "awaiting_owner_review",
+            "visual_observation": "Генератор добавил неверный логотип и надписи; устранены локальной ретушью. Из исходного SVG сайта перенесены все восемь path, контроль FNV1a 2201123104 совпал между GitHub и локальным набором контуров; наложены с перспективой карточки. На табличке нет надписей; сцена условная.",
+            "technical_check": "WebP 1600×900, 116344 байт, SHA256 7c678e396687a8908277498000a95747a3adcb130901263b97b88da9559a435c; файл minprom-corrected.webp подготовлен локально, визуально проверен; бинарный файл в GitHub не записан."
+          },
+          "logos": [
+            {
+              "entity": "Phantom",
+              "official_page_url": null,
+              "asset_url": "https://github.com/Mixerland1/phantom-product-audit/blob/33ca320c52eff0f1d215ee61ded883fc90bb2e54/assets/logos/phantom-black.svg",
+              "verified_at": "2026-12-04",
+              "version": "existing_site_black_logo",
+              "extraction_method": "SVG path data, verified FNV1a and path lengths",
+              "placement_method": "rendered vector shapes, perspective alpha composite",
+              "accuracy_status": "source_geometry_verified",
+              "rights_status": "owner_authorized_existing_site_logo",
+              "omission_reason": null,
+              "git_blob_sha": "c1e8ecd75945321db3b240beb581396d86492ad9"
+            }
+          ]
         }
       ],
       "approved_asset": null,
@@ -1201,13 +1253,14 @@
       },
       "updated_at": "2026-12-04",
       "correction": {
-        "status": "selected",
+        "status": "generated",
         "instruction": "Сохранить концепцию картотеки: одна карточка одинакового формата с остальными, рука вставляет её в ряд. Только оригинальный знак Phantom из assets/logos/phantom-black.svg, без МДИС, герба, флага, надписей и вымышленных реквизитов. Генерация чистой сцены, точное наложение SVG.",
         "reference": {
           "path": "assets/logos/phantom-black.svg",
           "git_blob_sha": "c1e8ecd75945321db3b240beb581396d86492ad9"
         },
-        "selected_at": "2026-12-04"
+        "selected_at": "2026-12-04",
+        "result_generation_id": "news-minprom-g03"
       }
     }
   ],
