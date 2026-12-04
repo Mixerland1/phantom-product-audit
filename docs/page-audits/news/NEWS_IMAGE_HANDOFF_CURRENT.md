@@ -2,6 +2,6 @@
 
 PR #142 открыт; page/news-26-redesign-20261203. Проверять актуальный HEAD. Индекс schema 2 – источник прогресса.
 
-**17/33 принято, 0/33 подтверждённых мастеров в GitHub. Работаем над №18 (news-phantom-cross-astra), статус generated.** Выбрана идея 2. g01: замечание владельца «лого фантома смазано». g02: точечное наложение оригинального SVG Phantom; остальное без изменений. Дождаться решения владельца, другие два знака не проверены и не композитированы. История: docs/page-audits/news/image-history/news-phantom-cross-astra.json. Цель: assets/news/phantom-cross-astra.webp.
+**18/33 принято, 0/33 подтверждённых мастеров в GitHub. Работаем над №19 (news-radioelectronic-registry), статус ideas_offered.** Предложены пять концепций, дождаться выбора 1–5. Источник: https://mdis.ru/news/reestr-radioelektronnoy-produktsii/. История: docs/page-audits/news/image-history/news-radioelectronic-registry.json. Цель: assets/news/radioelectronic-registry.webp. Не генерировать до выбора, перед генерацией выполнить ASSET_BINDING для необходимых оригиналов.
 
-N17 g03 принят владельцем, локальный WebP не загружен. Сохранить именно этот кадр; генеративное сходство корпуса и знака, не подтверждённое прямое наложение. Не перегенерировать принятые N01–N17. Не выводить бинарный Base64 в контекст, не менять main, страницы и production.
+N18 g02 принят владельцем («принимаем. дальше»); локальный WebP 1600×900, 65648 байт, SHA-256 062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79, не загружен. Phantom SVG наложен напрямую; Astra Linux и PostgreSQL не верифицированы, визуально приняты. N17 и остальные принятые кадры не перегенерировать. Не выводить бинарный Base64 в контекст, не менять main, страницы и production.

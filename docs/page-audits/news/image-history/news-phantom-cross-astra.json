@@ -6,7 +6,7 @@
     "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
   ],
   "expected_asset": "assets/news/phantom-cross-astra.webp",
-  "status": "generated",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-phantom-cross-astra-r01",
@@ -338,7 +338,7 @@
         "filename": "phantom-cross-astra-g02.png",
         "sha256": "6e2723f1c7b0a00dfeb9a91439d216ca442d4908ddeb42c1112b7595d601f519"
       },
-      "review": "Precise correction requested for Phantom logo. Removed generated logo only, directly rendered owner SVG, retained Cross text and other placards. Pixels outside bbox x91–528 y381–537 unchanged. Await owner decision; other marks generated, not verified.",
+      "review": "Precise correction requested for Phantom logo. Removed generated logo only, directly rendered owner SVG, retained Cross text and other placards. Pixels outside bbox x91–528 y381–537 unchanged. Await owner decision; other marks generated, not verified. Owner explicitly accepted: «принимаем. дальше». Preserve frame.",
       "asset_bindings": [
         {
           "entity": "Phantom",
@@ -379,5 +379,18 @@
     "nearest": "N04/N15 same news theme, distinct physical metaphor; N01 monitor scene differs from portrait; N13 shipment differs from software trial handover",
     "visual_thumbnail_check": "not performed; ideas only"
   },
-  "updated_at": "2026-12-04"
+  "updated_at": "2026-12-04",
+  "pending_asset": {
+    "path": "assets/news/phantom-cross-astra.webp",
+    "accepted_generation": "news-phantom-cross-astra-g02",
+    "owner_acceptance": "принимаем. дальше",
+    "sha256": "062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 65648,
+    "transfer_status": "local_master_prepared_not_uploaded"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: Astra Linux and PostgreSQL generated, not verified or directly composited; Phantom SVG direct overlay verified. Preserve exact accepted frame."
+  ]
 }

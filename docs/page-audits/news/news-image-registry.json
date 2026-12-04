@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 17,
+    "accepted": 18,
     "confirmed": 0,
-    "active": "news-phantom-cross-astra"
+    "active": "news-radioelectronic-registry"
   },
   "fingerprint_columns": [
     "ids",
@@ -2083,11 +2083,16 @@
         "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
       ],
       "expected_asset": "assets/news/phantom-cross-astra.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-phantom-cross-astra.json",
       "selected_id": "news-phantom-cross-astra-r01-2",
-      "accepted_generation": null,
-      "master": null,
+      "accepted_generation": "news-phantom-cross-astra-g02",
+      "master": {
+        "path": "assets/news/phantom-cross-astra.webp",
+        "git_blob_sha": null,
+        "sha256": "062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      },
       "used": [
         [
           [
@@ -2165,7 +2170,12 @@
         "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/"
       ],
       "expected_asset": "assets/news/radioelectronic-registry.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-radioelectronic-registry.json",
+      "selected_id": null,
+      "accepted_generation": null,
+      "master": null,
+      "used": []
     },
     {
       "sequence": 20,

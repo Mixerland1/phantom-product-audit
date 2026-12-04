@@ -1,0 +1,182 @@
+{
+  "news_id": "news-radioelectronic-registry",
+  "sequence": 19,
+  "title": "«Фантом» включён в реестр радиоэлектронной продукции",
+  "source_urls": [
+    "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/"
+  ],
+  "expected_asset": "assets/news/radioelectronic-registry.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-radioelectronic-registry-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/",
+        "verified_at": "2026-12-04",
+        "summary": "МЦКРС «Фантом» включен в реестр радиоэлектронной продукции Минпромторга. В новости есть ссылка ГИСП; модель и дата не указаны.",
+        "official_registry_url": "https://gisp.gov.ru/pprf/marketplace/#/product/600fc549-e06a-492c-bc9a-2d437ebf368f"
+      },
+      "ideas": [
+        {
+          "id": "news-radioelectronic-registry-r01-1",
+          "number": 1,
+          "title": "Российская электроника",
+          "concept": "Макрофотография электронной платы, рядом небольшой российский триколор. Оригинальный логотип Phantom в свободной области.",
+          "fingerprint": {
+            "scene_type": "pcb_flag_macro",
+            "environment": "neutral_electronics_studio",
+            "main_subject": "printed_circuit_board",
+            "secondary_subjects": [
+              "small_russian_tricolor"
+            ],
+            "metaphor": "domestic_radioelectronics",
+            "composition": "asymmetric_pcb_and_flag",
+            "camera_angle": "high_oblique",
+            "shot_scale": "macro_detail",
+            "lighting": "soft_directional",
+            "palette": "blue_green_neutral",
+            "logo_placement": "clear_margin",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "circuit board with small flag"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N02: электронная плата и национальный контекст, не картотека.",
+          "risk": "Не утверждать, что изображена внутренняя плата Фантома."
+        },
+        {
+          "id": "news-radioelectronic-registry-r01-2",
+          "number": 2,
+          "title": "Отечественное производство",
+          "concept": "Инженер в антистатических перчатках работает с электронной платой на современном производственном столе. Иллюстративная сцена, не фотография производства МДИС.",
+          "fingerprint": {
+            "scene_type": "electronics_assembly_editorial",
+            "environment": "illustrative_esd_workbench",
+            "main_subject": "gloved_hands_working_on_pcb",
+            "secondary_subjects": [
+              "tools"
+            ],
+            "metaphor": "domestic_electronics_production",
+            "composition": "hands_and_board_central",
+            "camera_angle": "over_shoulder",
+            "shot_scale": "medium_close",
+            "lighting": "diffuse_workbench",
+            "palette": "neutral_blue_gray",
+            "logo_placement": "clear_margin",
+            "logo_entities": [],
+            "visual_formula": "assembly workbench gesture"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N14: руки работают с платой, не с рацией; не N11: не проверка оборудования.",
+          "risk": "Не выдавать за производство МДИС."
+        },
+        {
+          "id": "news-radioelectronic-registry-r01-3",
+          "number": 3,
+          "title": "Золотые контакты",
+          "concept": "Экстремально крупный план микросхемы и золотистых контактов на тёмно-синей плате. Лаконичный технологический кадр.",
+          "fingerprint": {
+            "scene_type": "chip_macro_editorial",
+            "environment": "dark_electronics_studio",
+            "main_subject": "integrated_circuit_and_gold_contacts",
+            "secondary_subjects": [
+              "pcb"
+            ],
+            "metaphor": "radioelectronic_component_identity",
+            "composition": "chip_dominant_diagonal",
+            "camera_angle": "low_macro",
+            "shot_scale": "extreme_closeup",
+            "lighting": "raking_macro_light",
+            "palette": "navy_gold",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "extreme chip and contact detail"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N15: электронные контакты, не механика; отличается от идеи 1 масштабом и акцентом на микросхеме.",
+          "risk": "Не выдавать за конкретную микросхему Фантома."
+        },
+        {
+          "id": "news-radioelectronic-registry-r01-4",
+          "number": 4,
+          "title": "В списке избранных",
+          "concept": "Ряд нейтральных электронных модулей, один выделен направленным светом. Метафора включения в реестр.",
+          "fingerprint": {
+            "scene_type": "spotlight_module_editorial",
+            "environment": "dark_studio",
+            "main_subject": "generic_electronic_modules",
+            "secondary_subjects": [
+              "spotlight"
+            ],
+            "metaphor": "registry_inclusion",
+            "composition": "receding_row_one_highlight",
+            "camera_angle": "low_side",
+            "shot_scale": "medium_wide",
+            "lighting": "selective_spotlight",
+            "palette": "graphite_blue",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "one module highlighted among others"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N02: не документ и не картотека; не N18: не брендированные таблички, а электронные модули в перспективе.",
+          "risk": "Модули условные, без вымышленного Фантома."
+        },
+        {
+          "id": "news-radioelectronic-registry-r01-5",
+          "number": 5,
+          "title": "Российский продукт",
+          "concept": "Настоящая фотография оборудования Phantom на фоне мягко драпированного российского флага. Строгая корпоративная композиция.",
+          "fingerprint": {
+            "scene_type": "product_flag_editorial",
+            "environment": "neutral_product_studio",
+            "main_subject": "verified_phantom_equipment_photo",
+            "secondary_subjects": [
+              "draped_russian_flag"
+            ],
+            "metaphor": "domestic_product_registry",
+            "composition": "single_product_with_textile_background",
+            "camera_angle": "front_three_quarter",
+            "shot_scale": "large_product_closeup",
+            "lighting": "softbox",
+            "palette": "neutral_tricolor",
+            "logo_placement": "original_overlay_if_needed",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "actual product with flag backdrop"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N17: нет диспетчерской и строительного фона; не N07: нет лупы.",
+          "risk": "Не заявлять неизвестную модель реестровой записи, до генерации проверить допустимость корпуса и оригинальные байты."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": {
+    "checked_fingerprints": 72,
+    "method": "seven axes versus used; pairwise scene and composition differentiation",
+    "nearest": "N02 same registry topic, no card index; N17 and N07 product context, different environment and metaphor; N18 row of placards versus spotlight on modules; ideas 1 and 3 PCB context differentiated by national flag versus extreme chip macro.",
+    "visual_thumbnail_check": "not performed; ideas only"
+  },
+  "updated_at": "2026-12-04"
+}
