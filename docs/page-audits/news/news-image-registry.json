@@ -11146,6 +11146,1277 @@
           "limitations": "Знак Россети не заменён оригиналом, LOGO_QA не подтверждён."
         }
       ]
+    },
+    {
+      "news_id": "news-rosseti-inspection",
+      "sequence": 11,
+      "title": "Проверка МЦКРС «Фантом» для «Россетей»",
+      "source_urls": [
+        "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/"
+      ],
+      "expected_asset": "assets/news/rosseti-inspection.webp",
+      "status": "ideas_offered",
+      "rounds": [
+        {
+          "round_id": "news-rosseti-inspection-r01",
+          "created_at": "2026-12-04",
+          "source_evidence": {
+            "official_page_url": "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/",
+            "verified_at": "2026-12-04",
+            "summary": "Плановая инспекционная проверка состояния производства подтвердила действие заключения аттестационной комиссии № IIЗ-17/20 от 27.02.2020 с протоколом продления от 15.07.2021 № IIП-53/21. МЦКРС Фантом производства ООО МДИС соответствует техническим требованиям ПАО ФСК – Россети и рекомендован для объектов филиалов и дочерних обществ. Исторический факт, актуальность заключения в 2026 году не установлена. Методика испытаний и конкретная модель не указаны.",
+            "source_date_label": "22 ноября",
+            "publication_year": null
+          },
+          "ideas": [
+            {
+              "id": "news-rosseti-inspection-r01-1",
+              "number": 1,
+              "title": "Инспекция производства",
+              "concept": "Светлый производственный цех электроники, инспектор в антистатической одежде осматривает организованный участок сборки. Ракурс из прохода, одна законченная сцена, без лишних людей. Оригинальные знаки МДИС и Россети в спокойной области кадра.",
+              "fingerprint": {
+                "scene_type": "factory_inspection_editorial",
+                "environment": "generic_electronics_assembly_floor",
+                "main_subject": "inspector_observing_assembly_station",
+                "secondary_subjects": [
+                  "assembly_bench"
+                ],
+                "metaphor": "inspection_of_manufacturing_process",
+                "composition": "aisle_with_single_inspector",
+                "camera_angle": "wide_aisle_oblique",
+                "shot_scale": "environmental_wide",
+                "lighting": "neutral_factory_daylight",
+                "palette": "silver_blue_white",
+                "logo_placement": "clear_wall_margin",
+                "logo_entities": [
+                  "МДИС",
+                  "Россети"
+                ],
+                "visual_formula": "inspection of electronics production environment"
+              },
+              "logos_planned": [
+                {
+                  "entity": "МДИС",
+                  "reference_path": "assets/news/_references/mdis-owner.svg",
+                  "git_blob_sha": "27413a3f647a26260954c2c4f9f57c0d68319683",
+                  "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+                  "placement_method": "§4.0: verified original bytes, deterministic alpha compositing only"
+                },
+                {
+                  "entity": "Россети",
+                  "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+                  "placement_method": "official source or two independent references; original overlay only"
+                }
+              ],
+              "differentiation": "В отличие от N10 с пейзажем и прежних предметных кадров, акцент на состоянии производства.",
+              "risk": "Условная сцена, не фотография реального цеха МДИС или инспекции."
+            },
+            {
+              "id": "news-rosseti-inspection-r01-2",
+              "number": 2,
+              "title": "Контроль сигнала",
+              "concept": "Крупный план лабораторного стенда: руки специалиста подключают измерительный кабель к оборудованию, рядом один измерительный прибор с неброской условной осциллограммой без цифр и показаний. При возможности использовать оригинальное фото подходящего корпуса Phantom. Подлинные знаки Phantom и Россети в свободной области.",
+              "fingerprint": {
+                "scene_type": "electrical_measurement_editorial",
+                "environment": "electronics_measurement_bench",
+                "main_subject": "hands_connecting_test_cable",
+                "secondary_subjects": [
+                  "measurement_instrument"
+                ],
+                "metaphor": "technical_conformity_measurement",
+                "composition": "cable_connection_foreground_instrument_rear",
+                "camera_angle": "side_macro_oblique",
+                "shot_scale": "technical_detail",
+                "lighting": "neutral_bench_task_light",
+                "palette": "graphite_blue_white",
+                "logo_placement": "clear_bench_background_margin",
+                "logo_entities": [
+                  "Phantom",
+                  "Россети"
+                ],
+                "visual_formula": "test cable connection at an electronics bench"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+                  "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+                  "placement_method": "§4.0: verified original bytes, deterministic alpha compositing only"
+                },
+                {
+                  "entity": "Россети",
+                  "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+                  "placement_method": "official source or two independent references; original overlay only"
+                }
+              ],
+              "differentiation": "Не лупа N07 и не пара телефонов с галочкой N08; акцент на измерительном процессе.",
+              "risk": "Не заявлять, что показан конкретный метод испытания или реальный результат."
+            },
+            {
+              "id": "news-rosseti-inspection-r01-3",
+              "number": 3,
+              "title": "Точное соответствие",
+              "concept": "Предметная макрофотография: массивная стальная деталь с идеальной геометрией входит в соответствующий калиброванный металлический шаблон. Один крупный стык, свет подчёркивает точность сопряжения. Оригинальные Phantom и Россети в свободной части фона.",
+              "fingerprint": {
+                "scene_type": "mechanical_fit_metaphor_photo",
+                "environment": "industrial_still_life_studio",
+                "main_subject": "precision_metal_part_and_matching_gauge",
+                "secondary_subjects": [
+                  "machined_contact_edge"
+                ],
+                "metaphor": "exact_fit_to_requirements",
+                "composition": "single_interlocking_metal_geometry",
+                "camera_angle": "low_side_macro",
+                "shot_scale": "macro",
+                "lighting": "raking_industrial_light",
+                "palette": "brushed_steel_dark_blue",
+                "logo_placement": "empty_studio_margin",
+                "logo_entities": [
+                  "Phantom",
+                  "Россети"
+                ],
+                "visual_formula": "machined part fits precision gauge"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+                  "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+                  "placement_method": "§4.0: verified original bytes, deterministic alpha compositing only"
+                },
+                {
+                  "entity": "Россети",
+                  "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+                  "placement_method": "official source or two independent references; original overlay only"
+                }
+              ],
+              "differentiation": "Новая физическая метафора соответствия, без проверочных галочек, документов и стеклянных слоёв N04.",
+              "risk": "Условный предмет, не компонент Phantom и не описание методики инспекции."
+            },
+            {
+              "id": "news-rosseti-inspection-r01-4",
+              "number": 4,
+              "title": "Контрольный образец",
+              "concept": "Один регистратор из проверенного фото на аккуратной площадке визуального контроля под направленным белым светом, без людей, лупы, галочек и фальшивых документов. Фронтальная композиция с глубиной. Оригиналы Phantom и Россети в свободном поле, корпус только иллюстративно.",
+              "fingerprint": {
+                "scene_type": "inspection_platform_product_photo",
+                "environment": "minimal_quality_control_bay",
+                "main_subject": "single_verified_recorder_photo",
+                "secondary_subjects": [
+                  "inspection_light"
+                ],
+                "metaphor": "product_under_quality_review",
+                "composition": "isolated_device_on_inspection_platform",
+                "camera_angle": "front_low_three_quarter",
+                "shot_scale": "product_medium",
+                "lighting": "focused_overhead_white_light",
+                "palette": "neutral_graphite_white",
+                "logo_placement": "clear_background_margin",
+                "logo_entities": [
+                  "Phantom",
+                  "Россети"
+                ],
+                "visual_formula": "single recorder under inspection light"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+                  "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+                  "placement_method": "§4.0: verified original bytes, deterministic alpha compositing only"
+                },
+                {
+                  "entity": "Россети",
+                  "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+                  "placement_method": "official source or two independent references; original overlay only"
+                }
+              ],
+              "differentiation": "В отличие от N07 – не увеличение панели лупой, а общий объект под контролем; без офисной сцены N09.",
+              "risk": "Модель инспектированного комплекса не установлена; не имитировать документальное фото."
+            },
+            {
+              "id": "news-rosseti-inspection-r01-5",
+              "number": 5,
+              "title": "Равновесие требований",
+              "concept": "Фотореалистичный студийный натюрморт с точными металлическими двухчашечными весами в равновесии и двумя одинаковыми гладкими грузами. Минимальная симметричная композиция. Оригинальные Phantom и Россети в свободной зоне, без текста и печатей.",
+              "fingerprint": {
+                "scene_type": "physical_balance_metaphor_photo",
+                "environment": "minimal_neutral_studio",
+                "main_subject": "balanced_precision_scale",
+                "secondary_subjects": [
+                  "two_plain_metal_weights"
+                ],
+                "metaphor": "conformity_to_standard",
+                "composition": "symmetrical_equal_balance",
+                "camera_angle": "straight_eye_level",
+                "shot_scale": "still_life_medium",
+                "lighting": "soft_side_studio_light",
+                "palette": "silver_dark_blue",
+                "logo_placement": "neutral_background_margin",
+                "logo_entities": [
+                  "Phantom",
+                  "Россети"
+                ],
+                "visual_formula": "balanced precision scale as conformity metaphor"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+                  "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+                  "placement_method": "§4.0: verified original bytes, deterministic alpha compositing only"
+                },
+                {
+                  "entity": "Россети",
+                  "accuracy_status": "PENDING_VERIFICATION_BEFORE_GENERATION",
+                  "placement_method": "official source or two independent references; original overlay only"
+                }
+              ],
+              "differentiation": "Новая метафора равенства требованиям; не песочные часы N09 и не символ записи N06.",
+              "risk": "Не изображать реальные испытания, сертификат или официальный знак одобрения."
+            }
+          ]
+        }
+      ],
+      "selected": null,
+      "generations": [],
+      "approved_asset": null,
+      "similarity_review": {
+        "prior_selected_count": 10,
+        "prior_fingerprints_compared": 38,
+        "pairwise": [
+          {
+            "pair": [
+              1,
+              2
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              3
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              3
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              3,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              3,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              4,
+              5
+            ],
+            "matching_axes": []
+          }
+        ],
+        "prior_comparisons": [
+          {
+            "idea": 1,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-siprec-protei-r02-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-siprec-protei-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-siprec-protei-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-siprec-protei-g02-owner-original",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-monitoring-r01-3",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-monitoring-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-eltex-phones-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-eltex-phones-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-voip-trial-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-voip-trial-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-voip-trial-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-voip-trial-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-voip-trial-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-voip-trial-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-voip-trial-g06",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-voip-trial-g07",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-rosseti-northwest-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-rosseti-northwest-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-rosseti-northwest-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-siprec-protei-r02-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-siprec-protei-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-siprec-protei-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-siprec-protei-g02-owner-original",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-monitoring-r01-3",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-monitoring-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-eltex-phones-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-eltex-phones-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-voip-trial-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-voip-trial-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-voip-trial-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-voip-trial-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-voip-trial-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-voip-trial-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-voip-trial-g06",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-voip-trial-g07",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-rosseti-northwest-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-rosseti-northwest-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-rosseti-northwest-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-siprec-protei-r02-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-siprec-protei-g01",
+            "matching_axes": [
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 3,
+            "prior": "news-siprec-protei-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-siprec-protei-g02-owner-original",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-monitoring-r01-3",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-monitoring-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-eltex-phones-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-eltex-phones-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-voip-trial-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-voip-trial-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-voip-trial-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-voip-trial-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-voip-trial-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-voip-trial-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-voip-trial-g06",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-voip-trial-g07",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-rosseti-northwest-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-rosseti-northwest-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-rosseti-northwest-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-siprec-protei-r02-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-siprec-protei-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-siprec-protei-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-siprec-protei-g02-owner-original",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-monitoring-r01-3",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-monitoring-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-eltex-phones-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-eltex-phones-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-voip-trial-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-voip-trial-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-voip-trial-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-voip-trial-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-voip-trial-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-voip-trial-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-voip-trial-g06",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-voip-trial-g07",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-rosseti-northwest-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-rosseti-northwest-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-rosseti-northwest-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-siprec-protei-r02-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-siprec-protei-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-siprec-protei-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-siprec-protei-g02-owner-original",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-monitoring-r01-3",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-monitoring-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-eltex-phones-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-eltex-phones-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-voip-trial-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-voip-trial-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-voip-trial-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-voip-trial-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-voip-trial-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-voip-trial-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-voip-trial-g06",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-voip-trial-g07",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-rosseti-northwest-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-rosseti-northwest-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-rosseti-northwest-g02",
+            "matching_axes": []
+          }
+        ],
+        "conclusion": "Все пять имеют различные центральные объекты и композиционные принципы. N07 и N08 учтены: не повторять лупу и галочку; N10 – не повторять ЛЭП. N04/N09 предметные метафоры отличны. Сравнение по реестру, предыдущие мастера не в GitHub.",
+        "missing_fingerprints": 0
+      },
+      "updated_at": "2026-12-04"
     }
   ],
   "brand_references": {
