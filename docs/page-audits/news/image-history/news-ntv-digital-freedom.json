@@ -6,7 +6,7 @@
     "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
   ],
   "expected_asset": "assets/news/ntv-digital-freedom.webp",
-  "status": "ideas_offered",
+  "status": "selected",
   "rounds": [
     {
       "round_id": "news-ntv-digital-freedom-r01",
@@ -191,7 +191,31 @@
       ]
     }
   ],
-  "selected": null,
+  "selected": {
+    "round_id": "news-ntv-digital-freedom-r01",
+    "number": 5,
+    "idea_id": "news-ntv-digital-freedom-r01-5",
+    "fingerprint": {
+      "scene_type": "human_robot_conceptual_editorial",
+      "environment": "minimal_technology_studio",
+      "main_subject": "human_and_robot_hands",
+      "secondary_subjects": [
+        "negative_space"
+      ],
+      "metaphor": "human_agency_versus_ai",
+      "composition": "opposed_hands_with_gap",
+      "camera_angle": "front_oblique",
+      "shot_scale": "large_still_life",
+      "lighting": "soft_directional",
+      "palette": "steel_blue_gray",
+      "logo_placement": "clean_upper_margin",
+      "logo_entities": [
+        "МДИС"
+      ],
+      "visual_formula": "human hand opposite robotic hand"
+    },
+    "owner_note": "5"
+  },
   "generations": [],
   "approved_asset": null,
   "similarity_review": {

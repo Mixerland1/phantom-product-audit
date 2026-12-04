@@ -2770,8 +2770,33 @@
         "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
       ],
       "expected_asset": "assets/news/ntv-digital-freedom.webp",
-      "status": "ideas_offered",
-      "history": "docs/page-audits/news/image-history/news-ntv-digital-freedom.json"
+      "status": "selected",
+      "history": "docs/page-audits/news/image-history/news-ntv-digital-freedom.json",
+      "selected_id": "news-ntv-digital-freedom-r01-5",
+      "used": [
+        [
+          [
+            "news-ntv-digital-freedom-r01-5"
+          ],
+          "human_robot_conceptual_editorial",
+          "minimal_technology_studio",
+          "human_and_robot_hands",
+          [
+            "negative_space"
+          ],
+          "human_agency_versus_ai",
+          "opposed_hands_with_gap",
+          "front_oblique",
+          "large_still_life",
+          "soft_directional",
+          "steel_blue_gray",
+          "clean_upper_margin",
+          [
+            "МДИС"
+          ],
+          "human hand opposite robotic hand"
+        ]
+      ]
     },
     {
       "sequence": 26,
