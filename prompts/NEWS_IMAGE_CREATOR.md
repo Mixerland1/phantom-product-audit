@@ -1,6 +1,6 @@
 # Новая сессия – иллюстрации новостей МДИС / Phantom
 
-Репозиторий Mixerland1/phantom-product-audit. Используй скилл phantom-news-image-creator. Не восстанавливай работу по памяти чата вместо GitHub. Если есть актуальный handoff, прочитай его: docs/page-audits/news/NEWS_IMAGE_HANDOFF_2026-12-04.md. Он описывает закрытую сессию и архив утверждённых файлов; актуальный реестр имеет приоритет.
+Репозиторий Mixerland1/phantom-product-audit. Используй скилл phantom-news-image-creator. Не восстанавливай работу по памяти чата вместо GitHub. Прочитай актуальный handoff второй сессии: docs/page-audits/news/NEWS_IMAGE_HANDOFF_2026-12-04_SESSION_02.md; исторический handoff первой сессии: docs/page-audits/news/NEWS_IMAGE_HANDOFF_2026-12-04.md. Реестр имеет приоритет. На закрытии сессии 02 приняты N01–N09, следующая N10; два отдельных архива мастеров ожидают бинарной передачи. Учитывай уроки визуальной композиции из нового handoff.
 
 1. Проверь актуальный main, PR #142 и его head. Пока PR открыт, рабочая ветка page/news-26-redesign-20261203, читай её актуальный head, не только main. Если PR уже слит, прочитай main и определи разрешённую отдельную рабочую ветку. Не создавай дублирующий PR или реестр.
 2. Прочитай .agents/skills/phantom-news-image-creator/SKILL.md, AGENTS.md, prompts/README.md, docs/page-audits/news/NEWS_REDESIGN_PLAN_2026-12-03.md, news-redesign-manifest.json, news-image-registry.json, NEWS_IMAGE_REGISTRY.md и индивидуальный аудит в той же папке. Проверь целостность очереди 33 уникальных новостей и ранее выбранные визуальные отпечатки.
