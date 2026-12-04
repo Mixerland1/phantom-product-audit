@@ -6,7 +6,7 @@
     "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
   ],
   "expected_asset": "assets/news/software-registry.webp",
-  "status": "generated",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-software-registry-r01",
@@ -307,6 +307,45 @@
         "extra_text": "existing registry caption retained; emblem removed",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-software-registry-g03",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "digital_registry_symbol_editorial",
+        "environment": "blue_digital_technology_studio",
+        "main_subject": "transparent_digital_panel",
+        "secondary_subjects": [
+          "green_check",
+          "russian_tricolor_ribbon",
+          "registry_caption"
+        ],
+        "metaphor": "software_registry_inclusion",
+        "composition": "glass_panel_with_brand_and_registry_caption_check_right",
+        "camera_angle": "front_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "blue_neon_glow",
+        "palette": "blue_red_white_green",
+        "logo_placement": "generated_on_glass_panel",
+        "logo_entities": [
+          "Phantom (reference-based generated; direct overlay not verified)"
+        ],
+        "visual_formula": "glass panel with Phantom, left-aligned two-line registry caption, green check and tricolor"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000dad48210ad3ed25621800f7e",
+        "generation_id": "f03e9875-0b3e-4a11-800a-d489d1fd4602",
+        "filename": "футуристический_баннер_российского_по.png",
+        "sha256": "908e3efc6b591658507ae9ed254fe210c8723f08edfcec3582a6c1f377a7a18d",
+        "width": 1671,
+        "height": 941
+      },
+      "review": "Owner requested reposition lower caption to remove left gap; generated edit, owner accepted last visible frame. Direct original SVG overlay not verified on this frame. Preserve accepted image.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "owner accepted; direct SVG overlay not verified",
+        "owner_acceptance": "готово. дальше"
+      }
     }
   ],
   "approved_asset": null,
@@ -412,5 +451,18 @@
     "method": "seven-axis comparison and semantic differentiation; N02/N19/N20 explicitly compared",
     "visual_thumbnail_check": "ideas only"
   },
-  "updated_at": "2026-12-05"
+  "updated_at": "2026-12-05",
+  "pending_asset": {
+    "path": "assets/news/software-registry.webp",
+    "accepted_generation": "news-software-registry-g03",
+    "owner_acceptance": "готово. дальше",
+    "sha256": "5e6c14739ac904d7b48d5d22efb3774d9d1c0074b9834be633c94fb1c69f86ec",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 122388,
+    "transfer_status": "local_master_prepared_not_uploaded"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION: final generated edit; direct SVG overlay not verified. Preserve accepted frame."
+  ]
 }

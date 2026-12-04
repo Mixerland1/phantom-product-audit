@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 27,
+    "accepted": 28,
     "confirmed": 0,
-    "active": "news-software-registry"
+    "active": "news-selective-upgrade"
   },
   "fingerprint_columns": [
     "ids",
@@ -3052,7 +3052,7 @@
         "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
       ],
       "expected_asset": "assets/news/software-registry.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-software-registry.json",
       "selected_id": "news-software-registry-r01-1",
       "used": [
@@ -3126,8 +3126,39 @@
             "Phantom (original SVG contours; light wordmark adaptation)"
           ],
           "glass panel with original Phantom logo, registry caption and green check against tricolor; no emblem"
+        ],
+        [
+          [
+            "news-software-registry-g03"
+          ],
+          "digital_registry_symbol_editorial",
+          "blue_digital_technology_studio",
+          "transparent_digital_panel",
+          [
+            "green_check",
+            "russian_tricolor_ribbon",
+            "registry_caption"
+          ],
+          "software_registry_inclusion",
+          "glass_panel_with_brand_and_registry_caption_check_right",
+          "front_oblique",
+          "large_still_life",
+          "blue_neon_glow",
+          "blue_red_white_green",
+          "generated_on_glass_panel",
+          [
+            "Phantom (reference-based generated; direct overlay not verified)"
+          ],
+          "glass panel with Phantom, left-aligned two-line registry caption, green check and tricolor"
         ]
-      ]
+      ],
+      "accepted_generation": "news-software-registry-g03",
+      "master": {
+        "path": "assets/news/software-registry.webp",
+        "git_blob_sha": null,
+        "sha256": "5e6c14739ac904d7b48d5d22efb3774d9d1c0074b9834be633c94fb1c69f86ec",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     },
     {
       "sequence": 29,
@@ -3137,7 +3168,8 @@
         "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/"
       ],
       "expected_asset": "assets/news/selective-upgrade.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-selective-upgrade.json"
     },
     {
       "sequence": 30,
