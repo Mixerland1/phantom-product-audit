@@ -2011,7 +2011,7 @@
         "https://mdis.ru/news/fantom-5-5-0/"
       ],
       "expected_asset": "assets/news/cross.webp",
-      "status": "selected",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-cross-r01",
@@ -2409,6 +2409,64 @@
               "entity": "МДИС",
               "accuracy_status": "extra_generated_mark",
               "omission_reason": "Удалить; не входит в выбранную концепцию"
+            }
+          ]
+        },
+        {
+          "id": "news-cross-g02",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Сохранить две стеклянные пластины. Генератор снова самовольно добавил знаки, которые удалены программной ретушью. Точное наложение Phantom из восьми SVG path сайта. Нижняя пластина оставлена пустой до получения оригинала Astra Linux.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "glass_layer_still_life",
+            "environment": "generic_server_room",
+            "main_subject": "stacked_transparent_glass_slabs",
+            "secondary_subjects": [
+              "metal_base"
+            ],
+            "metaphor": "application_on_operating_system",
+            "composition": "vertical_layer_stack",
+            "camera_angle": "three_quarter",
+            "shot_scale": "medium_close",
+            "lighting": "blue_rim_lighting",
+            "palette": "silver_blue_red",
+            "logo_placement": "upper_glass_plane",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "Phantom on Astra Linux foundation"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "a520c9fe-e2c7-479b-b3f9-75ecb0fbff32",
+            "conversation_file_id": "file_00000000488882109c66d658796dc039",
+            "local_preview_filename": "cross-preview.webp",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": null,
+            "decision": "blocked_pending_original_astra_logo",
+            "visual_observation": "Вымышленные знаки и надписи удалены. Phantom наложен программно с перспективной проекцией, проверены контуры и миниатюра 343 px. Нижняя пластина пустая. Это промежуточный вариант, не готовая иллюстрация и не утверждённый мастер.",
+            "technical_check": "Локальный WebP 1600×900, 107458 байт, SHA256 db58fd6b8973733e8ccafb6cd16f987626bc8e1b0d208ea9e2c4faa65a67f7d1; бинарный файл не загружен в GitHub.",
+            "logo_qa": "LOGO_SOURCE_BLOCKED",
+            "blockers": [
+              "Исходник Astra Linux недоступен: официальный пресс-кит найден, прямое скачивание не выполнено. Попытки получить изображения с официальной страницы/материалов и партнёрского сайта не дали байтов. Не генерировать знак."
+            ]
+          },
+          "logos": [
+            {
+              "entity": "Phantom",
+              "source_path": "assets/logos/phantom-black.svg",
+              "git_blob_sha": "c1e8ecd75945321db3b240beb581396d86492ad9",
+              "extraction_method": "Проверенный локальный набор восьми SVG path, FNV1a 2201123104 совпал с GitHub",
+              "placement_method": "CairoSVG rasterization, deterministic perspective alpha compositing",
+              "accuracy_status": "source_geometry_verified",
+              "rights_status": "owner_authorized_existing_site_logo"
+            },
+            {
+              "entity": "Astra Linux",
+              "official_page_url": "https://astra.ru/about/press-center/press-kit/",
+              "accuracy_status": "LOGO_SOURCE_BLOCKED",
+              "rights_status": "RIGHTS_REVIEW",
+              "omission_reason": "Нет подтверждённых исходных байтов, оставлена пустая поверхность."
             }
           ]
         }
@@ -2833,9 +2891,10 @@
         }
       },
       "correction": {
-        "status": "selected",
+        "status": "blocked_pending_original_astra_logo",
         "instruction": "Сохранить две стеклянные пластины, убрать все сгенерированные логотипы, номер версии и монитор с надписями. Накладывать оригиналы отдельным негenerative этапом. Phantom: assets/logos/phantom-black.svg. Astra Linux: официальный пресс-кит; при отсутствии исходных байтов оставить место пустым и указать LOGO_SOURCE_BLOCKED.",
-        "selected_at": "2026-12-04"
+        "selected_at": "2026-12-04",
+        "result_generation_id": "news-cross-g02"
       }
     }
   ],

@@ -28,7 +28,7 @@
 | 1 | `news-asr` | `assets/news/asr.webp` | approved_pending_asset |
 | 2 | `news-minprom` | `assets/news/minprom.webp` | approved_pending_asset |
 | 3 | `news-aviaton` | `assets/news/aviaton.webp` | approved_pending_asset |
-| 4 | `news-cross` | `assets/news/cross.webp` | selected |
+| 4 | `news-cross` | `assets/news/cross.webp` | generated |
 | 5 | `news-goodwin-eltex` | `assets/news/goodwin-eltex.webp` | not_started |
 | 6 | `news-siprec-protei` | `assets/news/siprec-protei.webp` | not_started |
 | 7 | `news-monitoring` | `assets/news/monitoring.webp` | not_started |
