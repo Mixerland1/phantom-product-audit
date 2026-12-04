@@ -18635,6 +18635,99 @@
               "note": "Retained from g05 at owner's request."
             }
           ]
+        },
+        {
+          "id": "news-phantom-52-g07",
+          "created_at": "2026-12-04",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "mechanical_interoperation_metaphor_photo",
+            "environment": "blurred_industrial_server_background",
+            "main_subject": "two_meshing_steel_gears",
+            "secondary_subjects": [
+              "contact_of_gear_teeth"
+            ],
+            "metaphor": "software_on_operating_system",
+            "composition": "macro_close_up_interlocking_gears",
+            "camera_angle": "oblique_macro",
+            "shot_scale": "extreme_closeup",
+            "lighting": "cool_blue_and_warm_metal_reflections",
+            "palette": "steel_graphite_blue",
+            "logo_placement": "curved_recessed_engraving_on_flat_gear_faces",
+            "logo_entities": [
+              "Phantom (generated thick curved engraving)",
+              "Astra Linux (generated curved engraving)"
+            ],
+            "visual_formula": "meshing gears as OS application relationship"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_00000000838c8210a573a9cb42e054be",
+            "generation_id": "424dbe17-4855-4e09-ad0d-5a5a1f796a3b",
+            "filename": "сцепленные_стальные_шестерни_с_логотипами.png",
+            "sha256": "d9273ddaa6750cd5ce7ee5d62a5adfb32fbbbfbe03e768ce0a1f0a7aa579fc41",
+            "width": 1672,
+            "height": 941,
+            "byte_size": 2845662
+          },
+          "review": "Owner accepted the curved thick engraving composition, then requested one specific correction: waveform must have seven bars, three on each side of the central bar. Preserve composition and everything else.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_QA_FAIL",
+              "note": "Generated adapted engraving has six bars instead of seven."
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK"
+            }
+          ]
+        },
+        {
+          "id": "news-phantom-52-g08",
+          "created_at": "2026-12-04",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "mechanical_interoperation_metaphor_photo",
+            "environment": "blurred_industrial_server_background",
+            "main_subject": "two_meshing_steel_gears",
+            "secondary_subjects": [
+              "contact_of_gear_teeth"
+            ],
+            "metaphor": "software_on_operating_system",
+            "composition": "macro_close_up_interlocking_gears",
+            "camera_angle": "oblique_macro",
+            "shot_scale": "extreme_closeup",
+            "lighting": "cool_blue_and_warm_metal_reflections",
+            "palette": "steel_graphite_blue",
+            "logo_placement": "curved_recessed_engraving_on_flat_gear_faces",
+            "logo_entities": [
+              "Phantom (adapted curved engraving, seven bars restored)",
+              "Astra Linux (generated engraving unchanged)"
+            ],
+            "visual_formula": "meshing gears as OS application relationship"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_0000000047248210ad1807d78d8f13b6",
+            "filename": "phantom-52-g08.png",
+            "sha256": "ba7322a83c5d056c995fab820fe4eca6c446b7a755b27b1bcca442bbb92f6767",
+            "width": 1672,
+            "height": 941,
+            "byte_size": 2655912,
+            "format": "PNG"
+          },
+          "review": "Awaiting renewed acceptance. Restored only missing shortest right-hand waveform bar by localized texture-preserving cloning/scaling of neighboring recessed bar, 950 pixels changed inside x321–351 y536–572, all other pixels identical. Seven bars verified visually. No regeneration. Original logo geometry reference has three bars per side and central bar; the thick curved engraved variant remains an owner-directed adaptation, not direct compositing of complete original SVG.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "accuracy_status": "OWNER_DIRECTED_CURVED_ENGRAVING_ADAPTATION_SEVEN_BARS_RESTORED",
+              "placement_method": "Localized precise pixel edit of accepted g07, preserve engraved texture; not exact SVG overlay"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK",
+              "note": "Unchanged from g07"
+            }
+          ]
         }
       ],
       "approved_asset": null,
