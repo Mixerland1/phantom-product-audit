@@ -6,7 +6,7 @@
     "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
   ],
   "expected_asset": "assets/news/ntv-digital-freedom.webp",
-  "status": "selected",
+  "status": "generated",
   "rounds": [
     {
       "round_id": "news-ntv-digital-freedom-r01",
@@ -216,7 +216,43 @@
     },
     "owner_note": "5"
   },
-  "generations": [],
+  "generations": [
+    {
+      "id": "news-ntv-digital-freedom-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "human_robot_conceptual_editorial",
+        "environment": "blue_digital_technology_background",
+        "main_subject": "human_and_robot_hands",
+        "secondary_subjects": [
+          "negative_space"
+        ],
+        "metaphor": "human_agency_versus_ai",
+        "composition": "opposed_index_fingertips_glowing_gap",
+        "camera_angle": "front_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "blue_digital_glow",
+        "palette": "steel_blue_gray",
+        "logo_placement": "upper_left_generated",
+        "logo_entities": [
+          "МДИС (generated unverified)"
+        ],
+        "visual_formula": "human and robotic index fingers nearly touching at blue light point"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000797c8210a942ac301b7da956",
+        "generation_id": "2941577d-959f-4af0-9a36-37a0acb2b5de",
+        "filename": "a_cinematic_high_detail_photorealistic_cgi_illus.png"
+      },
+      "review": "Owner selected idea 5. First visible candidate. Generator inserted MDIS approximation; direct SVG overlay not verified. LOGO_QA_FAIL. Await owner review, no automatic edits.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "human and robot hands with small gap",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 92,
