@@ -21,7 +21,7 @@
 
 ## Текущая очередь
 
-33 материала, 34 исходных URL. Принято владельцем 9/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
+33 материала, 34 исходных URL. Принято владельцем 10/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
 
 | № | ID | Файл | Статус |
 | --- | --- | --- | --- |
@@ -34,7 +34,7 @@
 | 7 | `news-monitoring` | `assets/news/monitoring.webp` | approved_pending_asset |
 | 8 | `news-eltex-phones` | `assets/news/eltex-phones.webp` | approved_pending_asset |
 | 9 | `news-voip-trial` | `assets/news/voip-trial.webp` | approved_pending_asset |
-| 10 | `news-rosseti-northwest` | `assets/news/rosseti-northwest.webp` | generated |
+| 10 | `news-rosseti-northwest` | `assets/news/rosseti-northwest.webp` | approved_pending_asset |
 | 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | not_started |
 | 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | not_started |
 | 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | not_started |
@@ -80,3 +80,8 @@
 ## Закрытие сессии 02 – 04.12.2026
 
 [Актуальный handoff](NEWS_IMAGE_HANDOFF_2026-12-04_SESSION_02.md). N09 принят именно g07 (не g04); визуальная приёмка, точность исходных пикселей логотипа и сервера не подтверждена. 9/33 приняты, 24 остаются, 0/33 бинарных мастеров в GitHub. Архив второй сессии содержит четыре проверенных мастера N06–N09. Следующая N10 `news-rosseti-northwest`.
+
+
+## N10 – принятие и усиление правил логотипов
+
+04.12.2026: принят g02, 10/33. Подлинный Phantom наложен непосредственно из SVG; остальные пиксели сохранены при коррекции. Знак Россети не подтверждён как прямое наложение. Мастер 1600×900 подготовлен, бинарная передача отложена. По прямому указанию владельца добавлен обязательный технический шлюз §4.0 скилла для МДИС и Phantom, усилен стартовый промпт.

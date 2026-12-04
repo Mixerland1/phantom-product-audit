@@ -9766,7 +9766,7 @@
         "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/"
       ],
       "expected_asset": "assets/news/rosseti-northwest.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "rounds": [
         {
           "round_id": "news-rosseti-northwest-r01",
@@ -10109,7 +10109,7 @@
             "height": 941,
             "format": "PNG"
           },
-          "review": "Awaiting explicit owner acceptance. Local pixel comparison: all changes confined to x70–421 y46–130; all pixels outside unchanged.",
+          "review": "Awaiting explicit owner acceptance. Local pixel comparison: all changes confined to x70–421 y46–130; all pixels outside unchanged. Владелец явно принял g02 (04.12.2026), без дальнейшей визуальной коррекции.",
           "logos": [
             {
               "entity": "Phantom",
@@ -11109,7 +11109,43 @@
         ],
         "generation_instruction": "One clean 16:9 photorealistic northern transmission corridor; pylons, conifer forest and morning mist, reserve clear sky for original marks. No text or generated marks. First automatically shown frame is the sole candidate; stop for owner review before compositing or any correction.",
         "limitation": "Exact original logo overlay cannot be completed before the image tool automatically displays the first candidate; do not generate logo imitations. Generation not yet recorded as completed."
-      }
+      },
+      "pending_asset": {
+        "path": "assets/news/rosseti-northwest.webp",
+        "git_blob_sha": null,
+        "sha256_if_available": "6d7a7c108ce16cb59ac57dee81311b7491fedfc239d1293758c0130bd4927a3b",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 286626,
+        "format": "webp",
+        "alt": "Линии электропередачи в северном хвойном лесу на рассвете",
+        "derivative_paths": [],
+        "owner_acceptance": {
+          "date": "2026-12-04",
+          "generation_id": "news-rosseti-northwest-g02",
+          "accepted": true,
+          "source_file_id": "file_0000000061cc8210b2789b230980b5bd"
+        },
+        "transfer_status": "local_master_prepared_not_uploaded",
+        "source_original": {
+          "filename": "rosseti-northwest-g02.png",
+          "source_file_id": "file_0000000061cc8210b2789b230980b5bd",
+          "width": 1672,
+          "height": 941,
+          "byte_size": 2381390,
+          "sha256": "20623dbd631631fdafe989fe887bf865bb3137c7bbc4b6ae98848323ce148c4f"
+        },
+        "local_master_filename": "rosseti-northwest.webp",
+        "note": "Принят g02. Прямое наложение оригинального Phantom SVG подтверждено; правый знак оставлен как в g01 по решению владельца, точность не подтверждена. WebP с минимальным кропом до 16:9, без визуальной ретуши."
+      },
+      "owner_exceptions": [
+        {
+          "date": "2026-12-04",
+          "scope": "N10 only",
+          "rule": "Владелец принял g02; не переделывать.",
+          "limitations": "Знак Россети не заменён оригиналом, LOGO_QA не подтверждён."
+        }
+      ]
     }
   ],
   "brand_references": {
