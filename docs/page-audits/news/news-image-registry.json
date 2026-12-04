@@ -18159,7 +18159,7 @@
         "https://mdis.ru/news/fantom-5/"
       ],
       "expected_asset": "assets/news/phantom-52.webp",
-      "status": "ideas_offered",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-phantom-52-r01",
@@ -18385,8 +18385,148 @@
           ]
         }
       ],
-      "selected": null,
-      "generations": [],
+      "selected": {
+        "round_id": "news-phantom-52-r01",
+        "number": 3,
+        "idea_id": "news-phantom-52-r01-3",
+        "fingerprint": {
+          "scene_type": "mechanical_interoperation_metaphor_photo",
+          "environment": "industrial_studio_surface",
+          "main_subject": "two_meshing_steel_gears",
+          "secondary_subjects": [
+            "contact_of_gear_teeth"
+          ],
+          "metaphor": "software_on_operating_system",
+          "composition": "single_pair_of_meshing_gears",
+          "camera_angle": "high_three_quarter_macro",
+          "shot_scale": "macro_detail",
+          "lighting": "raking_studio_light",
+          "palette": "steel_graphite_blue",
+          "logo_placement": "negative_space_original_overlays",
+          "logo_entities": [
+            "Phantom",
+            "Astra Linux"
+          ],
+          "visual_formula": "meshing gears as OS application relationship"
+        }
+      },
+      "generations": [
+        {
+          "id": "news-phantom-52-g01",
+          "created_at": "2026-12-04",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "mechanical_interoperation_metaphor_photo",
+            "environment": "dark_brushed_metal_surface",
+            "main_subject": "two_meshing_steel_gears",
+            "secondary_subjects": [
+              "contact_of_gear_teeth"
+            ],
+            "metaphor": "software_on_operating_system",
+            "composition": "diagonal_pair_meshing",
+            "camera_angle": "high_three_quarter_macro",
+            "shot_scale": "macro_detail",
+            "lighting": "raking_studio_light",
+            "palette": "steel_graphite_blue",
+            "logo_placement": "opposite_corners",
+            "logo_entities": [
+              "Phantom (incorrect generated mark)",
+              "Astra Linux (unverified generated mark)"
+            ],
+            "visual_formula": "meshing gears as OS application relationship"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_0000000006f08210ad238b7a2bada184",
+            "generation_id": "acf00311-219b-475f-a540-20da163a7960",
+            "sha256": "b7a770d78fcc4cb3a19d3908440469cbff06ee14761ec9f4da2b1ab6935cf04f",
+            "filename": "интеграция_стальных_шестерён.png"
+          },
+          "review": "Owner requested logos directly on gears and no invented Phantom mark."
+        },
+        {
+          "id": "news-phantom-52-g02",
+          "created_at": "2026-12-04",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "mechanical_interoperation_metaphor_photo",
+            "environment": "dark_brushed_metal_surface",
+            "main_subject": "two_meshing_steel_gears",
+            "secondary_subjects": [
+              "contact_of_gear_teeth"
+            ],
+            "metaphor": "software_on_operating_system",
+            "composition": "diagonal_pair_meshing",
+            "camera_angle": "high_three_quarter_macro",
+            "shot_scale": "macro_detail",
+            "lighting": "raking_studio_light",
+            "palette": "steel_graphite_blue",
+            "logo_placement": "on_front_faces_of_gears",
+            "logo_entities": [
+              "Phantom (generated approximation)",
+              "Astra Linux (generated approximation)"
+            ],
+            "visual_formula": "meshing gears as OS application relationship"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_00000000c1a48210a6e4382df1a35609",
+            "generation_id": "16c78253-d266-4b58-ad02-c4f13e427bf2",
+            "sha256": "25600e02104c6a996efab9da433c12d92fcb6d45cbd66a271af51ed5497ea35b",
+            "filename": "стальные_шестерни_с_логотипами_phantom_и_astra_lin.png"
+          },
+          "review": "Owner objected: «не придумывай лого»."
+        },
+        {
+          "id": "news-phantom-52-g03",
+          "created_at": "2026-12-04",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "mechanical_interoperation_metaphor_photo",
+            "environment": "dark_brushed_metal_surface",
+            "main_subject": "two_meshing_steel_gears",
+            "secondary_subjects": [
+              "contact_of_gear_teeth"
+            ],
+            "metaphor": "software_on_operating_system",
+            "composition": "diagonal_pair_meshing",
+            "camera_angle": "high_three_quarter_macro",
+            "shot_scale": "macro_detail",
+            "lighting": "raking_studio_light",
+            "palette": "steel_graphite_blue",
+            "logo_placement": "on_front_faces_of_gears",
+            "logo_entities": [
+              "Phantom (original owner SVG)",
+              "Astra Linux (historical gray vector from third-party repo)"
+            ],
+            "visual_formula": "meshing gears as OS application relationship"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_00000000d44482108028c11b40457822",
+            "filename": "phantom-52-g03.png",
+            "sha256": "9d8a3ad75d22ec33c164511e76581847d3180e8b865ce8a4469391f095c80b09",
+            "width": 1672,
+            "height": 941,
+            "byte_size": 2009617,
+            "format": "PNG"
+          },
+          "review": "Awaiting acceptance. Both marks locally removed by mask/inpainting and replaced with directly rasterized SVG sources, perspective compression and slight rotation. Pixel comparison found zero changes outside logo regions. Phantom original exact SHA verified; Astra geometry visually matches historical outlined rectangular logo with top star from Forbes image, gray version from third-party repository; exact official source and rights not established.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+              "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED",
+              "rights_status": "owner_supplied"
+            },
+            {
+              "entity": "Astra Linux",
+              "source_url": "https://github.com/KseniaAly/Proton/blob/81731cee3aa8b587f5b5b744b433fa4422b50ccb/public/img/astra-linux.svg",
+              "git_blob_sha": "18b40cfccfde4cbde1e36176eadd440f43ae10eb",
+              "source_sha256": "ac5c4c5a79ed9415f75538a8466cea71d8ae4d13b8ec0dfad7011fa8b2005a99",
+              "visual_reference": "https://cdn.forbes.ru/forbes-static/new/2024/02/Astra-Linux-copy-65d4b144067f3.jpg",
+              "accuracy_status": "DIRECT_THIRD_PARTY_VECTOR_COMPOSITE_HISTORICAL_GEOMETRY_MATCH_OFFICIAL_SOURCE_NOT_VERIFIED",
+              "rights_status": "not_established"
+            }
+          ]
+        }
+      ],
       "approved_asset": null,
       "similarity_review": {
         "prior_selected_count": 14,
