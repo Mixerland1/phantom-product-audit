@@ -30,7 +30,7 @@
 | 3 | `news-aviaton` | `assets/news/aviaton.webp` | approved_pending_asset |
 | 4 | `news-cross` | `assets/news/cross.webp` | approved_pending_asset |
 | 5 | `news-goodwin-eltex` | `assets/news/goodwin-eltex.webp` | approved_pending_asset |
-| 6 | `news-siprec-protei` | `assets/news/siprec-protei.webp` | generated (g01 rejected; revision awaiting choice) |
+| 6 | `news-siprec-protei` | `assets/news/siprec-protei.webp` | ideas_offered |
 | 7 | `news-monitoring` | `assets/news/monitoring.webp` | not_started |
 | 8 | `news-eltex-phones` | `assets/news/eltex-phones.webp` | not_started |
 | 9 | `news-voip-trial` | `assets/news/voip-trial.webp` | not_started |
@@ -71,4 +71,4 @@
 
 ## Контрольная точка 04.12.2026
 
-Сессия завершена. [Handoff и карта файлов](NEWS_IMAGE_HANDOFF_2026-12-04.md): 5/33 приняты, 0/33 бинарных мастеров подтверждены в GitHub. Архив из пяти утверждённых мастеров и четырёх исходников логотипов создан и проверен; в GitHub не загружен. Следующая новость N06 `news-siprec-protei`: идея r01-1 выбрана, оптическая сцена g01 отвергнута; ожидается согласование коррекции «Разговор и его копия».
+Сессия завершена. [Handoff и карта файлов](NEWS_IMAGE_HANDOFF_2026-12-04.md): 5/33 приняты, 0/33 бинарных мастеров подтверждены в GitHub. Архив из пяти утверждённых мастеров и четырёх исходников логотипов создан и проверен; в GitHub не загружен. Следующая новость N06 `news-siprec-protei`: оптическая сцена g01 и коррекция с людьми отвергнуты; новый раунд r02 из пяти идей без людей и мелких объектов ожидает выбора.
