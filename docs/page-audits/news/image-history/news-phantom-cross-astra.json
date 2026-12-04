@@ -6,7 +6,7 @@
     "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
   ],
   "expected_asset": "assets/news/phantom-cross-astra.webp",
-  "status": "ideas_offered",
+  "status": "generated",
   "rounds": [
     {
       "round_id": "news-phantom-cross-astra-r01",
@@ -244,8 +244,134 @@
       ]
     }
   ],
-  "selected": null,
-  "generations": [],
+  "selected": {
+    "round_id": "news-phantom-cross-astra-r01",
+    "number": 2,
+    "idea_id": "news-phantom-cross-astra-r01-2",
+    "fingerprint": {
+      "scene_type": "brand_placard_still_life",
+      "environment": "minimal_light_studio",
+      "main_subject": "three_freestanding_placards",
+      "secondary_subjects": [],
+      "metaphor": "software_stack_as_three_components",
+      "composition": "three_placards_horizontal",
+      "camera_angle": "front_eye_level",
+      "shot_scale": "medium_still_life",
+      "lighting": "soft_studio",
+      "palette": "white_graphite_blue",
+      "logo_placement": "placard_faces",
+      "logo_entities": [
+        "Phantom",
+        "Astra Linux",
+        "PostgreSQL"
+      ],
+      "visual_formula": "three separate placards for software components"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-phantom-cross-astra-g01",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "brand_placard_still_life",
+        "environment": "minimal_light_studio",
+        "main_subject": "three_freestanding_placards",
+        "secondary_subjects": [],
+        "metaphor": "software_stack_as_three_components",
+        "composition": "three_placards_horizontal",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "medium_still_life",
+        "lighting": "soft_studio",
+        "palette": "white_graphite_blue",
+        "logo_placement": "placard_faces",
+        "logo_entities": [
+          "Phantom (generated approximation)",
+          "Astra Linux (unverified generated)",
+          "PostgreSQL (unverified generated)"
+        ],
+        "visual_formula": "three freestanding matte branded placards"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000aff08210ab4058bbb3c0b363",
+        "generation_id": "fe6cf94d-aa16-443c-adcc-317d84ebdc9f"
+      },
+      "review": "Owner: «лого фантома смазано». Incorrect generated symbol; no direct compositing.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "Astra Linux",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "PostgreSQL",
+          "accuracy_status": "LOGO_QA_FAIL"
+        }
+      ]
+    },
+    {
+      "id": "news-phantom-cross-astra-g02",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "brand_placard_still_life",
+        "environment": "minimal_light_studio",
+        "main_subject": "three_freestanding_placards",
+        "secondary_subjects": [],
+        "metaphor": "software_stack_as_three_components",
+        "composition": "three_placards_horizontal",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "medium_still_life",
+        "lighting": "soft_studio",
+        "palette": "white_graphite_blue",
+        "logo_placement": "placard_faces",
+        "logo_entities": [
+          "Phantom (original SVG direct overlay)",
+          "Astra Linux (unverified generated)",
+          "PostgreSQL (unverified generated)"
+        ],
+        "visual_formula": "three freestanding matte branded placards"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000af9882109787ddd7e7459b0d",
+        "filename": "phantom-cross-astra-g02.png",
+        "sha256": "6e2723f1c7b0a00dfeb9a91439d216ca442d4908ddeb42c1112b7595d601f519"
+      },
+      "review": "Precise correction requested for Phantom logo. Removed generated logo only, directly rendered owner SVG, retained Cross text and other placards. Pixels outside bbox x91–528 y381–537 unchanged. Await owner decision; other marks generated, not verified.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand_logo",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "f194adce25a56d523da240fbc36ae40948fdd2d8",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "SVG rasterized with CairoSVG and proportional high-resolution downsample, directly alpha-composited",
+          "placement_region": "left placard x96 y396 width423 height103",
+          "output_verification": "Seven bars, original paths and colors, unchanged pixels outside correction bbox",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Astra Linux",
+          "accuracy_status": "LOGO_QA_FAIL",
+          "note": "Generated, not verified or replaced in requested correction"
+        },
+        {
+          "entity": "PostgreSQL",
+          "accuracy_status": "LOGO_QA_FAIL",
+          "note": "Generated, not verified or replaced in requested correction"
+        }
+      ]
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 69,

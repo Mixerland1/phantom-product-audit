@@ -2083,12 +2083,79 @@
         "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
       ],
       "expected_asset": "assets/news/phantom-cross-astra.webp",
-      "status": "ideas_offered",
+      "status": "generated",
       "history": "docs/page-audits/news/image-history/news-phantom-cross-astra.json",
-      "selected_id": null,
+      "selected_id": "news-phantom-cross-astra-r01-2",
       "accepted_generation": null,
       "master": null,
-      "used": []
+      "used": [
+        [
+          [
+            "news-phantom-cross-astra-r01-2"
+          ],
+          "brand_placard_still_life",
+          "minimal_light_studio",
+          "three_freestanding_placards",
+          [],
+          "software_stack_as_three_components",
+          "three_placards_horizontal",
+          "front_eye_level",
+          "medium_still_life",
+          "soft_studio",
+          "white_graphite_blue",
+          "placard_faces",
+          [
+            "Phantom",
+            "Astra Linux",
+            "PostgreSQL"
+          ],
+          "three separate placards for software components"
+        ],
+        [
+          [
+            "news-phantom-cross-astra-g01"
+          ],
+          "brand_placard_still_life",
+          "minimal_light_studio",
+          "three_freestanding_placards",
+          [],
+          "software_stack_as_three_components",
+          "three_placards_horizontal",
+          "front_eye_level",
+          "medium_still_life",
+          "soft_studio",
+          "white_graphite_blue",
+          "placard_faces",
+          [
+            "Phantom (generated approximation)",
+            "Astra Linux (unverified generated)",
+            "PostgreSQL (unverified generated)"
+          ],
+          "three freestanding matte branded placards"
+        ],
+        [
+          [
+            "news-phantom-cross-astra-g02"
+          ],
+          "brand_placard_still_life",
+          "minimal_light_studio",
+          "three_freestanding_placards",
+          [],
+          "software_stack_as_three_components",
+          "three_placards_horizontal",
+          "front_eye_level",
+          "medium_still_life",
+          "soft_studio",
+          "white_graphite_blue",
+          "placard_faces",
+          [
+            "Phantom (original SVG direct overlay)",
+            "Astra Linux (unverified generated)",
+            "PostgreSQL (unverified generated)"
+          ],
+          "three freestanding matte branded placards"
+        ]
+      ]
     },
     {
       "sequence": 19,
