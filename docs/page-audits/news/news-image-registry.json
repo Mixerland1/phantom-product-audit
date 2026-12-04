@@ -8327,7 +8327,7 @@
         "https://mdis.ru/news/zapis-ip-telefonii-besplatno/"
       ],
       "expected_asset": "assets/news/voip-trial.webp",
-      "status": "selected",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-voip-trial-r01",
@@ -8590,6 +8590,97 @@
             "logo_qa": "LOGO_QA_FAIL",
             "visual_observation": "Часы и гарнитура; фиолетовый знак не соответствует исходнику Phantom."
           }
+        },
+        {
+          "id": "news-voip-trial-g02",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Попытка генеративной коррекции: добавлена звуковая волна, но изменены часы, цвет, ракурс и добавлен телефон; знак снова неверный. Использован только извлечённый фрагмент волны в составном результате g03.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "hourglass_headset_still_life",
+            "environment": "cool_office",
+            "main_subject": "hourglass_and_headset",
+            "secondary_subjects": [
+              "blue_sand",
+              "generic_phone",
+              "headset",
+              "audio_waveform"
+            ],
+            "metaphor": "time_limited_voip_trial",
+            "composition": "two_objects_asymmetric_side_by_side",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "large_still_life",
+            "lighting": "natural_window_light",
+            "palette": "cool_blue",
+            "logo_placement": "top_left",
+            "logo_entities": [
+              "Phantom (incorrect blue mark)"
+            ],
+            "visual_formula": "time_limited_voip_trial"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "e215d277-2065-4df5-b2d4-63f3e41a0095",
+            "conversation_file_id": "file_00000000a7f0821094b073fab0fce858",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": null,
+            "decision": "not_proposed_for_acceptance_composition_drift",
+            "reviewed_at": "2026-12-04",
+            "logo_qa": "LOGO_QA_FAIL",
+            "visual_observation": "Редактор изменил композицию больше разрешённого; не использовать в качестве мастера."
+          }
+        },
+        {
+          "id": "news-voip-trial-g03",
+          "created_at": "2026-12-04",
+          "derived_from": [
+            "news-voip-trial-g01",
+            "news-voip-trial-g02"
+          ],
+          "prompt_summary": "Негенеративная коррекция исходного кадра g01 в согласованных областях: извлечена звуковая волна из g02, наложена на стену; неверный знак удалён локально, настоящий Phantom наложен из SVG.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "hourglass_headset_still_life",
+            "environment": "warm_minimal_studio",
+            "main_subject": "hourglass_and_headset",
+            "secondary_subjects": [
+              "sand_stream",
+              "generic_headset",
+              "blue_background_audio_waveform"
+            ],
+            "metaphor": "time_limited_voip_trial",
+            "composition": "two_objects_asymmetric_side_by_side",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "large_still_life",
+            "lighting": "natural_window_light",
+            "palette": "warm_ivory_graphite",
+            "logo_placement": "lower_right",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "golden hourglass and headset with blue background waveform and original Phantom mark"
+          },
+          "result_locator_if_verified": {
+            "conversation_file_id": "file_0000000020a0821092426a804bbc16c1",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": null,
+            "decision": "awaiting_owner_acceptance",
+            "reviewed_at": "2026-12-04",
+            "logo_qa": "LOGO_QA_PASS",
+            "visual_observation": "Сохранён исходный кадр; добавлена волна на заднем плане и заменён знак. SVG соответствует git blob; проверена миниатюра.",
+            "technical_check": "PNG 1672×941, 1608197 байт, SHA256 35bc8dd8bcd83bf9026a5105af8065ea1a408ff8e5d8c60aeb175a9a4a1233cc; WebP 1600×900, 108970 байт, SHA256 6c2333a7e8c212b80a00bf52b10d6794e6deb9c16601bc833fb00abe35506101. Бинарный файл не загружен в GitHub."
+          },
+          "logos": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+              "placement_method": "CairoSVG proportional rasterization and alpha composite",
+              "accuracy_status": "LOGO_QA_PASS"
+            }
+          ]
         }
       ],
       "approved_asset": null,
@@ -9380,7 +9471,7 @@
         {
           "generation_id": "news-voip-trial-g01",
           "created_at": "2026-12-04",
-          "status": "selected",
+          "status": "generated",
           "selected": 1,
           "options": [
             {
@@ -9389,7 +9480,8 @@
               "concept": "Сохранить часы, гарнитуру, свет и композицию. Добавить мягкую крупную звуковую волну на заднем плане; заменить неверный фиолетовый знак на оригинальный Phantom с красной волной из assets/news/_references/phantom-owner.svg."
             }
           ],
-          "constraints": "Только два изменения по явному запросу владельца. Не менять композицию. Не выдавать сгенерированный знак за оригинал. Стоп после показа исправленного кадра."
+          "constraints": "Только два изменения по явному запросу владельца. Не менять композицию. Не выдавать сгенерированный знак за оригинал. Стоп после показа исправленного кадра.",
+          "result_generation_id": "news-voip-trial-g03"
         }
       ]
     }
