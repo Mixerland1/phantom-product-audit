@@ -12,7 +12,7 @@
         "https://mdis.ru/news/mtskrs-fantom-vashi-peregovory-teper-v-tekste/"
       ],
       "expected_asset": "assets/news/asr.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "rounds": [
         {
           "round_id": "news-asr-r01",
@@ -549,40 +549,26 @@
             "github_asset": null
           },
           "review": {
-            "owner_acceptance": null,
-            "decision": "awaiting_owner_review",
+            "owner_acceptance": true,
+            "decision": "approved_by_owner_pending_asset",
             "visual_observation": "Отраслевой контекст исправлен; генератор изменил формулировки диалога на условный пример про блок и параметры, добавил фон электростанции. Это не реальная запись и не скриншот продукта; разметка по ролям и времени не подтверждена источником.",
-            "technical_check": "Локальный PNG проверен: 1671×941, 1792718 байт, SHA256 658b412b0dd47ce8b6d37615a98c4bb540bda9214c06e5a0768562eadd601c48. Целевой WebP и точное наложение оригинального логотипа ещё не подготовлены."
+            "technical_check": "Подготовлен мастер WebP 1600×900, 154820 байт, точный растровый логотип владельца наложен на прежнее место; SHA256 8bb5a284d29d29d7dd4d9ccf7e85b85a8bb4fbef84f50c2ad426df7bbbce4050. Локальный файл asr.webp; бинарная передача в GitHub недоступна через текущий файловый мост.",
+            "owner_feedback": "Сохраним этот вариант, остальные не сохраняй. Логотип не потеряй. Давай следующую.",
+            "reviewed_at": "2026-12-04"
           },
           "logos": [
             {
               "entity": "МДИС",
               "official_page_url": "https://mdis.ru/",
               "asset_url": null,
-              "verified_at": null,
-              "version": "Предоставленные владельцем файлы logo.webp и logo(1).svg",
-              "extraction_method": "Owner supplied references; generated approximation, not exact overlay",
-              "placement_method": "generated_with_visual_reference",
-              "accuracy_status": "reference_supplied_not_exact_overlay",
+              "verified_at": "2026-12-04",
+              "version": "owner_supplied_webp",
+              "extraction_method": "Прямое использование оригинального RGBA WebP владельца",
+              "placement_method": "Пропорциональный ресайз и точное альфа-наложение на место прежнего знака",
+              "accuracy_status": "exact_source_overlay_visual_check_pass",
               "rights_status": "owner_supplied_reference",
               "omission_reason": null,
-              "source_files": [
-                {
-                  "name": "logo.webp",
-                  "conversation_file_id": "file_000000000878821094e52cd5867c474a",
-                  "sha256": "d29fdc1dae5881421e4b9659b871003a0c8f33294de56e057ac0886b74e33ca8",
-                  "width": 2048,
-                  "height": 915,
-                  "byte_size": 22772
-                },
-                {
-                  "name": "logo(1).svg",
-                  "conversation_file_id": "file_000000006f008210bed6cd147facd75f",
-                  "sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
-                  "byte_size": 3483
-                }
-              ],
-              "notes": "Растровый знак и SVG имеют разные пропорции; предпочтителен исходный logo.webp, точное наложение ещё не выполнено. Исходники не загружены в GitHub."
+              "reference_svg_path": "assets/news/_references/mdis-owner.svg"
             }
           ]
         }
@@ -722,7 +708,409 @@
           "scope": "news-asr only",
           "rule": "Осмысленный текст внутри экрана разрешён по запросу владельца. Не переносить исключение на прочие новости автоматически."
         }
-      ]
+      ],
+      "pending_asset": {
+        "path": "assets/news/asr.webp",
+        "git_blob_sha": null,
+        "sha256_if_available": "8bb5a284d29d29d7dd4d9ccf7e85b85a8bb4fbef84f50c2ad426df7bbbce4050",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 154820,
+        "format": "webp",
+        "alt": "Иллюстрация преобразования аудиозаписи диспетчерских переговоров электростанции в текст",
+        "derivative_paths": [],
+        "owner_acceptance": {
+          "date": "2026-12-04",
+          "generation_id": "news-asr-g05",
+          "accepted": true
+        },
+        "transfer_status": "local_master_prepared_not_uploaded",
+        "note": "Условный пример расшифровки, не интерфейс Фантом. При публикации обозначить иллюстративность вне изображения. Отвергнутые бинарные варианты не добавлять."
+      }
+    },
+    {
+      "news_id": "news-minprom",
+      "sequence": 2,
+      "title": "МЦКРС «Фантом» внесён в реестр Минпромторга",
+      "source_urls": [
+        "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/"
+      ],
+      "expected_asset": "assets/news/minprom.webp",
+      "status": "ideas_offered",
+      "rounds": [
+        {
+          "round_id": "news-minprom-r01",
+          "created_at": "2026-12-04",
+          "source_evidence": {
+            "official_page_url": "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/",
+            "verified_at": "2026-12-04",
+            "summary": "МЦКРС «Фантом» внесён в реестр промышленной продукции Минпромторга. Реестровый номер 10838442, дата выдачи заключения 21.05.2026, срок действия до 20.05.2029. Даты события не год публикации."
+          },
+          "ideas": [
+            {
+              "id": "news-minprom-r01-1",
+              "number": 1,
+              "title": "Оборудование и реестр",
+              "concept": "Реальная подтверждённая фотография стойки или аппаратного блока «Фантом» рядом с закрытой нейтральной папкой и закладкой. Съёмка в три четверти на светлом столе, крупный план. Фирменный знак «Фантом» рядом с оборудованием, только из проверенного источника.",
+              "fingerprint": {
+                "scene_type": "product_still_life",
+                "environment": "neutral_studio",
+                "main_subject": "verified_phantom_equipment",
+                "secondary_subjects": [
+                  "plain_folder",
+                  "bookmark"
+                ],
+                "metaphor": "product_entered_registry",
+                "composition": "product_and_folder_diagonal",
+                "camera_angle": "three_quarter",
+                "shot_scale": "medium_close",
+                "lighting": "soft_daylight",
+                "palette": "neutral_gray_red",
+                "logo_placement": "editorial_overlay_near_product",
+                "logo_entities": [
+                  "Фантом"
+                ],
+                "visual_formula": "verified product with registry folder"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Фантом",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "existing_repository_logo_pending_visual_check",
+                  "extraction_method": null,
+                  "placement_method": "editorial_overlay_near_product",
+                  "accuracy_status": "pending_placement_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": "assets/logos/phantom.svg",
+                  "omission_reason": null
+                }
+              ],
+              "differentiation": "Не монитор и не расшифровка; предметный образ зарегистрированного изделия.",
+              "risk": "Если подтверждённое фото модели недоступно, не генерировать фиктивную модель; подобрать нейтральный вариант."
+            },
+            {
+              "id": "news-minprom-r01-2",
+              "number": 2,
+              "title": "Карточка в картотеке",
+              "concept": "Крупный план открытого металлического ящика картотеки с рядами карточек. Рука помещает одну отличающуюся карточку в предназначенную для неё секцию. На карточке только подлинный знак «Фантом» (как редакционный слой), без реквизитов и печатей. Съёмка с уровня ящика.",
+              "fingerprint": {
+                "scene_type": "documentary_metaphor",
+                "environment": "archive_room",
+                "main_subject": "index_card_and_hand",
+                "secondary_subjects": [
+                  "filing_cabinet",
+                  "index_cards"
+                ],
+                "metaphor": "inclusion_in_catalog",
+                "composition": "depth_of_card_rows",
+                "camera_angle": "low_oblique",
+                "shot_scale": "close",
+                "lighting": "warm_industrial",
+                "palette": "neutral_warm_gray_red",
+                "logo_placement": "single_editorial_brand_on_card",
+                "logo_entities": [
+                  "Фантом"
+                ],
+                "visual_formula": "inserting product into catalog"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Фантом",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "existing_repository_logo_pending_visual_check",
+                  "extraction_method": null,
+                  "placement_method": "single_editorial_brand_on_card",
+                  "accuracy_status": "pending_placement_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": "assets/logos/phantom.svg",
+                  "omission_reason": null
+                }
+              ],
+              "differentiation": "Прямая метафора внесения в список; без экранов, гарнитур и электроэнергетического фона.",
+              "risk": "Карточка условная, не реальный документ Минпромторга."
+            },
+            {
+              "id": "news-minprom-r01-3",
+              "number": 3,
+              "title": "Российское производство",
+              "concept": "Широкая реалистичная фотография нейтрального цеха сборки радиоэлектроники: рабочие места, антистатические коврики, платы. На переднем плане крупная электронная плата, на фоне нерезкие специалисты. Логотип МДИС – отдельный редакционный знак в свободном углу.",
+              "fingerprint": {
+                "scene_type": "industrial_editorial",
+                "environment": "generic_electronics_assembly",
+                "main_subject": "printed_circuit_board",
+                "secondary_subjects": [
+                  "assembly_benches",
+                  "workers"
+                ],
+                "metaphor": "industrial_origin",
+                "composition": "foreground_board_deep_factory",
+                "camera_angle": "eye_level",
+                "shot_scale": "wide",
+                "lighting": "industrial_daylight",
+                "palette": "steel_neutral",
+                "logo_placement": "editorial_overlay_corner",
+                "logo_entities": [
+                  "МДИС"
+                ],
+                "visual_formula": "electronics manufacturing context"
+              },
+              "logos_planned": [
+                {
+                  "entity": "МДИС",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "owner_supplied_reference",
+                  "extraction_method": null,
+                  "placement_method": "editorial_overlay_corner",
+                  "accuracy_status": "pending_placement_verification",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/mdis-owner.svg",
+                  "omission_reason": null
+                }
+              ],
+              "differentiation": "Производственная среда вместо рабочего места диспетчера; акцент на российской промышленной продукции.",
+              "risk": "Не выдавать условный цех за предприятие МДИС или плату за изделие «Фантом»; не утверждать неподтверждённое производство конкретных компонентов."
+            },
+            {
+              "id": "news-minprom-r01-4",
+              "number": 4,
+              "title": "Новая позиция в каталоге",
+              "concept": "Фотореалистичный натюрморт: ряд однотипных нейтральных промышленных контейнеров для электронной аппаратуры на полке, один свободный отсек заполняется новым контейнером с подлинным знаком «Фантом» как редакционным слоем. Фронтальный ракурс, ритм рядов, чёткий смысл включения в общий перечень.",
+              "fingerprint": {
+                "scene_type": "physical_catalog_metaphor",
+                "environment": "neutral_industrial_storage",
+                "main_subject": "new_container_in_shelf",
+                "secondary_subjects": [
+                  "other_neutral_containers"
+                ],
+                "metaphor": "new_entry_in_list",
+                "composition": "repeating_shelf_grid_single_focus",
+                "camera_angle": "frontal",
+                "shot_scale": "medium",
+                "lighting": "even_studio",
+                "palette": "neutral_blue_gray_red",
+                "logo_placement": "editorial_overlay_on_focus_container",
+                "logo_entities": [
+                  "Фантом"
+                ],
+                "visual_formula": "one new item joins catalog"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Фантом",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "existing_repository_logo_pending_visual_check",
+                  "extraction_method": null,
+                  "placement_method": "editorial_overlay_on_focus_container",
+                  "accuracy_status": "pending_placement_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": "assets/logos/phantom.svg",
+                  "omission_reason": null
+                }
+              ],
+              "differentiation": "Физическая пространственная метафора добавления в перечень, без бумажных документов и мониторов.",
+              "risk": "Не имитировать реальные заводские маркировки или отгрузку; контейнеры условные."
+            },
+            {
+              "id": "news-minprom-r01-5",
+              "number": 5,
+              "title": "От предприятия к реестру",
+              "concept": "Редакционный фотоколлаж из двух цельно соединённых сцен: слева нейтральное рабочее место сборки электроники, справа крупный план закрытого архивного тома с выделенной закладкой; между ними визуальная связь через перспективу и свет, не стрелки интерфейса. Малый подлинный знак МДИС/«Фантом» в свободной области.",
+              "fingerprint": {
+                "scene_type": "editorial_diptych",
+                "environment": "assembly_and_archive",
+                "main_subject": "assembly_workspace_and_archive_volume",
+                "secondary_subjects": [
+                  "electronic_components",
+                  "bookmark"
+                ],
+                "metaphor": "industrial_product_to_registry",
+                "composition": "two_scene_photocollage",
+                "camera_angle": "oblique",
+                "shot_scale": "wide",
+                "lighting": "natural_industrial",
+                "palette": "steel_warm_gray",
+                "logo_placement": "editorial_overlay_bottom",
+                "logo_entities": [
+                  "МДИС",
+                  "Фантом"
+                ],
+                "visual_formula": "manufacturing and registry inclusion"
+              },
+              "logos_planned": [
+                {
+                  "entity": "МДИС",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "owner_supplied_reference",
+                  "extraction_method": null,
+                  "placement_method": "editorial_overlay_bottom",
+                  "accuracy_status": "pending_placement_verification",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/mdis-owner.svg",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Фантом",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "existing_repository_logo_pending_visual_check",
+                  "extraction_method": null,
+                  "placement_method": "editorial_overlay_bottom",
+                  "accuracy_status": "pending_placement_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": "assets/logos/phantom.svg",
+                  "omission_reason": null
+                }
+              ],
+              "differentiation": "Двухсценный рассказ о промышленном статусе, в отличие от экранной метафоры ASR.",
+              "risk": "Не изображать конкретный завод, поддельную запись, государственный герб или выдачу сертификата."
+            }
+          ]
+        }
+      ],
+      "selected": null,
+      "generations": [],
+      "approved_asset": null,
+      "similarity_review": {
+        "prior_selected_count": 1,
+        "pairwise": [
+          {
+            "pair": [
+              1,
+              2
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              3
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              3
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              3,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              3,
+              5
+            ],
+            "matching_axes": [
+              "shot_scale"
+            ]
+          },
+          {
+            "pair": [
+              4,
+              5
+            ],
+            "matching_axes": []
+          }
+        ],
+        "prior_comparisons": [
+          {
+            "idea": 1,
+            "prior_generation": "news-asr-g05",
+            "matching_axes": [
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 2,
+            "prior_generation": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior_generation": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior_generation": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior_generation": "news-asr-g05",
+            "matching_axes": []
+          }
+        ],
+        "conclusion": "Все пять различаются; не повторяют ASR (монитор с волной и расшифровкой, гарнитура). Не использовать поддельный реестр, печать, герб, сертификат или неподтверждённую модель оборудования."
+      },
+      "updated_at": "2026-12-04"
     }
-  ]
+  ],
+  "brand_references": {
+    "mdis": {
+      "owner_supplied_svg": {
+        "path": "assets/news/_references/mdis-owner.svg",
+        "git_blob_sha": "27413a3f647a26260954c2c4f9f57c0d68319683",
+        "sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
+        "byte_size": 3483,
+        "source_file_id": "file_000000006f008210bed6cd147facd75f",
+        "source_name": "logo(1).svg"
+      },
+      "owner_supplied_webp": {
+        "source_file_id": "file_000000000878821094e52cd5867c474a",
+        "source_name": "logo.webp",
+        "sha256": "d29fdc1dae5881421e4b9659b871003a0c8f33294de56e057ac0886b74e33ca8",
+        "byte_size": 22772,
+        "width": 2048,
+        "height": 915,
+        "github_path": null
+      },
+      "note": "SVG сохранён побайтно. Растровый оригинал предоставлен владельцем, использован для точного наложения на ASR; SVG и WebP различаются геометрией. Не подменять растровый оригинал SVG без проверки."
+    }
+  }
 }

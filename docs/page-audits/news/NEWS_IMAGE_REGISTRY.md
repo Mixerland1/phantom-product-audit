@@ -21,12 +21,12 @@
 
 ## Текущая очередь
 
-33 материала, 34 исходных URL. Принято 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
+33 материала, 34 исходных URL. Принято владельцем 1/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
 
 | № | ID | Файл | Статус |
 | --- | --- | --- | --- |
-| 1 | `news-asr` | `assets/news/asr.webp` | generated |
-| 2 | `news-minprom` | `assets/news/minprom.webp` | not_started |
+| 1 | `news-asr` | `assets/news/asr.webp` | approved_pending_asset |
+| 2 | `news-minprom` | `assets/news/minprom.webp` | ideas_offered |
 | 3 | `news-aviaton` | `assets/news/aviaton.webp` | not_started |
 | 4 | `news-cross` | `assets/news/cross.webp` | not_started |
 | 5 | `news-goodwin-eltex` | `assets/news/goodwin-eltex.webp` | not_started |
@@ -62,3 +62,7 @@
 ## Проверка целостности
 
 Уникальный news_id; принадлежность manifest; 5 уникальных номеров 1–5 в каждом раунде; selected ссылается на существующую идею; approved требует owner_acceptance и подтверждённый blob, размер и путь; ни одной записи без истории, если она когда-либо генерировалась. Проверять отсутствие дублей файлов между новостями и сходство выбранных отпечатков. Отдельно проверять фактические изображения при их наличии. Реестр не меняет фактический статус страницы, не публикуется на AEZA.
+
+## Референс логотипа владельца
+
+Исходный SVG МДИС: [mdis-owner.svg](../../../assets/news/_references/mdis-owner.svg). Растровый оригинал `logo.webp` указан в JSON по идентификатору файла и SHA-256; в GitHub пока не загружен. ASR принят владельцем, WebP 1600×900 подготовлен локально; ожидает фактической загрузки. Отвергнутые изображения не добавлять в assets.
