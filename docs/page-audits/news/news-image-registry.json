@@ -9766,7 +9766,7 @@
         "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/"
       ],
       "expected_asset": "assets/news/rosseti-northwest.webp",
-      "status": "ideas_offered",
+      "status": "selected",
       "rounds": [
         {
           "round_id": "news-rosseti-northwest-r01",
@@ -10006,7 +10006,32 @@
           ]
         }
       ],
-      "selected": null,
+      "selected": {
+        "round_id": "news-rosseti-northwest-r01",
+        "number": 2,
+        "idea_id": "news-rosseti-northwest-r01-2",
+        "fingerprint": {
+          "scene_type": "landscape_energy_photo",
+          "environment": "generic_northwestern_conifer_landscape",
+          "main_subject": "transmission_pylons",
+          "secondary_subjects": [
+            "forest",
+            "mist"
+          ],
+          "metaphor": "power_grid_industry_context",
+          "composition": "pylons_receding_into_forest",
+          "camera_angle": "elevated_landscape_view",
+          "shot_scale": "panoramic_wide",
+          "lighting": "cold_morning_mist",
+          "palette": "steel_blue_forest_green",
+          "logo_placement": "clear_sky_editorial_overlay",
+          "logo_entities": [
+            "Phantom",
+            "Россети"
+          ],
+          "visual_formula": "northern power transmission corridor"
+        }
+      },
       "generations": [],
       "approved_asset": null,
       "similarity_review": {
@@ -10964,7 +10989,31 @@
         "conclusion": "Все пять различаются по главному объекту, метафоре и композиции; сравнение по зарегистрированным отпечаткам, предыдущие мастера не в GitHub. Не повторять N03, N04, N07 и N09; проверить внешние знаки и доступность исходного оборудования после выбора.",
         "missing_fingerprints": 0
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "generation_preflight": {
+        "date": "2026-12-04",
+        "candidate_id": "news-rosseti-northwest-g01",
+        "comparison": "No shared primary visual axes with 35 previously recorded fingerprints; selected idea 2 retained.",
+        "logos": [
+          {
+            "entity": "Phantom",
+            "reference_path": "assets/news/_references/phantom-owner.svg",
+            "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+            "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+            "asset_access": "SVG text retrieved from GitHub; local compositing before first visible generation unavailable"
+          },
+          {
+            "entity": "Россети",
+            "official_page_url": "https://ar23.rosseti.ru/ru/corporate-governance/board-directors/performance-review-board-directors",
+            "asset_url": "https://ar23.rosseti.ru/images/share/logo-ru.jpg",
+            "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+            "asset_access": "ASSET_ACCESS_BLOCKED: local download failed",
+            "version": "blue corporate round radial emblem and Cyrillic wordmark; parent company, not separate Rosseti North-West PJSC"
+          }
+        ],
+        "generation_instruction": "One clean 16:9 photorealistic northern transmission corridor; pylons, conifer forest and morning mist, reserve clear sky for original marks. No text or generated marks. First automatically shown frame is the sole candidate; stop for owner review before compositing or any correction.",
+        "limitation": "Exact original logo overlay cannot be completed before the image tool automatically displays the first candidate; do not generate logo imitations. Generation not yet recorded as completed."
+      }
     }
   ],
   "brand_references": {
