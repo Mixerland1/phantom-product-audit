@@ -255,6 +255,43 @@
         "branding": "FAIL",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-rosseti-east-training-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_modern_ip_phones_and_recording_server",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_server",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "generated_on_server_front",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "three IP phones send luminous streams toward a central recording server"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000031588210b363a3d9ae3ceca5",
+        "generation_id": "c9105f77-979e-449b-bd50-6f5d828f6cec",
+        "filename": "a_glossy_cinematic_high_tech_network_illustratio.png"
+      },
+      "review": "Owner directed conceptual change to multiple modern phones, luminous arrows toward Phantom server. Visible candidate illustrates centralized recording, not actual network topology. Generic generated chassis and incorrect Phantom mark; direct original photo/SVG overlay not verified. Await owner composition review.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "three IP phones, multiple luminous arrows toward server",
+        "product": "generic illustrative server, not original photo",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
     }
   ],
   "approved_asset": null,
