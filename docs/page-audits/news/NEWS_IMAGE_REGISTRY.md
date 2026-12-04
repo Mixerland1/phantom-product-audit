@@ -36,7 +36,7 @@
 | 9 | `news-voip-trial` | `assets/news/voip-trial.webp` | approved_pending_asset |
 | 10 | `news-rosseti-northwest` | `assets/news/rosseti-northwest.webp` | approved_pending_asset |
 | 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | approved_pending_asset |
-| 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | ideas_offered |
+| 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | generated |
 | 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | not_started |
 | 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | not_started |
 | 15 | `news-phantom-52` | `assets/news/phantom-52.webp` | not_started |
@@ -88,3 +88,6 @@
 
 
 04.12.2026: N11 принят исправленный g02, 11/33; мастер WebP подготовлен, бинарный перенос отложен. N12 – пять концепций предложены.
+
+
+04.12.2026: N12 выбран по фото объекта владельца; g01 – композиция, g02 – ошибочный знак, g03 – исправление точным SVG из чистого g01, ожидается приёмка. В скилле §3.1 добавлено обязательное правило поиска реальных фотографий названных объектов до пяти концепций и запрет генеративной правки логотипа на готовом кадре.

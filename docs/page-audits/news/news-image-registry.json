@@ -12781,7 +12781,7 @@
         "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/"
       ],
       "expected_asset": "assets/news/novovoronezh-npp.webp",
-      "status": "ideas_offered",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-novovoronezh-npp-r01",
@@ -13007,8 +13007,163 @@
           ]
         }
       ],
-      "selected": null,
-      "generations": [],
+      "selected": {
+        "round_id": "news-novovoronezh-npp-r01",
+        "number": 5,
+        "idea_id": "news-novovoronezh-npp-r01-5",
+        "fingerprint": {
+          "scene_type": "communications_window_editorial",
+          "environment": "generic_communications_room_overlooking_industrial_landscape",
+          "main_subject": "dispatcher_microphone",
+          "secondary_subjects": [
+            "user_supplied_novovoronezh_npp_photo_reference",
+            "illustrative_recorder",
+            "headphones"
+          ],
+          "metaphor": "documentary_recording_for_nuclear_energy",
+          "composition": "wide_window_view_microphone_recorder_foreground",
+          "camera_angle": "side_window_eye_level",
+          "shot_scale": "medium_environmental",
+          "lighting": "soft_daylight",
+          "palette": "cool_neutral_blue",
+          "logo_placement": "bottom_left_corner",
+          "logo_entities": [
+            "Phantom"
+          ],
+          "visual_formula": "recognizable Novovoronezh plant reference through illustrative communications room window"
+        },
+        "owner_instruction": "Используй это фото чтоб сделать иллюстрацию; все идеи должны включать реальный объект, если он указан в новости.",
+        "reference": {
+          "file_id": "file_00000000000882108a98a1e371319760",
+          "filename": "image(1).webp",
+          "sha256": "d28a91344481ff61c7642b1741b66ccef56e3d79632550173f61106de0a2ea05",
+          "width": 1920,
+          "height": 1080,
+          "source": "owner identified as Novovoronezh NPP; independent attribution and rights not yet established"
+        }
+      },
+      "generations": [
+        {
+          "id": "news-novovoronezh-npp-g01",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Owner photo reference used for panorama through window; generated room, generic recorder, microphone and headset; no logos.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "communications_window_editorial",
+            "environment": "illustrative_communications_room_with_reference_based_exterior",
+            "main_subject": "plant_view_and_dispatcher_microphone",
+            "secondary_subjects": [
+              "user_supplied_novovoronezh_npp_photo_reference",
+              "illustrative_recorder",
+              "headphones"
+            ],
+            "metaphor": "documentary_recording_for_nuclear_energy",
+            "composition": "wide_window_view_microphone_recorder_foreground",
+            "camera_angle": "side_window_eye_level",
+            "shot_scale": "medium_environmental",
+            "lighting": "natural_window_daylight",
+            "palette": "blue_green_neutral_gray",
+            "logo_placement": "bottom_left_corner",
+            "logo_entities": [],
+            "visual_formula": "recognizable Novovoronezh plant reference through illustrative communications room window"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_00000000ddb48210b3c9ce271716de02",
+            "generation_id": "8ce65e9b-87d2-4d5d-98d9-7b48033a26bb",
+            "sha256": "17dd9dbf2ec63da877a10b829d3b8e4782426e7603e43afac48436f2657ac133",
+            "width": 1672,
+            "height": 941
+          },
+          "review": "Owner liked composition and requested Phantom bottom left. Background based on owner photo, not direct original pixels; no claim of actual dispatch room or equipment.",
+          "logos": []
+        },
+        {
+          "id": "news-novovoronezh-npp-g02",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Attempted generated logo insertion; wrong sign and position.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "communications_window_editorial",
+            "environment": "illustrative_communications_room_with_reference_based_exterior",
+            "main_subject": "plant_view_and_dispatcher_microphone",
+            "secondary_subjects": [
+              "user_supplied_novovoronezh_npp_photo_reference",
+              "illustrative_recorder",
+              "headphones"
+            ],
+            "metaphor": "documentary_recording_for_nuclear_energy",
+            "composition": "wide_window_view_microphone_recorder_foreground",
+            "camera_angle": "side_window_eye_level",
+            "shot_scale": "medium_environmental",
+            "lighting": "natural_window_daylight",
+            "palette": "blue_green_neutral_gray",
+            "logo_placement": "lower_left_over_water",
+            "logo_entities": [
+              "Phantom (incorrect generated mark)"
+            ],
+            "visual_formula": "recognizable Novovoronezh plant reference through illustrative communications room window"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_0000000067d88210911c08e4f5d70338",
+            "generation_id": "7b61adbb-46ac-47aa-920a-97a91a41a569",
+            "sha256": "2ad78245e0e052968169eda39839d0fcdd3fc0a0e3e185be27ec5e6fb573c090",
+            "width": 1672,
+            "height": 941
+          },
+          "review": "Rejected wrong logo, owner requested true logo at bottom left corner, twice as large.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_QA_FAIL"
+            }
+          ]
+        },
+        {
+          "id": "news-novovoronezh-npp-g03",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Deterministic original SVG compositing on clean g01, no generator. 444×108px at x45 y791, 42px bottom margin, original red wave, light wordmark #F3F4F6 for contrast.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "communications_window_editorial",
+            "environment": "illustrative_communications_room_with_reference_based_exterior",
+            "main_subject": "plant_view_and_dispatcher_microphone",
+            "secondary_subjects": [
+              "user_supplied_novovoronezh_npp_photo_reference",
+              "illustrative_recorder",
+              "headphones"
+            ],
+            "metaphor": "documentary_recording_for_nuclear_energy",
+            "composition": "wide_window_view_microphone_recorder_foreground",
+            "camera_angle": "side_window_eye_level",
+            "shot_scale": "medium_environmental",
+            "lighting": "natural_window_daylight",
+            "palette": "blue_green_neutral_gray",
+            "logo_placement": "bottom_left_corner_on_desk",
+            "logo_entities": [
+              "Phantom (original contours, light wordmark)"
+            ],
+            "visual_formula": "recognizable Novovoronezh plant reference through illustrative communications room window"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_0000000007fc8210ad14516d97293f67",
+            "filename": "novovoronezh-npp-g03.png",
+            "sha256": "ab0de25a0d43066b55e31aa89b2eeee39e54bcefeb8addd38e6f2e9fe08fc346",
+            "width": 1672,
+            "height": 941,
+            "byte_size": 2277772,
+            "format": "PNG"
+          },
+          "review": "Awaiting acceptance. Clean g01 used; all pixels outside actual overlay bbox x45–487 y791–898 unchanged. Visually inspected.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+              "placement_method": "CairoSVG rasterization of verified original; light wordmark from repository dark-theme palette; alpha composited",
+              "accuracy_status": "ORIGINAL_CONTOURS_VERIFIED_COLOR_ADAPTED",
+              "rights_status": "owner_supplied"
+            }
+          ]
+        }
+      ],
       "approved_asset": null,
       "similarity_review": {
         "prior_selected_count": 11,
