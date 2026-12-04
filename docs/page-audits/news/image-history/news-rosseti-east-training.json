@@ -427,6 +427,102 @@
         "product": "three exact photo front panels; illustrative rack",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-rosseti-east-training-g06",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_generated_reference_based_ultra_units",
+        "secondary_subjects": [
+          "large_floor_mark"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "rack_centered_without_phones",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "large_generated_floor_mark",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "three centered recorder units with oversized floor mark but missing telephones"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000bde0821098a2f51c251d833d",
+        "generation_id": "4e69a1a4-0e9f-462d-8049-bf10864cf471",
+        "filename": "a_highly_detailed_cinematic_studio_like_tech_pro.png",
+        "sha256": "7d94965ece7eb33ff17a86fd341a82248dfaa1032d6772a3e094ee7ba35fa12f",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Generated edit incorrectly removed telephones and changed rack/brand. Rejected by QA; restore g05.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "FAIL",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g07",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_three_original_ultra_front_panels_in_illustrative_rack",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_server",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "oversized_original_svg_under_floor_perspective_partially_cropped",
+        "logo_entities": [
+          "Phantom (original SVG; light wordmark adaptation)"
+        ],
+        "visual_formula": "three phones and luminous arrows toward three original Ultra front panels; oversized original Phantom mark beneath glass partially occluded and cropped"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000a41482109a1c875de3379b0c",
+        "filename": "news-30-large-glass-logo.png",
+        "sha256": "b065b915093fca772525e62c12ee1f71dad7091ae38aa5edaf26ae369b823adf",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner requested logo across whole glass floor; partial cropping acceptable. Restored g05 and removed old small floor mark locally via masked inpainting; directly rasterized exact Phantom SVG, light wordmark adaptation, perspective projected quadrilateral spanning foreground, translucent modulation and telephone occlusion mask. Preview checked. Three original Ultra front-panel composites and arrows retained. Await acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom Ultra",
+          "repository_path": "assets/products/phantom-ultra-20261117.webp",
+          "pinned_ref": "383b693dba4ba4c14a68736f2751ba93701977df",
+          "git_blob_sha": "413b2489b2f9c97a6cfb1a1350605063751d67fa",
+          "source_sha256": "115faea697399e169e266d5e1448a925ec665cda536af5545dbd3a6208e8e4b8",
+          "source_file_id": "file_0000000091a08210a545561b78d250f5",
+          "placement_method": "Direct crop of original front panel, perspective projected into each of three rack bays, cool lighting adaptation",
+          "accuracy_status": "DIRECT_PHOTO_FRONT_PANEL_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Phantom",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "placement_method": "Direct SVG rasterization, light wordmark adaptation, oversized floor perspective projection, translucency and occlusion mask",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED_WITH_COLOR_ADAPTATION",
+          "placement_region": "foreground glass floor; intentional clipping"
+        }
+      ],
+      "qa": {
+        "branding": "direct original SVG geometry, perspective and color adapted",
+        "product": "three original photo front panels retained; illustrative rack",
+        "owner_acceptance": null
+      }
     }
   ],
   "approved_asset": null,
