@@ -2011,7 +2011,7 @@
         "https://mdis.ru/news/fantom-5-5-0/"
       ],
       "expected_asset": "assets/news/cross.webp",
-      "status": "generated",
+      "status": "selected",
       "rounds": [
         {
           "round_id": "news-cross-r01",
@@ -2367,15 +2367,16 @@
             "github_asset": null
           },
           "review": {
-            "owner_acceptance": null,
-            "decision": "awaiting_owner_review",
+            "owner_acceptance": false,
+            "decision": "revision_requested",
             "visual_observation": "Две стеклянные пластины передают программные слои. Генератор добавил лишний монитор с версиями, знак МДИС и номер версии на стекле; логотипы Phantom и Astra Linux искажены. Не соответствует стандарту оригинальных логотипов и отсутствия лишних надписей; перед окончательной приёмкой нужна коррекция либо явное решение владельца. Технические параметры оригинала и WebP не проверены.",
             "blockers": [
               "Точный оригинальный знак Astra Linux недоступен",
               "Неверные сгенерированные логотипы",
               "Лишние надписи и знак МДИС",
               "Нет утверждения владельца и файла в GitHub"
-            ]
+            ],
+            "owner_feedback": "Исправь скилл и потом сделай нормальную иллюстрацию. Не использовать выдуманный логотип Phantom."
           },
           "logos": [
             {
@@ -2830,6 +2831,11 @@
           "status": "official download page found, direct original bytes unavailable; visual reference not proof of exact geometry",
           "rights_status": "RIGHTS_REVIEW"
         }
+      },
+      "correction": {
+        "status": "selected",
+        "instruction": "Сохранить две стеклянные пластины, убрать все сгенерированные логотипы, номер версии и монитор с надписями. Накладывать оригиналы отдельным негenerative этапом. Phantom: assets/logos/phantom-black.svg. Astra Linux: официальный пресс-кит; при отсутствии исходных байтов оставить место пустым и указать LOGO_SOURCE_BLOCKED.",
+        "selected_at": "2026-12-04"
       }
     }
   ],
