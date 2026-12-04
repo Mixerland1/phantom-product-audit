@@ -21,15 +21,15 @@
 
 ## Текущая очередь
 
-33 материала, 34 исходных URL. Принято владельцем 3/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
+33 материала, 34 исходных URL. Принято владельцем 4/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
 
 | № | ID | Файл | Статус |
 | --- | --- | --- | --- |
 | 1 | `news-asr` | `assets/news/asr.webp` | approved_pending_asset |
 | 2 | `news-minprom` | `assets/news/minprom.webp` | approved_pending_asset |
 | 3 | `news-aviaton` | `assets/news/aviaton.webp` | approved_pending_asset |
-| 4 | `news-cross` | `assets/news/cross.webp` | generated |
-| 5 | `news-goodwin-eltex` | `assets/news/goodwin-eltex.webp` | not_started |
+| 4 | `news-cross` | `assets/news/cross.webp` | approved_pending_asset |
+| 5 | `news-goodwin-eltex` | `assets/news/goodwin-eltex.webp` | ideas_offered |
 | 6 | `news-siprec-protei` | `assets/news/siprec-protei.webp` | not_started |
 | 7 | `news-monitoring` | `assets/news/monitoring.webp` | not_started |
 | 8 | `news-eltex-phones` | `assets/news/eltex-phones.webp` | not_started |

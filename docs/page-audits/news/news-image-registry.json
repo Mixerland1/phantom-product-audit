@@ -2011,7 +2011,7 @@
         "https://mdis.ru/news/fantom-5-5-0/"
       ],
       "expected_asset": "assets/news/cross.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "rounds": [
         {
           "round_id": "news-cross-r01",
@@ -2498,15 +2498,17 @@
             "generation_id": "f7728580-533a-4e3a-8cda-7d8b6cf712e6",
             "conversation_file_id": "file_0000000042f08210a2296e34740ccd0d",
             "local_preview_filename": "cross-5.5.0-preview.webp",
-            "github_asset": null
+            "github_asset": null,
+            "final_file_id": "file_00000000e0e08210931de77d9cfb4004"
           },
           "review": {
-            "owner_acceptance": null,
-            "decision": "blocked_pending_original_astra_logo",
-            "owner_feedback": "Сейчас лого верный, но должен выглядеть непосредственно на стекле; вернуть Astra Linux и 5.5.0.",
+            "owner_acceptance": true,
+            "decision": "approved_by_owner_pending_asset",
+            "owner_feedback": "оставляем этот и переходим к следующему; именно вот этот финальный (указанное пользователем изображение)",
             "visual_observation": "Верхний знак из сгенерированного кадра удалён ретушью и заменён точным исходным SVG владельца, спроецирован на плоскость стекла; номер 5.5.0 сохранён. Нижний знак пока генеративный, не оригинал. Не считать готовым мастером, LOGO_SOURCE_BLOCKED / LOGO_QA_FAIL до замены Astra Linux.",
             "technical_check": "Локальный WebP 1600×900, 142104 байт, SHA256 76c575ac9b380bc95437170d2d7a8fa2d928f050c5fe6202cc152bd25d0d85e8.",
-            "logo_qa": "LOGO_SOURCE_BLOCKED"
+            "logo_qa": "OWNER_ACCEPTED_EXCEPTION_ASTRA_UNVERIFIED",
+            "reviewed_at": "2026-12-04"
           },
           "logos": [
             {
@@ -2946,7 +2948,7 @@
         }
       },
       "correction": {
-        "status": "blocked_pending_original_astra_logo",
+        "status": "accepted_by_owner_exception",
         "instruction": "Сохранить две стеклянные пластины, убрать все сгенерированные логотипы, номер версии и монитор с надписями. Накладывать оригиналы отдельным негenerative этапом. Phantom: assets/logos/phantom-black.svg. Astra Linux: официальный пресс-кит; при отсутствии исходных байтов оставить место пустым и указать LOGO_SOURCE_BLOCKED.",
         "selected_at": "2026-12-04",
         "result_generation_id": "news-cross-g03"
@@ -2956,8 +2958,920 @@
           "date": "2026-12-04",
           "scope": "news-cross only",
           "rule": "Владелец явно просит оставить номер версии 5.5.0 на верхней пластине."
+        },
+        {
+          "date": "2026-12-04",
+          "scope": "news-cross only",
+          "rule": "Владелец принял показанный вариант после явного сообщения, что логотип Astra Linux не проверен, и уточнил, что нужен именно показанный кадр. Не менять согласованный кадр и не распространять исключение на последующие новости."
         }
-      ]
+      ],
+      "pending_asset": {
+        "path": "assets/news/cross.webp",
+        "git_blob_sha": null,
+        "sha256_if_available": "76c575ac9b380bc95437170d2d7a8fa2d928f050c5fe6202cc152bd25d0d85e8",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 142104,
+        "format": "webp",
+        "alt": "Две стеклянные пластины с обозначениями Phantom 5.5.0 и Astra Linux",
+        "derivative_paths": [],
+        "owner_acceptance": {
+          "date": "2026-12-04",
+          "generation_id": "news-cross-g03",
+          "accepted": true,
+          "source_note": "Отдельный новый файл уточняющего изображения не появился в списке вложений; сохранён последний показанный cross.webp, без дальнейшей правки. При расхождении с указанием владельца не подменять другой версией."
+        },
+        "transfer_status": "local_master_prepared_not_uploaded",
+        "note": "Astra Linux – непроверенный знак, принят владельцем для этой новости. Не утверждать LOGO_QA_PASS."
+      }
+    },
+    {
+      "news_id": "news-goodwin-eltex",
+      "sequence": 5,
+      "title": "Подтверждена совместимость «Фантома» с оборудованием Goodwin",
+      "source_urls": [
+        "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/"
+      ],
+      "expected_asset": "assets/news/goodwin-eltex.webp",
+      "status": "ideas_offered",
+      "rounds": [
+        {
+          "round_id": "news-goodwin-eltex-r01",
+          "created_at": "2026-12-04",
+          "source_evidence": {
+            "official_page_url": "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/",
+            "verified_at": "2026-12-04",
+            "summary": "DECT «Гудвин-Бородино» прошло испытания с «Фантомом». Контроллер, базовые станции и трубки подключены через опорную IP-АТС Eltex, подтверждена сквозная запись внутри DECT и при звонках на стационарные линии.",
+            "source_date_label": "14 ноября",
+            "publication_year": null
+          },
+          "ideas": [
+            {
+              "id": "news-goodwin-eltex-r01-1",
+              "number": 1,
+              "title": "Два телефона – одна запись",
+              "concept": "Предметное фото на светлом столе: беспроводная трубка DECT на зарядной базе и стационарный IP-телефон рядом. Свободное место для знака Phantom между ними, при наличии оригиналов – знаки Goodwin и Eltex в соответствующих областях.",
+              "fingerprint": {
+                "scene_type": "telephony_still_life",
+                "environment": "light_technical_table",
+                "main_subject": "cordless_and_desk_phone",
+                "secondary_subjects": [
+                  "charging_cradle",
+                  "desk_phone"
+                ],
+                "metaphor": "different_endpoints_common_recording",
+                "composition": "two_phones_side_by_side",
+                "camera_angle": "three_quarter",
+                "shot_scale": "medium_close",
+                "lighting": "soft_daylight",
+                "palette": "neutral_white_gray",
+                "logo_placement": "separate_editorial_overlay_in_negative_space",
+                "logo_entities": [
+                  "Phantom",
+                  "Goodwin",
+                  "Eltex"
+                ],
+                "visual_formula": "two endpoint types one recording"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": "2026-12-04",
+                  "version": "owner_supplied_svg",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "source_svg_available",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Goodwin",
+                  "official_page_url": null,
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "official_asset_pending_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Eltex",
+                  "official_page_url": null,
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "official_asset_pending_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": null
+                }
+              ],
+              "differentiation": "Отличается от ASR, картотеки, аэропорта и стеклянных пластин предметом и смыслом: two endpoint types one recording",
+              "risk": "Не выдавать условные аппараты за конкретные модели Goodwin или Eltex."
+            },
+            {
+              "id": "news-goodwin-eltex-r01-2",
+              "number": 2,
+              "title": "Испытательный стенд",
+              "concept": "Инженер проверяет беспроводную трубку у лабораторного стенда с нейтральным сетевым оборудованием, кабелями и измерительным прибором. Фокус на испытаниях.",
+              "fingerprint": {
+                "scene_type": "telephony_test_lab",
+                "environment": "electronics_integration_lab",
+                "main_subject": "engineer_hand_testing_handset",
+                "secondary_subjects": [
+                  "network_equipment",
+                  "cables"
+                ],
+                "metaphor": "interoperability_testing",
+                "composition": "bench_depth_with_hand_foreground",
+                "camera_angle": "high_oblique",
+                "shot_scale": "medium_wide",
+                "lighting": "neutral_lab_light",
+                "palette": "neutral_steel_warm",
+                "logo_placement": "separate_editorial_overlay_in_negative_space",
+                "logo_entities": [
+                  "Phantom",
+                  "Goodwin",
+                  "Eltex"
+                ],
+                "visual_formula": "engineer tests DECT integration"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": "2026-12-04",
+                  "version": "owner_supplied_svg",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "source_svg_available",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Goodwin",
+                  "official_page_url": null,
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "official_asset_pending_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Eltex",
+                  "official_page_url": null,
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "official_asset_pending_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": null
+                }
+              ],
+              "differentiation": "Отличается от ASR, картотеки, аэропорта и стеклянных пластин предметом и смыслом: engineer tests DECT integration",
+              "risk": "Не имитировать реальные модели и протокол испытаний."
+            },
+            {
+              "id": "news-goodwin-eltex-r01-3",
+              "number": 3,
+              "title": "Переговоры на промышленном объекте",
+              "concept": "Сотрудник в каске разговаривает по беспроводной трубке в производственном цехе. Средний план, естественный боковой свет.",
+              "fingerprint": {
+                "scene_type": "industrial_human_editorial",
+                "environment": "generic_industrial_hall",
+                "main_subject": "industrial_worker_with_cordless_phone",
+                "secondary_subjects": [
+                  "protective_helmet",
+                  "industrial_machinery"
+                ],
+                "metaphor": "mobile_dispatch_communication",
+                "composition": "worker_off_center_industrial_depth",
+                "camera_angle": "eye_level_side",
+                "shot_scale": "medium",
+                "lighting": "natural_industrial_light",
+                "palette": "warm_steel_gray",
+                "logo_placement": "separate_editorial_overlay_in_negative_space",
+                "logo_entities": [
+                  "Phantom",
+                  "Goodwin",
+                  "Eltex"
+                ],
+                "visual_formula": "mobile worker in industrial environment"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": "2026-12-04",
+                  "version": "owner_supplied_svg",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "source_svg_available",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Goodwin",
+                  "official_page_url": null,
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "official_asset_pending_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Eltex",
+                  "official_page_url": null,
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "official_asset_pending_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": null
+                }
+              ],
+              "differentiation": "Отличается от ASR, картотеки, аэропорта и стеклянных пластин предметом и смыслом: mobile worker in industrial environment",
+              "risk": "Не изображать реального сотрудника или конкретного заказчика."
+            },
+            {
+              "id": "news-goodwin-eltex-r01-4",
+              "number": 4,
+              "title": "Непрерывная связь",
+              "concept": "Фотоколлаж: слева специалист промышленного предприятия с беспроводной трубкой, справа оператор стационарного телефона за рабочим столом. Единая световая диагональ связывает сцены.",
+              "fingerprint": {
+                "scene_type": "two_scene_communication_collage",
+                "environment": "industrial_hall_and_office",
+                "main_subject": "two_telephone_users",
+                "secondary_subjects": [
+                  "cordless_handset",
+                  "desk_phone"
+                ],
+                "metaphor": "recorded_calls_across_networks",
+                "composition": "two_people_separate_environments",
+                "camera_angle": "eye_level",
+                "shot_scale": "wide",
+                "lighting": "matched_natural_light",
+                "palette": "muted_blue_warm_gray",
+                "logo_placement": "separate_editorial_overlay_in_negative_space",
+                "logo_entities": [
+                  "Phantom",
+                  "Goodwin",
+                  "Eltex"
+                ],
+                "visual_formula": "mobile and fixed callers in one visual narrative"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": "2026-12-04",
+                  "version": "owner_supplied_svg",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "source_svg_available",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Goodwin",
+                  "official_page_url": null,
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "official_asset_pending_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Eltex",
+                  "official_page_url": null,
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "official_asset_pending_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": null
+                }
+              ],
+              "differentiation": "Отличается от ASR, картотеки, аэропорта и стеклянных пластин предметом и смыслом: mobile and fixed callers in one visual narrative",
+              "risk": "Не представлять как фотографию реального вызова или внедрения."
+            },
+            {
+              "id": "news-goodwin-eltex-r01-5",
+              "number": 5,
+              "title": "Три участника одной системы",
+              "concept": "Вид сверху: три группы предметов – беспроводная трубка, нейтральное сетевое оборудование, носитель аудиозаписи как метафора. Оригинальные знаки Goodwin, Eltex и Phantom после проверки. Треугольная композиция без стрелок.",
+              "fingerprint": {
+                "scene_type": "telephony_flat_lay",
+                "environment": "neutral_matte_surface",
+                "main_subject": "three_distinct_equipment_groups",
+                "secondary_subjects": [
+                  "handset",
+                  "network_device",
+                  "recording_media"
+                ],
+                "metaphor": "three_vendor_interoperability",
+                "composition": "triangular_flat_lay",
+                "camera_angle": "overhead",
+                "shot_scale": "tabletop",
+                "lighting": "diffuse_studio",
+                "palette": "neutral_blue_gray",
+                "logo_placement": "separate_editorial_overlay_in_negative_space",
+                "logo_entities": [
+                  "Phantom",
+                  "Goodwin",
+                  "Eltex"
+                ],
+                "visual_formula": "three technology participants"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": "2026-12-04",
+                  "version": "owner_supplied_svg",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "source_svg_available",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Goodwin",
+                  "official_page_url": null,
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "official_asset_pending_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": null
+                },
+                {
+                  "entity": "Eltex",
+                  "official_page_url": null,
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "separate deterministic overlay after clean scene",
+                  "accuracy_status": "official_asset_pending_verification",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": null
+                }
+              ],
+              "differentiation": "Отличается от ASR, картотеки, аэропорта и стеклянных пластин предметом и смыслом: three technology participants",
+              "risk": "Условные устройства и метафорическая композиция, не схема подключения."
+            }
+          ]
+        }
+      ],
+      "selected": null,
+      "generations": [],
+      "approved_asset": null,
+      "similarity_review": {
+        "prior_selected_count": 4,
+        "prior_fingerprints_compared": 16,
+        "pairwise": [
+          {
+            "pair": [
+              1,
+              2
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              3
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              3
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              3,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              3,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              4,
+              5
+            ],
+            "matching_axes": []
+          }
+        ],
+        "prior_comparisons": [
+          {
+            "idea": 1,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g02",
+            "matching_axes": [
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g03",
+            "matching_axes": [
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g04",
+            "matching_axes": [
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g05",
+            "matching_axes": [
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-r01-1",
+            "matching_axes": [
+              "camera_angle",
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-g01",
+            "matching_axes": [
+              "camera_angle",
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-g02",
+            "matching_axes": [
+              "camera_angle",
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-g03",
+            "matching_axes": [
+              "camera_angle",
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": [
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 4,
+            "prior": "news-aviaton-g01",
+            "matching_axes": [
+              "shot_scale"
+            ]
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          }
+        ],
+        "conclusion": "Нет повторов по семи осям. Сравнение по отпечаткам, не полный бинарный контроль."
+      },
+      "updated_at": "2026-12-04"
     }
   ],
   "brand_references": {
