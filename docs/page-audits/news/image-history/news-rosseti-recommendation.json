@@ -431,6 +431,43 @@
         "composition": "same industrial scene, verified unchanged outside local logo region",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-rosseti-recommendation-g04",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "corporate_flags_energy_landscape_editorial",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "two_waving_corporate_flags_on_poles",
+        "secondary_subjects": [
+          "urban_substation",
+          "illuminated_city_blocks"
+        ],
+        "metaphor": "recommendation_symbolized_by_two_brands",
+        "composition": "two_large_flags_foreground_substation_right_city_rear",
+        "camera_angle": "ground_level_front",
+        "shot_scale": "medium_wide_environmental",
+        "lighting": "blue_hour_warm_utility_lights",
+        "palette": "blue_white_amber",
+        "logo_placement": "generated_on_flag_fabric",
+        "logo_entities": [
+          "Россети (generated unverified)",
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "two waving corporate flags before evening city and substation"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000442c82108c6b7c9ed95bda1b",
+        "generation_id": "fa0e7088-d910-4cdd-bb70-3dcb8c57cd2c",
+        "filename": "a_crisp_cinematic_high_detail_photorealistic_sce.png"
+      },
+      "review": "Owner requested alternative with two poles and waving Rosseti and Phantom flags. First visible composition candidate. Generator added its own marks despite neutral flags instruction. Phantom incorrect; Rosseti not directly bound. LOGO_QA_FAIL. No acceptance. Stop after visible candidate; retain g03 and g04. If owner approves composition, replace marks from exact provided originals on fabric only.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "two poles, flags, substation and city",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
     }
   ],
   "approved_asset": null,
