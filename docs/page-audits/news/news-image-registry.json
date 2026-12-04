@@ -355,13 +355,14 @@
           },
           "review": {
             "owner_acceptance": null,
-            "decision": "awaiting_owner_review",
+            "decision": "composition_accepted_revision_requested",
             "visual_observation": "Визуальная связь аудиозаписи и текста яснее; условный экран, не реальный UI. Генератор сам добавил непроверенный знак МДИС, который необходимо удалить или заменить подлинным перед приёмкой.",
             "technical_check": "Проверен локальный PNG 1672×941, 1739640 байт; целевой WebP 1600×900 ещё не подготовлен.",
             "blockers": [
               "Непроверенный логотип",
               "Файл не сохранён в GitHub, нет принятия владельцем"
-            ]
+            ],
+            "owner_feedback": "Сама композиция отлично; пользователь предоставил логотип МДИС для замены."
           },
           "logos": [
             {
@@ -375,6 +376,142 @@
               "accuracy_status": "unverified_generated_defect",
               "rights_status": "RIGHTS_REVIEW",
               "omission_reason": "Перед приёмкой удалить или заменить официальным знаком."
+            }
+          ]
+        },
+        {
+          "id": "news-asr-g03",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Сохранить монитор и композицию g02, заменить белый непроверенный знак красным логотипом по предоставленному референсу.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "workplace_product_photo",
+            "environment": "neutral_dispatch_workstation",
+            "main_subject": "desktop_monitor",
+            "secondary_subjects": [
+              "recorded_audio_waveform",
+              "abstract_transcript_lines"
+            ],
+            "metaphor": "recorded_speech_to_transcript",
+            "composition": "single_monitor_two_visual_regions",
+            "camera_angle": "slight_three_quarter_front",
+            "shot_scale": "medium_close",
+            "lighting": "soft_natural",
+            "palette": "cool_neutral_blue",
+            "logo_placement": "lower_right",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "audio waveform and transcript on one screen"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "1bc9a9a5-aec2-42bd-bc50-3ff6efb8ff1c",
+            "conversation_file_id": "file_00000000c2cc82109187bc59a5eda381",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": null,
+            "decision": "revision_requested",
+            "feedback": "Сделать текст на экране более похожим на расшифровку; разрешено исключение для осмысленного текста внутри экрана.",
+            "technical_check": "PNG 1672×941, 1692137 байт; не мастер."
+          },
+          "logos": [
+            {
+              "entity": "МДИС",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "Предоставленные владельцем файлы logo.webp и logo(1).svg",
+              "extraction_method": "Owner supplied references; generated approximation, not exact overlay",
+              "placement_method": "generated_with_visual_reference",
+              "accuracy_status": "reference_supplied_not_exact_overlay",
+              "rights_status": "owner_supplied_reference",
+              "omission_reason": null,
+              "source_files": [
+                {
+                  "name": "logo.webp",
+                  "conversation_file_id": "file_000000000878821094e52cd5867c474a",
+                  "sha256": "d29fdc1dae5881421e4b9659b871003a0c8f33294de56e057ac0886b74e33ca8",
+                  "width": 2048,
+                  "height": 915,
+                  "byte_size": 22772
+                },
+                {
+                  "name": "logo(1).svg",
+                  "conversation_file_id": "file_000000006f008210bed6cd147facd75f",
+                  "sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
+                  "byte_size": 3483
+                }
+              ],
+              "notes": "Растровый знак и SVG имеют разные пропорции; предпочтителен исходный logo.webp, точное наложение ещё не выполнено. Исходники не загружены в GitHub."
+            }
+          ]
+        },
+        {
+          "id": "news-asr-g04",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Сохранить принятую композицию, разместить осмысленный текст под заголовком «Расшифровка телефонной записи» на экране, исключение владельца из запрета текста.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "workplace_product_photo",
+            "environment": "neutral_dispatch_workstation",
+            "main_subject": "desktop_monitor",
+            "secondary_subjects": [
+              "audio_waveform",
+              "illustrative_transcript",
+              "headset",
+              "conversion_chevrons"
+            ],
+            "metaphor": "recorded_speech_to_transcript",
+            "composition": "single_monitor_two_visual_regions",
+            "camera_angle": "slight_three_quarter_front",
+            "shot_scale": "medium_close",
+            "lighting": "soft_natural",
+            "palette": "cool_neutral_blue",
+            "logo_placement": "lower_right",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "audio waveform and transcript on one screen"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "88f5c4e5-af1f-4f39-90c6-c5543ccb61eb",
+            "conversation_file_id": "file_000000007c608210847eb93e806b4b82",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": null,
+            "decision": "awaiting_owner_review",
+            "visual_observation": "Читаемый заголовок и демонстрационный диалог, не фрагмент официальной новости. Генератор добавил метки времени и роли собеседников, функции разметки по ролям/времени не подтверждены источником; не выдавать за интерфейс продукта. Перед принятием устранить или явно обозначить условность.",
+            "technical_check": "PNG 1671×941, 1796195 байт; не мастер, точное наложение логотипа и запись бинарного файла не выполнены."
+          },
+          "logos": [
+            {
+              "entity": "МДИС",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "Предоставленные владельцем файлы logo.webp и logo(1).svg",
+              "extraction_method": "Owner supplied references; generated approximation, not exact overlay",
+              "placement_method": "generated_with_visual_reference",
+              "accuracy_status": "reference_supplied_not_exact_overlay",
+              "rights_status": "owner_supplied_reference",
+              "omission_reason": null,
+              "source_files": [
+                {
+                  "name": "logo.webp",
+                  "conversation_file_id": "file_000000000878821094e52cd5867c474a",
+                  "sha256": "d29fdc1dae5881421e4b9659b871003a0c8f33294de56e057ac0886b74e33ca8",
+                  "width": 2048,
+                  "height": 915,
+                  "byte_size": 22772
+                },
+                {
+                  "name": "logo(1).svg",
+                  "conversation_file_id": "file_000000006f008210bed6cd147facd75f",
+                  "sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
+                  "byte_size": 3483
+                }
+              ],
+              "notes": "Растровый знак и SVG имеют разные пропорции; предпочтителен исходный logo.webp, точное наложение ещё не выполнено. Исходники не загружены в GitHub."
             }
           ]
         }
@@ -505,7 +642,14 @@
             "visual_formula": "audio waveform and transcript on one screen"
           },
           "similarity_review": "Только коррекция той же новости; предыдущая генерация отвергнута, других выбранных новостей нет. Не имитировать продуктовый UI.",
-          "result_generation_id": "news-asr-g02"
+          "result_generation_id": "news-asr-g04"
+        }
+      ],
+      "owner_exceptions": [
+        {
+          "date": "2026-12-04",
+          "scope": "news-asr only",
+          "rule": "Осмысленный текст внутри экрана разрешён по запросу владельца. Не переносить исключение на прочие новости автоматически."
         }
       ]
     }
