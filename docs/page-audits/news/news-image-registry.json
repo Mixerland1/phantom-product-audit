@@ -8665,11 +8665,75 @@
           },
           "review": {
             "owner_acceptance": null,
-            "decision": "awaiting_owner_acceptance",
+            "decision": "revision_requested",
             "reviewed_at": "2026-12-04",
             "logo_qa": "LOGO_QA_PASS",
             "visual_observation": "Сохранён исходный кадр; добавлена волна на заднем плане и заменён знак. SVG соответствует git blob; проверена миниатюра.",
-            "technical_check": "PNG 1672×941, 1608197 байт, SHA256 35bc8dd8bcd83bf9026a5105af8065ea1a408ff8e5d8c60aeb175a9a4a1233cc; WebP 1600×900, 108970 байт, SHA256 6c2333a7e8c212b80a00bf52b10d6794e6deb9c16601bc833fb00abe35506101. Бинарный файл не загружен в GitHub."
+            "technical_check": "PNG 1672×941, 1608197 байт, SHA256 35bc8dd8bcd83bf9026a5105af8065ea1a408ff8e5d8c60aeb175a9a4a1233cc; WebP 1600×900, 108970 байт, SHA256 6c2333a7e8c212b80a00bf52b10d6794e6deb9c16601bc833fb00abe35506101. Бинарный файл не загружен в GitHub.",
+            "owner_feedback": "я бы на заднем плане еще сервер добавил из реальных фото. а то как то пусто"
+          },
+          "logos": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+              "placement_method": "CairoSVG proportional rasterization and alpha composite",
+              "accuracy_status": "LOGO_QA_PASS"
+            }
+          ]
+        },
+        {
+          "id": "news-voip-trial-g04",
+          "created_at": "2026-12-04",
+          "derived_from": "news-voip-trial-g03",
+          "prompt_summary": "Локальный фотомонтаж по запросу владельца: реальный Phantom Pro уровня 6 справа за гарнитурой. Из исходного JPEG вырезан фон; использованы исходные пиксели с пропорциональным масштабированием, мягким размытием и согласованной тенью. Остальные части композиции сохранены.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "hourglass_headset_still_life",
+            "environment": "warm_minimal_studio",
+            "main_subject": "hourglass_and_headset",
+            "secondary_subjects": [
+              "sand_stream",
+              "generic_headset",
+              "blue_background_audio_waveform",
+              "real_phantom_pro_level_6_server_photo"
+            ],
+            "metaphor": "time_limited_voip_trial",
+            "composition": "two_objects_asymmetric_side_by_side",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "large_still_life",
+            "lighting": "natural_window_light",
+            "palette": "warm_ivory_graphite",
+            "logo_placement": "lower_right",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "golden hourglass and headset, real Phantom Pro server on rear table, background waveform and original Phantom mark"
+          },
+          "result_locator_if_verified": {
+            "conversation_file_id": "file_0000000057f082108b2e7501caf1d369",
+            "github_asset": null
+          },
+          "photo_references": [
+            {
+              "entity": "Phantom Pro уровня 6",
+              "official_page_url": "https://mdis.ru/catalog/product/phantom-pro/",
+              "official_photo_url": "https://mdis.ru/upload/iblock/863/863c87f713cab3bad757c7bec1082323.jpg",
+              "repository_path": "assets/products/phantom-pro-level-6.jpg",
+              "git_blob_sha": "eca8782eb0f4557a9d830c539b266bfa435e41e0",
+              "sha256": "7fed6d22642aeb8fbf36e017a14a0fbe0e890a748218018e794a2ac28a578520",
+              "source_dimensions": "300×153",
+              "source_verified": "Фото в репозитории визуально совпадает с официальной галереей; фактические байты проверены по Git blob SHA.",
+              "placement_method": "background removal, proportional scaling, mild color and focus matching, alpha compositing, preserve foreground"
+            }
+          ],
+          "review": {
+            "owner_acceptance": null,
+            "decision": "awaiting_owner_acceptance",
+            "reviewed_at": "2026-12-04",
+            "logo_qa": "LOGO_QA_PASS",
+            "visual_observation": "Проверены полный кадр и миниатюра 343×193. Реальное фото сервера размещено справа, позади гарнитуры; часы, волна и логотип сохранены. Логотип в PNG побайтно не изменён на уровне пикселей исходного кадра. Низкое разрешение исходного фото уместно для заднего плана. Не представлять как поставляемый в составе пробной акции сервер.",
+            "technical_check": "PNG 1672×941, 1605209 байт, SHA256 4dc59df7c62faa851d5b2ef8d35b76f9e98fcf61f8a4cdb7504f4f8332d0b168; WebP 1600×900, 93854 байта, SHA256 0dd54f8e7a5903a0ba323c0f4c25ac71af9c795063fe2da5eda0b2d4b87e9922. Бинарный мастер не загружен в GitHub."
           },
           "logos": [
             {
@@ -9482,6 +9546,21 @@
           ],
           "constraints": "Только два изменения по явному запросу владельца. Не менять композицию. Не выдавать сгенерированный знак за оригинал. Стоп после показа исправленного кадра.",
           "result_generation_id": "news-voip-trial-g03"
+        },
+        {
+          "generation_id": "news-voip-trial-g03",
+          "created_at": "2026-12-04",
+          "status": "generated",
+          "selected": 1,
+          "options": [
+            {
+              "number": 1,
+              "title": "Реальный сервер на заднем плане",
+              "concept": "Добавить фотографию сервера Phantom Pro уровня 6 с передней панелью на задний план справа за гарнитурой. Слегка размыть по глубине резкости; сохранить часы, гарнитуру, волну, логотип, фон и композицию."
+            }
+          ],
+          "constraints": "Использовать существующие байты предметного фото, не генерировать корпус. Изменять только зону добавления и тени.",
+          "result_generation_id": "news-voip-trial-g04"
         }
       ]
     }
