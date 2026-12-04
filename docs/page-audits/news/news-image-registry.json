@@ -12,7 +12,7 @@
         "https://mdis.ru/news/mtskrs-fantom-vashi-peregovory-teper-v-tekste/"
       ],
       "expected_asset": "assets/news/asr.webp",
-      "status": "selected",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-asr-r01",
@@ -321,6 +321,62 @@
               "omission_reason": "Официальный SVG недоступен через веб-инструмент; DNS контейнера не разрешил домен. Не имитировать знак."
             }
           ]
+        },
+        {
+          "id": "news-asr-g02",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Фотореалистичный монитор на нейтральном рабочем месте, слева звуковая волна, справа абстрактные строки документа, между ними стрелки преобразования; гарнитура на столе. Не выдавать за интерфейс продукта.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "workplace_product_photo",
+            "environment": "neutral_dispatch_workstation",
+            "main_subject": "desktop_monitor",
+            "secondary_subjects": [
+              "recorded_audio_waveform",
+              "abstract_transcript_lines",
+              "headset",
+              "conversion_chevrons"
+            ],
+            "metaphor": "recorded_speech_to_transcript",
+            "composition": "single_monitor_two_visual_regions",
+            "camera_angle": "slight_three_quarter_front",
+            "shot_scale": "medium_close",
+            "lighting": "soft_natural",
+            "palette": "cool_neutral_blue",
+            "logo_placement": "lower_right_unverified_generated",
+            "logo_entities": [
+              "МДИС (непроверенная имитация)"
+            ],
+            "visual_formula": "audio waveform and transcript on one screen"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "d80b2ec0-a6f7-4dcc-8a41-bd0467f02f28",
+            "conversation_file_id": "file_0000000061e482108f7d169861697d49",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": null,
+            "decision": "awaiting_owner_review",
+            "visual_observation": "Визуальная связь аудиозаписи и текста яснее; условный экран, не реальный UI. Генератор сам добавил непроверенный знак МДИС, который необходимо удалить или заменить подлинным перед приёмкой.",
+            "technical_check": "Проверен локальный PNG 1672×941, 1739640 байт; целевой WebP 1600×900 ещё не подготовлен.",
+            "blockers": [
+              "Непроверенный логотип",
+              "Файл не сохранён в GitHub, нет принятия владельцем"
+            ]
+          },
+          "logos": [
+            {
+              "entity": "МДИС",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": "https://mdis.ru/local/templates/main/img/logo_white_footer.svg",
+              "verified_at": null,
+              "version": null,
+              "extraction_method": null,
+              "placement_method": "generated_without_verified_reference",
+              "accuracy_status": "unverified_generated_defect",
+              "rights_status": "RIGHTS_REVIEW",
+              "omission_reason": "Перед приёмкой удалить или заменить официальным знаком."
+            }
+          ]
         }
       ],
       "approved_asset": null,
@@ -408,7 +464,7 @@
         {
           "generation_id": "news-asr-g01",
           "created_at": "2026-12-04",
-          "status": "selected",
+          "status": "generated",
           "options": [
             {
               "number": 1,
@@ -448,7 +504,8 @@
             "logo_entities": [],
             "visual_formula": "audio waveform and transcript on one screen"
           },
-          "similarity_review": "Только коррекция той же новости; предыдущая генерация отвергнута, других выбранных новостей нет. Не имитировать продуктовый UI."
+          "similarity_review": "Только коррекция той же новости; предыдущая генерация отвергнута, других выбранных новостей нет. Не имитировать продуктовый UI.",
+          "result_generation_id": "news-asr-g02"
         }
       ]
     }
