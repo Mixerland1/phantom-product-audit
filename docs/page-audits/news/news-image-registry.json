@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 19,
+    "accepted": 20,
     "confirmed": 0,
-    "active": "news-production-confirmation"
+    "active": "news-phantom-astra-development"
   },
   "fingerprint_columns": [
     "ids",
@@ -2214,11 +2214,16 @@
         "https://mdis.ru/news/minpromtorg-zaklyucheni/"
       ],
       "expected_asset": "assets/news/production-confirmation.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-production-confirmation.json",
       "selected_id": "news-production-confirmation-r01-2",
-      "accepted_generation": null,
-      "master": null,
+      "accepted_generation": "news-production-confirmation-g05",
+      "master": {
+        "path": "assets/news/production-confirmation.webp",
+        "git_blob_sha": null,
+        "sha256": "04427e6bfa30417d8bc06107f1a3e19292ac04d48154fddf52350df8a2366ccc",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      },
       "used": [
         [
           [
@@ -2349,7 +2354,12 @@
         "https://mdis.ru/news/po-fantom-pod-astra-linux/"
       ],
       "expected_asset": "assets/news/phantom-astra-development.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-phantom-astra-development.json",
+      "selected_id": null,
+      "accepted_generation": null,
+      "master": null,
+      "used": []
     },
     {
       "sequence": 22,

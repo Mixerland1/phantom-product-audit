@@ -1,0 +1,252 @@
+{
+  "news_id": "news-phantom-astra-development",
+  "sequence": 21,
+  "title": "Начало перевода ПО «Фантом» на Astra Linux",
+  "source_urls": [
+    "https://mdis.ru/news/po-fantom-pod-astra-linux/"
+  ],
+  "expected_asset": "assets/news/phantom-astra-development.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-phantom-astra-development-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/po-fantom-pod-astra-linux/",
+        "verified_at": "2026-12-04",
+        "summary": "ООО «МДИС» приступило к переводу МЦКРС «Фантом» на платформу и ПО полностью российского производства. Планируется Astra Linux (ООО «РусБИТех-Астра») и PostgreSQL из репозитория Astra Linux. Это планируемая разработка, не сообщение о готовом релизе."
+      },
+      "ideas": [
+        {
+          "id": "news-phantom-astra-development-r01-1",
+          "number": 1,
+          "title": "Переход на новую платформу",
+          "concept": "Две площадки из матового металла, между ними небольшой мост; на ближней оригинальный Phantom, на дальней Astra Linux. PostgreSQL – небольшой знак рядом с Astra. Фотореалистичный предметный кадр.",
+          "fingerprint": {
+            "scene_type": "physical_bridge_metaphor",
+            "environment": "minimal_studio",
+            "main_subject": "small_metal_bridge",
+            "secondary_subjects": [
+              "two_platforms"
+            ],
+            "metaphor": "software_platform_migration",
+            "composition": "two_platforms_connected_diagonally",
+            "camera_angle": "low_three_quarter",
+            "shot_scale": "medium_still_life",
+            "lighting": "soft_directional",
+            "palette": "steel_blue_gray",
+            "logo_placement": "platform_faces",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux",
+              "PostgreSQL"
+            ],
+            "visual_formula": "bridge connecting two platforms"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "reference_to_verify_before_generation",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "PostgreSQL",
+              "accuracy_status": "reference_to_verify_before_generation",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N04: переход между площадками, не стеклянные слои; не N15: нет шестеренок.",
+          "risk": "Editorial metaphor, no claim of completed migration or certified compatibility."
+        },
+        {
+          "id": "news-phantom-astra-development-r01-2",
+          "number": 2,
+          "title": "Разработка в процессе",
+          "concept": "Рабочее место разработчика: руки на клавиатуре, на мониторе нейтральный размытый код. На свободном участке оригинальные знаки Phantom и Astra Linux, PostgreSQL мельче.",
+          "fingerprint": {
+            "scene_type": "developer_workbench_editorial",
+            "environment": "modern_development_office",
+            "main_subject": "hands_typing_on_keyboard",
+            "secondary_subjects": [
+              "blurred_code_monitor"
+            ],
+            "metaphor": "development_in_progress",
+            "composition": "over_shoulder_keyboard_foreground",
+            "camera_angle": "over_shoulder",
+            "shot_scale": "medium_environmental",
+            "lighting": "soft_daylight",
+            "palette": "neutral_cool",
+            "logo_placement": "clear_side_margin",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux",
+              "PostgreSQL"
+            ],
+            "visual_formula": "developer begins software migration"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "reference_to_verify_before_generation",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "PostgreSQL",
+              "accuracy_status": "reference_to_verify_before_generation",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N01: фокус на руках и разработке, не интерфейс записи.",
+          "risk": "Editorial metaphor, no claim of completed migration or certified compatibility."
+        },
+        {
+          "id": "news-phantom-astra-development-r01-3",
+          "number": 3,
+          "title": "Новая основа",
+          "concept": "Инженерный рабочий стол, на нем два крупных элемента конструктора, один ещё не установлен в своё гнездо. На элементах оригинальные логотипы Phantom и Astra Linux. Метафора незавершенной адаптации.",
+          "fingerprint": {
+            "scene_type": "assembly_metaphor_still_life",
+            "environment": "engineering_studio",
+            "main_subject": "two_precision_fit_blocks",
+            "secondary_subjects": [
+              "empty_recess"
+            ],
+            "metaphor": "platform_adaptation_in_progress",
+            "composition": "one_block_above_recess",
+            "camera_angle": "top_oblique",
+            "shot_scale": "large_still_life",
+            "lighting": "studio_raking",
+            "palette": "graphite_silver",
+            "logo_placement": "block_faces",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "not yet fitted precision blocks"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "reference_to_verify_before_generation",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N15: незавершенная сборка, не работающая зубчатая передача.",
+          "risk": "Editorial metaphor, no claim of completed migration or certified compatibility."
+        },
+        {
+          "id": "news-phantom-astra-development-r01-4",
+          "number": 4,
+          "title": "Новый маршрут",
+          "concept": "Уходящая вдаль светлая дорожка в современном технологическом коридоре с развилкой, один путь подсвечен синим. Оригинальные знаки Phantom и Astra Linux в свободной области, без стрелок и текста.",
+          "fingerprint": {
+            "scene_type": "architectural_route_metaphor",
+            "environment": "technology_corridor",
+            "main_subject": "illuminated_floor_path",
+            "secondary_subjects": [
+              "branching_corridor"
+            ],
+            "metaphor": "beginning_of_migration",
+            "composition": "receding_perspective",
+            "camera_angle": "eye_level",
+            "shot_scale": "wide_environmental",
+            "lighting": "architectural_light",
+            "palette": "blue_white",
+            "logo_placement": "clear_upper_margin",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux"
+            ],
+            "visual_formula": "lit path into new platform"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "reference_to_verify_before_generation",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N10: внутренний архитектурный путь, не ЛЭП; не N20: нет карты.",
+          "risk": "Editorial metaphor, no claim of completed migration or certified compatibility."
+        },
+        {
+          "id": "news-phantom-astra-development-r01-5",
+          "number": 5,
+          "title": "Чертёж будущего решения",
+          "concept": "На светлом столе лежат листы с абстрактными инженерными схемами без вымышленных технических характеристик, рядом карандаш и линейка. Оригинальные Phantom, Astra Linux и PostgreSQL на чистом поле.",
+          "fingerprint": {
+            "scene_type": "planning_desk_editorial",
+            "environment": "minimal_design_desk",
+            "main_subject": "abstract_planning_sheets",
+            "secondary_subjects": [
+              "pencil",
+              "ruler"
+            ],
+            "metaphor": "planning_software_migration",
+            "composition": "asymmetric_top_down_layout",
+            "camera_angle": "overhead",
+            "shot_scale": "tabletop_medium",
+            "lighting": "soft_daylight",
+            "palette": "paper_blue_gray",
+            "logo_placement": "clean_sheet_margin",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux",
+              "PostgreSQL"
+            ],
+            "visual_formula": "early design planning desk"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "reference_to_verify_before_generation",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "PostgreSQL",
+              "accuracy_status": "reference_to_verify_before_generation",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N02: чертежный процесс вместо архивной картотеки; не N16: нет фотоальбома.",
+          "risk": "Editorial metaphor, no claim of completed migration or certified compatibility."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": {
+    "checked_fingerprints": 78,
+    "method": "comparison against compact used fingerprints, new subjects and compositions",
+    "nearest": "N04 platform layers, N15 gears, N18 three placards: use migration in progress rather than completed integration; N01 monitor scene differs from hands and code.",
+    "visual_thumbnail_check": "not performed; ideas only"
+  },
+  "updated_at": "2026-12-04"
+}

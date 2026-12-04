@@ -6,7 +6,7 @@
     "https://mdis.ru/news/minpromtorg-zaklyucheni/"
   ],
   "expected_asset": "assets/news/production-confirmation.webp",
-  "status": "generated",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-production-confirmation-r01",
@@ -413,7 +413,7 @@
         "filename": "production-confirmation-g05.png",
         "sha256": "851cb1bc757a4964f142d343c87301c75f6dcfd8a8c30b98e68cfd9087b9570e"
       },
-      "review": "Local size correction from g03, original MDIS SVG verified SHA-256 and composited at 450×135 px (+31% vs g03), position x110 y64. Changed pixel bounds x107–559 y64–198 only; all map and Phantom pixels preserved. Owner approval pending.",
+      "review": "Local size correction from g03, original MDIS SVG verified SHA-256 and composited at 450×135 px (+31% vs g03), position x110 y64. Changed pixel bounds x107–559 y64–198 only; all map and Phantom pixels preserved. Owner approval pending. Owner explicitly accepted: «берем. следующую давай». Preserve exact frame.",
       "asset_bindings": [
         {
           "entity": "Phantom",
@@ -475,5 +475,15 @@
         "source_available_in_compositor": true
       }
     ]
+  },
+  "pending_asset": {
+    "path": "assets/news/production-confirmation.webp",
+    "accepted_generation": "news-production-confirmation-g05",
+    "owner_acceptance": "берем. следующую давай",
+    "sha256": "04427e6bfa30417d8bc06107f1a3e19292ac04d48154fddf52350df8a2366ccc",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 161650,
+    "transfer_status": "local_master_prepared_not_uploaded"
   }
 }
