@@ -21,7 +21,7 @@
 
 ## Текущая очередь
 
-33 материала, 34 исходных URL. Принято владельцем 10/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
+33 материала, 34 исходных URL. Принято владельцем 11/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
 
 | № | ID | Файл | Статус |
 | --- | --- | --- | --- |
@@ -35,8 +35,8 @@
 | 8 | `news-eltex-phones` | `assets/news/eltex-phones.webp` | approved_pending_asset |
 | 9 | `news-voip-trial` | `assets/news/voip-trial.webp` | approved_pending_asset |
 | 10 | `news-rosseti-northwest` | `assets/news/rosseti-northwest.webp` | approved_pending_asset |
-| 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | generated |
-| 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | not_started |
+| 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | approved_pending_asset |
+| 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | ideas_offered |
 | 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | not_started |
 | 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | not_started |
 | 15 | `news-phantom-52` | `assets/news/phantom-52.webp` | not_started |
@@ -85,3 +85,6 @@
 ## N10 – принятие и усиление правил логотипов
 
 04.12.2026: принят g02, 10/33. Подлинный Phantom наложен непосредственно из SVG; остальные пиксели сохранены при коррекции. Знак Россети не подтверждён как прямое наложение. Мастер 1600×900 подготовлен, бинарная передача отложена. По прямому указанию владельца добавлен обязательный технический шлюз §4.0 скилла для МДИС и Phantom, усилен стартовый промпт.
+
+
+04.12.2026: N11 принят исправленный g02, 11/33; мастер WebP подготовлен, бинарный перенос отложен. N12 – пять концепций предложены.
