@@ -479,9 +479,80 @@
           },
           "review": {
             "owner_acceptance": null,
-            "decision": "awaiting_owner_review",
+            "decision": "revision_requested",
             "visual_observation": "Читаемый заголовок и демонстрационный диалог, не фрагмент официальной новости. Генератор добавил метки времени и роли собеседников, функции разметки по ролям/времени не подтверждены источником; не выдавать за интерфейс продукта. Перед принятием устранить или явно обозначить условность.",
-            "technical_check": "PNG 1671×941, 1796195 байт; не мастер, точное наложение логотипа и запись бинарного файла не выполнены."
+            "technical_check": "PNG 1671×941, 1796195 байт; не мастер, точное наложение логотипа и запись бинарного файла не выполнены.",
+            "owner_feedback": "Какой вызов? У нас клиенты – диспетчерская связь на электростанциях."
+          },
+          "logos": [
+            {
+              "entity": "МДИС",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "Предоставленные владельцем файлы logo.webp и logo(1).svg",
+              "extraction_method": "Owner supplied references; generated approximation, not exact overlay",
+              "placement_method": "generated_with_visual_reference",
+              "accuracy_status": "reference_supplied_not_exact_overlay",
+              "rights_status": "owner_supplied_reference",
+              "omission_reason": null,
+              "source_files": [
+                {
+                  "name": "logo.webp",
+                  "conversation_file_id": "file_000000000878821094e52cd5867c474a",
+                  "sha256": "d29fdc1dae5881421e4b9659b871003a0c8f33294de56e057ac0886b74e33ca8",
+                  "width": 2048,
+                  "height": 915,
+                  "byte_size": 22772
+                },
+                {
+                  "name": "logo(1).svg",
+                  "conversation_file_id": "file_000000006f008210bed6cd147facd75f",
+                  "sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
+                  "byte_size": 3483
+                }
+              ],
+              "notes": "Растровый знак и SVG имеют разные пропорции; предпочтителен исходный logo.webp, точное наложение ещё не выполнено. Исходники не загружены в GitHub."
+            }
+          ]
+        },
+        {
+          "id": "news-asr-g05",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Заменить пример диалога о выезде на диспетчерские переговоры электростанции; заголовок «Расшифровка диспетчерских переговоров»; сохранить композицию и знак по референсу владельца.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "workplace_product_photo",
+            "environment": "power_station_dispatch_workstation_illustrative",
+            "main_subject": "desktop_monitor",
+            "secondary_subjects": [
+              "audio_waveform",
+              "illustrative_power_station_dialogue",
+              "headset",
+              "conversion_chevrons",
+              "cooling_towers_in_background"
+            ],
+            "metaphor": "recorded_speech_to_transcript",
+            "composition": "single_monitor_two_visual_regions",
+            "camera_angle": "slight_three_quarter_front",
+            "shot_scale": "medium_close",
+            "lighting": "soft_natural",
+            "palette": "cool_neutral_blue",
+            "logo_placement": "lower_right",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "audio waveform and transcript on one screen"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "91c00a0a-43af-46c1-8af8-1eebf4bc8411",
+            "conversation_file_id": "file_0000000070408210a22405fd574a7a4d",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": null,
+            "decision": "awaiting_owner_review",
+            "visual_observation": "Отраслевой контекст исправлен; генератор изменил формулировки диалога на условный пример про блок и параметры, добавил фон электростанции. Это не реальная запись и не скриншот продукта; разметка по ролям и времени не подтверждена источником.",
+            "technical_check": "Локальный PNG проверен: 1671×941, 1792718 байт, SHA256 658b412b0dd47ce8b6d37615a98c4bb540bda9214c06e5a0768562eadd601c48. Целевой WebP и точное наложение оригинального логотипа ещё не подготовлены."
           },
           "logos": [
             {
@@ -642,7 +713,7 @@
             "visual_formula": "audio waveform and transcript on one screen"
           },
           "similarity_review": "Только коррекция той же новости; предыдущая генерация отвергнута, других выбранных новостей нет. Не имитировать продуктовый UI.",
-          "result_generation_id": "news-asr-g04"
+          "result_generation_id": "news-asr-g05"
         }
       ],
       "owner_exceptions": [
