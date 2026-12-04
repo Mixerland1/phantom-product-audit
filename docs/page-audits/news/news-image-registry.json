@@ -14308,7 +14308,7 @@
         "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-rostovskaya-atomnaya-stantsiya/"
       ],
       "expected_asset": "assets/news/rostov-npp-supply.webp",
-      "status": "selected",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-rostov-npp-supply-r01",
@@ -14632,7 +14632,106 @@
           "visual_formula": "shipping crate and named station panorama"
         }
       },
-      "generations": [],
+      "generations": [
+        {
+          "id": "news-rostov-npp-supply-g01",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Generated delivery illustration, crate and reference-based station. Generator added incorrect Phantom mark and unverified signage despite instruction.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "delivery_crate_landscape_editorial",
+            "environment": "illustrative_industrial_foreground_and_reference_based_station_exterior",
+            "main_subject": "wooden_shipping_crate",
+            "secondary_subjects": [
+              "reference_based_Rostov_NPP_exterior",
+              "generated_Rosatom_sign_and_building_labels"
+            ],
+            "metaphor": "delivery_to_named_site",
+            "composition": "large_crate_left_foreground_industrial_buildings_rear",
+            "camera_angle": "low_three_quarter_outdoor",
+            "shot_scale": "environmental_medium_wide",
+            "lighting": "natural_daylight",
+            "palette": "kraft_steel_blue_green",
+            "logo_placement": "front_crate_panel",
+            "logo_entities": [
+              "Phantom (incorrect generated mark)",
+              "Росатом (generated unverified mark)"
+            ],
+            "visual_formula": "shipping crate foreground with illustrative station backdrop"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_0000000005908210b7dd965771e76207",
+            "generation_id": "0293146c-7e4d-4670-b826-aeab01ddb672",
+            "filename": "a_crisp_photorealistic_high_detail_corporate_ind.png",
+            "sha256": "1cd523c42f124b4a198c8d1796a0ce23a48a1716bc31c8f155373dd1a0875aef",
+            "width": 1672,
+            "height": 941,
+            "byte_size": 2264775
+          },
+          "review": "Owner objected to invented Phantom logo instead of original. Local logo correction only; no acceptance yet.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_QA_FAIL"
+            },
+            {
+              "entity": "Росатом",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK"
+            }
+          ]
+        },
+        {
+          "id": "news-rostov-npp-supply-g02",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Localized removal of incorrect Phantom mark using mask and inpainting. CairoSVG rasterization of exact owner source, unchanged colors, perspective warp and alpha composite on crate panel. No scene regeneration.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "delivery_crate_landscape_editorial",
+            "environment": "illustrative_industrial_foreground_and_reference_based_station_exterior",
+            "main_subject": "wooden_shipping_crate",
+            "secondary_subjects": [
+              "reference_based_Rostov_NPP_exterior",
+              "generated_Rosatom_sign_and_building_labels"
+            ],
+            "metaphor": "delivery_to_named_site",
+            "composition": "large_crate_left_foreground_industrial_buildings_rear",
+            "camera_angle": "low_three_quarter_outdoor",
+            "shot_scale": "environmental_medium_wide",
+            "lighting": "natural_daylight",
+            "palette": "kraft_steel_blue_green",
+            "logo_placement": "front_crate_panel",
+            "logo_entities": [
+              "Phantom (original SVG directly composited)",
+              "Росатом (generated unverified mark, unchanged)"
+            ],
+            "visual_formula": "shipping crate foreground with illustrative station backdrop"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_00000000acb08210aaced49ef5d8121d",
+            "filename": "rostov-npp-supply-g02.png",
+            "sha256": "9f7ec37e140d710b1c2aaa9b4302cb319a786548962a417ba41d70f9b1b081d3",
+            "width": 1672,
+            "height": 941,
+            "byte_size": 2140328,
+            "format": "PNG"
+          },
+          "review": "Awaiting owner acceptance. Pixel comparison: all changes confined to x422–836 y517–619; all pixels outside correction mask and overlay identical to g01. Crop visually inspected. Station exterior is reference-based illustration, not original photograph. Generated Rosatom signage and labels unverified and unchanged.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+              "placement_method": "CairoSVG rasterization; perspective warp; alpha composite",
+              "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED",
+              "rights_status": "owner_supplied"
+            },
+            {
+              "entity": "Росатом",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK",
+              "rights_status": "not_assessed"
+            }
+          ]
+        }
+      ],
       "approved_asset": null,
       "similarity_review": {
         "prior_selected_count": 12,
