@@ -2214,12 +2214,33 @@
         "https://mdis.ru/news/minpromtorg-zaklyucheni/"
       ],
       "expected_asset": "assets/news/production-confirmation.webp",
-      "status": "ideas_offered",
+      "status": "selected",
       "history": "docs/page-audits/news/image-history/news-production-confirmation.json",
-      "selected_id": null,
+      "selected_id": "news-production-confirmation-r01-2",
       "accepted_generation": null,
       "master": null,
-      "used": []
+      "used": [
+        [
+          [
+            "news-production-confirmation-r01-2"
+          ],
+          "metal_map_metaphor",
+          "technology_studio",
+          "metallic_russia_map",
+          [],
+          "geography_of_domestic_production",
+          "map_dominant_center",
+          "front_oblique",
+          "medium_still_life",
+          "directional_studio",
+          "steel_blue_gray",
+          "map_center",
+          [
+            "Phantom"
+          ],
+          "metal map with original brand"
+        ]
+      ]
     },
     {
       "sequence": 21,

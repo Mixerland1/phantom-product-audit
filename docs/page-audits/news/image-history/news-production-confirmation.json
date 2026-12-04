@@ -6,7 +6,7 @@
     "https://mdis.ru/news/minpromtorg-zaklyucheni/"
   ],
   "expected_asset": "assets/news/production-confirmation.webp",
-  "status": "ideas_offered",
+  "status": "selected",
   "rounds": [
     {
       "round_id": "news-production-confirmation-r01",
@@ -174,7 +174,28 @@
       ]
     }
   ],
-  "selected": null,
+  "selected": {
+    "round_id": "news-production-confirmation-r01",
+    "number": 2,
+    "idea_id": "news-production-confirmation-r01-2",
+    "fingerprint": {
+      "scene_type": "metal_map_metaphor",
+      "environment": "technology_studio",
+      "main_subject": "metallic_russia_map",
+      "secondary_subjects": [],
+      "metaphor": "geography_of_domestic_production",
+      "composition": "map_dominant_center",
+      "camera_angle": "front_oblique",
+      "shot_scale": "medium_still_life",
+      "lighting": "directional_studio",
+      "palette": "steel_blue_gray",
+      "logo_placement": "map_center",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "metal map with original brand"
+    }
+  },
   "generations": [],
   "approved_asset": null,
   "similarity_review": {
@@ -183,5 +204,25 @@
     "nearest": "N02 registry/document theme but different composition; N18 placards vs single illuminated panel; N19 boards vs actual chassis or factory-wide context.",
     "visual_thumbnail_check": "not performed; ideas only"
   },
-  "updated_at": "2026-12-04"
+  "updated_at": "2026-12-04",
+  "owner_directed_revision": {
+    "instruction": "2 только не в центре, а в москве. лого мдис тоже наверное нужно?",
+    "decision": "Place Phantom at Moscow in western European Russia, smaller MДИС logo separate in nearby clear area; mark company, not verified production address. Neutral composition preview before direct original overlay.",
+    "required_assets": [
+      {
+        "entity": "Phantom",
+        "repository_path": "assets/news/_references/phantom-owner.svg",
+        "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+        "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+        "source_available_in_compositor": true
+      },
+      {
+        "entity": "МДИС",
+        "repository_path": "assets/news/_references/mdis-owner.svg",
+        "git_blob_sha": "27413a3f647a26260954c2c4f9f57c0d68319683",
+        "source_sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
+        "source_available_in_compositor": true
+      }
+    ]
+  }
 }
