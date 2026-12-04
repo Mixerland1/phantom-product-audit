@@ -22878,6 +22878,71 @@
               "note": "Generated mark on helmet and server."
             }
           ]
+        },
+        {
+          "id": "news-kursk-npp2-g02",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Generated revision following N17 feedback; removed helmet and subtitle, added multiple communications devices, but retained generic fictitious server form and incorrect Phantom marks despite reading product reference.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "headset_construction_poster_editorial",
+            "environment": "illustrative_administrative_workspace",
+            "main_subject": "generic_generated_server_and_communications_devices",
+            "secondary_subjects": [
+              "reference_based_Kursk_NPP2_construction_display",
+              "stationary_phone",
+              "dispatcher_microphone",
+              "two_radios"
+            ],
+            "metaphor": "administrative_communications",
+            "composition": "phone_left_microphone_center_radios_and_server_right_display_rear",
+            "camera_angle": "side_three_quarter",
+            "shot_scale": "medium_interior",
+            "lighting": "soft_workplace_daylight",
+            "palette": "graphite_white_blue",
+            "logo_placement": "server_and_radio_markings",
+            "logo_entities": [
+              "Phantom (incorrect generated marks)"
+            ],
+            "visual_formula": "construction display and mixed communications devices"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_0000000031a482108acd8f2ee5a0082e",
+            "generation_id": "f70f55dd-3f1a-440c-ac3e-6120b2dc70eb",
+            "filename": "a_crisp_high_detail_cinematic_corporate_tech_ind.png"
+          },
+          "review": "Owner questioned source of server and logo and explicitly requested improvement of skill paths. Actual generated server is not Phantom Pro level 5 reference. Do not accept. Preserve previous candidates; correction must use direct original photo and logo compositing.",
+          "asset_bindings": [
+            {
+              "entity": "Phantom Pro level 5",
+              "role": "equipment_reference",
+              "repository_path": "assets/products/phantom-pro-level-5.jpg",
+              "pinned_ref": "c4bfe8bdb8ed31371df02dce031d45a85038eaa0",
+              "git_blob_sha": "b495692dc481f33190edc49d7481088d795cef06",
+              "source_available_in_compositor": null,
+              "placement_method": "reference viewed only; no direct compositing",
+              "output_verification": "Visible enclosure differs from reference; no original photo insertion demonstrated.",
+              "accuracy_status": "PRODUCT_QA_FAIL"
+            },
+            {
+              "entity": "Phantom",
+              "role": "brand_logo",
+              "repository_path": "assets/news/_references/phantom-owner.svg",
+              "pinned_ref": "c4bfe8bdb8ed31371df02dce031d45a85038eaa0",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+              "source_available_in_compositor": null,
+              "placement_method": "generated approximation, no verified overlay",
+              "output_verification": "Three diagonal strokes, not original seven-bar wave and wordmark.",
+              "accuracy_status": "LOGO_QA_FAIL"
+            }
+          ],
+          "logos": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_QA_FAIL",
+              "note": "Original SVG not directly composited; incorrect markings on equipment."
+            }
+          ]
         }
       ],
       "approved_asset": null,
@@ -24887,6 +24952,16 @@
           "Preserve coherent composition and lighting; original Phantom logo only, no generated marks."
         ],
         "limitation": "If generation produces wrong logo or altered enclosure, mark as illustrative and require owner-authorized local correction; no extra frame after first shown."
+      },
+      "revision_preflight_next": {
+        "date": "2026-12-04",
+        "candidate_id": "news-kursk-npp2-g03",
+        "required_source_paths": [
+          "assets/products/phantom-pro-level-5.jpg",
+          "assets/products/phantom-pro-level-5-cutout.png",
+          "assets/news/_references/phantom-owner.svg"
+        ],
+        "rule": "Before any further branded revision, obtain actual bytes, inspect original and cutout, composite source pixels/contours, record asset_bindings. If transfer unavailable, report ASSET_ACCESS_BLOCKED. Keep 16/33; do not generate next news."
       }
     }
   ],
