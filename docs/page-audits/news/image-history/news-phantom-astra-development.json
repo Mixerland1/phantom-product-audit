@@ -6,7 +6,7 @@
     "https://mdis.ru/news/po-fantom-pod-astra-linux/"
   ],
   "expected_asset": "assets/news/phantom-astra-development.webp",
-  "status": "ideas_offered",
+  "status": "generated",
   "rounds": [
     {
       "round_id": "news-phantom-astra-development-r01",
@@ -239,8 +239,157 @@
       ]
     }
   ],
-  "selected": null,
-  "generations": [],
+  "selected": {
+    "round_id": "news-phantom-astra-development-r01",
+    "number": 3,
+    "idea_id": "news-phantom-astra-development-r01-3",
+    "fingerprint": {
+      "scene_type": "assembly_metaphor_still_life",
+      "environment": "engineering_studio",
+      "main_subject": "two_precision_fit_blocks",
+      "secondary_subjects": [
+        "empty_recess"
+      ],
+      "metaphor": "platform_adaptation_in_progress",
+      "composition": "one_block_above_recess",
+      "camera_angle": "top_oblique",
+      "shot_scale": "large_still_life",
+      "lighting": "studio_raking",
+      "palette": "graphite_silver",
+      "logo_placement": "block_faces",
+      "logo_entities": [
+        "Phantom",
+        "Astra Linux"
+      ],
+      "visual_formula": "not yet fitted precision blocks"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-phantom-astra-development-g01",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "assembly_metaphor_still_life",
+        "environment": "blue_technology_studio",
+        "main_subject": "two_brushed_metal_puzzle_pieces",
+        "secondary_subjects": [
+          "red_blue_underlighting"
+        ],
+        "metaphor": "platform_adaptation_in_progress",
+        "composition": "two_pieces_approaching_side_by_side",
+        "camera_angle": "top_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "studio_raking",
+        "palette": "graphite_silver",
+        "logo_placement": "piece_faces_and_upper_left",
+        "logo_entities": [
+          "Phantom (generated approximation)",
+          "МДИС (generated approximation)",
+          "Astra Linux (unverified generated)",
+          "PostgreSQL (unverified generated)"
+        ],
+        "visual_formula": "two metallic puzzle pieces about to connect"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000aa1c8210b25b2b049a8daa96",
+        "generation_id": "84062ca4-2dc5-4cc3-8887-179992a0ab1c"
+      },
+      "review": "Owner requested correct MDIS and Phantom logos. Generated approximations incorrect.",
+      "logos": [
+        {
+          "entity": "Phantom (generated approximation)",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "МДИС (generated approximation)",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "Astra Linux (unverified generated)",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "PostgreSQL (unverified generated)",
+          "accuracy_status": "LOGO_QA_FAIL"
+        }
+      ]
+    },
+    {
+      "id": "news-phantom-astra-development-g02",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "assembly_metaphor_still_life",
+        "environment": "blue_technology_studio",
+        "main_subject": "two_brushed_metal_puzzle_pieces",
+        "secondary_subjects": [
+          "red_blue_underlighting"
+        ],
+        "metaphor": "platform_adaptation_in_progress",
+        "composition": "two_pieces_approaching_side_by_side",
+        "camera_angle": "top_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "studio_raking",
+        "palette": "graphite_silver",
+        "logo_placement": "piece_faces_and_upper_left",
+        "logo_entities": [
+          "Phantom (original SVG direct overlay)",
+          "МДИС (original SVG direct overlay)",
+          "Astra Linux (unverified generated)",
+          "PostgreSQL (unverified generated)"
+        ],
+        "visual_formula": "two metallic puzzle pieces about to connect"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000903082108d18ff6169eb4fe8",
+        "filename": "phantom-astra-development-g02.png",
+        "sha256": "724c8f1be773c7c5e1539e86fccf9fa0357fe16d101ce339e9e25e6c445347b4",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 1740012
+      },
+      "review": "Original owner SVGs verified against registered SHA-256 and Git blob and directly composited; locally removed generated logos. Actual changed pixel bounds x99–779 y36–613; right panel x>=900 unchanged. Await approval. Other two logos generated and not independently verified.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "SVG rasterization, proportional Lanczos downsample and rotated alpha composite on left metal piece after local inpaint",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "МДИС",
+          "repository_path": "assets/news/_references/mdis-owner.svg",
+          "git_blob_sha": "27413a3f647a26260954c2c4f9f57c0d68319683",
+          "source_sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
+          "source_available_in_compositor": true,
+          "placement_method": "SVG rasterization and direct alpha composite upper left after local inpaint",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "МДИС",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Astra Linux",
+          "accuracy_status": "LOGO_QA_FAIL",
+          "note": "Not independently verified; unchanged per requested correction."
+        },
+        {
+          "entity": "PostgreSQL",
+          "accuracy_status": "LOGO_QA_FAIL",
+          "note": "Not independently verified; unchanged per requested correction."
+        }
+      ]
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 78,

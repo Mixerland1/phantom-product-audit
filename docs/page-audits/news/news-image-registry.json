@@ -2354,12 +2354,86 @@
         "https://mdis.ru/news/po-fantom-pod-astra-linux/"
       ],
       "expected_asset": "assets/news/phantom-astra-development.webp",
-      "status": "ideas_offered",
+      "status": "generated",
       "history": "docs/page-audits/news/image-history/news-phantom-astra-development.json",
-      "selected_id": null,
+      "selected_id": "news-phantom-astra-development-r01-3",
       "accepted_generation": null,
       "master": null,
-      "used": []
+      "used": [
+        [
+          [
+            "news-phantom-astra-development-r01-3"
+          ],
+          "assembly_metaphor_still_life",
+          "engineering_studio",
+          "two_precision_fit_blocks",
+          [
+            "empty_recess"
+          ],
+          "platform_adaptation_in_progress",
+          "one_block_above_recess",
+          "top_oblique",
+          "large_still_life",
+          "studio_raking",
+          "graphite_silver",
+          "block_faces",
+          [
+            "Phantom",
+            "Astra Linux"
+          ],
+          "not yet fitted precision blocks"
+        ],
+        [
+          [
+            "news-phantom-astra-development-g01"
+          ],
+          "assembly_metaphor_still_life",
+          "blue_technology_studio",
+          "two_brushed_metal_puzzle_pieces",
+          [
+            "red_blue_underlighting"
+          ],
+          "platform_adaptation_in_progress",
+          "two_pieces_approaching_side_by_side",
+          "top_oblique",
+          "large_still_life",
+          "studio_raking",
+          "graphite_silver",
+          "piece_faces_and_upper_left",
+          [
+            "Phantom (generated approximation)",
+            "МДИС (generated approximation)",
+            "Astra Linux (unverified generated)",
+            "PostgreSQL (unverified generated)"
+          ],
+          "two metallic puzzle pieces about to connect"
+        ],
+        [
+          [
+            "news-phantom-astra-development-g02"
+          ],
+          "assembly_metaphor_still_life",
+          "blue_technology_studio",
+          "two_brushed_metal_puzzle_pieces",
+          [
+            "red_blue_underlighting"
+          ],
+          "platform_adaptation_in_progress",
+          "two_pieces_approaching_side_by_side",
+          "top_oblique",
+          "large_still_life",
+          "studio_raking",
+          "graphite_silver",
+          "piece_faces_and_upper_left",
+          [
+            "Phantom (original SVG direct overlay)",
+            "МДИС (original SVG direct overlay)",
+            "Astra Linux (unverified generated)",
+            "PostgreSQL (unverified generated)"
+          ],
+          "two metallic puzzle pieces about to connect"
+        ]
+      ]
     },
     {
       "sequence": 22,
