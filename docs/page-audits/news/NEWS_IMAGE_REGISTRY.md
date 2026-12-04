@@ -21,7 +21,7 @@
 
 ## Текущая очередь
 
-33 материала, 34 исходных URL. Принято владельцем 12/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
+33 материала, 34 исходных URL. Принято владельцем 13/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
 
 | № | ID | Файл | Статус |
 | --- | --- | --- | --- |
@@ -37,8 +37,8 @@
 | 10 | `news-rosseti-northwest` | `assets/news/rosseti-northwest.webp` | approved_pending_asset |
 | 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | approved_pending_asset |
 | 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | approved_pending_asset |
-| 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | generated |
-| 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | not_started |
+| 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | approved_pending_asset |
+| 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | ideas_offered |
 | 15 | `news-phantom-52` | `assets/news/phantom-52.webp` | not_started |
 | 16 | `news-rostov-cross-2023` | `assets/news/rostov-cross-2023.webp` | not_started |
 | 17 | `news-kursk-npp2` | `assets/news/kursk-npp2.webp` | not_started |
@@ -94,3 +94,6 @@
 
 
 04.12.2026: N12 g03 принят, 12/33; WebP мастер подготовлен, передача отложена. N13: пять концепций с референсами реальной Ростовской АЭС, права и фактический доступ к исходным фото требуют проверки перед генерацией.
+
+
+04.12.2026: N13 g02 принят, 13/33; мастер WebP подготовлен, передача отложена. N14: пять концепций с реальными фото Ванкора; источники проверены, права и байты не подтверждены.
