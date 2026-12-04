@@ -468,6 +468,63 @@
         "branding": "FAIL",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-rosseti-recommendation-g05",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "corporate_flags_energy_landscape_editorial",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "two_waving_corporate_flags_on_poles",
+        "secondary_subjects": [
+          "urban_substation",
+          "illuminated_city_blocks"
+        ],
+        "metaphor": "recommendation_symbolized_by_two_brands",
+        "composition": "two_large_flags_foreground_substation_right_city_rear",
+        "camera_angle": "ground_level_front",
+        "shot_scale": "medium_wide_environmental",
+        "lighting": "blue_hour_warm_utility_lights",
+        "palette": "blue_white_amber",
+        "logo_placement": "original_svg_perspective_on_blue_flag",
+        "logo_entities": [
+          "Россети (generated retained per owner instruction)",
+          "Phantom (original SVG contours; white wordmark adaptation)"
+        ],
+        "visual_formula": "two waving corporate flags before evening city and substation"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000025d48210b1203f2206b30825",
+        "filename": "news-23-flags-phantom-corrected.png",
+        "sha256": "ffbe7aba5dfcef48188d75b6df9ed82c5200e43eafb33f78ffbbc998710039a3",
+        "width": 1671,
+        "height": 941
+      },
+      "review": "Owner requested only Phantom logo correction. Removed generated logo locally by masked inpainting; directly rasterized original SVG with seven red bars, changed dark wordmark to white for navy cloth, perspective and illumination adapted; viewed preview. 23899 pixels changed. Rosseti mark remains generated, intentionally untouched per owner instruction. Await acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "3bbfdd3a65c7abaaeeced9de4a247d1ee93c6ed5",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "Direct CairoSVG rasterization with white wordmark adaptation; perspective warp and fabric light modulation; red symbol retained",
+          "placement_region": "blue flag only",
+          "output_verification": "Viewed full thumbnail; seven bars; 23899 changed pixels",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED_WITH_COLOR_ADAPTATION"
+        },
+        {
+          "entity": "Россети",
+          "accuracy_status": "LOGO_QA_FAIL_GENERATED_RETAINED_PER_OWNER_REQUEST",
+          "placement_method": "unchanged from g04"
+        }
+      ],
+      "qa": {
+        "branding": "Phantom original geometry, color adaptation disclosed; Rosseti generated retained",
+        "composition": "unchanged outside local Phantom replacement",
+        "owner_acceptance": null
+      }
     }
   ],
   "approved_asset": null,
