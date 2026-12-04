@@ -6,7 +6,7 @@
     "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
   ],
   "expected_asset": "assets/news/rzd-project.webp",
-  "status": "ideas_offered",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-rzd-project-r01",
@@ -202,8 +202,74 @@
       ]
     }
   ],
-  "selected": null,
-  "generations": [],
+  "selected": {
+    "round_id": "news-rzd-project-r01",
+    "number": 2,
+    "idea_id": "news-rzd-project-r01-2",
+    "fingerprint": {
+      "scene_type": "paired_locomotive_brand_editorial",
+      "environment": "illustrative_electrified_railway_yard",
+      "main_subject": "two_branded_electric_locomotives",
+      "secondary_subjects": [
+        "parallel_tracks",
+        "overhead_wires"
+      ],
+      "metaphor": "railway_project_as_two_brands",
+      "composition": "two_parallel_locomotives_staggered_depth",
+      "camera_angle": "trackside_three_quarter",
+      "shot_scale": "wide_environmental",
+      "lighting": "natural_daylight",
+      "palette": "red_graphite_blue",
+      "logo_placement": "large_side_liveries",
+      "logo_entities": [
+        "РЖД (generated)",
+        "Phantom (generated reference-based)"
+      ],
+      "visual_formula": "red Russian Railways locomotive and graphite Phantom locomotive with large body marks"
+    },
+    "owner_note": "Два локомотива на одном лого ржд на другом фантом - на весь локомотив; owner-directed alternative to idea 2, no documentary inset"
+  },
+  "generations": [
+    {
+      "id": "news-rzd-project-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "paired_locomotive_brand_editorial",
+        "environment": "illustrative_electrified_railway_yard",
+        "main_subject": "two_branded_electric_locomotives",
+        "secondary_subjects": [
+          "parallel_tracks",
+          "overhead_wires"
+        ],
+        "metaphor": "railway_project_as_two_brands",
+        "composition": "two_parallel_locomotives_staggered_depth",
+        "camera_angle": "trackside_three_quarter",
+        "shot_scale": "wide_environmental",
+        "lighting": "natural_daylight",
+        "palette": "red_graphite_blue",
+        "logo_placement": "large_side_liveries",
+        "logo_entities": [
+          "РЖД (generated)",
+          "Phantom (generated reference-based)"
+        ],
+        "visual_formula": "red Russian Railways locomotive and graphite Phantom locomotive with large body marks"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000028208210b4b93e9073b06794",
+        "generation_id": "5c2a0856-70ef-44ab-8e93-89a22adbe17a",
+        "filename": "локомотивы_ржд_и_phantom_на_закате.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "3e77a6ba3635a09c72d36f0e957776fe07a998207f93de8ae3b4b2bbe0fa475d"
+      },
+      "review": "Owner requested two locomotives with large body logos, then accepted with keyboard-layout message 'lf/ cktle.obq' (да, следующий). Last visible frame preserved. Illustrative livery, not an actual Phantom-branded locomotive. Both marks generated, no direct overlay established.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL; accepted by owner",
+        "owner_acceptance": "lf/ cktle.obq"
+      }
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 91,
@@ -307,5 +373,18 @@
     "method": "seven-axis comparison and semantic differentiation; no repeated primary subject, metaphor and composition",
     "visual_thumbnail_check": "ideas only"
   },
-  "updated_at": "2026-12-05"
+  "updated_at": "2026-12-05",
+  "pending_asset": {
+    "path": "assets/news/rzd-project.webp",
+    "accepted_generation": "news-rzd-project-g01",
+    "owner_acceptance": "lf/ cktle.obq (да, следующий)",
+    "sha256": "db80d6b8b1eef74793cfc3949dc97d149bdda30dfcf44d6f7e082439acf51009",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 245586,
+    "transfer_status": "local_master_prepared_not_uploaded"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: generated marks; preserve accepted frame."
+  ]
 }

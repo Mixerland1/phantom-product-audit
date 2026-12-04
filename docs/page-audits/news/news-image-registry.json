@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 23,
+    "accepted": 24,
     "confirmed": 0,
-    "active": "news-rzd-project"
+    "active": "news-ntv-digital-freedom"
   },
   "fingerprint_columns": [
     "ids",
@@ -2724,8 +2724,43 @@
         "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
       ],
       "expected_asset": "assets/news/rzd-project.webp",
-      "status": "ideas_offered",
-      "history": "docs/page-audits/news/image-history/news-rzd-project.json"
+      "status": "approved_pending_asset",
+      "history": "docs/page-audits/news/image-history/news-rzd-project.json",
+      "used": [
+        [
+          [
+            "news-rzd-project-r01-2",
+            "news-rzd-project-g01"
+          ],
+          "paired_locomotive_brand_editorial",
+          "illustrative_electrified_railway_yard",
+          "two_branded_electric_locomotives",
+          [
+            "parallel_tracks",
+            "overhead_wires"
+          ],
+          "railway_project_as_two_brands",
+          "two_parallel_locomotives_staggered_depth",
+          "trackside_three_quarter",
+          "wide_environmental",
+          "natural_daylight",
+          "red_graphite_blue",
+          "large_side_liveries",
+          [
+            "РЖД (generated)",
+            "Phantom (generated reference-based)"
+          ],
+          "red Russian Railways locomotive and graphite Phantom locomotive with large body marks"
+        ]
+      ],
+      "selected_id": "news-rzd-project-r01-2",
+      "accepted_generation": "news-rzd-project-g01",
+      "master": {
+        "path": "assets/news/rzd-project.webp",
+        "git_blob_sha": null,
+        "sha256": "db80d6b8b1eef74793cfc3949dc97d149bdda30dfcf44d6f7e082439acf51009",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     },
     {
       "sequence": 25,
@@ -2735,7 +2770,8 @@
         "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
       ],
       "expected_asset": "assets/news/ntv-digital-freedom.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-ntv-digital-freedom.json"
     },
     {
       "sequence": 26,
