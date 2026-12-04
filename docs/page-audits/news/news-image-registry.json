@@ -2011,7 +2011,7 @@
         "https://mdis.ru/news/fantom-5-5-0/"
       ],
       "expected_asset": "assets/news/cross.webp",
-      "status": "ideas_offered",
+      "status": "selected",
       "rounds": [
         {
           "round_id": "news-cross-r01",
@@ -2308,7 +2308,31 @@
           ]
         }
       ],
-      "selected": null,
+      "selected": {
+        "round_id": "news-cross-r01",
+        "number": 1,
+        "idea_id": "news-cross-r01-1",
+        "fingerprint": {
+          "scene_type": "glass_layer_still_life",
+          "environment": "neutral_design_studio",
+          "main_subject": "stacked_transparent_glass_slabs",
+          "secondary_subjects": [
+            "metal_base"
+          ],
+          "metaphor": "application_on_operating_system",
+          "composition": "vertical_layer_stack",
+          "camera_angle": "three_quarter",
+          "shot_scale": "medium_close",
+          "lighting": "soft_studio",
+          "palette": "silver_blue_red",
+          "logo_placement": "one_brand_on_each_layer",
+          "logo_entities": [
+            "Phantom",
+            "Astra Linux"
+          ],
+          "visual_formula": "Phantom on Astra Linux foundation"
+        }
+      },
       "generations": [],
       "approved_asset": null,
       "similarity_review": {
@@ -2714,7 +2738,21 @@
         ],
         "conclusion": "Все пять существенно отличаются от предыдущих выбранных и сгенерированных концепций; сравнены отпечатки, а не все бинарные файлы."
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "selected_logos_review": {
+        "phantom": {
+          "path": "assets/logos/phantom-black.svg",
+          "git_blob_sha": "c1e8ecd75945321db3b240beb581396d86492ad9",
+          "status": "source_available"
+        },
+        "astra": {
+          "official_press_kit": "https://astra.ru/about/press-center/materials/logotipy-gk-astra/",
+          "official_product_page": "https://astra.ru/software-services/os/",
+          "visual_reference": "https://cdn.forbes.ru/forbes-static/new/2024/02/Astra-Linux-copy-65d4b144067f3.jpg",
+          "status": "official download page found, direct original bytes unavailable; visual reference not proof of exact geometry",
+          "rights_status": "RIGHTS_REVIEW"
+        }
+      }
     }
   ],
   "brand_references": {
