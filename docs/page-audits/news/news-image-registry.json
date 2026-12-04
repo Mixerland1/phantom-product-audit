@@ -8327,7 +8327,7 @@
         "https://mdis.ru/news/zapis-ip-telefonii-besplatno/"
       ],
       "expected_asset": "assets/news/voip-trial.webp",
-      "status": "ideas_offered",
+      "status": "selected",
       "rounds": [
         {
           "round_id": "news-voip-trial-r01",
@@ -8528,8 +8528,70 @@
           ]
         }
       ],
-      "selected": null,
-      "generations": [],
+      "selected": {
+        "round_id": "news-voip-trial-r01",
+        "number": 1,
+        "idea_id": "news-voip-trial-r01-1",
+        "fingerprint": {
+          "scene_type": "hourglass_headset_still_life",
+          "environment": "warm_minimal_studio",
+          "main_subject": "hourglass_and_headset",
+          "secondary_subjects": [
+            "sand_stream"
+          ],
+          "metaphor": "time_limited_voip_trial",
+          "composition": "two_objects_asymmetric_side_by_side",
+          "camera_angle": "side_eye_level",
+          "shot_scale": "large_still_life",
+          "lighting": "natural_window_light",
+          "palette": "warm_ivory_graphite",
+          "logo_placement": "clear_background_margin",
+          "logo_entities": [
+            "Phantom"
+          ],
+          "visual_formula": "time_limited_voip_trial"
+        }
+      },
+      "generations": [
+        {
+          "id": "news-voip-trial-g01",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Песочные часы и офисная гарнитура на светлом столе.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "hourglass_headset_still_life",
+            "environment": "warm_minimal_studio",
+            "main_subject": "hourglass_and_headset",
+            "secondary_subjects": [
+              "sand_stream",
+              "generic_headset"
+            ],
+            "metaphor": "time_limited_voip_trial",
+            "composition": "two_objects_asymmetric_side_by_side",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "large_still_life",
+            "lighting": "natural_window_light",
+            "palette": "warm_ivory_graphite",
+            "logo_placement": "lower_right",
+            "logo_entities": [
+              "Phantom (incorrect purple mark)"
+            ],
+            "visual_formula": "time_limited_voip_trial"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "ecfc1edf-5fba-45d4-bb68-3f669016d88a",
+            "conversation_file_id": "file_00000000874c8210b19ab8659fcbd41d",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": false,
+            "decision": "revision_requested",
+            "reviewed_at": "2026-12-04",
+            "owner_feedback": "а что за логотип фантом ты добавил? не хватает еще на заднем фоне звуковой волны",
+            "logo_qa": "LOGO_QA_FAIL",
+            "visual_observation": "Часы и гарнитура; фиолетовый знак не соответствует исходнику Phantom."
+          }
+        }
+      ],
       "approved_asset": null,
       "similarity_review": {
         "prior_selected_count": 8,
@@ -9313,7 +9375,23 @@
         "conclusion": "Все пять различаются; оценка по доступным отпечаткам, предыдущие мастера не в GitHub. Не повторять N06 и N08. Исторический характер акции обязателен.",
         "missing_fingerprints": 0
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "revision_options": [
+        {
+          "generation_id": "news-voip-trial-g01",
+          "created_at": "2026-12-04",
+          "status": "selected",
+          "selected": 1,
+          "options": [
+            {
+              "number": 1,
+              "title": "Коррекция знака и добавление звуковой волны",
+              "concept": "Сохранить часы, гарнитуру, свет и композицию. Добавить мягкую крупную звуковую волну на заднем плане; заменить неверный фиолетовый знак на оригинальный Phantom с красной волной из assets/news/_references/phantom-owner.svg."
+            }
+          ],
+          "constraints": "Только два изменения по явному запросу владельца. Не менять композицию. Не выдавать сгенерированный знак за оригинал. Стоп после показа исправленного кадра."
+        }
+      ]
     }
   ],
   "brand_references": {
