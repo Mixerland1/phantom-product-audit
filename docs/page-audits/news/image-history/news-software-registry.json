@@ -255,6 +255,58 @@
         "extra_text": "FAIL",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-software-registry-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "digital_registry_symbol_editorial",
+        "environment": "blue_digital_technology_studio",
+        "main_subject": "transparent_digital_panel",
+        "secondary_subjects": [
+          "green_check",
+          "russian_tricolor_ribbon",
+          "registry_caption"
+        ],
+        "metaphor": "software_registry_inclusion",
+        "composition": "glass_panel_with_brand_and_registry_caption_check_right",
+        "camera_angle": "front_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "blue_neon_glow",
+        "palette": "blue_red_white_green",
+        "logo_placement": "direct_original_svg_on_glass_panel",
+        "logo_entities": [
+          "Phantom (original SVG contours; light wordmark adaptation)"
+        ],
+        "visual_formula": "glass panel with original Phantom logo, registry caption and green check against tricolor; no emblem"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000006460821082c933e6d92bd7cd",
+        "filename": "news-28-registry-phantom-corrected.png",
+        "sha256": "65dea503d64af3e386ce51ac5beb6a975c05b5c87d592f1facbfef41643c4b1d",
+        "width": 1671,
+        "height": 941
+      },
+      "review": "Owner agreed to replace incorrect logo and remove simulated emblem. Original SVG rasterized directly with seven red bars, light wordmark adaptation, perspective-aligned to glass. Removed emblem and its divider locally; existing registry caption retained. 106731 pixels changed. Preview checked. Await acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "8e3b85a1f10709b3fd546c7b99a267a7e0ba1887",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "Direct CairoSVG rasterization, dark wordmark changed to #E8EDF4, perspective transformation and alpha composite",
+          "placement_region": "upper part of glass panel",
+          "output_verification": "Seven bars visible in preview; SHA256 of source checked",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED_WITH_COLOR_ADAPTATION"
+        }
+      ],
+      "qa": {
+        "branding": "original SVG geometry verified; color adaptation disclosed",
+        "extra_text": "existing registry caption retained; emblem removed",
+        "owner_acceptance": null
+      }
     }
   ],
   "approved_asset": null,
