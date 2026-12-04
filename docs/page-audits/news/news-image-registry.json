@@ -2537,8 +2537,35 @@
         "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
       ],
       "expected_asset": "assets/news/rosseti-recommendation.webp",
-      "status": "ideas_offered",
-      "history": "docs/page-audits/news/image-history/news-rosseti-recommendation.json"
+      "status": "selected",
+      "history": "docs/page-audits/news/image-history/news-rosseti-recommendation.json",
+      "selected_id": "news-rosseti-recommendation-r01-3",
+      "used": [
+        [
+          [
+            "news-rosseti-recommendation-r01-3"
+          ],
+          "urban_energy_landscape_editorial",
+          "illustrative_city_at_dusk",
+          "illuminated_city_blocks",
+          [
+            "urban_substation"
+          ],
+          "electric_grid_application_at_city_scale",
+          "cityscape_with_near_substation",
+          "elevated_urban_view",
+          "panoramic_wide",
+          "blue_hour",
+          "blue_amber",
+          "light_sky_margin_rosseti_plus_phantom_and_separate_mdis",
+          [
+            "Phantom",
+            "МДИС",
+            "Россети (название)"
+          ],
+          "illuminated city and urban substation"
+        ]
+      ]
     },
     {
       "sequence": 24,

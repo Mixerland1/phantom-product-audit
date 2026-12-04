@@ -6,7 +6,7 @@
     "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
   ],
   "expected_asset": "assets/news/rosseti-recommendation.webp",
-  "status": "ideas_offered",
+  "status": "selected",
   "rounds": [
     {
       "round_id": "news-rosseti-recommendation-r01",
@@ -230,7 +230,33 @@
       ]
     }
   ],
-  "selected": null,
+  "selected": {
+    "round_id": "news-rosseti-recommendation-r01",
+    "number": 3,
+    "idea_id": "news-rosseti-recommendation-r01-3",
+    "fingerprint": {
+      "scene_type": "urban_energy_landscape_editorial",
+      "environment": "illustrative_city_at_dusk",
+      "main_subject": "illuminated_city_blocks",
+      "secondary_subjects": [
+        "urban_substation"
+      ],
+      "metaphor": "electric_grid_application_at_city_scale",
+      "composition": "cityscape_with_near_substation",
+      "camera_angle": "elevated_urban_view",
+      "shot_scale": "panoramic_wide",
+      "lighting": "blue_hour",
+      "palette": "blue_amber",
+      "logo_placement": "light_sky_margin_rosseti_plus_phantom_and_separate_mdis",
+      "logo_entities": [
+        "Phantom",
+        "МДИС",
+        "Россети (название)"
+      ],
+      "visual_formula": "illuminated city and urban substation"
+    },
+    "owner_note": "3 и может формулу россети плюс фантом. лого мдис и фантома даю для всей сессии"
+  },
   "generations": [],
   "approved_asset": null,
   "similarity_review": {
@@ -371,5 +397,33 @@
     "semantic_notes": "N10 forest transmission corridor; N11 scales/testing; N08 paired phones/check; N14 radio portrait; N22 classroom; N07 magnifier; N17 workstation. No repeated main subject + metaphor + composition.",
     "visual_thumbnail_check": "not performed; ideas only"
   },
-  "updated_at": "2026-12-04"
+  "updated_at": "2026-12-04",
+  "asset_preflight": {
+    "pinned_ref": "56c1b664955aecbf9c94ef16a37c8874d263eb9d",
+    "checked_at": "2026-12-04",
+    "assets": [
+      {
+        "entity": "Phantom",
+        "repository_path": "assets/news/_references/phantom-owner.svg",
+        "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+        "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+        "source_available_in_compositor": true,
+        "local_file_id": "file_00000000205882108ef3eabb4bde2453",
+        "placement_method": "SVG rasterized with CairoSVG; direct overlay planned",
+        "output_verification": "source opened, seven bars, transparent background; final pending"
+      },
+      {
+        "entity": "МДИС",
+        "repository_path": "assets/news/_references/mdis-owner.svg",
+        "git_blob_sha": "27413a3f647a26260954c2c4f9f57c0d68319683",
+        "source_sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
+        "source_available_in_compositor": true,
+        "local_file_id": "file_00000000199882108a4485787c83fdd1",
+        "placement_method": "SVG rasterized with CairoSVG; direct overlay planned",
+        "output_verification": "source opened, transparent background; final pending"
+      }
+    ],
+    "rosseti_treatment": "Use typeset company name plus original Phantom SVG; external mark only if verified file available. Do not generate marks.",
+    "stage": "neutral scene first visible composition candidate; final brand overlay after owner review"
+  }
 }
