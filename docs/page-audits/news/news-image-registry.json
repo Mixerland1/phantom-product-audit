@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 18,
+    "accepted": 19,
     "confirmed": 0,
-    "active": "news-radioelectronic-registry"
+    "active": "news-production-confirmation"
   },
   "fingerprint_columns": [
     "ids",
@@ -2170,12 +2170,41 @@
         "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/"
       ],
       "expected_asset": "assets/news/radioelectronic-registry.webp",
-      "status": "ideas_offered",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-radioelectronic-registry.json",
       "selected_id": null,
-      "accepted_generation": null,
-      "master": null,
-      "used": []
+      "accepted_generation": "news-radioelectronic-registry-g01",
+      "master": {
+        "path": "assets/news/radioelectronic-registry.webp",
+        "git_blob_sha": null,
+        "sha256": "f69747295b5ff2e4c853d7ebd11480f6452216105e317fa86ac882ba22bb3e00",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      },
+      "used": [
+        [
+          [
+            "news-radioelectronic-registry-g01"
+          ],
+          "reference_based_pcb_product_editorial",
+          "dark_technology_studio",
+          "three_green_expansion_boards",
+          [
+            "subtle_circuit_light_pattern",
+            "reflective_table"
+          ],
+          "domestic_radioelectronic_product",
+          "three_boards_staggered_diagonally",
+          "three_quarter",
+          "large_product_closeup",
+          "cool_studio",
+          "blue_green",
+          "upper_right_generated",
+          [
+            "Phantom (generated approximation)"
+          ],
+          "three green expansion boards on blue technology background"
+        ]
+      ]
     },
     {
       "sequence": 20,
@@ -2185,7 +2214,12 @@
         "https://mdis.ru/news/minpromtorg-zaklyucheni/"
       ],
       "expected_asset": "assets/news/production-confirmation.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-production-confirmation.json",
+      "selected_id": null,
+      "accepted_generation": null,
+      "master": null,
+      "used": []
     },
     {
       "sequence": 21,

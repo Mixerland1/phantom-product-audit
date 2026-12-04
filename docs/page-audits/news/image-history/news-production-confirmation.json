@@ -1,0 +1,187 @@
+{
+  "news_id": "news-production-confirmation",
+  "sequence": 20,
+  "title": "Заключение Минпромторга о подтверждении производства",
+  "source_urls": [
+    "https://mdis.ru/news/minpromtorg-zaklyucheni/"
+  ],
+  "expected_asset": "assets/news/production-confirmation.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-production-confirmation-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/minpromtorg-zaklyucheni/",
+        "verified_at": "2026-12-04",
+        "summary": "Минпромторг по итогам рассмотрения документов по правилам выдачи заключения, утвержденным постановлением Правительства РФ от 17 июня 2015 г. №719, подтверждает производство МЦКРС «Фантом» на территории РФ. Модель и номер заключения в новости не указаны."
+      },
+      "ideas": [
+        {
+          "id": "news-production-confirmation-r01-1",
+          "number": 1,
+          "title": "Сделано в России",
+          "concept": "Оригинальная фотография оборудования Phantom на фоне большого, мягко подсвеченного российского флага.",
+          "fingerprint": {
+            "scene_type": "product_flag_editorial",
+            "environment": "neutral_product_studio",
+            "main_subject": "verified_phantom_equipment_photo",
+            "secondary_subjects": [
+              "large_russian_flag"
+            ],
+            "metaphor": "production_in_russia",
+            "composition": "single_product_with_textile_background",
+            "camera_angle": "front_three_quarter",
+            "shot_scale": "large_product_closeup",
+            "lighting": "softbox",
+            "palette": "neutral_tricolor",
+            "logo_placement": "original_overlay_if_needed",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "actual product with flag backdrop"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N19: корпус вместо плат, текстильный фон вместо технологического.",
+          "risk": "Не заявлять неизвестную модель заключения."
+        },
+        {
+          "id": "news-production-confirmation-r01-2",
+          "number": 2,
+          "title": "География производства",
+          "concept": "Объёмный металлический силуэт карты России на технологическом фоне. В центре – оригинальный логотип Phantom.",
+          "fingerprint": {
+            "scene_type": "metal_map_metaphor",
+            "environment": "technology_studio",
+            "main_subject": "metallic_russia_map",
+            "secondary_subjects": [],
+            "metaphor": "geography_of_domestic_production",
+            "composition": "map_dominant_center",
+            "camera_angle": "front_oblique",
+            "shot_scale": "medium_still_life",
+            "lighting": "directional_studio",
+            "palette": "steel_blue_gray",
+            "logo_placement": "map_center",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "metal map with original brand"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N10: символическая география, не пейзаж; не N19: карта вместо электронных плат.",
+          "risk": "Карта условная, не обозначать точные места производства; использовать достоверный контур."
+        },
+        {
+          "id": "news-production-confirmation-r01-3",
+          "number": 3,
+          "title": "Официальное подтверждение",
+          "concept": "Строгий кабинет, открытая папка с документом, ручка и небольшая настольная подставка с российским флагом. Без вымышленных печатей и подписей.",
+          "fingerprint": {
+            "scene_type": "official_document_still_life",
+            "environment": "formal_office_desk",
+            "main_subject": "open_document_folder",
+            "secondary_subjects": [
+              "pen",
+              "small_russian_flag"
+            ],
+            "metaphor": "official_production_confirmation",
+            "composition": "folder_diagonal_flag_rear",
+            "camera_angle": "top_oblique",
+            "shot_scale": "tabletop_medium",
+            "lighting": "window_daylight",
+            "palette": "neutral_wood_gray",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "document folder and desk flag"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N02: открытая папка и государственный контекст, не картотека; не N16: документ, а не фотоальбом.",
+          "risk": "Не имитировать подлинный документ."
+        },
+        {
+          "id": "news-production-confirmation-r01-4",
+          "number": 4,
+          "title": "Производственный цех",
+          "concept": "Современная линия сборки радиоэлектронного оборудования, светлый индустриальный интерьер. Иллюстративный кадр, не фотография предприятия МДИС.",
+          "fingerprint": {
+            "scene_type": "electronics_factory_environment",
+            "environment": "illustrative_factory_hall",
+            "main_subject": "electronics_assembly_line",
+            "secondary_subjects": [],
+            "metaphor": "industrial_production",
+            "composition": "production_line_spatial_depth",
+            "camera_angle": "elevated_oblique",
+            "shot_scale": "wide_environmental",
+            "lighting": "industrial_daylight",
+            "palette": "neutral_white_gray",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "wide electronics manufacturing scene"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N19: широкий производственный интерьер, а не макрофото плат.",
+          "risk": "Не выдавать за фактическое производство МДИС."
+        },
+        {
+          "id": "news-production-confirmation-r01-5",
+          "number": 5,
+          "title": "Российский технологический бренд",
+          "concept": "Оригинальный логотип Phantom на металлической панели, освещённой белым, синим и красным светом.",
+          "fingerprint": {
+            "scene_type": "brand_light_installation",
+            "environment": "minimal_dark_studio",
+            "main_subject": "single_metal_brand_panel",
+            "secondary_subjects": [
+              "tricolor_lighting"
+            ],
+            "metaphor": "domestic_technology_brand",
+            "composition": "single_panel_center",
+            "camera_angle": "straight_front",
+            "shot_scale": "medium_close",
+            "lighting": "tricolor_raking_light",
+            "palette": "steel_red_blue_white",
+            "logo_placement": "panel_face",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "brand panel in tricolor light"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N18: одна металлическая поверхность и свет, не три таблички и программный стек.",
+          "risk": "Не имитировать государственный знак или сертификат."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": {
+    "checked_fingerprints": 73,
+    "method": "comparison against compact used fingerprints; distinct subject and composition",
+    "nearest": "N02 registry/document theme but different composition; N18 placards vs single illuminated panel; N19 boards vs actual chassis or factory-wide context.",
+    "visual_thumbnail_check": "not performed; ideas only"
+  },
+  "updated_at": "2026-12-04"
+}
