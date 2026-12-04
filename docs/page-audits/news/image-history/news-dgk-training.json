@@ -6,7 +6,7 @@
     "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
   ],
   "expected_asset": "assets/news/dgk-training.webp",
-  "status": "ideas_offered",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-dgk-training-r01",
@@ -196,8 +196,108 @@
       ]
     }
   ],
-  "selected": null,
-  "generations": [],
+  "selected": {
+    "round_id": "news-dgk-training-r01",
+    "number": 1,
+    "idea_id": "news-dgk-training-r01-1",
+    "fingerprint": {
+      "scene_type": "group_training_editorial",
+      "environment": "illustrative_training_classroom",
+      "main_subject": "instructor_and_group_of_engineers",
+      "secondary_subjects": [
+        "presentation_screen"
+      ],
+      "metaphor": "knowledge_transfer_in_group",
+      "composition": "instructor_front_participants_foreground",
+      "camera_angle": "rear_eye_level",
+      "shot_scale": "wide_environmental",
+      "lighting": "soft_daylight",
+      "palette": "neutral_white_blue",
+      "logo_placement": "screen_clean_field",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "instructor teaching small group"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-dgk-training-g01",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "group_training_editorial",
+        "environment": "illustrative_training_classroom",
+        "main_subject": "instructor_and_group_of_engineers",
+        "secondary_subjects": [
+          "presentation_screen"
+        ],
+        "metaphor": "knowledge_transfer_in_group",
+        "composition": "instructor_front_participants_foreground",
+        "camera_angle": "rear_eye_level",
+        "shot_scale": "medium_environmental",
+        "lighting": "soft_daylight",
+        "palette": "neutral_white_blue",
+        "logo_placement": "screen_center_generated",
+        "logo_entities": [
+          "Phantom (generated approximation)"
+        ],
+        "visual_formula": "instructor teaching small group before large screen"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000e9908210907e87114ac8224b",
+        "generation_id": "5364579b-644c-447a-a4c8-467a6a3d9a9e",
+        "filename": "корпоративный_тренинг_с_логотипом_phantom.png"
+      },
+      "review": "Owner requested more spacious classroom, more people, larger modern screen and technological background behind the logo. Generated mark, no verified direct overlay.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "LOGO_QA_FAIL"
+        }
+      ]
+    },
+    {
+      "id": "news-dgk-training-g02",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "group_training_editorial",
+        "environment": "illustrative_spacious_modern_training_classroom",
+        "main_subject": "instructor_and_larger_group_of_engineers",
+        "secondary_subjects": [
+          "large_modern_presentation_screen",
+          "technological_screen_background",
+          "laptops"
+        ],
+        "metaphor": "knowledge_transfer_in_group",
+        "composition": "instructor_front_participants_foreground",
+        "camera_angle": "rear_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "soft_daylight",
+        "palette": "neutral_white_blue",
+        "logo_placement": "screen_center_generated",
+        "logo_entities": [
+          "Phantom (generated approximation)"
+        ],
+        "visual_formula": "wide modern training room, larger audience and technological presentation background"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000017588210940abf65a4c9feda",
+        "generation_id": "1a0375f0-7e58-4574-86ff-2d0334ebc6f1",
+        "filename": "корпоративное_обучение_у_экрана_phantom.png",
+        "sha256": "feeb3568764d5bc204936d793fb8c1ef272c588a24c6f8e701b783ab44defd2e",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 2441540
+      },
+      "review": "Owner explicitly accepted: «да, берем, финализируем сессию. дай промпт для продолжения в новом чате». Preserve displayed frame. Illustrative training scene, not actual photo of DGK participants. Logo generated, direct original compositing not verified.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS"
+        }
+      ]
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 81,
@@ -205,5 +305,18 @@
     "nearest": "N17 workstation without training, N19 boards without human action, N16 album without study notes; no reuse of prior central metaphor and subject.",
     "visual_thumbnail_check": "not performed; ideas only"
   },
-  "updated_at": "2026-12-04"
+  "updated_at": "2026-12-04",
+  "pending_asset": {
+    "path": "assets/news/dgk-training.webp",
+    "accepted_generation": "news-dgk-training-g02",
+    "owner_acceptance": "да, берем, финализируем сессию. дай промпт для продолжения в новом чате",
+    "sha256": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
+    "width": 1599,
+    "height": 900,
+    "byte_size": 231782,
+    "transfer_status": "local_master_prepared_not_uploaded"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: Phantom logo generated; direct original SVG overlay not verified. Preserve accepted image."
+  ]
 }

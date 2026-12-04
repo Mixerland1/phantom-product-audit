@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 21,
+    "accepted": 22,
     "confirmed": 0,
-    "active": "news-dgk-training"
+    "active": "news-rosseti-recommendation"
   },
   "fingerprint_columns": [
     "ids",
@@ -2448,12 +2448,86 @@
         "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
       ],
       "expected_asset": "assets/news/dgk-training.webp",
-      "status": "ideas_offered",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-dgk-training.json",
-      "selected_id": null,
-      "accepted_generation": null,
-      "master": null,
-      "used": []
+      "selected_id": "news-dgk-training-r01-1",
+      "accepted_generation": "news-dgk-training-g02",
+      "master": {
+        "path": "assets/news/dgk-training.webp",
+        "git_blob_sha": null,
+        "sha256": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      },
+      "used": [
+        [
+          [
+            "news-dgk-training-r01-1"
+          ],
+          "group_training_editorial",
+          "illustrative_training_classroom",
+          "instructor_and_group_of_engineers",
+          [
+            "presentation_screen"
+          ],
+          "knowledge_transfer_in_group",
+          "instructor_front_participants_foreground",
+          "rear_eye_level",
+          "wide_environmental",
+          "soft_daylight",
+          "neutral_white_blue",
+          "screen_clean_field",
+          [
+            "Phantom"
+          ],
+          "instructor teaching small group"
+        ],
+        [
+          [
+            "news-dgk-training-g01"
+          ],
+          "group_training_editorial",
+          "illustrative_training_classroom",
+          "instructor_and_group_of_engineers",
+          [
+            "presentation_screen"
+          ],
+          "knowledge_transfer_in_group",
+          "instructor_front_participants_foreground",
+          "rear_eye_level",
+          "medium_environmental",
+          "soft_daylight",
+          "neutral_white_blue",
+          "screen_center_generated",
+          [
+            "Phantom (generated approximation)"
+          ],
+          "instructor teaching small group before large screen"
+        ],
+        [
+          [
+            "news-dgk-training-g02"
+          ],
+          "group_training_editorial",
+          "illustrative_spacious_modern_training_classroom",
+          "instructor_and_larger_group_of_engineers",
+          [
+            "large_modern_presentation_screen",
+            "technological_screen_background",
+            "laptops"
+          ],
+          "knowledge_transfer_in_group",
+          "instructor_front_participants_foreground",
+          "rear_eye_level",
+          "wide_environmental",
+          "soft_daylight",
+          "neutral_white_blue",
+          "screen_center_generated",
+          [
+            "Phantom (generated approximation)"
+          ],
+          "wide modern training room, larger audience and technological presentation background"
+        ]
+      ]
     },
     {
       "sequence": 23,
