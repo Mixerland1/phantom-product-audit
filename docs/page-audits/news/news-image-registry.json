@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 25,
+    "accepted": 26,
     "confirmed": 0,
-    "active": "news-ntv-internet-future"
+    "active": "news-yarovaya-2018"
   },
   "fingerprint_columns": [
     "ids",
@@ -2855,7 +2855,7 @@
         "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
       ],
       "expected_asset": "assets/news/ntv-internet-future.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-ntv-internet-future.json",
       "selected_id": "news-ntv-internet-future-r01-2",
       "used": [
@@ -2948,7 +2948,14 @@
           [],
           "global network connecting planet, satellite, urban transport and remote rural landscape"
         ]
-      ]
+      ],
+      "accepted_generation": "news-ntv-internet-future-g03",
+      "master": {
+        "path": "assets/news/ntv-internet-future.webp",
+        "git_blob_sha": null,
+        "sha256": "8dea284310a549bfe75042bfb2d32bb7f346a32249788669b31f5de7e4023754",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     },
     {
       "sequence": 27,
@@ -2958,7 +2965,8 @@
         "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
       ],
       "expected_asset": "assets/news/yarovaya-2018.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-yarovaya-2018.json"
     },
     {
       "sequence": 28,

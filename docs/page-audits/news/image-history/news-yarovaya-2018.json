@@ -1,0 +1,276 @@
+{
+  "news_id": "news-yarovaya-2018",
+  "sequence": 27,
+  "title": "Закон Яровой вступает в силу",
+  "source_urls": [
+    "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
+  ],
+  "expected_asset": "assets/news/yarovaya-2018.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-yarovaya-2018-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/",
+        "verified_at": "2026-12-05",
+        "summary": "Официальная новость: с 1 июля 2018 года вступает в силу закон Яровой; упомянут приказ Минкомсвязи №86 от 26.02.2018. МДИС позиционирует МЦКРС Фантом как промышленную систему записи большого количества каналов, работы со значительным объёмом записей и всеми типами телефонных линий, с акцентом на автономность и надёжность. Не утверждать сертификацию или гарантированное соответствие закону."
+      },
+      "ideas": [
+        {
+          "id": "news-yarovaya-2018-r01-1",
+          "number": 1,
+          "title": "Закон и технологии",
+          "concept": "Стол с раскрытой папкой документов, перьевой ручкой и нейтральным металлическим накопителем. На заднем плане расфокусированные стойки. Не имитировать официальный документ; оригинальный Phantom отдельно.",
+          "fingerprint": {
+            "scene_type": "legal_technology_still_life",
+            "environment": "office_with_server_background",
+            "main_subject": "open_document_folder_and_pen",
+            "secondary_subjects": [
+              "storage_drive",
+              "server_racks"
+            ],
+            "metaphor": "legal_requirement_meets_recording_technology",
+            "composition": "document_foreground_storage_background",
+            "camera_angle": "oblique_close",
+            "shot_scale": "medium_still_life",
+            "lighting": "soft_directional",
+            "palette": "steel_blue_neutral",
+            "logo_placement": "separate_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "law documents and technology"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N02: требования закона, не включение в каталог.",
+          "risk": "Editorial metaphor only; no claim of legal compliance certification or actual installed product, no fake legal text."
+        },
+        {
+          "id": "news-yarovaya-2018-r01-2",
+          "number": 2,
+          "title": "Масштаб хранения",
+          "concept": "Длинный симметричный коридор дата-центра с рядами серверных стоек, холодное технологическое освещение. Оригинальный Phantom в свободной области, без маркировки стоек как продукции МДИС.",
+          "fingerprint": {
+            "scene_type": "data_center_storage_editorial",
+            "environment": "large_data_center",
+            "main_subject": "rows_of_server_racks",
+            "secondary_subjects": [
+              "status_lights"
+            ],
+            "metaphor": "large_scale_record_storage",
+            "composition": "symmetrical_deep_server_aisle",
+            "camera_angle": "central_perspective",
+            "shot_scale": "wide_environmental",
+            "lighting": "cool_industrial",
+            "palette": "blue_graphite",
+            "logo_placement": "separate_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "deep aisle of data storage racks"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N07: инфраструктурный масштаб вместо одного устройства и лупы.",
+          "risk": "Editorial metaphor only; no claim of legal compliance certification or actual installed product, no fake legal text."
+        },
+        {
+          "id": "news-yarovaya-2018-r01-3",
+          "number": 3,
+          "title": "Многоканальная запись",
+          "concept": "Макросъёмка панели связи: множество кабелей разных типов и цветов, аккуратно подключённых к разъёмам. Без фальшивых маркировок и интерфейсов.",
+          "fingerprint": {
+            "scene_type": "telecom_patch_panel_macro",
+            "environment": "industrial_telecom_cabinet",
+            "main_subject": "connected_telecom_patch_cords",
+            "secondary_subjects": [
+              "connectors"
+            ],
+            "metaphor": "simultaneous_many_channel_recording",
+            "composition": "dense_parallel_cables_to_panel",
+            "camera_angle": "macro_oblique",
+            "shot_scale": "extreme_closeup",
+            "lighting": "focused_industrial",
+            "palette": "neutral_blue_red",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "many connected communication cables"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N05: не сравнение устройств или производителей; не N19: кабельные подключения вместо плат.",
+          "risk": "Editorial metaphor only; no claim of legal compliance certification or actual installed product, no fake legal text."
+        },
+        {
+          "id": "news-yarovaya-2018-r01-4",
+          "number": 4,
+          "title": "Надёжный архив",
+          "concept": "Массивная круглая дверь технологического хранилища приоткрыта, внутри видны стеллажи с цифровыми носителями. Метафора сохранности записей, не утверждение о конкретных функциях защиты.",
+          "fingerprint": {
+            "scene_type": "digital_archive_vault_metaphor",
+            "environment": "industrial_archive_vault",
+            "main_subject": "circular_vault_door",
+            "secondary_subjects": [
+              "digital_storage_shelves"
+            ],
+            "metaphor": "reliability_of_record_archive",
+            "composition": "open_vault_door_framing_archive",
+            "camera_angle": "front_three_quarter",
+            "shot_scale": "wide_environmental",
+            "lighting": "controlled_metallic_light",
+            "palette": "silver_dark_blue",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "digital media archive behind vault door"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N11: не проверка или весы; не N21: не механическое соединение деталей.",
+          "risk": "Editorial metaphor only; no claim of legal compliance certification or actual installed product, no fake legal text."
+        },
+        {
+          "id": "news-yarovaya-2018-r01-5",
+          "number": 5,
+          "title": "Дата вступления в силу",
+          "concept": "Настольный календарь с датой 1 июля 2018 на фоне современной аппаратуры связи. Дату добавлять отдельно точным текстом только при выборе владельца; без других подписей.",
+          "fingerprint": {
+            "scene_type": "effective_date_calendar_editorial",
+            "environment": "industrial_office_desk",
+            "main_subject": "desk_calendar",
+            "secondary_subjects": [
+              "telecom_equipment"
+            ],
+            "metaphor": "legal_effective_date",
+            "composition": "calendar_foreground_telecom_background",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "medium_closeup",
+            "lighting": "soft_daylight",
+            "palette": "white_graphite_red",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "calendar marking July 1 2018"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N09: календарная дата вступления закона, не пробный период и песочные часы.",
+          "risk": "Editorial metaphor only; no claim of legal compliance certification or actual installed product, no fake legal text."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": {
+    "checked_fingerprints": 99,
+    "nearest": [
+      {
+        "number": 1,
+        "nearest": [
+          {
+            "n": 18,
+            "ids": [
+              "news-phantom-cross-astra-r01-2"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 18,
+            "ids": [
+              "news-phantom-cross-astra-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "nearest": [
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "nearest": [
+          {
+            "n": 15,
+            "ids": [
+              "news-phantom-52-g05"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 15,
+            "ids": [
+              "news-phantom-52-g06"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "nearest": [
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-g01"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "nearest": [
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      }
+    ],
+    "method": "seven-axis comparison and semantic differentiation",
+    "visual_thumbnail_check": "ideas only"
+  },
+  "updated_at": "2026-12-05"
+}
