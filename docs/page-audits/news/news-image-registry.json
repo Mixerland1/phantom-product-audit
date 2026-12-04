@@ -7184,7 +7184,7 @@
         "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/"
       ],
       "expected_asset": "assets/news/eltex-phones.webp",
-      "status": "ideas_offered",
+      "status": "selected",
       "rounds": [
         {
           "round_id": "news-eltex-phones-r01",
@@ -7441,7 +7441,31 @@
           ]
         }
       ],
-      "selected": null,
+      "selected": {
+        "round_id": "news-eltex-phones-r01",
+        "number": 1,
+        "idea_id": "news-eltex-phones-r01-1",
+        "fingerprint": {
+          "scene_type": "paired_product_photo_editorial",
+          "environment": "bright_split_studio",
+          "main_subject": "two_verified_phone_product_photos",
+          "secondary_subjects": [
+            "large_check_symbol"
+          ],
+          "metaphor": "two_models_passed_registration_test",
+          "composition": "two_equal_product_portraits_under_one_check",
+          "camera_angle": "front_three_quarter",
+          "shot_scale": "large_product_pair",
+          "lighting": "soft_diffuse_light",
+          "palette": "white_graphite_green",
+          "logo_placement": "shared_footer_clear_space",
+          "logo_entities": [
+            "Phantom",
+            "Eltex"
+          ],
+          "visual_formula": "two_models_passed_registration_test"
+        }
+      },
       "generations": [],
       "approved_asset": null,
       "similarity_review": {
@@ -8179,7 +8203,30 @@
         ],
         "conclusion": "Все пять различаются; варианты с телефонами не повторяют три группы устройств N05. Сравнение по реестровым отпечаткам, предыдущие мастера не в GitHub. Фотографии моделей и знак Eltex проверить до генерации."
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "asset_preflight": {
+        "checked_at": "2026-12-04",
+        "status": "ASSET_ACCESS_BLOCKED",
+        "product_photo_references": [
+          {
+            "model": "VP-17P",
+            "official_page": "https://eltex.ru/product/ip-telefon_vp-17p/",
+            "image_url": "https://eltex.ru/_ipx/w_3072%26f_png/https%3A/eltex.ru/storage/catalog/goods/190/vp-17P_front.png",
+            "visual_verified": true,
+            "bytes_available": false
+          },
+          {
+            "model": "VP-30P",
+            "official_page": "https://eltex.ru/product/ip-telefon_vp-30p/",
+            "image_url": "https://docs.eltex-co.ru/download/attachments/26284888/VP-30p_fr_left.png?api=v2&modificationDate=1726471460000&version=2",
+            "visual_verified": true,
+            "bytes_available": false
+          }
+        ],
+        "source_evidence": "Официальный текст МДИС от 20 мая подтверждает регистрацию двух моделей в испытанных конфигурациях 2/6 SIP-аккаунтов. Актуальные характеристики не подменяют исторический текст.",
+        "blocker": "Ссылки на фотографии подтверждены визуально, контейнер не разрешает DNS внешних сайтов; скачивание инструментом также не удалось. В дереве GitHub фотографии этих моделей не найдены.",
+        "next_action": "Получить реальные файлы фотографий, затем создать одну композицию без подмены моделей; генерация не запускалась."
+      }
     }
   ],
   "brand_references": {
