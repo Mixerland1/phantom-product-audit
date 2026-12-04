@@ -11155,7 +11155,7 @@
         "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/"
       ],
       "expected_asset": "assets/news/rosseti-inspection.webp",
-      "status": "ideas_offered",
+      "status": "selected",
       "rounds": [
         {
           "round_id": "news-rosseti-inspection-r01",
@@ -11381,7 +11381,37 @@
           ]
         }
       ],
-      "selected": null,
+      "selected": {
+        "round_id": "news-rosseti-inspection-r01",
+        "number": 4,
+        "idea_id": "news-rosseti-inspection-r01-4",
+        "fingerprint": {
+          "scene_type": "industrial_balance_product_metaphor_photo",
+          "environment": "minimal_industrial_photo_studio",
+          "main_subject": "balanced_heavy_duty_two_pan_scale",
+          "secondary_subjects": [
+            "recorder_on_left_pan",
+            "calibrated_metal_counterweights_on_right_pan"
+          ],
+          "metaphor": "recording_equipment_meets_requirements",
+          "composition": "single_horizontal_beam_with_supported_loads",
+          "camera_angle": "slightly_elevated_front_three_quarter",
+          "shot_scale": "medium_wide_still_life",
+          "lighting": "focused_soft_overhead_white_light",
+          "palette": "brushed_steel_graphite_cool_gray",
+          "logo_placement": "clear_background_margin_for_original_overlay",
+          "logo_entities": [
+            "Phantom",
+            "Россети"
+          ],
+          "visual_formula": "industrial scale balances a recorder against metal weights"
+        },
+        "combined_with_number": 5,
+        "combined_with_idea_id": "news-rosseti-inspection-r01-5",
+        "owner_instruction": "4и 5 давай совместим",
+        "title": "Оборудование в равновесии с требованиями",
+        "concept": "Единая реалистичная сцена: прочные промышленные двухчашечные весы с горизонтальным коромыслом, регистратор на одной чаше и калиброванные стальные грузы на другой, естественные опоры и контактные тени, направленный мягкий белый свет, нейтральная студия. Реальная фотография корпуса Phantom Pro уровня 6 как визуальный источник, не утверждать модель проверки. Оригинальные знаки добавлять только прямым наложением; первый видимый сырой кадр является контролем композиции."
+      },
       "generations": [],
       "approved_asset": null,
       "similarity_review": {
@@ -12416,7 +12446,188 @@
         "conclusion": "Все пять имеют различные центральные объекты и композиционные принципы. N07 и N08 учтены: не повторять лупу и галочку; N10 – не повторять ЛЭП. N04/N09 предметные метафоры отличны. Сравнение по реестру, предыдущие мастера не в GitHub.",
         "missing_fingerprints": 0
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "generation_preflight": {
+        "date": "2026-12-04",
+        "candidate_id": "news-rosseti-inspection-g01",
+        "comparisons": [
+          {
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-r02-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-g02-owner-original",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-monitoring-r01-3",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-monitoring-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-eltex-phones-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-eltex-phones-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g04",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g05",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g06",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g07",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-northwest-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-northwest-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-northwest-g02",
+            "matching_axes": []
+          }
+        ],
+        "logos": [
+          {
+            "entity": "Phantom",
+            "reference_path": "assets/news/_references/phantom-owner.svg",
+            "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+            "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+            "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+            "asset_access": "Local actual SVG bytes verified by SHA-256; CairoSVG rasterization succeeded; deterministic compositing possible after permission if first frame is auto-displayed."
+          },
+          {
+            "entity": "Россети",
+            "official_page_url": "https://www.rosseti.ru/",
+            "accuracy_status": "PENDING_VISUAL_VERIFICATION",
+            "asset_access": "ASSET_ACCESS_BLOCKED: exact logo bytes not available in local renderer; do not generate mark"
+          }
+        ],
+        "equipment_reference": {
+          "path": "assets/products/phantom-pro-level-6.jpg",
+          "git_blob_sha": "eca8782eb0f4557a9d830c539b266bfa435e41e0",
+          "access": "Actual GitHub JPEG retrieved base64 and visually inspected. Reference only unless original pixels can be directly composited.",
+          "model_claim": "not established in official news"
+        },
+        "generation_instruction": "Exactly one photorealistic 16:9 unbranded studio composition. The scale must physically support the loads, beam horizontal, restrained lighting and coherent shadows. Reserve clear background margin; no letters, words, numbers, graphic marks or logos. If generated device resembles reference, label illustrative, not original photograph. First automatic display is the composition checkpoint, stop. No unapproved follow-up generation or overlay."
+      }
     }
   ],
   "brand_references": {
