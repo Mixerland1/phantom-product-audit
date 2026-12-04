@@ -6,7 +6,7 @@
     "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
   ],
   "expected_asset": "assets/news/software-registry.webp",
-  "status": "selected",
+  "status": "generated",
   "rounds": [
     {
       "round_id": "news-software-registry-r01",
@@ -216,7 +216,47 @@
     },
     "owner_note": "1"
   },
-  "generations": [],
+  "generations": [
+    {
+      "id": "news-software-registry-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "digital_registry_symbol_editorial",
+        "environment": "blue_digital_technology_studio",
+        "main_subject": "transparent_digital_panel",
+        "secondary_subjects": [
+          "green_check",
+          "russian_tricolor_ribbon",
+          "generated_state_emblem",
+          "generated_caption"
+        ],
+        "metaphor": "software_registry_inclusion",
+        "composition": "glass_panel_with_brand_and_registry_caption_check_right",
+        "camera_angle": "front_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "blue_neon_glow",
+        "palette": "blue_red_white_green",
+        "logo_placement": "generated_on_glass_panel",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "glass panel with generated Phantom mark, registry caption, emblem and green check against tricolor"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000b4848210bf3f4d991179fe11",
+        "generation_id": "4c65a107-7646-4fc8-ba52-c839a1ca578e",
+        "filename": "a_high_detail_futuristic_tech_themed_16_9_scene_o.png"
+      },
+      "review": "First visible concept. Generator added incorrect Phantom mark, unrequested text and simulated state emblem despite instruction for clean panel. LOGO_QA_FAIL. Await owner composition review; do not regenerate or edit automatically. For correction use direct original SVG, remove simulated official emblem and unnecessary caption unless explicitly requested.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "glass panel, green check, tricolor",
+        "branding": "FAIL",
+        "extra_text": "FAIL",
+        "owner_acceptance": null
+      }
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 102,

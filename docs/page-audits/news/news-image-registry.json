@@ -3052,7 +3052,7 @@
         "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
       ],
       "expected_asset": "assets/news/software-registry.webp",
-      "status": "selected",
+      "status": "generated",
       "history": "docs/page-audits/news/image-history/news-software-registry.json",
       "selected_id": "news-software-registry-r01-1",
       "used": [
@@ -3077,6 +3077,31 @@
             "Phantom"
           ],
           "digital software record and check"
+        ],
+        [
+          [
+            "news-software-registry-g01"
+          ],
+          "digital_registry_symbol_editorial",
+          "blue_digital_technology_studio",
+          "transparent_digital_panel",
+          [
+            "green_check",
+            "russian_tricolor_ribbon",
+            "generated_state_emblem",
+            "generated_caption"
+          ],
+          "software_registry_inclusion",
+          "glass_panel_with_brand_and_registry_caption_check_right",
+          "front_oblique",
+          "large_still_life",
+          "blue_neon_glow",
+          "blue_red_white_green",
+          "generated_on_glass_panel",
+          [
+            "Phantom (generated incorrect)"
+          ],
+          "glass panel with generated Phantom mark, registry caption, emblem and green check against tricolor"
         ]
       ]
     },
