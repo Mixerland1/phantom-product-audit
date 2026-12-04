@@ -1,0 +1,311 @@
+{
+  "news_id": "news-rzd-project",
+  "sequence": 24,
+  "title": "Проект МДИС для Куйбышевской железной дороги",
+  "source_urls": [
+    "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
+  ],
+  "expected_asset": "assets/news/rzd-project.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-rzd-project-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/",
+        "verified_at": "2026-12-05",
+        "summary": "МЦКРС Фантом внедрена в ДЦУП Куйбышевской железной дороги; непрерывная круглосуточная регистрация служебных переговоров, аналоговые, цифровые линии, E1, DECT, централизованное и локальное хранение.",
+        "photo_reference": {
+          "url": "https://www.director-club.ru/documents/Year-otchet-2016.pdf#page=3",
+          "description": "Two photographs of dispatch control center, report on joint meeting of Kuibyshev Railway and Directors Club, 25 March 2016, p. 4 (PDF page index 2). Screenshot visually verified: dispatchers and red cubicle partitions.",
+          "rights": "Permission not established; source bytes and rights check before use. Do not claim photo shows Phantom."
+        }
+      },
+      "ideas": [
+        {
+          "id": "news-rzd-project-r01-1",
+          "number": 1,
+          "title": "В центре управления движением",
+          "concept": "Реальная архивная фотография зала ДЦУП с красными перегородками и диспетчерами за мониторами – главный кадр. Оригинальный Phantom в свободной светлой зоне, МДИС небольшим знаком.",
+          "fingerprint": {
+            "scene_type": "documentary_control_room_editorial",
+            "environment": "actual_kuibyshev_dispatch_center_photo",
+            "main_subject": "dispatchers_at_red_partition_workstations",
+            "secondary_subjects": [
+              "monitors"
+            ],
+            "metaphor": "centralized_railway_dispatch_recording",
+            "composition": "single_archival_control_room_photo_with_clean_brand_margin",
+            "camera_angle": "elevated_room_view",
+            "shot_scale": "wide_environmental",
+            "lighting": "daylight",
+            "palette": "red_gray_white",
+            "logo_placement": "clean_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "actual dispatch center as primary photograph"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N22: реальный рабочий зал, не обучение.",
+          "risk": "Use actual archival photo only after acquiring source bytes and verifying permissions; illustrative surrounding elements not a documentary view of installed equipment. Do not expose operational screen details."
+        },
+        {
+          "id": "news-rzd-project-r01-2",
+          "number": 2,
+          "title": "От поезда до диспетчера",
+          "concept": "Локомотив РЖД на железнодорожных путях в крупной левой части кадра, справа – реальная фотография ДЦУП. Две зоны объединены мягким переходом. Оригинальный Phantom в чистом поле.",
+          "fingerprint": {
+            "scene_type": "railway_documentary_diptych",
+            "environment": "railway_and_actual_dispatch_center",
+            "main_subject": "locomotive_and_documentary_dispatch_photo",
+            "secondary_subjects": [
+              "railway_tracks"
+            ],
+            "metaphor": "train_to_dispatch_communication",
+            "composition": "asymmetric_two_scene_diptych",
+            "camera_angle": "trackside_three_quarter",
+            "shot_scale": "wide_editorial",
+            "lighting": "daylight",
+            "palette": "steel_red_gray",
+            "logo_placement": "clean_upper_margin",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "locomotive and actual dispatch center in one composition"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N16: прямой фотоколлаж, без альбома; не N23: без флагов.",
+          "risk": "Use actual archival photo only after acquiring source bytes and verifying permissions; illustrative surrounding elements not a documentary view of installed equipment. Do not expose operational screen details."
+        },
+        {
+          "id": "news-rzd-project-r01-3",
+          "number": 3,
+          "title": "Связь без перерывов",
+          "concept": "Крупный план стационарного железнодорожного диспетчерского телефона и трубки на нейтральном светлом фоне. В правой части – реальное архивное фото ДЦУП как отдельная фотографическая вставка. Phantom рядом с телефоном.",
+          "fingerprint": {
+            "scene_type": "communication_device_documentary_editorial",
+            "environment": "neutral_studio_with_documentary_inset",
+            "main_subject": "stationary_dispatch_telephone",
+            "secondary_subjects": [
+              "actual_dispatch_center_photo"
+            ],
+            "metaphor": "continuous_recording_of_service_calls",
+            "composition": "telephone_foreground_documentary_inset_right",
+            "camera_angle": "high_oblique",
+            "shot_scale": "large_still_life",
+            "lighting": "soft_studio",
+            "palette": "neutral_red_gray",
+            "logo_placement": "clean_margin",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "dispatch telephone and actual control center inset"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N09: нет песочных часов и гарнитуры; не N17: нет стола с набором техники.",
+          "risk": "Use actual archival photo only after acquiring source bytes and verifying permissions; illustrative surrounding elements not a documentary view of installed equipment. Do not expose operational screen details."
+        },
+        {
+          "id": "news-rzd-project-r01-4",
+          "number": 4,
+          "title": "Четыре типа линий",
+          "concept": "Предметная композиция из четырёх разнотипных кабельных линий и условного DECT-терминала на матовой поверхности, сверху – архивный фотокадр ДЦУП. Никаких вымышленных интерфейсов, оригинальный Phantom в свободном поле.",
+          "fingerprint": {
+            "scene_type": "communication_media_still_life",
+            "environment": "studio_and_actual_documentary_photo",
+            "main_subject": "different_communication_media",
+            "secondary_subjects": [
+              "DECT_terminal",
+              "actual_dispatch_center_photo"
+            ],
+            "metaphor": "heterogeneous_line_recording",
+            "composition": "parallel_media_arranged_below_documentary_photo",
+            "camera_angle": "overhead",
+            "shot_scale": "tabletop_medium",
+            "lighting": "soft_directional",
+            "palette": "graphite_white_red",
+            "logo_placement": "clean_side_margin",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "different media and actual railway control center"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N05: не сравнение трёх брендов; не N19: не платы.",
+          "risk": "Use actual archival photo only after acquiring source bytes and verifying permissions; illustrative surrounding elements not a documentary view of installed equipment. Do not expose operational screen details."
+        },
+        {
+          "id": "news-rzd-project-r01-5",
+          "number": 5,
+          "title": "Железнодорожный узел",
+          "concept": "Вид сверху на разветвление железнодорожных путей с локомотивами; в нижнем углу – реальное фото ДЦУП, в другой свободной зоне оригинальный Phantom. Метафора единого центра регистрации.",
+          "fingerprint": {
+            "scene_type": "rail_network_aerial_editorial",
+            "environment": "illustrative_rail_junction_with_documentary_inset",
+            "main_subject": "branching_railway_tracks",
+            "secondary_subjects": [
+              "actual_dispatch_center_photo"
+            ],
+            "metaphor": "centralized_and_local_recording",
+            "composition": "aerial_tracks_with_documentary_corner",
+            "camera_angle": "top_down_aerial",
+            "shot_scale": "panoramic_wide",
+            "lighting": "daylight",
+            "palette": "steel_gray_red",
+            "logo_placement": "clean_margin",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "rail junction and actual control center"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N10: пути и узел вместо ЛЭП; не N20: не карта России.",
+          "risk": "Use actual archival photo only after acquiring source bytes and verifying permissions; illustrative surrounding elements not a documentary view of installed equipment. Do not expose operational screen details."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": {
+    "checked_fingerprints": 91,
+    "nearest": [
+      {
+        "number": 1,
+        "nearest": [
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "nearest": [
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-r01-2"
+            ],
+            "matches": 0
+          },
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-g01"
+            ],
+            "matches": 0
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "nearest": [
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "nearest": [
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-r01-5"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 16,
+            "ids": [
+              "news-rostov-cross-2023-r01-3"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "nearest": [
+          {
+            "n": 10,
+            "ids": [
+              "news-rosseti-northwest-r01-2"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 10,
+            "ids": [
+              "news-rosseti-northwest-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      }
+    ],
+    "method": "seven-axis comparison and semantic differentiation; no repeated primary subject, metaphor and composition",
+    "visual_thumbnail_check": "ideas only"
+  },
+  "updated_at": "2026-12-05"
+}

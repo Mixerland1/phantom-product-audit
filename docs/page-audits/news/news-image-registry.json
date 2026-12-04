@@ -2,14 +2,14 @@
   "schema": 2,
   "project": "phantom-news-images",
   "manifest": "docs/page-audits/news/news-redesign-manifest.json",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "history_archive": "docs/page-audits/news/archive/2026-12-04-pre-compact/news-image-registry.v1.json",
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 22,
+    "accepted": 23,
     "confirmed": 0,
-    "active": "news-rosseti-recommendation"
+    "active": "news-rzd-project"
   },
   "fingerprint_columns": [
     "ids",
@@ -2537,7 +2537,7 @@
         "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
       ],
       "expected_asset": "assets/news/rosseti-recommendation.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-rosseti-recommendation.json",
       "selected_id": "news-rosseti-recommendation-r01-3",
       "used": [
@@ -2682,8 +2682,39 @@
             "Phantom (original SVG contours; white wordmark adaptation)"
           ],
           "two waving corporate flags before evening city and substation"
+        ],
+        [
+          [
+            "news-rosseti-recommendation-g06"
+          ],
+          "corporate_flags_energy_landscape_editorial",
+          "illustrative_city_at_dusk",
+          "two_waving_corporate_flags_on_poles",
+          [
+            "urban_substation",
+            "illuminated_city_blocks"
+          ],
+          "recommendation_symbolized_by_two_brands",
+          "two_large_flags_foreground_substation_right_city_rear",
+          "ground_level_front",
+          "medium_wide_environmental",
+          "blue_hour_warm_utility_lights",
+          "blue_white_amber",
+          "generated_curved_wordmark_on_blue_flag",
+          [
+            "Россети (generated retained)",
+            "Phantom (generated reference-based, direct SVG overlay not verified)"
+          ],
+          "two waving corporate flags with curved Phantom lettering before evening city and substation"
         ]
-      ]
+      ],
+      "accepted_generation": "news-rosseti-recommendation-g06",
+      "master": {
+        "path": "assets/news/rosseti-recommendation.webp",
+        "git_blob_sha": null,
+        "sha256": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     },
     {
       "sequence": 24,
@@ -2693,7 +2724,8 @@
         "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
       ],
       "expected_asset": "assets/news/rzd-project.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-rzd-project.json"
     },
     {
       "sequence": 25,

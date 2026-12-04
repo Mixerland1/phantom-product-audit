@@ -6,7 +6,7 @@
     "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
   ],
   "expected_asset": "assets/news/rosseti-recommendation.webp",
-  "status": "generated",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-rosseti-recommendation-r01",
@@ -525,6 +525,45 @@
         "composition": "unchanged outside local Phantom replacement",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-rosseti-recommendation-g06",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "corporate_flags_energy_landscape_editorial",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "two_waving_corporate_flags_on_poles",
+        "secondary_subjects": [
+          "urban_substation",
+          "illuminated_city_blocks"
+        ],
+        "metaphor": "recommendation_symbolized_by_two_brands",
+        "composition": "two_large_flags_foreground_substation_right_city_rear",
+        "camera_angle": "ground_level_front",
+        "shot_scale": "medium_wide_environmental",
+        "lighting": "blue_hour_warm_utility_lights",
+        "palette": "blue_white_amber",
+        "logo_placement": "generated_curved_wordmark_on_blue_flag",
+        "logo_entities": [
+          "Россети (generated retained)",
+          "Phantom (generated reference-based, direct SVG overlay not verified)"
+        ],
+        "visual_formula": "two waving corporate flags with curved Phantom lettering before evening city and substation"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000d54c8210ae896849f8908dc1",
+        "generation_id": "be2c1ac9-ab7b-4d8e-b445-415dba468662",
+        "filename": "флаги_росетти_и_phantom_на_закате.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "b0642bbd83c06bdf2ffe0cfce10798bdecaf3261a91cd330b19df46bb8df7c37"
+      },
+      "review": "Owner requested lettering follow cloth folds; image generation produced last visible frame, then owner explicitly accepted. Direct source overlay not verified for this generated frame; preserve exactly.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL; owner accepted despite unverified direct marks",
+        "owner_acceptance": "принято. давай следующую"
+      }
     }
   ],
   "approved_asset": null,
@@ -666,7 +705,7 @@
     "semantic_notes": "N10 forest transmission corridor; N11 scales/testing; N08 paired phones/check; N14 radio portrait; N22 classroom; N07 magnifier; N17 workstation. No repeated main subject + metaphor + composition.",
     "visual_thumbnail_check": "not performed; ideas only"
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "asset_preflight": {
     "pinned_ref": "56c1b664955aecbf9c94ef16a37c8874d263eb9d",
     "checked_at": "2026-12-04",
@@ -694,5 +733,18 @@
     ],
     "rosseti_treatment": "Use typeset company name plus original Phantom SVG; external mark only if verified file available. Do not generate marks.",
     "stage": "neutral scene first visible composition candidate; final brand overlay after owner review"
-  }
+  },
+  "pending_asset": {
+    "path": "assets/news/rosseti-recommendation.webp",
+    "accepted_generation": "news-rosseti-recommendation-g06",
+    "owner_acceptance": "принято. давай следующую",
+    "sha256": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 168958,
+    "transfer_status": "local_master_prepared_not_uploaded"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: last visible generated frame accepted; original direct overlays not established. Do not alter."
+  ]
 }
