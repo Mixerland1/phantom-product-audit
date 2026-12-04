@@ -4068,6 +4068,884 @@
           "limitations": "Сгенерированные обозначения и условные корпуса устройств; согласование использования знака Eltex не подтверждено."
         }
       ]
+    },
+    {
+      "news_id": "news-siprec-protei",
+      "sequence": 6,
+      "title": "SIPREC: интеграция с IP-АТС «Протей ТЛ»",
+      "source_urls": [
+        "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/"
+      ],
+      "expected_asset": "assets/news/siprec-protei.webp",
+      "status": "ideas_offered",
+      "rounds": [
+        {
+          "round_id": "news-siprec-protei-r01",
+          "created_at": "2026-12-04",
+          "source_evidence": {
+            "official_page_url": "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/",
+            "verified_at": "2026-12-04",
+            "summary": "МДИС завершила интеграцию SIPREC: запись диспетчерских переговоров с IP-АТС Протей ТЛ, гибкая интеграция с IP-инфраструктурой и масштабируемая централизованная запись. Метафора копии медиапотока, не схема подключения.",
+            "source_date_label": "9 октября",
+            "publication_year": null
+          },
+          "ideas": [
+            {
+              "id": "news-siprec-protei-r01-1",
+              "number": 1,
+              "title": "Один сигнал – две траектории",
+              "concept": "Фотография оптического делителя луча: световой луч проходит через небольшой оптический элемент, продолжаясь прямо и одновременно уходя в сторону на матовую приёмную пластину. Вид сбоку под углом, тёмный лабораторный фон. Оригинальный знак Phantom на приёмной пластине, Протей на отдельной нейтральной поверхности у входа при наличии оригинала.",
+              "fingerprint": {
+                "scene_type": "optical_experiment",
+                "environment": "optics_lab",
+                "main_subject": "beam_splitter",
+                "secondary_subjects": [
+                  "incident_beam",
+                  "transmitted_beam",
+                  "reflected_beam",
+                  "matte_receiver"
+                ],
+                "metaphor": "noninterrupting_signal_copy",
+                "composition": "asymmetric_beam_branch",
+                "camera_angle": "side_oblique",
+                "shot_scale": "macro",
+                "lighting": "controlled_optical_light",
+                "palette": "graphite_cyan_red",
+                "logo_placement": "receiver_plate_and_input_side",
+                "logo_entities": [
+                  "Phantom",
+                  "ПРОТЕЙ Технологии"
+                ],
+                "visual_formula": "one light beam continues and a copy reaches recording destination"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": "2026-12-04",
+                  "version": "owner_supplied_svg",
+                  "extraction_method": null,
+                  "placement_method": "deterministic perspective/alpha compositing after clean scene",
+                  "accuracy_status": "source_svg_available",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "ПРОТЕЙ Технологии",
+                  "official_page_url": "https://tl.protei.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "deterministic compositing after clean scene if original obtained",
+                  "accuracy_status": "LOGO_SOURCE_BLOCKED",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": "Официальный сайт найден, исходные байты логотипа пока не получены; не имитировать."
+                }
+              ],
+              "differentiation": "Не металлическая волна ASR, не картотека, не аэропорт, не стеклянная стопка ОС и не оборудование N05: разделение сигнала в оптическом опыте.",
+              "risk": "Оптическая метафора, не физический механизм SIPREC; не изображать маркированные модели."
+            },
+            {
+              "id": "news-siprec-protei-r01-2",
+              "number": 2,
+              "title": "Разговор продолжается",
+              "concept": "Крупный боковой портрет диспетчера в гарнитуре в момент разговора; в глубине кадра отдельная мягкая красная точка как редакционная метафора параллельной записи, не индикатор реального интерфейса. Логотипы на светлой свободной области композиции, без нанесения на гарнитуру.",
+              "fingerprint": {
+                "scene_type": "human_editorial_portrait",
+                "environment": "generic_dispatch_room",
+                "main_subject": "speaking_dispatcher_profile",
+                "secondary_subjects": [
+                  "headset",
+                  "soft_red_light"
+                ],
+                "metaphor": "uninterrupted_recorded_conversation",
+                "composition": "face_in_focus_background_recording_cue",
+                "camera_angle": "profile_eye_level",
+                "shot_scale": "portrait_close",
+                "lighting": "soft_side_daylight",
+                "palette": "warm_neutral_red",
+                "logo_placement": "editorial_negative_space",
+                "logo_entities": [
+                  "Phantom",
+                  "ПРОТЕЙ Технологии"
+                ],
+                "visual_formula": "dispatcher speaking while recording happens unobtrusively"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": "2026-12-04",
+                  "version": "owner_supplied_svg",
+                  "extraction_method": null,
+                  "placement_method": "deterministic perspective/alpha compositing after clean scene",
+                  "accuracy_status": "source_svg_available",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "ПРОТЕЙ Технологии",
+                  "official_page_url": "https://tl.protei.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "deterministic compositing after clean scene if original obtained",
+                  "accuracy_status": "LOGO_SOURCE_BLOCKED",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": "Официальный сайт найден, исходные байты логотипа пока не получены; не имитировать."
+                }
+              ],
+              "differentiation": "Вместо экрана с расшифровкой N01 – человек, вместо картотеки, авиаархитектуры, стеклянных слоёв и оборудования – портрет и момент разговора.",
+              "risk": "Не выдавать за сотрудника или конкретное внедрение; красная точка не интерфейс и не доказательство конкретной функции."
+            },
+            {
+              "id": "news-siprec-protei-r01-3",
+              "number": 3,
+              "title": "Двойной след голоса",
+              "concept": "Предметное фото двух широких бумажных полос с одинаковым графическим рисунком звуковой волны без букв, цифр, шкал; одна уходит за пределы сцены, другая аккуратно лежит на матовой поверхности. Диагональный вид сверху, мягкие тени, оригинальный Phantom на свободном поле второй полосы; знак Протей на первой при подтверждении.",
+              "fingerprint": {
+                "scene_type": "paper_graphic_still_life",
+                "environment": "paper_photo_studio",
+                "main_subject": "two_matching_waveform_prints",
+                "secondary_subjects": [
+                  "paper_strips",
+                  "matte_desk"
+                ],
+                "metaphor": "identical_copy_of_audio",
+                "composition": "parallel_offset_strips",
+                "camera_angle": "high_oblique",
+                "shot_scale": "detail",
+                "lighting": "soft_window_light",
+                "palette": "ivory_graphite_red",
+                "logo_placement": "blank_margins_of_two_prints",
+                "logo_entities": [
+                  "Phantom",
+                  "ПРОТЕЙ Технологии"
+                ],
+                "visual_formula": "same sound trace appears twice"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": "2026-12-04",
+                  "version": "owner_supplied_svg",
+                  "extraction_method": null,
+                  "placement_method": "deterministic perspective/alpha compositing after clean scene",
+                  "accuracy_status": "source_svg_available",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "ПРОТЕЙ Технологии",
+                  "official_page_url": "https://tl.protei.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "deterministic compositing after clean scene if original obtained",
+                  "accuracy_status": "LOGO_SOURCE_BLOCKED",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": "Официальный сайт найден, исходные байты логотипа пока не получены; не имитировать."
+                }
+              ],
+              "differentiation": "Не преобразование волны в текст N01, а сохранение той же формы; не карточка в архиве N02, не архитектура N03, не стекло N04 и не сетевые устройства N05.",
+              "risk": "Условные отпечатки, не реальная распечатка, не обещание побитовой идентичности; волна без текста."
+            },
+            {
+              "id": "news-siprec-protei-r01-4",
+              "number": 4,
+              "title": "Много голосов – единая система",
+              "concept": "Широкое фото условной современной диспетчерской с рядами рабочих мест и людьми в гарнитурах; взгляд с верхней галереи, экраны отвернуты или неразличимы. В свободной светлой зоне стены – пара оригинальных знаков как редакционная интеграция, не вывеска реального объекта.",
+              "fingerprint": {
+                "scene_type": "workplace_architecture",
+                "environment": "generic_dispatch_operations_floor",
+                "main_subject": "multiple_dispatch_workstations",
+                "secondary_subjects": [
+                  "operators",
+                  "headsets"
+                ],
+                "metaphor": "scalable_centralized_recording",
+                "composition": "receding_rows_of_people",
+                "camera_angle": "elevated_balcony",
+                "shot_scale": "wide_interior",
+                "lighting": "natural_overhead_light",
+                "palette": "muted_blue_warm_gray",
+                "logo_placement": "editorial_wall_negative_space",
+                "logo_entities": [
+                  "Phantom",
+                  "ПРОТЕЙ Технологии"
+                ],
+                "visual_formula": "many simultaneous conversations in one operation"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": "2026-12-04",
+                  "version": "owner_supplied_svg",
+                  "extraction_method": null,
+                  "placement_method": "deterministic perspective/alpha compositing after clean scene",
+                  "accuracy_status": "source_svg_available",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "ПРОТЕЙ Технологии",
+                  "official_page_url": "https://tl.protei.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "deterministic compositing after clean scene if original obtained",
+                  "accuracy_status": "LOGO_SOURCE_BLOCKED",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": "Официальный сайт найден, исходные байты логотипа пока не получены; не имитировать."
+                }
+              ],
+              "differentiation": "Масштаб работы людей, не портрет варианта 2 и не отдельный экран ASR; нет карточек, самолётов, стеклянных слоёв и предметной выкладки телефонов.",
+              "risk": "Не указывать число каналов, заказчика, реальный диспетчерский центр или гарантированный охват всех переговоров."
+            },
+            {
+              "id": "news-siprec-protei-r01-5",
+              "number": 5,
+              "title": "Центральное хранилище переговоров",
+              "concept": "Глубокая перспектива нейтрального серверного коридора: ряды закрытых стоек уходят в глубину, в центре выразительная зона хранения с мягким светом. Без телефонов, мониторов, световых маршрутов и конкретных моделей. Знаки Phantom и Протей – в свободной области у входа как редакционные идентификаторы.",
+              "fingerprint": {
+                "scene_type": "data_center_architecture",
+                "environment": "generic_data_center_aisle",
+                "main_subject": "server_rack_corridor",
+                "secondary_subjects": [
+                  "closed_rack_doors",
+                  "central_aisle"
+                ],
+                "metaphor": "central_recording_archive",
+                "composition": "one_point_vanishing_perspective",
+                "camera_angle": "centered_eye_level",
+                "shot_scale": "architectural_wide",
+                "lighting": "soft_industrial_ceiling_light",
+                "palette": "cool_steel_gray",
+                "logo_placement": "editorial_entrance_negative_space",
+                "logo_entities": [
+                  "Phantom",
+                  "ПРОТЕЙ Технологии"
+                ],
+                "visual_formula": "centralized storage as destination for conversations"
+              },
+              "logos_planned": [
+                {
+                  "entity": "Phantom",
+                  "official_page_url": "https://mdis.ru/",
+                  "asset_url": null,
+                  "verified_at": "2026-12-04",
+                  "version": "owner_supplied_svg",
+                  "extraction_method": null,
+                  "placement_method": "deterministic perspective/alpha compositing after clean scene",
+                  "accuracy_status": "source_svg_available",
+                  "rights_status": "owner_supplied_reference",
+                  "reference_path": "assets/news/_references/phantom-owner.svg",
+                  "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+                  "omission_reason": null
+                },
+                {
+                  "entity": "ПРОТЕЙ Технологии",
+                  "official_page_url": "https://tl.protei.ru/",
+                  "asset_url": null,
+                  "verified_at": null,
+                  "version": "pending_official_source",
+                  "extraction_method": null,
+                  "placement_method": "deterministic compositing after clean scene if original obtained",
+                  "accuracy_status": "LOGO_SOURCE_BLOCKED",
+                  "rights_status": "RIGHTS_REVIEW",
+                  "reference_path": null,
+                  "omission_reason": "Официальный сайт найден, исходные байты логотипа пока не получены; не имитировать."
+                }
+              ],
+              "differentiation": "Серверы N04/N05 были фоном, здесь архитектура хранения – главный объект; нет стеклянных пластин, телефонов, световых соединений, мониторов с ASR, картотеки или аэропорта.",
+              "risk": "Не выдавать за реальный ЦОД, физическую схему или подтверждённую конфигурацию хранения."
+            }
+          ]
+        }
+      ],
+      "selected": null,
+      "generations": [],
+      "approved_asset": null,
+      "similarity_review": {
+        "prior_selected_count": 5,
+        "prior_fingerprints_compared": 19,
+        "manifest_unique_records": 33,
+        "manifest_source_urls": 34,
+        "unique_expected_assets": 33,
+        "pairwise": [
+          {
+            "pair": [
+              1,
+              2
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              3
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              1,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              3
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              2,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              3,
+              4
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              3,
+              5
+            ],
+            "matching_axes": []
+          },
+          {
+            "pair": [
+              4,
+              5
+            ],
+            "matching_axes": []
+          }
+        ],
+        "prior_comparisons": [
+          {
+            "idea": 1,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 1,
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 2,
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 3,
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 4,
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "idea": 5,
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          }
+        ],
+        "conclusion": "Все пять различаются по предмету, смыслу и композиции. Сравнены выбранные и все зарегистрированные генерации, включая отклонённые. Бинарные мастера не в GitHub; полный визуальный/пиксельный контроль не проведён."
+      },
+      "updated_at": "2026-12-04"
     }
   ],
   "brand_references": {
