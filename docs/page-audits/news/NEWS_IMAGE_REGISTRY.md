@@ -26,7 +26,7 @@
 | № | ID | Файл | Статус |
 | --- | --- | --- | --- |
 | 1 | `news-asr` | `assets/news/asr.webp` | approved_pending_asset |
-| 2 | `news-minprom` | `assets/news/minprom.webp` | ideas_offered |
+| 2 | `news-minprom` | `assets/news/minprom.webp` | selected |
 | 3 | `news-aviaton` | `assets/news/aviaton.webp` | not_started |
 | 4 | `news-cross` | `assets/news/cross.webp` | not_started |
 | 5 | `news-goodwin-eltex` | `assets/news/goodwin-eltex.webp` | not_started |
