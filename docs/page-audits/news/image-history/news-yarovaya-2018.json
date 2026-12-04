@@ -6,7 +6,7 @@
     "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
   ],
   "expected_asset": "assets/news/yarovaya-2018.webp",
-  "status": "generated",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-yarovaya-2018-r01",
@@ -277,7 +277,7 @@
       "qa": {
         "branding": "original SVG geometry verified; color adaptation disclosed",
         "product": "generated reference-based chassis retained as requested; direct photo overlay not verified",
-        "owner_acceptance": null
+        "owner_acceptance": "готово. следующий"
       }
     }
   ],
@@ -409,5 +409,18 @@
       }
     ],
     "note": "Both exact Git blobs match supplied files; direct composite not yet performed."
-  }
+  },
+  "pending_asset": {
+    "path": "assets/news/yarovaya-2018.webp",
+    "accepted_generation": "news-yarovaya-2018-g02",
+    "owner_acceptance": "готово. следующий",
+    "sha256": "3be33f07aa727f6bcf0fd2261959dfdaf4a2e85c450badcda624246215d43ddd",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 204244,
+    "transfer_status": "local_master_prepared_not_uploaded"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION: foreground chassis is generated reference-based, not direct photo overlay; exact Phantom SVG contours with light wordmark adaptation. Preserve accepted image."
+  ]
 }

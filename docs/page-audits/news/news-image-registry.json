@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 26,
+    "accepted": 27,
     "confirmed": 0,
-    "active": "news-yarovaya-2018"
+    "active": "news-software-registry"
   },
   "fingerprint_columns": [
     "ids",
@@ -2965,7 +2965,7 @@
         "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
       ],
       "expected_asset": "assets/news/yarovaya-2018.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-yarovaya-2018.json",
       "selected_id": "news-yarovaya-2018-r01-2",
       "used": [
@@ -3035,7 +3035,14 @@
           ],
           "large reference-based server fitted in rack foreground; blue-lit rows receding to right"
         ]
-      ]
+      ],
+      "accepted_generation": "news-yarovaya-2018-g02",
+      "master": {
+        "path": "assets/news/yarovaya-2018.webp",
+        "git_blob_sha": null,
+        "sha256": "3be33f07aa727f6bcf0fd2261959dfdaf4a2e85c450badcda624246215d43ddd",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     },
     {
       "sequence": 28,
@@ -3045,7 +3052,8 @@
         "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
       ],
       "expected_asset": "assets/news/software-registry.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-software-registry.json"
     },
     {
       "sequence": 29,

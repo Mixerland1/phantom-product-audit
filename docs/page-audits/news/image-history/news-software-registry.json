@@ -1,0 +1,300 @@
+{
+  "news_id": "news-software-registry",
+  "sequence": 28,
+  "title": "ПО «Фантом» включено в Единый реестр российского ПО",
+  "source_urls": [
+    "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
+  ],
+  "expected_asset": "assets/news/software-registry.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-software-registry-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/",
+        "verified_at": "2026-12-05",
+        "summary": "ПО ФАНТОМ (PHANTOM) включено в Единый реестр российских программ для ЭВМ и баз данных. Реестр создан согласно ст. 12.1 ФЗ об информации, подтверждает российское происхождение программ и содействует расширению их использования. Новость не сообщает регистрационный номер и не утверждает сертификацию."
+      },
+      "ideas": [
+        {
+          "id": "news-software-registry-r01-1",
+          "number": 1,
+          "title": "Цифровая запись в реестре",
+          "concept": "Крупная полупрозрачная цифровая панель на светлом технологическом фоне. В центре оригинальный знак Phantom, рядом зелёная галочка; без вымышленного интерфейса государственного сайта.",
+          "fingerprint": {
+            "scene_type": "digital_registry_symbol_editorial",
+            "environment": "minimal_light_technology_studio",
+            "main_subject": "transparent_digital_panel",
+            "secondary_subjects": [
+              "green_check"
+            ],
+            "metaphor": "software_registry_inclusion",
+            "composition": "single_panel_centered_with_check",
+            "camera_angle": "front_oblique",
+            "shot_scale": "large_still_life",
+            "lighting": "soft_studio",
+            "palette": "white_blue_green",
+            "logo_placement": "direct_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "digital software record and check"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N02: цифровая панель вместо архивной карточки; не N08: один знак, не две модели телефонов.",
+          "risk": "Editorial metaphor only; no fabricated official registry UI, registration number, seal or certification."
+        },
+        {
+          "id": "news-software-registry-r01-2",
+          "number": 2,
+          "title": "Российский программный код",
+          "concept": "Крупный план экрана с абстрактными строками программного кода, три тонкие световые полосы белого, синего и красного цветов отражаются в стекле. Phantom в чистой области.",
+          "fingerprint": {
+            "scene_type": "software_code_screen_editorial",
+            "environment": "dark_development_workspace",
+            "main_subject": "abstract_code_screen",
+            "secondary_subjects": [
+              "tricolor_light_reflections"
+            ],
+            "metaphor": "domestic_software_origin",
+            "composition": "oblique_screen_with_tricolor_reflections",
+            "camera_angle": "side_close",
+            "shot_scale": "medium_closeup",
+            "lighting": "screen_glow",
+            "palette": "blue_gray_red_white",
+            "logo_placement": "direct_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "code and subtle tricolor light"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N19: код, не аппаратные платы; не N20: без карты.",
+          "risk": "Editorial metaphor only; no fabricated official registry UI, registration number, seal or certification."
+        },
+        {
+          "id": "news-software-registry-r01-3",
+          "number": 3,
+          "title": "Российское ПО под знаком Phantom",
+          "concept": "Белый матовый куб с оригинальным логотипом Phantom, обвитый единой лентой российского триколора. Чистый технологический фон.",
+          "fingerprint": {
+            "scene_type": "software_package_symbol_still_life",
+            "environment": "light_minimal_studio",
+            "main_subject": "single_software_symbol_cube",
+            "secondary_subjects": [
+              "russian_tricolor_ribbon"
+            ],
+            "metaphor": "officially_recognized_domestic_software",
+            "composition": "single_cube_with_flowing_ribbon",
+            "camera_angle": "three_quarter",
+            "shot_scale": "large_still_life",
+            "lighting": "diffuse_studio",
+            "palette": "white_red_blue",
+            "logo_placement": "direct_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "single symbolic software cube with tricolor ribbon"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N18: один объёмный предмет, не три плашки; не N20: без карты.",
+          "risk": "Editorial metaphor only; no fabricated official registry UI, registration number, seal or certification."
+        },
+        {
+          "id": "news-software-registry-r01-4",
+          "number": 4,
+          "title": "Подтверждённое происхождение",
+          "concept": "Крупный план металлической печати рядом с листом бумаги, на котором отдельно наложен Phantom. Без герба, текста и имитации официальной печати или удостоверения.",
+          "fingerprint": {
+            "scene_type": "recognition_stamp_metaphor",
+            "environment": "minimal_document_studio",
+            "main_subject": "unmarked_metal_stamp",
+            "secondary_subjects": [
+              "blank_paper",
+              "brand_mark"
+            ],
+            "metaphor": "official_recognition_of_software_origin",
+            "composition": "stamp_and_paper_asymmetric",
+            "camera_angle": "overhead",
+            "shot_scale": "tabletop_medium",
+            "lighting": "soft_side_light",
+            "palette": "neutral_steel_white",
+            "logo_placement": "direct_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "unmarked stamp and symbolic brand document"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N02: нет картотеки и руки; не N11: не проверка оборудования.",
+          "risk": "Editorial metaphor only; no fabricated official registry UI, registration number, seal or certification."
+        },
+        {
+          "id": "news-software-registry-r01-5",
+          "number": 5,
+          "title": "Программный продукт в центре",
+          "concept": "Фотореалистичный ноутбук на светлом столе. На экране оригинальный Phantom на чистом фоне, позади мягкая абстрактная цифровая сетка. Без интерфейса и подписей.",
+          "fingerprint": {
+            "scene_type": "software_product_laptop_editorial",
+            "environment": "minimal_modern_desk",
+            "main_subject": "laptop_with_brand_screen",
+            "secondary_subjects": [
+              "abstract_digital_grid"
+            ],
+            "metaphor": "software_as_registered_product",
+            "composition": "single_laptop_centered",
+            "camera_angle": "low_front_three_quarter",
+            "shot_scale": "medium_still_life",
+            "lighting": "soft_daylight",
+            "palette": "white_blue_graphite",
+            "logo_placement": "direct_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "single laptop displaying software brand"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N01: не интерфейс записи или транскрипция, а программный продукт; не N27: без серверов.",
+          "risk": "Editorial metaphor only; no fabricated official registry UI, registration number, seal or certification."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": {
+    "checked_fingerprints": 102,
+    "nearest": [
+      {
+        "number": 1,
+        "nearest": [
+          {
+            "n": 25,
+            "ids": [
+              "news-ntv-digital-freedom-r01-5"
+            ],
+            "matches": 2
+          },
+          {
+            "n": 25,
+            "ids": [
+              "news-ntv-digital-freedom-g01"
+            ],
+            "matches": 2
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "nearest": [
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-r01-2"
+            ],
+            "matches": 0
+          },
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-g01"
+            ],
+            "matches": 0
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "nearest": [
+          {
+            "n": 4,
+            "ids": [
+              "news-cross-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 4,
+            "ids": [
+              "news-cross-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "nearest": [
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-r01-5"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 16,
+            "ids": [
+              "news-rostov-cross-2023-r01-3"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "nearest": [
+          {
+            "n": 18,
+            "ids": [
+              "news-phantom-cross-astra-r01-2"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 18,
+            "ids": [
+              "news-phantom-cross-astra-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      }
+    ],
+    "method": "seven-axis comparison and semantic differentiation; N02/N19/N20 explicitly compared",
+    "visual_thumbnail_check": "ideas only"
+  },
+  "updated_at": "2026-12-05"
+}
