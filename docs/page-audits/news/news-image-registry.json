@@ -20132,7 +20132,7 @@
         "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/"
       ],
       "expected_asset": "assets/news/rostov-cross-2023.webp",
-      "status": "selected",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-rostov-cross-2023-r01",
@@ -20461,7 +20461,118 @@
           "visual_formula": "open photographic spread linking station and computing"
         }
       },
-      "generations": [],
+      "generations": [
+        {
+          "id": "news-rostov-cross-2023-g01",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Generated open album; both station and server were synthesized; logos unexpectedly generated.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "photo_album_technology_editorial",
+            "environment": "woodgrain_table_open_photo_album",
+            "main_subject": "open_premium_photo_album",
+            "secondary_subjects": [
+              "reference_based_Rostov_NPP_depiction",
+              "generated_server_hardware"
+            ],
+            "metaphor": "hardware_and_software_for_site",
+            "composition": "left_station_page_right_hardware_page",
+            "camera_angle": "top_oblique",
+            "shot_scale": "tabletop_medium",
+            "lighting": "soft_warm_studio_daylight",
+            "palette": "paper_white_blue_graphite",
+            "logo_placement": "right_page_lower_margin_and_server_nameplate",
+            "logo_entities": [
+              "Phantom (incorrect generated marks twice)",
+              "Astra Linux (unverified generated mark)"
+            ],
+            "visual_formula": "open photographic spread linking station and computing"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_00000000fc7c8210ab7844af460f3118",
+            "generation_id": "684722d5-0b65-4b1b-a652-e0e0aa6be1f6",
+            "sha256": "8fe6d0c34d06b0d415955f4011a8d38b63352d1da98f61ecabcf38aede15a9da",
+            "width": 1672,
+            "height": 941,
+            "byte_size": 2382799
+          },
+          "review": "Owner supplied actual station photograph, requested correct Phantom logos and much smaller Astra Linux badge beneath Phantom.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_QA_FAIL"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK"
+            }
+          ]
+        },
+        {
+          "id": "news-rostov-cross-2023-g02",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Precise asset compositing in original album; left page replaced with actual owner-supplied photograph mapped to curved paper, preserved panoramic composition; corrected both Phantom signs directly from original SVG; small historical Astra Linux badge beneath primary wordmark; no scene regeneration.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "photo_album_technology_editorial",
+            "environment": "woodgrain_table_open_photo_album",
+            "main_subject": "open_premium_photo_album",
+            "secondary_subjects": [
+              "owner_supplied_actual_Rostov_NPP_photo",
+              "generated_server_hardware"
+            ],
+            "metaphor": "hardware_and_software_for_site",
+            "composition": "left_station_page_right_hardware_page",
+            "camera_angle": "top_oblique",
+            "shot_scale": "tabletop_medium",
+            "lighting": "soft_warm_studio_daylight",
+            "palette": "paper_white_blue_graphite",
+            "logo_placement": "original_main_Phantom_on_right_page_small_Astra_below_and_original_Phantom_on_server_plate",
+            "logo_entities": [
+              "Phantom (original SVG directly composited twice)",
+              "Astra Linux (historical third-party SVG)"
+            ],
+            "visual_formula": "open photographic spread linking station and computing"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_000000002acc8210bcf988eca208b20b",
+            "filename": "rostov-cross-2023-g02.png",
+            "sha256": "547905d3e915f450469803d6c6687a1f8d09e973271bfed1cee143a7dde984f2",
+            "width": 1672,
+            "height": 941,
+            "byte_size": 2026477,
+            "format": "PNG"
+          },
+          "site_photo": {
+            "file_id": "file_000000006c148210a5d9e82c5250dd14",
+            "filename": "image(2).webp",
+            "sha256": "ed6c04b5a08fbae0d8c3dd512e2e70b02cfa7e079ddb8ccbca1cbeb3f5803552",
+            "width": 968,
+            "height": 544,
+            "source": "owner-supplied Rostov NPP panorama; direct pixel compositing with curved page projection, not regenerated",
+            "rights_status": "not_established"
+          },
+          "review": "Awaiting explicit owner acceptance. Actual panorama directly mapped into printed page, white margins reconstructed. Phantom exact owner SVG (wordmark light adaptation on dark plate); Astra historical third-party SVG scaled subordinate to Phantom. Server remains illustrative generated hardware; official Astra source and publication rights not confirmed.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+              "placement_method": "SVG rasterization and projective alpha composite twice; dark plate wordmark adapted to #F3F4F6",
+              "accuracy_status": "ORIGINAL_SVG_CONTOURS_VERIFIED",
+              "rights_status": "owner_supplied"
+            },
+            {
+              "entity": "Astra Linux",
+              "source_url": "https://github.com/KseniaAly/Proton/blob/81731cee3aa8b587f5b5b744b433fa4422b50ccb/public/img/astra-linux.svg",
+              "git_blob_sha": "18b40cfccfde4cbde1e36176eadd440f43ae10eb",
+              "source_sha256": "ac5c4c5a79ed9415f75538a8466cea71d8ae4d13b8ec0dfad7011fa8b2005a99",
+              "placement_method": "Direct SVG rasterization and projective alpha overlay at reduced scale below Phantom",
+              "accuracy_status": "DIRECT_THIRD_PARTY_VECTOR_COMPOSITE_OFFICIAL_SOURCE_NOT_VERIFIED",
+              "rights_status": "not_established"
+            }
+          ]
+        }
+      ],
       "approved_asset": null,
       "similarity_review": {
         "prior_selected_count": 15,
