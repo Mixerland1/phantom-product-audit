@@ -35,7 +35,7 @@
 | 8 | `news-eltex-phones` | `assets/news/eltex-phones.webp` | approved_pending_asset |
 | 9 | `news-voip-trial` | `assets/news/voip-trial.webp` | approved_pending_asset |
 | 10 | `news-rosseti-northwest` | `assets/news/rosseti-northwest.webp` | approved_pending_asset |
-| 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | selected |
+| 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | generated |
 | 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | not_started |
 | 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | not_started |
 | 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | not_started |

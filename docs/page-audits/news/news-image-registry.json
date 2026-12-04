@@ -11155,7 +11155,7 @@
         "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/"
       ],
       "expected_asset": "assets/news/rosseti-inspection.webp",
-      "status": "selected",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-rosseti-inspection-r01",
@@ -11412,7 +11412,115 @@
         "title": "Оборудование в равновесии с требованиями",
         "concept": "Единая реалистичная сцена: прочные промышленные двухчашечные весы с горизонтальным коромыслом, регистратор на одной чаше и калиброванные стальные грузы на другой, естественные опоры и контактные тени, направленный мягкий белый свет, нейтральная студия. Реальная фотография корпуса Phantom Pro уровня 6 как визуальный источник, не утверждать модель проверки. Оригинальные знаки добавлять только прямым наложением; первый видимый сырой кадр является контролем композиции."
       },
-      "generations": [],
+      "generations": [
+        {
+          "id": "news-rosseti-inspection-g01",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Combined ideas 4 and 5; generated frame diverged from plan and included unverified logos and checklist.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "laboratory_still_life_photo",
+            "environment": "illustrative_industrial_test_lab",
+            "main_subject": "rackmount_recorder_and_balanced_scale",
+            "secondary_subjects": [
+              "two_identical_metal_weights",
+              "clipboard_with_checklist",
+              "blurred_signal_monitors"
+            ],
+            "metaphor": "recording_equipment_meets_requirements",
+            "composition": "recorder_left_scale_right_checklist_foreground",
+            "camera_angle": "slightly_elevated_front_three_quarter",
+            "shot_scale": "medium_wide_still_life",
+            "lighting": "focused_soft_overhead_white_light",
+            "palette": "brushed_steel_graphite_cool_gray",
+            "logo_placement": "top_banner_and_chassis",
+            "logo_entities": [
+              "МДИС (generated)",
+              "Phantom (incorrect generated mark twice)",
+              "Россети (generated)"
+            ],
+            "visual_formula": "recorder beside balanced scale and checklist"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_00000000554482108038b9e870a6b91e",
+            "generation_id": "c127af2e-ba86-4674-84ee-488ef3caf82f"
+          },
+          "review": "Owner initially accepted and requested next; immediately interrupted before acceptance was recorded: «стой. лого фантом опять не то». Acceptance superseded by request to correct Phantom only. N12 not started.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_QA_FAIL",
+              "note": "two incorrect marks"
+            },
+            {
+              "entity": "МДИС",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK"
+            },
+            {
+              "entity": "Россети",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK"
+            }
+          ]
+        },
+        {
+          "id": "news-rosseti-inspection-g02",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Only two Phantom marks corrected via localized mask/inpaint and deterministic original SVG contour overlay. White wordmark adapted from repository dark-background palette #F3F4F6, wave red unchanged. No generation of new scene.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "laboratory_still_life_photo",
+            "environment": "illustrative_industrial_test_lab",
+            "main_subject": "rackmount_recorder_and_balanced_scale",
+            "secondary_subjects": [
+              "two_identical_metal_weights",
+              "clipboard_with_checklist",
+              "blurred_signal_monitors"
+            ],
+            "metaphor": "recording_equipment_meets_requirements",
+            "composition": "recorder_left_scale_right_checklist_foreground",
+            "camera_angle": "slightly_elevated_front_three_quarter",
+            "shot_scale": "medium_wide_still_life",
+            "lighting": "focused_soft_overhead_white_light",
+            "palette": "brushed_steel_graphite_cool_gray",
+            "logo_placement": "top_banner_and_chassis",
+            "logo_entities": [
+              "МДИС (generated, retained)",
+              "Phantom (owner SVG contours, light wordmark adaptation, twice)",
+              "Россети (generated, retained)"
+            ],
+            "visual_formula": "recorder beside balanced scale and checklist"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_00000000d0448210a02549251caf2675",
+            "filename": "rosseti-inspection-g02.png",
+            "sha256": "04cac3c5242534bf11811ffc4f20801ad90277861e81d64b059b000689618073",
+            "width": 1672,
+            "height": 941,
+            "byte_size": 1890704,
+            "format": "PNG"
+          },
+          "review": "Awaiting renewed explicit acceptance; only Phantom regions edited, other content unchanged. Earlier g01 local webp is superseded, must not be used as approved master.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+              "placement_method": "CairoSVG rasterization of owner contours with wordmark color changed to #F3F4F6 matching dark-background palette in assets/logos/phantom.svg (blob c97f77b1a1bcc606d909431a5149b2fad2296b57); alpha composite twice; body rotation 4.5 degrees",
+              "accuracy_status": "ORIGINAL_CONTOURS_VERIFIED_COLOR_ADAPTED",
+              "rights_status": "owner_supplied"
+            },
+            {
+              "entity": "МДИС",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK",
+              "note": "retained, not authorized for correction this turn"
+            },
+            {
+              "entity": "Россети",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK",
+              "note": "retained"
+            }
+          ]
+        }
+      ],
       "approved_asset": null,
       "similarity_review": {
         "prior_selected_count": 10,
