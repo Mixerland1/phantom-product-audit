@@ -2993,7 +2993,7 @@
         "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/"
       ],
       "expected_asset": "assets/news/goodwin-eltex.webp",
-      "status": "ideas_offered",
+      "status": "selected",
       "rounds": [
         {
           "round_id": "news-goodwin-eltex-r01",
@@ -3365,7 +3365,34 @@
           ]
         }
       ],
-      "selected": null,
+      "selected": {
+        "round_id": "news-goodwin-eltex-r01",
+        "number": 5,
+        "idea_id": "news-goodwin-eltex-r01-5",
+        "fingerprint": {
+          "scene_type": "telephony_flat_lay",
+          "environment": "neutral_matte_surface",
+          "main_subject": "three_distinct_equipment_groups",
+          "secondary_subjects": [
+            "handset",
+            "network_device",
+            "recording_media"
+          ],
+          "metaphor": "three_vendor_interoperability",
+          "composition": "triangular_flat_lay",
+          "camera_angle": "overhead",
+          "shot_scale": "tabletop",
+          "lighting": "diffuse_studio",
+          "palette": "neutral_blue_gray",
+          "logo_placement": "separate_editorial_overlay_in_negative_space",
+          "logo_entities": [
+            "Phantom",
+            "Goodwin",
+            "Eltex"
+          ],
+          "visual_formula": "three technology participants"
+        }
+      },
       "generations": [],
       "approved_asset": null,
       "similarity_review": {
@@ -3871,7 +3898,25 @@
         ],
         "conclusion": "Нет повторов по семи осям. Сравнение по отпечаткам, не полный бинарный контроль."
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "selected_logos_review": {
+        "phantom": {
+          "path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "status": "owner_source_available"
+        },
+        "goodwin": {
+          "official_page_url": "https://goodwin.ru/",
+          "status": "LOGO_SOURCE_BLOCKED",
+          "rights_status": "RIGHTS_REVIEW"
+        },
+        "eltex": {
+          "official_page_url": "https://eltex.ru/press-kit/",
+          "status": "LOGO_SOURCE_BLOCKED",
+          "rights_status": "RIGHTS_REVIEW",
+          "note": "Пресс-кит прямо требует согласования использования логотипа с маркетингом (marketing@eltex.ru); согласование не подтверждено."
+        }
+      }
     }
   ],
   "brand_references": {
