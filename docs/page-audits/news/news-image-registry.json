@@ -2214,7 +2214,7 @@
         "https://mdis.ru/news/minpromtorg-zaklyucheni/"
       ],
       "expected_asset": "assets/news/production-confirmation.webp",
-      "status": "selected",
+      "status": "generated",
       "history": "docs/page-audits/news/image-history/news-production-confirmation.json",
       "selected_id": "news-production-confirmation-r01-2",
       "accepted_generation": null,
@@ -2239,6 +2239,80 @@
             "Phantom"
           ],
           "metal map with original brand"
+        ],
+        [
+          [
+            "news-production-confirmation-g01"
+          ],
+          "metal_map_metaphor",
+          "blue_digital_platform",
+          "metallic_russia_map",
+          [
+            "red_location_marker",
+            "tricolor_ribbon",
+            "factory_icon",
+            "production_caption"
+          ],
+          "geography_of_domestic_production",
+          "raised_map_with_western_location_callout_and_upper_left_brand",
+          "front_oblique",
+          "medium_still_life",
+          "directional_studio",
+          "steel_blue_gray",
+          "moscow_callout_and_upper_left",
+          [
+            "Phantom (generated approximation)",
+            "МДИС (generated approximation)"
+          ],
+          "raised blue Russia map with western location callout and tricolor ribbon"
+        ],
+        [
+          [
+            "news-production-confirmation-g02"
+          ],
+          "metal_map_metaphor",
+          "blue_digital_platform",
+          "metallic_russia_map",
+          [
+            "red_location_marker",
+            "tricolor_ribbon"
+          ],
+          "geography_of_domestic_production",
+          "raised_map_with_western_location_callout_and_upper_left_brand",
+          "front_oblique",
+          "medium_still_life",
+          "directional_studio",
+          "steel_blue_gray",
+          "moscow_callout_and_upper_left",
+          [
+            "Phantom (generated approximation)",
+            "МДИС (generated approximation)"
+          ],
+          "raised blue Russia map with western location callout and tricolor ribbon"
+        ],
+        [
+          [
+            "news-production-confirmation-g03"
+          ],
+          "metal_map_metaphor",
+          "blue_digital_platform",
+          "metallic_russia_map",
+          [
+            "red_location_marker",
+            "tricolor_ribbon"
+          ],
+          "geography_of_domestic_production",
+          "raised_map_with_western_location_callout_and_upper_left_brand",
+          "front_oblique",
+          "medium_still_life",
+          "directional_studio",
+          "steel_blue_gray",
+          "moscow_callout_and_upper_left",
+          [
+            "Phantom (original SVG direct overlay)",
+            "МДИС (original SVG direct overlay)"
+          ],
+          "raised blue Russia map with western location callout and tricolor ribbon"
         ]
       ]
     },

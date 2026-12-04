@@ -6,7 +6,7 @@
     "https://mdis.ru/news/minpromtorg-zaklyucheni/"
   ],
   "expected_asset": "assets/news/production-confirmation.webp",
-  "status": "selected",
+  "status": "generated",
   "rounds": [
     {
       "round_id": "news-production-confirmation-r01",
@@ -196,7 +196,154 @@
       "visual_formula": "metal map with original brand"
     }
   },
-  "generations": [],
+  "generations": [
+    {
+      "id": "news-production-confirmation-g01",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "metal_map_metaphor",
+        "environment": "blue_digital_platform",
+        "main_subject": "metallic_russia_map",
+        "secondary_subjects": [
+          "red_location_marker",
+          "tricolor_ribbon",
+          "factory_icon",
+          "production_caption"
+        ],
+        "metaphor": "geography_of_domestic_production",
+        "composition": "raised_map_with_western_location_callout_and_upper_left_brand",
+        "camera_angle": "front_oblique",
+        "shot_scale": "medium_still_life",
+        "lighting": "directional_studio",
+        "palette": "steel_blue_gray",
+        "logo_placement": "moscow_callout_and_upper_left",
+        "logo_entities": [
+          "Phantom (generated approximation)",
+          "МДИС (generated approximation)"
+        ],
+        "visual_formula": "raised blue Russia map with western location callout and tricolor ribbon"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000050708210a8de05a9ecf4fc5d",
+        "generation_id": "6feec826-626d-45fe-b9ea-966cdcd286be"
+      },
+      "review": "Owner requested removing production caption and Moscow label, replacing label with genuine Phantom logo and retaining genuine MDIS upper left. Both generated logos incorrect.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "МДИС",
+          "accuracy_status": "LOGO_QA_FAIL"
+        }
+      ]
+    },
+    {
+      "id": "news-production-confirmation-g02",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "metal_map_metaphor",
+        "environment": "blue_digital_platform",
+        "main_subject": "metallic_russia_map",
+        "secondary_subjects": [
+          "red_location_marker",
+          "tricolor_ribbon"
+        ],
+        "metaphor": "geography_of_domestic_production",
+        "composition": "raised_map_with_western_location_callout_and_upper_left_brand",
+        "camera_angle": "front_oblique",
+        "shot_scale": "medium_still_life",
+        "lighting": "directional_studio",
+        "palette": "steel_blue_gray",
+        "logo_placement": "moscow_callout_and_upper_left",
+        "logo_entities": [
+          "Phantom (generated approximation)",
+          "МДИС (generated approximation)"
+        ],
+        "visual_formula": "raised blue Russia map with western location callout and tricolor ribbon"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000ee588210a982d84465c08c4c",
+        "generation_id": "734ac049-425f-4feb-9eb0-d0b654943c7d",
+        "sha256": "4b216211741ebeb18332ab16dd425d9eb3150234404897bc11d979c241982471"
+      },
+      "review": "Removed captions and factory icon by image edit; generated logos still incorrect; replaced directly as authorized in same correction.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "МДИС",
+          "accuracy_status": "LOGO_QA_FAIL"
+        }
+      ]
+    },
+    {
+      "id": "news-production-confirmation-g03",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "metal_map_metaphor",
+        "environment": "blue_digital_platform",
+        "main_subject": "metallic_russia_map",
+        "secondary_subjects": [
+          "red_location_marker",
+          "tricolor_ribbon"
+        ],
+        "metaphor": "geography_of_domestic_production",
+        "composition": "raised_map_with_western_location_callout_and_upper_left_brand",
+        "camera_angle": "front_oblique",
+        "shot_scale": "medium_still_life",
+        "lighting": "directional_studio",
+        "palette": "steel_blue_gray",
+        "logo_placement": "moscow_callout_and_upper_left",
+        "logo_entities": [
+          "Phantom (original SVG direct overlay)",
+          "МДИС (original SVG direct overlay)"
+        ],
+        "visual_formula": "raised blue Russia map with western location callout and tricolor ribbon"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000eef48210b0461f3b074f924c",
+        "filename": "production-confirmation-g03.png",
+        "sha256": "bf947349261f85d41e6b887b175e1f3647ffc56312fa3cf33def06442d8073c2"
+      },
+      "review": "Removed incorrect upper-left brand and divider by local mask/inpaint; inserted original MDIS SVG; replaced callout interior with light panel for original dark Phantom wordmark; both original SVGs verified against registered SHA-256 and Git blob. Map is generated schematic, geographic fidelity not independently verified; not proof of actual production address. Await owner approval.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "source_file_id": "file_000000002f808210bc2184376fbb7f7c",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "placement_method": "CairoSVG rasterization, proportional Lanczos downsample and direct alpha composite",
+          "placement_region": "light location callout",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "МДИС",
+          "repository_path": "assets/news/_references/mdis-owner.svg",
+          "source_file_id": "file_00000000d4408210931ad464d4628572",
+          "git_blob_sha": "27413a3f647a26260954c2c4f9f57c0d68319683",
+          "source_sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
+          "placement_method": "CairoSVG rasterization, proportional Lanczos downsample and direct alpha composite",
+          "placement_region": "upper left",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "МДИС",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ]
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 73,
