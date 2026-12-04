@@ -3003,7 +3003,7 @@
         "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/"
       ],
       "expected_asset": "assets/news/goodwin-eltex.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "rounds": [
         {
           "round_id": "news-goodwin-eltex-r01",
@@ -3433,12 +3433,17 @@
           "result_locator_if_verified": {
             "generation_id": "3c8f7d1e-9838-46a7-bc47-1ad59a5de67b",
             "conversation_file_id": "file_00000000aa1c8210a452c85874b30d39",
-            "github_asset": null
+            "github_asset": null,
+            "owner_supplied_file_id": "file_0000000008408210b3ed6b1b5c740433"
           },
           "review": {
-            "owner_acceptance": null,
-            "decision": "rejected_internal_qa",
-            "visual_observation": "Генератор нарушил ракурс сверху и создал вымышленные логотипы, маркировку и условную схему соединения. Не сохранять как мастер."
+            "owner_acceptance": true,
+            "decision": "approved_owner_supplied_copy_pending_asset",
+            "visual_observation": "Владелец выбрал приложенный WebP первого варианта g01: телефонные аппараты и условные сетевое оборудование и регистратор, три фирменных обозначения и световые линии. Не является фотографией подтверждённых моделей или схемой реального подключения. Знаки Goodwin, Eltex и Phantom в этом кадре сгенерированы, их точность не подтверждена. Содержание принятого кадра не изменять.",
+            "reviewed_at": "2026-12-04",
+            "owner_feedback": "берем вот это",
+            "logo_qa": "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS",
+            "technical_check": "Исходник проверен локально: WebP 1672×941, 100728 байт, SHA256 33951d93b541624167a33c43d776531837e5004971a270c1c287cf79f156fc34. Мастер 1600×900 получен пропорциональным ресайзом с минимальным центральным кропом, без изменения содержания."
           }
         },
         {
@@ -3472,11 +3477,12 @@
             "github_asset": null
           },
           "review": {
-            "owner_acceptance": null,
-            "decision": "awaiting_owner_review_intermediate",
+            "owner_acceptance": false,
+            "decision": "not_selected",
             "visual_observation": "Ракурс не сверху. Нейтральная аппаратура, не достоверные фотографии конкретных моделей. Вымышленные брендовые знаки удалены; исходный Phantom наложен отдельно. Знаки Goodwin и Eltex отсутствуют: исходники не получены, согласование Eltex не подтверждено. В верхней области заметна локальная ретушь. Это промежуточный вариант, не готовый мастер.",
             "technical_check": "WebP 1600×900, 124204 байта, SHA256 cce4bc266aa818f5fb42a660c832c496680022248046df2c40abff30d7dfb4a7.",
-            "logo_qa": "LOGO_SOURCE_BLOCKED"
+            "logo_qa": "LOGO_SOURCE_BLOCKED",
+            "owner_feedback": "Владелец предпочёл приложенный вариант g01; альтернативу не добавлять в assets."
           },
           "logos": [
             {
@@ -4027,7 +4033,41 @@
           "rights_status": "RIGHTS_REVIEW",
           "note": "Пресс-кит прямо требует согласования использования логотипа с маркетингом (marketing@eltex.ru); согласование не подтверждено."
         }
-      }
+      },
+      "pending_asset": {
+        "path": "assets/news/goodwin-eltex.webp",
+        "git_blob_sha": null,
+        "sha256_if_available": "63333cef640b53fc78e8ad9676f32f049323dc74112360393b1cd5cfe64ac30e",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 155738,
+        "format": "webp",
+        "alt": "Иллюстрация взаимодействия беспроводной и стационарной телефонии с системой записи переговоров",
+        "derivative_paths": [],
+        "owner_acceptance": {
+          "date": "2026-12-04",
+          "generation_id": "news-goodwin-eltex-g01",
+          "accepted": true,
+          "source_file_id": "file_0000000008408210b3ed6b1b5c740433"
+        },
+        "transfer_status": "local_master_prepared_not_uploaded",
+        "source_original": {
+          "filename": "Интеграция Goodwin, Eltex и Phantom.webp",
+          "width": 1672,
+          "height": 941,
+          "byte_size": 100728,
+          "sha256": "33951d93b541624167a33c43d776531837e5004971a270c1c287cf79f156fc34"
+        },
+        "note": "Сохранить именно утверждённое владельцем изображение. Точность знаков и согласование Eltex не подтверждены. Не выдавать иллюстрацию за фото реальных моделей или схему подключения. Перед публикацией проверить разрешение на использование знаков. Бинарная передача в GitHub пока не выполнена."
+      },
+      "owner_exceptions": [
+        {
+          "date": "2026-12-04",
+          "scope": "news-goodwin-eltex only",
+          "rule": "Владелец явно выбрал приложенный кадр g01 вместо очищенного g02. Не перерисовывать и не распространять исключение на последующие новости.",
+          "limitations": "Сгенерированные обозначения и условные корпуса устройств; согласование использования знака Eltex не подтверждено."
+        }
+      ]
     }
   ],
   "brand_references": {
