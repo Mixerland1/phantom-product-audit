@@ -6,7 +6,7 @@
     "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
   ],
   "expected_asset": "assets/news/ntv-internet-future.webp",
-  "status": "ideas_offered",
+  "status": "generated",
   "rounds": [
     {
       "round_id": "news-ntv-internet-future-r01",
@@ -151,8 +151,136 @@
       ]
     }
   ],
-  "selected": null,
-  "generations": [],
+  "selected": {
+    "round_id": "news-ntv-internet-future-r01",
+    "number": 2,
+    "idea_id": "news-ntv-internet-future-r01-2",
+    "fingerprint": {
+      "scene_type": "connected_house_editorial",
+      "environment": "residential_building_at_dusk",
+      "main_subject": "illuminated_apartment_facade",
+      "secondary_subjects": [
+        "residents",
+        "connected_devices"
+      ],
+      "metaphor": "internet_in_every_home",
+      "composition": "front_facade_grid",
+      "camera_angle": "straight_on",
+      "shot_scale": "wide_environmental",
+      "lighting": "warm_window_light",
+      "palette": "blue_amber",
+      "logo_placement": "none",
+      "logo_entities": [],
+      "visual_formula": "connected apartments"
+    },
+    "owner_note": "2 и тоже без лого"
+  },
+  "generations": [
+    {
+      "id": "news-ntv-internet-future-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "connected_house_editorial",
+        "environment": "residential_building_at_dusk",
+        "main_subject": "illuminated_apartment_facade",
+        "secondary_subjects": [
+          "residents",
+          "connected_devices"
+        ],
+        "metaphor": "internet_in_every_home",
+        "composition": "apartment_facade_with_glowing_network_arcs",
+        "camera_angle": "straight_on",
+        "shot_scale": "wide_environmental",
+        "lighting": "warm_window_light",
+        "palette": "blue_amber",
+        "logo_placement": "none",
+        "logo_entities": [],
+        "visual_formula": "apartment building with connected illuminated windows"
+      },
+      "result_locator_if_verified": {
+        "generation_id": "264d21bf-169a-4dcb-90fb-dcfd55730654",
+        "file_id": "file_000000005b248210a56a5416a1ff0159",
+        "filename": "умный_дом_в_вечернем_городе.png"
+      },
+      "review": "Owner asked more technological and futuristic",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "no logos requested",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-ntv-internet-future-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "connected_house_editorial",
+        "environment": "futuristic_residential_complex",
+        "main_subject": "futuristic_connected_apartment_facade",
+        "secondary_subjects": [
+          "network_arcs",
+          "city",
+          "train"
+        ],
+        "metaphor": "internet_in_every_home",
+        "composition": "futuristic_apartment_facade_with_network_arcs",
+        "camera_angle": "straight_on",
+        "shot_scale": "wide_environmental",
+        "lighting": "warm_window_light",
+        "palette": "blue_amber",
+        "logo_placement": "none",
+        "logo_entities": [],
+        "visual_formula": "futuristic connected residential complex"
+      },
+      "result_locator_if_verified": {
+        "generation_id": "91889666-0e43-41f3-a17c-16e44535556d",
+        "file_id": "file_0000000035748210afb752125facb30c",
+        "filename": "умный_жилой_комплекс_будущего.png"
+      },
+      "review": "Owner requested not a house but internet everywhere",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "no logos requested",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-ntv-internet-future-g03",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "global_connectivity_conceptual_montage",
+        "environment": "earth_orbit_and_connected_landscape",
+        "main_subject": "earth_and_global_network",
+        "secondary_subjects": [
+          "satellite",
+          "city",
+          "train",
+          "farmland",
+          "mountains",
+          "cell_tower"
+        ],
+        "metaphor": "internet_everywhere",
+        "composition": "earth_horizon_above_connected_landscape",
+        "camera_angle": "composite_orbital_and_landscape",
+        "shot_scale": "panoramic_wide",
+        "lighting": "blue_network_glow",
+        "palette": "deep_blue_cyan_gold",
+        "logo_placement": "none",
+        "logo_entities": [],
+        "visual_formula": "global network connecting planet, satellite, urban transport and remote rural landscape"
+      },
+      "result_locator_if_verified": {
+        "generation_id": "0552dfce-b9c1-457c-b769-8cc6badb30c4",
+        "file_id": "file_000000009e0882109b45afb9f43e68c5",
+        "filename": "a_cinematic_ultra_detailed_sci_fi_digital_illustr.png"
+      },
+      "review": "Owner redirected concept toward ubiquitous internet; no logos or text; awaiting acceptance",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "no logos requested",
+        "owner_acceptance": null
+      }
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 95,

@@ -2855,8 +2855,100 @@
         "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
       ],
       "expected_asset": "assets/news/ntv-internet-future.webp",
-      "status": "ideas_offered",
-      "history": "docs/page-audits/news/image-history/news-ntv-internet-future.json"
+      "status": "generated",
+      "history": "docs/page-audits/news/image-history/news-ntv-internet-future.json",
+      "selected_id": "news-ntv-internet-future-r01-2",
+      "used": [
+        [
+          [
+            "news-ntv-internet-future-r01-2"
+          ],
+          "connected_house_editorial",
+          "residential_building_at_dusk",
+          "illuminated_apartment_facade",
+          [
+            "residents",
+            "connected_devices"
+          ],
+          "internet_in_every_home",
+          "front_facade_grid",
+          "straight_on",
+          "wide_environmental",
+          "warm_window_light",
+          "blue_amber",
+          "none",
+          [],
+          "connected apartments"
+        ],
+        [
+          [
+            "news-ntv-internet-future-g01"
+          ],
+          "connected_house_editorial",
+          "residential_building_at_dusk",
+          "illuminated_apartment_facade",
+          [
+            "residents",
+            "connected_devices"
+          ],
+          "internet_in_every_home",
+          "apartment_facade_with_glowing_network_arcs",
+          "straight_on",
+          "wide_environmental",
+          "warm_window_light",
+          "blue_amber",
+          "none",
+          [],
+          "apartment building with connected illuminated windows"
+        ],
+        [
+          [
+            "news-ntv-internet-future-g02"
+          ],
+          "connected_house_editorial",
+          "futuristic_residential_complex",
+          "futuristic_connected_apartment_facade",
+          [
+            "network_arcs",
+            "city",
+            "train"
+          ],
+          "internet_in_every_home",
+          "futuristic_apartment_facade_with_network_arcs",
+          "straight_on",
+          "wide_environmental",
+          "warm_window_light",
+          "blue_amber",
+          "none",
+          [],
+          "futuristic connected residential complex"
+        ],
+        [
+          [
+            "news-ntv-internet-future-g03"
+          ],
+          "global_connectivity_conceptual_montage",
+          "earth_orbit_and_connected_landscape",
+          "earth_and_global_network",
+          [
+            "satellite",
+            "city",
+            "train",
+            "farmland",
+            "mountains",
+            "cell_tower"
+          ],
+          "internet_everywhere",
+          "earth_horizon_above_connected_landscape",
+          "composite_orbital_and_landscape",
+          "panoramic_wide",
+          "blue_network_glow",
+          "deep_blue_cyan_gold",
+          "none",
+          [],
+          "global network connecting planet, satellite, urban transport and remote rural landscape"
+        ]
+      ]
     },
     {
       "sequence": 27,
