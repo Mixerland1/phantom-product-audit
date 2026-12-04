@@ -4077,7 +4077,7 @@
         "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/"
       ],
       "expected_asset": "assets/news/siprec-protei.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "rounds": [
         {
           "round_id": "news-siprec-protei-r01",
@@ -5394,12 +5394,13 @@
             "github_asset": null
           },
           "review": {
-            "owner_acceptance": null,
-            "decision": "awaiting_owner_acceptance",
+            "owner_acceptance": false,
+            "decision": "retouched_variant_rejected_owner_selected_original",
             "reviewed_at": "2026-12-04",
             "visual_observation": "Две крупные речевые плашки с волнами, световые линии к красному символу записи. Стилизованный предметный рендер, без людей и мелких предметов. Поддельные знаки и разделители удалены гармонической интерполяцией фона. Полный составной кадр и миниатюра 343×193 просмотрены. Источник SVG проверен побайтно. Внешний бренд отсутствует: оригинал не подтверждён.",
             "logo_qa": "Phantom LOGO_QA_PASS; Протей ТЛ LOGO_SOURCE_BLOCKED, не добавлен; требуется решение владельца об использовании без знака партнёра.",
-            "technical_check": "Исходник PNG 1672×941; локальный составной мастер WebP 1600×900, 95778 байт, SHA256 c3fcfa915b3a02976bb7219859f2dfba18aa043a161285827790689216a9156f. В GitHub бинарный мастер пока не загружен."
+            "technical_check": "Исходник PNG 1672×941; локальный составной мастер WebP 1600×900, 95778 байт, SHA256 c3fcfa915b3a02976bb7219859f2dfba18aa043a161285827790689216a9156f. В GitHub бинарный мастер пока не загружен.",
+            "owner_feedback": "Владелец выбрал прикреплённую версию до ретуши и просит прекратить автоматические ухудшающие композицию дополнительные варианты."
           },
           "logos": [
             {
@@ -5416,6 +5417,62 @@
               "accuracy_status": "LOGO_SOURCE_BLOCKED",
               "rights_status": "RIGHTS_REVIEW",
               "omission_reason": "Verified original artwork unavailable; generated approximation removed."
+            }
+          ]
+        },
+        {
+          "id": "news-siprec-protei-g02-owner-original",
+          "created_at": "2026-12-04",
+          "derived_from": "news-siprec-protei-g02",
+          "prompt_summary": "Не новая генерация. Именно исходный видимый вариант g02 до ретуши, отдельно приложенный и принятый владельцем; сохранить всю композицию, оба обозначения и разделители.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "physical_dialogue_symbol_still_life",
+            "environment": "neutral_gallery_studio",
+            "main_subject": "two_large_speech_bubble_props",
+            "secondary_subjects": [
+              "large_audio_waveforms",
+              "converging_light_lines",
+              "red_record_disc"
+            ],
+            "metaphor": "dialogue_preserved_as_recording",
+            "composition": "opposed_speech_shapes_and_lower_record_disc",
+            "camera_angle": "front_oblique",
+            "shot_scale": "large_prop_medium",
+            "lighting": "diffuse_studio",
+            "palette": "silver_blue_red",
+            "logo_placement": "original_two_marks_flanking_record_button_with_dividers",
+            "logo_entities": [
+              "Протей ТЛ (unverified generated mark)",
+              "Phantom (unverified generated mark)"
+            ],
+            "visual_formula": "two large speech bubbles with audio waveforms converge on red recording button, both original visible brand approximations and vertical dividers retained"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "23d80ce0-750f-44c2-904a-b5ce31342dd4",
+            "owner_supplied_file_id": "file_0000000044bc821087f61f3d8f70e952",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": true,
+            "decision": "approved_owner_supplied_copy_pending_asset",
+            "reviewed_at": "2026-12-04",
+            "owner_feedback": "берем этот вариант",
+            "visual_observation": "Две крупные речевые плашки с волнами, световые линии к красному символу записи, два видимых знака по сторонам и вертикальные разделители. Владелец предпочёл этот кадр последующей версии с удалённым знаком партнёра.",
+            "logo_qa": "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS",
+            "technical_check": "Вложение WebP 1672×941, 53496 байт; мастер WebP 1600×900, 85938 байт; только пропорциональное масштабирование и минимальный центрированный кроп, без ретуши. Бинарная передача в GitHub не выполнена."
+          },
+          "logos": [
+            {
+              "entity": "Протей ТЛ",
+              "accuracy_status": "unverified_generated_approximation",
+              "rights_status": "RIGHTS_REVIEW"
+            },
+            {
+              "entity": "Phantom",
+              "accuracy_status": "unverified_generated_approximation",
+              "rights_status": "RIGHTS_REVIEW",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "note": "Знак в выбранном владельцем кадре отличается от проверенного SVG; не объявлять совпадение."
             }
           ]
         }
@@ -6047,6 +6104,42 @@
             ],
             "visual_formula": "one light beam continues and a copy reaches recording destination"
           }
+        }
+      ],
+      "pending_asset": {
+        "path": "assets/news/siprec-protei.webp",
+        "git_blob_sha": null,
+        "sha256_if_available": "1fad3b76239bf3fd49cacce2b033ca2bdaba70ffc5a2c68570383dc211416c54",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 85938,
+        "format": "webp",
+        "alt": "Два символа речевого диалога со звуковыми волнами, направленными к красному индикатору записи",
+        "derivative_paths": [],
+        "owner_acceptance": {
+          "date": "2026-12-04",
+          "generation_id": "news-siprec-protei-g02-owner-original",
+          "accepted": true,
+          "source_file_id": "file_0000000044bc821087f61f3d8f70e952"
+        },
+        "transfer_status": "local_master_prepared_not_uploaded",
+        "source_original": {
+          "filename": "Интеграция записи Протей ТЛ и Phantom.webp",
+          "source_file_id": "file_0000000044bc821087f61f3d8f70e952",
+          "width": 1672,
+          "height": 941,
+          "byte_size": 53496,
+          "sha256": "9706c771a3933e9699d21bad7f160f5a93759bddbd8501667986b353b28921c2"
+        },
+        "local_master_filename": "siprec-protei.webp",
+        "note": "Принят именно приложенный владельцем исходный кадр до ретуши; не изменять. Обе имитации знаков не подтверждены оригиналами, RIGHTS_REVIEW перед публикацией. Бинарный мастер не подтверждён в GitHub."
+      },
+      "owner_exceptions": [
+        {
+          "date": "2026-12-04",
+          "scope": "news-siprec-protei only",
+          "rule": "Владелец явно принял приложенный кадр до ретуши вместо исправленного варианта. Сохранить конкретное вложение и не заменять его. Визуальная приёмка не означает LOGO_QA_PASS или разрешение на публикацию.",
+          "limitations": "Оба знака – непроверенные генеративные приближения. RIGHTS_REVIEW."
         }
       ]
     }
