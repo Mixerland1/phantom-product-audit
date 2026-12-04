@@ -1,0 +1,260 @@
+{
+  "news_id": "news-ntv-internet-future",
+  "sequence": 26,
+  "title": "Сотрудник МДИС выступил экспертом на НТВ",
+  "source_urls": [
+    "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
+  ],
+  "expected_asset": "assets/news/ntv-internet-future.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-ntv-internet-future-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/",
+        "verified_at": "2026-12-05",
+        "summary": "3 сентября 2020 г. заместитель генерального директора МДИС Константин Шурунов выступил в передаче НТВ «Мы и наука. Наука и мы». Тема «Через 10 лет интернет будет везде»; развитие интернета, устройство, безопасность и утечки, спутниковый интернет, стоимость сервисов, жизнь без интернета."
+      },
+      "ideas": [
+        {
+          "id": "news-ntv-internet-future-r01-1",
+          "number": 1,
+          "title": "Интернет без границ",
+          "concept": "Земля из космоса, освещённые континенты и несколько спутников на орбите. Тонкие световые связи над планетой.",
+          "fingerprint": {
+            "scene_type": "orbital_network_editorial",
+            "environment": "earth_orbit",
+            "main_subject": "earth_and_communications_satellites",
+            "secondary_subjects": [
+              "light_links"
+            ],
+            "metaphor": "global_internet_coverage",
+            "composition": "earth_curve_satellites_above",
+            "camera_angle": "orbital_view",
+            "shot_scale": "wide_environmental",
+            "lighting": "sunrise_from_orbit",
+            "palette": "deep_blue_gold",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "earth and satellites"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N20: планета, а не металлическая карта России.",
+          "risk": "Illustrative concept; no unsupported factual claims or brand logos."
+        },
+        {
+          "id": "news-ntv-internet-future-r01-2",
+          "number": 2,
+          "title": "Интернет в каждом доме",
+          "concept": "Разрез современного жилого дома вечером: окна разных квартир, видимые люди и устройства, деликатные световые связи между окнами.",
+          "fingerprint": {
+            "scene_type": "connected_house_editorial",
+            "environment": "residential_building_at_dusk",
+            "main_subject": "illuminated_apartment_facade",
+            "secondary_subjects": [
+              "residents",
+              "connected_devices"
+            ],
+            "metaphor": "internet_in_every_home",
+            "composition": "front_facade_grid",
+            "camera_angle": "straight_on",
+            "shot_scale": "wide_environmental",
+            "lighting": "warm_window_light",
+            "palette": "blue_amber",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "connected apartments"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N23: один жилой дом вместо панорамы города и энергетики.",
+          "risk": "Illustrative concept; no unsupported factual claims or brand logos."
+        },
+        {
+          "id": "news-ntv-internet-future-r01-3",
+          "number": 3,
+          "title": "Паутина связи",
+          "concept": "Макросъёмка пучка оптоволокна, светящиеся концы которого расходятся веером на тёмном фоне.",
+          "fingerprint": {
+            "scene_type": "fiber_optic_macro_editorial",
+            "environment": "dark_optical_studio",
+            "main_subject": "glowing_fiber_optic_bundle",
+            "secondary_subjects": [
+              "light_points"
+            ],
+            "metaphor": "physical_internet_infrastructure",
+            "composition": "radiating_fiber_fan",
+            "camera_angle": "macro_oblique",
+            "shot_scale": "extreme_closeup",
+            "lighting": "fiber_light",
+            "palette": "blue_violet",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "radiating optical fiber"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N06: физическая инфраструктура интернета, не разделение сигнала.",
+          "risk": "Illustrative concept; no unsupported factual claims or brand logos."
+        },
+        {
+          "id": "news-ntv-internet-future-r01-4",
+          "number": 4,
+          "title": "Интернет там, где его не ждут",
+          "concept": "Одинокий дом среди гор, на крыше спутниковая антенна. Просторный пейзаж с ясным небом.",
+          "fingerprint": {
+            "scene_type": "remote_connectivity_landscape",
+            "environment": "remote_mountain_valley",
+            "main_subject": "isolated_house_with_satellite_dish",
+            "secondary_subjects": [
+              "mountains"
+            ],
+            "metaphor": "connectivity_in_remote_places",
+            "composition": "small_house_against_mountains",
+            "camera_angle": "ground_level_wide",
+            "shot_scale": "panoramic_wide",
+            "lighting": "morning_daylight",
+            "palette": "green_blue",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "remote house satellite connectivity"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N10: дом и спутниковая связь вместо опор ЛЭП.",
+          "risk": "Illustrative concept; no unsupported factual claims or brand logos."
+        },
+        {
+          "id": "news-ntv-internet-future-r01-5",
+          "number": 5,
+          "title": "В эфире о будущем интернета",
+          "concept": "Реальный стоп-кадр передачи НТВ с Константином Шуруновым, если доступен и разрешён для публикации. Без генерации лица и без дополнительных надписей.",
+          "fingerprint": {
+            "scene_type": "documentary_broadcast_still",
+            "environment": "actual_ntv_program",
+            "main_subject": "actual_expert_on_tv",
+            "secondary_subjects": [
+              "studio"
+            ],
+            "metaphor": "expert_discussion_of_internet_future",
+            "composition": "broadcast_frame",
+            "camera_angle": "broadcast_camera",
+            "shot_scale": "medium_portrait",
+            "lighting": "studio_lighting",
+            "palette": "broadcast_colors",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "actual television expert frame"
+          },
+          "logos_planned": [],
+          "differentiation": "Не N22: реальный эфир вместо учебной сцены.",
+          "risk": "Require actual program frame and permissions; do not generate a likeness."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": {
+    "checked_fingerprints": 95,
+    "nearest": [
+      {
+        "number": 1,
+        "nearest": [
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "nearest": [
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "nearest": [
+          {
+            "n": 15,
+            "ids": [
+              "news-phantom-52-g05"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 15,
+            "ids": [
+              "news-phantom-52-g06"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "nearest": [
+          {
+            "n": 10,
+            "ids": [
+              "news-rosseti-northwest-r01-2"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 10,
+            "ids": [
+              "news-rosseti-northwest-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "nearest": [
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-r01-2"
+            ],
+            "matches": 0
+          },
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-g01"
+            ],
+            "matches": 0
+          }
+        ]
+      }
+    ],
+    "method": "seven-axis comparison and semantic differentiation",
+    "visual_thumbnail_check": "ideas only"
+  },
+  "updated_at": "2026-12-05"
+}

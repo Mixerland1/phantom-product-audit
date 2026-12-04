@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 24,
+    "accepted": 25,
     "confirmed": 0,
-    "active": "news-ntv-digital-freedom"
+    "active": "news-ntv-internet-future"
   },
   "fingerprint_columns": [
     "ids",
@@ -2770,7 +2770,7 @@
         "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
       ],
       "expected_asset": "assets/news/ntv-digital-freedom.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-ntv-digital-freedom.json",
       "selected_id": "news-ntv-digital-freedom-r01-5",
       "used": [
@@ -2838,7 +2838,14 @@
           [],
           "human and robotic index fingers nearly touching at blue light point; no logo or text"
         ]
-      ]
+      ],
+      "accepted_generation": "news-ntv-digital-freedom-g02",
+      "master": {
+        "path": "assets/news/ntv-digital-freedom.webp",
+        "git_blob_sha": null,
+        "sha256": "21960d345a530726ddbb21c25306c63b1eb2d60a38313fce768e9f14a249ec85",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     },
     {
       "sequence": 26,
@@ -2848,7 +2855,8 @@
         "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
       ],
       "expected_asset": "assets/news/ntv-internet-future.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-ntv-internet-future.json"
     },
     {
       "sequence": 27,
