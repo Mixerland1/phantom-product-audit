@@ -22565,7 +22565,7 @@
         "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/"
       ],
       "expected_asset": "assets/news/kursk-npp2.webp",
-      "status": "ideas_offered",
+      "status": "selected",
       "rounds": [
         {
           "round_id": "news-kursk-npp2-r01",
@@ -22816,7 +22816,30 @@
           ]
         }
       ],
-      "selected": null,
+      "selected": {
+        "round_id": "news-kursk-npp2-r01",
+        "number": 3,
+        "idea_id": "news-kursk-npp2-r01-3",
+        "fingerprint": {
+          "scene_type": "headset_construction_poster_editorial",
+          "environment": "generic_admin_workplace",
+          "main_subject": "single_dispatch_headset",
+          "secondary_subjects": [
+            "large_actual_kursk_npp2_photo_poster"
+          ],
+          "metaphor": "administrative_communications",
+          "composition": "headset_on_desk_poster_on_wall",
+          "camera_angle": "side_three_quarter",
+          "shot_scale": "medium_interior",
+          "lighting": "soft_workplace_daylight",
+          "palette": "graphite_white_blue",
+          "logo_placement": "poster_margin",
+          "logo_entities": [
+            "Phantom"
+          ],
+          "visual_formula": "headset and actual construction photo on wall"
+        }
+      },
       "generations": [],
       "approved_asset": null,
       "similarity_review": {
@@ -24524,7 +24547,291 @@
         "conclusion": "Все пять включают фото названного объекта; строительная тематика и административный контекст. Не повторять ящик N13, диспетчерскую N12, альбом N16. Сравнение по реестру.",
         "missing_fingerprints": 0
       },
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-04",
+      "generation_preflight": {
+        "date": "2026-12-04",
+        "candidate_id": "news-kursk-npp2-g01",
+        "comparisons": [
+          {
+            "prior": "news-asr-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g04",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-asr-g05",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-minprom-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-aviaton-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-aviaton-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-cross-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-goodwin-eltex-r01-5",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-goodwin-eltex-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-goodwin-eltex-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-r02-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-siprec-protei-g02-owner-original",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-monitoring-r01-3",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-monitoring-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-eltex-phones-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-eltex-phones-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g04",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g05",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g06",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-voip-trial-g07",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-northwest-r01-2",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-northwest-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-northwest-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-inspection-r01-4",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-inspection-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosseti-inspection-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-novovoronezh-npp-r01-5",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-novovoronezh-npp-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-novovoronezh-npp-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-novovoronezh-npp-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-npp-supply-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-npp-supply-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-npp-supply-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosneft-vankor-r01-1",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosneft-vankor-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rosneft-vankor-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-phantom-52-r01-3",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-phantom-52-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-phantom-52-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-phantom-52-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-phantom-52-g04",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-phantom-52-g05",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-phantom-52-g06",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-phantom-52-g07",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-phantom-52-g08",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-cross-2023-r01-3",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-cross-2023-g01",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-cross-2023-g02",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-cross-2023-g03",
+            "matching_axes": []
+          },
+          {
+            "prior": "news-rostov-cross-2023-g04",
+            "matching_axes": []
+          }
+        ],
+        "site_photo": {
+          "source_page": "https://atommedia.online/press-releases/na-stroitelnoj-ploshhadke-kurskoj-aes-2/",
+          "image_url": "https://atommedia.online/upload/iblock/348/jg7nb6fsb7373xz4xtt141kyk179yvf6/zagruzheno7_1200x600.jpg",
+          "description": "Открытая фотография строящейся Курской АЭС-2 из отраслевого пресс-релиза от 24.08.2023, визуально проверена. Общий строительный вид, не фото административного корпуса и не день поставки.",
+          "rights_status": "not_established",
+          "local_bytes_verified": false,
+          "asset_access": "Actual image bytes not yet verified in local renderer; visual reference only until original photo is available for direct compositing."
+        },
+        "logos": [
+          {
+            "entity": "Phantom",
+            "reference_path": "assets/news/_references/phantom-owner.svg",
+            "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+            "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+            "placement_method": "Original SVG compositing only; no generated logo."
+          }
+        ],
+        "generation_instruction": "Exactly one photorealistic 16:9 image of a restrained neutral administrative workspace, single professional black dispatch headset resting naturally on a desk in foreground, large framed photographic poster showing general construction of Kursk NPP-2 based on public 2023 reference on wall behind. Cohesive daylight, contact shadows, poster margin reserved for later original SVG. No text, letters, logos, marks, signage, fictional interface or extra objects. First visible frame for composition review only. Stop after first displayed frame; no claim of actual installation or direct original photo compositing without verified pixels."
+      }
     }
   ],
   "brand_references": {

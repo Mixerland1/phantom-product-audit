@@ -41,7 +41,7 @@
 | 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | approved_pending_asset |
 | 15 | `news-phantom-52` | `assets/news/phantom-52.webp` | approved_pending_asset |
 | 16 | `news-rostov-cross-2023` | `assets/news/rostov-cross-2023.webp` | approved_pending_asset |
-| 17 | `news-kursk-npp2` | `assets/news/kursk-npp2.webp` | ideas_offered |
+| 17 | `news-kursk-npp2` | `assets/news/kursk-npp2.webp` | selected |
 | 18 | `news-phantom-cross-astra` | `assets/news/phantom-cross-astra.webp` | not_started |
 | 19 | `news-radioelectronic-registry` | `assets/news/radioelectronic-registry.webp` | not_started |
 | 20 | `news-production-confirmation` | `assets/news/production-confirmation.webp` | not_started |
