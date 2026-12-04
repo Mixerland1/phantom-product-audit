@@ -2469,6 +2469,61 @@
               "omission_reason": "Нет подтверждённых исходных байтов, оставлена пустая поверхность."
             }
           ]
+        },
+        {
+          "id": "news-cross-g03",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Сохранить две стеклянные пластины, вернуть номер 5.5.0, восстановить обозначение Astra Linux, накладывать Phantom из нового исходника владельца с перспективой стекла.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "glass_layer_still_life",
+            "environment": "generic_server_room",
+            "main_subject": "stacked_transparent_glass_slabs",
+            "secondary_subjects": [
+              "metal_base"
+            ],
+            "metaphor": "application_on_operating_system",
+            "composition": "vertical_layer_stack",
+            "camera_angle": "three_quarter",
+            "shot_scale": "medium_close",
+            "lighting": "blue_rim_lighting",
+            "palette": "silver_blue_red",
+            "logo_placement": "one_brand_on_each_layer",
+            "logo_entities": [
+              "Phantom (owner SVG)",
+              "Astra Linux (unverified generated approximation)"
+            ],
+            "visual_formula": "Phantom on Astra Linux foundation"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "f7728580-533a-4e3a-8cda-7d8b6cf712e6",
+            "conversation_file_id": "file_0000000042f08210a2296e34740ccd0d",
+            "local_preview_filename": "cross-5.5.0-preview.webp",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": null,
+            "decision": "blocked_pending_original_astra_logo",
+            "owner_feedback": "Сейчас лого верный, но должен выглядеть непосредственно на стекле; вернуть Astra Linux и 5.5.0.",
+            "visual_observation": "Верхний знак из сгенерированного кадра удалён ретушью и заменён точным исходным SVG владельца, спроецирован на плоскость стекла; номер 5.5.0 сохранён. Нижний знак пока генеративный, не оригинал. Не считать готовым мастером, LOGO_SOURCE_BLOCKED / LOGO_QA_FAIL до замены Astra Linux.",
+            "technical_check": "Локальный WebP 1600×900, 142104 байт, SHA256 76c575ac9b380bc95437170d2d7a8fa2d928f050c5fe6202cc152bd25d0d85e8.",
+            "logo_qa": "LOGO_SOURCE_BLOCKED"
+          },
+          "logos": [
+            {
+              "entity": "Phantom",
+              "source_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "placement_method": "CairoSVG rasterization and perspective alpha compositing",
+              "accuracy_status": "source_geometry_verified",
+              "rights_status": "owner_supplied_reference"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "unverified_generated_approximation",
+              "rights_status": "RIGHTS_REVIEW",
+              "omission_reason": "Подлинный исходник пока не получен; не использовать как готовый мастер."
+            }
+          ]
         }
       ],
       "approved_asset": null,
@@ -2894,8 +2949,15 @@
         "status": "blocked_pending_original_astra_logo",
         "instruction": "Сохранить две стеклянные пластины, убрать все сгенерированные логотипы, номер версии и монитор с надписями. Накладывать оригиналы отдельным негenerative этапом. Phantom: assets/logos/phantom-black.svg. Astra Linux: официальный пресс-кит; при отсутствии исходных байтов оставить место пустым и указать LOGO_SOURCE_BLOCKED.",
         "selected_at": "2026-12-04",
-        "result_generation_id": "news-cross-g02"
-      }
+        "result_generation_id": "news-cross-g03"
+      },
+      "owner_exceptions": [
+        {
+          "date": "2026-12-04",
+          "scope": "news-cross only",
+          "rule": "Владелец явно просит оставить номер версии 5.5.0 на верхней пластине."
+        }
+      ]
     }
   ],
   "brand_references": {
@@ -2918,6 +2980,27 @@
         "github_path": null
       },
       "note": "SVG сохранён побайтно. Растровый оригинал предоставлен владельцем, использован для точного наложения на ASR; SVG и WebP различаются геометрией. Не подменять растровый оригинал SVG без проверки."
+    },
+    "phantom": {
+      "preferred_source": "owner_supplied_svg",
+      "owner_supplied_svg": {
+        "path": "assets/news/_references/phantom-owner.svg",
+        "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+        "sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+        "byte_size": 7097,
+        "source_file_id": "file_000000006c4c8210b9fa38e245b77a55",
+        "source_name": "logo(2).svg"
+      },
+      "owner_supplied_webp": {
+        "source_file_id": "file_00000000864c821092589fa609267e0b",
+        "source_name": "logo(1).webp",
+        "sha256": "764e9bd0321d3902a78f2de8a3e50c0f4a627f503c9dcd8126c432a42b66c55e",
+        "width": 2048,
+        "height": 498,
+        "byte_size": 19216,
+        "github_path": null
+      },
+      "note": "Владелец указал использовать этот официальный логотип. SVG сохранён побайтно, git blob совпадает с локальным оригиналом; имеет фирменные контуры и цвет #1F2937. Предпочитать его прежним файлам сайта при создании новостных иллюстраций. Не заменять общие assets сайта."
     }
   }
 }
