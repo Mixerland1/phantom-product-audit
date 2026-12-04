@@ -229,6 +229,56 @@
         "branding": "FAIL",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-yarovaya-2018-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "data_center_storage_editorial",
+        "environment": "large_data_center",
+        "main_subject": "generated_reference_based_server_foreground",
+        "secondary_subjects": [
+          "receding_server_racks"
+        ],
+        "metaphor": "large_scale_record_storage",
+        "composition": "large_foreground_server_and_receding_data_center_racks",
+        "camera_angle": "low_three_quarter_aisle",
+        "shot_scale": "wide_environmental",
+        "lighting": "cool_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "direct_original_svg_on_foreground_server_window",
+        "logo_entities": [
+          "Phantom (original SVG contours; light wordmark adaptation)"
+        ],
+        "visual_formula": "large reference-based server fitted in rack foreground; blue-lit rows receding to right"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000021948210be11d33b14ff467c",
+        "filename": "news-27-phantom-logo-corrected.png",
+        "sha256": "a0e6ab405e7ab69ff01a367b25c8d229cdb3fb05eded70a9da901673a5dc9823",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner requested only correct Phantom logo. Local masked removal of generated logo and direct rasterization of exact source SVG, dark wordmark changed to light #E8EDF4 for contrast. Original red seven-bar symbol retained. Pixel comparison: 6519 changed pixels, bounds x619–829 y561–614, all other pixels identical. Preview checked. Generated reference-based chassis remains unchanged, not a direct product-photo composite. Await acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "7916b8b94187f15eff8e77d34d31bb0da50bd576",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "CairoSVG rasterization, proportional resize 210x51 and alpha composite at x620 y561; wordmark light color adaptation",
+          "placement_region": "foreground server window only",
+          "output_verification": "Seven bars visible in preview; pixel comparison verified",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED_WITH_COLOR_ADAPTATION"
+        }
+      ],
+      "qa": {
+        "branding": "original SVG geometry verified; color adaptation disclosed",
+        "product": "generated reference-based chassis retained as requested; direct photo overlay not verified",
+        "owner_acceptance": null
+      }
     }
   ],
   "approved_asset": null,
