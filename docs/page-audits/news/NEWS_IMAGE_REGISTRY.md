@@ -21,7 +21,7 @@
 
 ## Текущая очередь
 
-33 материала, 34 исходных URL. Принято владельцем 11/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
+33 материала, 34 исходных URL. Принято владельцем 12/33; подтверждённых в GitHub мастеров 0/33. Предварительные сюжеты manifest не являются выбранными идеями.
 
 | № | ID | Файл | Статус |
 | --- | --- | --- | --- |
@@ -36,8 +36,8 @@
 | 9 | `news-voip-trial` | `assets/news/voip-trial.webp` | approved_pending_asset |
 | 10 | `news-rosseti-northwest` | `assets/news/rosseti-northwest.webp` | approved_pending_asset |
 | 11 | `news-rosseti-inspection` | `assets/news/rosseti-inspection.webp` | approved_pending_asset |
-| 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | generated |
-| 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | not_started |
+| 12 | `news-novovoronezh-npp` | `assets/news/novovoronezh-npp.webp` | approved_pending_asset |
+| 13 | `news-rostov-npp-supply` | `assets/news/rostov-npp-supply.webp` | ideas_offered |
 | 14 | `news-rosneft-vankor` | `assets/news/rosneft-vankor.webp` | not_started |
 | 15 | `news-phantom-52` | `assets/news/phantom-52.webp` | not_started |
 | 16 | `news-rostov-cross-2023` | `assets/news/rostov-cross-2023.webp` | not_started |
@@ -91,3 +91,6 @@
 
 
 04.12.2026: N12 выбран по фото объекта владельца; g01 – композиция, g02 – ошибочный знак, g03 – исправление точным SVG из чистого g01, ожидается приёмка. В скилле §3.1 добавлено обязательное правило поиска реальных фотографий названных объектов до пяти концепций и запрет генеративной правки логотипа на готовом кадре.
+
+
+04.12.2026: N12 g03 принят, 12/33; WebP мастер подготовлен, передача отложена. N13: пять концепций с референсами реальной Ростовской АЭС, права и фактический доступ к исходным фото требуют проверки перед генерацией.
