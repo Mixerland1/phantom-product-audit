@@ -1,0 +1,302 @@
+{
+  "news_id": "news-rosseti-east-training",
+  "sequence": 30,
+  "title": "Обучение службы эксплуатации МЭС Востока",
+  "source_urls": [
+    "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
+  ],
+  "expected_asset": "assets/news/rosseti-east-training.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-rosseti-east-training-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/",
+        "verified_at": "2026-12-05",
+        "summary": "15–19 ноября 2021 МДИС провела обучение службы эксплуатации МЭС Востока. Теория и практика классических решений на энергообъектах Амурской области, Хабаровского и Приморского края, новых решений с MS SQL; адаптация регистраторов при обновлении ОС и миграции телефонии в IP. Место обучения и конкретные модели не названы."
+      },
+      "ideas": [
+        {
+          "id": "news-rosseti-east-training-r01-1",
+          "number": 1,
+          "title": "Практическое занятие",
+          "concept": "Два специалиста у учебного стенда: наставник показывает на подключение, второй изучает оборудование. Средний боковой план, без аудитории и вымышленных интерфейсов.",
+          "fingerprint": {
+            "scene_type": "hands_on_instruction_editorial",
+            "environment": "illustrative_training_lab",
+            "main_subject": "mentor_and_trainee_at_training_bench",
+            "secondary_subjects": [
+              "telecom_training_equipment"
+            ],
+            "metaphor": "practical_transfer_of_operational_skills",
+            "composition": "two_people_side_view_at_bench",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "medium_environmental",
+            "lighting": "soft_daylight",
+            "palette": "neutral_blue_gray",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "two technicians at training bench"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N22: индивидуальная практика, не лекция.",
+          "risk": "Illustrative scene; no claim to depict actual employees or facilities; no fake software interface."
+        },
+        {
+          "id": "news-rosseti-east-training-r01-2",
+          "number": 2,
+          "title": "Переход на IP",
+          "concept": "Два телефона на светлом учебном столе: классический проводной и современный IP-телефон. Между ними тонкая световая стрелка как метафора миграции. Не утверждать совместимость конкретных моделей.",
+          "fingerprint": {
+            "scene_type": "telephony_migration_editorial",
+            "environment": "light_training_workbench",
+            "main_subject": "legacy_and_modern_telephone",
+            "secondary_subjects": [
+              "subtle_light_arrow"
+            ],
+            "metaphor": "migration_to_ip_telephony",
+            "composition": "two_generations_of_phones_diagonal",
+            "camera_angle": "high_oblique",
+            "shot_scale": "large_still_life",
+            "lighting": "diffuse_daylight",
+            "palette": "white_gray_blue",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "telephone generations and migration"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N08: переход между технологиями, не проверка двух моделей; N05: не сравнение производителей.",
+          "risk": "Illustrative scene; no claim to depict actual employees or facilities; no fake software interface."
+        },
+        {
+          "id": "news-rosseti-east-training-r01-3",
+          "number": 3,
+          "title": "Рабочая тетрадь инженера",
+          "concept": "Вид сверху: раскрытый блокнот с нечитаемыми схемами, кабель с разъёмом, инструменты и руки специалиста. Оригинальный МДИС на свободном участке при необходимости.",
+          "fingerprint": {
+            "scene_type": "technical_learning_flatlay",
+            "environment": "illustrative_training_desk",
+            "main_subject": "open_engineering_notebook",
+            "secondary_subjects": [
+              "hands",
+              "connector",
+              "tools"
+            ],
+            "metaphor": "learning_adaptation_methods",
+            "composition": "notebook_center_tools_around",
+            "camera_angle": "overhead",
+            "shot_scale": "tabletop_medium",
+            "lighting": "warm_daylight",
+            "palette": "gray_white_blue",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "engineering study notes and tools"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N16: рабочие схемы, не фотоальбом.",
+          "risk": "Illustrative scene; no claim to depict actual employees or facilities; no fake software interface."
+        },
+        {
+          "id": "news-rosseti-east-training-r01-4",
+          "number": 4,
+          "title": "Обновление на экране",
+          "concept": "Специалист перед ноутбуком, на экране абстрактный графический индикатор обновления без текста, рядом сетевой кабель. Оригинальный Phantom отдельно.",
+          "fingerprint": {
+            "scene_type": "software_training_editorial",
+            "environment": "illustrative_training_workstation",
+            "main_subject": "technician_laptop_with_abstract_update_progress",
+            "secondary_subjects": [
+              "network_cable"
+            ],
+            "metaphor": "operating_system_upgrade_training",
+            "composition": "over_shoulder_laptop_focus",
+            "camera_angle": "over_shoulder",
+            "shot_scale": "medium_closeup",
+            "lighting": "soft_screen_light",
+            "palette": "blue_graphite",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "technician studying software upgrade"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N01: обучение обновлению, не запись и транскрипция.",
+          "risk": "Illustrative scene; no claim to depict actual employees or facilities; no fake software interface."
+        },
+        {
+          "id": "news-rosseti-east-training-r01-5",
+          "number": 5,
+          "title": "Обучение для Дальнего Востока",
+          "concept": "Реалистичный общий пейзаж дальневосточных сопок и линий электропередачи, на переднем плане крупный план двух инженеров в рабочей одежде с планшетом, обсуждающих учебную схему. Иллюстрация, не документальное фото.",
+          "fingerprint": {
+            "scene_type": "field_learning_editorial",
+            "environment": "illustrative_far_eastern_hills",
+            "main_subject": "two_engineers_reviewing_tablet",
+            "secondary_subjects": [
+              "distant_power_lines",
+              "hills"
+            ],
+            "metaphor": "regional_operational_training",
+            "composition": "engineers_foreground_hills_background",
+            "camera_angle": "front_three_quarter",
+            "shot_scale": "medium_wide",
+            "lighting": "natural_daylight",
+            "palette": "green_steel_blue",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "engineers studying near regional energy infrastructure"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N14: совместное обсуждение, не радиосвязь; N10: люди в центре, не коридор ЛЭП.",
+          "risk": "Illustrative scene; no claim to depict actual employees or facilities; no fake software interface."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": {
+    "checked_fingerprints": 108,
+    "nearest": [
+      {
+        "number": 1,
+        "nearest": [
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "nearest": [
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "nearest": [
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-r01-5"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 16,
+            "ids": [
+              "news-rostov-cross-2023-r01-3"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "nearest": [
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-r01-2"
+            ],
+            "matches": 0
+          },
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-g01"
+            ],
+            "matches": 0
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "nearest": [
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-g01"
+            ],
+            "matches": 2
+          },
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-g02"
+            ],
+            "matches": 2
+          }
+        ]
+      }
+    ],
+    "method": "seven-axis comparison and semantic differentiation; N22 lecture excluded",
+    "visual_thumbnail_check": "ideas only"
+  },
+  "updated_at": "2026-12-05"
+}

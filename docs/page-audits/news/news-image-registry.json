@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 28,
+    "accepted": 29,
     "confirmed": 0,
-    "active": "news-selective-upgrade"
+    "active": "news-rosseti-east-training"
   },
   "fingerprint_columns": [
     "ids",
@@ -3168,8 +3168,63 @@
         "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/"
       ],
       "expected_asset": "assets/news/selective-upgrade.webp",
-      "status": "ideas_offered",
-      "history": "docs/page-audits/news/image-history/news-selective-upgrade.json"
+      "status": "approved_pending_asset",
+      "history": "docs/page-audits/news/image-history/news-selective-upgrade.json",
+      "selected_id": "news-selective-upgrade-r01-2",
+      "used": [
+        [
+          [
+            "news-selective-upgrade-r01-2"
+          ],
+          "network_model_editorial",
+          "minimal_architectural_model_studio",
+          "distributed_industrial_site_models",
+          [
+            "thin_connection_lines"
+          ],
+          "distributed_recording_upgrade",
+          "isometric_array_of_sites",
+          "elevated_three_quarter",
+          "wide_still_life",
+          "diffuse_studio",
+          "white_blue_graphite",
+          "optional_original_svg_in_clean_area",
+          [
+            "Phantom"
+          ],
+          "connected industrial site models"
+        ],
+        [
+          [
+            "news-selective-upgrade-g01"
+          ],
+          "network_model_editorial",
+          "minimal_architectural_model_studio",
+          "giant_glass_number_67_and_industrial_site_models",
+          [
+            "thin_connection_lines",
+            "central_building"
+          ],
+          "distributed_recording_upgrade",
+          "large_number_above_central_building_surrounded_by_models",
+          "elevated_three_quarter",
+          "wide_still_life",
+          "diffuse_studio",
+          "white_blue_graphite",
+          "generated_upper_left_and_central_building",
+          [
+            "Phantom (generated reference-based)"
+          ],
+          "large glass 67 above a network of miniature energy sites"
+        ]
+      ],
+      "accepted_generation": "news-selective-upgrade-g01",
+      "master": {
+        "path": "assets/news/selective-upgrade.webp",
+        "git_blob_sha": null,
+        "sha256": "339fd6ddf2f15aac0b325a767e050ce079dbd2e687ce1471dcf919c4a6d00d9b",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     },
     {
       "sequence": 30,
@@ -3179,7 +3234,8 @@
         "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
       ],
       "expected_asset": "assets/news/rosseti-east-training.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-rosseti-east-training.json"
     },
     {
       "sequence": 31,

@@ -6,7 +6,7 @@
     "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/"
   ],
   "expected_asset": "assets/news/selective-upgrade.webp",
-  "status": "ideas_offered",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-selective-upgrade-r01",
@@ -190,8 +190,71 @@
       ]
     }
   ],
-  "selected": null,
-  "generations": [],
+  "selected": {
+    "round_id": "news-selective-upgrade-r01",
+    "number": 2,
+    "idea_id": "news-selective-upgrade-r01-2",
+    "fingerprint": {
+      "scene_type": "network_model_editorial",
+      "environment": "minimal_architectural_model_studio",
+      "main_subject": "distributed_industrial_site_models",
+      "secondary_subjects": [
+        "thin_connection_lines"
+      ],
+      "metaphor": "distributed_recording_upgrade",
+      "composition": "isometric_array_of_sites",
+      "camera_angle": "elevated_three_quarter",
+      "shot_scale": "wide_still_life",
+      "lighting": "diffuse_studio",
+      "palette": "white_blue_graphite",
+      "logo_placement": "optional_original_svg_in_clean_area",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "connected industrial site models"
+    },
+    "owner_note": "2"
+  },
+  "generations": [
+    {
+      "id": "news-selective-upgrade-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "network_model_editorial",
+        "environment": "minimal_architectural_model_studio",
+        "main_subject": "giant_glass_number_67_and_industrial_site_models",
+        "secondary_subjects": [
+          "thin_connection_lines",
+          "central_building"
+        ],
+        "metaphor": "distributed_recording_upgrade",
+        "composition": "large_number_above_central_building_surrounded_by_models",
+        "camera_angle": "elevated_three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "diffuse_studio",
+        "palette": "white_blue_graphite",
+        "logo_placement": "generated_upper_left_and_central_building",
+        "logo_entities": [
+          "Phantom (generated reference-based)"
+        ],
+        "visual_formula": "large glass 67 above a network of miniature energy sites"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000ab008210b5974beca80f884f",
+        "generation_id": "9e1f6542-fbfb-4274-80a5-3558b80053db",
+        "filename": "сеть_из_67_энергообъектов.png",
+        "sha256": "f444da8bae7e42b5c5606918dd0bd63b5933e6a3011ad927a34ffecebc7984a7",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner accepted the displayed generated illustration. Direct SVG overlay not verified; illustrative network, not actual network topology.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "direct SVG overlay not verified",
+        "owner_acceptance": "годится! следующий!"
+      }
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 106,
@@ -295,5 +358,18 @@
     "method": "seven-axis comparison and semantic differentiation",
     "visual_thumbnail_check": "ideas only"
   },
-  "updated_at": "2026-12-05"
+  "updated_at": "2026-12-05",
+  "pending_asset": {
+    "path": "assets/news/selective-upgrade.webp",
+    "accepted_generation": "news-selective-upgrade-g01",
+    "owner_acceptance": "годится! следующий!",
+    "sha256": "339fd6ddf2f15aac0b325a767e050ce079dbd2e687ce1471dcf919c4a6d00d9b",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 203642,
+    "transfer_status": "local_master_prepared_not_uploaded"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION: generated marks; preserve accepted frame."
+  ]
 }
