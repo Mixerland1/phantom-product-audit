@@ -9766,7 +9766,7 @@
         "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/"
       ],
       "expected_asset": "assets/news/rosseti-northwest.webp",
-      "status": "selected",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-rosseti-northwest-r01",
@@ -10032,7 +10032,103 @@
           "visual_formula": "northern power transmission corridor"
         }
       },
-      "generations": [],
+      "generations": [
+        {
+          "id": "news-rosseti-northwest-g01",
+          "created_at": "2026-12-04",
+          "prompt_summary": "One landscape; generator unexpectedly included two marks and branch text.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "landscape_energy_photo",
+            "environment": "generic_northwestern_conifer_landscape",
+            "main_subject": "transmission_pylons",
+            "secondary_subjects": [
+              "forest",
+              "mist"
+            ],
+            "metaphor": "power_grid_industry_context",
+            "composition": "pylons_receding_into_forest",
+            "camera_angle": "elevated_landscape_view",
+            "shot_scale": "panoramic_wide",
+            "lighting": "warm_sunrise_cold_mist",
+            "palette": "blue_gray_forest_green_gold",
+            "logo_placement": "top_left_sky_pair_divider",
+            "logo_entities": [
+              "Phantom (generated incorrect mark)",
+              "Россети (generated mark with МЭС Северо-Запада, exactness unverified)"
+            ],
+            "visual_formula": "northern power transmission corridor"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_00000000e0708210b3470db3abbb9b62",
+            "generation_id": "4a6614e2-9200-43f1-967e-03b29e29e81f"
+          },
+          "review": "Owner: «опять лого фантома выдуманное хотя у тебя есть реальное. остальное нори»; only Phantom correction requested, other pixels retained.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "accuracy_status": "LOGO_QA_FAIL",
+              "rights_status": "not_assessed"
+            },
+            {
+              "entity": "Россети",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK",
+              "rights_status": "not_assessed"
+            }
+          ]
+        },
+        {
+          "id": "news-rosseti-northwest-g02",
+          "created_at": "2026-12-04",
+          "prompt_summary": "Localized precise replacement of incorrect Phantom mark only; no new scene generation. Inpaint old mark, rasterize exact owner SVG and alpha composite.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "landscape_energy_photo",
+            "environment": "generic_northwestern_conifer_landscape",
+            "main_subject": "transmission_pylons",
+            "secondary_subjects": [
+              "forest",
+              "mist"
+            ],
+            "metaphor": "power_grid_industry_context",
+            "composition": "pylons_receding_into_forest",
+            "camera_angle": "elevated_landscape_view",
+            "shot_scale": "panoramic_wide",
+            "lighting": "warm_sunrise_cold_mist",
+            "palette": "blue_gray_forest_green_gold",
+            "logo_placement": "top_left_sky_pair_divider",
+            "logo_entities": [
+              "Phantom (exact owner SVG)",
+              "Россети (original generated mark retained per owner feedback)"
+            ],
+            "visual_formula": "northern power transmission corridor"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_000000001a348210bf31d5744d3672f0",
+            "filename": "rosseti-northwest-g02.png",
+            "sha256": "20623dbd631631fdafe989fe887bf865bb3137c7bbc4b6ae98848323ce148c4f",
+            "width": 1672,
+            "height": 941,
+            "format": "PNG"
+          },
+          "review": "Awaiting explicit owner acceptance. Local pixel comparison: all changes confined to x70–421 y46–130; all pixels outside unchanged.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+              "placement_method": "SVG rasterized with CairoSVG; alpha composite",
+              "accuracy_status": "LOGO_QA_PASS",
+              "rights_status": "owner_supplied"
+            },
+            {
+              "entity": "Россети",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK",
+              "rights_status": "not_assessed",
+              "note": "Right mark remains exactly as in g01 at owner request; original source not overlaid."
+            }
+          ]
+        }
+      ],
       "approved_asset": null,
       "similarity_review": {
         "prior_selected_count": 9,
