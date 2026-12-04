@@ -367,6 +367,70 @@
         "composition": "same industrial scene, reconstructed sky",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-rosseti-recommendation-g03",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "urban_energy_landscape_editorial",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "illuminated_city_blocks",
+        "secondary_subjects": [
+          "urban_substation"
+        ],
+        "metaphor": "electric_grid_application_at_city_scale",
+        "composition": "substation_right_city_bottom_simple_two_name_formula_in_sky",
+        "camera_angle": "elevated_urban_view",
+        "shot_scale": "panoramic_wide",
+        "lighting": "blue_hour",
+        "palette": "blue_amber",
+        "logo_placement": "upper_left_sky_formula_original_svg",
+        "logo_entities": [
+          "Phantom (original SVG)",
+          "Россети (owner supplied original WebP)"
+        ],
+        "visual_formula": "city and substation with only original Rosseti plus original Phantom logos in pale sky"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000010c4821093b8928abc365524",
+        "filename": "news-23-rosseti-phantom-logos.png",
+        "sha256": "d1abb4319f42a693bd6107d1c8583b2481210e61e05f10372edd1286cae72561",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner supplied exact Rosseti logo and requested its use. Replaced only plain name with directly composited owner WebP, reconstructed underlying sky in that rectangle from previous deterministic background; retained all other pixels including original Phantom and plus. Viewed output thumbnail. Await explicit acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand mark",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "5c7fbd92d9478e0689839ce91efcbfd95db614e6",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "CairoSVG original rasterization at width 440 px; proportional alpha composite",
+          "placement_region": "upper sky to right of plus",
+          "output_verification": "Unchanged pixels outside Rosseti rectangle; seven bars and original colors retained",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Россети",
+          "role": "brand mark",
+          "source_file_id": "file_00000000c58c821093b406bee30923a2",
+          "source_name": "image(3).webp",
+          "source_sha256": "c1f02dd91bdeb768328e4b56a4e9d271d428514720f01c94d929f0c3960b0fa0",
+          "source_available_in_compositor": true,
+          "placement_method": "Original transparent WebP alpha composite, Lanczos proportional resize to 362×109",
+          "placement_region": "x171–532 y181–289",
+          "output_verification": "Compared g02 and g03: 19209 changed pixels, all within logo replacement region; viewed preview",
+          "accuracy_status": "ORIGINAL_RASTER_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "qa": {
+        "branding": "Both owner supplied original marks directly composited; no extra text",
+        "composition": "same industrial scene, verified unchanged outside local logo region",
+        "owner_acceptance": null
+      }
     }
   ],
   "approved_asset": null,
