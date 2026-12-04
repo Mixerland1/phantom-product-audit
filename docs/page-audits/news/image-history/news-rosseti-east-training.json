@@ -292,6 +292,141 @@
         "branding": "FAIL",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-rosseti-east-training-g03",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_reference_based_ultra_recorder",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_server",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "generated_on_ultra_top",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "three IP phones send luminous arrows to a reference-based Phantom Ultra"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000000ff88210999e10d50f84eb42",
+        "generation_id": "96537ae3-48db-4c34-94a3-dfab16ab11ef",
+        "filename": "телефонный_поток_к_серверу_phantom.png",
+        "sha256": "579572551b83ff4ee2785e43ecf6890f73c01426bee3025e8f66de5b3c83bf55",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner supplied Ultra photo; generated device and incorrect logo; owner requested rack back and mark under glass.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "generated; not verified",
+        "product": "generated",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g04",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_generic_three_unit_rack",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_server",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "generated_floor_reflection",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "three IP phones and arrows to three generic rack units with floor logo"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000ae0c8210af6bc6bf61376ea8",
+        "generation_id": "fb7c9d0e-da5d-4148-875c-8bda15d6f35c",
+        "filename": "телефоны_и_серверный_поток_данных.png",
+        "sha256": "4e1cbd45316293ad47f122e0789e7f7e836b877355636e110c175f7a2dc371be",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner requested original equipment and mark instead of generated versions.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "generated; not verified",
+        "product": "generated",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g05",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_three_original_ultra_front_panels_in_illustrative_rack",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_server",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "original_svg_perspective_glass_floor",
+        "logo_entities": [
+          "Phantom (original SVG; light wordmark adaptation)"
+        ],
+        "visual_formula": "three IP phones and luminous arrows toward three original Ultra front panels in illustrative rack, original logo under glass"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000a678821095440d7461846ff9",
+        "filename": "news-30-three-original-servers.png",
+        "sha256": "cddaa9afaa538cdee34e0f7de09eed588dd4386627c3103ca47d0ea21786dac5",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Direct composite: exact owner supplied Ultra photo front face cropped and perspective projected three times into existing rack; color adapted to blue lighting. Rack and surrounding environment illustrative. Generated floor mark locally removed; original SVG rasterized and perspective projected with light wordmark and opacity for glass effect. Preview checked. Await owner acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom Ultra",
+          "repository_path": "assets/products/phantom-ultra-20261117.webp",
+          "pinned_ref": "383b693dba4ba4c14a68736f2751ba93701977df",
+          "git_blob_sha": "413b2489b2f9c97a6cfb1a1350605063751d67fa",
+          "source_sha256": "115faea697399e169e266d5e1448a925ec665cda536af5545dbd3a6208e8e4b8",
+          "source_file_id": "file_0000000091a08210a545561b78d250f5",
+          "placement_method": "Direct crop of original front panel, perspective projected into each of three rack bays, cool lighting adaptation",
+          "accuracy_status": "DIRECT_PHOTO_FRONT_PANEL_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Phantom",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "placement_method": "Direct SVG rasterization, light wordmark adaptation, floor perspective and translucency",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED_WITH_COLOR_ADAPTATION"
+        }
+      ],
+      "qa": {
+        "branding": "direct original SVG geometry, color and perspective adapted",
+        "product": "three exact photo front panels; illustrative rack",
+        "owner_acceptance": null
+      }
     }
   ],
   "approved_asset": null,
