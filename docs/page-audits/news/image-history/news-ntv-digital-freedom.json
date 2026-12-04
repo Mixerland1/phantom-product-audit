@@ -251,6 +251,39 @@
         "branding": "FAIL",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-ntv-digital-freedom-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "human_robot_conceptual_editorial",
+        "environment": "blue_digital_technology_background",
+        "main_subject": "human_and_robot_hands",
+        "secondary_subjects": [
+          "negative_space"
+        ],
+        "metaphor": "human_agency_versus_ai",
+        "composition": "opposed_index_fingertips_glowing_gap",
+        "camera_angle": "front_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "blue_digital_glow",
+        "palette": "steel_blue_gray",
+        "logo_placement": "none",
+        "logo_entities": [],
+        "visual_formula": "human and robotic index fingers nearly touching at blue light point; no logo or text"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000ac3c8210b1857b2bdf8cca5e",
+        "generation_id": "9fbd3a09-65dc-4e43-9500-3caa3d676226",
+        "filename": "a_hyper_realistic_cinematic_tech_illustration_no.png"
+      },
+      "review": "Owner requested no logo at all. Edited image removes MDIS, retains overall hand composition, glow and digital background. No text or brand marks. Await acceptance; no pixel-exact preservation asserted.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "same overall concept",
+        "branding": "no logos requested or visible",
+        "owner_acceptance": null
+      }
     }
   ],
   "approved_asset": null,
