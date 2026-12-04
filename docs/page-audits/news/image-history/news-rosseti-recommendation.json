@@ -309,6 +309,64 @@
         "extra_text": "FAIL",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-rosseti-recommendation-g02",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "urban_energy_landscape_editorial",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "illuminated_city_blocks",
+        "secondary_subjects": [
+          "urban_substation"
+        ],
+        "metaphor": "electric_grid_application_at_city_scale",
+        "composition": "substation_right_city_bottom_simple_two_name_formula_in_sky",
+        "camera_angle": "elevated_urban_view",
+        "shot_scale": "panoramic_wide",
+        "lighting": "blue_hour",
+        "palette": "blue_amber",
+        "logo_placement": "upper_left_sky_formula_original_svg",
+        "logo_entities": [
+          "Phantom (original SVG)",
+          "Россети (plain typeset name, no emblem)"
+        ],
+        "visual_formula": "city and substation with only Rosseti plus original Phantom logo in pale sky"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000092b082108a35a051dd421a1b",
+        "filename": "news-23-rosseti-phantom.png"
+      },
+      "review": "Owner requested remove all text except Rosseti + Phantom and use provided Phantom mark. Precise graphic overlay removal and sky reconstruction on g01, then typeset plain Rosseti and directly composite owner SVG Phantom with original color/geometry. No MDIS, no headline, no recommendation badge. External Rosseti logo verified from Wikimedia original sourced from company but download failed; plain name used instead, no imitation. Await owner review.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand mark",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "5c7fbd92d9478e0689839ce91efcbfd95db614e6",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "CairoSVG original rasterization at width 440 px; proportional alpha composite",
+          "placement_region": "upper sky to right of plus",
+          "output_verification": "Viewed complete output and half-size preview; seven bars and original colors retained",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Россети",
+          "role": "company name only",
+          "verified_external_source": "https://commons.wikimedia.org/wiki/File:Логотип_компании_ПАО_«Россети».png",
+          "source_available_in_compositor": false,
+          "placement_method": "plain typeset company name, not a logo",
+          "accuracy_status": "ASSET_ACCESS_BLOCKED"
+        }
+      ],
+      "qa": {
+        "branding": "Phantom PASS; Rosseti logo not used",
+        "extra_text": "removed except requested formula",
+        "composition": "same industrial scene, reconstructed sky",
+        "owner_acceptance": null
+      }
     }
   ],
   "approved_asset": null,
