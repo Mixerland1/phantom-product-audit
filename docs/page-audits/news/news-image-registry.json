@@ -18525,6 +18525,116 @@
               "rights_status": "not_established"
             }
           ]
+        },
+        {
+          "id": "news-phantom-52-g04",
+          "created_at": "2026-12-04",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "mechanical_interoperation_metaphor_photo",
+            "environment": "dark_brushed_metal_surface",
+            "main_subject": "two_meshing_steel_gears",
+            "secondary_subjects": [
+              "contact_of_gear_teeth"
+            ],
+            "metaphor": "software_on_operating_system",
+            "composition": "diagonal_pair_meshing",
+            "camera_angle": "high_three_quarter_macro",
+            "shot_scale": "macro_detail",
+            "lighting": "raking_studio_light",
+            "palette": "steel_graphite_blue",
+            "logo_placement": "recessed_engraving_on_front_faces",
+            "logo_entities": [
+              "Phantom (generated)",
+              "Astra Linux (generated)"
+            ],
+            "visual_formula": "meshing gears as OS application relationship"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_000000002a208210b23617ee19fc0542",
+            "generation_id": "2c379491-fbda-4d61-902c-f1b889dbf68d",
+            "sha256": "d08d0afb34e75f1947121aea2e0bc710f42807e16c0bd62c6f9d362699b256c0"
+          },
+          "review": "Owner requested engraved logos, then objected to Astra logo extending over raised rim."
+        },
+        {
+          "id": "news-phantom-52-g05",
+          "created_at": "2026-12-04",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "mechanical_interoperation_metaphor_photo",
+            "environment": "blurred_industrial_server_background",
+            "main_subject": "two_meshing_steel_gears",
+            "secondary_subjects": [
+              "contact_of_gear_teeth"
+            ],
+            "metaphor": "software_on_operating_system",
+            "composition": "macro_close_up_interlocking_gears",
+            "camera_angle": "oblique_macro",
+            "shot_scale": "extreme_closeup",
+            "lighting": "cool_blue_and_warm_metal_reflections",
+            "palette": "steel_graphite_blue",
+            "logo_placement": "engraving_on_flat_gear_faces",
+            "logo_entities": [
+              "Phantom (incorrect generated mark)",
+              "Astra Linux (generated historical mark)"
+            ],
+            "visual_formula": "meshing gears as OS application relationship"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_0000000064088210bf69bf0b53818364",
+            "generation_id": "85afb8d2-57ea-473c-8dcd-8f539ec0a925",
+            "sha256": "18099ffb6a6a530384a74744c699e827fd92c0db4c6559c9023b6744ebf0a472"
+          },
+          "review": "Owner liked new composition but objected to wrong Phantom logo; preserve all other details."
+        },
+        {
+          "id": "news-phantom-52-g06",
+          "created_at": "2026-12-04",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "mechanical_interoperation_metaphor_photo",
+            "environment": "blurred_industrial_server_background",
+            "main_subject": "two_meshing_steel_gears",
+            "secondary_subjects": [
+              "contact_of_gear_teeth"
+            ],
+            "metaphor": "software_on_operating_system",
+            "composition": "macro_close_up_interlocking_gears",
+            "camera_angle": "oblique_macro",
+            "shot_scale": "extreme_closeup",
+            "lighting": "cool_blue_and_warm_metal_reflections",
+            "palette": "steel_graphite_blue",
+            "logo_placement": "engraving_on_flat_gear_faces",
+            "logo_entities": [
+              "Phantom (verified original SVG contour depth mask)",
+              "Astra Linux (generated mark unchanged)"
+            ],
+            "visual_formula": "meshing gears as OS application relationship"
+          },
+          "result_locator_if_verified": {
+            "file_id": "file_00000000058c8210866b0fe1d17c2c96",
+            "filename": "phantom-52-g06.png",
+            "sha256": "94366f60a0a6de808739d1b25672dc4bf61f24ca956e0130d4e9776630a4b234",
+            "width": 1672,
+            "height": 941,
+            "byte_size": 2738458,
+            "format": "PNG"
+          },
+          "review": "Awaiting acceptance. Only Phantom area locally reconstructed and engraved using exact SVG alpha mask, perspective projection and directional recessed bevel. Metal texture reconstructed locally; Astra and rest of image unchanged outside local mask.",
+          "logos": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+              "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+              "placement_method": "Exact source alpha mask projected on plane; depth mask and bevel, no generator",
+              "accuracy_status": "ORIGINAL_SVG_CONTOURS_VERIFIED_ENGRAVED",
+              "rights_status": "owner_supplied"
+            },
+            {
+              "entity": "Astra Linux",
+              "accuracy_status": "UNVERIFIED_GENERATED_MARK",
+              "note": "Retained from g05 at owner's request."
+            }
+          ]
         }
       ],
       "approved_asset": null,
