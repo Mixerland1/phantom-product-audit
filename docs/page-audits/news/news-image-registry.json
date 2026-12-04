@@ -2,7 +2,7 @@
   "schema": 1,
   "project": "phantom-news-images",
   "manifest": "docs/page-audits/news/news-redesign-manifest.json",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "items": [
     {
       "news_id": "news-asr",
@@ -12,7 +12,7 @@
         "https://mdis.ru/news/mtskrs-fantom-vashi-peregovory-teper-v-tekste/"
       ],
       "expected_asset": "assets/news/asr.webp",
-      "status": "ideas_offered",
+      "status": "generated",
       "rounds": [
         {
           "round_id": "news-asr-r01",
@@ -247,8 +247,82 @@
           ]
         }
       ],
-      "selected": null,
-      "generations": [],
+      "selected": {
+        "round_id": "news-asr-r01",
+        "number": 2,
+        "idea_id": "news-asr-r01-2",
+        "fingerprint": {
+          "scene_type": "physical_sculpture",
+          "environment": "studio",
+          "main_subject": "metal_wave_ribbon",
+          "secondary_subjects": [
+            "parallel_strips"
+          ],
+          "metaphor": "wave_to_lines",
+          "composition": "diagonal_transformation",
+          "camera_angle": "low_oblique",
+          "shot_scale": "close",
+          "lighting": "directional_studio",
+          "palette": "silver_blue_gray",
+          "logo_placement": "small_editorial_overlay_lower_left",
+          "logo_entities": [
+            "Фантом",
+            "МДИС"
+          ],
+          "visual_formula": "physical waveform transforms into text lines"
+        }
+      },
+      "generations": [
+        {
+          "id": "news-asr-g01",
+          "created_at": "2026-12-03",
+          "prompt_summary": "Фотореалистичная предметная композиция: металлическая волна преобразуется в параллельные металлические полосы на матовом графитовом фоне, без букв и логотипов.",
+          "fingerprint_actual_or_intended": {
+            "scene_type": "physical_sculpture",
+            "environment": "studio",
+            "main_subject": "metal_wave_ribbon",
+            "secondary_subjects": [
+              "parallel_strips"
+            ],
+            "metaphor": "wave_to_lines",
+            "composition": "diagonal_transformation",
+            "camera_angle": "low_oblique",
+            "shot_scale": "close",
+            "lighting": "directional_studio",
+            "palette": "silver_blue_gray",
+            "logo_placement": "none",
+            "logo_entities": [],
+            "visual_formula": "physical waveform transforms into text lines"
+          },
+          "result_locator_if_verified": {
+            "generation_id": "2cfc5f1d-2d7e-44eb-8bcb-775500b24141",
+            "conversation_file_id": "file_00000000e78482109b61c3a43f2e3b6a",
+            "github_asset": null
+          },
+          "review": {
+            "owner_acceptance": false,
+            "decision": "revision_requested",
+            "feedback": "Сама идея хорошая, но реализация слабая. Не понятно, что на картинке.",
+            "reviewed_at": "2026-12-04",
+            "visual_observation": "Волна и полосы считываются как металлическая скульптура, нет узнаваемых источника речи и результата расшифровки.",
+            "technical_check": "Генератор сообщил 1672×941, байты и размер не проверены в текущем ходе; мастер не подготовлен."
+          },
+          "logos": [
+            {
+              "entity": "МДИС / Фантом",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": "https://mdis.ru/local/templates/main/img/logo_white_footer.svg",
+              "verified_at": null,
+              "version": null,
+              "extraction_method": null,
+              "placement_method": null,
+              "accuracy_status": "not_used",
+              "rights_status": "RIGHTS_REVIEW",
+              "omission_reason": "Официальный SVG недоступен через веб-инструмент; DNS контейнера не разрешил домен. Не имитировать знак."
+            }
+          ]
+        }
+      ],
       "approved_asset": null,
       "similarity_review": {
         "prior_selected_count": 0,
@@ -329,7 +403,34 @@
         ],
         "conclusion": "Все пять существенно различаются. В рабочей ветке реестр был пуст; assets/news отсутствует (404), сравнение с неизвестными изображениями вне GitHub невозможно."
       },
-      "updated_at": "2026-12-03"
+      "updated_at": "2026-12-04",
+      "revision_options": [
+        {
+          "generation_id": "news-asr-g01",
+          "created_at": "2026-12-04",
+          "status": "awaiting_owner_choice",
+          "options": [
+            {
+              "number": 1,
+              "title": "Микрофон – волна – документ",
+              "concept": "Реалистичный микрофон, металлическая звуковая волна, лист со строками вместо металлических полос; единая фотографическая композиция."
+            },
+            {
+              "number": 2,
+              "title": "Речь человека превращается в текст",
+              "concept": "Крупный план диспетчера в гарнитуре, волна от микрофона переходит в строки на экране."
+            },
+            {
+              "number": 3,
+              "title": "Аудиозапись и её расшифровка",
+              "concept": "Монитор с условной формой записанного аудиосигнала и абстрактными строками, без имитации интерфейса продукта."
+            }
+          ],
+          "recommended": 1,
+          "selected": null,
+          "constraints": "Без букв, чисел, поддельного интерфейса и заявлений о печати или синхронном распознавании; строки – графическая метафора."
+        }
+      ]
     }
   ]
 }
