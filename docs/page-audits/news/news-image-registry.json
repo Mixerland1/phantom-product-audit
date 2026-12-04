@@ -3234,8 +3234,57 @@
         "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
       ],
       "expected_asset": "assets/news/rosseti-east-training.webp",
-      "status": "ideas_offered",
-      "history": "docs/page-audits/news/image-history/news-rosseti-east-training.json"
+      "status": "generated",
+      "history": "docs/page-audits/news/image-history/news-rosseti-east-training.json",
+      "selected_id": "news-rosseti-east-training-r01-2",
+      "used": [
+        [
+          [
+            "news-rosseti-east-training-r01-2"
+          ],
+          "telephony_migration_editorial",
+          "light_training_workbench",
+          "legacy_and_modern_telephone",
+          [
+            "subtle_light_arrow"
+          ],
+          "migration_to_ip_telephony",
+          "two_generations_of_phones_diagonal",
+          "high_oblique",
+          "large_still_life",
+          "diffuse_daylight",
+          "white_gray_blue",
+          "optional_original_svg_in_clean_area",
+          [
+            "Phantom"
+          ],
+          "telephone generations and migration"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g01"
+          ],
+          "telephony_migration_editorial",
+          "blue_lit_telecom_workspace",
+          "legacy_and_modern_telephone",
+          [
+            "three_glowing_chevrons",
+            "light_trails",
+            "blurred_server_racks"
+          ],
+          "migration_to_ip_telephony",
+          "old_phone_left_modern_phone_right_arrows_between",
+          "high_oblique",
+          "large_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "generated_on_ip_phone_screen",
+          [
+            "Phantom (generated incorrect)"
+          ],
+          "worn analog phone and modern IP phone with glowing transition arrows"
+        ]
+      ]
     },
     {
       "sequence": 31,

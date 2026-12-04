@@ -6,7 +6,7 @@
     "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
   ],
   "expected_asset": "assets/news/rosseti-east-training.webp",
-  "status": "ideas_offered",
+  "status": "generated",
   "rounds": [
     {
       "round_id": "news-rosseti-east-training-r01",
@@ -193,8 +193,70 @@
       ]
     }
   ],
-  "selected": null,
-  "generations": [],
+  "selected": {
+    "round_id": "news-rosseti-east-training-r01",
+    "number": 2,
+    "idea_id": "news-rosseti-east-training-r01-2",
+    "fingerprint": {
+      "scene_type": "telephony_migration_editorial",
+      "environment": "light_training_workbench",
+      "main_subject": "legacy_and_modern_telephone",
+      "secondary_subjects": [
+        "subtle_light_arrow"
+      ],
+      "metaphor": "migration_to_ip_telephony",
+      "composition": "two_generations_of_phones_diagonal",
+      "camera_angle": "high_oblique",
+      "shot_scale": "large_still_life",
+      "lighting": "diffuse_daylight",
+      "palette": "white_gray_blue",
+      "logo_placement": "optional_original_svg_in_clean_area",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "telephone generations and migration"
+    },
+    "owner_note": "2"
+  },
+  "generations": [
+    {
+      "id": "news-rosseti-east-training-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "telephony_migration_editorial",
+        "environment": "blue_lit_telecom_workspace",
+        "main_subject": "legacy_and_modern_telephone",
+        "secondary_subjects": [
+          "three_glowing_chevrons",
+          "light_trails",
+          "blurred_server_racks"
+        ],
+        "metaphor": "migration_to_ip_telephony",
+        "composition": "old_phone_left_modern_phone_right_arrows_between",
+        "camera_angle": "high_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "generated_on_ip_phone_screen",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "worn analog phone and modern IP phone with glowing transition arrows"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000d45c8210b7298ae85088cf21",
+        "generation_id": "cb3ab7cc-57ec-4e73-8381-198c7980693e",
+        "filename": "a_crisp_high_contrast_realistic_corporate_teleco.png"
+      },
+      "review": "Owner chose idea 2. First visible candidate. Generated incorrect Phantom mark on modern phone, misleading implication of Phantom branded telephone; remove mark for correction. Await owner review.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "two generations of telephones and migration arrows",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
+    }
+  ],
   "approved_asset": null,
   "similarity_review": {
     "checked_fingerprints": 108,
