@@ -12,7 +12,7 @@
         "https://mdis.ru/news/mtskrs-fantom-vashi-peregovory-teper-v-tekste/"
       ],
       "expected_asset": "assets/news/asr.webp",
-      "status": "generated",
+      "status": "selected",
       "rounds": [
         {
           "round_id": "news-asr-r01",
@@ -408,7 +408,7 @@
         {
           "generation_id": "news-asr-g01",
           "created_at": "2026-12-04",
-          "status": "awaiting_owner_choice",
+          "status": "selected",
           "options": [
             {
               "number": 1,
@@ -427,8 +427,28 @@
             }
           ],
           "recommended": 1,
-          "selected": null,
-          "constraints": "Без букв, чисел, поддельного интерфейса и заявлений о печати или синхронном распознавании; строки – графическая метафора."
+          "selected": 3,
+          "constraints": "Без букв, чисел, поддельного интерфейса и заявлений о печати или синхронном распознавании; строки – графическая метафора.",
+          "selected_at": "2026-12-04",
+          "fingerprint": {
+            "scene_type": "workplace_product_photo",
+            "environment": "neutral_dispatch_workstation",
+            "main_subject": "desktop_monitor",
+            "secondary_subjects": [
+              "recorded_audio_waveform",
+              "abstract_transcript_lines"
+            ],
+            "metaphor": "recorded_speech_to_transcript",
+            "composition": "single_monitor_two_visual_regions",
+            "camera_angle": "slight_three_quarter_front",
+            "shot_scale": "medium_close",
+            "lighting": "soft_natural",
+            "palette": "cool_neutral_blue",
+            "logo_placement": "none_unverified",
+            "logo_entities": [],
+            "visual_formula": "audio waveform and transcript on one screen"
+          },
+          "similarity_review": "Только коррекция той же новости; предыдущая генерация отвергнута, других выбранных новостей нет. Не имитировать продуктовый UI."
         }
       ]
     }

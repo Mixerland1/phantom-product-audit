@@ -25,7 +25,7 @@
 
 | № | ID | Файл | Статус |
 | --- | --- | --- | --- |
-| 1 | `news-asr` | `assets/news/asr.webp` | generated |
+| 1 | `news-asr` | `assets/news/asr.webp` | selected |
 | 2 | `news-minprom` | `assets/news/minprom.webp` | not_started |
 | 3 | `news-aviaton` | `assets/news/aviaton.webp` | not_started |
 | 4 | `news-cross` | `assets/news/cross.webp` | not_started |
