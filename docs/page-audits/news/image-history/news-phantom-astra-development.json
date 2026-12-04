@@ -6,7 +6,7 @@
     "https://mdis.ru/news/po-fantom-pod-astra-linux/"
   ],
   "expected_asset": "assets/news/phantom-astra-development.webp",
-  "status": "generated",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-phantom-astra-development-r01",
@@ -347,7 +347,7 @@
         "height": 941,
         "byte_size": 1740012
       },
-      "review": "Original owner SVGs verified against registered SHA-256 and Git blob and directly composited; locally removed generated logos. Actual changed pixel bounds x99–779 y36–613; right panel x>=900 unchanged. Await approval. Other two logos generated and not independently verified.",
+      "review": "Original owner SVGs verified against registered SHA-256 and Git blob and directly composited; locally removed generated logos. Actual changed pixel bounds x99–779 y36–613; right panel x>=900 unchanged. Await approval. Other two logos generated and not independently verified. Owner explicitly accepted: «принято. следующий». Preserve exact frame.",
       "asset_bindings": [
         {
           "entity": "Phantom",
@@ -397,5 +397,18 @@
     "nearest": "N04 platform layers, N15 gears, N18 three placards: use migration in progress rather than completed integration; N01 monitor scene differs from hands and code.",
     "visual_thumbnail_check": "not performed; ideas only"
   },
-  "updated_at": "2026-12-04"
+  "updated_at": "2026-12-04",
+  "pending_asset": {
+    "path": "assets/news/phantom-astra-development.webp",
+    "accepted_generation": "news-phantom-astra-development-g02",
+    "owner_acceptance": "принято. следующий",
+    "sha256": "496834827323d08e49b17f8dab57a720f34c7bebe12caf120f192aec0ef79a1b",
+    "width": 1599,
+    "height": 900,
+    "byte_size": 167792,
+    "transfer_status": "local_master_prepared_not_uploaded"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: Astra Linux and PostgreSQL generated and not independently verified; Phantom and MDIS directly overlaid from original SVGs. Preserve exact accepted frame."
+  ]
 }

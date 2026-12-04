@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 20,
+    "accepted": 21,
     "confirmed": 0,
-    "active": "news-phantom-astra-development"
+    "active": "news-dgk-training"
   },
   "fingerprint_columns": [
     "ids",
@@ -2354,11 +2354,16 @@
         "https://mdis.ru/news/po-fantom-pod-astra-linux/"
       ],
       "expected_asset": "assets/news/phantom-astra-development.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-phantom-astra-development.json",
       "selected_id": "news-phantom-astra-development-r01-3",
-      "accepted_generation": null,
-      "master": null,
+      "accepted_generation": "news-phantom-astra-development-g02",
+      "master": {
+        "path": "assets/news/phantom-astra-development.webp",
+        "git_blob_sha": null,
+        "sha256": "496834827323d08e49b17f8dab57a720f34c7bebe12caf120f192aec0ef79a1b",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      },
       "used": [
         [
           [
@@ -2443,7 +2448,12 @@
         "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
       ],
       "expected_asset": "assets/news/dgk-training.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-dgk-training.json",
+      "selected_id": null,
+      "accepted_generation": null,
+      "master": null,
+      "used": []
     },
     {
       "sequence": 23,

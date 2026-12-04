@@ -1,0 +1,209 @@
+{
+  "news_id": "news-dgk-training",
+  "sequence": 22,
+  "title": "Выездной практикум для Дальневосточной генерирующей компании",
+  "source_urls": [
+    "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
+  ],
+  "expected_asset": "assets/news/dgk-training.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-dgk-training-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/",
+        "verified_at": "2026-12-04",
+        "summary": "21–22 сентября 2021 года МДИС провела выездной тренинг для специалистов АО «Дальневосточной генерирующей компании»: теория архитектуры и функций МЦКРС «Фантом», практика установки и ввода в промышленную эксплуатацию, вручение сертификатов об успешном прохождении курса. Конкретная площадка и модель оборудования не указаны."
+      },
+      "ideas": [
+        {
+          "id": "news-dgk-training-r01-1",
+          "number": 1,
+          "title": "Выездной тренинг",
+          "concept": "Светлая учебная аудитория: инструктор объясняет материал группе из 4–5 инженеров, вид со спины участников. На свободном участке экрана – оригинальный логотип Phantom, без вымышленного интерфейса.",
+          "fingerprint": {
+            "scene_type": "group_training_editorial",
+            "environment": "illustrative_training_classroom",
+            "main_subject": "instructor_and_group_of_engineers",
+            "secondary_subjects": [
+              "presentation_screen"
+            ],
+            "metaphor": "knowledge_transfer_in_group",
+            "composition": "instructor_front_participants_foreground",
+            "camera_angle": "rear_eye_level",
+            "shot_scale": "wide_environmental",
+            "lighting": "soft_daylight",
+            "palette": "neutral_white_blue",
+            "logo_placement": "screen_clean_field",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "instructor teaching small group"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N17: группа и обучение, не диспетчерская.",
+          "risk": "Постановочная иллюстрация, не документальное фото участников или фактического помещения. Не имитировать документ, интерфейс или неизвестную модель оборудования."
+        },
+        {
+          "id": "news-dgk-training-r01-2",
+          "number": 2,
+          "title": "Практическое занятие",
+          "concept": "Крупный план рук обучающегося, подключающего кабель к оборудованию под руководством инструктора. Использовать настоящий исходник оборудования Phantom либо нейтральное вспомогательное оборудование без ложной идентификации.",
+          "fingerprint": {
+            "scene_type": "hands_on_training_editorial",
+            "environment": "illustrative_training_bench",
+            "main_subject": "hands_connecting_cable",
+            "secondary_subjects": [
+              "instructor_hand",
+              "equipment"
+            ],
+            "metaphor": "learning_by_doing",
+            "composition": "hands_and_connection_foreground",
+            "camera_angle": "high_oblique",
+            "shot_scale": "detail_close",
+            "lighting": "soft_workbench_light",
+            "palette": "neutral_graphite",
+            "logo_placement": "clear_margin_if_used",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "hands-on equipment training"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N19: обучение и жест, не статичные платы; не N07: нет лупы.",
+          "risk": "Постановочная иллюстрация, не документальное фото участников или фактического помещения. Не имитировать документ, интерфейс или неизвестную модель оборудования."
+        },
+        {
+          "id": "news-dgk-training-r01-3",
+          "number": 3,
+          "title": "Сертификат об обучении",
+          "concept": "Два человека обмениваются папкой с сертификатом после практикума. На обложке – оригинальный логотип МДИС. Без вымышленных фамилий, печатей и содержания документа.",
+          "fingerprint": {
+            "scene_type": "course_certificate_handover",
+            "environment": "illustrative_training_room",
+            "main_subject": "hands_handing_over_certificate_folder",
+            "secondary_subjects": [
+              "two_people"
+            ],
+            "metaphor": "successful_training_completion",
+            "composition": "folder_center_two_participants",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "medium_close",
+            "lighting": "natural_daylight",
+            "palette": "neutral_warm",
+            "logo_placement": "folder_cover",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "course completion handover"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N02: вручение после обучения, не реестр; не N16: папка, а не фотоальбом.",
+          "risk": "Постановочная иллюстрация, не документальное фото участников или фактического помещения. Не имитировать документ, интерфейс или неизвестную модель оборудования."
+        },
+        {
+          "id": "news-dgk-training-r01-4",
+          "number": 4,
+          "title": "Конспект инженера",
+          "concept": "Вид сверху: раскрытый блокнот с нейтральными заметками без читаемого текста, ручка и стационарный телефон. Оригинальный Phantom на чистом поле. Акцент на учебной подготовке по записи переговоров.",
+          "fingerprint": {
+            "scene_type": "training_notebook_still_life",
+            "environment": "light_training_desk",
+            "main_subject": "open_notebook_and_pen",
+            "secondary_subjects": [
+              "desk_phone"
+            ],
+            "metaphor": "technical_training_notes",
+            "composition": "asymmetric_top_down_layout",
+            "camera_angle": "overhead",
+            "shot_scale": "tabletop_medium",
+            "lighting": "soft_daylight",
+            "palette": "paper_blue_gray",
+            "logo_placement": "clean_margin",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "engineer notes with phone"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N16: учебные записи, не разворот фотографий; не N05: не сравнение устройств.",
+          "risk": "Постановочная иллюстрация, не документальное фото участников или фактического помещения. Не имитировать документ, интерфейс или неизвестную модель оборудования."
+        },
+        {
+          "id": "news-dgk-training-r01-5",
+          "number": 5,
+          "title": "Наставник рядом",
+          "concept": "Два специалиста за одним рабочим местом: опытный инженер объясняет коллеге практический шаг, оба смотрят на монитор. Крупный план лиц и жеста. На свободном поле – оригинальный Phantom.",
+          "fingerprint": {
+            "scene_type": "mentoring_portrait_editorial",
+            "environment": "illustrative_training_workspace",
+            "main_subject": "two_engineers_in_conversation",
+            "secondary_subjects": [
+              "monitor"
+            ],
+            "metaphor": "individual_practical_mentoring",
+            "composition": "two_profiles_and_gesture",
+            "camera_angle": "side_profile",
+            "shot_scale": "medium_portrait",
+            "lighting": "window_daylight",
+            "palette": "cool_neutral",
+            "logo_placement": "clear_side_margin",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "mentor guiding colleague"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не вариант 1: личный диалог вместо лекции; не N01: люди и обучение вместо интерфейса записи.",
+          "risk": "Постановочная иллюстрация, не документальное фото участников или фактического помещения. Не имитировать документ, интерфейс или неизвестную модель оборудования."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": {
+    "checked_fingerprints": 81,
+    "method": "comparison against compact used fingerprints; group classroom, practical hands-on, certificate handover, study notes, mentoring portrait separated by subject and composition",
+    "nearest": "N17 workstation without training, N19 boards without human action, N16 album without study notes; no reuse of prior central metaphor and subject.",
+    "visual_thumbnail_check": "not performed; ideas only"
+  },
+  "updated_at": "2026-12-04"
+}
