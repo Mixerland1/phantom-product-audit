@@ -2537,7 +2537,7 @@
         "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
       ],
       "expected_asset": "assets/news/rosseti-recommendation.webp",
-      "status": "selected",
+      "status": "generated",
       "history": "docs/page-audits/news/image-history/news-rosseti-recommendation.json",
       "selected_id": "news-rosseti-recommendation-r01-3",
       "used": [
@@ -2564,6 +2564,30 @@
             "Россети (название)"
           ],
           "illuminated city and urban substation"
+        ],
+        [
+          [
+            "news-rosseti-recommendation-g01"
+          ],
+          "urban_energy_marketing_banner",
+          "illustrative_city_at_dusk",
+          "illuminated_city_blocks",
+          [
+            "urban_substation"
+          ],
+          "electric_grid_application_at_city_scale",
+          "substation_right_city_bottom_large_headline_and_formula_left",
+          "elevated_urban_view",
+          "panoramic_wide",
+          "blue_hour",
+          "blue_amber",
+          "top_left_generated_mdis_phantom_and_formula",
+          [
+            "Phantom (generated incorrect)",
+            "МДИС (generated incorrect)",
+            "Россети (generated unverified)"
+          ],
+          "city and substation with excessive generated headline, duplicated Phantom and neon recommendation badge"
         ]
       ]
     },
