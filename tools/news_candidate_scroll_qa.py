@@ -16,7 +16,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 SHA = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
 assert SHA == os.environ["AUDIT_SHA"]
 records = json.loads((ROOT / "docs/page-audits/news/news-image-integration-map.json").read_text(encoding="utf-8"))["records"]
-assert len(records) == 33 and len({u for r in records for u in r["legacy_urls"]}) == 34
+assert len(records) == 37 and len({u for r in records for u in r["legacy_urls"]}) == 34
 for r in records:
     raw = (ROOT / r["asset"]).read_bytes()
     assert len(raw) == r["bytes"] and hashlib.sha256(raw).hexdigest() == r["sha256"], r["asset"]
@@ -42,7 +42,7 @@ try:
                     page.evaluate("(t)=>localStorage.setItem('mdis-theme', t)", theme)
                     assert page.reload().status == 200
                     assert page.locator("html").get_attribute("data-theme") == theme
-                    assert page.locator(".news-card").count() == 33
+                    assert page.locator(".news-card").count() == 37
                     assert page.locator(".news-card").evaluate_all("(els)=>els.map(e=>e.id)") == [r["news_id"] for r in records]
                     dates = [r["approved_publication_date"] for r in records]
                     assert dates == sorted(dates, reverse=True)
@@ -146,6 +146,16 @@ try:
                         assert page.locator("h1").count() == 1
                         assert page.locator(".publication-figure img").get_attribute("src") == rec["asset"]
                         assert page.locator(".publication-copy").inner_text().strip()
+                        if rec.get("video_url"):
+                            frame = page.locator(".publication-video iframe")
+                            assert frame.count() == 1
+                            assert frame.get_attribute("src") == rec["video_url"].replace("/video/", "/play/embed/")
+                            assert "autoplay" not in (frame.get_attribute("allow") or "")
+                            assert frame.get_attribute("title")
+                            box = frame.bounding_box()
+                            assert box and abs(box["width"] / box["height"] - 16/9) < .02
+                        else:
+                            assert page.locator(".publication-video iframe").count() == 0
                         assert page.locator('meta[name="robots"]').get_attribute("content") == "noindex, nofollow"
                         assert page.locator(".news-publication-switcher .solutions-switcher-label").get_attribute("href") == rec["hub"]
                         prev = records[idx-1]["full_page_proposed"] if idx else "phantom-home.html"
