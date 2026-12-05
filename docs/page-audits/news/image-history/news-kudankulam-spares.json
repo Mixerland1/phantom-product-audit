@@ -6,7 +6,7 @@
     "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
   ],
   "expected_asset": "assets/news/kudankulam-spares.webp",
-  "status": "selected",
+  "status": "generated",
   "rounds": [
     {
       "round_id": "news-kudankulam-spares-r01",
@@ -230,7 +230,48 @@
     },
     "owner_note": "3"
   },
-  "generations": [],
+  "generations": [
+    {
+      "id": "news-kudankulam-spares-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "bilateral_supply_editorial",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "desk_flags_and_spare_parts_packaging",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "cartons",
+          "antistatic_pouch",
+          "bubble_wrap",
+          "industrial_case"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_packaging_foreground_plant_rear_upper_logo_banner",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "medium_wide",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_upper_left",
+        "logo_entities": [
+          "Phantom (incorrect generated)",
+          "МДИС (incorrect generated)"
+        ],
+        "visual_formula": "desk flags and packaged spares in front of reference-based coastal plant, incorrect generated upper logos"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000c2b88210b82d36b881a33c10",
+        "generation_id": "b9edc2ee-e146-4ca3-b0ad-34feecc0f49e",
+        "filename": "a_crisp_high_detail_corporate_industrial_deliver.png"
+      },
+      "review": "First visible composition draft. Generator added incorrect logos despite instruction not to draw them. No original SVG overlay yet; stop for owner decision. Plant is reference-based, direct photo retrieval failed.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "awaiting owner decision"
+      }
+    }
+  ],
   "approved_asset": null,
   "similarity_review": [
     {
@@ -440,5 +481,10 @@
       "visual_check": "ideas only"
     }
   ],
-  "updated_at": "2026-12-05"
+  "updated_at": "2026-12-05",
+  "asset_access": {
+    "status": "svg_verified_photo_access_blocked",
+    "archive": "phantom-news-references.zip",
+    "note": "MDIS matches pinned git blob and SHA256. Phantom archive CRLF normalized to LF yields exact pinned blob b4ac9586dbc353e5fe6224f4285f291d7adce936 and SHA256 be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46. No direct overlay performed. External photo download failed."
+  }
 }

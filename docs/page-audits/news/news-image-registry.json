@@ -3578,7 +3578,7 @@
         "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
       ],
       "expected_asset": "assets/news/kudankulam-spares.webp",
-      "status": "selected",
+      "status": "generated",
       "history": "docs/page-audits/news/image-history/news-kudankulam-spares.json",
       "selected_id": "news-kudankulam-spares-r01-3",
       "used": [
@@ -3604,6 +3604,33 @@
             "МДИС"
           ],
           "country flag cards and package beneath plant photo"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g01"
+          ],
+          "bilateral_supply_editorial",
+          "reference_based_coastal_plant_montage",
+          "desk_flags_and_spare_parts_packaging",
+          [
+            "reference_based_plant_view",
+            "cartons",
+            "antistatic_pouch",
+            "bubble_wrap",
+            "industrial_case"
+          ],
+          "international_spares_supply",
+          "flags_left_packaging_foreground_plant_rear_upper_logo_banner",
+          "front_eye_level",
+          "medium_wide",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_upper_left",
+          [
+            "Phantom (incorrect generated)",
+            "МДИС (incorrect generated)"
+          ],
+          "desk flags and packaged spares in front of reference-based coastal plant, incorrect generated upper logos"
         ]
       ]
     },
