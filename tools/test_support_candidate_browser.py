@@ -37,7 +37,7 @@ with sync_playwright() as pw:
     ctx=browser.new_context(viewport={"width":width,"height":height},reduced_motion="reduce")
     ctx.route("**/*",lambda route:route.continue_() if route.request.url.startswith(base+"/") and route.request.method=="GET" else route.abort())
     ctx.add_init_script(f"localStorage.setItem('mdis-theme',{json.dumps(theme)})")
-    page=ctx.new_page()
+    page=ctx.new_page();page.set_default_timeout(10000);page.set_default_navigation_timeout(10000)
     errors=[]; page.on("pageerror",lambda e: errors.append(str(e)))
     try:
      page.goto(base+"/support.html"); form=page.locator("#support-search-form")
@@ -52,6 +52,7 @@ with sync_playwright() as pw:
      assert not page.locator(".support-hero").evaluate("(e)=>e.scrollHeight>e.clientHeight+1")
      results=[]
      for query,count in queries:
+      row["step"]="search "+query
       field=page.locator("#support-search-query")
       field.fill(query);field.press("Enter")
       page.locator("#support-search-results").wait_for(state="visible")
@@ -63,10 +64,15 @@ with sync_playwright() as pw:
        assert set(actual)=={x["href"] for x in docs if "5.5.2" in x.get("detail","")}
        if engine=="chromium": page.screenshot(path=str(OUT/f"search-{width}-{theme}.png"),full_page=False)
        if engine=="chromium":
-        with page.expect_popup() as popup:
+        row["step"]="PDF response from actual click"
+        target=base+"/"+page.locator(".support-result-link").first.get_attribute("href")
+        with ctx.expect_event("response",predicate=lambda response:response.url==target,timeout=10000) as event:
          page.locator(".support-result-link").first.click()
-        new=popup.value;new.wait_for_load_state("domcontentloaded")
-        assert new.url.endswith(".pdf");new.close()
+        response=event.value
+        assert response.status in (200,206) and "application/pdf" in response.headers.get("content-type",""), f"PDF response {response.status}"
+        row["pdf_http"]=response.status
+        for other in ctx.pages:
+         if other!=page: other.close()
       results.append([query,count])
       page.locator("#support-search-clear").click()
       assert page.locator("#support-search-results").is_hidden()
@@ -76,15 +82,18 @@ with sync_playwright() as pw:
      row["queries"]=results
      # Verify all 6 real catalogue links and rendered FAQ links with actual clicks.
      for index in range(6):
+      row["step"]=f"catalogue {index}"
       link=page.locator(".support-product").nth(index)
       target=link.get_attribute("href");link.click();page.wait_for_url(base+"/"+target)
       assert page.locator("h1").count()==1
       page.go_back();page.locator("#support-search-form").wait_for(state="visible")
      for index in range(4):
+      row["step"]=f"FAQ {index}"
       link=page.locator(".support-faq-link").nth(index)
       target=link.get_attribute("href");link.click();page.wait_for_url(base+"/"+target)
       assert page.locator("#"+target.split("#")[1]).count()==1
       page.go_back();page.locator("#support-search-form").wait_for(state="visible")
+     row["step"]="contact"
      page.locator(".support-hero-actions a").click();page.wait_for_url("**/support.html#contact")
      mail=page.locator("#contact a[href^='mailto:support@mdis.ru?']").get_attribute("href")
      body=parse_qs(urlsplit(mail).query)["body"][0]
@@ -93,9 +102,9 @@ with sync_playwright() as pw:
      assert urlsplit(mail).path=="support@mdis.ru"
      assert page.locator("#contact a[href='tel:+74957833379']").count()==1
      assert not errors,errors
-     row["status"]="PASS"
+     row["status"]="PASS";row["step"]="complete"
     except Exception as e:
-     row["error"]=str(e);page.screenshot(path=str(OUT/f"fail-{engine}-{width}-{theme}.png"))
+     row["error"]=repr(e);page.screenshot(path=str(OUT/f"fail-{engine}-{width}-{theme}.png"))
     finally:ctx.close()
     print("SUPPORT_CASE "+json.dumps(row,ensure_ascii=False),flush=True)
   browser.close()
