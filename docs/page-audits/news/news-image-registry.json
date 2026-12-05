@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 29,
+    "accepted": 30,
     "confirmed": 0,
-    "active": "news-rosseti-east-training"
+    "active": "news-leningrad-npp2"
   },
   "fingerprint_columns": [
     "ids",
@@ -3234,7 +3234,7 @@
         "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
       ],
       "expected_asset": "assets/news/rosseti-east-training.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-rosseti-east-training.json",
       "selected_id": "news-rosseti-east-training-r01-2",
       "used": [
@@ -3420,8 +3420,61 @@
             "Phantom (original SVG; light wordmark adaptation)"
           ],
           "three phones and luminous arrows toward three original Ultra front panels; oversized original Phantom mark beneath glass partially occluded and cropped"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g08"
+          ],
+          "ip_telephony_signal_flow_editorial",
+          "blue_lit_server_room",
+          "three_ip_phones_and_three_reference_based_ultra_units_in_aligned_rack",
+          [
+            "multiple_glowing_arrows",
+            "data_trails"
+          ],
+          "centralized_recording_of_ip_telephony",
+          "three_phones_left_arrows_converge_right_oblique_rack",
+          "three_quarter",
+          "wide_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "oversized_floor_mark_partially_cropped",
+          [
+            "Phantom (reference-based generated; direct SVG overlay not verified)"
+          ],
+          "three IP phones and arrows to three aligned Ultra front panels in rack with oversized floor mark"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g09"
+          ],
+          "ip_telephony_signal_flow_editorial",
+          "blue_lit_server_room",
+          "three_ip_phones_and_three_reference_based_ultra_units_in_aligned_rack",
+          [
+            "multiple_glowing_arrows",
+            "data_trails"
+          ],
+          "centralized_recording_of_ip_telephony",
+          "three_phones_left_arrows_converge_right_front_aligned_rack",
+          "three_quarter",
+          "wide_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "oversized_floor_mark_partially_cropped",
+          [
+            "Phantom (reference-based generated; direct SVG overlay not verified)"
+          ],
+          "three IP phones and arrows to three aligned Ultra front panels in rack with oversized floor mark"
         ]
-      ]
+      ],
+      "accepted_generation": "news-rosseti-east-training-g09",
+      "master": {
+        "path": "assets/news/rosseti-east-training.webp",
+        "git_blob_sha": null,
+        "sha256": "b428be53b282939786b46c62e9eaa64d53fcfb5d803bc1f7f65aab0382dd9dd1",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     },
     {
       "sequence": 31,

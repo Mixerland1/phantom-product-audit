@@ -6,7 +6,7 @@
     "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
   ],
   "expected_asset": "assets/news/rosseti-east-training.webp",
-  "status": "generated",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-rosseti-east-training-r01",
@@ -523,6 +523,82 @@
         "product": "three original photo front panels retained; illustrative rack",
         "owner_acceptance": null
       }
+    },
+    {
+      "id": "news-rosseti-east-training-g08",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_three_reference_based_ultra_units_in_aligned_rack",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_oblique_rack",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "oversized_floor_mark_partially_cropped",
+        "logo_entities": [
+          "Phantom (reference-based generated; direct SVG overlay not verified)"
+        ],
+        "visual_formula": "three IP phones and arrows to three aligned Ultra front panels in rack with oversized floor mark"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000628882109fd439961fb84682",
+        "generation_id": "6106019a-f257-4bea-bcbd-db9e3cffa611",
+        "filename": "идеально_выровненная_стойка_phantom_ultra.png"
+      },
+      "review": "Owner requested flush server alignment. Generated correction retained misalignment per owner; rejected.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "alignment rejected",
+        "branding": "direct overlay not verified",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g09",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_three_reference_based_ultra_units_in_aligned_rack",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_front_aligned_rack",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "oversized_floor_mark_partially_cropped",
+        "logo_entities": [
+          "Phantom (reference-based generated; direct SVG overlay not verified)"
+        ],
+        "visual_formula": "three IP phones and arrows to three aligned Ultra front panels in rack with oversized floor mark"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000a7348210bd43566849056727",
+        "generation_id": "8fc70958-5822-4e2a-9bc7-eea80e1d2783",
+        "filename": "неоновый_серверный_центр_phantom.png",
+        "sha256": "d89dfd865d68c2dcfddf732c058c24d40022ea878cc7cc4fbb07bdc0e3715475",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner requested alignment again. Last visible image accepted explicitly; front-aligned rack. Generated final edit, direct original photo/SVG composite not established for final frame; preserve exactly.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "accepted",
+        "branding": "direct overlay not verified",
+        "product": "reference-based generated final edit",
+        "owner_acceptance": "принято. следуюший"
+      }
     }
   ],
   "approved_asset": null,
@@ -628,5 +704,18 @@
     "method": "seven-axis comparison and semantic differentiation; N22 lecture excluded",
     "visual_thumbnail_check": "ideas only"
   },
-  "updated_at": "2026-12-05"
+  "updated_at": "2026-12-05",
+  "pending_asset": {
+    "path": "assets/news/rosseti-east-training.webp",
+    "accepted_generation": "news-rosseti-east-training-g09",
+    "owner_acceptance": "принято. следуюший",
+    "sha256": "b428be53b282939786b46c62e9eaa64d53fcfb5d803bc1f7f65aab0382dd9dd1",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 210066,
+    "transfer_status": "local_master_prepared_not_uploaded"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS_AND_PRODUCT: final generated alignment edit accepted, direct original overlays not verified. Preserve frame."
+  ]
 }
