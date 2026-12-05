@@ -2,7 +2,7 @@
   "news_id": "news-ntv-microchips-2024",
   "source": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
   "source_status": "owner confirmed title/date/participation; playback not independently verified",
-  "status": "ideas_offered",
+  "status": "selected",
   "rounds": [
     {
       "round": 1,
@@ -81,6 +81,21 @@
       "similarity_review": "Compared against all original registry used fingerprints. Chip die/wafer subjects differ from registered three expansion boards; no map, scales, generic TV panel, server, or headphones. Concepts differ by setting, framing and narrative. No new asset bindings required for unbranded conceptual scenes."
     }
   ],
-  "selected": null,
+  "selected": {
+    "round": 1,
+    "id": 4,
+    "title": "Рынок микроэлектроники",
+    "description": "Микрочип в центре цельного фотоколлажа, на заднем плане реальные по характеру, но не конкретные производственные, транспортные и вычислительные среды. Мягкое соединение планов без карт и графиков.",
+    "fp": [
+      "industrial_application_photomontage",
+      "generic_industrial_technology_context",
+      "packaged_microchip",
+      "semiconductor_market_applications",
+      "central_chip_blended_industrial_background",
+      "frontal_composite",
+      "wide"
+    ],
+    "asset_binding": "No named physical equipment, persons or logos; generic neutral editorial illustration."
+  },
   "candidates": []
 }

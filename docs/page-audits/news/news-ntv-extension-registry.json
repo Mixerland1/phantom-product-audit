@@ -22,8 +22,9 @@
       "episode_date": "2024-05-16",
       "source_url": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
       "source_status": "owner confirmed title/date/participation; playback not independently verified",
-      "status": "ideas_offered",
-      "history": "image-history/news-ntv-microchips-2024.json"
+      "status": "selected",
+      "history": "image-history/news-ntv-microchips-2024.json",
+      "selected_id": 4
     },
     {
       "news_id": "news-ntv-ai-ban-2024",
