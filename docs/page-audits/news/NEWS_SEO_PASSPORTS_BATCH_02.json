@@ -451,7 +451,13 @@
       "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/",
       "https://www.youtube.com/watch?v=SDRRFLA4Hcg"
     ],
-    "editorialNote": "Выпуск и 6 фрагментов ведут к одному недоступному для проверки video ID (возможные таймкоды не получены). Исходная страница сохранена как единственная контекстная ссылка, выводы эксперта не выдуманы."
+    "editorialNote": "Выпуск и 6 фрагментов ведут к одному недоступному для проверки video ID (возможные таймкоды не получены). Исходная страница сохранена как единственная контекстная ссылка, выводы эксперта не выдуманы.",
+    "ownerConfirmedVideo": {
+      "url": "https://rutube.ru/video/5f8a633585a909d5248c7089eb19b49a/",
+      "episodeDate": "2020-10-21",
+      "title": "Мы и наука. Наука и мы. Цифровой мир лишит нас свободы воли",
+      "status": "OWNER_CONFIRMED_EPISODE_MATCH; playback not independently verified"
+    }
   },
   {
     "id": "news-ntv-internet-future",
