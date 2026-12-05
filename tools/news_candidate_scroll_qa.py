@@ -101,7 +101,12 @@ try:
                     assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
                     page.evaluate("scrollTo(0,0)")
                     page.screenshot(path=str(OUT / f"hub-{label}-full.png"), full_page=True, animations="disabled")
-                    page.locator("#news-asr .news-media img").click()
+                    image = page.locator("#news-asr .news-media img")
+                    image.scroll_into_view_if_needed()
+                    point = image.evaluate("""e => {const r=e.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}}""")
+                    hit = page.evaluate("""p => {const a=document.elementFromPoint(p.x,p.y)?.closest('a');return a?.getAttribute('href')||null}""", point)
+                    assert hit == "news-asr.html", {"image_hit_target": hit, "point": point}
+                    page.mouse.click(point["x"],point["y"])
                     page.wait_for_url(origin + "/news-asr.html")
                     assert page.locator("h1").count() == 1
                     assert page.locator(".publication-figure img").get_attribute("src") == records[0]["asset"]
@@ -133,6 +138,12 @@ try:
                     assert page.locator(".publication-content a").count() == 0
                     page.locator(".news-publication-switcher .solutions-switcher-label").click()
                     page.wait_for_url(origin + "/news.html#news-asr")
+                    page.locator("#news-asr h3 a").focus()
+                    page.keyboard.press("Enter")
+                    page.wait_for_url(origin + "/news-asr.html")
+                    case["keyboard_roundtrip"] = True
+                    page.locator(".news-publication-switcher .solutions-switcher-label").click()
+                    page.wait_for_url(origin + "/news.html#news-asr")
                     assert page.goto(origin + "/articles.html").status == 200
                     assert page.locator(".editorial-tabs").count() == 0
                     article_nav = page.locator(".site-mobile-popover" if width <= 1080 else ".site-nav")
@@ -141,7 +152,17 @@ try:
                     assert article_nav.locator('a[href="news.html"]').get_attribute("data-section-current") is None
                     assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
                     assert all(rec["stage1_hub_href"] == rec["full_page_proposed"] for rec in records)
-                    for idx, rec in enumerate(records):
+                    assert not errors, errors
+                    case["status"] = "PASS"
+                except Exception as exc:
+                    case["status"] = "FAIL"
+                    case["failure"] = str(exc)
+                # Independent per-article checks, including after a hub failure.
+                case["articles"] = []
+                for idx, rec in enumerate(records):
+                    item = {"id": rec["news_id"]}
+                    case["articles"].append(item)
+                    try:
                         assert page.goto(origin + "/" + rec["full_page_proposed"]).status == 200
                         assert page.locator("h1").count() == 1
                         assert page.locator(".publication-figure img").get_attribute("src") == rec["asset"]
@@ -165,18 +186,25 @@ try:
                         assert page.locator(".publication-figure img").evaluate("(e)=>e.decode().then(()=>e.naturalWidth)") == rec["width"]
                         assert page.locator(".publication-figure").evaluate("(e)=>getComputedStyle(e).cssFloat") == "none"
                         assert page.locator(".publication-content").evaluate("(e)=>e.getBoundingClientRect().width") <= 722
-                        assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
-                    assert not errors, errors
-                    case["status"] = "PASS"
-                except Exception as exc:
+                        item["geometry"] = page.evaluate("""() => ({width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,overflow:[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.right>innerWidth+2&&getComputedStyle(e).visibility!=='hidden'}).slice(0,12).map(e=>({tag:e.tagName,cls:typeof e.className==='string'?e.className:'',right:Math.round(e.getBoundingClientRect().right)}))})""")
+                        assert item["geometry"]["scrollWidth"] <= width+2, item["geometry"]
+                        assert page.locator(".publication-figure img").get_attribute("alt") == rec["alt"]
+                        page.screenshot(path=str(OUT / f'{label}-{rec["news_id"]}-full.png'), full_page=True, animations="disabled")
+                        item["status"] = "PASS"
+                    except Exception as exc:
+                        item["status"] = "FAIL"
+                        item["failure"] = str(exc)
+                        try:
+                            page.screenshot(path=str(OUT / f'{label}-{rec["news_id"]}-failure.png'), full_page=True, animations="disabled", timeout=8000)
+                        except Exception:
+                            pass
+                if any(a["status"] != "PASS" for a in case["articles"]) or errors:
                     case["status"] = "FAIL"
-                    case["failure"] = str(exc)
-                finally:
-                    ctx.close()
+                ctx.close()
         browser.close()
 finally:
     server.shutdown()
     report = {"checkout": SHA, "cases": cases}
     (OUT / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("NEWS_SCROLL_SUMMARY", json.dumps({"checkout": SHA, "cases": [{"id": c["id"], "status": c.get("status"), "images": len(c["images"]), "failure": c.get("failure")} for c in cases]}, ensure_ascii=False))
+    print("NEWS_SCROLL_SUMMARY", json.dumps({"checkout": SHA, "cases": [{"id": c["id"], "status": c.get("status"), "images": len(c["images"]), "articles_pass": sum(a["status"]=="PASS" for a in c.get("articles",[])), "article_failures": [a for a in c.get("articles",[]) if a["status"]!="PASS"], "failure": c.get("failure")} for c in cases]}, ensure_ascii=False))
 assert len(cases) == 8 and all(c.get("status") == "PASS" for c in cases)
