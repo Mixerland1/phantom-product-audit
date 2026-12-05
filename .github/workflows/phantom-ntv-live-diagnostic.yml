@@ -10,7 +10,7 @@ permissions:
 jobs:
   rutube:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,15 +50,61 @@ jobs:
                   assert await iframe.get_attribute('src')==item['embed']
                   await iframe.scroll_into_view_if_needed(timeout=10000)
                   await iframe.wait_for(state='visible',timeout=10000)
-                  await page.wait_for_timeout(5000)
+                  # Wait for the embed's own readiness signal, rather than a fixed startup delay.
+                  await page.wait_for_function("window.__rtEvents.some(e=>e.type==='player:canPlay')", timeout=45000)
                   frame=await (await iframe.element_handle()).content_frame()
                   result['frame_url']=frame.url if frame else None
                   if frame:
                       result['frame_title']=await frame.title()
                       result['frame_text_before']=(await frame.locator('body').inner_text(timeout=5000))[:700]
-                      # Actual user-like click on the visible player, no autoplay permission bypass.
-                      await iframe.click(timeout=10000)
-                      await page.wait_for_timeout(25000)
+                      result['visible_buttons']=await frame.locator('button:visible').evaluate_all("(els)=>els.map(e=>({label:e.getAttribute('aria-label'),title:e.title,text:e.innerText})).slice(0,30)")
+                      # Prefer an actual play control; otherwise click the ready player's centre.
+                      play=frame.get_by_role('button',name=__import__('re').compile(r'^(Воспроизвести|Воспроизведение|Смотреть видео|Play|Play video)
+                  events=await page.evaluate('window.__rtEvents')
+                  result['event_types']=sorted({e['type'] for e in events})
+                  result['time_samples']=[e['data'] for e in events if e['type']=='player:currentTime'][-20:]
+                  result['states']=[e['data'] for e in events if e['type']=='player:changeState'][-10:]
+                  result['content_start_event']='player:playStart' in result['event_types']
+                  # Raw evidence, not an automatic PASS: ads and playback must be distinguished in review.
+              except Exception as exc:
+                  result['exception']=str(exc)[:700]
+              finally:
+                  result['embed_http']=responses
+                  result['request_failures']=errors[:20]
+                  try: await page.screenshot(path=str(out/(item['id']+'.png')),timeout=5000)
+                  except Exception: pass
+                  await ctx.close()
+              print('NTV_LIVE_RESULT',json.dumps(result,ensure_ascii=False),flush=True)
+              return result
+          async def main():
+              async with async_playwright() as p:
+                  browser=await p.chromium.launch()
+                  gate=asyncio.Semaphore(2)
+                  async def bounded(item):
+                      async with gate:
+                          return await probe(browser,item)
+                  results=await asyncio.gather(*(bounded(i) for i in registry['videos']))
+                  await browser.close()
+              (out/'results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
+          asyncio.run(main())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ntv-live-evidence
+          path: qa-ntv-live/
+          retention-days: 7
+,__import__('re').I))
+                      if await play.count() and await play.first.is_visible():
+                          await play.first.click(timeout=10000)
+                          result['click_target']='play_button'
+                      else:
+                          await iframe.click(timeout=10000)
+                          result['click_target']='ready_frame_center'
+                      try:
+                          await page.wait_for_function("window.__rtEvents.some(e=>e.type==='player:playStart') && window.__rtEvents.some(e=>e.type==='player:currentTime' && e.data && e.data.currentTime>=5)", timeout=55000)
+                      except Exception:
+                          result['playback_timeout']=True
                       result['frame_text_after']=(await frame.locator('body').inner_text(timeout=5000))[:700]
                   events=await page.evaluate('window.__rtEvents')
                   result['event_types']=sorted({e['type'] for e in events})
