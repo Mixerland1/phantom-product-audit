@@ -6,3 +6,5 @@ Owner selected concept 2: mechanical marionette under severed control threads. G
 Candidate g01 displayed; await owner acceptance before preparing the WebP master or moving to the fourth episode. No site or main changes.
 
 Owner rejected static g01; g02 requested to show active rupture of control strings, visible cause and effect. Preserve rejected candidate. No site changes.
+
+Candidate g02 shown; dynamic action present but chains replaced intended control threads and repeat previous motif. AI lettering added. Wait for owner decision. No site or main changes.
