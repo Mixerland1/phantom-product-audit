@@ -2,7 +2,7 @@
   "news_id": "news-ntv-ai-free-will-2023",
   "source": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
   "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
-  "status": "candidate_shown",
+  "status": "revision_requested",
   "rounds": [
     {
       "round": 1,
@@ -120,7 +120,7 @@
       "id": "g02",
       "generation_id": "3dca061b-9fbd-4663-89bb-9e7e710e2836",
       "file_id": "file_00000000519082109be3414422c8ccea",
-      "status": "awaiting_owner_decision",
+      "status": "owner_rejected",
       "asset_bindings": [],
       "qa": "Dynamic rupture shown, but generator substituted heavy chains for marionette threads and added AI lettering. Chains repeat previous approved illustration motif; deviation requires owner decision. No human or brand marks. No asset imported.",
       "fingerprint": [
@@ -131,11 +131,12 @@
         "close_profile_with_dynamic_chain_rupture",
         "low_oblique",
         "close"
-      ]
+      ],
+      "owner_feedback": "у нас цепи были в прошлом принтскрине. это повтор"
     }
   ],
   "revision": {
-    "candidate": "g02",
-    "brief": "Same marionette metaphor; show the moment of actively breaking taut control strings, splintering control crossbar overhead, dynamic body posture and asymmetric diagonal composition. No human, text or brands. Keep 16:9."
+    "candidate": "g03",
+    "brief": "Mechanical marionette actively severs thin textile puppet control cords with its own hands. Clearly visible taut cords, frayed ends separating, wooden control crossbar falling, dynamic asymmetric posture. Strictly no chains, metal links, locks, AI lettering, logos, people or screen graphics. 16:9."
   }
 }

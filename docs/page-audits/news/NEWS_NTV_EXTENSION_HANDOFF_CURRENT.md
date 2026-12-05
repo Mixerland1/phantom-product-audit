@@ -8,3 +8,5 @@ Candidate g01 displayed; await owner acceptance before preparing the WebP master
 Owner rejected static g01; g02 requested to show active rupture of control strings, visible cause and effect. Preserve rejected candidate. No site changes.
 
 Candidate g02 shown; dynamic action present but chains replaced intended control threads and repeat previous motif. AI lettering added. Wait for owner decision. No site or main changes.
+
+Owner rejected g02 because chains repeat the previous illustration. g03: original marionette cords, active rupture and falling wooden controller; no chains or locks. No site changes.
