@@ -57,15 +57,13 @@ html[data-theme="dark"] main > .hero.hero--news{
 </style>
 <script>(function(){try{var t=localStorage.getItem('mdis-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;else if(window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}})();</script>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261118-dark-fields-v1">
-<link rel="stylesheet" href="assets/news-editorial.css?v=20261205-editorial-v5">
+<link rel="stylesheet" href="assets/news-editorial.css?v=20261205-editorial-v6">
 </head>
 <body>
 <header class="header"><div class="wrap header-in"><a class="brand" href="phantom-home.html">Фантом</a></div></header>
 <main>
-<section class="hero hero--news"><div class="wrap"><div class="hero-grid"><div><h1>Новости МДИС</h1></div></div></div></section>
-<div class="tab-wrap"><nav class="wrap editorial-tabs" aria-label="Новости и статьи">
-  <a href="news.html" aria-current="page">Новости</a><a href="articles.html">Статьи</a>
-</nav></div>
+<section class="hero hero--news"><div class="news-hero-motion" aria-hidden="true"><div class="news-hero-motion-glow"></div><div class="news-hero-panels"><i></i><i></i><i></i><i></i></div></div><div class="wrap"><div class="hero-grid"><div><h1>Новости МДИС</h1></div></div></div></section>
+
 <section class="section section-white" id="updates"><div class="wrap"><h2 class="news-sr-only">Лента новостей</h2><div class="news-grid">
 <article class="news-card" id="news-asr" aria-labelledby="news-asr-title">
 <div class="news-media"><img src="assets/news/asr.webp" alt="Иллюстрация преобразования аудиозаписи диспетчерских переговоров электростанции в текст" width="1600" height="900" loading="lazy" decoding="async"></div>
@@ -203,7 +201,7 @@ html[data-theme="dark"] main > .hero.hero--news{
 </main>
 <footer class="footer"></footer>
 <script src="assets/footer-next.js?v=20261124-footer-local-v3"></script>
-<script src="assets/site-header.js?v=20261117-products-nav-v2"></script>
+<script src="assets/site-header.js?v=20261205-articles-nav-v1"></script>
 <script src="assets/site-consultation.js?v=20261117-unified-v1"></script>
 </body>
 </html>

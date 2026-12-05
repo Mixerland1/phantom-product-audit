@@ -44,6 +44,7 @@
     partners:page('partners.html','partners.html','partners.html'),
     history:page('history.html','history.html','history.html'),
     news:page('news.html','news.html','news.html'),
+    articles:page('articles.html','articles.html','articles.html'),
     certificates:page('certificates.html','certificates.html','certificates.html'),
     requisites:page('requisites.html','requisites.html','requisites.html'),
     rewards:page('rewards.html','rewards.html','rewards.html'),
@@ -143,12 +144,14 @@
   const devProgressMobile=showDevProgress?'<a class="site-dev-mobile-link" href="'+devProgressHref+'">● DEV · Прогресс переноса сайта</a>':'';
   const isContactsPage=/\/contacts\.html$/.test(pathname);
   const isNewsPage=/\/news\.html$/.test(pathname);
+  const isNewsArticle=/\/news-[^/]+\.html$/.test(pathname);
   const isArticlesPage=/\/articles\.html$/.test(pathname);
   // Articles stay under the existing News menu, with no separate top-level tab.
-  const newsLink=`<a href="${paths.news}"${isNewsPage?' aria-current="page"':(isArticlesPage?' data-section-current="true"':'')}>Новости</a>`;
+  const newsLink=`<a href="${paths.news}"${isNewsPage?' aria-current="page"':(isNewsArticle?' data-section-current="true"':'')}>Новости</a>`;
+  const articlesLink=`<a href="${paths.articles}"${isArticlesPage?' aria-current="page"':''}>Статьи</a>`;
   const contactLink=`<a href="${paths.contacts}"${isContactsPage?' aria-current="page"':''}>Контакты</a>`;
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${desktopMenu('Продукты',products,paths.catalog,'Системы записи Phantom',false,productFooterLinks)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${newsLink}${desktopMenu('Поддержка',supportItems,paths.support,'Вся поддержка',true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${mobileMenu('Продукты',products,paths.catalog,'Системы записи Phantom',productFooterLinks)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${newsLink}${mobileMenu('Поддержка',supportItems,paths.support,'Вся поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${contactLink}`;
+  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${desktopMenu('Продукты',products,paths.catalog,'Системы записи Phantom',false,productFooterLinks)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${newsLink}${articlesLink}${desktopMenu('Поддержка',supportItems,paths.support,'Вся поддержка',true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${mobileMenu('Продукты',products,paths.catalog,'Системы записи Phantom',productFooterLinks)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${newsLink}${articlesLink}${mobileMenu('Поддержка',supportItems,paths.support,'Вся поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';
@@ -251,7 +254,7 @@
     .site-header .site-dev-tag{padding:3px 5px;border:1px solid #ffffff88;border-radius:4px;font-size:9px;font-weight:900;letter-spacing:.07em}
     .site-header .site-dev-mobile-link{display:block;padding:12px;border-radius:8px;background:#db1839;color:#fff!important;font-size:13px;font-weight:800;text-decoration:none}
     .site-header .site-mobile-menu{display:none!important}
-    @media(min-width:1081px) and (max-width:1360px){.site-header .site-dev-label{max-width:65px;white-space:normal;line-height:1.05}.site-header .site-nav{gap:12px}}
+    @media(min-width:1081px) and (max-width:1360px){.site-header .site-dev-label{max-width:65px;white-space:normal;line-height:1.05}.site-header .site-nav{gap:10px}}
     @media(max-width:1080px){.site-header .site-dev-label{font-size:11px}.site-header .site-dev-progress{margin-left:auto}}
     @media(max-width:560px){.site-header .site-dev-progress{padding:5px 7px;gap:5px}.site-header .site-dev-tag{font-size:8px}.site-header .site-dev-label{max-width:65px;white-space:normal;font-size:10px;line-height:1.1}}
     @media(max-width:1080px){

@@ -60,3 +60,21 @@ html[data-theme=dark] .news-card h3 a:hover,html[data-theme=dark] .news-card h3 
  .publication-copy p{margin-bottom:18px}
 }
 @media(prefers-reduced-motion:reduce){.news-card,.news-card h3 a{transition:none}}
+
+/* Compact news banner: restrained panel motion derived from homepage visual language. */
+main > .hero.hero--news{position:relative;isolation:isolate;overflow:hidden}
+main > .hero.hero--news > .wrap{position:relative;z-index:2}
+.news-hero-motion{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.news-hero-motion-glow{position:absolute;inset:-25% -10% -30% 34%;background:radial-gradient(ellipse at 70% 45%,rgba(107,177,226,.30),transparent 63%);animation:news-hero-glow 24s ease-in-out infinite alternate}
+.news-hero-panels{position:absolute;inset:0 0 0 43%;overflow:hidden;mask-image:linear-gradient(90deg,transparent 0%,#000 34%,#000 90%,transparent 100%)}
+.news-hero-panels i{position:absolute;display:block;top:-18%;left:var(--panel-left);width:clamp(115px,14vw,235px);height:136%;border:1px solid rgba(115,167,206,.24);border-radius:16px;background:linear-gradient(135deg,rgba(255,255,255,.55),rgba(118,178,225,.21));box-shadow:0 8px 25px rgba(53,110,156,.07);transform:translateX(-20px) skewX(-17deg) scale(.91);animation:news-hero-panel 20s ease-in-out infinite;animation-delay:var(--panel-delay);opacity:.60}
+.news-hero-panels i:nth-child(1){--panel-left:10%;--panel-delay:-15s}
+.news-hero-panels i:nth-child(2){--panel-left:28%;--panel-delay:-10s}
+.news-hero-panels i:nth-child(3){--panel-left:46%;--panel-delay:-5s}
+.news-hero-panels i:nth-child(4){--panel-left:64%;--panel-delay:0s}
+html[data-theme=dark] .news-hero-motion-glow{background:radial-gradient(ellipse at 70% 45%,rgba(57,120,176,.30),transparent 63%)}
+html[data-theme=dark] .news-hero-panels i{border-color:rgba(125,179,224,.18);background:linear-gradient(135deg,rgba(86,145,194,.24),rgba(36,82,126,.13));box-shadow:0 8px 25px rgba(0,0,0,.10)}
+@keyframes news-hero-glow{from{transform:translate3d(-4%,0,0) scale(.96)}to{transform:translate3d(5%,0,0) scale(1.08)}}
+@keyframes news-hero-panel{0%,100%{transform:translateX(-20px) skewX(-17deg) scale(.91);opacity:.40}50%{transform:translateX(26px) skewX(-17deg) scale(1.07);opacity:.82}}
+@media(max-width:650px){.news-hero-panels{left:52%;opacity:.55}.news-hero-panels i{width:90px}.news-hero-motion-glow{opacity:.55}}
+@media(prefers-reduced-motion:reduce){.news-hero-motion-glow,.news-hero-panels i{animation:none}}

@@ -49,6 +49,25 @@ try:
                     assert page.locator(".news-date-note, .news-disclosure").count() == 0
                     assert page.locator(".hero--news .hero-links").count() == 0
                     assert page.locator(".hero--news .hero-subtitle").count() == 0
+                    assert page.locator(".editorial-tabs").count() == 0
+                    assert page.locator(".news-hero-motion").get_attribute("aria-hidden") == "true"
+                    assert page.locator(".news-hero-panels i").count() == 4
+                    assert page.locator(".news-hero-panels i").first.evaluate("(e)=>getComputedStyle(e).animationName") == "none"
+                    nav = page.locator(".site-mobile-popover" if width <= 1080 else ".site-nav")
+                    assert nav.locator('a[href="news.html"]').get_attribute("aria-current") == "page"
+                    assert nav.locator('a[href="articles.html"]').count() == 1
+                    assert nav.locator('a[href="articles.html"]').get_attribute("aria-current") is None
+                    if width <= 1080:
+                        page.locator(".site-mobile-menu > summary").click()
+                        assert nav.locator('a[href="articles.html"]').is_visible()
+                        page.keyboard.press("Escape")
+                        if page.locator(".site-mobile-menu").get_attribute("open") is not None:
+                            page.locator(".site-mobile-menu > summary").click()
+                    else:
+                        assert nav.locator('a[href="articles.html"]').is_visible()
+                    page.emulate_media(reduced_motion="no-preference")
+                    assert page.locator(".news-hero-panels i").first.evaluate("(e)=>getComputedStyle(e).animationName") == "news-hero-panel"
+                    page.emulate_media(reduced_motion="reduce")
                     assert page.locator("main details").count() == 0
                     assert page.locator("h1").count() == 1
                     for r in records:
@@ -101,6 +120,13 @@ try:
                     assert page.locator(".publication-content a").count() == 0
                     page.locator(".news-publication-switcher .solutions-switcher-label").click()
                     page.wait_for_url(origin + "/news.html#news-asr")
+                    assert page.goto(origin + "/articles.html").status == 200
+                    assert page.locator(".editorial-tabs").count() == 0
+                    article_nav = page.locator(".site-mobile-popover" if width <= 1080 else ".site-nav")
+                    assert article_nav.locator('a[href="articles.html"]').get_attribute("aria-current") == "page"
+                    assert article_nav.locator('a[href="news.html"]').get_attribute("aria-current") is None
+                    assert article_nav.locator('a[href="news.html"]').get_attribute("data-section-current") is None
+                    assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
                     assert not errors, errors
                     case["status"] = "PASS"
                 except Exception as exc:
