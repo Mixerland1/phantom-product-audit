@@ -2,7 +2,7 @@
   "schema": 1,
   "baseline_asset_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
   "verification": "33 exact remote Git blobs and sizes matched locally verified inventory; no re-encoding",
-  "route_status": "PROPOSED_NOT_IMPLEMENTED",
+  "route_status": "PARTIAL_STAGE1_HUB_AND_ASR_IMPLEMENTED",
   "release_status": "BLOCKED_PENDING_RIGHTS_AND_RELEASE_REVIEW",
   "records": [
     {
@@ -24,7 +24,9 @@
       "accepted_generation": "news-asr-g05",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-asr.json"
+      "history": "docs/page-audits/news/image-history/news-asr.json",
+      "stage1_hub_href": "news-asr.html",
+      "full_page_status": "IMPLEMENTED_PENDING_QA_AND_OWNER_ACCEPTANCE"
     },
     {
       "sequence": 2,
@@ -45,7 +47,9 @@
       "accepted_generation": "news-minprom-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-minprom.json"
+      "history": "docs/page-audits/news/image-history/news-minprom.json",
+      "stage1_hub_href": "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 3,
@@ -66,7 +70,9 @@
       "accepted_generation": "news-aviaton-g01",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-aviaton.json"
+      "history": "docs/page-audits/news/image-history/news-aviaton.json",
+      "stage1_hub_href": "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 4,
@@ -87,7 +93,9 @@
       "accepted_generation": "news-cross-g03",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-cross.json"
+      "history": "docs/page-audits/news/image-history/news-cross.json",
+      "stage1_hub_href": "https://mdis.ru/news/fantom-5-5-0/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 5,
@@ -108,7 +116,9 @@
       "accepted_generation": "news-goodwin-eltex-g01",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-goodwin-eltex.json"
+      "history": "docs/page-audits/news/image-history/news-goodwin-eltex.json",
+      "stage1_hub_href": "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 6,
@@ -129,7 +139,9 @@
       "accepted_generation": "news-siprec-protei-g02-owner-original",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-siprec-protei.json"
+      "history": "docs/page-audits/news/image-history/news-siprec-protei.json",
+      "stage1_hub_href": "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 7,
@@ -150,7 +162,9 @@
       "accepted_generation": "news-monitoring-g01",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-monitoring.json"
+      "history": "docs/page-audits/news/image-history/news-monitoring.json",
+      "stage1_hub_href": "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 8,
@@ -171,7 +185,9 @@
       "accepted_generation": "news-eltex-phones-g01",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-eltex-phones.json"
+      "history": "docs/page-audits/news/image-history/news-eltex-phones.json",
+      "stage1_hub_href": "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 9,
@@ -192,7 +208,9 @@
       "accepted_generation": "news-voip-trial-g07",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-voip-trial.json"
+      "history": "docs/page-audits/news/image-history/news-voip-trial.json",
+      "stage1_hub_href": "https://mdis.ru/news/zapis-ip-telefonii-besplatno/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 10,
@@ -213,7 +231,9 @@
       "accepted_generation": "news-rosseti-northwest-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-rosseti-northwest.json"
+      "history": "docs/page-audits/news/image-history/news-rosseti-northwest.json",
+      "stage1_hub_href": "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 11,
@@ -234,7 +254,9 @@
       "accepted_generation": "news-rosseti-inspection-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-rosseti-inspection.json"
+      "history": "docs/page-audits/news/image-history/news-rosseti-inspection.json",
+      "stage1_hub_href": "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 12,
@@ -255,7 +277,9 @@
       "accepted_generation": "news-novovoronezh-npp-g03",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-novovoronezh-npp.json"
+      "history": "docs/page-audits/news/image-history/news-novovoronezh-npp.json",
+      "stage1_hub_href": "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 13,
@@ -276,7 +300,9 @@
       "accepted_generation": "news-rostov-npp-supply-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-rostov-npp-supply.json"
+      "history": "docs/page-audits/news/image-history/news-rostov-npp-supply.json",
+      "stage1_hub_href": "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-rostovskaya-atomnaya-stantsiya/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 14,
@@ -298,7 +324,9 @@
       "accepted_generation": "news-rosneft-vankor-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-rosneft-vankor.json"
+      "history": "docs/page-audits/news/image-history/news-rosneft-vankor.json",
+      "stage1_hub_href": "https://mdis.ru/news/pao-nk-rosneft/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 15,
@@ -319,7 +347,9 @@
       "accepted_generation": "news-phantom-52-g08",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-phantom-52.json"
+      "history": "docs/page-audits/news/image-history/news-phantom-52.json",
+      "stage1_hub_href": "https://mdis.ru/news/fantom-5/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 16,
@@ -340,7 +370,9 @@
       "accepted_generation": "news-rostov-cross-2023-g04",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-rostov-cross-2023.json"
+      "history": "docs/page-audits/news/image-history/news-rostov-cross-2023.json",
+      "stage1_hub_href": "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 17,
@@ -361,7 +393,9 @@
       "accepted_generation": "news-kursk-npp2-g03",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-kursk-npp2.json"
+      "history": "docs/page-audits/news/image-history/news-kursk-npp2.json",
+      "stage1_hub_href": "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 18,
@@ -382,7 +416,9 @@
       "accepted_generation": "news-phantom-cross-astra-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-phantom-cross-astra.json"
+      "history": "docs/page-audits/news/image-history/news-phantom-cross-astra.json",
+      "stage1_hub_href": "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 19,
@@ -403,7 +439,9 @@
       "accepted_generation": "news-radioelectronic-registry-g01",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-radioelectronic-registry.json"
+      "history": "docs/page-audits/news/image-history/news-radioelectronic-registry.json",
+      "stage1_hub_href": "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 20,
@@ -424,7 +462,9 @@
       "accepted_generation": "news-production-confirmation-g05",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-production-confirmation.json"
+      "history": "docs/page-audits/news/image-history/news-production-confirmation.json",
+      "stage1_hub_href": "https://mdis.ru/news/minpromtorg-zaklyucheni/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 21,
@@ -445,7 +485,9 @@
       "accepted_generation": "news-phantom-astra-development-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-phantom-astra-development.json"
+      "history": "docs/page-audits/news/image-history/news-phantom-astra-development.json",
+      "stage1_hub_href": "https://mdis.ru/news/po-fantom-pod-astra-linux/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 22,
@@ -466,7 +508,9 @@
       "accepted_generation": "news-dgk-training-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-dgk-training.json"
+      "history": "docs/page-audits/news/image-history/news-dgk-training.json",
+      "stage1_hub_href": "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 23,
@@ -487,7 +531,9 @@
       "accepted_generation": "news-rosseti-recommendation-g06",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-rosseti-recommendation.json"
+      "history": "docs/page-audits/news/image-history/news-rosseti-recommendation.json",
+      "stage1_hub_href": "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 24,
@@ -508,7 +554,9 @@
       "accepted_generation": "news-rzd-project-g01",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-rzd-project.json"
+      "history": "docs/page-audits/news/image-history/news-rzd-project.json",
+      "stage1_hub_href": "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 25,
@@ -529,7 +577,9 @@
       "accepted_generation": "news-ntv-digital-freedom-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-ntv-digital-freedom.json"
+      "history": "docs/page-audits/news/image-history/news-ntv-digital-freedom.json",
+      "stage1_hub_href": "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 26,
@@ -550,7 +600,9 @@
       "accepted_generation": "news-ntv-internet-future-g03",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-ntv-internet-future.json"
+      "history": "docs/page-audits/news/image-history/news-ntv-internet-future.json",
+      "stage1_hub_href": "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 27,
@@ -571,7 +623,9 @@
       "accepted_generation": "news-yarovaya-2018-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-yarovaya-2018.json"
+      "history": "docs/page-audits/news/image-history/news-yarovaya-2018.json",
+      "stage1_hub_href": "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 28,
@@ -592,7 +646,9 @@
       "accepted_generation": "news-software-registry-g03",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-software-registry.json"
+      "history": "docs/page-audits/news/image-history/news-software-registry.json",
+      "stage1_hub_href": "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 29,
@@ -613,7 +669,9 @@
       "accepted_generation": "news-selective-upgrade-g01",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-selective-upgrade.json"
+      "history": "docs/page-audits/news/image-history/news-selective-upgrade.json",
+      "stage1_hub_href": "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 30,
@@ -634,7 +692,9 @@
       "accepted_generation": "news-rosseti-east-training-g09",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-rosseti-east-training.json"
+      "history": "docs/page-audits/news/image-history/news-rosseti-east-training.json",
+      "stage1_hub_href": "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 31,
@@ -655,7 +715,9 @@
       "accepted_generation": "news-leningrad-npp2-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-leningrad-npp2.json"
+      "history": "docs/page-audits/news/image-history/news-leningrad-npp2.json",
+      "stage1_hub_href": "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 32,
@@ -676,7 +738,9 @@
       "accepted_generation": "news-kudankulam-spares-g14",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-kudankulam-spares.json"
+      "history": "docs/page-audits/news/image-history/news-kudankulam-spares.json",
+      "stage1_hub_href": "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     },
     {
       "sequence": 33,
@@ -697,7 +761,9 @@
       "accepted_generation": "news-mosenergo-history-g02",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
-      "history": "docs/page-audits/news/image-history/news-mosenergo-history.json"
+      "history": "docs/page-audits/news/image-history/news-mosenergo-history.json",
+      "stage1_hub_href": "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/",
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
     }
   ]
 }

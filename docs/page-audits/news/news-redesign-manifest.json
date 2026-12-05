@@ -3,7 +3,7 @@
   "baselineMain": "11f5f2857b94a06a50f6ed2e4de84c323a698c9e",
   "newsBlob": "e793d21163f4b9fa38aadb07ba19bc6c8c31e2ec",
   "sourceAudit": "docs/page-audits/news/2026-12-03-67db4c2.md",
-  "routeStatus": "PROPOSED_OWNER_INTEGRATOR_REVIEW",
+  "routeStatus": "PARTIAL_STAGE1_HUB_AND_ASR_IMPLEMENTED",
   "sortStatus": "official_source_order_pending_verified_years",
   "imageSpecStatus": "APPROVED_REMOTE_VERIFIED_ALL_33",
   "records": [
