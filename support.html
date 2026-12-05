@@ -76,6 +76,7 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
 .support-hub .support-result-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .support-hub .support-result-item{padding:12px 0;border-bottom:1px solid var(--line);min-width:0}
 .support-hub .support-result-link{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-size:16px;font-weight:700;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.support-hub .support-external-arrow{margin-left:7px;flex-shrink:0;color:var(--support-accent)}
 .support-hub .support-result-link:hover{color:var(--support-accent)}
 .support-hub .support-result-meta{margin:0 0 5px;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
 .support-hub .support-result-item .support-context-link{font-size:13px;min-height:44px}
@@ -107,7 +108,7 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
       </div>
       <nav class="hero-panel" id="generations" aria-labelledby="support-catalog-title">
         <div class="support-panel-head"><h2 id="support-catalog-title">Документация</h2><p>Выберите свою систему</p></div>
-        <div class="support-products">
+        <div class="support-products" id="other-docs">
           <a class="support-product" href="support-phantom-cross.html"><strong>Phantom Cross 5.5</strong><span>Astra Linux</span><span class="support-arrow" aria-hidden="true">→</span></a>
           <a class="support-product" id="phantom-4" href="support-phantom-4.html"><strong>Phantom 4.10</strong><span>Windows</span><span class="support-arrow" aria-hidden="true">→</span></a>
           <a class="support-product" id="phantom-active" href="support-phantom-active.html"><strong>Phantom Active</strong><span>Руководства и&nbsp;инструкции</span><span class="support-arrow" aria-hidden="true">→</span></a>
@@ -130,7 +131,7 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
   <section class="support-section white" id="faq">
     <div class="wrap">
       <h2>Частые вопросы</h2>
-      <p class="support-intro">Ответы по&nbsp;установке, эксплуатации и&nbsp;совместимости Phantom. Учитывайте версию и&nbsp;конфигурацию своей системы.</p>
+      <p class="support-intro">Ответы по&nbsp;установке, эксплуатации и&nbsp;совместимости Phantom. Совместимость зависит от&nbsp;типа линий, модели и&nbsp;версии АТС и&nbsp;способа записи. Для&nbsp;нового проекта подтвердите её по&nbsp;документации или&nbsp;результатам тестирования.</p>
       <div class="support-faq-grid">
         <a class="support-faq-link" id="faq-general" href="faq.html#general"><strong>Общие вопросы</strong><span>Назначение и&nbsp;возможности системы <span aria-hidden="true">→</span></span></a>
         <a class="support-faq-link" id="faq-install" href="faq.html#versions"><strong>Установка системы</strong><span>Версии, установка и&nbsp;обновление <span aria-hidden="true">→</span></span></a>
@@ -161,7 +162,7 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
           <p>Если меняется оборудование, ОС или&nbsp;архитектура системы, это задача модернизации. Для&nbsp;освоения установки и&nbsp;настройки предусмотрено обучение, для&nbsp;новой функции или&nbsp;интеграции – персональные решения.</p>
           <div class="support-inline"><a href="modernization.html">Комплексная модернизация</a><a href="training.html">Обучение по&nbsp;Phantom</a><a href="personal-solutions.html">Персональные решения</a></div>
         </article>
-        <article class="support-resource" id="other-docs">
+        <article class="support-resource">
           <h3>Продукты и&nbsp;официальные документы</h3>
           <div class="support-inline"><a href="phantom-cross.html">Phantom Cross</a><a href="phantom-active.html">Phantom Active</a><a href="phantom-ultra.html">Фантом Ультра</a><a href="stantsiya-zapisi.html">Станция записи</a></div>
           <div class="support-inline"><a href="certificates.html">Сертификаты и&nbsp;лицензии</a><a href="contacts.html">Контакты подразделений МДИС</a></div>
