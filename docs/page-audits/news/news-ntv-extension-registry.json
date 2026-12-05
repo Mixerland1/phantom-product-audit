@@ -99,5 +99,44 @@
       }
     }
   ],
-  "rejected_previous": "Four generic fictional studio scenes rejected; do not use or regenerate this visual formula."
+  "rejected_previous": "Four generic fictional studio scenes rejected; do not use or regenerate this visual formula.",
+  "integration_status": "37 draft articles, 6 iframe candidates; old neighbor links and SEO/QA updates pending",
+  "videos": [
+    {
+      "id": "news-ntv-internet-future",
+      "url": "https://rutube.ru/video/644d1d07d522789005130796a7370e57/",
+      "embed": "https://rutube.ru/play/embed/644d1d07d522789005130796a7370e57/",
+      "status": "preview_markup_only; runtime and rights pending"
+    },
+    {
+      "id": "news-ntv-digital-freedom",
+      "url": "https://rutube.ru/video/5f8a633585a909d5248c7089eb19b49a/",
+      "embed": "https://rutube.ru/play/embed/5f8a633585a909d5248c7089eb19b49a/",
+      "status": "preview_markup_only; runtime and rights pending"
+    },
+    {
+      "id": "news-ntv-microchips-2024",
+      "url": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
+      "embed": "https://rutube.ru/play/embed/576d73c0c33d05cf283a2ded413b52ac/",
+      "status": "preview_markup_only; runtime and rights pending"
+    },
+    {
+      "id": "news-ntv-ai-ban-2024",
+      "url": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
+      "embed": "https://rutube.ru/play/embed/e39b45edd63a2a7851679f43f8c9e668/",
+      "status": "preview_markup_only; runtime and rights pending"
+    },
+    {
+      "id": "news-ntv-ai-free-will-2023",
+      "url": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
+      "embed": "https://rutube.ru/play/embed/531895fb51065dd07cda394e4034cc7b/",
+      "status": "preview_markup_only; runtime and rights pending"
+    },
+    {
+      "id": "news-ntv-infosec-2022",
+      "url": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/",
+      "embed": "https://rutube.ru/play/embed/407daf7af94665f122770f736600b80b/",
+      "status": "preview_markup_only; runtime and rights pending"
+    }
+  ]
 }

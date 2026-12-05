@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "baseline_asset_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
-  "verification": "33 exact remote Git blobs and sizes matched locally verified inventory; no re-encoding",
-  "route_status": "ALL_33_LOCAL_ARTICLES_IMPLEMENTED_PENDING_QA",
+  "verification": "33 original masters preserved; 4 additional exact remote Git blobs and sizes verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed by Codex report; automated byte QA pending.",
+  "route_status": "ALL_37_LOCAL_ARTICLES_IMPLEMENTED_PENDING_QA",
   "release_status": "BLOCKED_PENDING_RIGHTS_AND_RELEASE_REVIEW",
   "records": [
     {
@@ -297,6 +297,37 @@
     },
     {
       "sequence": 11,
+      "news_id": "news-ntv-ai-ban-2024",
+      "title": "Искусственный интеллект запретят?",
+      "legacy_urls": [],
+      "hub": "news.html#news-ntv-ai-ban-2024",
+      "full_page_proposed": "news-ntv-ai-ban-2024.html",
+      "asset": "assets/news/ntv-ai-ban-2024.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 163248,
+      "alt": "Ноутбук с цепями, замком и судейским молотком",
+      "git_blob_sha": "706ba3118bb93fbeeec6390f1b5b270df21069f0",
+      "sha256": "740382cf71c833ec7f2a7e98c811be31fab8d69fe45d1fa3b47feeadf5fd95c0",
+      "accepted_generation": "news-ntv-ai-ban-2024-g01",
+      "editorial_disclosure": "Тематическая иллюстрация, не кадр передачи.",
+      "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+      "history": "docs/page-audits/news/image-history/news-ntv-ai-ban-2024.json",
+      "stage1_hub_href": "news-ntv-ai-ban-2024.html",
+      "full_page_status": "IMPLEMENTED_PENDING_RUNTIME_QA",
+      "estimated_publication_year": 2024,
+      "publication_year_status": "EPISODE_DATE_EDITORIAL_ARCHIVE",
+      "year_evidence": "Дата эфира, не дата публикации старого сайта. Описание RUTUBE подтверждает название, дату, участника и роль; воспроизведение не проверено.",
+      "source_sequence": null,
+      "publication_year": 2024,
+      "approved_publication_date": "2024-12-19",
+      "source_urls": [
+        "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/"
+      ],
+      "video_url": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/"
+    },
+    {
+      "sequence": 12,
       "news_id": "news-rosseti-inspection",
       "title": "Проверка МЦКРС «Фантом» для «Россетей»",
       "legacy_urls": [
@@ -325,7 +356,7 @@
       "approved_publication_date": "2024-11-22"
     },
     {
-      "sequence": 12,
+      "sequence": 13,
       "news_id": "news-novovoronezh-npp",
       "title": "Модернизация системы записи на Нововоронежской АЭС",
       "legacy_urls": [
@@ -354,7 +385,7 @@
       "approved_publication_date": "2024-10-01"
     },
     {
-      "sequence": 13,
+      "sequence": 14,
       "news_id": "news-rostov-npp-supply",
       "title": "Поставка оборудования для Ростовской АЭС",
       "legacy_urls": [
@@ -383,7 +414,7 @@
       "approved_publication_date": "2024-10-01"
     },
     {
-      "sequence": 14,
+      "sequence": 15,
       "news_id": "news-rosneft-vankor",
       "title": "Поставка «Фантома» на объекты «Роснефти»",
       "legacy_urls": [
@@ -413,7 +444,7 @@
       "approved_publication_date": "2024-10-01"
     },
     {
-      "sequence": 15,
+      "sequence": 16,
       "news_id": "news-phantom-52",
       "title": "Выпуск ПО «Фантом» 5.2 для Astra Linux",
       "legacy_urls": [
@@ -442,7 +473,38 @@
       "approved_publication_date": "2024-06-03"
     },
     {
-      "sequence": 16,
+      "sequence": 17,
+      "news_id": "news-ntv-microchips-2024",
+      "title": "Россия завоюет рынок микрочипов?",
+      "legacy_urls": [],
+      "hub": "news.html#news-ntv-microchips-2024",
+      "full_page_proposed": "news-ntv-microchips-2024.html",
+      "asset": "assets/news/ntv-microchips-2024.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 258832,
+      "alt": "Микрочип с контуром России на фоне промышленности и транспорта",
+      "git_blob_sha": "450e42d9d3e3f4f1416f09ead7184c823a069e88",
+      "sha256": "4a0a14d5127f5bc9c22a39dfe9b9db958fe789c3f0dce90afbfcac174ac3a227",
+      "accepted_generation": "news-ntv-microchips-2024-g01",
+      "editorial_disclosure": "Тематическая иллюстрация, не кадр передачи.",
+      "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+      "history": "docs/page-audits/news/image-history/news-ntv-microchips-2024.json",
+      "stage1_hub_href": "news-ntv-microchips-2024.html",
+      "full_page_status": "IMPLEMENTED_PENDING_RUNTIME_QA",
+      "estimated_publication_year": 2024,
+      "publication_year_status": "EPISODE_DATE_EDITORIAL_ARCHIVE",
+      "year_evidence": "Дата эфира, не дата публикации старого сайта. Название, дата и участие подтверждены владельцем; независимое открытие видео не удалось.",
+      "source_sequence": null,
+      "publication_year": 2024,
+      "approved_publication_date": "2024-05-16",
+      "source_urls": [
+        "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/"
+      ],
+      "video_url": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/"
+    },
+    {
+      "sequence": 18,
       "news_id": "news-rostov-cross-2023",
       "title": "Поставка Phantom Cross на Ростовскую АЭС",
       "legacy_urls": [
@@ -471,7 +533,7 @@
       "approved_publication_date": "2023-10-27"
     },
     {
-      "sequence": 17,
+      "sequence": 19,
       "news_id": "news-kursk-npp2",
       "title": "Поставка на Курскую АЭС-2",
       "legacy_urls": [
@@ -500,7 +562,7 @@
       "approved_publication_date": "2023-10-27"
     },
     {
-      "sequence": 18,
+      "sequence": 20,
       "news_id": "news-phantom-cross-astra",
       "title": "Выпуск ПО «Фантом» (Cross) под Astra Linux",
       "legacy_urls": [
@@ -529,7 +591,38 @@
       "approved_publication_date": "2023-06-09"
     },
     {
-      "sequence": 19,
+      "sequence": 21,
+      "news_id": "news-ntv-ai-free-will-2023",
+      "title": "Искусственный интеллект обретёт свободу воли?",
+      "legacy_urls": [],
+      "hub": "news.html#news-ntv-ai-free-will-2023",
+      "full_page_proposed": "news-ntv-ai-free-will-2023.html",
+      "asset": "assets/news/ntv-ai-free-will-2023.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 268392,
+      "alt": "Робот освобождается от оборванных нитей марионетки",
+      "git_blob_sha": "6b68e6b07c97832ba887fd20791b8afde8074dbc",
+      "sha256": "8b9db743d0a967a1a54e6c78524f0a6ce810c8ea1b7fce421228baa767995737",
+      "accepted_generation": "news-ntv-ai-free-will-2023-g03",
+      "editorial_disclosure": "Тематическая иллюстрация, не кадр передачи.",
+      "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+      "history": "docs/page-audits/news/image-history/news-ntv-ai-free-will-2023.json",
+      "stage1_hub_href": "news-ntv-ai-free-will-2023.html",
+      "full_page_status": "IMPLEMENTED_PENDING_RUNTIME_QA",
+      "estimated_publication_year": 2023,
+      "publication_year_status": "EPISODE_DATE_EDITORIAL_ARCHIVE",
+      "year_evidence": "Дата эфира, не дата публикации старого сайта. Описание RUTUBE подтверждает название, дату и роль; публикация стороннего аккаунта, права требуют проверки.",
+      "source_sequence": null,
+      "publication_year": 2023,
+      "approved_publication_date": "2023-05-18",
+      "source_urls": [
+        "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/"
+      ],
+      "video_url": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/"
+    },
+    {
+      "sequence": 22,
       "news_id": "news-radioelectronic-registry",
       "title": "«Фантом» включён в реестр радиоэлектронной продукции",
       "legacy_urls": [
@@ -558,7 +651,7 @@
       "approved_publication_date": "2022-12-15"
     },
     {
-      "sequence": 20,
+      "sequence": 23,
       "news_id": "news-production-confirmation",
       "title": "Заключение Минпромторга о подтверждении производства",
       "legacy_urls": [
@@ -587,7 +680,38 @@
       "approved_publication_date": "2022-10-17"
     },
     {
-      "sequence": 21,
+      "sequence": 24,
+      "news_id": "news-ntv-infosec-2022",
+      "title": "Наука сделает информационную безопасность абсолютной?",
+      "legacy_urls": [],
+      "hub": "news.html#news-ntv-infosec-2022",
+      "full_page_proposed": "news-ntv-infosec-2022.html",
+      "asset": "assets/news/ntv-infosec-2022.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 238886,
+      "alt": "Массивная дверь защищённого хранилища данных со светом из проёма",
+      "git_blob_sha": "72d07896bf37d29a41a353bb21e2aaeb0a683ba1",
+      "sha256": "d431e8f3b3310cb5984e4a2da61c9b44d9b04381e70eda296dfb536953098a3b",
+      "accepted_generation": "news-ntv-infosec-2022-g01",
+      "editorial_disclosure": "Тематическая иллюстрация, не кадр передачи.",
+      "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
+      "history": "docs/page-audits/news/image-history/news-ntv-infosec-2022.json",
+      "stage1_hub_href": "news-ntv-infosec-2022.html",
+      "full_page_status": "IMPLEMENTED_PENDING_RUNTIME_QA",
+      "estimated_publication_year": 2022,
+      "publication_year_status": "EPISODE_DATE_EDITORIAL_ARCHIVE",
+      "year_evidence": "Дата эфира, не дата публикации старого сайта. Описание RUTUBE подтверждает название, дату и роль; публикация стороннего аккаунта, права требуют проверки.",
+      "source_sequence": null,
+      "publication_year": 2022,
+      "approved_publication_date": "2022-06-30",
+      "source_urls": [
+        "https://rutube.ru/video/407daf7af94665f122770f736600b80b/"
+      ],
+      "video_url": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/"
+    },
+    {
+      "sequence": 25,
       "news_id": "news-phantom-astra-development",
       "title": "Начало перевода ПО «Фантом» на Astra Linux",
       "legacy_urls": [
@@ -616,7 +740,7 @@
       "approved_publication_date": "2022-06-09"
     },
     {
-      "sequence": 22,
+      "sequence": 26,
       "news_id": "news-selective-upgrade",
       "title": "Комплексное обновление селективной системы записи",
       "legacy_urls": [
@@ -645,7 +769,7 @@
       "approved_publication_date": "2021-12-27"
     },
     {
-      "sequence": 23,
+      "sequence": 27,
       "news_id": "news-rosseti-east-training",
       "title": "Обучение службы эксплуатации МЭС Востока",
       "legacy_urls": [
@@ -674,7 +798,7 @@
       "approved_publication_date": "2021-12-27"
     },
     {
-      "sequence": 24,
+      "sequence": 28,
       "news_id": "news-dgk-training",
       "title": "Выездной практикум для Дальневосточной генерирующей компании",
       "legacy_urls": [
@@ -703,7 +827,7 @@
       "approved_publication_date": "2021-10-13"
     },
     {
-      "sequence": 25,
+      "sequence": 29,
       "news_id": "news-rosseti-recommendation",
       "title": "«Фантом» рекомендован для объектов «Россетей»",
       "legacy_urls": [
@@ -732,7 +856,7 @@
       "approved_publication_date": "2021-08-26"
     },
     {
-      "sequence": 26,
+      "sequence": 30,
       "news_id": "news-rzd-project",
       "title": "Проект МДИС для Куйбышевской железной дороги",
       "legacy_urls": [
@@ -761,7 +885,7 @@
       "approved_publication_date": "2020-12-03"
     },
     {
-      "sequence": 27,
+      "sequence": 31,
       "news_id": "news-ntv-digital-freedom",
       "title": "«Цифровой мир лишит нас свободы и воли?» – обсуждение на НТВ",
       "legacy_urls": [
@@ -787,10 +911,11 @@
       "year_evidence": "Эфир 21.10.2020. Владелец утвердил дату и порядок 05.12.2026.",
       "source_sequence": 25,
       "publication_year": 2020,
-      "approved_publication_date": "2020-11-10"
+      "approved_publication_date": "2020-11-10",
+      "video_url": "https://rutube.ru/video/5f8a633585a909d5248c7089eb19b49a/"
     },
     {
-      "sequence": 28,
+      "sequence": 32,
       "news_id": "news-ntv-internet-future",
       "title": "Сотрудник МДИС выступил экспертом на НТВ",
       "legacy_urls": [
@@ -816,10 +941,11 @@
       "year_evidence": "Эфир 03.09.2020. Владелец утвердил дату и порядок 05.12.2026.",
       "source_sequence": 26,
       "publication_year": 2020,
-      "approved_publication_date": "2020-10-20"
+      "approved_publication_date": "2020-10-20",
+      "video_url": "https://rutube.ru/video/644d1d07d522789005130796a7370e57/"
     },
     {
-      "sequence": 29,
+      "sequence": 33,
       "news_id": "news-yarovaya-2018",
       "title": "Закон Яровой вступает в силу",
       "legacy_urls": [
@@ -848,7 +974,7 @@
       "approved_publication_date": "2018-06-25"
     },
     {
-      "sequence": 30,
+      "sequence": 34,
       "news_id": "news-software-registry",
       "title": "ПО «Фантом» включено в Единый реестр российского ПО",
       "legacy_urls": [
@@ -877,7 +1003,7 @@
       "approved_publication_date": "2017-04-25"
     },
     {
-      "sequence": 31,
+      "sequence": 35,
       "news_id": "news-leningrad-npp2",
       "title": "Поставка станции записи на Ленинградскую АЭС-2",
       "legacy_urls": [
@@ -906,7 +1032,7 @@
       "approved_publication_date": "2017-04-25"
     },
     {
-      "sequence": 32,
+      "sequence": 36,
       "news_id": "news-kudankulam-spares",
       "title": "Поставка ЗИП на АЭС «Куданкулам»",
       "legacy_urls": [
@@ -935,7 +1061,7 @@
       "approved_publication_date": "2017-04-25"
     },
     {
-      "sequence": 33,
+      "sequence": 37,
       "news_id": "news-mosenergo-history",
       "title": "Более пяти лет эксплуатации «Фантома» в «Мосэнерго»",
       "legacy_urls": [
@@ -964,5 +1090,6 @@
       "approved_publication_date": "2017-04-25"
     }
   ],
-  "sort_status": "OWNER_APPROVED_CHRONOLOGICAL_DESCENDING"
+  "sort_status": "ORIGINAL_33_OWNER_APPROVED_PLUS_4_BROADCAST_DATES_DESCENDING",
+  "extension_asset_commit": "feb9a36db7fc82af23e76b9f1206b5db16bd398f"
 }
