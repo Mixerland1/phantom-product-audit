@@ -5,7 +5,7 @@ function normalize(value){
  return String(value??"").normalize("NFKC").toLowerCase().replace(/ё/g,"е").replace(/фантом/g,"phantom");
 }
 function tokens(value){
- return normalize(value).match(/[a-zа-я0-9]+(?:\.[0-9]+)*/g)??[];
+ return (normalize(value).match(/[a-zа-я0-9]+(?:\.[0-9]+)*/g)??[]).map(word=>/^обнов(?:л|и)/.test(word)?"обнов":word);
 }
 function rankSearch(items,query){
  const q=tokens(query);if(!q.length)return [];
@@ -56,6 +56,7 @@ function render(items){
      link.href=item.href;
      if(kind==="document"){
        link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",item.title+" (в новой вкладке)");
+       const arrow=el("span","support-external-arrow"," ↗");arrow.setAttribute("aria-hidden","true");link.append(arrow);
        const meta=[item.product,item.format,item.bytes?size(item.bytes):"Оригинал на mdis.ru"].filter(Boolean).join(" · ");
        li.append(link,el("p","support-result-meta",meta));
        if(item.detail)li.append(el("p","support-result-meta",item.detail));
