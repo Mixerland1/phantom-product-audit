@@ -224,11 +224,10 @@ jobs:
                           await page.evaluate('window.__chapterEvents=[]')
                           await link.click(timeout=10000)
                           if idx==0:
-                              assert await iframe.get_attribute('src')==clip['embedUrl']
-                              await page.wait_for_function("window.__chapterEvents.some(e=>e.type==='player:canPlay')",timeout=45000)
-                              await iframe.click(timeout=10000)
-                              await page.wait_for_function("window.__chapterEvents.some(e=>e.type==='player:playStart')",timeout=55000)
-                          await page.wait_for_function("""target=>window.__chapterEvents.some(e=>{if(e.type!=='player:currentTime')return false;const t=Number(e.data?.currentTime??e.data?.time);return Number.isFinite(t)&&Math.abs(t-target)<=8})""",arg=seconds,timeout=30000)
+                              assert await iframe.get_attribute('src')==clip['embedUrl']+'&autoplay=true'
+                              await page.wait_for_function("window.__chapterEvents.some(e=>e.type==='player:playStart')",timeout=75000)
+                          # No click on the iframe. A chapter click alone must start playback.
+                          await page.wait_for_function("""target=>{const t=window.__chapterEvents.filter(e=>e.type==='player:currentTime').map(e=>Number(e.data?.currentTime??e.data?.time)).filter(t=>Number.isFinite(t)&&t>=target-.5&&t<=target+12);return t.length>1&&Math.max(...t)>=target+1.5}""",arg=seconds,timeout=45000)
                           events=await page.evaluate('window.__chapterEvents')
                           record['times']=[e['data'] for e in events if e['type']=='player:currentTime'][-12:]
                           record['status']='PASS'

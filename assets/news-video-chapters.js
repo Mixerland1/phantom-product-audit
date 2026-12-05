@@ -7,13 +7,20 @@
   const base = new URL(iframe.src);
   if (base.origin !== origin || !/^\/play\/embed\/[a-f0-9]+\/$/.test(base.pathname)) return;
   let started = false;
+  let pending = false;
+  const command = (type, data = {}) => iframe.contentWindow?.postMessage(JSON.stringify({type,data}), origin);
+  function enablePlaybackPermission() {
+    const allow = (iframe.getAttribute('allow') || '').split(';').map(s=>s.trim()).filter(Boolean);
+    if (!allow.includes('autoplay')) iframe.setAttribute('allow', [...allow,'autoplay'].join('; '));
+  }
   window.addEventListener('message', event => {
     if (event.origin !== origin || event.source !== iframe.contentWindow) return;
     let message;
     try { message = typeof event.data === 'string' ? JSON.parse(event.data) : event.data; }
     catch (_) { return; }
     if (!message || typeof message !== 'object') return;
-    if (message.type === 'player:playStart') started = true;
+    if (message.type === 'player:playStart') { started = true; pending = false; }
+    if (pending && (message.type === 'player:ready' || message.type === 'player:canPlay')) command('player:play');
   });
   chapters.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -24,12 +31,15 @@
     if (!Number.isSafeInteger(seconds) || seconds < 0 || target.origin !== origin ||
         target.pathname !== base.pathname || target.searchParams.get('t') !== String(seconds)) return;
     event.preventDefault();
+    enablePlaybackPermission();
+    pending = true;
     if (started && iframe.contentWindow) {
-      iframe.contentWindow.postMessage(JSON.stringify({type:'player:setCurrentTime',data:{time:seconds}}), origin);
+      command('player:setCurrentTime',{time:seconds});
+      command('player:play');
     } else {
-      // The player is not running yet: load the official start-time parameter.
-      // No automatic playback or advertising bypass.
+      // Only a deliberate chapter click can request autoplay, never page load.
       started = false;
+      target.searchParams.set('autoplay','true');
       iframe.src = target.href;
     }
     iframe.parentElement.scrollIntoView({block:'start',behavior:'instant'});

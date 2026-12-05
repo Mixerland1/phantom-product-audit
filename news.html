@@ -62,6 +62,12 @@ html[data-theme="dark"] main > .hero.hero--news{
 /* Image and SVG use identical cover crop and center alignment. */
 html[data-theme] main > .hero.hero--news {background-position:center center,center center;background-size:cover,cover}
 .news-hero-signals[data-veins-ready="true"]{visibility:visible!important}
+/* Owner feedback: longer, quieter signals strictly on their own veins. */
+.news-hero-signals .news-hero-pulse{stroke-dasharray:1.9 98.1;stroke-width:1.65;opacity:.38;filter:drop-shadow(0 0 2px #75b7e3)}
+.news-hero-signals .news-hero-pulse--slow{stroke-dasharray:2.1 97.9;stroke-width:1.5;opacity:.34}
+.news-hero-signals .news-hero-pulse--late{stroke-dasharray:1.8 98.2;opacity:.35}
+.news-hero-signals .news-hero-pulse--faint{stroke-dasharray:2.2 97.8;stroke-width:1.25;opacity:.25}
+html[data-theme=dark] .news-hero-signals .news-hero-pulse{stroke:#bcecff;filter:drop-shadow(0 0 2px #63baff)}
 </style>
 </head>
 <body>
@@ -224,6 +230,6 @@ html[data-theme] main > .hero.hero--news {background-position:center center,cent
 <script src="assets/footer-next.js?v=20261124-footer-local-v3"></script>
 <script src="assets/site-header.js?v=20261205-menu-tone-v2"></script>
 <script src="assets/site-consultation.js?v=20261117-unified-v1"></script>
-<script src="assets/news-hero-signals.js?v=20261205-pixel-trace-v1" defer></script>
+<script src="assets/news-hero-signals.js?v=20261205-pixel-trace-v2" defer></script>
 </body>
 </html>

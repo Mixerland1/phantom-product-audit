@@ -29,31 +29,59 @@
       }
       return sum/3;
     }
-    const points=[];
+    // Follow one coherent ridge over its entire length, not the brightest
+    // pixel in each column. The guide is a hard corridor; the dynamic path
+    // cannot jump between competing ridges or cross to a neighbouring vein.
+    const expected=[];
     let segment=0;
-    const start=guide[0][0],end=guide[guide.length-1][0];
-    for(let x=start;x<=end;x+=4){
+    for(let x=guide[0][0];x<=guide[guide.length-1][0];x+=4){
       while(segment+1<guide.length-1&&x>guide[segment+1][0])segment++;
       const [x0,y0]=guide[segment],[x1,y1]=guide[segment+1];
-      const expected=y0+(y1-y0)*(x-x0)/(x1-x0);
-      // Search only the narrow corridor belonging to this specific vein.
-      let best=Math.round(expected),bestScore=-Infinity;
-      for(let y=Math.max(8,Math.round(expected)-22);y<=Math.min(H-9,Math.round(expected)+22);y++){
-        const score=ridge(x,y)-.055*Math.abs(y-expected);
-        if(score>bestScore){bestScore=score;best=y;}
-      }
-      points.push([x,best]);
+      expected.push([x,Math.round(y0+(y1-y0)*(x-x0)/(x1-x0))]);
     }
-    // A short symmetric median removes isolated compression noise without
-    // shifting an actual curve sideways or adding arbitrary freehand motion.
+    const radius=14, width=radius*2+1;
+    const parents=[];
+    let prev=Array(width).fill(-Infinity);
+    for(let i=0;i<expected.length;i++){
+      const [x,y0]=expected[i], next=Array(width).fill(-Infinity);
+      const back=Array(width).fill(-1);
+      for(let j=0;j<width;j++){
+        const offset=j-radius,y=y0+offset;
+        if(y<8||y>H-9)continue;
+        const signal=clamp(ridge(x,y),-4,6)-.16*Math.abs(offset);
+        if(i===0){next[j]=signal;continue;}
+        for(let k=Math.max(0,j-1);k<=Math.min(width-1,j+1);k++){
+          const dy=y-(expected[i-1][1]+k-radius);
+          if(Math.abs(dy)>4)continue;
+          const score=prev[k]+signal-.9*Math.abs(j-k);
+          if(score>next[j]){next[j]=score;back[j]=k;}
+        }
+      }
+      parents.push(back);prev=next;
+    }
+    let j=prev.indexOf(Math.max(...prev));
+    const points=Array(expected.length);
+    for(let i=expected.length-1;i>=0;i--){
+      const [x,y]=expected[i];points[i]=[x,y+j-radius];
+      j=parents[i][j];
+    }
+    // Smooth only in the same fixed corridor. A weighted symmetric kernel
+    // removes the remaining pixel stair-steps without introducing overshoot.
+    const weights=[1,2,3,4,3,2,1];
     const smooth=points.map(([x,y],i)=>{
-      const ys=points.slice(Math.max(0,i-2),i+3).map(p=>p[1]).sort((a,b)=>a-b);
-      return [x,ys[Math.floor(ys.length/2)]];
+      let sum=0,total=0;
+      for(let k=-3;k<=3;k++){
+        if(i+k<0||i+k>=points.length)continue;
+        sum+=points[i+k][1]*weights[k+3];total+=weights[k+3];
+      }
+      return [x,clamp(sum/total,expected[i][1]-radius,expected[i][1]+radius)];
     });
     const measured=smooth.map(([x,y])=>ridge(x,y));
-    return {d:smooth.map(([x,y],i)=>(i?"L":"M")+x+" "+y).join(" "),
+    return {d:smooth.map(([x,y],i)=>(i?"L":"M")+x+" "+y.toFixed(2)).join(" "),
       samples:smooth.length,positive:measured.filter(n=>n>0).length,
-      mean:measured.reduce((a,b)=>a+b,0)/measured.length};
+      mean:measured.reduce((a,b)=>a+b,0)/measured.length,
+      maxStep:Math.max(...smooth.slice(1).map((p,i)=>Math.abs(p[1]-smooth[i][1]))),
+      maxOffset:Math.max(...smooth.map((p,i)=>Math.abs(p[1]-expected[i][1])))};
   }
   const img=new Image();
   img.onload=()=>{
@@ -70,11 +98,13 @@
       // displaying a light that wanders across unrelated background pixels.
       let active=0;
       traces.forEach((v,i)=>{
-        const good=v.mean>.25&&v.positive/v.samples>.50;
+        const good=v.mean>.25&&v.positive/v.samples>.50&&v.maxStep<=4&&v.maxOffset<=14;
         paths[i].setAttribute("d",v.d);
         paths[i].dataset.veinSamples=String(v.samples);
         paths[i].dataset.veinMean=v.mean.toFixed(3);
         paths[i].dataset.veinPositive=(v.positive/v.samples).toFixed(3);
+        paths[i].dataset.veinMaxStep=v.maxStep.toFixed(3);
+        paths[i].dataset.veinMaxOffset=v.maxOffset.toFixed(3);
         if(!good)paths[i].style.display="none";else active++;
       });
       if(active>0){
