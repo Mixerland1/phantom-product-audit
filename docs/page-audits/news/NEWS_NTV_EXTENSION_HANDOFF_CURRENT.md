@@ -1,0 +1,2 @@
+# NTV extension – 05.12.2026
+Original 33 accepted and confirmed masters preserved. Four additional episodes in separate queue; first microchips 16.05.2024 confirmed by owner. Neutral thematic images without people, fictional studios, overlays or brands. Round 1 offered; wait for choice 1–5. Prior four studio candidates rejected. Do not modify original registry, manifest or HTML until approved assets and separate integration. Embed official RUTUBE players without autoplay during integration; playback and CSP verification pending. Main and AEZA unchanged.

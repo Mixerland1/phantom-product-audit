@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "baseline": "83b9f250be44373553af884a8b208810872a9ab2",
+  "scope": "Дополнительные эфиры НТВ, отдельно от 33 принятых архивных иллюстраций",
+  "progress": {
+    "accepted": 0,
+    "total": 4,
+    "active": "news-ntv-microchips-2024"
+  },
+  "owner_rules": {
+    "no_people": true,
+    "no_fake_studio": true,
+    "neutral_unbranded_topic_collage": true,
+    "aspect_ratio": "16:9",
+    "no_overlay_text": true,
+    "one_candidate_after_selection": true,
+    "original_33_unchanged": true
+  },
+  "queue": [
+    {
+      "news_id": "news-ntv-microchips-2024",
+      "episode_date": "2024-05-16",
+      "source_url": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
+      "source_status": "owner confirmed title/date/participation; playback not independently verified",
+      "status": "ideas_offered",
+      "history": "image-history/news-ntv-microchips-2024.json"
+    },
+    {
+      "news_id": "news-ntv-ai-ban-2024",
+      "episode_date": "2024-12-19",
+      "source_url": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
+      "source_status": "participant confirmed in public description; inconsistent episode year in retrieved page vs search, confirm before publication",
+      "status": "planned"
+    },
+    {
+      "news_id": "news-ntv-ai-free-will-2023",
+      "episode_date": "2023-05-18",
+      "source_url": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
+      "status": "planned",
+      "source_status": "reverify source before authoring"
+    },
+    {
+      "news_id": "news-ntv-infosec-2022",
+      "episode_date": "2022-06-30",
+      "source_url": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/",
+      "status": "planned",
+      "source_status": "reverify source before authoring"
+    }
+  ],
+  "rejected_previous": "Four generic fictional studio scenes rejected; do not use or regenerate this visual formula."
+}
