@@ -3957,8 +3957,81 @@
         "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
       ],
       "expected_asset": "assets/news/mosenergo-history.webp",
-      "status": "ideas_offered",
-      "history": "docs/page-audits/news/image-history/news-mosenergo-history.json"
+      "status": "generated",
+      "history": "docs/page-audits/news/image-history/news-mosenergo-history.json",
+      "selected_id": "news-mosenergo-history-r01-4",
+      "used": [
+        [
+          [
+            "news-mosenergo-history-r01-4"
+          ],
+          "metal_duration_number_editorial",
+          "neutral_exhibition_space_with_plant_photo",
+          "large_matte_metal_five_plus",
+          [
+            "verified_plant_photo"
+          ],
+          "more_than_five_years_of_operation",
+          "duration_number_foreground_plant_photo_rear",
+          "low_three_quarter",
+          "medium_wide",
+          "directional_daylight",
+          "steel_blue_gray",
+          "clean_margin_original_svg",
+          [
+            "Phantom"
+          ],
+          "metal five plus and real plant photograph"
+        ],
+        [
+          [
+            "news-mosenergo-history-g01"
+          ],
+          "metal_duration_number_editorial",
+          "reference_based_thermal_power_plant_terrace",
+          "large_matte_metal_five_plus",
+          [
+            "reference_based_thermal_power_plant_view",
+            "pipes",
+            "cooling_towers"
+          ],
+          "more_than_five_years_of_operation",
+          "large_metal_five_plus_left_plant_background_upper_right_logo",
+          "low_three_quarter",
+          "wide_environmental",
+          "natural_daylight",
+          "steel_blue_gray",
+          "generated_upper_right",
+          [
+            "Phantom (generated reference-based)"
+          ],
+          "large brushed-metal 5+ on terrace, reference-based thermal plant, Phantom upper right"
+        ],
+        [
+          [
+            "news-mosenergo-history-g02"
+          ],
+          "metal_duration_number_editorial",
+          "reference_based_thermal_power_plant_terrace",
+          "large_matte_metal_five_plus",
+          [
+            "reference_based_thermal_power_plant_view",
+            "pipes",
+            "cooling_towers"
+          ],
+          "more_than_five_years_of_operation",
+          "large_metal_five_plus_left_plant_background_upper_right_logo",
+          "low_three_quarter",
+          "wide_environmental",
+          "natural_daylight",
+          "steel_blue_gray",
+          "original_svg_direct_upper_right",
+          [
+            "Phantom (original SVG direct composite)"
+          ],
+          "large brushed-metal 5+ on terrace, reference-based thermal plant, Phantom upper right"
+        ]
+      ]
     }
   ]
 }

@@ -6,7 +6,7 @@
     "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
   ],
   "expected_asset": "assets/news/mosenergo-history.webp",
-  "status": "ideas_offered",
+  "status": "generated",
   "rounds": [
     {
       "round_id": "news-mosenergo-history-r01",
@@ -204,8 +204,125 @@
       ]
     }
   ],
-  "selected": null,
-  "generations": [],
+  "selected": {
+    "round_id": "news-mosenergo-history-r01",
+    "number": 4,
+    "idea_id": "news-mosenergo-history-r01-4",
+    "fingerprint": {
+      "scene_type": "metal_duration_number_editorial",
+      "environment": "neutral_exhibition_space_with_plant_photo",
+      "main_subject": "large_matte_metal_five_plus",
+      "secondary_subjects": [
+        "verified_plant_photo"
+      ],
+      "metaphor": "more_than_five_years_of_operation",
+      "composition": "duration_number_foreground_plant_photo_rear",
+      "camera_angle": "low_three_quarter",
+      "shot_scale": "medium_wide",
+      "lighting": "directional_daylight",
+      "palette": "steel_blue_gray",
+      "logo_placement": "clean_margin_original_svg",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "metal five plus and real plant photograph"
+    },
+    "owner_note": "4"
+  },
+  "generations": [
+    {
+      "id": "news-mosenergo-history-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "metal_duration_number_editorial",
+        "environment": "reference_based_thermal_power_plant_terrace",
+        "main_subject": "large_matte_metal_five_plus",
+        "secondary_subjects": [
+          "reference_based_thermal_power_plant_view",
+          "pipes",
+          "cooling_towers"
+        ],
+        "metaphor": "more_than_five_years_of_operation",
+        "composition": "large_metal_five_plus_left_plant_background_upper_right_logo",
+        "camera_angle": "low_three_quarter",
+        "shot_scale": "wide_environmental",
+        "lighting": "natural_daylight",
+        "palette": "steel_blue_gray",
+        "logo_placement": "generated_upper_right",
+        "logo_entities": [
+          "Phantom (generated reference-based)"
+        ],
+        "visual_formula": "large brushed-metal 5+ on terrace, reference-based thermal plant, Phantom upper right"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000040082108c363048a9eb07ea",
+        "generation_id": "d4dc59ad-a788-458b-b58f-3fcdf523025c",
+        "filename": "промышленная_сцена_с_металлическим_5.png",
+        "sha256": "a0fce2adf73693145828cc039876e6e0b37f1d35cf6edb9b306e3b071027795f",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Visible composition shown; user agreed to correction of generated Phantom logo and requested next-work prompt. Exact corrected final not separately accepted.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "illustrative reference-based plant; not verified direct photo"
+      }
+    },
+    {
+      "id": "news-mosenergo-history-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "metal_duration_number_editorial",
+        "environment": "reference_based_thermal_power_plant_terrace",
+        "main_subject": "large_matte_metal_five_plus",
+        "secondary_subjects": [
+          "reference_based_thermal_power_plant_view",
+          "pipes",
+          "cooling_towers"
+        ],
+        "metaphor": "more_than_five_years_of_operation",
+        "composition": "large_metal_five_plus_left_plant_background_upper_right_logo",
+        "camera_angle": "low_three_quarter",
+        "shot_scale": "wide_environmental",
+        "lighting": "natural_daylight",
+        "palette": "steel_blue_gray",
+        "logo_placement": "original_svg_direct_upper_right",
+        "logo_entities": [
+          "Phantom (original SVG direct composite)"
+        ],
+        "visual_formula": "large brushed-metal 5+ on terrace, reference-based thermal plant, Phantom upper right"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000008b248210949150e84d83279a",
+        "filename": "mosenergo-33-original-logo.png",
+        "sha256": "4c0c393b7f86ecd461c8db7e81deb610496d3760f872a97e1e48e62370afdbc1",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "User authorized logo-only correction. Removed generated logo by local sky reconstruction and composited original SVG, preserving all pixels outside bounding box x1179..1625 y38..163. Final visual confirmation pending.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "46d4cc0ff8861473b68288b3a0e826acb24f9df9",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "render original SVG (CRLF normalized to LF with verified hash) via CairoSVG at 440 px width; alpha composite at (1187,43); original colors",
+          "placement_region": "upper right sky",
+          "output_verification": "visual preview inspected; pixel differences confined to logo region",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "qa": {
+        "branding": "LOGO_QA_PASS",
+        "site": "illustrative reference-based plant; not direct photo and not specific installation evidence",
+        "composition": "agreed to logo-only correction; final confirmation pending"
+      }
+    }
+  ],
   "approved_asset": null,
   "similarity_review": [
     {
@@ -415,5 +532,16 @@
       "visual_check": "ideas only"
     }
   ],
-  "updated_at": "2026-12-05"
+  "updated_at": "2026-12-05",
+  "candidate_master": {
+    "path": "assets/news/mosenergo-history.webp",
+    "sha256": "f54545149b194fd710262d7c40504d50a8f804167655dc0a80b72e01f8f690f0",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 214602,
+    "archive": "phantom-news-session-31-33.zip",
+    "transfer_status": "local_candidate_prepared_not_uploaded",
+    "generation": "news-mosenergo-history-g02"
+  },
+  "owner_note": "да. давай промпт по дальнейшей работе"
 }
