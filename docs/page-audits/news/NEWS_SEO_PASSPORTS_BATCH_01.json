@@ -1,0 +1,202 @@
+[
+  {
+    "id": "news-minprom",
+    "route": "news-minprom.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/"
+    ],
+    "type": "news",
+    "intent": "Реестр Минпромторга Фантом; реестровый номер; российская промышленная продукция",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-asr.html",
+      "news.html#news-minprom",
+      "news-aviaton.html"
+    ],
+    "title": "Фантом в реестре российской промышленной продукции – МДИС",
+    "description": "МДИС сообщила о включении МЦКРС «Фантом» в реестр Минпромторга: номер 10838442, дата регистрации и срок действия записи.",
+    "h1": "МЦКРС «Фантом» внесён в реестр Минпромторга",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/",
+      "https://portfolio.gisp.gov.ru/nmp/measure/8880371"
+    ],
+    "editorialNote": "Номер и срок – по сообщению МДИС; запись ГИСП отдельно не подтверждена. Общий контекст – ГИСП. Не обещать допуск ко всем закупкам."
+  },
+  {
+    "id": "news-aviaton",
+    "route": "news-aviaton.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/"
+    ],
+    "type": "news",
+    "intent": "Авиатон; СРДП; российская система записи авиационных переговоров",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-minprom.html",
+      "news.html#news-aviaton",
+      "news-cross.html"
+    ],
+    "title": "Разработка российской версии СРДП «Авиатон» – МДИС",
+    "description": "МДИС начала перевод авиационной системы регистрации диспетчерских переговоров «Авиатон» на российские аппаратную платформу и ПО.",
+    "h1": "МДИС разрабатывает новую версию СРДП «Авиатон»",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/",
+      "https://mdis.ru/catalog/product/aviaton/",
+      "https://base.garant.ru/403784114/"
+    ],
+    "editorialNote": "Восстановлены четыре пользователя и контекст Указа. Не заявлять завершение разработки или сертификацию новой версии."
+  },
+  {
+    "id": "news-cross",
+    "route": "news-cross.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/fantom-5-5-0/"
+    ],
+    "type": "news",
+    "intent": "Фантом 5.5.0; Phantom Cross; Astra Linux 1.8.3 и 1.7.8",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-aviaton.html",
+      "news.html#news-cross",
+      "news-goodwin-eltex.html"
+    ],
+    "title": "Фантом 5.5.0 для Astra Linux: поддержка новых ядер – МДИС",
+    "description": "Вышло ПО «Фантом» 5.5.0: компоненты Phantom Cross поддерживают Astra Linux 1.8.3 и 1.7.8 с указанными версиями ядер.",
+    "h1": "Phantom 5.5.0 для Astra Linux",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/fantom-5-5-0/"
+    ],
+    "editorialNote": "Оба ядра сверены с оригиналом; релиз 5.5.0 не выдаётся за текущий. Документация старого URL – версия назначения ещё требует проверки."
+  },
+  {
+    "id": "news-goodwin-eltex",
+    "route": "news-goodwin-eltex.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/"
+    ],
+    "type": "news",
+    "intent": "Goodwin; Гудвин-Бородино; DECT; Eltex; запись переговоров",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-cross.html",
+      "news.html#news-goodwin-eltex",
+      "news-siprec-protei.html"
+    ],
+    "title": "Фантом подтвердил совместимость с Goodwin и Eltex – МДИС",
+    "description": "Испытания записи DECT-переговоров «Гудвин-Бородино» через IP-АТС Eltex подтвердили совместимость с МЦКРС «Фантом».",
+    "h1": "Подтверждена совместимость «Фантома» с оборудованием Goodwin",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/",
+      "https://isup.ru/news/22209/",
+      "https://goodwin.ru/solutions/oil-and-gas-sector/"
+    ],
+    "editorialNote": "Отраслевая публикация подтверждает описание испытаний; сайт Goodwin даёт контекст применения DECT. Не расширять совместимость на любые модели."
+  },
+  {
+    "id": "news-siprec-protei",
+    "route": "news-siprec-protei.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/"
+    ],
+    "type": "news",
+    "intent": "SIPREC; Протей ТЛ; запись диспетчерских переговоров; IP-АТС",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-goodwin-eltex.html",
+      "news.html#news-siprec-protei",
+      "news-monitoring.html"
+    ],
+    "title": "Фантом: запись переговоров по SIPREC с АТС Протей ТЛ – МДИС",
+    "description": "МДИС внедрила SIPREC для регистрации диспетчерских переговоров с IP-АТС «Протей ТЛ». Как стандарт помогает интеграции систем записи.",
+    "h1": "SIPREC: интеграция с IP-АТС «Протей ТЛ»",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/",
+      "https://www.rfc-editor.org/rfc/rfc7866.html"
+    ],
+    "editorialNote": "Определение из RFC 7866; исключены абсолютные обещания качества/аналитики, которые протокол не гарантирует."
+  },
+  {
+    "id": "news-monitoring",
+    "route": "news-monitoring.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/"
+    ],
+    "type": "news",
+    "intent": "система мониторинга Фантом; мониторинг регистратора; Astra Linux",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-siprec-protei.html",
+      "news.html#news-monitoring",
+      "news-eltex-phones.html"
+    ],
+    "title": "Мониторинг системы записи Фантом на Astra Linux – МДИС",
+    "description": "Новый релиз ПО «Фантом» добавил мониторинг регистратора в реальном времени по более чем 15 параметрам.",
+    "h1": "Система мониторинга МЦКРС «Фантом»",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/"
+    ],
+    "editorialNote": "Более 15 параметров и два режима из оригинала; конкретные метрики не выдуманы."
+  },
+  {
+    "id": "news-eltex-phones",
+    "route": "news-eltex-phones.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/"
+    ],
+    "type": "news",
+    "intent": "Eltex VP-17P VP-30P; SIP-аккаунты; запись IP-телефонии",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-monitoring.html",
+      "news.html#news-eltex-phones",
+      "news-voip-trial.html"
+    ],
+    "title": "Запись IP-телефонов Eltex VP-17P и VP-30P – МДИС",
+    "description": "МДИС проверила регистрацию IP-телефонов Eltex VP-17P и VP-30P в системе «Фантом» в конфигурациях с 2 и 6 SIP-аккаунтами.",
+    "h1": "Проверена регистрация телефонов Eltex VP-17P и VP-30P",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/",
+      "https://docs.eltex-co.ru/pages/viewpage.action?pageId=431554569",
+      "https://docs.eltex-co.ru/pages/viewpage.action?pageId=507510854"
+    ],
+    "editorialNote": "Исторические руководства подтверждают 2/6; более новые версии отличаются, не переносить результат на все версии."
+  },
+  {
+    "id": "news-voip-trial",
+    "route": "news-voip-trial.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/zapis-ip-telefonii-besplatno/"
+    ],
+    "type": "news",
+    "intent": "запись VoIP; тестирование Фантом; Astra Linux; 2025",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-eltex-phones.html",
+      "news.html#news-voip-trial",
+      "news.html#news-rosseti-northwest"
+    ],
+    "title": "Тестовая запись VoIP-телефонии с Фантомом в 2025 году – МДИС",
+    "description": "Условия программы МДИС 2025 года: бесплатное тестирование ПО записи VoIP на шесть месяцев для юридических лиц, до трёх телефонов.",
+    "h1": "Тестовая запись VoIP-телефонии в 2025 году",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/zapis-ip-telefonii-besplatno/"
+    ],
+    "editorialNote": "Фраза владельца сохранена буквально. Временное предложение не подаётся как действующее сейчас."
+  }
+]

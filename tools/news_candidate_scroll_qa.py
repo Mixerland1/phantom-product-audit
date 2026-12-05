@@ -124,7 +124,7 @@ try:
                     assert page.locator(".publication-copy ul li").count() == 3
                     assert page.locator(".news-publication-switcher").evaluate("(e)=>getComputedStyle(e).position") == "sticky"
                     assert page.locator(".news-publication-switcher .solutions-switcher-neighbor--previous").get_attribute("href") == "phantom-home.html"
-                    assert page.locator(".news-publication-switcher .solutions-switcher-neighbor--next").get_attribute("href") == "news.html#news-minprom"
+                    assert page.locator(".news-publication-switcher .solutions-switcher-neighbor--next").get_attribute("href") == "news-minprom.html"
                     assert page.locator(".publication-content a").count() == 0
                     page.locator(".news-publication-switcher .solutions-switcher-label").click()
                     page.wait_for_url(origin + "/news.html#news-asr")
@@ -135,6 +135,16 @@ try:
                     assert article_nav.locator('a[href="news.html"]').get_attribute("aria-current") is None
                     assert article_nav.locator('a[href="news.html"]').get_attribute("data-section-current") is None
                     assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
+                    for rec in records:
+                        if rec["stage1_hub_href"] != rec["full_page_proposed"]:
+                            continue
+                        assert page.goto(origin + "/" + rec["full_page_proposed"]).status == 200
+                        assert page.locator("h1").count() == 1
+                        assert page.locator(".publication-figure img").get_attribute("src") == rec["asset"]
+                        assert page.locator(".publication-copy").inner_text().strip()
+                        assert page.locator('meta[name="robots"]').get_attribute("content") == "noindex, nofollow"
+                        assert page.locator(".news-publication-switcher .solutions-switcher-label").get_attribute("href") == rec["hub"]
+                        assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
                     assert not errors, errors
                     case["status"] = "PASS"
                 except Exception as exc:

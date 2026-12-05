@@ -3,7 +3,7 @@
   "baselineMain": "11f5f2857b94a06a50f6ed2e4de84c323a698c9e",
   "newsBlob": "e793d21163f4b9fa38aadb07ba19bc6c8c31e2ec",
   "sourceAudit": "docs/page-audits/news/2026-12-03-67db4c2.md",
-  "routeStatus": "PARTIAL_STAGE1_OWNER_REVISION_V4",
+  "routeStatus": "PARTIAL_9_OF_33_LOCAL_ARTICLES",
   "sortStatus": "OWNER_APPROVED_CHRONOLOGICAL_DESCENDING",
   "imageSpecStatus": "APPROVED_REMOTE_VERIFIED_ALL_33",
   "records": [
@@ -34,7 +34,8 @@
       "estimatedPublicationYear": 2026,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 1,
-      "approvedPublicationDate": "2026-07-31"
+      "approvedPublicationDate": "2026-07-31",
+      "fullPageStatus": "OWNER_ACCEPTED_TEMPLATE"
     },
     {
       "sequence": 2,
@@ -63,7 +64,8 @@
       "estimatedPublicationYear": 2026,
       "yearEvidence": "Регистрация выдана 21.05.2026. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 2,
-      "approvedPublicationDate": "2026-05-22"
+      "approvedPublicationDate": "2026-05-22",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 3,
@@ -92,7 +94,8 @@
       "estimatedPublicationYear": 2026,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 3,
-      "approvedPublicationDate": "2026-05-06"
+      "approvedPublicationDate": "2026-05-06",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 4,
@@ -121,7 +124,8 @@
       "estimatedPublicationYear": 2026,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 4,
-      "approvedPublicationDate": "2026-01-30"
+      "approvedPublicationDate": "2026-01-30",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 5,
@@ -150,7 +154,8 @@
       "estimatedPublicationYear": 2025,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 5,
-      "approvedPublicationDate": "2025-11-14"
+      "approvedPublicationDate": "2025-11-14",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 6,
@@ -179,7 +184,8 @@
       "estimatedPublicationYear": 2025,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 6,
-      "approvedPublicationDate": "2025-10-09"
+      "approvedPublicationDate": "2025-10-09",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 7,
@@ -208,7 +214,8 @@
       "estimatedPublicationYear": 2025,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 7,
-      "approvedPublicationDate": "2025-08-06"
+      "approvedPublicationDate": "2025-08-06",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 8,
@@ -237,7 +244,8 @@
       "estimatedPublicationYear": 2025,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 8,
-      "approvedPublicationDate": "2025-05-20"
+      "approvedPublicationDate": "2025-05-20",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 9,
@@ -266,7 +274,8 @@
       "estimatedPublicationYear": 2025,
       "yearEvidence": "Предложение тестирования в 2025 году. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 9,
-      "approvedPublicationDate": "2025-02-18"
+      "approvedPublicationDate": "2025-02-18",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 10,
