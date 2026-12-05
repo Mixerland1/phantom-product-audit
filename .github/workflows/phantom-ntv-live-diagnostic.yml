@@ -175,3 +175,86 @@ jobs:
               assert len({x['start_seconds'] for x in clips}) == expected
               assert all(0 <= x['start_seconds'] < duration for x in clips)
           PY
+
+  chapter-seek:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.57.0 && python -m playwright install --with-deps chromium
+      - name: Verify actual chapter navigation and player time
+        shell: bash
+        run: |
+          python - <<'PY'
+          import asyncio, json, pathlib, threading, functools, subprocess
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from playwright.async_api import async_playwright
+          root = pathlib.Path.cwd()
+          data = json.loads((root/'docs/page-audits/news/news-ntv-chapters.json').read_text())
+          server = ThreadingHTTPServer(('127.0.0.1',0), functools.partial(SimpleHTTPRequestHandler,directory=str(root)))
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          out = pathlib.Path('qa-ntv-chapters')
+          out.mkdir(exist_ok=True)
+          print('CHAPTER_CHECKOUT', subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),flush=True)
+          async def probe(browser, article):
+              ctx = await browser.new_context(viewport={'width':1280,'height':900})
+              page = await ctx.new_page()
+              result = {'id':article['id'],'clips':[]}
+              try:
+                  await page.add_init_script("""window.__chapterEvents=[];window.addEventListener('message',e=>{const frame=document.querySelector('.publication-video iframe');if(!frame||e.origin!=='https://rutube.ru'||e.source!==frame.contentWindow)return;try{const d=typeof e.data==='string'?JSON.parse(e.data):e.data;if(d&&typeof d.type==='string'&&d.type.startsWith('player:'))window.__chapterEvents.push({type:d.type,data:d.data});}catch(_){}});""")
+                  await page.goto(f"http://127.0.0.1:{server.server_port}/{article['id']}.html",wait_until='domcontentloaded',timeout=20000)
+                  iframe=page.locator('.publication-video iframe')
+                  assert await iframe.count()==1
+                  links=page.locator('.publication-chapters a[data-video-start]')
+                  assert await links.count()==len(article['clips'])
+                  await iframe.scroll_into_view_if_needed()
+                  for idx, clip in enumerate(article['clips']):
+                      seconds=clip['seconds']
+                      link=links.nth(idx)
+                      assert await link.get_attribute('data-video-start')==str(seconds)
+                      assert await link.get_attribute('href')==clip['embedUrl']
+                      record={'seconds':seconds,'status':'UNVERIFIED'}
+                      try:
+                          await page.evaluate('window.__chapterEvents=[]')
+                          await link.click(timeout=10000)
+                          if idx==0:
+                              assert await iframe.get_attribute('src')==clip['embedUrl']
+                              await page.wait_for_function("window.__chapterEvents.some(e=>e.type==='player:canPlay')",timeout=45000)
+                              await iframe.click(timeout=10000)
+                              await page.wait_for_function("window.__chapterEvents.some(e=>e.type==='player:playStart')",timeout=55000)
+                          await page.wait_for_function("""target=>window.__chapterEvents.some(e=>{if(e.type!=='player:currentTime')return false;const t=Number(e.data?.currentTime??e.data?.time);return Number.isFinite(t)&&Math.abs(t-target)<=8})""",arg=seconds,timeout=30000)
+                          events=await page.evaluate('window.__chapterEvents')
+                          record['times']=[e['data'] for e in events if e['type']=='player:currentTime'][-12:]
+                          record['status']='PASS'
+                      except Exception as exc:
+                          record['error']=str(exc)[:500]
+                          record['times']=await page.evaluate("window.__chapterEvents.filter(e=>e.type==='player:currentTime').slice(-12).map(e=>e.data)")
+                      result['clips'].append(record)
+                  await page.locator('.publication-chapters').screenshot(path=str(out/(article['id']+'-chapters.png')),timeout=10000)
+              except Exception as exc:
+                  result['exception']=str(exc)[:600]
+              finally:
+                  await ctx.close()
+              print('NTV_CHAPTER_RESULT',json.dumps(result,ensure_ascii=False),flush=True)
+              return result
+          async def main():
+              async with async_playwright() as p:
+                  browser=await p.chromium.launch()
+                  results=await asyncio.gather(*(probe(browser,a) for a in data['articles']))
+                  await browser.close()
+              (out/'results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
+              assert sum(c['status']=='PASS' for r in results for c in r['clips'])==14, results
+          asyncio.run(main())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ntv-chapter-evidence
+          path: qa-ntv-chapters/
+          retention-days: 7

@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "sourceRun": 47565354396,
+  "sourceCheckout": "54e6d4b79f564698ececdabc8cd93905c437fca5",
+  "verification": "Exact original href time parameters extracted from live mdis.ru HTML; numerical mapping only. Semantic alignment of RUTUBE footage at these offsets not independently established.",
+  "api": "https://rutube.ru/info/embed/",
+  "articles": [
+    {
+      "id": "news-ntv-internet-future",
+      "source": "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/",
+      "youtubeVideoId": "qErDfvRC9-I",
+      "rutubeVideoId": "644d1d07d522789005130796a7370e57",
+      "clips": [
+        {
+          "seconds": 355,
+          "label": "Развитие интернета в России",
+          "originalUrl": "https://youtu.be/qErDfvRC9-I?t=355",
+          "embedUrl": "https://rutube.ru/play/embed/644d1d07d522789005130796a7370e57/?t=355"
+        },
+        {
+          "seconds": 853,
+          "label": "Как устроен интернет",
+          "originalUrl": "https://youtu.be/qErDfvRC9-I?t=853",
+          "embedUrl": "https://rutube.ru/play/embed/644d1d07d522789005130796a7370e57/?t=853"
+        },
+        {
+          "seconds": 1163,
+          "label": "Обеспечение безопасности информации в интернете",
+          "originalUrl": "https://youtu.be/qErDfvRC9-I?t=1163",
+          "embedUrl": "https://rutube.ru/play/embed/644d1d07d522789005130796a7370e57/?t=1163"
+        },
+        {
+          "seconds": 1282,
+          "label": "Как предотвратить утечку информации",
+          "originalUrl": "https://youtu.be/qErDfvRC9-I?t=1282",
+          "embedUrl": "https://rutube.ru/play/embed/644d1d07d522789005130796a7370e57/?t=1282"
+        },
+        {
+          "seconds": 1780,
+          "label": "Спутниковый интернет",
+          "originalUrl": "https://youtu.be/qErDfvRC9-I?t=1780",
+          "embedUrl": "https://rutube.ru/play/embed/644d1d07d522789005130796a7370e57/?t=1780"
+        },
+        {
+          "seconds": 2121,
+          "label": "Сколько будет стоить интернет и его сервисы в будущем",
+          "originalUrl": "https://youtu.be/qErDfvRC9-I?t=2121",
+          "embedUrl": "https://rutube.ru/play/embed/644d1d07d522789005130796a7370e57/?t=2121"
+        },
+        {
+          "seconds": 2252,
+          "label": "Возможно ли в современном мире быть счастливым без интернета",
+          "originalUrl": "https://youtu.be/qErDfvRC9-I?t=2252",
+          "embedUrl": "https://rutube.ru/play/embed/644d1d07d522789005130796a7370e57/?t=2252"
+        },
+        {
+          "seconds": 2370,
+          "label": "Интернет через 10 лет",
+          "originalUrl": "https://youtu.be/qErDfvRC9-I?t=2370",
+          "embedUrl": "https://rutube.ru/play/embed/644d1d07d522789005130796a7370e57/?t=2370"
+        }
+      ]
+    },
+    {
+      "id": "news-ntv-digital-freedom",
+      "source": "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/",
+      "youtubeVideoId": "SDRRFLA4Hcg",
+      "rutubeVideoId": "5f8a633585a909d5248c7089eb19b49a",
+      "clips": [
+        {
+          "seconds": 732,
+          "label": "Влияние социальных сетей и интернета на психику человека",
+          "originalUrl": "https://youtu.be/SDRRFLA4Hcg?t=732",
+          "embedUrl": "https://rutube.ru/play/embed/5f8a633585a909d5248c7089eb19b49a/?t=732"
+        },
+        {
+          "seconds": 1362,
+          "label": "Как бороться с таким влиянием",
+          "originalUrl": "https://youtu.be/SDRRFLA4Hcg?t=1362",
+          "embedUrl": "https://rutube.ru/play/embed/5f8a633585a909d5248c7089eb19b49a/?t=1362"
+        },
+        {
+          "seconds": 1964,
+          "label": "Действительно ли все изобретения используются лишь для того, чтобы сделать жизнь человека лучше?",
+          "originalUrl": "https://youtu.be/SDRRFLA4Hcg?t=1964",
+          "embedUrl": "https://rutube.ru/play/embed/5f8a633585a909d5248c7089eb19b49a/?t=1964"
+        },
+        {
+          "seconds": 2117,
+          "label": "Есть ли вероятность того, что нас поработит искусственный интеллект?",
+          "originalUrl": "https://youtu.be/SDRRFLA4Hcg?t=2117",
+          "embedUrl": "https://rutube.ru/play/embed/5f8a633585a909d5248c7089eb19b49a/?t=2117"
+        },
+        {
+          "seconds": 2245,
+          "label": "В чем реальная опасность использования искусственного интеллекта",
+          "originalUrl": "https://youtu.be/SDRRFLA4Hcg?t=2245",
+          "embedUrl": "https://rutube.ru/play/embed/5f8a633585a909d5248c7089eb19b49a/?t=2245"
+        },
+        {
+          "seconds": 2555,
+          "label": "С какой вероятностью через 10 лет цифровой мир лишит нас свободы воли?",
+          "originalUrl": "https://youtu.be/SDRRFLA4Hcg?t=2555",
+          "embedUrl": "https://rutube.ru/play/embed/5f8a633585a909d5248c7089eb19b49a/?t=2555"
+        }
+      ]
+    }
+  ]
+}
