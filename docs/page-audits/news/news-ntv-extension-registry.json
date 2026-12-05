@@ -42,9 +42,10 @@
       "episode_date": "2024-12-19",
       "source_url": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
       "source_status": "RUTUBE programme channel title and description confirm 19.12.2024 and Shurunov as sceptic; playback not verified",
-      "status": "selected",
+      "status": "candidate_shown",
       "history": "image-history/news-ntv-ai-ban-2024.json",
-      "selected_id": "owner-01"
+      "selected_id": "owner-01",
+      "candidate_id": "g01"
     },
     {
       "news_id": "news-ntv-ai-free-will-2023",

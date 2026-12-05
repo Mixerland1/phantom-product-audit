@@ -2,7 +2,7 @@
   "news_id": "news-ntv-ai-ban-2024",
   "source": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
   "source_status": "RUTUBE programme channel title and description confirm 19.12.2024 and Shurunov as sceptic; playback not verified",
-  "status": "selected",
+  "status": "candidate_shown",
   "rounds": [
     {
       "round": 1,
@@ -98,5 +98,23 @@
     "asset_binding": "Generic unbranded objects only; no external assets required.",
     "similarity_review": "Distinct physical restraint metaphor and chained laptop composition; not the previous chip montage or archived digital freedom hand scene."
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "g01",
+      "generation_id": "42d8c687-9579-4c41-bf59-7565eb398b0f",
+      "file_id": "file_0000000014c08210b5cb71f6ab8ebd9e",
+      "status": "awaiting_owner_decision",
+      "asset_bindings": [],
+      "qa": "No people or brand marks. Large lock and chains present. Generator added AI lettering and legal props; owner decision required. GitHub image master not imported.",
+      "fingerprint": [
+        "chained_laptop_editorial_still_life",
+        "dark_technology_desk",
+        "open_laptop_wrapped_in_chain_and_large_padlock",
+        "restriction_of_ai",
+        "laptop_left_lock_foreground_gavel_right",
+        "front_three_quarter",
+        "medium_close"
+      ]
+    }
+  ]
 }
