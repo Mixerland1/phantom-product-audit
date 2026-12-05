@@ -150,8 +150,8 @@
   const newsLink=`<a href="${paths.news}"${isNewsPage?' aria-current="page"':(isNewsArticle?' data-section-current="true"':'')}>Новости</a>`;
   const articlesLink=`<a href="${paths.articles}"${isArticlesPage?' aria-current="page"':''}>Статьи</a>`;
   const contactLink=`<a href="${paths.contacts}"${isContactsPage?' aria-current="page"':''}>Контакты</a>`;
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${desktopMenu('Продукты',products,paths.catalog,'Системы записи Phantom',false,productFooterLinks)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${newsLink}${articlesLink}${desktopMenu('Поддержка',supportItems,paths.support,'Вся поддержка',true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${mobileMenu('Продукты',products,paths.catalog,'Системы записи Phantom',productFooterLinks)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${newsLink}${articlesLink}${mobileMenu('Поддержка',supportItems,paths.support,'Вся поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${contactLink}`;
+  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${desktopMenu('Продукты',products,paths.catalog,'Системы записи Phantom',false,productFooterLinks)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Поддержка',supportItems,paths.support,'Вся поддержка',true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${mobileMenu('Продукты',products,paths.catalog,'Системы записи Phantom',productFooterLinks)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Поддержка',supportItems,paths.support,'Вся поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';
@@ -219,11 +219,19 @@
     .site-header .site-header-in{display:flex;align-items:center;min-height:var(--site-header-height);gap:clamp(12px,1.35vw,20px)}
     .site-header .site-brand{display:flex;flex:0 0 auto;align-items:center;margin-right:auto;text-decoration:none}
     .site-header .site-brand-logo{display:block;width:108px;height:auto}
-    .site-header .site-nav{display:flex;align-items:stretch;gap:clamp(14px,1.25vw,20px);margin-left:0;color:var(--muted);font-size:13px;font-weight:600}
-    .site-header .site-nav>a,.site-header .site-menu>summary{position:relative;display:flex;align-items:center;gap:6px;height:var(--site-header-height);padding:0;color:inherit;font:inherit;text-decoration:none;white-space:nowrap;cursor:pointer;list-style:none}
+    .site-header .site-nav{display:flex;align-items:stretch;gap:clamp(16px,1.45vw,22px);margin-left:0;color:var(--muted);font-size:13px;font-weight:600}
+    .site-header .site-nav>a,.site-header .site-menu>summary{position:relative;display:flex;align-items:center;gap:5px;height:var(--site-header-height);padding:0;color:inherit;font:inherit;text-decoration:none;white-space:nowrap;cursor:pointer;list-style:none}
     .site-header .site-menu>summary::-webkit-details-marker{display:none}
     .site-header .site-menu>summary i{width:6px;height:6px;border-right:1.4px solid currentColor;border-bottom:1.4px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .18s}
     .site-header .site-menu[open]>summary i{transform:translateY(2px) rotate(225deg)}
+    .site-header .site-nav>a:nth-child(1),.site-header .site-nav>.site-menu:nth-child(1)>summary{color:color-mix(in srgb,var(--ink) 42%,var(--muted))}
+    .site-header .site-nav>a:nth-child(2),.site-header .site-nav>.site-menu:nth-child(2)>summary{color:color-mix(in srgb,var(--ink) 36%,var(--muted))}
+    .site-header .site-nav>a:nth-child(3),.site-header .site-nav>.site-menu:nth-child(3)>summary{color:color-mix(in srgb,var(--ink) 30%,var(--muted))}
+    .site-header .site-nav>a:nth-child(4),.site-header .site-nav>.site-menu:nth-child(4)>summary{color:color-mix(in srgb,var(--ink) 24%,var(--muted))}
+    .site-header .site-nav>a:nth-child(5),.site-header .site-nav>.site-menu:nth-child(5)>summary{color:color-mix(in srgb,var(--ink) 18%,var(--muted))}
+    .site-header .site-nav>a:nth-child(6),.site-header .site-nav>.site-menu:nth-child(6)>summary{color:color-mix(in srgb,var(--ink) 12%,var(--muted))}
+    .site-header .site-nav>a:nth-child(7),.site-header .site-nav>.site-menu:nth-child(7)>summary{color:color-mix(in srgb,var(--ink) 6%,var(--muted))}
+    .site-header .site-nav>a:nth-child(8),.site-header .site-nav>.site-menu:nth-child(8)>summary{color:color-mix(in srgb,var(--ink) 0%,var(--muted))}
     .site-header .site-nav>a:after,.site-header .site-menu>summary:after{position:absolute;right:0;bottom:0;left:0;height:2px;background:var(--red);content:"";opacity:0;transform:scaleX(.4);transition:opacity .18s,transform .18s}
     .site-header .site-nav>a[aria-current="page"],.site-header .site-nav>a[data-section-current="true"],.site-header .site-nav>a:hover,.site-header .site-nav>a:focus-visible,.site-header .site-menu>summary:hover,.site-header .site-menu>summary:focus-visible,.site-header .site-menu[open]>summary,.site-header .site-menu--current>summary{color:var(--ink);outline:none}
     .site-header .site-nav>a[aria-current="page"]:after,.site-header .site-nav>a[data-section-current="true"]:after,.site-header .site-nav>a:hover:after,.site-header .site-nav>a:focus-visible:after,.site-header .site-menu>summary:hover:after,.site-header .site-menu>summary:focus-visible:after,.site-header .site-menu[open]>summary:after,.site-header .site-menu--current>summary:after{opacity:1;transform:scaleX(1)}
@@ -254,7 +262,7 @@
     .site-header .site-dev-tag{padding:3px 5px;border:1px solid #ffffff88;border-radius:4px;font-size:9px;font-weight:900;letter-spacing:.07em}
     .site-header .site-dev-mobile-link{display:block;padding:12px;border-radius:8px;background:#db1839;color:#fff!important;font-size:13px;font-weight:800;text-decoration:none}
     .site-header .site-mobile-menu{display:none!important}
-    @media(min-width:1081px) and (max-width:1360px){.site-header .site-dev-label{max-width:65px;white-space:normal;line-height:1.05}.site-header .site-nav{gap:10px}}
+    @media(min-width:1081px) and (max-width:1360px){.site-header .site-dev-label{max-width:65px;white-space:normal;line-height:1.05}.site-header .site-nav{gap:12px}}
     @media(max-width:1080px){.site-header .site-dev-label{font-size:11px}.site-header .site-dev-progress{margin-left:auto}}
     @media(max-width:560px){.site-header .site-dev-progress{padding:5px 7px;gap:5px}.site-header .site-dev-tag{font-size:8px}.site-header .site-dev-label{max-width:65px;white-space:normal;font-size:10px;line-height:1.1}}
     @media(max-width:1080px){
