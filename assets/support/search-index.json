@@ -1,0 +1,670 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "kind": "product",
+      "title": "Phantom Cross 5.5",
+      "href": "support-phantom-cross.html"
+    },
+    {
+      "kind": "document",
+      "title": "Установка и первичная настройка",
+      "product": "Phantom Cross 5.5",
+      "href": "assets/support/support-phantom-cross/ufsw0yer6uaz8jok9f00wn0fwhmlg0ma.pdf",
+      "context": "support-phantom-cross.html#install",
+      "format": "PDF",
+      "bytes": 6467234,
+      "detail": "Phantom Cross 5.5.2 · Дата редакции: 05.08.2026"
+    },
+    {
+      "kind": "document",
+      "title": "Руководство пользователя",
+      "product": "Phantom Cross 5.5",
+      "href": "assets/support/support-phantom-cross/es1owdwzumimm0pyyhpau6bobufzrsg0.pdf",
+      "context": "support-phantom-cross.html#user",
+      "format": "PDF",
+      "bytes": 19911881,
+      "detail": "Phantom Cross 5.5.2"
+    },
+    {
+      "kind": "document",
+      "title": "Руководство администратора",
+      "product": "Phantom Cross 5.5",
+      "href": "assets/support/support-phantom-cross/2ftg6amvoal6g7xbxv9avi7hqpj0cb2f.pdf",
+      "context": "support-phantom-cross.html#admin",
+      "format": "PDF",
+      "bytes": 5100736,
+      "detail": "Phantom Cross 5.5.2 · Дата редакции: 28.07.2026"
+    },
+    {
+      "kind": "product",
+      "title": "Phantom 4.10",
+      "href": "support-phantom-4.html"
+    },
+    {
+      "kind": "document",
+      "title": "Установка Phantom 4.10",
+      "product": "Phantom 4.10",
+      "href": "https://mdis.ru/upload/iblock/c92/c92d52d725a8b52f6388e629b0c1d53e.mp4",
+      "context": "support-phantom-4.html#documents",
+      "format": "MP4",
+      "detail": "4.10 · Видеоинструкция по установке ПО «Фантом» версия 4.10"
+    },
+    {
+      "kind": "document",
+      "title": "Руководство по установке Phantom 4",
+      "product": "Phantom 4.10",
+      "href": "assets/support/support-phantom-4/81f32679b2737352b51b6f3b0318896a.pdf",
+      "context": "support-phantom-4.html#documents",
+      "format": "PDF",
+      "bytes": 3020769,
+      "detail": "4.x · Руководство по установке «Фантом» версии 4"
+    },
+    {
+      "kind": "document",
+      "title": "Руководство пользователя Phantom Shell",
+      "product": "Phantom 4.10",
+      "href": "assets/support/support-phantom-4/96aceca7031d9bcb774b541dc161f8d0.pdf",
+      "context": "support-phantom-4.html#documents",
+      "format": "PDF",
+      "bytes": 2265971,
+      "detail": "Phantom Shell · Руководство пользователя Phantom Shell"
+    },
+    {
+      "kind": "document",
+      "title": "Руководство администратора Phantom Shell",
+      "product": "Phantom 4.10",
+      "href": "assets/support/support-phantom-4/dd53cb297444c0652ab9c5f9fa0b8f6e.pdf",
+      "context": "support-phantom-4.html#documents",
+      "format": "PDF",
+      "bytes": 3731881,
+      "detail": "Phantom Shell · Руководство администратора Phantom Shell"
+    },
+    {
+      "kind": "document",
+      "title": "Рекомендации по техническому обслуживанию",
+      "product": "Phantom 4.10",
+      "href": "assets/support/support-phantom-4/1b69e9b009459ffeec50ccde994cada4.pdf",
+      "context": "support-phantom-4.html#maintenance",
+      "format": "PDF",
+      "bytes": 104269,
+      "detail": "Версия 4.x · Рекомендации по техническому обслуживанию МЦКРС «Фантом» с установленным программным обеспечением версия 4.x"
+    },
+    {
+      "kind": "document",
+      "title": "Настройка VoIP в Phantom 4",
+      "product": "Phantom 4.10",
+      "href": "assets/support/support-phantom-4/a5103581b20a5efda8d40119c5024908.docx",
+      "context": "support-phantom-4.html#voip",
+      "format": "DOCX",
+      "bytes": 412215,
+      "detail": "VoIP · Phantom 4 · Настройка VoIP в Фантом 4"
+    },
+    {
+      "kind": "document",
+      "title": "Настройка порогов М0 и P0",
+      "product": "Phantom 4.10",
+      "href": "assets/support/support-phantom-4/353b9085fa81144b091a1a1bac88343c.docx",
+      "context": "support-phantom-4.html#technical",
+      "format": "DOCX",
+      "bytes": 35295,
+      "detail": "Цифровая линия · Настройка порогов М0 и P0 на цифровой абонентской линии"
+    },
+    {
+      "kind": "document",
+      "title": "PH_DB25 connection 220_230_240_520_620",
+      "product": "Phantom 4.10",
+      "href": "assets/support/support-phantom-4/f0abd62e30cae9b10546c25add1b0435.doc",
+      "context": "support-phantom-4.html#technical",
+      "format": "DOC",
+      "bytes": 90112,
+      "detail": "PH_DB25 · PH_DB25 connection 220_230_240_520_620"
+    },
+    {
+      "kind": "product",
+      "title": "Phantom Active",
+      "href": "support-phantom-active.html"
+    },
+    {
+      "kind": "document",
+      "title": "Руководство пользователя Phantom Active – Shell",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/0d5fa16a26fee8b60bc4c5265d40835b.pdf",
+      "context": "support-phantom-active.html#manuals",
+      "format": "PDF",
+      "bytes": 2642981,
+      "detail": "Издание 4, 2016 год"
+    },
+    {
+      "kind": "document",
+      "title": "Руководство администратора Phantom Shell",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/c12359b3f9dab47aa74d23464d607b02.pdf",
+      "context": "support-phantom-active.html#manuals",
+      "format": "PDF",
+      "bytes": 1542648,
+      "detail": "Редакция 2016 года"
+    },
+    {
+      "kind": "document",
+      "title": "Установка Phantom Active для OSV",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/869c563aafd3439694c8196d3894213f.pdf",
+      "context": "support-phantom-active.html#integrations",
+      "format": "PDF",
+      "bytes": 1752655,
+      "detail": "Документ: версия 2.0; редакция – сентябрь 2016 года. Историческая интеграционная инструкция"
+    },
+    {
+      "kind": "document",
+      "title": "Установка Phantom Active для HiPath",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/355f4c5fc14c7b24627fd165812d9fc0.pdf",
+      "context": "support-phantom-active.html#integrations",
+      "format": "PDF",
+      "bytes": 4671739,
+      "detail": "Документ: версия 3.3; редакция – февраль 2017 года. Историческая интеграционная инструкция"
+    },
+    {
+      "kind": "document",
+      "title": "Phantom Manual – English",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/7486579acac03e1551bcd5a209a21630.doc",
+      "context": "support-phantom-active.html#english",
+      "format": "DOC",
+      "bytes": 2394624
+    },
+    {
+      "kind": "document",
+      "title": "Phantom User Manual – Short",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/3722c7e6fc126bd9001a2d9c048acb6b.doc",
+      "context": "support-phantom-active.html#english",
+      "format": "DOC",
+      "bytes": 813056
+    },
+    {
+      "kind": "document",
+      "title": "Phantom User Manual – Full",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/b8b3409928edc172c3d8da46ba4dfbf3.doc",
+      "context": "support-phantom-active.html#english",
+      "format": "DOC",
+      "bytes": 3729408
+    },
+    {
+      "kind": "document",
+      "title": "PH_DB25 connection 220_230_240_520_620",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/a70c7ab83ee875772655e42903ad21fb.doc",
+      "context": "support-phantom-active.html#db25",
+      "format": "DOC",
+      "bytes": 80384,
+      "detail": "Для подключения используйте распиновку из документа."
+    },
+    {
+      "kind": "document",
+      "title": "Phantom Active – материал 2011 года",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/4059059caae48da06e82e1f9565d191e.pdf",
+      "context": "support-phantom-active.html#brochures",
+      "format": "PDF",
+      "bytes": 1272002,
+      "detail": "Phantom-Active brosure v2"
+    },
+    {
+      "kind": "document",
+      "title": "Phantom Active – материал 2013 года",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/d5996d3dac142fd1d2c1abfa6141e239.pdf",
+      "context": "support-phantom-active.html#brochures",
+      "format": "PDF",
+      "bytes": 373441,
+      "detail": "Broshure_Phantom-Active_v2"
+    },
+    {
+      "kind": "document",
+      "title": "Phantom Active OSV – материал 2011 года",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/d038ad848756dec3274b1553bd385d63.pdf",
+      "context": "support-phantom-active.html#brochures",
+      "format": "PDF",
+      "bytes": 1099731,
+      "detail": "Phantom-Active_OSV brosure v2"
+    },
+    {
+      "kind": "document",
+      "title": "Phantom Active OSV – материал 2013 года",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/779256084671fc1e70048564a89be547.pdf",
+      "context": "support-phantom-active.html#brochures",
+      "format": "PDF",
+      "bytes": 338762,
+      "detail": "Broshure_Phantom-Active_OSV_v2"
+    },
+    {
+      "kind": "document",
+      "title": "Phantom Active Dispatcher – материал 2011 года",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/f3ebd4e295fbcbcb9e23923aebe5e5a6.pdf",
+      "context": "support-phantom-active.html#brochures",
+      "format": "PDF",
+      "bytes": 885301,
+      "detail": "Phantom-Active_Dispatcher brosure v2"
+    },
+    {
+      "kind": "document",
+      "title": "Phantom Active Dispatcher – материал 2013 года",
+      "product": "Phantom Active",
+      "href": "assets/support/support-phantom-active/b060fe4cef94e27adb091f7d5f06eca3.pdf",
+      "context": "support-phantom-active.html#brochures",
+      "format": "PDF",
+      "bytes": 719119,
+      "detail": "Broshure_Phantom-Active_Dispatcher_v2"
+    },
+    {
+      "kind": "product",
+      "title": "Phantom 2.3",
+      "href": "support-phantom-2.html"
+    },
+    {
+      "kind": "document",
+      "title": "Install 2.3.0.2236 64bit",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/ac503ee2bb08cfee9be9795d499e50fe.rar",
+      "context": "support-phantom-2.html#downloads",
+      "format": "RAR",
+      "bytes": 16903438,
+      "detail": "Установка 2.3.0.2236 64-bit"
+    },
+    {
+      "kind": "document",
+      "title": "Install 2.3.0.2234 32bit",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/c41342b68e31dd4d0c5237ac11a60c53.zip",
+      "context": "support-phantom-2.html#downloads",
+      "format": "ZIP",
+      "bytes": 26229698,
+      "detail": "Установка 2.3.0.2234 32-bit"
+    },
+    {
+      "kind": "document",
+      "title": "Upgrade 2.3.0.2236 64bit",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/0d26de81c315bc07de62b5b1554f0c5f.rar",
+      "context": "support-phantom-2.html#downloads",
+      "format": "RAR",
+      "bytes": 15379048,
+      "detail": "Обновление 2.3.0.2236 64-bit"
+    },
+    {
+      "kind": "document",
+      "title": "Upgrade 2.3.0.2234 32bit",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/b89ccb97df04c6d346f24dbad01c1e02.rar",
+      "context": "support-phantom-2.html#downloads",
+      "format": "RAR",
+      "bytes": 12014337,
+      "detail": "Обновление 2.3.0.2234 32-bit"
+    },
+    {
+      "kind": "document",
+      "title": "Руководство пользователя МЦКРС «Фантом» — ПО Phantom 2.x",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/1f2d687917e8e72f7ed7ae1c3991b0d4.docx",
+      "context": "support-phantom-2.html#manuals",
+      "format": "DOCX",
+      "bytes": 5851281
+    },
+    {
+      "kind": "document",
+      "title": "Руководство по инсталляции Phantom 2.x — PDF",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/6bb4491d34f9300933eda945df297d27.pdf",
+      "context": "support-phantom-2.html#manuals",
+      "format": "PDF",
+      "bytes": 3260581
+    },
+    {
+      "kind": "document",
+      "title": "Руководство по инсталляции Phantom 2.x — DOCX",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/0399aef01f1451bb2228cfbdfb3a51f8.docx",
+      "context": "support-phantom-2.html#manuals",
+      "format": "DOCX",
+      "bytes": 4404171
+    },
+    {
+      "kind": "document",
+      "title": "Инструкция по установке рабочей станции",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/d90245408235a2a4bf51c24e15d7121a.docx",
+      "context": "support-phantom-2.html#manuals",
+      "format": "DOCX",
+      "bytes": 146575
+    },
+    {
+      "kind": "document",
+      "title": "Руководство пользователя v.3.1",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/1ac95772d7f508ad14e2cfb66593773c.doc",
+      "context": "support-phantom-2.html#manuals",
+      "format": "DOC",
+      "bytes": 810496
+    },
+    {
+      "kind": "document",
+      "title": "Установка аналоговой платы и программы «Фантом» 2.3",
+      "product": "Phantom 2.3",
+      "href": "https://mdis.ru/upload/iblock/698/698df4b84c9601a56bd472681149a94c.mp4",
+      "context": "support-phantom-2.html#manuals",
+      "format": "MP4"
+    },
+    {
+      "kind": "document",
+      "title": "Настройка VoIP в Phantom 2",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/765aabda68e175d1793720a27f7d7ff9.docx",
+      "context": "support-phantom-2.html#voip",
+      "format": "DOCX",
+      "bytes": 450715
+    },
+    {
+      "kind": "document",
+      "title": "Настройка пороговых уровней цифровых абонентских линий",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/a5cb24cbeb1790a257b077e8c322843b.pdf",
+      "context": "support-phantom-2.html#thresholds",
+      "format": "PDF",
+      "bytes": 78371
+    },
+    {
+      "kind": "document",
+      "title": "Настройка порогов М0 и P0 на цифровой абонентской линии",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/5d9475184d2cc62c01f0cf6dc69b3bba.docx",
+      "context": "support-phantom-2.html#thresholds",
+      "format": "DOCX",
+      "bytes": 35295
+    },
+    {
+      "kind": "document",
+      "title": "Настройка пороговых уровней аналоговых линий — PDF",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/eeac0b2b89cb1fc53eece5a2159352d0.pdf",
+      "context": "support-phantom-2.html#thresholds",
+      "format": "PDF",
+      "bytes": 101373
+    },
+    {
+      "kind": "document",
+      "title": "Настройка пороговых уровней аналоговых линий — DOC",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/384e4a645e8111407ae8f06cd31bbbd9.doc",
+      "context": "support-phantom-2.html#thresholds",
+      "format": "DOC",
+      "bytes": 40448
+    },
+    {
+      "kind": "document",
+      "title": "PH_DB25 connection 220_230_240_520_620 — PDF",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/8e6ab4ec6eca1c58000a71dab27d983d.pdf",
+      "context": "support-phantom-2.html#pinout",
+      "format": "PDF",
+      "bytes": 55744
+    },
+    {
+      "kind": "document",
+      "title": "PH_DB25 connection 220_230_240_520_620 — DOC",
+      "product": "Phantom 2.3",
+      "href": "assets/support/support-phantom-2/b7f07fa1b71e344ce390b5c6615c9f38.doc",
+      "context": "support-phantom-2.html#pinout",
+      "format": "DOC",
+      "bytes": 90112
+    },
+    {
+      "kind": "product",
+      "title": "Phantom Ultra",
+      "href": "support-phantom-ultra.html"
+    },
+    {
+      "kind": "document",
+      "title": "Руководство Phantom Ultra",
+      "product": "Phantom Ultra",
+      "href": "assets/support/support-phantom-ultra/ba8a946d93918ba1abbfe2695a0e6739.doc",
+      "context": "support-phantom-ultra.html#documents",
+      "format": "DOC",
+      "bytes": 811008,
+      "detail": "Обозначение: МБВА.467660.003РЭ"
+    },
+    {
+      "kind": "document",
+      "title": "Location Manager",
+      "product": "Phantom Ultra",
+      "href": "assets/support/support-phantom-ultra/50844d566ebdadf4523d35f6329e08c5.doc",
+      "context": "support-phantom-ultra.html#documents",
+      "format": "DOC",
+      "bytes": 255488,
+      "detail": "Инструкция по работе с Location Manager"
+    },
+    {
+      "kind": "product",
+      "title": "Станция записи",
+      "href": "support-stantsiya-zapisi.html"
+    },
+    {
+      "kind": "document",
+      "title": "Технические условия",
+      "product": "Станция записи",
+      "href": "assets/support/support-stantsiya-zapisi/121a28e02cca2793939aeb056afc52d2.pdf",
+      "context": "support-stantsiya-zapisi.html#documents",
+      "format": "PDF",
+      "bytes": 2376115
+    },
+    {
+      "kind": "document",
+      "title": "Руководство по эксплуатации",
+      "product": "Станция записи",
+      "href": "assets/support/support-stantsiya-zapisi/f8a736248c9b0f7792bc2cf144021f2c.pdf",
+      "context": "support-stantsiya-zapisi.html#documents",
+      "format": "PDF",
+      "bytes": 2624846
+    },
+    {
+      "kind": "faq",
+      "title": "Что такое МЦКРС «Фантом»?",
+      "href": "faq.html#general"
+    },
+    {
+      "kind": "faq",
+      "title": "Какие виды сигналов можно записывать?",
+      "href": "faq.html#general"
+    },
+    {
+      "kind": "faq",
+      "title": "Может ли система записи влиять на работу линии?",
+      "href": "faq.html#general"
+    },
+    {
+      "kind": "faq",
+      "title": "Является ли Phantom специальным техническим средством?",
+      "href": "faq.html#general"
+    },
+    {
+      "kind": "faq",
+      "title": "Является ли Phantom подслушивающим устройством?",
+      "href": "faq.html#general"
+    },
+    {
+      "kind": "faq",
+      "title": "Что учитывать при выборе системы записи?",
+      "href": "faq.html#general"
+    },
+    {
+      "kind": "faq",
+      "title": "Какие поколения ПО Phantom используются?",
+      "href": "faq.html#versions"
+    },
+    {
+      "kind": "faq",
+      "title": "На каких операционных системах работает Phantom?",
+      "href": "faq.html#versions"
+    },
+    {
+      "kind": "faq",
+      "title": "Есть ли версия Phantom для Astra Linux?",
+      "href": "faq.html#versions"
+    },
+    {
+      "kind": "faq",
+      "title": "Как обновить установленную версию Phantom?",
+      "href": "faq.html#versions"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли менять настройки канала без остановки записи?",
+      "href": "faq.html#versions"
+    },
+    {
+      "kind": "faq",
+      "title": "С какими АТС совместим Phantom?",
+      "href": "faq.html#telephony"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли установить аналоговые и цифровые платы в один компьютер?",
+      "href": "faq.html#telephony"
+    },
+    {
+      "kind": "faq",
+      "title": "Сколько каналов может записывать один регистратор?",
+      "href": "faq.html#telephony"
+    },
+    {
+      "kind": "faq",
+      "title": "Что делать, если готового способа подключения к АТС нет?",
+      "href": "faq.html#telephony"
+    },
+    {
+      "kind": "faq",
+      "title": "Сохраняется ли номер абонента вместе с записью?",
+      "href": "faq.html#telephony"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли исключать отдельные линии или абонентов из записи?",
+      "href": "faq.html#telephony"
+    },
+    {
+      "kind": "faq",
+      "title": "Как организовать длительное хранение записей?",
+      "href": "faq.html#archive"
+    },
+    {
+      "kind": "faq",
+      "title": "В каком формате хранятся записи?",
+      "href": "faq.html#archive"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли выгрузить аудиозапись?",
+      "href": "faq.html#archive"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли экспортировать список записей?",
+      "href": "faq.html#archive"
+    },
+    {
+      "kind": "faq",
+      "title": "Как рассчитать необходимый объём архива?",
+      "href": "faq.html#archive"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли хранить дополнительную копию записей?",
+      "href": "faq.html#archive"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли преобразовать запись разговора в текст?",
+      "href": "faq.html#archive"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли ограничивать доступ пользователей к архиву?",
+      "href": "faq.html#security"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли ограничить доступ конкретными станциями или каналами?",
+      "href": "faq.html#security"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли работать с архивом по сети?",
+      "href": "faq.html#security"
+    },
+    {
+      "kind": "faq",
+      "title": "Есть ли журнал действий пользователей?",
+      "href": "faq.html#security"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли видеть состояние системы и каналов?",
+      "href": "faq.html#security"
+    },
+    {
+      "kind": "faq",
+      "title": "Есть ли мониторинг состояния регистратора?",
+      "href": "faq.html#security"
+    },
+    {
+      "kind": "faq",
+      "title": "Где найти документацию для установленной версии Phantom?",
+      "href": "faq.html#updates"
+    },
+    {
+      "kind": "faq",
+      "title": "Куда обратиться при проблеме после обновления?",
+      "href": "faq.html#updates"
+    },
+    {
+      "kind": "faq",
+      "title": "Может ли модернизация сохранить часть существующего оборудования?",
+      "href": "faq.html#updates"
+    },
+    {
+      "kind": "faq",
+      "title": "Можно ли пройти обучение по работе с Phantom?",
+      "href": "faq.html#updates"
+    },
+    {
+      "kind": "faq",
+      "title": "Сколько стоит Phantom?",
+      "href": "faq.html#commercial"
+    },
+    {
+      "kind": "faq",
+      "title": "Есть ли актуальный прайс-лист?",
+      "href": "faq.html#commercial"
+    },
+    {
+      "kind": "faq",
+      "title": "Какие условия гарантии и обслуживания?",
+      "href": "faq.html#commercial"
+    },
+    {
+      "kind": "faq",
+      "title": "Как рассчитывается стоимость поставки в регионы?",
+      "href": "faq.html#commercial"
+    },
+    {
+      "kind": "faq",
+      "title": "Возможна ли пробная эксплуатация?",
+      "href": "faq.html#commercial"
+    }
+  ]
+}

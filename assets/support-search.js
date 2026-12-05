@@ -1,0 +1,95 @@
+/* Page-owned local title/metadata search. No query transmission or storage. */
+(() => {
+"use strict";
+function normalize(value){
+ return String(value??"").normalize("NFKC").toLowerCase().replace(/ё/g,"е").replace(/фантом/g,"phantom");
+}
+function tokens(value){
+ return (normalize(value).match(/[a-zа-я0-9]+(?:\.[0-9]+)*/g)??[]).map(word=>/^обнов(?:л|и)/.test(word)?"обнов":word);
+}
+function rankSearch(items,query){
+ const q=tokens(query);if(!q.length)return [];
+ const same=(term,word)=>word===term||(/^\d+(?:\.\d+)*$/.test(term)?word.startsWith(term+"."):(term.length>=4&&word.startsWith(term)));
+ return items.flatMap((item,i)=>{
+   const title=tokens(item.title), product=tokens(item.product), detail=tokens(item.detail), meta=tokens(item.format);
+   const fields=[title,product,detail,meta];
+   if(!q.every(t=>fields.some(f=>f.some(w=>same(t,w)))))return [];
+   let score=q.reduce((n,t)=>n+(title.includes(t)?12:title.some(w=>same(t,w))?8:product.includes(t)?6:product.some(w=>same(t,w))?4:detail.includes(t)?3:2),0);
+   if(q.join(" ")===title.join(" "))score+=100;
+   if(item.kind==="product")score+=8;
+   return [{item,score,i}];
+ }).sort((a,b)=>b.score-a.score||a.i-b.i).map(x=>x.item);
+}
+const pages=new Set(["support-phantom-cross.html","support-phantom-4.html","support-phantom-active.html","support-phantom-2.html","support-phantom-ultra.html","support-stantsiya-zapisi.html"]);
+const external=new Set(["https://mdis.ru/upload/iblock/c92/c92d52d725a8b52f6388e629b0c1d53e.mp4","https://mdis.ru/upload/iblock/698/698df4b84c9601a56bd472681149a94c.mp4"]);
+const contexts=new Set(["general","versions","telephony","archive","security","updates","commercial"]);
+const validContext=value=>typeof value==="string"&&pages.has(value.split("#")[0])&&/^[a-z0-9-]+\.html(?:#[a-z0-9-]+)?$/.test(value);
+function valid(item){
+ if(!item||typeof item.title!=="string"||!item.title.trim()||typeof item.href!=="string")return false;
+ if(item.kind==="product")return pages.has(item.href);
+ if(item.kind==="faq")return /^faq\.html#[a-z]+$/.test(item.href)&&contexts.has(item.href.split("#")[1]);
+ if(item.kind!=="document"||typeof item.product!=="string"||!validContext(item.context))return false;
+ const page=item.context.split("#")[0].replace(/\.html$/,"");
+ if(external.has(item.href))return item.format==="MP4";
+ return item.href.startsWith("assets/support/"+page+"/")&&/^assets\/support\/[a-z0-9-]+\/[a-z0-9._-]+\.(?:pdf|docx?|rar|zip)$/i.test(item.href)&&Number.isSafeInteger(item.bytes)&&item.bytes>0&&item.format===item.href.split(".").at(-1).toUpperCase();
+}
+const form=document.getElementById("support-search-form");
+const input=document.getElementById("support-search-query");
+const region=document.getElementById("support-search-results");
+const heading=document.getElementById("support-results-heading");
+const status=document.getElementById("support-results-status");
+const list=document.getElementById("support-results-list");
+const clear=document.getElementById("support-search-clear");
+const unavailable=document.getElementById("support-search-unavailable");
+if(!form||!input||!region||!heading||!status||!list||!clear||!unavailable)return;
+const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n;};
+const groups=[["product","Продукты"],["document","Документы и видео"],["faq","Частые вопросы"]];
+const size=bytes=>new Intl.NumberFormat("ru-RU",{maximumFractionDigits:2}).format(bytes>=1000000?bytes/1000000:bytes/1000)+(bytes>=1000000?" МБ":" КБ");
+function render(items){
+ list.replaceChildren();
+ for(const [kind,label] of groups){
+   const subset=items.filter(x=>x.kind===kind);if(!subset.length)continue;
+   const group=el("div","support-result-group");group.append(el("h3","support-result-title",label));
+   const ul=el("ul","support-result-list");
+   for(const item of subset){
+     const li=el("li","support-result-item"),link=el("a","support-result-link",item.title);
+     link.href=item.href;
+     if(kind==="document"){
+       link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",item.title+" (в новой вкладке)");
+       const arrow=el("span","support-external-arrow"," ↗");arrow.setAttribute("aria-hidden","true");link.append(arrow);
+       const meta=[item.product,item.format,item.bytes?size(item.bytes):"Оригинал на mdis.ru"].filter(Boolean).join(" · ");
+       li.append(link,el("p","support-result-meta",meta));
+       if(item.detail)li.append(el("p","support-result-meta",item.detail));
+       const context=el("a","support-context-link","В разделе "+item.product);context.href=item.context;li.append(context);
+     }else{
+       li.append(link);if(kind==="faq")li.append(el("p","support-result-meta","Перейти к разделу базы вопросов"));
+     }
+     ul.append(li);
+   }
+   group.append(ul);list.append(group);
+ }
+ if(!items.length){
+   const p=el("p","support-result-meta","Попробуйте другое название или выберите продукт в каталоге.");
+   const a=el("a","support-context-link","Каталог документации");a.href="#generations";
+   const b=el("a","support-context-link","Обратиться в поддержку");b.href="#contact";
+   const actions=el("div","support-inline");actions.append(a,b);list.append(p,actions);
+ }
+}
+fetch("assets/support/search-index.json?v=20261206-1",{credentials:"same-origin",cache:"default",redirect:"error"})
+ .then(response=>{if(!response.ok)throw Error("Index response");return response.json();})
+ .then(data=>{
+   if(data.schema!==1||!Array.isArray(data.items)||data.items.length!==91||!data.items.every(valid))throw Error("Index validation");
+   if(data.items.filter(x=>x.kind==="product").length!==6||data.items.filter(x=>x.kind==="document").length!==46||data.items.filter(x=>x.kind==="faq").length!==39)throw Error("Index inventory");
+   form.addEventListener("submit",event=>{
+     event.preventDefault();
+     if(!tokens(input.value).length){input.setCustomValidity("Введите название продукта или документа");input.reportValidity();return;}
+     input.setCustomValidity("");
+     const items=rankSearch(data.items,input.value);
+     render(items);status.textContent=items.length?"Найдено: "+items.length:"Ничего не найдено";
+     region.hidden=false;heading.focus({preventScroll:true});region.scrollIntoView({block:"start",behavior:"instant"});
+   });
+   input.addEventListener("input",()=>input.setCustomValidity(""));
+   clear.addEventListener("click",()=>{form.reset();input.setCustomValidity("");region.hidden=true;list.replaceChildren();status.textContent="";input.focus();});
+   form.hidden=false;
+ }).catch(()=>{unavailable.hidden=false;});
+})();
