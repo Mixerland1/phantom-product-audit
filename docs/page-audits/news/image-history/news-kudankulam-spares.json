@@ -1,0 +1,419 @@
+{
+  "news_id": "news-kudankulam-spares",
+  "sequence": 32,
+  "title": "Поставка ЗИП на АЭС «Куданкулам»",
+  "source_urls": [
+    "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
+  ],
+  "expected_asset": "assets/news/kudankulam-spares.webp",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round_id": "news-kudankulam-spares-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_url": "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/",
+        "facts": "Поставлен третий комплект ЗИП для системы записи и документирования оперативных переговоров на АЭС Куданкулам (Индия). Состав и способ доставки не указаны.",
+        "photo": {
+          "page_url": "https://www.atomic-energy.ru/news/2020/12/09/109557",
+          "image_url": "https://www.atomic-energy.ru/files/images/2020/12/kudankulam-npp.jpg",
+          "credit": "Материал ТВЭЛ, автор фотографии отдельно не установлен",
+          "rights": "Reuse permission unconfirmed",
+          "usage": "public exterior photo"
+        }
+      },
+      "ideas": [
+        {
+          "id": "news-kudankulam-spares-r01-1",
+          "number": 1,
+          "title": "Комплект в защитном кейсе",
+          "concept": "Открытый транспортный кейс с аккуратными закрытыми антистатическими упаковками в поролоновых ячейках. Крупный план под углом, рядом отдельная крупная фотография АЭС. Не показывать конкретный состав ЗИП.",
+          "fingerprint": {
+            "scene_type": "protective_case_spares_editorial",
+            "environment": "neutral_packing_studio",
+            "main_subject": "open_foam_protective_case_with_sealed_pouches",
+            "secondary_subjects": [
+              "verified_plant_photo"
+            ],
+            "metaphor": "protected_spares_set",
+            "composition": "open_case_diagonal_beside_photo",
+            "camera_angle": "high_three_quarter",
+            "shot_scale": "medium_still_life",
+            "lighting": "diffuse_studio",
+            "palette": "silver_graphite_yellow",
+            "logo_placement": "case_free_light_area_original_svg",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "open padded case with sealed pouches beside plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only after hash verification"
+            }
+          ],
+          "differentiation": "Не №13: открытая защитная упаковка и комплект, не деревянный ящик на фоне здания.",
+          "risk": "Editorial illustration; actual spare parts contents and delivery method unknown; no claims about real shipment appearance. Photo reuse permission not confirmed."
+        },
+        {
+          "id": "news-kudankulam-spares-r01-2",
+          "number": 2,
+          "title": "Третья поставка",
+          "concept": "Три последовательные металлические инвентарные бирки, третья выделена красным; рядом крупное фото АЭС и одна закрытая упаковка. Без цифр и подписей; три бирки означают три поставки, не три детали.",
+          "fingerprint": {
+            "scene_type": "inventory_sequence_editorial",
+            "environment": "light_inventory_workbench",
+            "main_subject": "three_metal_inventory_tags",
+            "secondary_subjects": [
+              "single_sealed_package",
+              "verified_plant_photo"
+            ],
+            "metaphor": "third_successive_delivery",
+            "composition": "three_tags_in_row_third_red_photo_above",
+            "camera_angle": "top_oblique",
+            "shot_scale": "large_still_life",
+            "lighting": "soft_directional",
+            "palette": "silver_white_red",
+            "logo_placement": "clean_margin_original_svg",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "three inventory tags third highlighted and plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №29: не большое число и не макеты объектов; метафора последовательности поставок.",
+          "risk": "Editorial illustration; actual spare parts contents and delivery method unknown; no claims about real shipment appearance. Photo reuse permission not confirmed."
+        },
+        {
+          "id": "news-kudankulam-spares-r01-3",
+          "number": 3,
+          "title": "Из России в Индию",
+          "concept": "Фотореалистичный редакционный коллаж: две небольшие настольные флажковые карточки России и Индии рядом с нейтральной упаковкой, большая панорама Куданкулама отдельным планом. Никаких маршрутов и утверждений о способе перевозки.",
+          "fingerprint": {
+            "scene_type": "bilateral_supply_editorial",
+            "environment": "neutral_logistics_display",
+            "main_subject": "small_russia_india_flag_cards_and_package",
+            "secondary_subjects": [
+              "verified_plant_photo"
+            ],
+            "metaphor": "international_spares_supply",
+            "composition": "small_flags_and_package_below_wide_photo",
+            "camera_angle": "front_eye_level",
+            "shot_scale": "medium_wide",
+            "lighting": "natural_soft",
+            "palette": "white_saffron_green_blue",
+            "logo_placement": "clean_margin_original_svgs",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "country flag cards and package beneath plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only after hash verification"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №23: не большие флаги на мачтах и не городская энергетика.",
+          "risk": "Editorial illustration; actual spare parts contents and delivery method unknown; no claims about real shipment appearance. Photo reuse permission not confirmed."
+        },
+        {
+          "id": "news-kudankulam-spares-r01-4",
+          "number": 4,
+          "title": "Готовность к обслуживанию",
+          "concept": "Нейтральный технический верстак, руки в перчатках держат закрытый антистатический пакет, рядом инструмент для обслуживания, на стене крупная фотография Куданкулама. Бренд на свободной плашке, не на пакете.",
+          "fingerprint": {
+            "scene_type": "spares_handling_editorial",
+            "environment": "illustrative_service_workbench",
+            "main_subject": "gloved_hands_holding_sealed_antistatic_pouch",
+            "secondary_subjects": [
+              "service_tool",
+              "verified_plant_photo"
+            ],
+            "metaphor": "maintenance_readiness",
+            "composition": "hands_center_package_photo_upper_background",
+            "camera_angle": "side_close",
+            "shot_scale": "medium_close",
+            "lighting": "warm_neutral_workshop",
+            "palette": "neutral_steel_yellow",
+            "logo_placement": "clean_margin_original_svg",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "hands holding sealed spare pack and plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only after hash verification"
+            }
+          ],
+          "differentiation": "Не №14: не рация на местности; не №25: не противопоставление рук.",
+          "risk": "Editorial illustration; actual spare parts contents and delivery method unknown; no claims about real shipment appearance. Photo reuse permission not confirmed."
+        },
+        {
+          "id": "news-kudankulam-spares-r01-5",
+          "number": 5,
+          "title": "Запас для непрерывной работы",
+          "concept": "Панорама станции у моря занимает верхние две трети кадра; внизу на нейтральной поверхности одна аккуратно закрытая упаковка и отдельный оригинальный логотип МДИС. Сдержанный редакционный диптих.",
+          "fingerprint": {
+            "scene_type": "coastal_supply_photo_diptych",
+            "environment": "verified_coastal_plant_photo_and_neutral_surface",
+            "main_subject": "verified_coastal_plant_panorama",
+            "secondary_subjects": [
+              "sealed_spares_package"
+            ],
+            "metaphor": "continuity_through_spares",
+            "composition": "upper_two_thirds_photo_lower_product_strip",
+            "camera_angle": "wide_exterior_view",
+            "shot_scale": "panoramic_wide",
+            "lighting": "daylight",
+            "palette": "turquoise_sand_gray",
+            "logo_placement": "lower_light_strip_original_svg",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "coastal plant panorama above spare package"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №16: не альбом и не парные продуктовые фото; не №13: не ящик в пейзаже.",
+          "risk": "Editorial illustration; actual spare parts contents and delivery method unknown; no claims about real shipment appearance. Photo reuse permission not confirmed."
+        }
+      ]
+    }
+  ],
+  "selected": null,
+  "generations": [],
+  "approved_asset": null,
+  "similarity_review": [
+    {
+      "round_id": "news-kudankulam-spares-r01",
+      "checked_fingerprints": 121,
+      "comparisons": [
+        {
+          "idea_id": "news-kudankulam-spares-r01-1",
+          "checked": 121,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 18,
+              "ids": [
+                "news-phantom-cross-astra-r01-2"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 18,
+              "ids": [
+                "news-phantom-cross-astra-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №13: открытая защитная упаковка и комплект, не деревянный ящик на фоне здания."
+        },
+        {
+          "idea_id": "news-kudankulam-spares-r01-2",
+          "checked": 121,
+          "max_axis_matches": 2,
+          "nearest": [
+            {
+              "sequence": 21,
+              "ids": [
+                "news-phantom-astra-development-r01-3"
+              ],
+              "matches": [
+                "camera_angle",
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 21,
+              "ids": [
+                "news-phantom-astra-development-g01"
+              ],
+              "matches": [
+                "camera_angle",
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №29: не большое число и не макеты объектов; метафора последовательности поставок."
+        },
+        {
+          "idea_id": "news-kudankulam-spares-r01-3",
+          "checked": 121,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-g02"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №23: не большие флаги на мачтах и не городская энергетика."
+        },
+        {
+          "idea_id": "news-kudankulam-spares-r01-4",
+          "checked": 121,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 1,
+              "ids": [
+                "news-asr-g02"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 1,
+              "ids": [
+                "news-asr-g03"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №14: не рация на местности; не №25: не противопоставление рук."
+        },
+        {
+          "idea_id": "news-kudankulam-spares-r01-5",
+          "checked": 121,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 10,
+              "ids": [
+                "news-rosseti-northwest-r01-2"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 10,
+              "ids": [
+                "news-rosseti-northwest-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №16: не альбом и не парные продуктовые фото; не №13: не ящик в пейзаже."
+        }
+      ],
+      "pairMatches": [
+        {
+          "a": 1,
+          "b": 2,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 3,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 3,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 4,
+          "b": 5,
+          "matches": 0
+        }
+      ],
+      "visual_check": "ideas only"
+    }
+  ],
+  "updated_at": "2026-12-05"
+}

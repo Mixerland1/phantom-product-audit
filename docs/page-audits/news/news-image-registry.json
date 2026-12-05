@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 30,
+    "accepted": 31,
     "confirmed": 0,
-    "active": "news-leningrad-npp2"
+    "active": "news-kudankulam-spares"
   },
   "fingerprint_columns": [
     "ids",
@@ -3484,7 +3484,7 @@
         "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/"
       ],
       "expected_asset": "assets/news/leningrad-npp2.webp",
-      "status": "selected",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-leningrad-npp2.json",
       "selected_id": "news-leningrad-npp2-r01-2",
       "used": [
@@ -3510,8 +3510,65 @@
             "МДИС"
           ],
           "stationary radio dock with plant photo"
+        ],
+        [
+          [
+            "news-leningrad-npp2-g01"
+          ],
+          "radio_docking_editorial",
+          "illustrative_fire_service_room_with_generated_plant_view",
+          "portable_radio_in_charging_dock",
+          [
+            "reference_based_plant_view",
+            "binders",
+            "branding_strip"
+          ],
+          "ready_for_operational_communication",
+          "radio_left_foreground_window_plant_background_brand_strip_lower_right",
+          "front_three_quarter",
+          "medium_environmental",
+          "natural_daylight",
+          "cool_gray_red",
+          "generated_on_radio_and_bottom_right_strip",
+          [
+            "Phantom (generated)",
+            "МДИС (generated)"
+          ],
+          "radio in dock before reference-based plant window; generated logos on radio and lower right strip"
+        ],
+        [
+          [
+            "news-leningrad-npp2-g02"
+          ],
+          "radio_docking_editorial",
+          "illustrative_fire_service_room_with_generated_plant_view",
+          "portable_radio_in_charging_dock",
+          [
+            "reference_based_plant_view",
+            "binders",
+            "branding_strip"
+          ],
+          "ready_for_operational_communication",
+          "radio_left_foreground_window_plant_background_brand_strip_lower_right",
+          "front_three_quarter",
+          "medium_environmental",
+          "natural_daylight",
+          "cool_gray_red",
+          "generated_bottom_right_strip_only",
+          [
+            "Phantom (generated)",
+            "МДИС (generated)"
+          ],
+          "unbranded radio in dock before reference-based plant window; generated logos on lower right strip"
         ]
-      ]
+      ],
+      "accepted_generation": "news-leningrad-npp2-g02",
+      "master": {
+        "path": "assets/news/leningrad-npp2.webp",
+        "git_blob_sha": null,
+        "sha256": "4c56fca80089f9cfb2903444683635a55f682b424d33b83e1589eb6df316c7cb",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     },
     {
       "sequence": 32,
@@ -3521,7 +3578,8 @@
         "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
       ],
       "expected_asset": "assets/news/kudankulam-spares.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-kudankulam-spares.json"
     },
     {
       "sequence": 33,
