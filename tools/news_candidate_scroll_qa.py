@@ -52,6 +52,8 @@ try:
                     assert page.locator(".editorial-tabs").count() == 0
                     assert page.locator(".news-hero-motion").get_attribute("aria-hidden") == "true"
                     assert page.locator(".news-hero-pulse").count() == 4
+                    assert page.locator(".news-hero-panels i").count() == 4
+                    assert page.locator(".news-hero-panels i").first.evaluate("(e)=>getComputedStyle(e).animationName") == "none"
                     assert page.locator(".news-hero-pulse").first.evaluate("(e)=>getComputedStyle(e).animationName") == "none"
                     nav = page.locator(".site-mobile-popover" if width <= 1080 else ".site-nav")
                     order = nav.evaluate("""e => Array.from(e.children).slice(0,8).map(x => (x.matches('details') ? x.querySelector('summary') : x).textContent.trim())""")
@@ -69,6 +71,7 @@ try:
                         assert nav.locator('a[href="articles.html"]').is_visible()
                     page.emulate_media(reduced_motion="no-preference")
                     assert page.locator(".news-hero-pulse").first.evaluate("(e)=>getComputedStyle(e).animationName") == "news-hero-signal"
+                    assert page.locator(".news-hero-panels i").first.evaluate("(e)=>getComputedStyle(e).animationName") == "news-hero-panel"
                     if width > 1080:
                         colors = nav.evaluate("""e => Array.from(e.children).slice(0,8).map(x=>getComputedStyle(x.matches('details')?x.querySelector('summary'):x).color)""")
                         assert colors[0] != colors[-1], colors
