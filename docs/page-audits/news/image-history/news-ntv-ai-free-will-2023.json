@@ -1,0 +1,173 @@
+{
+  "news_id": "news-ntv-ai-free-will-2023",
+  "source": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
+  "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
+  "status": "approved",
+  "rounds": [
+    {
+      "round": 1,
+      "ideas": [
+        {
+          "id": 1,
+          "title": "Развилка решений",
+          "description": "Миниатюрная металлическая роботизированная платформа перед развилкой двух одинаковых путей на матовой поверхности. Никаких стрелок, надписей или заданного правильного выбора.",
+          "fp": [
+            "physical_choice_diorama",
+            "minimal_architectural_studio",
+            "small_autonomous_robot_platform",
+            "independent_choice",
+            "symmetrical_fork_two_paths",
+            "elevated_three_quarter",
+            "wide_still_life"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Марионетка без нитей",
+          "description": "Фотореалистичный шарнирный механический манекен, над ним свободно висят оборванные нити. Без человека и театральной сцены, крупный план на холодном фоне.",
+          "fp": [
+            "mechanical_puppet_still_life",
+            "neutral_photo_studio",
+            "articulated_mechanical_puppet",
+            "autonomy_from_external_control",
+            "puppet_below_loose_threads",
+            "front_eye_level",
+            "medium_close"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Самостоятельный ход",
+          "description": "Шахматная доска с единственной металлической фигурой, поднятой миниатюрным роботизированным захватом над двумя возможными клетками. Чистая композиция, без рук людей.",
+          "fp": [
+            "robotic_chess_editorial",
+            "minimal_tabletop_studio",
+            "chess_piece_and_small_gripper",
+            "machine_decision",
+            "board_diagonal_piece_suspended",
+            "high_oblique",
+            "close"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Вне алгоритма",
+          "description": "На тёмном столе компактный оптический лабиринт, одна световая линия разделяется на несколько направлений. Физические прозрачные перегородки, без экранов и цепей.",
+          "fp": [
+            "optical_maze_still_life",
+            "dark_optical_studio",
+            "transparent_maze",
+            "alternative_computational_paths",
+            "geometric_maze_with_diverging_light",
+            "overhead",
+            "tabletop"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Машинное сознание",
+          "description": "В лабораторном натюрморте полупрозрачная физическая модель мозга и рядом компактная нейроморфная плата. Мягкое освещение, без голограмм и лица.",
+          "fp": [
+            "neuromorphic_editorial_still_life",
+            "neutral_research_lab",
+            "physical_brain_model_and_circuit",
+            "machine_cognition_question",
+            "asymmetric_brain_and_board_pair",
+            "side_three_quarter",
+            "medium_close"
+          ]
+        }
+      ],
+      "similarity_review": "Compared with accepted chip montage, chained laptop and archived digital freedom opposed hands. Concepts use distinct subjects and no people; optical maze differs from prior SIPREC beam splitter by top-down physical maze and choice metaphor. Brain model is physical rather than prior screen illustration."
+    }
+  ],
+  "selected": {
+    "round": 1,
+    "id": 2,
+    "title": "Марионетка без нитей",
+    "description": "Фотореалистичный шарнирный механический манекен, над ним свободно висят оборванные нити. Без человека и театральной сцены, крупный план на холодном фоне.",
+    "fp": [
+      "mechanical_puppet_still_life",
+      "neutral_photo_studio",
+      "articulated_mechanical_puppet",
+      "autonomy_from_external_control",
+      "puppet_below_loose_threads",
+      "front_eye_level",
+      "medium_close"
+    ],
+    "asset_binding": "Generic mechanical mannequin, no named product or logo; no external assets required."
+  },
+  "candidates": [
+    {
+      "id": "g01",
+      "generation_id": "d4d71e22-0fc6-452e-aac5-6984a7facb3e",
+      "file_id": "file_00000000b9188210bc8472df30b8591b",
+      "status": "owner_rejected",
+      "asset_bindings": [],
+      "qa": "No people, visible text or brand marks. Severed control threads and mechanical figure present. Conceptual android illustration rather than actual product photo; owner decision required. GitHub image master not imported.",
+      "fingerprint": [
+        "mechanical_puppet_editorial",
+        "dark_technology_lab",
+        "humanoid_android_and_severed_threads",
+        "autonomy_from_external_control",
+        "center_android_open_arms_under_broken_crossbar",
+        "low_angle",
+        "medium_close"
+      ],
+      "owner_feedback": "нет динамики нет интриги. не понятно что произошло"
+    },
+    {
+      "id": "g02",
+      "generation_id": "3dca061b-9fbd-4663-89bb-9e7e710e2836",
+      "file_id": "file_00000000519082109be3414422c8ccea",
+      "status": "owner_rejected",
+      "asset_bindings": [],
+      "qa": "Dynamic rupture shown, but generator substituted heavy chains for marionette threads and added AI lettering. Chains repeat previous approved illustration motif; deviation requires owner decision. No human or brand marks. No asset imported.",
+      "fingerprint": [
+        "robot_chain_break_editorial",
+        "dark_technology_environment",
+        "android_breaking_metal_chains",
+        "autonomy_from_external_control",
+        "close_profile_with_dynamic_chain_rupture",
+        "low_oblique",
+        "close"
+      ],
+      "owner_feedback": "у нас цепи были в прошлом принтскрине. это повтор"
+    },
+    {
+      "id": "g03",
+      "generation_id": "c02a1ab4-d198-4322-b00d-2b2e07bc2954",
+      "file_id": "file_00000000bf94821087797ad8fb59e589",
+      "status": "owner_accepted",
+      "asset_bindings": [],
+      "qa": "No chains or locks. Dynamic movement and broken puppet cords. Human hand (no face), AI lettering and holographic brain added by generator, deviations from brief; owner decision required. No asset imported.",
+      "fingerprint": [
+        "mechanical_puppet_editorial",
+        "dark_technology_environment",
+        "android_breaking_puppet_cords",
+        "autonomy_from_external_control",
+        "diagonal_android_reaching_from_controller_toward_light",
+        "low_oblique",
+        "medium_wide"
+      ]
+    }
+  ],
+  "revision": {
+    "candidate": "g03",
+    "brief": "Mechanical marionette actively severs thin textile puppet control cords with its own hands. Clearly visible taut cords, frayed ends separating, wooden control crossbar falling, dynamic asymmetric posture. Strictly no chains, metal links, locks, AI lettering, logos, people or screen graphics. 16:9."
+  },
+  "owner_acceptance": {
+    "message": "берем. дальше",
+    "deviation_accepted": true
+  },
+  "master": {
+    "expected_path": "assets/news/ntv-ai-free-will-2023.webp",
+    "local_path": "/mnt/data/ntv-ai-free-will-2023.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 268392,
+    "sha256": "8b9db743d0a967a1a54e6c78524f0a6ce810c8ea1b7fce421228baa767995737",
+    "expected_git_blob_sha": "6b68e6b07c97832ba887fd20791b8afde8074dbc",
+    "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
+  }
+}

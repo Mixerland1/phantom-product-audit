@@ -92,3 +92,14 @@ html[data-theme=dark] .news-hero-panels i{border-color:rgba(125,179,224,.18);bac
 .news-hero-signals{z-index:2}
 @media(max-width:650px){.news-hero-panels{left:52%;opacity:.55}.news-hero-panels i{width:90px}}
 @media(prefers-reduced-motion:reduce){.news-hero-panels i{animation:none}}
+
+/* NEWS-01: keep full adjacent news labels inside the sticky navigation grid. */
+.news-publication .news-publication-switcher .solutions-switcher-layout{min-width:0;max-width:100%}
+.news-publication .news-publication-switcher .solutions-switcher-neighbor{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.3}
+.news-publication .news-publication-switcher .solutions-switcher-toolbar{min-width:0}
+@media(min-width:481px) and (max-width:900px){
+ .news-publication .news-publication-switcher .solutions-switcher-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:8px 12px;padding:8px 0}
+ .news-publication .news-publication-switcher .solutions-switcher-toolbar{grid-column:1/-1;grid-row:1;justify-self:center}
+ .news-publication .news-publication-switcher .solutions-switcher-neighbor--previous{grid-column:1;grid-row:2;justify-self:start;text-align:left}
+ .news-publication .news-publication-switcher .solutions-switcher-neighbor--next{grid-column:2;grid-row:2;justify-self:end;text-align:right}
+}

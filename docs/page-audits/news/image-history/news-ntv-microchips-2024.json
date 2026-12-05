@@ -1,0 +1,133 @@
+{
+  "news_id": "news-ntv-microchips-2024",
+  "source": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
+  "source_status": "owner confirmed title/date/participation; playback not independently verified",
+  "status": "approved",
+  "rounds": [
+    {
+      "round": 1,
+      "ideas": [
+        {
+          "id": 1,
+          "title": "Кремниевая пластина",
+          "description": "Большая радужная кремниевая пластина в кассете в чистой комнате, за ней мягко размытые установки. Фокус на реальном материале производства, без изображения конкретного завода.",
+          "fp": [
+            "wafer_cleanroom_photo",
+            "generic_semiconductor_cleanroom",
+            "silicon_wafer",
+            "semiconductor_fabrication",
+            "single_wafer_foreground_production_depth",
+            "low_oblique",
+            "medium_close"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "От кристалла к устройству",
+          "description": "На графитовом лабораторном столе открытый корпус микросхемы с кристаллом, рядом законченный микрочип и небольшой фрагмент платы; единая предметная композиция, вид сверху.",
+          "fp": [
+            "semiconductor_workbench_flatlay",
+            "neutral_electronics_lab",
+            "exposed_die_and_packaged_chip",
+            "manufacturing_chain",
+            "diagonal_three_stage_material_sequence",
+            "overhead",
+            "tabletop_macro"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Точность производства",
+          "description": "Крупный план оптического измерительного прибора над кремниевой пластиной, холодный свет, резкость на линии измерения. Без лазерного шоу и выдуманных показаний.",
+          "fp": [
+            "metrology_machine_photo",
+            "generic_semiconductor_metrology_lab",
+            "optical_metrology_head",
+            "manufacturing_precision",
+            "instrument_above_horizontal_wafer",
+            "side_macro",
+            "close"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Рынок микроэлектроники",
+          "description": "Микрочип в центре цельного фотоколлажа, на заднем плане реальные по характеру, но не конкретные производственные, транспортные и вычислительные среды. Мягкое соединение планов без карт и графиков.",
+          "fp": [
+            "industrial_application_photomontage",
+            "generic_industrial_technology_context",
+            "packaged_microchip",
+            "semiconductor_market_applications",
+            "central_chip_blended_industrial_background",
+            "frontal_composite",
+            "wide"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Архитектура микрочипа",
+          "description": "Фотореалистичный экстремальный макрокадр поверхности кремниевого кристалла; геометрические дорожки, золотистые контакты и сине-серые отражения. Без видимых брендов и фантастических схем.",
+          "fp": [
+            "silicon_die_macro_photo",
+            "neutral_macro_studio",
+            "silicon_die_microstructure",
+            "chip_design_complexity",
+            "edge_to_edge_geometric_die_pattern",
+            "oblique_macro",
+            "extreme_closeup"
+          ]
+        }
+      ],
+      "similarity_review": "Compared against all original registry used fingerprints. Chip die/wafer subjects differ from registered three expansion boards; no map, scales, generic TV panel, server, or headphones. Concepts differ by setting, framing and narrative. No new asset bindings required for unbranded conceptual scenes."
+    }
+  ],
+  "selected": {
+    "round": 1,
+    "id": 4,
+    "title": "Рынок микроэлектроники",
+    "description": "Микрочип в центре цельного фотоколлажа, на заднем плане реальные по характеру, но не конкретные производственные, транспортные и вычислительные среды. Мягкое соединение планов без карт и графиков.",
+    "fp": [
+      "industrial_application_photomontage",
+      "generic_industrial_technology_context",
+      "packaged_microchip",
+      "semiconductor_market_applications",
+      "central_chip_blended_industrial_background",
+      "frontal_composite",
+      "wide"
+    ],
+    "asset_binding": "No named physical equipment, persons or logos; generic neutral editorial illustration."
+  },
+  "candidates": [
+    {
+      "id": "g01",
+      "generation_id": "a9413d15-e036-43c8-8a5d-3ccf829446dd",
+      "file_id": "file_0000000022d08210b5f14e36aebb8821",
+      "status": "owner_accepted",
+      "asset_bindings": [],
+      "qa": "No people, logo or text; visible map and glowing circuit traces depart from selected neutral no-map concept; owner decision required. GitHub image master not imported.",
+      "fingerprint": [
+        "industrial_application_photomontage",
+        "generic_industrial_technology_context",
+        "packaged_microchip_and_glowing_map",
+        "semiconductor_market_applications",
+        "central_chip_radial_sector_panels",
+        "front_oblique",
+        "wide"
+      ]
+    }
+  ],
+  "owner_acceptance": {
+    "message": "годится. дальше",
+    "map_deviation_accepted": true
+  },
+  "master": {
+    "expected_path": "assets/news/ntv-microchips-2024.webp",
+    "local_path": "/mnt/data/ntv-microchips-2024.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 258832,
+    "sha256": "4a0a14d5127f5bc9c22a39dfe9b9db958fe789c3f0dce90afbfcac174ac3a227",
+    "expected_git_blob_sha": "450e42d9d3e3f4f1416f09ead7184c823a069e88",
+    "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
+  }
+}

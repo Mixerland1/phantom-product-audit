@@ -12,7 +12,7 @@
     "internalLinks": [
       "news-voip-trial.html",
       "news.html#news-rosseti-northwest",
-      "news-rosseti-inspection.html"
+      "news-ntv-ai-ban-2024.html"
     ],
     "title": "64 комплекта Фантом для МЭС Северо-Запада – МДИС",
     "description": "МЭС Северо-Запада закупили 64 комплекта МЦКРС «Фантом» с Astra Linux и PostgreSQL. Поставка МДИС для филиала ПАО «Россети».",
@@ -36,7 +36,7 @@
     "intent": "Фантом аттестация Россети; инспекционная проверка",
     "cta": "Все новости / предыдущая / следующая",
     "internalLinks": [
-      "news-rosseti-northwest.html",
+      "news-ntv-ai-ban-2024.html",
       "news.html#news-rosseti-inspection",
       "news-novovoronezh-npp.html"
     ],
@@ -140,7 +140,7 @@
     "internalLinks": [
       "news-rosneft-vankor.html",
       "news.html#news-phantom-52",
-      "news-rostov-cross-2023.html"
+      "news-ntv-microchips-2024.html"
     ],
     "title": "Релиз Фантом 5.2 для Astra Linux 1.7.5 – МДИС",
     "description": "В июне 2024 года МДИС выпустила ПО «Фантом» 5.2 для Astra Linux 1.7.5 с ядром 5.15.0-83 и предложила тестовую эксплуатацию.",
@@ -162,7 +162,7 @@
     "intent": "Phantom Cross Ростовская АЭС; Astra Linux; поставка 2023",
     "cta": "Все новости / предыдущая / следующая",
     "internalLinks": [
-      "news-phantom-52.html",
+      "news-ntv-microchips-2024.html",
       "news.html#news-rostov-cross-2023",
       "news-kursk-npp2.html"
     ],
@@ -216,7 +216,7 @@
     "internalLinks": [
       "news-kursk-npp2.html",
       "news.html#news-phantom-cross-astra",
-      "news-radioelectronic-registry.html"
+      "news-ntv-ai-free-will-2023.html"
     ],
     "title": "Выпуск Phantom Cross для Astra Linux и PostgreSQL – МДИС",
     "description": "МДИС выпустила ПО Phantom Cross для Astra Linux с PostgreSQL из репозитория ОС. Клиентам предложена тестовая эксплуатация.",
@@ -239,7 +239,7 @@
     "intent": "Фантом; реестр радиоэлектронной продукции; Минпромторг",
     "cta": "Все новости / предыдущая / следующая",
     "internalLinks": [
-      "news-phantom-cross-astra.html",
+      "news-ntv-ai-free-will-2023.html",
       "news.html#news-radioelectronic-registry",
       "news-production-confirmation.html"
     ],
@@ -268,7 +268,7 @@
     "internalLinks": [
       "news-radioelectronic-registry.html",
       "news.html#news-production-confirmation",
-      "news-phantom-astra-development.html"
+      "news-ntv-infosec-2022.html"
     ],
     "title": "Минпромторг подтвердил российское производство Фантом – МДИС",
     "description": "В октябре 2022 года МДИС сообщила о заключении Минпромторга по подтверждению производства МЦКРС «Фантом» в России по постановлению №719.",
@@ -292,7 +292,7 @@
     "intent": "перевод Фантом на Astra Linux; PostgreSQL; российская платформа",
     "cta": "Все новости / предыдущая / следующая",
     "internalLinks": [
-      "news-production-confirmation.html",
+      "news-ntv-infosec-2022.html",
       "news.html#news-phantom-astra-development",
       "news-selective-upgrade.html"
     ],
@@ -449,9 +449,10 @@
     "indexability": "noindex,nofollow",
     "sources": [
       "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/",
-      "https://www.youtube.com/watch?v=SDRRFLA4Hcg"
+      "https://www.youtube.com/watch?v=SDRRFLA4Hcg",
+      "https://rutube.ru/video/5f8a633585a909d5248c7089eb19b49a/"
     ],
-    "editorialNote": "Выпуск и 6 фрагментов ведут к одному недоступному для проверки video ID (возможные таймкоды не получены). Исходная страница сохранена как единственная контекстная ссылка, выводы эксперта не выдуманы.",
+    "editorialNote": "Выпуск и 6 фрагментов ведут к одному недоступному для проверки video ID (возможные таймкоды не получены). Исходная страница сохранена как единственная контекстная ссылка, выводы эксперта не выдуманы. Плеер добавлен в тестовую страницу; воспроизведение и права не подтверждены. Обновление 05.12.2026: запуск встроенного плеера подтверждён в Chromium, Actions 47556727620 (6/6). Ранее записанные ограничения воспроизведения заменены этим результатом только в части запуска; права, исходные клипы, полный просмотр и CSP стенда остаются отдельными проверками.",
     "ownerConfirmedVideo": {
       "url": "https://rutube.ru/video/5f8a633585a909d5248c7089eb19b49a/",
       "episodeDate": "2020-10-21",
@@ -480,9 +481,10 @@
     "indexability": "noindex,nofollow",
     "sources": [
       "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/",
-      "https://www.youtube.com/watch?v=qErDfvRC9-I"
+      "https://www.youtube.com/watch?v=qErDfvRC9-I",
+      "https://rutube.ru/video/644d1d07d522789005130796a7370e57/"
     ],
-    "editorialNote": "8 фрагментов недоступны для проверки playback; сохранена исходная подборка, прогнозы не выдаются за сбывшиеся."
+    "editorialNote": "8 фрагментов недоступны для проверки playback; сохранена исходная подборка, прогнозы не выдаются за сбывшиеся. Плеер добавлен в тестовую страницу; воспроизведение и права не подтверждены. Обновление 05.12.2026: запуск встроенного плеера подтверждён в Chromium, Actions 47556727620 (6/6). Ранее записанные ограничения воспроизведения заменены этим результатом только в части запуска; права, исходные клипы, полный просмотр и CSP стенда остаются отдельными проверками."
   },
   {
     "id": "news-yarovaya-2018",

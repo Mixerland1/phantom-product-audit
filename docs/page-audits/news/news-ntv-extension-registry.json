@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "baseline": "83b9f250be44373553af884a8b208810872a9ab2",
+  "scope": "Дополнительные эфиры НТВ, отдельно от 33 принятых архивных иллюстраций",
+  "progress": {
+    "accepted": 4,
+    "total": 4,
+    "active": null,
+    "remote_verified": 4
+  },
+  "owner_rules": {
+    "no_people": true,
+    "no_fake_studio": true,
+    "neutral_unbranded_topic_collage": true,
+    "aspect_ratio": "16:9",
+    "no_overlay_text": true,
+    "one_candidate_after_selection": true,
+    "original_33_unchanged": true
+  },
+  "queue": [
+    {
+      "news_id": "news-ntv-microchips-2024",
+      "episode_date": "2024-05-16",
+      "source_url": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
+      "source_status": "owner confirmed title/date/participation; playback not independently verified",
+      "status": "approved",
+      "history": "image-history/news-ntv-microchips-2024.json",
+      "selected_id": 4,
+      "candidate_id": "g01",
+      "master": {
+        "expected_path": "assets/news/ntv-microchips-2024.webp",
+        "local_path": "/mnt/data/ntv-microchips-2024.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 258832,
+        "sha256": "4a0a14d5127f5bc9c22a39dfe9b9db958fe789c3f0dce90afbfcac174ac3a227",
+        "expected_git_blob_sha": "450e42d9d3e3f4f1416f09ead7184c823a069e88",
+        "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
+      }
+    },
+    {
+      "news_id": "news-ntv-ai-ban-2024",
+      "episode_date": "2024-12-19",
+      "source_url": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
+      "source_status": "RUTUBE programme channel title and description confirm 19.12.2024 and Shurunov as sceptic; playback not verified",
+      "status": "approved",
+      "history": "image-history/news-ntv-ai-ban-2024.json",
+      "selected_id": "owner-01",
+      "candidate_id": "g01",
+      "master": {
+        "expected_path": "assets/news/ntv-ai-ban-2024.webp",
+        "local_path": "/mnt/data/ntv-ai-ban-2024.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 163248,
+        "sha256": "740382cf71c833ec7f2a7e98c811be31fab8d69fe45d1fa3b47feeadf5fd95c0",
+        "expected_git_blob_sha": "706ba3118bb93fbeeec6390f1b5b270df21069f0",
+        "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
+      }
+    },
+    {
+      "news_id": "news-ntv-ai-free-will-2023",
+      "episode_date": "2023-05-18",
+      "source_url": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
+      "status": "approved",
+      "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
+      "history": "image-history/news-ntv-ai-free-will-2023.json",
+      "selected_id": 2,
+      "candidate_id": "g03",
+      "master": {
+        "expected_path": "assets/news/ntv-ai-free-will-2023.webp",
+        "local_path": "/mnt/data/ntv-ai-free-will-2023.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 268392,
+        "sha256": "8b9db743d0a967a1a54e6c78524f0a6ce810c8ea1b7fce421228baa767995737",
+        "expected_git_blob_sha": "6b68e6b07c97832ba887fd20791b8afde8074dbc",
+        "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
+      }
+    },
+    {
+      "news_id": "news-ntv-infosec-2022",
+      "episode_date": "2022-06-30",
+      "source_url": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/",
+      "status": "approved",
+      "source_status": "RUTUBE description confirms episode 30.06.2022 and participant as sceptic; uploader xCoder not verified official. Official/authorized video still needed for embed.",
+      "history": "image-history/news-ntv-infosec-2022.json",
+      "selected_id": 5,
+      "candidate_id": "g01",
+      "master": {
+        "expected_path": "assets/news/ntv-infosec-2022.webp",
+        "local_path": "/mnt/data/ntv-infosec-2022.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 238886,
+        "sha256": "d431e8f3b3310cb5984e4a2da61c9b44d9b04381e70eda296dfb536953098a3b",
+        "expected_git_blob_sha": "72d07896bf37d29a41a353bb21e2aaeb0a683ba1",
+        "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
+      }
+    }
+  ],
+  "rejected_previous": "Four generic fictional studio scenes rejected; do not use or regenerate this visual formula.",
+  "integration_status": "37 local pages and cards; six RUTUBE embeds startup verified; 296 article browser cases PASS at ed4d73719710fdeeaf996b00a606e325bf11a998; rights, deployed CSP, visual review and release pending",
+  "videos": [
+    {
+      "id": "news-ntv-internet-future",
+      "url": "https://rutube.ru/video/644d1d07d522789005130796a7370e57/",
+      "embed": "https://rutube.ru/play/embed/644d1d07d522789005130796a7370e57/",
+      "status": "preview_startup_playback_verified; rights and deployed CSP pending",
+      "playbackEvidence": {
+        "run": 47556727620,
+        "checkout": "6c7bfa844407b00a8dfeb8d980b0f7d388753b5e",
+        "result": "PASS startup >=5 seconds; not full-duration verification"
+      }
+    },
+    {
+      "id": "news-ntv-digital-freedom",
+      "url": "https://rutube.ru/video/5f8a633585a909d5248c7089eb19b49a/",
+      "embed": "https://rutube.ru/play/embed/5f8a633585a909d5248c7089eb19b49a/",
+      "status": "preview_startup_playback_verified; rights and deployed CSP pending",
+      "playbackEvidence": {
+        "run": 47556727620,
+        "checkout": "6c7bfa844407b00a8dfeb8d980b0f7d388753b5e",
+        "result": "PASS startup >=5 seconds; not full-duration verification"
+      }
+    },
+    {
+      "id": "news-ntv-microchips-2024",
+      "url": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
+      "embed": "https://rutube.ru/play/embed/576d73c0c33d05cf283a2ded413b52ac/",
+      "status": "preview_startup_playback_verified; rights and deployed CSP pending",
+      "playbackEvidence": {
+        "run": 47556727620,
+        "checkout": "6c7bfa844407b00a8dfeb8d980b0f7d388753b5e",
+        "result": "PASS startup >=5 seconds; not full-duration verification"
+      }
+    },
+    {
+      "id": "news-ntv-ai-ban-2024",
+      "url": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
+      "embed": "https://rutube.ru/play/embed/e39b45edd63a2a7851679f43f8c9e668/",
+      "status": "preview_startup_playback_verified; rights and deployed CSP pending",
+      "playbackEvidence": {
+        "run": 47556727620,
+        "checkout": "6c7bfa844407b00a8dfeb8d980b0f7d388753b5e",
+        "result": "PASS startup >=5 seconds; not full-duration verification"
+      }
+    },
+    {
+      "id": "news-ntv-ai-free-will-2023",
+      "url": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
+      "embed": "https://rutube.ru/play/embed/531895fb51065dd07cda394e4034cc7b/",
+      "status": "preview_startup_playback_verified; rights and deployed CSP pending",
+      "playbackEvidence": {
+        "run": 47556727620,
+        "checkout": "6c7bfa844407b00a8dfeb8d980b0f7d388753b5e",
+        "result": "PASS startup >=5 seconds; not full-duration verification"
+      }
+    },
+    {
+      "id": "news-ntv-infosec-2022",
+      "url": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/",
+      "embed": "https://rutube.ru/play/embed/407daf7af94665f122770f736600b80b/",
+      "status": "preview_startup_playback_verified; rights and deployed CSP pending",
+      "playbackEvidence": {
+        "run": 47556727620,
+        "checkout": "6c7bfa844407b00a8dfeb8d980b0f7d388753b5e",
+        "result": "PASS startup >=5 seconds; not full-duration verification"
+      }
+    }
+  ]
+}

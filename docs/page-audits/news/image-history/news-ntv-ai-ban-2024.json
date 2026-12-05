@@ -1,0 +1,134 @@
+{
+  "news_id": "news-ntv-ai-ban-2024",
+  "source": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
+  "source_status": "RUTUBE programme channel title and description confirm 19.12.2024 and Shurunov as sceptic; playback not verified",
+  "status": "approved",
+  "rounds": [
+    {
+      "round": 1,
+      "ideas": [
+        {
+          "id": 1,
+          "title": "Красный выключатель",
+          "description": "На лабораторном столе компактный вычислительный модуль, рядом крупный физический аварийный выключатель под прозрачной крышкой. Символ контроля над ИИ.",
+          "fp": [
+            "industrial_control_still_life",
+            "electronics_lab",
+            "emergency_stop_switch",
+            "human_control_of_ai",
+            "switch_foreground_compute_module_rear",
+            "low_side",
+            "close"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Граница дозволенного",
+          "description": "Ряд тонких световых дорожек на матовой поверхности упирается в непрозрачный красный барьер. Фотография физической инсталляции, без карт и текста.",
+          "fp": [
+            "physical_light_installation",
+            "minimal_gallery",
+            "light_tracks_and_barrier",
+            "limits_of_ai",
+            "parallel_tracks_blocked_by_transverse_barrier",
+            "low_frontal",
+            "medium"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "ИИ под контролем",
+          "description": "Открытый ноутбук с абстрактной нейросетевой визуализацией рядом с закрытым бумажным сводом правил, без читаемых надписей. Сдержанный офисный натюрморт.",
+          "fp": [
+            "regulation_desk_photo",
+            "neutral_office",
+            "laptop_and_rulebook",
+            "technology_governance",
+            "asymmetric_two_objects",
+            "overhead",
+            "tabletop"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Робот за стеклом",
+          "description": "Промышленная роботизированная рука остановлена за прозрачным защитным ограждением. Пустой производственный участок, отражения и дневной свет.",
+          "fp": [
+            "robotics_environment_photo",
+            "industrial_test_cell",
+            "stationary_robot_arm",
+            "regulated_autonomy",
+            "arm_behind_safety_glass",
+            "side_eye_level",
+            "wide"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Разомкнутая цепь",
+          "description": "Макро реального электрического разъединителя с видимым зазором между контактами. Холодный металл, один красный акцент. Метафора ограничения работы системы.",
+          "fp": [
+            "electrical_macro_photo",
+            "electrical_test_bench",
+            "open_circuit_disconnect",
+            "interrupted_operation",
+            "separated_contacts_with_gap",
+            "oblique_macro",
+            "extreme_closeup"
+          ]
+        }
+      ],
+      "similarity_review": "Compared with prior registry fingerprints and accepted chip composition: no repeated map/chip-centered montage, scales, opposed human/robot hands, server rack or studio participants. Generic objects, no logos or named product."
+    }
+  ],
+  "selected": {
+    "round": 1,
+    "id": "owner-01",
+    "title": "ИИ под замком",
+    "description": "Открытый ноутбук с абстрактной визуализацией нейросети на экране, корпус и экран опутаны массивной стальной цепью, крупный навесной замок на переднем плане. Фотореалистичный предметный кадр, без текста, людей и брендов.",
+    "fp": [
+      "chained_laptop_editorial_still_life",
+      "neutral_dark_technology_studio",
+      "open_laptop_wrapped_in_chain_and_large_padlock",
+      "restriction_of_ai",
+      "single_laptop_center_chain_lock_foreground",
+      "front_three_quarter",
+      "medium_close"
+    ],
+    "asset_binding": "Generic unbranded objects only; no external assets required.",
+    "similarity_review": "Distinct physical restraint metaphor and chained laptop composition; not the previous chip montage or archived digital freedom hand scene."
+  },
+  "candidates": [
+    {
+      "id": "g01",
+      "generation_id": "42d8c687-9579-4c41-bf59-7565eb398b0f",
+      "file_id": "file_0000000014c08210b5cb71f6ab8ebd9e",
+      "status": "owner_accepted",
+      "asset_bindings": [],
+      "qa": "No people or brand marks. Large lock and chains present. Generator added AI lettering and legal props; owner decision required. GitHub image master not imported.",
+      "fingerprint": [
+        "chained_laptop_editorial_still_life",
+        "dark_technology_desk",
+        "open_laptop_wrapped_in_chain_and_large_padlock",
+        "restriction_of_ai",
+        "laptop_left_lock_foreground_gavel_right",
+        "front_three_quarter",
+        "medium_close"
+      ]
+    }
+  ],
+  "owner_acceptance": {
+    "message": "да. берем. следующий",
+    "deviation_accepted": true
+  },
+  "master": {
+    "expected_path": "assets/news/ntv-ai-ban-2024.webp",
+    "local_path": "/mnt/data/ntv-ai-ban-2024.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 163248,
+    "sha256": "740382cf71c833ec7f2a7e98c811be31fab8d69fe45d1fa3b47feeadf5fd95c0",
+    "expected_git_blob_sha": "706ba3118bb93fbeeec6390f1b5b270df21069f0",
+    "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
+  }
+}

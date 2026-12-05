@@ -3,9 +3,9 @@
   "baselineMain": "11f5f2857b94a06a50f6ed2e4de84c323a698c9e",
   "newsBlob": "e793d21163f4b9fa38aadb07ba19bc6c8c31e2ec",
   "sourceAudit": "docs/page-audits/news/2026-12-03-67db4c2.md",
-  "routeStatus": "ALL_33_LOCAL_ARTICLES_IMPLEMENTED_PENDING_QA",
-  "sortStatus": "OWNER_APPROVED_CHRONOLOGICAL_DESCENDING",
-  "imageSpecStatus": "APPROVED_REMOTE_VERIFIED_ALL_33",
+  "routeStatus": "ALL_37_LOCAL_ARTICLES_IMPLEMENTED_PENDING_QA",
+  "sortStatus": "ORIGINAL_33_OWNER_APPROVED_PLUS_4_BROADCAST_DATES_DESCENDING",
+  "imageSpecStatus": "APPROVED_REMOTE_VERIFIED_ALL_37",
   "records": [
     {
       "sequence": 1,
@@ -309,6 +309,38 @@
     },
     {
       "sequence": 11,
+      "sourceId": "NTV-EXT-2",
+      "anchor": "news-ntv-ai-ban-2024",
+      "title": "Искусственный интеллект запретят?",
+      "dateLabel": "19 декабря",
+      "publicationYear": 2024,
+      "datePrecision": "EPISODE_DATE_EDITORIAL_ARCHIVE",
+      "legacyUrls": [],
+      "previewHtml": "news-ntv-ai-ban-2024.html",
+      "assetMaster": "assets/news/ntv-ai-ban-2024.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Ноутбук с цепями, замком и судейским молотком",
+      "sceneStatus": "OWNER_ACCEPTED",
+      "imageSha256": "740382cf71c833ec7f2a7e98c811be31fab8d69fe45d1fa3b47feeadf5fd95c0",
+      "imageGitBlobSha": "706ba3118bb93fbeeec6390f1b5b270df21069f0",
+      "imageBytes": 163248,
+      "imageAlt": "Ноутбук с цепями, замком и судейским молотком",
+      "acceptedGeneration": "news-ntv-ai-ban-2024-g01",
+      "estimatedPublicationYear": 2024,
+      "yearEvidence": "Дата эфира, не дата публикации старого сайта. Описание RUTUBE подтверждает название, дату, участника и роль; воспроизведение не проверено.",
+      "sourceSequence": null,
+      "approvedPublicationDate": "2024-12-19",
+      "fullPageStatus": "IMPLEMENTED_PENDING_RUNTIME_QA",
+      "sourceUrls": [
+        "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/"
+      ],
+      "videoUrl": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/"
+    },
+    {
+      "sequence": 12,
       "sourceId": "N11",
       "anchor": "news-rosseti-inspection",
       "title": "Проверка МЦКРС «Фантом» для «Россетей»",
@@ -338,7 +370,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 12,
+      "sequence": 13,
       "sourceId": "N12",
       "anchor": "news-novovoronezh-npp",
       "title": "Модернизация системы записи на Нововоронежской АЭС",
@@ -368,7 +400,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 13,
+      "sequence": 14,
       "sourceId": "N13",
       "anchor": "news-rostov-npp-supply",
       "title": "Поставка оборудования для Ростовской АЭС",
@@ -398,7 +430,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 14,
+      "sequence": 15,
       "sourceId": "N14",
       "anchor": "news-rosneft-vankor",
       "title": "Поставка «Фантома» на объекты «Роснефти»",
@@ -429,7 +461,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 15,
+      "sequence": 16,
       "sourceId": "N15",
       "anchor": "news-phantom-52",
       "title": "Выпуск ПО «Фантом» 5.2 для Astra Linux",
@@ -459,7 +491,39 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 16,
+      "sequence": 17,
+      "sourceId": "NTV-EXT-1",
+      "anchor": "news-ntv-microchips-2024",
+      "title": "Россия завоюет рынок микрочипов?",
+      "dateLabel": "16 мая",
+      "publicationYear": 2024,
+      "datePrecision": "EPISODE_DATE_EDITORIAL_ARCHIVE",
+      "legacyUrls": [],
+      "previewHtml": "news-ntv-microchips-2024.html",
+      "assetMaster": "assets/news/ntv-microchips-2024.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Микрочип с контуром России на фоне промышленности и транспорта",
+      "sceneStatus": "OWNER_ACCEPTED",
+      "imageSha256": "4a0a14d5127f5bc9c22a39dfe9b9db958fe789c3f0dce90afbfcac174ac3a227",
+      "imageGitBlobSha": "450e42d9d3e3f4f1416f09ead7184c823a069e88",
+      "imageBytes": 258832,
+      "imageAlt": "Микрочип с контуром России на фоне промышленности и транспорта",
+      "acceptedGeneration": "news-ntv-microchips-2024-g01",
+      "estimatedPublicationYear": 2024,
+      "yearEvidence": "Дата эфира, не дата публикации старого сайта. Название, дата и участие подтверждены владельцем; независимое открытие видео не удалось.",
+      "sourceSequence": null,
+      "approvedPublicationDate": "2024-05-16",
+      "fullPageStatus": "IMPLEMENTED_PENDING_RUNTIME_QA",
+      "sourceUrls": [
+        "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/"
+      ],
+      "videoUrl": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/"
+    },
+    {
+      "sequence": 18,
       "sourceId": "N16",
       "anchor": "news-rostov-cross-2023",
       "title": "Поставка Phantom Cross на Ростовскую АЭС",
@@ -489,7 +553,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 17,
+      "sequence": 19,
       "sourceId": "N17",
       "anchor": "news-kursk-npp2",
       "title": "Поставка на Курскую АЭС-2",
@@ -519,7 +583,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 18,
+      "sequence": 20,
       "sourceId": "N18",
       "anchor": "news-phantom-cross-astra",
       "title": "Выпуск ПО «Фантом» (Cross) под Astra Linux",
@@ -549,7 +613,39 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 19,
+      "sequence": 21,
+      "sourceId": "NTV-EXT-3",
+      "anchor": "news-ntv-ai-free-will-2023",
+      "title": "Искусственный интеллект обретёт свободу воли?",
+      "dateLabel": "18 мая",
+      "publicationYear": 2023,
+      "datePrecision": "EPISODE_DATE_EDITORIAL_ARCHIVE",
+      "legacyUrls": [],
+      "previewHtml": "news-ntv-ai-free-will-2023.html",
+      "assetMaster": "assets/news/ntv-ai-free-will-2023.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Робот освобождается от оборванных нитей марионетки",
+      "sceneStatus": "OWNER_ACCEPTED",
+      "imageSha256": "8b9db743d0a967a1a54e6c78524f0a6ce810c8ea1b7fce421228baa767995737",
+      "imageGitBlobSha": "6b68e6b07c97832ba887fd20791b8afde8074dbc",
+      "imageBytes": 268392,
+      "imageAlt": "Робот освобождается от оборванных нитей марионетки",
+      "acceptedGeneration": "news-ntv-ai-free-will-2023-g03",
+      "estimatedPublicationYear": 2023,
+      "yearEvidence": "Дата эфира, не дата публикации старого сайта. Описание RUTUBE подтверждает название, дату и роль; публикация стороннего аккаунта, права требуют проверки.",
+      "sourceSequence": null,
+      "approvedPublicationDate": "2023-05-18",
+      "fullPageStatus": "IMPLEMENTED_PENDING_RUNTIME_QA",
+      "sourceUrls": [
+        "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/"
+      ],
+      "videoUrl": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/"
+    },
+    {
+      "sequence": 22,
       "sourceId": "N19",
       "anchor": "news-radioelectronic-registry",
       "title": "«Фантом» включён в реестр радиоэлектронной продукции",
@@ -579,7 +675,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 20,
+      "sequence": 23,
       "sourceId": "N20",
       "anchor": "news-production-confirmation",
       "title": "Заключение Минпромторга о подтверждении производства",
@@ -609,7 +705,39 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 21,
+      "sequence": 24,
+      "sourceId": "NTV-EXT-4",
+      "anchor": "news-ntv-infosec-2022",
+      "title": "Наука сделает информационную безопасность абсолютной?",
+      "dateLabel": "30 июня",
+      "publicationYear": 2022,
+      "datePrecision": "EPISODE_DATE_EDITORIAL_ARCHIVE",
+      "legacyUrls": [],
+      "previewHtml": "news-ntv-infosec-2022.html",
+      "assetMaster": "assets/news/ntv-infosec-2022.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Массивная дверь защищённого хранилища данных со светом из проёма",
+      "sceneStatus": "OWNER_ACCEPTED",
+      "imageSha256": "d431e8f3b3310cb5984e4a2da61c9b44d9b04381e70eda296dfb536953098a3b",
+      "imageGitBlobSha": "72d07896bf37d29a41a353bb21e2aaeb0a683ba1",
+      "imageBytes": 238886,
+      "imageAlt": "Массивная дверь защищённого хранилища данных со светом из проёма",
+      "acceptedGeneration": "news-ntv-infosec-2022-g01",
+      "estimatedPublicationYear": 2022,
+      "yearEvidence": "Дата эфира, не дата публикации старого сайта. Описание RUTUBE подтверждает название, дату и роль; публикация стороннего аккаунта, права требуют проверки.",
+      "sourceSequence": null,
+      "approvedPublicationDate": "2022-06-30",
+      "fullPageStatus": "IMPLEMENTED_PENDING_RUNTIME_QA",
+      "sourceUrls": [
+        "https://rutube.ru/video/407daf7af94665f122770f736600b80b/"
+      ],
+      "videoUrl": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/"
+    },
+    {
+      "sequence": 25,
       "sourceId": "N21",
       "anchor": "news-phantom-astra-development",
       "title": "Начало перевода ПО «Фантом» на Astra Linux",
@@ -639,7 +767,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 22,
+      "sequence": 26,
       "sourceId": "N29",
       "anchor": "news-selective-upgrade",
       "title": "Комплексное обновление селективной системы записи",
@@ -669,7 +797,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 23,
+      "sequence": 27,
       "sourceId": "N30",
       "anchor": "news-rosseti-east-training",
       "title": "Обучение службы эксплуатации МЭС Востока",
@@ -699,7 +827,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 24,
+      "sequence": 28,
       "sourceId": "N22",
       "anchor": "news-dgk-training",
       "title": "Выездной практикум для Дальневосточной генерирующей компании",
@@ -729,7 +857,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 25,
+      "sequence": 29,
       "sourceId": "N23",
       "anchor": "news-rosseti-recommendation",
       "title": "«Фантом» рекомендован для объектов «Россетей»",
@@ -759,7 +887,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 26,
+      "sequence": 30,
       "sourceId": "N24",
       "anchor": "news-rzd-project",
       "title": "Проект МДИС для Куйбышевской железной дороги",
@@ -789,7 +917,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 27,
+      "sequence": 31,
       "sourceId": "N25",
       "anchor": "news-ntv-digital-freedom",
       "title": "«Цифровой мир лишит нас свободы и воли?» – обсуждение на НТВ",
@@ -816,10 +944,11 @@
       "yearEvidence": "Эфир 21.10.2020. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 25,
       "approvedPublicationDate": "2020-11-10",
-      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA",
+      "videoUrl": "https://rutube.ru/video/5f8a633585a909d5248c7089eb19b49a/"
     },
     {
-      "sequence": 28,
+      "sequence": 32,
       "sourceId": "N26",
       "anchor": "news-ntv-internet-future",
       "title": "Сотрудник МДИС выступил экспертом на НТВ",
@@ -846,10 +975,11 @@
       "yearEvidence": "Эфир 03.09.2020. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 26,
       "approvedPublicationDate": "2020-10-20",
-      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA",
+      "videoUrl": "https://rutube.ru/video/644d1d07d522789005130796a7370e57/"
     },
     {
-      "sequence": 29,
+      "sequence": 33,
       "sourceId": "N27",
       "anchor": "news-yarovaya-2018",
       "title": "Закон Яровой вступает в силу",
@@ -879,7 +1009,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 30,
+      "sequence": 34,
       "sourceId": "N28",
       "anchor": "news-software-registry",
       "title": "ПО «Фантом» включено в Единый реестр российского ПО",
@@ -909,7 +1039,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 31,
+      "sequence": 35,
       "sourceId": "N32",
       "anchor": "news-leningrad-npp2",
       "title": "Поставка станции записи на Ленинградскую АЭС-2",
@@ -939,7 +1069,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 32,
+      "sequence": 36,
       "sourceId": "N33",
       "anchor": "news-kudankulam-spares",
       "title": "Поставка ЗИП на АЭС «Куданкулам»",
@@ -969,7 +1099,7 @@
       "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
-      "sequence": 33,
+      "sequence": 37,
       "sourceId": "N34",
       "anchor": "news-mosenergo-history",
       "title": "Более пяти лет эксплуатации «Фантома» в «Мосэнерго»",
@@ -1002,5 +1132,6 @@
   "imageCreationSkill": ".agents/skills/phantom-news-image-creator/SKILL.md",
   "imageRegistry": "docs/page-audits/news/news-image-registry.json",
   "sceneStatus": "UNSELECTED_SEED_ONLY",
-  "logoPolicy": "Verified relevant company/product marks strongly preferred where appropriate and permitted; no fabricated marks or documentary attribution. See skill; overrides prior generic no-logo seed wording."
+  "logoPolicy": "Verified relevant company/product marks strongly preferred where appropriate and permitted; no fabricated marks or documentary attribution. See skill; overrides prior generic no-logo seed wording.",
+  "extensionRegistry": "docs/page-audits/news/news-ntv-extension-registry.json"
 }
