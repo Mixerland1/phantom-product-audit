@@ -2,7 +2,7 @@
   "news_id": "news-ntv-microchips-2024",
   "source": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
   "source_status": "owner confirmed title/date/participation; playback not independently verified",
-  "status": "selected",
+  "status": "candidate_shown",
   "rounds": [
     {
       "round": 1,
@@ -97,5 +97,23 @@
     ],
     "asset_binding": "No named physical equipment, persons or logos; generic neutral editorial illustration."
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "g01",
+      "generation_id": "a9413d15-e036-43c8-8a5d-3ccf829446dd",
+      "file_id": "file_0000000022d08210b5f14e36aebb8821",
+      "status": "awaiting_owner_decision",
+      "asset_bindings": [],
+      "qa": "No people, logo or text; visible map and glowing circuit traces depart from selected neutral no-map concept; owner decision required. GitHub image master not imported.",
+      "fingerprint": [
+        "industrial_application_photomontage",
+        "generic_industrial_technology_context",
+        "packaged_microchip_and_glowing_map",
+        "semiconductor_market_applications",
+        "central_chip_radial_sector_panels",
+        "front_oblique",
+        "wide"
+      ]
+    }
+  ]
 }
