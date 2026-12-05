@@ -2,7 +2,7 @@
   "news_id": "news-ntv-infosec-2022",
   "source": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/",
   "source_status": "RUTUBE description confirms episode 30.06.2022 and participant as sceptic; uploader xCoder not verified official. Official/authorized video still needed for embed.",
-  "status": "candidate_shown",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round": 1,
@@ -103,7 +103,7 @@
       "id": "g01",
       "generation_id": "d3ae241b-bbc7-4584-b8b3-f48b6289205c",
       "file_id": "file_0000000091dc821091724c6560ed8eb6",
-      "status": "awaiting_owner_decision",
+      "status": "owner_accepted",
       "asset_bindings": [],
       "qa": "No chains, people or brands. Strong cold/warm contrast and visible opening. Generator added illuminated shield-padlock pictogram and binary digits, deviating from plain door and no lock motif; awaiting owner decision. No asset imported.",
       "fingerprint": [
@@ -116,5 +116,19 @@
         "close_environmental"
       ]
     }
-  ]
+  ],
+  "owner_acceptance": {
+    "message": "да. давай подготовим пакет для кодекса",
+    "deviation_accepted": true
+  },
+  "master": {
+    "expected_path": "assets/news/ntv-infosec-2022.webp",
+    "local_path": "/mnt/data/ntv-infosec-2022.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 238886,
+    "sha256": "d431e8f3b3310cb5984e4a2da61c9b44d9b04381e70eda296dfb536953098a3b",
+    "expected_git_blob_sha": "72d07896bf37d29a41a353bb21e2aaeb0a683ba1",
+    "import_status": "pending; local bytes verified, remote blob not confirmed"
+  }
 }
