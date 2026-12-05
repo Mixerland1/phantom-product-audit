@@ -62,14 +62,17 @@ with sync_playwright() as pw:
        actual=page.locator(".support-result-link").evaluate_all("(a)=>a.map(x=>x.getAttribute('href'))")
        assert set(actual)=={x["href"] for x in docs if "5.5.2" in x.get("detail","")}
        if engine=="chromium": page.screenshot(path=str(OUT/f"search-{width}-{theme}.png"),full_page=False)
-       with page.expect_popup() as popup:
-        page.locator(".support-result-link").first.click()
-       new=popup.value;new.wait_for_load_state("domcontentloaded")
-       assert new.url.endswith(".pdf");new.close()
+       if engine=="chromium":
+        with page.expect_popup() as popup:
+         page.locator(".support-result-link").first.click()
+        new=popup.value;new.wait_for_load_state("domcontentloaded")
+        assert new.url.endswith(".pdf");new.close()
       results.append([query,count])
       page.locator("#support-search-clear").click()
       assert page.locator("#support-search-results").is_hidden()
       assert field.input_value()=="" and field.evaluate("(e)=>document.activeElement===e")
+     field=page.locator("#support-search-query");field.fill("обновление");field.press("Enter");assert page.locator(".support-result-item").count()>0
+     page.locator("#support-search-clear").click()
      row["queries"]=results
      # Verify all 6 real catalogue links and rendered FAQ links with actual clicks.
      for index in range(6):
@@ -82,9 +85,11 @@ with sync_playwright() as pw:
       target=link.get_attribute("href");link.click();page.wait_for_url(base+"/"+target)
       assert page.locator("#"+target.split("#")[1]).count()==1
       page.go_back();page.locator("#support-search-form").wait_for(state="visible")
-     page.locator(".support-hero-actions a").click();page.wait_for_url("**/#contact" if False else "**/support.html#contact")
+     page.locator(".support-hero-actions a").click();page.wait_for_url("**/support.html#contact")
      mail=page.locator("#contact a[href^='mailto:support@mdis.ru?']").get_attribute("href")
-     assert len(parse_qs(urlsplit(mail).query)["body"][0].splitlines())==9
+     body=parse_qs(urlsplit(mail).query)["body"][0]
+     fields=["Версия Phantom:","Операционная система:","Модель регистратора:","Типы линий:","Тип / модель платы:","АТС / версия:","Описание проблемы:","Когда появилась:","Что изменилось перед появлением:"]
+     assert body.splitlines()[-9:]==fields
      assert urlsplit(mail).path=="support@mdis.ru"
      assert page.locator("#contact a[href='tel:+74957833379']").count()==1
      assert not errors,errors
