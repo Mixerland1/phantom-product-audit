@@ -47,6 +47,8 @@ try:
                     assert page.locator("h1").count() == 1
                     for r in records:
                         card = page.locator("#" + r["news_id"])
+                        assert card.locator("a").count() == 1
+                        assert card.locator("h3 a").get_attribute("href") == r["stage1_hub_href"]
                         img = card.locator("img")
                         assert img.get_attribute("src") == r["asset"]
                         assert img.get_attribute("alt") == r["alt"]
@@ -59,14 +61,20 @@ try:
                     assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
                     page.evaluate("scrollTo(0,0)")
                     page.screenshot(path=str(OUT / f"hub-{label}-full.png"), full_page=True, animations="disabled")
-                    page.locator("#news-asr h3 a").click()
+                    page.locator("#news-asr .news-media img").click()
                     page.wait_for_url(origin + "/news-asr.html")
                     assert page.locator("h1").count() == 1
                     assert page.locator(".publication-figure img").get_attribute("src") == records[0]["asset"]
                     page.locator(".publication-figure img").evaluate("(e)=>e.decode()")
                     assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
                     page.screenshot(path=str(OUT / f"article-{label}-full.png"), full_page=True, animations="disabled")
-                    page.locator(".publication-nav a").first.click()
+                    assert page.locator(".publication-intro").count() == 1
+                    assert page.locator(".publication-copy ul li").count() == 3
+                    assert page.locator(".news-publication-switcher").evaluate("(e)=>getComputedStyle(e).position") == "sticky"
+                    assert page.locator(".news-publication-switcher .solutions-switcher-neighbor--previous").get_attribute("href") == "phantom-home.html"
+                    assert page.locator(".news-publication-switcher .solutions-switcher-neighbor--next").get_attribute("href") == "news.html#news-minprom"
+                    assert page.locator(".publication-content a").count() == 0
+                    page.locator(".news-publication-switcher .solutions-switcher-label").click()
                     page.wait_for_url(origin + "/news.html#news-asr")
                     assert not errors, errors
                     case["status"] = "PASS"

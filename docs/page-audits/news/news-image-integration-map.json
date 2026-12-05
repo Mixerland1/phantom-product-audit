@@ -2,13 +2,13 @@
   "schema": 1,
   "baseline_asset_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
   "verification": "33 exact remote Git blobs and sizes matched locally verified inventory; no re-encoding",
-  "route_status": "PARTIAL_STAGE1_HUB_AND_ASR_IMPLEMENTED",
+  "route_status": "PARTIAL_STAGE1_OWNER_REVISION",
   "release_status": "BLOCKED_PENDING_RIGHTS_AND_RELEASE_REVIEW",
   "records": [
     {
       "sequence": 1,
       "news_id": "news-asr",
-      "title": "Переговоры теперь можно читать",
+      "title": "МЦКРС «Фантом»: переговоры теперь можно читать",
       "legacy_urls": [
         "https://mdis.ru/news/mtskrs-fantom-vashi-peregovory-teper-v-tekste/"
       ],
@@ -26,7 +26,7 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-asr.json",
       "stage1_hub_href": "news-asr.html",
-      "full_page_status": "IMPLEMENTED_PENDING_QA_AND_OWNER_ACCEPTANCE"
+      "full_page_status": "IMPLEMENTED_OWNER_REVISION_PENDING_QA_AND_STAND_ACCEPTANCE"
     },
     {
       "sequence": 2,

@@ -42,3 +42,24 @@ html[data-theme=dark] .news-card__links a.news-card__primary{color:#ff9baa}
 .publication-neighbors{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px 24px;font-size:15px}
 .publication-neighbors a:last-child{max-width:440px}
 @media(max-width:650px){.news-card__links a,.publication-nav a,.publication-related a,.publication-neighbors a{min-height:44px}.publication-neighbors{flex-direction:column}}
+
+/* Owner stand feedback: one stretched link per card; compact editorial article. */
+.news-card h3 a::after{content:"";position:absolute;inset:0;z-index:2;cursor:pointer}
+.news-card:hover{border-color:var(--red)}
+.news-card:focus-within{outline:2px solid var(--red);outline-offset:3px}
+.news-card h3 a:focus-visible{outline:none;text-decoration:underline;text-underline-offset:4px}
+.news-card__body{padding-bottom:24px}
+.publication{padding:32px 0 64px}
+.publication-heading{margin:0 auto 24px;max-width:1180px}
+.publication-heading h1{font-size:clamp(30px,3.8vw,48px);line-height:1.13;max-width:1040px}
+.publication-content{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:18px 36px;align-items:start;padding-top:30px}
+.publication-intro,.publication-copy{font-size:18px;line-height:1.7;overflow-wrap:anywhere;min-width:0}
+.publication-intro{grid-column:1;grid-row:1}
+.publication-intro p{margin:0 0 16px}
+.publication-figure{grid-column:2;grid-row:1 / span 2;width:100%;max-width:520px;justify-self:end;margin:0}
+.publication-copy{grid-column:1;grid-row:2;margin:0;max-width:none}
+.publication-copy ul{padding-inline-start:22px;margin:0 0 20px}
+.publication-copy li{margin-bottom:10px}
+.news-publication-switcher a.solutions-switcher-control{text-decoration:none;flex:none}
+@media(max-width:900px){.publication-content{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:22px}.publication-intro,.publication-figure,.publication-copy{grid-column:1;grid-row:auto}.publication-figure{justify-self:start;max-width:520px}.publication-intro,.publication-copy{font-size:16px}.publication-intro p:last-child{margin-bottom:0}}
+@media(max-width:650px){.publication{padding:24px 0 44px}.publication-heading{margin-bottom:18px}.publication-heading h1{font-size:clamp(28px,6.8vw,36px)}.publication-content{padding-top:18px}}
