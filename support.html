@@ -10,7 +10,9 @@ html[data-theme=dark] .support-hub > .hero{background:radial-gradient(ellipse at
 .support-hub .hero-in > *{min-width:0}
 .support-hub .hero h1{margin:0;font-size:clamp(38px,4.35vw,57px);font-weight:750;letter-spacing:-.045em;line-height:1.06;overflow-wrap:normal}
 .support-hub .hero-subtitle{margin:0;font-weight:500;font-size:clamp(20px,2.1vw,27px);line-height:1.3}
-.support-hub .support-search-form{display:grid;gap:7px;margin:26px 0 0}
+.support-hub .support-search-slot{position:relative;margin:26px 0 0}
+.support-hub .support-search-form{display:grid;gap:7px;margin:0}
+.support-hub .support-search-form[hidden]{display:grid!important;visibility:hidden}
 .support-hub .support-search-form label{font-size:14px;font-weight:700;color:var(--ink)}
 .support-hub .support-search-row{display:flex;align-items:stretch;gap:8px;min-width:0}
 .support-hub .support-search-row input{min-width:0;width:100%;flex:1;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font:inherit;line-height:1.4;min-height:50px}
@@ -22,7 +24,7 @@ html[data-theme=dark] .support-hub > .hero{background:radial-gradient(ellipse at
 .support-hub .support-hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px}
 .support-hub .support-hero-contacts{display:flex;flex-wrap:wrap;gap:4px 18px;margin:9px 0 0;color:var(--muted);font-size:14px}
 .support-hub .support-hero-contacts a{display:inline-flex;align-items:center;min-height:36px;font-weight:650;color:var(--ink);text-underline-offset:3px}
-.support-hub .support-search-unavailable{font-size:14px;color:var(--muted);margin:18px 0 0}
+.support-hub .support-search-unavailable{position:absolute;inset:0;display:grid;align-content:center;font-size:14px;color:var(--muted);margin:0}
 .support-hub .hero-panel{min-width:0;background:rgba(255,255,255,.80);border:1px solid rgba(191,218,239,.86);border-radius:16px;box-shadow:0 22px 58px rgba(38,51,71,.10);padding:clamp(18px,2.6vw,28px)}
 html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);border-color:rgba(98,125,151,.56);box-shadow:0 24px 64px rgba(0,0,0,.28)}
 .support-hub .support-panel-head{margin-bottom:16px}
@@ -82,7 +84,7 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
 .support-hub .support-result-item .support-context-link{font-size:13px;min-height:44px}
 @media(min-width:901px){main.support-hub > .hero{height:auto;min-height:var(--hero-stage-height,632px);overflow:visible}.support-hub .hero-in{padding-block:32px}}
 @media(max-width:900px){.support-hub .hero-in{grid-template-columns:1fr;gap:24px}.support-hub .support-faq-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.support-hub .support-contact-grid{grid-template-columns:1fr}.support-hub .support-resource-grid{gap:12px}.support-hub .hero-panel{max-width:none}}
-@media(max-width:600px){.wrap{width:min(calc(100% - 32px),var(--max))}.support-hub > .hero{padding:32px 0}.support-hub .hero-in{gap:20px}.support-hub .hero h1{font-size:clamp(34px,9vw,42px)}.support-hub .hero-subtitle{font-size:20px}.support-hub .support-search-form{margin-top:17px}.support-hub .support-search-row input{font-size:16px;padding:10px}.support-hub .support-search-row .support-button{padding:10px 12px}.support-hub .support-hero-actions{margin-top:14px}.support-hub .support-hero-contacts{gap:0 12px}.support-hub .support-hero-contacts a{min-height:44px}.support-hub .hero-panel{padding:14px}.support-hub .support-panel-head{margin-bottom:12px}.support-hub .support-products{gap:8px}.support-hub .support-product{padding:10px;min-height:88px;grid-template-columns:minmax(0,1fr) 12px;column-gap:3px}.support-hub .support-product strong{font-size:14px}.support-hub .support-product span{font-size:12px}.support-hub .support-product .support-arrow{font-size:17px}.support-hub .support-section{padding:36px 0}.support-hub .support-faq-grid{gap:8px;margin-top:18px}.support-hub .support-faq-link{min-height:105px;padding:12px}.support-hub .support-faq-link strong{font-size:15px}.support-hub .support-faq-link span{font-size:13px}.support-hub .support-resource-grid,.support-hub .support-format-grid,.support-hub .support-checklist{grid-template-columns:1fr}.support-hub .support-resource,.support-hub .support-contact-panel{padding:18px}.support-hub .support-contact-grid{margin-top:18px}.support-hub .support-inline{gap:0 14px}}
+@media(max-width:600px){.wrap{width:min(calc(100% - 32px),var(--max))}.support-hub > .hero{padding:32px 0}.support-hub .hero-in{gap:20px}.support-hub .hero h1{font-size:clamp(34px,9vw,42px)}.support-hub .hero-subtitle{font-size:20px}.support-hub .support-search-slot{margin-top:17px}.support-hub .support-search-row input{font-size:16px;padding:10px}.support-hub .support-search-row .support-button{padding:10px 12px}.support-hub .support-hero-actions{margin-top:14px}.support-hub .support-hero-contacts{gap:0 12px}.support-hub .support-hero-contacts a{min-height:44px}.support-hub .hero-panel{padding:14px}.support-hub .support-panel-head{margin-bottom:12px}.support-hub .support-products{gap:8px}.support-hub .support-product{padding:10px;min-height:88px;grid-template-columns:minmax(0,1fr) 12px;column-gap:3px}.support-hub .support-product strong{font-size:14px}.support-hub .support-product span{font-size:12px}.support-hub .support-product .support-arrow{font-size:17px}.support-hub .support-section{padding:36px 0}.support-hub .support-faq-grid{gap:8px;margin-top:18px}.support-hub .support-faq-link{min-height:105px;padding:12px}.support-hub .support-faq-link strong{font-size:15px}.support-hub .support-faq-link span{font-size:13px}.support-hub .support-resource-grid,.support-hub .support-format-grid,.support-hub .support-checklist{grid-template-columns:1fr}.support-hub .support-resource,.support-hub .support-contact-panel{padding:18px}.support-hub .support-contact-grid{margin-top:18px}.support-hub .support-inline{gap:0 14px}}
 @media(max-width:360px){.support-hub .support-product{min-height:84px;padding:8px}.support-hub .support-products{grid-template-columns:1fr}.support-hub .support-faq-grid{grid-template-columns:1fr}.support-hub .support-search-row{gap:5px}.support-hub .support-search-row .support-button{padding:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.support-hub *{transition:none!important}}
 </style><link rel="stylesheet" href="assets/site-consultation.css?v=20261118-dark-fields-v1">
@@ -92,6 +94,7 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
       <div class="support-hero-copy">
         <h1>Техническая поддержка</h1>
         <p class="hero-subtitle">Документация, обновления и&nbsp;помощь по&nbsp;МЦКРС «Фантом»</p>
+        <div class="support-search-slot">
         <form class="support-search-form" id="support-search-form" role="search" hidden>
           <label for="support-search-query">Поиск по&nbsp;материалам</label>
           <div class="support-search-row">
@@ -100,6 +103,8 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
           </div>
         </form>
         <p id="support-search-unavailable" class="support-search-unavailable" hidden>Поиск недоступен. Выберите документацию в&nbsp;каталоге.</p>
+        <noscript><p class="support-search-unavailable">Выберите документацию в&nbsp;каталоге.</p></noscript>
+        </div>
         <div class="support-hero-actions"><a class="support-button" href="#contact">Обратиться в&nbsp;поддержку</a></div>
         <div class="support-hero-contacts">
           <a href="mailto:support@mdis.ru">support@mdis.ru</a>
