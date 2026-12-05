@@ -1,0 +1,86 @@
+{
+  "news_id": "news-ntv-ai-free-will-2023",
+  "source": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
+  "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round": 1,
+      "ideas": [
+        {
+          "id": 1,
+          "title": "Развилка решений",
+          "description": "Миниатюрная металлическая роботизированная платформа перед развилкой двух одинаковых путей на матовой поверхности. Никаких стрелок, надписей или заданного правильного выбора.",
+          "fp": [
+            "physical_choice_diorama",
+            "minimal_architectural_studio",
+            "small_autonomous_robot_platform",
+            "independent_choice",
+            "symmetrical_fork_two_paths",
+            "elevated_three_quarter",
+            "wide_still_life"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Марионетка без нитей",
+          "description": "Фотореалистичный шарнирный механический манекен, над ним свободно висят оборванные нити. Без человека и театральной сцены, крупный план на холодном фоне.",
+          "fp": [
+            "mechanical_puppet_still_life",
+            "neutral_photo_studio",
+            "articulated_mechanical_puppet",
+            "autonomy_from_external_control",
+            "puppet_below_loose_threads",
+            "front_eye_level",
+            "medium_close"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Самостоятельный ход",
+          "description": "Шахматная доска с единственной металлической фигурой, поднятой миниатюрным роботизированным захватом над двумя возможными клетками. Чистая композиция, без рук людей.",
+          "fp": [
+            "robotic_chess_editorial",
+            "minimal_tabletop_studio",
+            "chess_piece_and_small_gripper",
+            "machine_decision",
+            "board_diagonal_piece_suspended",
+            "high_oblique",
+            "close"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Вне алгоритма",
+          "description": "На тёмном столе компактный оптический лабиринт, одна световая линия разделяется на несколько направлений. Физические прозрачные перегородки, без экранов и цепей.",
+          "fp": [
+            "optical_maze_still_life",
+            "dark_optical_studio",
+            "transparent_maze",
+            "alternative_computational_paths",
+            "geometric_maze_with_diverging_light",
+            "overhead",
+            "tabletop"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Машинное сознание",
+          "description": "В лабораторном натюрморте полупрозрачная физическая модель мозга и рядом компактная нейроморфная плата. Мягкое освещение, без голограмм и лица.",
+          "fp": [
+            "neuromorphic_editorial_still_life",
+            "neutral_research_lab",
+            "physical_brain_model_and_circuit",
+            "machine_cognition_question",
+            "asymmetric_brain_and_board_pair",
+            "side_three_quarter",
+            "medium_close"
+          ]
+        }
+      ],
+      "similarity_review": "Compared with accepted chip montage, chained laptop and archived digital freedom opposed hands. Concepts use distinct subjects and no people; optical maze differs from prior SIPREC beam splitter by top-down physical maze and choice metaphor. Brain model is physical rather than prior screen illustration."
+    }
+  ],
+  "selected": null,
+  "candidates": []
+}

@@ -3,9 +3,9 @@
   "baseline": "83b9f250be44373553af884a8b208810872a9ab2",
   "scope": "Дополнительные эфиры НТВ, отдельно от 33 принятых архивных иллюстраций",
   "progress": {
-    "accepted": 1,
+    "accepted": 2,
     "total": 4,
-    "active": "news-ntv-ai-ban-2024"
+    "active": "news-ntv-ai-free-will-2023"
   },
   "owner_rules": {
     "no_people": true,
@@ -42,17 +42,28 @@
       "episode_date": "2024-12-19",
       "source_url": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
       "source_status": "RUTUBE programme channel title and description confirm 19.12.2024 and Shurunov as sceptic; playback not verified",
-      "status": "candidate_shown",
+      "status": "approved_pending_asset",
       "history": "image-history/news-ntv-ai-ban-2024.json",
       "selected_id": "owner-01",
-      "candidate_id": "g01"
+      "candidate_id": "g01",
+      "master": {
+        "expected_path": "assets/news/ntv-ai-ban-2024.webp",
+        "local_path": "/mnt/data/ntv-ai-ban-2024.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 163248,
+        "sha256": "740382cf71c833ec7f2a7e98c811be31fab8d69fe45d1fa3b47feeadf5fd95c0",
+        "expected_git_blob_sha": "706ba3118bb93fbeeec6390f1b5b270df21069f0",
+        "import_status": "pending; local bytes verified, remote blob not confirmed"
+      }
     },
     {
       "news_id": "news-ntv-ai-free-will-2023",
       "episode_date": "2023-05-18",
       "source_url": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
-      "status": "planned",
-      "source_status": "reverify source before authoring"
+      "status": "ideas_offered",
+      "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
+      "history": "image-history/news-ntv-ai-free-will-2023.json"
     },
     {
       "news_id": "news-ntv-infosec-2022",

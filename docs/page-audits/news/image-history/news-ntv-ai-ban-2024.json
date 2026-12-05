@@ -2,7 +2,7 @@
   "news_id": "news-ntv-ai-ban-2024",
   "source": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
   "source_status": "RUTUBE programme channel title and description confirm 19.12.2024 and Shurunov as sceptic; playback not verified",
-  "status": "candidate_shown",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round": 1,
@@ -103,7 +103,7 @@
       "id": "g01",
       "generation_id": "42d8c687-9579-4c41-bf59-7565eb398b0f",
       "file_id": "file_0000000014c08210b5cb71f6ab8ebd9e",
-      "status": "awaiting_owner_decision",
+      "status": "owner_accepted",
       "asset_bindings": [],
       "qa": "No people or brand marks. Large lock and chains present. Generator added AI lettering and legal props; owner decision required. GitHub image master not imported.",
       "fingerprint": [
@@ -116,5 +116,19 @@
         "medium_close"
       ]
     }
-  ]
+  ],
+  "owner_acceptance": {
+    "message": "да. берем. следующий",
+    "deviation_accepted": true
+  },
+  "master": {
+    "expected_path": "assets/news/ntv-ai-ban-2024.webp",
+    "local_path": "/mnt/data/ntv-ai-ban-2024.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 163248,
+    "sha256": "740382cf71c833ec7f2a7e98c811be31fab8d69fe45d1fa3b47feeadf5fd95c0",
+    "expected_git_blob_sha": "706ba3118bb93fbeeec6390f1b5b270df21069f0",
+    "import_status": "pending; local bytes verified, remote blob not confirmed"
+  }
 }
