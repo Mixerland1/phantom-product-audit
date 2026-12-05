@@ -43,6 +43,9 @@ try:
                     assert page.reload().status == 200
                     assert page.locator("html").get_attribute("data-theme") == theme
                     assert page.locator(".news-card").count() == 33
+                    assert page.locator(".news-card").evaluate_all("(els)=>els.map(e=>e.id)") == [r["news_id"] for r in records]
+                    dates = [r["approved_publication_date"] for r in records]
+                    assert dates == sorted(dates, reverse=True)
                     assert page.locator(".news-date-note, .news-disclosure").count() == 0
                     assert page.locator(".hero--news .hero-links").count() == 0
                     assert page.locator(".hero--news .hero-subtitle").count() == 0
@@ -51,6 +54,7 @@ try:
                     for r in records:
                         card = page.locator("#" + r["news_id"])
                         assert card.locator("a").count() == 1
+                        assert card.locator(".news-card__date").inner_text().endswith(str(r["publication_year"]))
                         assert card.locator(".news-card__date .news-year-estimate").count() == 0
                         assert card.locator("h3 a").get_attribute("href") == r["stage1_hub_href"]
                         img = card.locator("img")

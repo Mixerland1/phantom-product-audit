@@ -4,7 +4,7 @@
   "newsBlob": "e793d21163f4b9fa38aadb07ba19bc6c8c31e2ec",
   "sourceAudit": "docs/page-audits/news/2026-12-03-67db4c2.md",
   "routeStatus": "PARTIAL_STAGE1_OWNER_REVISION_V4",
-  "sortStatus": "SOURCE_ORDER_RETAINED_PENDING_PUBLICATION_YEAR_CONFIRMATION",
+  "sortStatus": "OWNER_APPROVED_CHRONOLOGICAL_DESCENDING",
   "imageSpecStatus": "APPROVED_REMOTE_VERIFIED_ALL_33",
   "records": [
     {
@@ -13,8 +13,8 @@
       "anchor": "news-asr",
       "title": "МЦКРС «Фантом»: переговоры теперь можно читать",
       "dateLabel": "31 июля",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2026,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/mtskrs-fantom-vashi-peregovory-teper-v-tekste/"
       ],
@@ -32,7 +32,9 @@
       "imageAlt": "Иллюстрация преобразования аудиозаписи диспетчерских переговоров электростанции в текст",
       "acceptedGeneration": "news-asr-g05",
       "estimatedPublicationYear": 2026,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 1,
+      "approvedPublicationDate": "2026-07-31"
     },
     {
       "sequence": 2,
@@ -40,8 +42,8 @@
       "anchor": "news-minprom",
       "title": "МЦКРС «Фантом» внесён в реестр Минпромторга",
       "dateLabel": "22 мая",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "publicationYear": 2026,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/"
       ],
@@ -59,7 +61,9 @@
       "imageAlt": "Иллюстрация внесения комплекса «Фантом» в реестр российской промышленной продукции",
       "acceptedGeneration": "news-minprom-g02",
       "estimatedPublicationYear": 2026,
-      "yearEvidence": "Регистрация выдана 21.05.2026."
+      "yearEvidence": "Регистрация выдана 21.05.2026. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 2,
+      "approvedPublicationDate": "2026-05-22"
     },
     {
       "sequence": 3,
@@ -67,8 +71,8 @@
       "anchor": "news-aviaton",
       "title": "МДИС разрабатывает новую версию СРДП «Авиатон»",
       "dateLabel": "6 мая",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2026,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/"
       ],
@@ -86,7 +90,9 @@
       "imageAlt": "Диспетчерская вышка аэропорта и пассажирский самолёт на рассвете",
       "acceptedGeneration": "news-aviaton-g01",
       "estimatedPublicationYear": 2026,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 3,
+      "approvedPublicationDate": "2026-05-06"
     },
     {
       "sequence": 4,
@@ -94,8 +100,8 @@
       "anchor": "news-cross",
       "title": "Phantom 5.5.0 для Astra Linux",
       "dateLabel": "30 января",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2026,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/fantom-5-5-0/"
       ],
@@ -113,7 +119,9 @@
       "imageAlt": "Две стеклянные пластины с обозначениями Phantom 5.5.0 и Astra Linux",
       "acceptedGeneration": "news-cross-g03",
       "estimatedPublicationYear": 2026,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 4,
+      "approvedPublicationDate": "2026-01-30"
     },
     {
       "sequence": 5,
@@ -121,8 +129,8 @@
       "anchor": "news-goodwin-eltex",
       "title": "Подтверждена совместимость «Фантома» с оборудованием Goodwin",
       "dateLabel": "14 ноября",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2025,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/"
       ],
@@ -140,7 +148,9 @@
       "imageAlt": "Иллюстрация взаимодействия беспроводной и стационарной телефонии с системой записи переговоров",
       "acceptedGeneration": "news-goodwin-eltex-g01",
       "estimatedPublicationYear": 2025,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 5,
+      "approvedPublicationDate": "2025-11-14"
     },
     {
       "sequence": 6,
@@ -148,8 +158,8 @@
       "anchor": "news-siprec-protei",
       "title": "SIPREC: интеграция с IP-АТС «Протей ТЛ»",
       "dateLabel": "9 октября",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2025,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/"
       ],
@@ -167,7 +177,9 @@
       "imageAlt": "Два символа речевого диалога со звуковыми волнами, направленными к красному индикатору записи",
       "acceptedGeneration": "news-siprec-protei-g02-owner-original",
       "estimatedPublicationYear": 2025,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 6,
+      "approvedPublicationDate": "2025-10-09"
     },
     {
       "sequence": 7,
@@ -175,8 +187,8 @@
       "anchor": "news-monitoring",
       "title": "Система мониторинга МЦКРС «Фантом»",
       "dateLabel": "6 августа",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2025,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/"
       ],
@@ -194,7 +206,9 @@
       "imageAlt": "Увеличительное стекло выделяет индикаторы состояния условного стоечного сервера",
       "acceptedGeneration": "news-monitoring-g01",
       "estimatedPublicationYear": 2025,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 7,
+      "approvedPublicationDate": "2025-08-06"
     },
     {
       "sequence": 8,
@@ -202,8 +216,8 @@
       "anchor": "news-eltex-phones",
       "title": "Проверена регистрация телефонов Eltex VP-17P и VP-30P",
       "dateLabel": "20 мая",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2025,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/"
       ],
@@ -221,7 +235,9 @@
       "imageAlt": "Два IP-телефона Eltex, изображённые по предметным фотографиям, под зелёной галочкой",
       "acceptedGeneration": "news-eltex-phones-g01",
       "estimatedPublicationYear": 2025,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 8,
+      "approvedPublicationDate": "2025-05-20"
     },
     {
       "sequence": 9,
@@ -229,8 +245,8 @@
       "anchor": "news-voip-trial",
       "title": "Тестовая запись VoIP-телефонии в 2025 году",
       "dateLabel": "18 февраля",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "publicationYear": 2025,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/zapis-ip-telefonii-besplatno/"
       ],
@@ -248,7 +264,9 @@
       "imageAlt": "Песочные часы, гарнитура, IP-телефон и сервер на рабочем месте со звуковой волной",
       "acceptedGeneration": "news-voip-trial-g07",
       "estimatedPublicationYear": 2025,
-      "yearEvidence": "Предложение тестирования в 2025 году."
+      "yearEvidence": "Предложение тестирования в 2025 году. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 9,
+      "approvedPublicationDate": "2025-02-18"
     },
     {
       "sequence": 10,
@@ -256,8 +274,8 @@
       "anchor": "news-rosseti-northwest",
       "title": "Поставка МЦКРС «Фантом» для МЭС Северо-Запада",
       "dateLabel": "13 февраля",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2025,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/"
       ],
@@ -275,7 +293,9 @@
       "imageAlt": "Линии электропередачи в северном хвойном лесу на рассвете",
       "acceptedGeneration": "news-rosseti-northwest-g02",
       "estimatedPublicationYear": 2025,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 10,
+      "approvedPublicationDate": "2025-02-13"
     },
     {
       "sequence": 11,
@@ -283,8 +303,8 @@
       "anchor": "news-rosseti-inspection",
       "title": "Проверка МЦКРС «Фантом» для «Россетей»",
       "dateLabel": "22 ноября",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2024,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/"
       ],
@@ -302,7 +322,9 @@
       "imageAlt": "Регистратор, контрольные весы и лист проверки в условной лаборатории",
       "acceptedGeneration": "news-rosseti-inspection-g02",
       "estimatedPublicationYear": 2024,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 11,
+      "approvedPublicationDate": "2024-11-22"
     },
     {
       "sequence": 12,
@@ -310,8 +332,8 @@
       "anchor": "news-novovoronezh-npp",
       "title": "Модернизация системы записи на Нововоронежской АЭС",
       "dateLabel": "1 октября",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2024,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/"
       ],
@@ -329,7 +351,9 @@
       "imageAlt": "Микрофон и регистратор у окна с видом на Нововоронежскую АЭС, иллюстрация на основе фотографии станции",
       "acceptedGeneration": "news-novovoronezh-npp-g03",
       "estimatedPublicationYear": 2024,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 12,
+      "approvedPublicationDate": "2024-10-01"
     },
     {
       "sequence": 13,
@@ -337,8 +361,8 @@
       "anchor": "news-rostov-npp-supply",
       "title": "Поставка оборудования для Ростовской АЭС",
       "dateLabel": "1 октября",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2024,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-rostovskaya-atomnaya-stantsiya/"
       ],
@@ -356,7 +380,9 @@
       "imageAlt": "Транспортировочный ящик с логотипом Phantom на фоне иллюстрации Ростовской АЭС",
       "acceptedGeneration": "news-rostov-npp-supply-g02",
       "estimatedPublicationYear": 2024,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 13,
+      "approvedPublicationDate": "2024-10-01"
     },
     {
       "sequence": 14,
@@ -364,8 +390,8 @@
       "anchor": "news-rosneft-vankor",
       "title": "Поставка «Фантома» на объекты «Роснефти»",
       "dateLabel": "1 октября",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2024,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/pao-nk-rosneft/",
         "https://mdis.ru/news/pao-nk-rosneft./"
@@ -384,7 +410,9 @@
       "imageAlt": "Рабочий с радиостанцией на фоне заснеженного нефтепромысла, иллюстрация по фото Ванкора",
       "acceptedGeneration": "news-rosneft-vankor-g02",
       "estimatedPublicationYear": 2024,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 14,
+      "approvedPublicationDate": "2024-10-01"
     },
     {
       "sequence": 15,
@@ -392,8 +420,8 @@
       "anchor": "news-phantom-52",
       "title": "Выпуск ПО «Фантом» 5.2 для Astra Linux",
       "dateLabel": "3 июня",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2024,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/fantom-5/"
       ],
@@ -411,7 +439,9 @@
       "imageAlt": "Две стальные шестерни с изогнутыми гравировками Phantom и Astra Linux",
       "acceptedGeneration": "news-phantom-52-g08",
       "estimatedPublicationYear": 2024,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 15,
+      "approvedPublicationDate": "2024-06-03"
     },
     {
       "sequence": 16,
@@ -419,8 +449,8 @@
       "anchor": "news-rostov-cross-2023",
       "title": "Поставка Phantom Cross на Ростовскую АЭС",
       "dateLabel": "27 октября",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "publicationYear": 2023,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/"
       ],
@@ -438,7 +468,9 @@
       "imageAlt": "Разворот фотоальбома с Ростовской АЭС и иллюстрацией оборудования Phantom Cross",
       "acceptedGeneration": "news-rostov-cross-2023-g04",
       "estimatedPublicationYear": 2023,
-      "yearEvidence": "Поставка 29.09.2023."
+      "yearEvidence": "Поставка 29.09.2023. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 16,
+      "approvedPublicationDate": "2023-10-27"
     },
     {
       "sequence": 17,
@@ -446,8 +478,8 @@
       "anchor": "news-kursk-npp2",
       "title": "Поставка на Курскую АЭС-2",
       "dateLabel": "27 октября",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "publicationYear": 2023,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/"
       ],
@@ -465,7 +497,9 @@
       "imageAlt": "Иллюстрация поставки оборудования связи: сервер, телефоны, микрофон и радиостанции на фоне Курской АЭС-2",
       "acceptedGeneration": "news-kursk-npp2-g03",
       "estimatedPublicationYear": 2023,
-      "yearEvidence": "Поставка 23.05.2023."
+      "yearEvidence": "Поставка 23.05.2023. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 17,
+      "approvedPublicationDate": "2023-10-27"
     },
     {
       "sequence": 18,
@@ -473,8 +507,8 @@
       "anchor": "news-phantom-cross-astra",
       "title": "Выпуск ПО «Фантом» (Cross) под Astra Linux",
       "dateLabel": "9 июня",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2023,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
       ],
@@ -492,7 +526,9 @@
       "imageAlt": "Три отдельные матовые панели с обозначениями программного обеспечения и операционной системы",
       "acceptedGeneration": "news-phantom-cross-astra-g02",
       "estimatedPublicationYear": 2023,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 18,
+      "approvedPublicationDate": "2023-06-09"
     },
     {
       "sequence": 19,
@@ -500,8 +536,8 @@
       "anchor": "news-radioelectronic-registry",
       "title": "«Фантом» включён в реестр радиоэлектронной продукции",
       "dateLabel": "15 декабря",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2022,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/"
       ],
@@ -519,7 +555,9 @@
       "imageAlt": "Три печатные платы на синем технологическом фоне, иллюстрация радиоэлектронной продукции",
       "acceptedGeneration": "news-radioelectronic-registry-g01",
       "estimatedPublicationYear": 2022,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 19,
+      "approvedPublicationDate": "2022-12-15"
     },
     {
       "sequence": 20,
@@ -527,8 +565,8 @@
       "anchor": "news-production-confirmation",
       "title": "Заключение Минпромторга о подтверждении производства",
       "dateLabel": "17 октября",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2022,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/minpromtorg-zaklyucheni/"
       ],
@@ -546,7 +584,9 @@
       "imageAlt": "Рельефная карта России с отметкой местоположения и лентой цветов российского флага",
       "acceptedGeneration": "news-production-confirmation-g05",
       "estimatedPublicationYear": 2022,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 20,
+      "approvedPublicationDate": "2022-10-17"
     },
     {
       "sequence": 21,
@@ -554,8 +594,8 @@
       "anchor": "news-phantom-astra-development",
       "title": "Начало перевода ПО «Фантом» на Astra Linux",
       "dateLabel": "9 июня",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
+      "publicationYear": 2022,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/po-fantom-pod-astra-linux/"
       ],
@@ -573,205 +613,18 @@
       "imageAlt": "Два металлических элемента пазла, соединяемые в единую композицию",
       "acceptedGeneration": "news-phantom-astra-development-g02",
       "estimatedPublicationYear": 2022,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 21,
+      "approvedPublicationDate": "2022-06-09"
     },
     {
       "sequence": 22,
-      "sourceId": "N22",
-      "anchor": "news-dgk-training",
-      "title": "Выездной практикум для Дальневосточной генерирующей компании",
-      "dateLabel": "13 октября",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
-      "legacyUrls": [
-        "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
-      ],
-      "previewHtml": "news-dgk-training.html",
-      "assetMaster": "assets/news/dgk-training.webp",
-      "masterWidth": 1599,
-      "masterHeight": 900,
-      "aspectRatio": "16:9",
-      "imageStatus": "APPROVED_REMOTE_VERIFIED",
-      "scene": "Небольшая группа инженеров на очном техническом занятии; нейтральное учебное помещение, не изображать реальных участников.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY",
-      "imageSha256": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
-      "imageGitBlobSha": "c413cfa5ab251fa0883d3bd981cf6cba4a65ce16",
-      "imageBytes": 231782,
-      "imageAlt": "Иллюстрация технического практикума: преподаватель, аудитория инженеров и презентационный экран",
-      "acceptedGeneration": "news-dgk-training-g02",
-      "estimatedPublicationYear": 2021,
-      "yearEvidence": "Обучение 21–22.09.2021."
-    },
-    {
-      "sequence": 23,
-      "sourceId": "N23",
-      "anchor": "news-rosseti-recommendation",
-      "title": "«Фантом» рекомендован для объектов «Россетей»",
-      "dateLabel": "26 августа",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
-      "legacyUrls": [
-        "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
-      ],
-      "previewHtml": "news-rosseti-recommendation.html",
-      "assetMaster": "assets/news/rosseti-recommendation.webp",
-      "masterWidth": 1600,
-      "masterHeight": 900,
-      "aspectRatio": "16:9",
-      "imageStatus": "APPROVED_REMOTE_VERIFIED",
-      "scene": "Инженер на фоне условной электроподстанции с планшетом, визуальная метафора испытаний и эксплуатации; не имитировать официальный акт.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY",
-      "imageSha256": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
-      "imageGitBlobSha": "38ec4f2dcfa8acd7acef7ec162596aa780097497",
-      "imageBytes": 168958,
-      "imageAlt": "Флаги с обозначениями «Россети» и Phantom на фоне городской подстанции",
-      "acceptedGeneration": "news-rosseti-recommendation-g06",
-      "estimatedPublicationYear": 2021,
-      "yearEvidence": "История МДИС относит положительную аттестацию Россетей к 2021 году."
-    },
-    {
-      "sequence": 24,
-      "sourceId": "N24",
-      "anchor": "news-rzd-project",
-      "title": "Проект МДИС для Куйбышевской железной дороги",
-      "dateLabel": "3 декабря",
-      "publicationYear": null,
-      "datePrecision": "ARCHIVE_ORDER_INFERRED",
-      "legacyUrls": [
-        "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
-      ],
-      "previewHtml": "news-rzd-project.html",
-      "assetMaster": "assets/news/rzd-project.webp",
-      "masterWidth": 1600,
-      "masterHeight": 900,
-      "aspectRatio": "16:9",
-      "imageStatus": "APPROVED_REMOTE_VERIFIED",
-      "scene": "Железнодорожный узел, рельсы и условная диспетчерская связь, без ложной атрибуции РЖД и привязки к конкретному участку.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY",
-      "imageSha256": "db80d6b8b1eef74793cfc3949dc97d149bdda30dfcf44d6f7e082439acf51009",
-      "imageGitBlobSha": "a0363a823bca9d89457feb5a3364f04c88b7ed2e",
-      "imageBytes": 245586,
-      "imageAlt": "Иллюстрация двух электровозов с обозначениями РЖД и Phantom на параллельных путях",
-      "acceptedGeneration": "news-rzd-project-g01",
-      "estimatedPublicationYear": 2020,
-      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
-    },
-    {
-      "sequence": 25,
-      "sourceId": "N25",
-      "anchor": "news-ntv-digital-freedom",
-      "title": "«Цифровой мир лишит нас свободы и воли?» – обсуждение на НТВ",
-      "dateLabel": "10 ноября",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
-      "legacyUrls": [
-        "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
-      ],
-      "previewHtml": "news-ntv-digital-freedom.html",
-      "assetMaster": "assets/news/ntv-digital-freedom.webp",
-      "masterWidth": 1600,
-      "masterHeight": 900,
-      "aspectRatio": "16:9",
-      "imageStatus": "APPROVED_REMOTE_VERIFIED",
-      "scene": "Телестудия с нейтральной камерой и абстрактным экраном, метафора цифровой свободы через полупрозрачную сетку; никаких лиц реального эксперта, вымышленного логотипа НТВ или поддельного кадра передачи.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY",
-      "imageSha256": "21960d345a530726ddbb21c25306c63b1eb2d60a38313fce768e9f14a249ec85",
-      "imageGitBlobSha": "370b708fbb697df7af450df964cb712d777bdc3f",
-      "imageBytes": 141968,
-      "imageAlt": "Пальцы человека и робота почти соприкасаются в светящейся точке",
-      "acceptedGeneration": "news-ntv-digital-freedom-g02",
-      "estimatedPublicationYear": 2020,
-      "yearEvidence": "Эфир 21.10.2020."
-    },
-    {
-      "sequence": 26,
-      "sourceId": "N26",
-      "anchor": "news-ntv-internet-future",
-      "title": "Сотрудник МДИС выступил экспертом на НТВ",
-      "dateLabel": "20 октября",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
-      "legacyUrls": [
-        "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
-      ],
-      "previewHtml": "news-ntv-internet-future.html",
-      "assetMaster": "assets/news/ntv-internet-future.webp",
-      "masterWidth": 1600,
-      "masterHeight": 900,
-      "aspectRatio": "16:9",
-      "imageStatus": "APPROVED_REMOTE_VERIFIED",
-      "scene": "Телевизионный микрофон и цифровые сетевые линии на фоне нейтральной студии, отличная от N25 композиция; без реального лица; подлинный знак НТВ допустим.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY",
-      "imageSha256": "8dea284310a549bfe75042bfb2d32bb7f346a32249788669b31f5de7e4023754",
-      "imageGitBlobSha": "935601c742a56f646a301ee613b7c0b83dea41a9",
-      "imageBytes": 238052,
-      "imageAlt": "Земля, спутник, город и сельская местность, объединённые цифровой сетью",
-      "acceptedGeneration": "news-ntv-internet-future-g03",
-      "estimatedPublicationYear": 2020,
-      "yearEvidence": "Эфир 03.09.2020."
-    },
-    {
-      "sequence": 27,
-      "sourceId": "N27",
-      "anchor": "news-yarovaya-2018",
-      "title": "Закон Яровой вступает в силу",
-      "dateLabel": "25 июня",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
-      "legacyUrls": [
-        "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
-      ],
-      "previewHtml": "news-yarovaya-2018.html",
-      "assetMaster": "assets/news/yarovaya-2018.webp",
-      "masterWidth": 1600,
-      "masterHeight": 900,
-      "aspectRatio": "16:9",
-      "imageStatus": "APPROVED_REMOTE_VERIFIED",
-      "scene": "Нейтральная папка нормативных документов и серверная связь, без поддельного закона, политических портретов и официальных печатей.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY",
-      "imageSha256": "3be33f07aa727f6bcf0fd2261959dfdaf4a2e85c450badcda624246215d43ddd",
-      "imageGitBlobSha": "06f457eb11e570e46e44c53ed1d0326251b83a21",
-      "imageBytes": 204244,
-      "imageAlt": "Иллюстративный сервер с логотипом Phantom на фоне рядов серверных стоек",
-      "acceptedGeneration": "news-yarovaya-2018-g02",
-      "estimatedPublicationYear": 2018,
-      "yearEvidence": "Вступление закона в силу 01.07.2018."
-    },
-    {
-      "sequence": 28,
-      "sourceId": "N28",
-      "anchor": "news-software-registry",
-      "title": "ПО «Фантом» включено в Единый реестр российского ПО",
-      "dateLabel": "25 апреля",
-      "publicationYear": null,
-      "datePrecision": "UNRESOLVED",
-      "legacyUrls": [
-        "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
-      ],
-      "previewHtml": "news-software-registry.html",
-      "assetMaster": "assets/news/software-registry.webp",
-      "masterWidth": 1600,
-      "masterHeight": 900,
-      "aspectRatio": "16:9",
-      "imageStatus": "APPROVED_REMOTE_VERIFIED",
-      "scene": "Абстрактный экран каталога программного обеспечения с пиктограммами и линиями без букв, рядом нейтральная рабочая станция; не подделывать государственный реестр.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY",
-      "imageSha256": "5e6c14739ac904d7b48d5d22efb3774d9d1c0074b9834be633c94fb1c69f86ec",
-      "imageGitBlobSha": "cf0de584f5b75c15d02eee25627fa051324f1a6a",
-      "imageBytes": 122388,
-      "imageAlt": "Прозрачная панель с обозначением Phantom, зелёной галочкой и российским триколором",
-      "acceptedGeneration": "news-software-registry-g03",
-      "estimatedPublicationYear": null,
-      "yearEvidence": "Архив нарушает хронологию; недостаточно данных для конкретного года."
-    },
-    {
-      "sequence": 29,
       "sourceId": "N29",
       "anchor": "news-selective-upgrade",
       "title": "Комплексное обновление селективной системы записи",
       "dateLabel": "27 декабря",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "publicationYear": 2021,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/"
       ],
@@ -789,16 +642,18 @@
       "imageAlt": "Стеклянное число 67 над условной сетью энергетических объектов",
       "acceptedGeneration": "news-selective-upgrade-g01",
       "estimatedPublicationYear": 2021,
-      "yearEvidence": "История МДИС относит обновление 67 объектов СО ЕЭС к 2021 году."
+      "yearEvidence": "История МДИС относит обновление 67 объектов СО ЕЭС к 2021 году. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 29,
+      "approvedPublicationDate": "2021-12-27"
     },
     {
-      "sequence": 30,
+      "sequence": 23,
       "sourceId": "N30",
       "anchor": "news-rosseti-east-training",
       "title": "Обучение службы эксплуатации МЭС Востока",
       "dateLabel": "27 декабря",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "publicationYear": 2021,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
       ],
@@ -816,7 +671,212 @@
       "imageAlt": "Три IP-телефона и три условных регистратора в стойке, соединённые световыми стрелками",
       "acceptedGeneration": "news-rosseti-east-training-g09",
       "estimatedPublicationYear": 2021,
-      "yearEvidence": "Обучение 15–19.11.2021."
+      "yearEvidence": "Обучение 15–19.11.2021. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 30,
+      "approvedPublicationDate": "2021-12-27"
+    },
+    {
+      "sequence": 24,
+      "sourceId": "N22",
+      "anchor": "news-dgk-training",
+      "title": "Выездной практикум для Дальневосточной генерирующей компании",
+      "dateLabel": "13 октября",
+      "publicationYear": 2021,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
+      "legacyUrls": [
+        "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
+      ],
+      "previewHtml": "news-dgk-training.html",
+      "assetMaster": "assets/news/dgk-training.webp",
+      "masterWidth": 1599,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Небольшая группа инженеров на очном техническом занятии; нейтральное учебное помещение, не изображать реальных участников.",
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
+      "imageGitBlobSha": "c413cfa5ab251fa0883d3bd981cf6cba4a65ce16",
+      "imageBytes": 231782,
+      "imageAlt": "Иллюстрация технического практикума: преподаватель, аудитория инженеров и презентационный экран",
+      "acceptedGeneration": "news-dgk-training-g02",
+      "estimatedPublicationYear": 2021,
+      "yearEvidence": "Обучение 21–22.09.2021. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 22,
+      "approvedPublicationDate": "2021-10-13"
+    },
+    {
+      "sequence": 25,
+      "sourceId": "N23",
+      "anchor": "news-rosseti-recommendation",
+      "title": "«Фантом» рекомендован для объектов «Россетей»",
+      "dateLabel": "26 августа",
+      "publicationYear": 2021,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
+      "legacyUrls": [
+        "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
+      ],
+      "previewHtml": "news-rosseti-recommendation.html",
+      "assetMaster": "assets/news/rosseti-recommendation.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Инженер на фоне условной электроподстанции с планшетом, визуальная метафора испытаний и эксплуатации; не имитировать официальный акт.",
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
+      "imageGitBlobSha": "38ec4f2dcfa8acd7acef7ec162596aa780097497",
+      "imageBytes": 168958,
+      "imageAlt": "Флаги с обозначениями «Россети» и Phantom на фоне городской подстанции",
+      "acceptedGeneration": "news-rosseti-recommendation-g06",
+      "estimatedPublicationYear": 2021,
+      "yearEvidence": "История МДИС относит положительную аттестацию Россетей к 2021 году. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 23,
+      "approvedPublicationDate": "2021-08-26"
+    },
+    {
+      "sequence": 26,
+      "sourceId": "N24",
+      "anchor": "news-rzd-project",
+      "title": "Проект МДИС для Куйбышевской железной дороги",
+      "dateLabel": "3 декабря",
+      "publicationYear": 2020,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
+      "legacyUrls": [
+        "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
+      ],
+      "previewHtml": "news-rzd-project.html",
+      "assetMaster": "assets/news/rzd-project.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Железнодорожный узел, рельсы и условная диспетчерская связь, без ложной атрибуции РЖД и привязки к конкретному участку.",
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "db80d6b8b1eef74793cfc3949dc97d149bdda30dfcf44d6f7e082439acf51009",
+      "imageGitBlobSha": "a0363a823bca9d89457feb5a3364f04c88b7ed2e",
+      "imageBytes": 245586,
+      "imageAlt": "Иллюстрация двух электровозов с обозначениями РЖД и Phantom на параллельных путях",
+      "acceptedGeneration": "news-rzd-project-g01",
+      "estimatedPublicationYear": 2020,
+      "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 24,
+      "approvedPublicationDate": "2020-12-03"
+    },
+    {
+      "sequence": 27,
+      "sourceId": "N25",
+      "anchor": "news-ntv-digital-freedom",
+      "title": "«Цифровой мир лишит нас свободы и воли?» – обсуждение на НТВ",
+      "dateLabel": "10 ноября",
+      "publicationYear": 2020,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
+      "legacyUrls": [
+        "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
+      ],
+      "previewHtml": "news-ntv-digital-freedom.html",
+      "assetMaster": "assets/news/ntv-digital-freedom.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Телестудия с нейтральной камерой и абстрактным экраном, метафора цифровой свободы через полупрозрачную сетку; никаких лиц реального эксперта, вымышленного логотипа НТВ или поддельного кадра передачи.",
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "21960d345a530726ddbb21c25306c63b1eb2d60a38313fce768e9f14a249ec85",
+      "imageGitBlobSha": "370b708fbb697df7af450df964cb712d777bdc3f",
+      "imageBytes": 141968,
+      "imageAlt": "Пальцы человека и робота почти соприкасаются в светящейся точке",
+      "acceptedGeneration": "news-ntv-digital-freedom-g02",
+      "estimatedPublicationYear": 2020,
+      "yearEvidence": "Эфир 21.10.2020. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 25,
+      "approvedPublicationDate": "2020-11-10"
+    },
+    {
+      "sequence": 28,
+      "sourceId": "N26",
+      "anchor": "news-ntv-internet-future",
+      "title": "Сотрудник МДИС выступил экспертом на НТВ",
+      "dateLabel": "20 октября",
+      "publicationYear": 2020,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
+      "legacyUrls": [
+        "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
+      ],
+      "previewHtml": "news-ntv-internet-future.html",
+      "assetMaster": "assets/news/ntv-internet-future.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Телевизионный микрофон и цифровые сетевые линии на фоне нейтральной студии, отличная от N25 композиция; без реального лица; подлинный знак НТВ допустим.",
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "8dea284310a549bfe75042bfb2d32bb7f346a32249788669b31f5de7e4023754",
+      "imageGitBlobSha": "935601c742a56f646a301ee613b7c0b83dea41a9",
+      "imageBytes": 238052,
+      "imageAlt": "Земля, спутник, город и сельская местность, объединённые цифровой сетью",
+      "acceptedGeneration": "news-ntv-internet-future-g03",
+      "estimatedPublicationYear": 2020,
+      "yearEvidence": "Эфир 03.09.2020. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 26,
+      "approvedPublicationDate": "2020-10-20"
+    },
+    {
+      "sequence": 29,
+      "sourceId": "N27",
+      "anchor": "news-yarovaya-2018",
+      "title": "Закон Яровой вступает в силу",
+      "dateLabel": "25 июня",
+      "publicationYear": 2018,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
+      "legacyUrls": [
+        "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
+      ],
+      "previewHtml": "news-yarovaya-2018.html",
+      "assetMaster": "assets/news/yarovaya-2018.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Нейтральная папка нормативных документов и серверная связь, без поддельного закона, политических портретов и официальных печатей.",
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "3be33f07aa727f6bcf0fd2261959dfdaf4a2e85c450badcda624246215d43ddd",
+      "imageGitBlobSha": "06f457eb11e570e46e44c53ed1d0326251b83a21",
+      "imageBytes": 204244,
+      "imageAlt": "Иллюстративный сервер с логотипом Phantom на фоне рядов серверных стоек",
+      "acceptedGeneration": "news-yarovaya-2018-g02",
+      "estimatedPublicationYear": 2018,
+      "yearEvidence": "Вступление закона в силу 01.07.2018. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 27,
+      "approvedPublicationDate": "2018-06-25"
+    },
+    {
+      "sequence": 30,
+      "sourceId": "N28",
+      "anchor": "news-software-registry",
+      "title": "ПО «Фантом» включено в Единый реестр российского ПО",
+      "dateLabel": "25 апреля",
+      "publicationYear": 2017,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
+      "legacyUrls": [
+        "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
+      ],
+      "previewHtml": "news-software-registry.html",
+      "assetMaster": "assets/news/software-registry.webp",
+      "masterWidth": 1600,
+      "masterHeight": 900,
+      "aspectRatio": "16:9",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
+      "scene": "Абстрактный экран каталога программного обеспечения с пиктограммами и линиями без букв, рядом нейтральная рабочая станция; не подделывать государственный реестр.",
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "5e6c14739ac904d7b48d5d22efb3774d9d1c0074b9834be633c94fb1c69f86ec",
+      "imageGitBlobSha": "cf0de584f5b75c15d02eee25627fa051324f1a6a",
+      "imageBytes": 122388,
+      "imageAlt": "Прозрачная панель с обозначением Phantom, зелёной галочкой и российским триколором",
+      "acceptedGeneration": "news-software-registry-g03",
+      "estimatedPublicationYear": null,
+      "yearEvidence": "Архив нарушает хронологию; недостаточно данных для конкретного года. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 28,
+      "approvedPublicationDate": "2017-04-25"
     },
     {
       "sequence": 31,
@@ -824,8 +884,8 @@
       "anchor": "news-leningrad-npp2",
       "title": "Поставка станции записи на Ленинградскую АЭС-2",
       "dateLabel": "25 апреля",
-      "publicationYear": null,
-      "datePrecision": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "publicationYear": 2017,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/"
       ],
@@ -843,7 +903,9 @@
       "imageAlt": "Радиостанция в зарядной базе на фоне иллюстративного вида Ленинградской АЭС-2",
       "acceptedGeneration": "news-leningrad-npp2-g02",
       "estimatedPublicationYear": 2017,
-      "yearEvidence": "История МДИС: завершение монтажа и наладки на Ленинградской АЭС-2 в 2017 году; год поставки предварительно отнесён к тому же году."
+      "yearEvidence": "История МДИС: завершение монтажа и наладки на Ленинградской АЭС-2 в 2017 году; год поставки предварительно отнесён к тому же году. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 31,
+      "approvedPublicationDate": "2017-04-25"
     },
     {
       "sequence": 32,
@@ -851,8 +913,8 @@
       "anchor": "news-kudankulam-spares",
       "title": "Поставка ЗИП на АЭС «Куданкулам»",
       "dateLabel": "25 апреля",
-      "publicationYear": null,
-      "datePrecision": "UNRESOLVED",
+      "publicationYear": 2017,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
       ],
@@ -870,7 +932,9 @@
       "imageAlt": "Флаги России и Индии, контейнерное судно и иллюстративный вид АЭС «Куданкулам»",
       "acceptedGeneration": "news-kudankulam-spares-g14",
       "estimatedPublicationYear": null,
-      "yearEvidence": "Архив нарушает хронологию; недостаточно данных для конкретного года."
+      "yearEvidence": "Архив нарушает хронологию; недостаточно данных для конкретного года. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 32,
+      "approvedPublicationDate": "2017-04-25"
     },
     {
       "sequence": 33,
@@ -878,8 +942,8 @@
       "anchor": "news-mosenergo-history",
       "title": "Более пяти лет эксплуатации «Фантома» в «Мосэнерго»",
       "dateLabel": "25 апреля",
-      "publicationYear": null,
-      "datePrecision": "UNRESOLVED",
+      "publicationYear": 2017,
+      "datePrecision": "OWNER_APPROVED_EDITORIAL_DATE",
       "legacyUrls": [
         "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
       ],
@@ -897,7 +961,9 @@
       "imageAlt": "Металлическая композиция «5+» на фоне иллюстративного вида теплоэлектростанции с логотипом Phantom",
       "acceptedGeneration": "news-mosenergo-history-g02",
       "estimatedPublicationYear": null,
-      "yearEvidence": "Архив нарушает хронологию; недостаточно данных для конкретного года."
+      "yearEvidence": "Архив нарушает хронологию; недостаточно данных для конкретного года. Владелец утвердил дату и порядок 05.12.2026.",
+      "sourceSequence": 33,
+      "approvedPublicationDate": "2017-04-25"
     }
   ],
   "imageCreationSkill": ".agents/skills/phantom-news-image-creator/SKILL.md",
