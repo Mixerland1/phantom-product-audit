@@ -2,7 +2,7 @@
   "news_id": "news-ntv-infosec-2022",
   "source": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/",
   "source_status": "RUTUBE description confirms episode 30.06.2022 and participant as sceptic; uploader xCoder not verified official. Official/authorized video still needed for embed.",
-  "status": "selected",
+  "status": "candidate_shown",
   "rounds": [
     {
       "round": 1,
@@ -98,5 +98,23 @@
     "asset_binding": "Generic unbranded vault door and corridor; no external assets required.",
     "visual_direction": "Photorealistic dramatic secure data vault, heavy closed steel door, narrow light leak makes the security paradox immediately legible. No chains, padlocks, people, text, brands or fictitious interfaces."
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "g01",
+      "generation_id": "d3ae241b-bbc7-4584-b8b3-f48b6289205c",
+      "file_id": "file_0000000091dc821091724c6560ed8eb6",
+      "status": "awaiting_owner_decision",
+      "asset_bindings": [],
+      "qa": "No chains, people or brands. Strong cold/warm contrast and visible opening. Generator added illuminated shield-padlock pictogram and binary digits, deviating from plain door and no lock motif; awaiting owner decision. No asset imported.",
+      "fingerprint": [
+        "architectural_security_photo",
+        "generic_blue_data_center_corridor",
+        "heavy_vault_door_with_light_gap",
+        "limits_of_perimeter_security",
+        "off_center_vault_door_with_orange_light_leak",
+        "low_oblique",
+        "close_environmental"
+      ]
+    }
+  ]
 }
