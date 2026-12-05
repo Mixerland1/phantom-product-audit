@@ -2,7 +2,7 @@
   "schema": 1,
   "baseline_asset_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
   "verification": "33 exact remote Git blobs and sizes matched locally verified inventory; no re-encoding",
-  "route_status": "PARTIAL_STAGE1_OWNER_REVISION",
+  "route_status": "PARTIAL_STAGE1_OWNER_REVISION_V4",
   "release_status": "BLOCKED_PENDING_RIGHTS_AND_RELEASE_REVIEW",
   "records": [
     {
@@ -26,7 +26,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-asr.json",
       "stage1_hub_href": "news-asr.html",
-      "full_page_status": "IMPLEMENTED_OWNER_REVISION_PENDING_QA_AND_STAND_ACCEPTANCE"
+      "full_page_status": "IMPLEMENTED_OWNER_REVISION_PENDING_QA_AND_STAND_ACCEPTANCE",
+      "estimated_publication_year": 2026,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 2,
@@ -49,7 +52,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-minprom.json",
       "stage1_hub_href": "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2026,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "Регистрация выдана 21.05.2026."
     },
     {
       "sequence": 3,
@@ -72,7 +78,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-aviaton.json",
       "stage1_hub_href": "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2026,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 4,
@@ -95,7 +104,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-cross.json",
       "stage1_hub_href": "https://mdis.ru/news/fantom-5-5-0/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2026,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 5,
@@ -118,7 +130,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-goodwin-eltex.json",
       "stage1_hub_href": "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2025,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 6,
@@ -141,7 +156,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-siprec-protei.json",
       "stage1_hub_href": "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2025,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 7,
@@ -164,7 +182,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-monitoring.json",
       "stage1_hub_href": "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2025,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 8,
@@ -187,7 +208,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-eltex-phones.json",
       "stage1_hub_href": "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2025,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 9,
@@ -210,7 +234,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-voip-trial.json",
       "stage1_hub_href": "https://mdis.ru/news/zapis-ip-telefonii-besplatno/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2025,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "Предложение тестирования в 2025 году."
     },
     {
       "sequence": 10,
@@ -233,7 +260,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-rosseti-northwest.json",
       "stage1_hub_href": "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2025,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 11,
@@ -256,7 +286,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-rosseti-inspection.json",
       "stage1_hub_href": "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2024,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 12,
@@ -279,7 +312,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-novovoronezh-npp.json",
       "stage1_hub_href": "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2024,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 13,
@@ -302,7 +338,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-rostov-npp-supply.json",
       "stage1_hub_href": "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-rostovskaya-atomnaya-stantsiya/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2024,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 14,
@@ -326,7 +365,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-rosneft-vankor.json",
       "stage1_hub_href": "https://mdis.ru/news/pao-nk-rosneft/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2024,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 15,
@@ -349,7 +391,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-phantom-52.json",
       "stage1_hub_href": "https://mdis.ru/news/fantom-5/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2024,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 16,
@@ -372,7 +417,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-rostov-cross-2023.json",
       "stage1_hub_href": "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2023,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "Поставка 29.09.2023."
     },
     {
       "sequence": 17,
@@ -395,7 +443,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-kursk-npp2.json",
       "stage1_hub_href": "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2023,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "Поставка 23.05.2023."
     },
     {
       "sequence": 18,
@@ -418,7 +469,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-phantom-cross-astra.json",
       "stage1_hub_href": "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2023,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 19,
@@ -441,7 +495,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-radioelectronic-registry.json",
       "stage1_hub_href": "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2022,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 20,
@@ -464,7 +521,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-production-confirmation.json",
       "stage1_hub_href": "https://mdis.ru/news/minpromtorg-zaklyucheni/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2022,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 21,
@@ -487,7 +547,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-phantom-astra-development.json",
       "stage1_hub_href": "https://mdis.ru/news/po-fantom-pod-astra-linux/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2022,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 22,
@@ -510,7 +573,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-dgk-training.json",
       "stage1_hub_href": "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2021,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "Обучение 21–22.09.2021."
     },
     {
       "sequence": 23,
@@ -533,7 +599,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-rosseti-recommendation.json",
       "stage1_hub_href": "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2021,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "История МДИС относит положительную аттестацию Россетей к 2021 году."
     },
     {
       "sequence": 24,
@@ -556,7 +625,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-rzd-project.json",
       "stage1_hub_href": "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2020,
+      "publication_year_status": "ARCHIVE_ORDER_INFERRED",
+      "year_evidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий."
     },
     {
       "sequence": 25,
@@ -579,7 +651,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-ntv-digital-freedom.json",
       "stage1_hub_href": "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2020,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "Эфир 21.10.2020."
     },
     {
       "sequence": 26,
@@ -602,7 +677,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-ntv-internet-future.json",
       "stage1_hub_href": "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2020,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "Эфир 03.09.2020."
     },
     {
       "sequence": 27,
@@ -625,7 +703,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-yarovaya-2018.json",
       "stage1_hub_href": "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2018,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "Вступление закона в силу 01.07.2018."
     },
     {
       "sequence": 28,
@@ -648,7 +729,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-software-registry.json",
       "stage1_hub_href": "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": null,
+      "publication_year_status": "UNRESOLVED",
+      "year_evidence": "Архив нарушает хронологию; недостаточно данных для конкретного года."
     },
     {
       "sequence": 29,
@@ -671,7 +755,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-selective-upgrade.json",
       "stage1_hub_href": "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2021,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "История МДИС относит обновление 67 объектов СО ЕЭС к 2021 году."
     },
     {
       "sequence": 30,
@@ -694,7 +781,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-rosseti-east-training.json",
       "stage1_hub_href": "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2021,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "Обучение 15–19.11.2021."
     },
     {
       "sequence": 31,
@@ -717,7 +807,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-leningrad-npp2.json",
       "stage1_hub_href": "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": 2017,
+      "publication_year_status": "EVENT_YEAR_CORROBORATED_PUBLICATION_YEAR_INFERRED",
+      "year_evidence": "История МДИС: завершение монтажа и наладки на Ленинградской АЭС-2 в 2017 году; год поставки предварительно отнесён к тому же году."
     },
     {
       "sequence": 32,
@@ -740,7 +833,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-kudankulam-spares.json",
       "stage1_hub_href": "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": null,
+      "publication_year_status": "UNRESOLVED",
+      "year_evidence": "Архив нарушает хронологию; недостаточно данных для конкретного года."
     },
     {
       "sequence": 33,
@@ -763,7 +859,10 @@
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-mosenergo-history.json",
       "stage1_hub_href": "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/",
-      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE"
+      "full_page_status": "NOT_IMPLEMENTED_PENDING_TEMPLATE_ACCEPTANCE",
+      "estimated_publication_year": null,
+      "publication_year_status": "UNRESOLVED",
+      "year_evidence": "Архив нарушает хронологию; недостаточно данных для конкретного года."
     }
   ]
 }

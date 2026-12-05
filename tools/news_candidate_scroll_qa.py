@@ -43,11 +43,14 @@ try:
                     assert page.reload().status == 200
                     assert page.locator("html").get_attribute("data-theme") == theme
                     assert page.locator(".news-card").count() == 33
+                    assert page.locator(".hero--news .hero-links").count() == 0
+                    assert page.locator(".hero--news .hero-subtitle").count() == 0
                     assert page.locator("main details").count() == 0
                     assert page.locator("h1").count() == 1
                     for r in records:
                         card = page.locator("#" + r["news_id"])
                         assert card.locator("a").count() == 1
+                        assert card.locator(".news-card__date .news-year-estimate").count() == 1
                         assert card.locator("h3 a").get_attribute("href") == r["stage1_hub_href"]
                         img = card.locator("img")
                         assert img.get_attribute("src") == r["asset"]
@@ -69,6 +72,8 @@ try:
                     assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
                     page.screenshot(path=str(OUT / f"article-{label}-full.png"), full_page=True, animations="disabled")
                     assert page.locator(".publication-intro").count() == 1
+                    assert page.locator(".publication-figure figcaption").count() == 0
+                    assert page.locator(".publication-content").evaluate("(e)=>getComputedStyle(e).display") == "flow-root"
                     assert page.locator(".publication-copy ul li").count() == 3
                     assert page.locator(".news-publication-switcher").evaluate("(e)=>getComputedStyle(e).position") == "sticky"
                     assert page.locator(".news-publication-switcher .solutions-switcher-neighbor--previous").get_attribute("href") == "phantom-home.html"
