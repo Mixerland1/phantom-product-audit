@@ -1,47 +1,5 @@
 {
-    "schema": 1,
-    "page": "news.html",
-    "benchmark": [
-        {
-            "id": "asc",
-            "url": "https://www.asctechnologies.com/press-releases/page-1/",
-            "host": "asctechnologies.com",
-            "why": "Recording/compliance B2B press releases",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com"
-            ]
-        },
-        {
-            "id": "motorola",
-            "url": "https://www.motorolasolutions.com/newsroom.html",
-            "host": "motorolasolutions.com",
-            "why": "Mission-critical communications newsroom",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com",
-                "motorola.com"
-            ]
-        },
-        {
-            "id": "verint",
-            "url": "https://www.verint.com/press-room/",
-            "host": "verint.com",
-            "why": "Enterprise interaction recording and analytics press archive",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com"
-            ]
-        },
-        {
-            "id": "axis",
-            "url": "https://newsroom.axis.com/en-us?post_type%5Bpress-release%5D=press-release",
-            "host": "axis.com",
-            "why": "Network security and recording systems press release listing",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com"
-            ]
-        }
-    ]
+  "schema": 1,
+  "page": "support.html",
+  "benchmark": []
 }
