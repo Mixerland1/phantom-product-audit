@@ -1,0 +1,719 @@
+{
+  "news_id": "news-aviaton",
+  "sequence": 3,
+  "title": "МДИС разрабатывает новую версию СРДП «Авиатон»",
+  "source_urls": [
+    "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/"
+  ],
+  "expected_asset": "assets/news/aviaton.webp",
+  "status": "approved",
+  "rounds": [
+    {
+      "round_id": "news-aviaton-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/",
+        "verified_at": "2026-12-04",
+        "summary": "СРДП «Авиатон» – авиационное решение для регистрации переговоров. МДИС приступила к переводу на платформу и ПО полностью российского производства в контексте Указа №166 от 30.03.2022. Не утверждать завершение работ или выпуск новой версии.",
+        "product_context_url": "https://mdis.ru/catalog/product/aviaton/",
+        "source_date_label": "6 мая",
+        "publication_year": null
+      },
+      "ideas": [
+        {
+          "id": "news-aviaton-r01-1",
+          "number": 1,
+          "title": "Разработка для авиации",
+          "concept": "Инженер в современной лаборатории работает над нейтральным стендом записи сигналов. На дальнем плане фотография аэродрома с диспетчерской вышкой, без надписей; диагональная композиция, средний план, мягкий дневной свет. Малый подлинный знак МДИС в свободном углу.",
+          "fingerprint": {
+            "scene_type": "human_engineering_lab",
+            "environment": "electronics_test_lab",
+            "main_subject": "development_engineer",
+            "secondary_subjects": [
+              "generic_test_bench",
+              "airfield_reference_photo"
+            ],
+            "metaphor": "aviation_system_development",
+            "composition": "engineer_and_test_bench_diagonal",
+            "camera_angle": "three_quarter_side",
+            "shot_scale": "medium",
+            "lighting": "soft_daylight",
+            "palette": "neutral_cool",
+            "logo_placement": "editorial_overlay_corner",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "engineer develops aviation recording system"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "owner_supplied_reference",
+              "extraction_method": null,
+              "placement_method": "editorial_overlay_corner",
+              "accuracy_status": "pending_exact_overlay",
+              "rights_status": "owner_supplied_reference",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "source_file_id": "file_000000000878821094e52cd5867c474a",
+              "omission_reason": null,
+              "notes": "Отдельный знак Авиатон не подтверждён: в дереве сайта найдено aviaton.html, но нет отдельного файла логотипа. Использовать предоставленный знак МДИС, не Phantom. Растровый и SVG варианты различаются, при необходимости брать исходный WebP."
+            }
+          ],
+          "differentiation": "В центре человек и незавершённая разработка, не монитор с расшифровкой и не картотека.",
+          "risk": "Не выдавать стенд, инженера или лабораторию за реальный объект МДИС."
+        },
+        {
+          "id": "news-aviaton-r01-2",
+          "number": 2,
+          "title": "Диспетчерская вышка",
+          "concept": "Современная вышка управления воздушным движением в центре, пассажирский самолёт на рулёжной дорожке на переднем плане, спокойный рассвет. Архитектурная фотография с уровня перрона, широкий план; оригинальный знак МДИС в свободной области неба как редакционный слой.",
+          "fingerprint": {
+            "scene_type": "aviation_architecture",
+            "environment": "generic_airfield",
+            "main_subject": "air_traffic_control_tower",
+            "secondary_subjects": [
+              "passenger_aircraft",
+              "taxiway"
+            ],
+            "metaphor": "aviation_dispatch_context",
+            "composition": "tower_and_aircraft_spatial_depth",
+            "camera_angle": "ground_level",
+            "shot_scale": "wide",
+            "lighting": "dawn",
+            "palette": "blue_amber",
+            "logo_placement": "editorial_overlay_sky",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "air traffic control tower and aircraft"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "owner_supplied_reference",
+              "extraction_method": null,
+              "placement_method": "editorial_overlay_sky",
+              "accuracy_status": "pending_exact_overlay",
+              "rights_status": "owner_supplied_reference",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "source_file_id": "file_000000000878821094e52cd5867c474a",
+              "omission_reason": null,
+              "notes": "Отдельный знак Авиатон не подтверждён: в дереве сайта найдено aviaton.html, но нет отдельного файла логотипа. Использовать предоставленный знак МДИС, не Phantom. Растровый и SVG варианты различаются, при необходимости брать исходный WebP."
+            }
+          ],
+          "differentiation": "Выездной отраслевой пейзаж, без интерфейсов и документов.",
+          "risk": "Не изображать конкретный аэропорт или действующую новую версию. Передаёт сферу применения, но не саму разработку."
+        },
+        {
+          "id": "news-aviaton-r01-3",
+          "number": 3,
+          "title": "Переход на новую платформу",
+          "concept": "Крупный план рук инженера в антистатической лаборатории: на тестовом коврике рядом два условных электронных модуля, один аккуратно извлечён из нейтрального испытательного корпуса, второй подготовлен к проверке. Сдержанный свет, естественные материалы. Малый знак МДИС в углу.",
+          "fingerprint": {
+            "scene_type": "hardware_transition_still_life",
+            "environment": "antistatic_test_bench",
+            "main_subject": "two_generic_electronics_modules",
+            "secondary_subjects": [
+              "engineer_hands",
+              "neutral_test_housing"
+            ],
+            "metaphor": "platform_migration",
+            "composition": "two_modules_parallel",
+            "camera_angle": "high_oblique",
+            "shot_scale": "close",
+            "lighting": "directional_lab_light",
+            "palette": "green_gray_neutral",
+            "logo_placement": "editorial_overlay_corner",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "old to new electronics platform under development"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "owner_supplied_reference",
+              "extraction_method": null,
+              "placement_method": "editorial_overlay_corner",
+              "accuracy_status": "pending_exact_overlay",
+              "rights_status": "owner_supplied_reference",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "source_file_id": "file_000000000878821094e52cd5867c474a",
+              "omission_reason": null,
+              "notes": "Отдельный знак Авиатон не подтверждён: в дереве сайта найдено aviaton.html, но нет отдельного файла логотипа. Использовать предоставленный знак МДИС, не Phantom. Растровый и SVG варианты различаются, при необходимости брать исходный WebP."
+            }
+          ],
+          "differentiation": "Предметная метафора перехода на новую платформу, не повторяет металлическую волну ASR или архив.",
+          "risk": "Модули условны; не утверждать конкретную схему, состав либо готовность новой аппаратной версии."
+        },
+        {
+          "id": "news-aviaton-r01-4",
+          "number": 4,
+          "title": "Авиация на новой технологической основе",
+          "concept": "Цельный редакционный фотоколлаж: вид на самолёт и диспетчерскую вышку через светлое стекло, в отражении на стекле – макрофотография дорожек печатной платы; перспектива дорожек визуально продолжает линии аэродрома. Без цифровых эффектов и надписей. Малый знак МДИС в свободной части кадра.",
+          "fingerprint": {
+            "scene_type": "optical_photocollage",
+            "environment": "airfield_and_optical_glass",
+            "main_subject": "aircraft_and_circuit_reflection",
+            "secondary_subjects": [
+              "control_tower",
+              "runway_lines"
+            ],
+            "metaphor": "aviation_on_new_technology",
+            "composition": "optical_double_exposure",
+            "camera_angle": "frontal_oblique",
+            "shot_scale": "wide",
+            "lighting": "natural_daylight",
+            "palette": "silver_blue_green",
+            "logo_placement": "editorial_overlay_corner",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "runway lines merge with circuitry"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "owner_supplied_reference",
+              "extraction_method": null,
+              "placement_method": "editorial_overlay_corner",
+              "accuracy_status": "pending_exact_overlay",
+              "rights_status": "owner_supplied_reference",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "source_file_id": "file_000000000878821094e52cd5867c474a",
+              "omission_reason": null,
+              "notes": "Отдельный знак Авиатон не подтверждён: в дереве сайта найдено aviaton.html, но нет отдельного файла логотипа. Использовать предоставленный знак МДИС, не Phantom. Растровый и SVG варианты различаются, при необходимости брать исходный WebP."
+            }
+          ],
+          "differentiation": "Связывает авиацию и технологическую платформу оптической метафорой, не через экран или архивный объект.",
+          "risk": "Не показывать плату как часть конкретного изделия; сохранить фотографический характер и ясность в миниатюре."
+        },
+        {
+          "id": "news-aviaton-r01-5",
+          "number": 5,
+          "title": "Разработчик и авиадиспетчер",
+          "concept": "Два условных специалиста за столом в переговорной с панорамным окном на аэродром: один в обычной инженерной одежде, второй с гарнитурой на столе; они обсуждают нейтральную схему на листе без читаемых надписей. Снято сбоку на среднем плане, акцент на взаимодействии и будущей системе. Подлинный знак МДИС в свободном углу.",
+          "fingerprint": {
+            "scene_type": "collaborative_editorial",
+            "environment": "aviation_meeting_room",
+            "main_subject": "engineer_and_air_traffic_specialist",
+            "secondary_subjects": [
+              "generic_diagram",
+              "headset",
+              "airfield_window"
+            ],
+            "metaphor": "development_for_operator_needs",
+            "composition": "two_people_facing_across_table",
+            "camera_angle": "side",
+            "shot_scale": "medium_wide",
+            "lighting": "window_daylight",
+            "palette": "neutral_warm_blue",
+            "logo_placement": "editorial_overlay_corner",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "engineer and aviation dispatcher discussing future system"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "official_page_url": "https://mdis.ru/",
+              "asset_url": null,
+              "verified_at": null,
+              "version": "owner_supplied_reference",
+              "extraction_method": null,
+              "placement_method": "editorial_overlay_corner",
+              "accuracy_status": "pending_exact_overlay",
+              "rights_status": "owner_supplied_reference",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "source_file_id": "file_000000000878821094e52cd5867c474a",
+              "omission_reason": null,
+              "notes": "Отдельный знак Авиатон не подтверждён: в дереве сайта найдено aviaton.html, но нет отдельного файла логотипа. Использовать предоставленный знак МДИС, не Phantom. Растровый и SVG варианты различаются, при необходимости брать исходный WebP."
+            }
+          ],
+          "differentiation": "Два человека и профессиональный диалог вместо изображения работающего продукта.",
+          "risk": "Это условная сцена, не реальная встреча сотрудников или клиентов и не свидетельство проведённых испытаний."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-aviaton-r01",
+    "number": 2,
+    "idea_id": "news-aviaton-r01-2",
+    "fingerprint": {
+      "scene_type": "aviation_architecture",
+      "environment": "generic_airfield",
+      "main_subject": "air_traffic_control_tower",
+      "secondary_subjects": [
+        "passenger_aircraft",
+        "taxiway"
+      ],
+      "metaphor": "aviation_dispatch_context",
+      "composition": "tower_and_aircraft_spatial_depth",
+      "camera_angle": "ground_level",
+      "shot_scale": "wide",
+      "lighting": "dawn",
+      "palette": "blue_amber",
+      "logo_placement": "editorial_overlay_sky",
+      "logo_entities": [
+        "МДИС"
+      ],
+      "visual_formula": "air traffic control tower and aircraft"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-aviaton-g01",
+      "created_at": "2026-12-04",
+      "prompt_summary": "Современная вышка управления воздушным движением в центре, пассажирский самолёт на рулёжной дорожке на переднем плане, спокойный рассвет. Архитектурная фотография с уровня перрона, широкий план; оригинальный знак МДИС в свободной области неба как редакционный слой.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "aviation_architecture",
+        "environment": "generic_airfield",
+        "main_subject": "air_traffic_control_tower",
+        "secondary_subjects": [
+          "passenger_aircraft",
+          "taxiway"
+        ],
+        "metaphor": "aviation_dispatch_context",
+        "composition": "tower_and_aircraft_spatial_depth",
+        "camera_angle": "ground_level",
+        "shot_scale": "wide",
+        "lighting": "dawn",
+        "palette": "blue_amber",
+        "logo_placement": "editorial_overlay_sky",
+        "logo_entities": [
+          "МДИС"
+        ],
+        "visual_formula": "air traffic control tower and aircraft"
+      },
+      "result_locator_if_verified": {
+        "generation_id": "70b88f30-dd89-44ba-b56e-c3f1c007508b",
+        "conversation_file_id": "file_00000000b3a0821096d14ab6b5a45f84",
+        "github_asset": null
+      },
+      "review": {
+        "owner_acceptance": true,
+        "decision": "approved_by_owner_pending_asset",
+        "owner_feedback": "Да, годится, дальше",
+        "reviewed_at": "2026-12-04",
+        "visual_observation": "Условный аэропорт и самолёт на рассвете; не документальная фотография внедрения. Логотип МДИС сгенерирован по визуальному референсу, точное совпадение с исходником не подтверждено; владелец принял показанный вариант.",
+        "technical_check": "Исходник PNG 1672×941, 2013485 байт, SHA256 038d22cc76a5717d1a35fcc1fdc24a2c1832fc9de04433213b7c3b486183f062. WebP 1600×900, 159430 байт, SHA256 b24a869f424b495be956a7c2f44e95d6a46d2aee9236f972d98d1d06595e4049. Пропорциональное масштабирование и минимальный кроп; изображение не перерисовано."
+      },
+      "logos": [
+        {
+          "entity": "МДИС",
+          "official_page_url": "https://mdis.ru/",
+          "asset_url": null,
+          "verified_at": null,
+          "version": "owner_supplied_reference",
+          "extraction_method": null,
+          "placement_method": "generated_with_visual_reference",
+          "accuracy_status": "owner_accepted_visual_approximation_not_verified_exact",
+          "rights_status": "owner_supplied_reference",
+          "reference_path": "assets/news/_references/mdis-owner.svg",
+          "source_file_id": "file_000000000878821094e52cd5867c474a",
+          "omission_reason": null,
+          "notes": "Отдельный знак Авиатон не подтверждён: в дереве сайта найдено aviaton.html, но нет отдельного файла логотипа. Использовать предоставленный знак МДИС, не Phantom. Растровый и SVG варианты различаются, при необходимости брать исходный WebP."
+        }
+      ]
+    }
+  ],
+  "approved_asset": {
+    "path": "assets/news/aviaton.webp",
+    "git_blob_sha": "55c7591624c676eac7f64521ecd2de5f3f768220",
+    "sha256_if_available": "b24a869f424b495be956a7c2f44e95d6a46d2aee9236f972d98d1d06595e4049",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 159430,
+    "format": "webp",
+    "alt": "Диспетчерская вышка аэропорта и пассажирский самолёт на рассвете",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-aviaton-g01",
+      "accepted": true
+    },
+    "transfer_status": "remote_blob_verified",
+    "note": "Утверждённая композиция сохранена. Точное совпадение с исходным логотипом не подтверждено; бинарная передача в GitHub пока не выполнена.",
+    "accepted_generation": "news-aviaton-g01",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
+  "similarity_review": {
+    "prior_selected_count": 2,
+    "prior_fingerprints_compared": 10,
+    "pairwise": [
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          1,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          2,
+          4
+        ],
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "pair": [
+          2,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          4
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          3,
+          5
+        ],
+        "matching_axes": []
+      },
+      {
+        "pair": [
+          4,
+          5
+        ],
+        "matching_axes": []
+      }
+    ],
+    "prior_comparisons": [
+      {
+        "idea": 1,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 1,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 2,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-r01-2",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g01",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g01",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g02",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 3,
+        "prior": "news-minprom-g03",
+        "matching_axes": [
+          "shot_scale"
+        ]
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 4,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g03",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g04",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-asr-g05",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-r01-2",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g01",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g02",
+        "matching_axes": []
+      },
+      {
+        "idea": 5,
+        "prior": "news-minprom-g03",
+        "matching_axes": []
+      }
+    ],
+    "conclusion": "Все пять существенно отличаются друг от друга и всех выбранных/сгенерированных отпечатков ASR и Минпромторга. Не повторять монитор с расшифровкой, металлическую волну или картотеку. Сравнение по отпечаткам; финальные бинарные файлы предыдущих новостей пока не подтверждены в GitHub."
+  },
+  "updated_at": "2026-12-05",
+  "pending_asset": {
+    "path": "assets/news/aviaton.webp",
+    "git_blob_sha": null,
+    "sha256_if_available": "b24a869f424b495be956a7c2f44e95d6a46d2aee9236f972d98d1d06595e4049",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 159430,
+    "format": "webp",
+    "alt": "Диспетчерская вышка аэропорта и пассажирский самолёт на рассвете",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-aviaton-g01",
+      "accepted": true
+    },
+    "transfer_status": "superseded_by_approved_asset",
+    "note": "Утверждённая композиция сохранена. Точное совпадение с исходным логотипом не подтверждено; бинарная передача в GitHub пока не выполнена.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+  }
+}

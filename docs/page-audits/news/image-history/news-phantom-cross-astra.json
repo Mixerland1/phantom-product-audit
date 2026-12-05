@@ -1,0 +1,414 @@
+{
+  "news_id": "news-phantom-cross-astra",
+  "sequence": 18,
+  "title": "Выпуск ПО «Фантом» (Cross) под Astra Linux",
+  "source_urls": [
+    "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
+  ],
+  "expected_asset": "assets/news/phantom-cross-astra.webp",
+  "status": "approved",
+  "rounds": [
+    {
+      "round_id": "news-phantom-cross-astra-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/",
+        "verified_at": "2026-12-04",
+        "summary": "Новая версия ПО «Фантом» (Cross) работает под Astra Linux, использует PostgreSQL из репозитория Astra Linux, предложена клиентам и партнёрам для тестовой эксплуатации. Версия и сертификат не заявлены."
+      },
+      "ideas": [
+        {
+          "id": "news-phantom-cross-astra-r01-1",
+          "number": 1,
+          "title": "Первый запуск",
+          "concept": "Макрофото клавиатуры: палец нажимает Enter, над клавиатурой свободное светлое поле с тремя оригинальными логотипами. Акцент на запуске новой версии, без вымышленного интерфейса.",
+          "fingerprint": {
+            "scene_type": "keyboard_macro",
+            "environment": "neutral_technology_studio",
+            "main_subject": "enter_key_and_finger",
+            "secondary_subjects": [
+              "keyboard"
+            ],
+            "metaphor": "new_software_launch",
+            "composition": "diagonal_keyboard_closeup",
+            "camera_angle": "low_oblique_macro",
+            "shot_scale": "macro_detail",
+            "lighting": "soft_side_light",
+            "palette": "graphite_white",
+            "logo_placement": "clean_upper_margin",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux",
+              "PostgreSQL"
+            ],
+            "visual_formula": "enter key pressed to launch software"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED"
+            },
+            {
+              "entity": "Astra Linux",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "reference_to_verify_before_generation"
+            },
+            {
+              "entity": "PostgreSQL",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "reference_to_verify_before_generation"
+            }
+          ],
+          "differentiation": "Не N01/N07: клавиша и жест, а не монитор или сервер.",
+          "risk": "Editorial metaphor; not documentary or certification claim."
+        },
+        {
+          "id": "news-phantom-cross-astra-r01-2",
+          "number": 2,
+          "title": "Три компонента",
+          "concept": "Три отдельно стоящих матовых таблички на одной линии с оригинальными знаками Phantom, Astra Linux и PostgreSQL. Фотографический предметный кадр, без стеклянных слоёв и без шестерёнок.",
+          "fingerprint": {
+            "scene_type": "brand_placard_still_life",
+            "environment": "minimal_light_studio",
+            "main_subject": "three_freestanding_placards",
+            "secondary_subjects": [],
+            "metaphor": "software_stack_as_three_components",
+            "composition": "three_placards_horizontal",
+            "camera_angle": "front_eye_level",
+            "shot_scale": "medium_still_life",
+            "lighting": "soft_studio",
+            "palette": "white_graphite_blue",
+            "logo_placement": "placard_faces",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux",
+              "PostgreSQL"
+            ],
+            "visual_formula": "three separate placards for software components"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED"
+            },
+            {
+              "entity": "Astra Linux",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "reference_to_verify_before_generation"
+            },
+            {
+              "entity": "PostgreSQL",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "reference_to_verify_before_generation"
+            }
+          ],
+          "differentiation": "Не N04: нет наложения стеклянных слоёв; не N15: нет механики.",
+          "risk": "Editorial metaphor; not documentary or certification claim."
+        },
+        {
+          "id": "news-phantom-cross-astra-r01-3",
+          "number": 3,
+          "title": "Передача на тестирование",
+          "concept": "Рука передаёт другой руке аккуратный нейтральный носитель в светлом офисе, знаки в свободном поле кадра. Символ доступности версии для клиентов и партнёров, не буквальная форма распространения.",
+          "fingerprint": {
+            "scene_type": "handover_gesture_editorial",
+            "environment": "neutral_office",
+            "main_subject": "hands_passing_blank_usb_drive",
+            "secondary_subjects": [],
+            "metaphor": "trial_software_handover",
+            "composition": "central_hands_and_small_object",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "gesture_close",
+            "lighting": "diffuse_daylight",
+            "palette": "neutral_warm_gray",
+            "logo_placement": "clear_side_margin",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux",
+              "PostgreSQL"
+            ],
+            "visual_formula": "software offered for trial"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED"
+            },
+            {
+              "entity": "Astra Linux",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "reference_to_verify_before_generation"
+            },
+            {
+              "entity": "PostgreSQL",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "reference_to_verify_before_generation"
+            }
+          ],
+          "differentiation": "Не N13: человеческий жест и ПО, не доставка оборудования.",
+          "risk": "Symbolic handover; source does not establish USB distribution."
+        },
+        {
+          "id": "news-phantom-cross-astra-r01-4",
+          "number": 4,
+          "title": "Рабочее место разработчика",
+          "concept": "Инженер за ноутбуком, вид сбоку; экран с нейтральным светом без выдуманного интерфейса. Три знака в свободном поле кадра. Акцент на программной среде и запуске.",
+          "fingerprint": {
+            "scene_type": "developer_environmental_portrait",
+            "environment": "software_development_workspace",
+            "main_subject": "developer_at_laptop",
+            "secondary_subjects": [
+              "laptop"
+            ],
+            "metaphor": "new_software_environment",
+            "composition": "person_left_open_space_right",
+            "camera_angle": "side_profile",
+            "shot_scale": "medium_environmental",
+            "lighting": "window_daylight",
+            "palette": "cool_neutral",
+            "logo_placement": "clear_right_margin",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux",
+              "PostgreSQL"
+            ],
+            "visual_formula": "developer working on software release"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED"
+            },
+            {
+              "entity": "Astra Linux",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "reference_to_verify_before_generation"
+            },
+            {
+              "entity": "PostgreSQL",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "reference_to_verify_before_generation"
+            }
+          ],
+          "differentiation": "Не N01: портрет человека и программная среда, не экран записи переговоров.",
+          "risk": "Editorial metaphor; not documentary or certification claim."
+        },
+        {
+          "id": "news-phantom-cross-astra-r01-5",
+          "number": 5,
+          "title": "Выход в новую среду",
+          "concept": "Открытая дверь в современном технологическом интерьере, мягкий свет из соседнего помещения. На спокойном участке стены три оригинальных знака. Архитектурная метафора перехода на новую платформу.",
+          "fingerprint": {
+            "scene_type": "architectural_metaphor_photo",
+            "environment": "minimal_modern_corridor",
+            "main_subject": "open_door_with_light",
+            "secondary_subjects": [],
+            "metaphor": "new_platform_availability",
+            "composition": "doorway_off_center_negative_space",
+            "camera_angle": "straight_architectural",
+            "shot_scale": "wide_environmental",
+            "lighting": "soft_light_through_door",
+            "palette": "blue_gray_white",
+            "logo_placement": "blank_wall",
+            "logo_entities": [
+              "Phantom",
+              "Astra Linux",
+              "PostgreSQL"
+            ],
+            "visual_formula": "open door to new operating environment"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED"
+            },
+            {
+              "entity": "Astra Linux",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "reference_to_verify_before_generation"
+            },
+            {
+              "entity": "PostgreSQL",
+              "placement_method": "original direct overlay only",
+              "accuracy_status": "reference_to_verify_before_generation"
+            }
+          ],
+          "differentiation": "Не N04/N15: архитектурная композиция вместо предметной механической метафоры.",
+          "risk": "Editorial metaphor; not documentary or certification claim."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-phantom-cross-astra-r01",
+    "number": 2,
+    "idea_id": "news-phantom-cross-astra-r01-2",
+    "fingerprint": {
+      "scene_type": "brand_placard_still_life",
+      "environment": "minimal_light_studio",
+      "main_subject": "three_freestanding_placards",
+      "secondary_subjects": [],
+      "metaphor": "software_stack_as_three_components",
+      "composition": "three_placards_horizontal",
+      "camera_angle": "front_eye_level",
+      "shot_scale": "medium_still_life",
+      "lighting": "soft_studio",
+      "palette": "white_graphite_blue",
+      "logo_placement": "placard_faces",
+      "logo_entities": [
+        "Phantom",
+        "Astra Linux",
+        "PostgreSQL"
+      ],
+      "visual_formula": "three separate placards for software components"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-phantom-cross-astra-g01",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "brand_placard_still_life",
+        "environment": "minimal_light_studio",
+        "main_subject": "three_freestanding_placards",
+        "secondary_subjects": [],
+        "metaphor": "software_stack_as_three_components",
+        "composition": "three_placards_horizontal",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "medium_still_life",
+        "lighting": "soft_studio",
+        "palette": "white_graphite_blue",
+        "logo_placement": "placard_faces",
+        "logo_entities": [
+          "Phantom (generated approximation)",
+          "Astra Linux (unverified generated)",
+          "PostgreSQL (unverified generated)"
+        ],
+        "visual_formula": "three freestanding matte branded placards"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000aff08210ab4058bbb3c0b363",
+        "generation_id": "fe6cf94d-aa16-443c-adcc-317d84ebdc9f"
+      },
+      "review": "Owner: «лого фантома смазано». Incorrect generated symbol; no direct compositing.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "Astra Linux",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "PostgreSQL",
+          "accuracy_status": "LOGO_QA_FAIL"
+        }
+      ]
+    },
+    {
+      "id": "news-phantom-cross-astra-g02",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "brand_placard_still_life",
+        "environment": "minimal_light_studio",
+        "main_subject": "three_freestanding_placards",
+        "secondary_subjects": [],
+        "metaphor": "software_stack_as_three_components",
+        "composition": "three_placards_horizontal",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "medium_still_life",
+        "lighting": "soft_studio",
+        "palette": "white_graphite_blue",
+        "logo_placement": "placard_faces",
+        "logo_entities": [
+          "Phantom (original SVG direct overlay)",
+          "Astra Linux (unverified generated)",
+          "PostgreSQL (unverified generated)"
+        ],
+        "visual_formula": "three freestanding matte branded placards"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000af9882109787ddd7e7459b0d",
+        "filename": "phantom-cross-astra-g02.png",
+        "sha256": "6e2723f1c7b0a00dfeb9a91439d216ca442d4908ddeb42c1112b7595d601f519"
+      },
+      "review": "Precise correction requested for Phantom logo. Removed generated logo only, directly rendered owner SVG, retained Cross text and other placards. Pixels outside bbox x91–528 y381–537 unchanged. Await owner decision; other marks generated, not verified. Owner explicitly accepted: «принимаем. дальше». Preserve frame.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand_logo",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "f194adce25a56d523da240fbc36ae40948fdd2d8",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "SVG rasterized with CairoSVG and proportional high-resolution downsample, directly alpha-composited",
+          "placement_region": "left placard x96 y396 width423 height103",
+          "output_verification": "Seven bars, original paths and colors, unchanged pixels outside correction bbox",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Astra Linux",
+          "accuracy_status": "LOGO_QA_FAIL",
+          "note": "Generated, not verified or replaced in requested correction"
+        },
+        {
+          "entity": "PostgreSQL",
+          "accuracy_status": "LOGO_QA_FAIL",
+          "note": "Generated, not verified or replaced in requested correction"
+        }
+      ]
+    }
+  ],
+  "approved_asset": {
+    "path": "assets/news/phantom-cross-astra.webp",
+    "accepted_generation": "news-phantom-cross-astra-g02",
+    "owner_acceptance": "принимаем. дальше",
+    "sha256": "062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 65648,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "0c777906ede0f5f566db092bf20d22965f1435a7",
+    "sha256_if_available": "062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79",
+    "alt": "Три отдельные матовые панели с обозначениями программного обеспечения и операционной системы",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
+  "similarity_review": {
+    "checked_fingerprints": 69,
+    "method": "seven axes versus used; pairwise concepts separated by distinct scene and subject",
+    "nearest": "N04/N15 same news theme, distinct physical metaphor; N01 monitor scene differs from portrait; N13 shipment differs from software trial handover",
+    "visual_thumbnail_check": "not performed; ideas only"
+  },
+  "updated_at": "2026-12-05",
+  "pending_asset": {
+    "path": "assets/news/phantom-cross-astra.webp",
+    "accepted_generation": "news-phantom-cross-astra-g02",
+    "owner_acceptance": "принимаем. дальше",
+    "sha256": "062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 65648,
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: Astra Linux and PostgreSQL generated, not verified or directly composited; Phantom SVG direct overlay verified. Preserve exact accepted frame."
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "news_id": "news-leningrad-npp2",
+  "sequence": 31,
+  "title": "Поставка станции записи на Ленинградскую АЭС-2",
+  "source_urls": [
+    "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/"
+  ],
+  "expected_asset": "assets/news/leningrad-npp2.webp",
+  "status": "approved",
+  "rounds": [
+    {
+      "round_id": "news-leningrad-npp2-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_url": "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/",
+        "facts": "Отгрузка станции записи МЦКРС «Фантом» по 4-му классу безопасности для записи оперативных переговоров пожарной части Ленинградской АЭС-2. Модель не указана.",
+        "photo": {
+          "page_url": "https://www.atomic-energy.ru/photo/108687",
+          "image_url": "https://www.atomic-energy.ru/files/images/2020/11/hfphicobfwq.jpg",
+          "credit": "Росэнергоатом",
+          "publication_date": "2020-11-10",
+          "caption": "Новый шестой энергоблок Ленинградской АЭС с реактором ВВЭР-1200",
+          "rights": "Право повторного использования не подтверждено; указать источник и проверить разрешение до публикации.",
+          "usage": "public exterior photo, not proof of actual delivery or installation"
+        }
+      },
+      "ideas": [
+        {
+          "id": "news-leningrad-npp2-r01-1",
+          "number": 1,
+          "title": "Пожарный автомобиль",
+          "concept": "Редакционный фотоколлаж: на переднем плане красная пожарная машина без надписей и вымышленных эмблем, за ней отдельным визуальным планом – подтверждённое фото Ленинградской АЭС-2. Низкий боковой ракурс, дневной свет. Phantom в свободной области неба.",
+          "fingerprint": {
+            "scene_type": "fire_engine_editorial_montage",
+            "environment": "photo_backdrop_of_leningrad_npp2",
+            "main_subject": "unmarked_fire_engine",
+            "secondary_subjects": [
+              "verified_plant_photo"
+            ],
+            "metaphor": "fire_service_operational_context",
+            "composition": "large_fire_engine_low_foreground_plant_photo_rear",
+            "camera_angle": "low_side_view",
+            "shot_scale": "wide_environmental",
+            "lighting": "daylight",
+            "palette": "red_cool_gray",
+            "logo_placement": "clean_sky_original_svg",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "fire engine foreground and verified plant photograph as editorial montage"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №13: не ящик и не доставка грузом; акцент на назначении пожарной службе.",
+          "risk": "Не выдавать машину за реальную технику части АЭС; не имитировать номер или эмблему."
+        },
+        {
+          "id": "news-leningrad-npp2-r01-2",
+          "number": 2,
+          "title": "Связь дежурной смены",
+          "concept": "Крупный план переносной радиостанции в зарядной базе на полке нейтрального помещения пожарной службы, на заднем плане крупная вставка подлинного фото АЭС-2. Без людей и телефонов. МДИС на светлой свободной полосе.",
+          "fingerprint": {
+            "scene_type": "radio_docking_editorial",
+            "environment": "illustrative_fire_service_room_with_photo",
+            "main_subject": "portable_radio_in_charging_dock",
+            "secondary_subjects": [
+              "verified_plant_photo",
+              "shelf"
+            ],
+            "metaphor": "ready_for_operational_communication",
+            "composition": "radio_dock_close_foreground_photo_in_rear_panel",
+            "camera_angle": "eye_level_close",
+            "shot_scale": "close",
+            "lighting": "soft_indoor",
+            "palette": "gray_red_blue",
+            "logo_placement": "clean_margin_original_svg",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "stationary radio dock with plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №14: радиостанция стоит в зарядной базе, нет руки и полевой сцены; не №30: нет стрелок, телефонов и серверной стойки.",
+          "risk": "Не утверждать модель или реальную схему подключения."
+        },
+        {
+          "id": "news-leningrad-npp2-r01-3",
+          "number": 3,
+          "title": "Экипировка и журнал",
+          "concept": "Вид строго сверху: красная пожарная каска без знаков, перчатки, закрытый нейтральный журнал, небольшая радиостанция и крупный фотоснимок Ленинградской АЭС-2 на столе. Phantom и МДИС на свободной светлой поверхности.",
+          "fingerprint": {
+            "scene_type": "fire_service_flat_lay",
+            "environment": "neutral_worktable",
+            "main_subject": "fire_helmet_and_closed_logbook",
+            "secondary_subjects": [
+              "gloves",
+              "portable_radio",
+              "verified_plant_photo"
+            ],
+            "metaphor": "record_of_operational_dialogue",
+            "composition": "asymmetric_overhead_equipment_and_photo",
+            "camera_angle": "overhead",
+            "shot_scale": "tabletop",
+            "lighting": "diffuse_daylight",
+            "palette": "red_charcoal_light_gray",
+            "logo_placement": "clean_table_original_svgs",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "fire gear and closed logbook beside a verified plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №5: пожарная экипировка и журнал, не три группы устройств; не №17: сверху, без сервера и рабочего места.",
+          "risk": "Журнал символический, без вымышленных записей и персональных данных."
+        },
+        {
+          "id": "news-leningrad-npp2-r01-4",
+          "number": 4,
+          "title": "Голос в архиве",
+          "concept": "Подлинное фото АЭС-2 занимает почти весь кадр; внизу проходит одна сдержанная красная световая звуковая дорожка как метафора записи переговоров, без стрелок, текста и интерфейса. Phantom в светлой области.",
+          "fingerprint": {
+            "scene_type": "audio_trace_photo_editorial",
+            "environment": "verified_plant_photograph",
+            "main_subject": "verified_plant_photo",
+            "secondary_subjects": [
+              "single_red_audio_trace"
+            ],
+            "metaphor": "preservation_of_fire_service_voice",
+            "composition": "full_bleed_photo_with_lower_wave_trace",
+            "camera_angle": "wide_exterior_view",
+            "shot_scale": "panoramic_wide",
+            "lighting": "natural_daylight",
+            "palette": "cool_gray_red",
+            "logo_placement": "clean_sky_original_svg",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "verified plant exterior with a single red audio waveform"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №1: нет превращения волны в текст и монитора; не №30: нет стрелок и оборудования.",
+          "risk": "Звуковая дорожка условная, не запись реальных переговоров; никакого интерфейса."
+        },
+        {
+          "id": "news-leningrad-npp2-r01-5",
+          "number": 5,
+          "title": "Станция записи для пожарной части",
+          "concept": "На светлом нейтральном техническом столе – оригинальное фото Phantom Pro level 6 (закрытый корпус) отдельным слоем; рядом небольшой красный проблесковый маяк как символ пожарной службы. В глубине – широкая фотография Ленинградской АЭС-2. Phantom на светлой поверхности, МДИС отдельно в свободной области.",
+          "fingerprint": {
+            "scene_type": "recorder_beacon_product_editorial",
+            "environment": "neutral_product_studio_with_plant_photo",
+            "main_subject": "original_recorder_and_red_beacon",
+            "secondary_subjects": [
+              "verified_plant_photo"
+            ],
+            "metaphor": "recording_for_fire_service",
+            "composition": "single_recorder_and_small_beacon_asymmetric_photo_backdrop",
+            "camera_angle": "front_three_quarter",
+            "shot_scale": "medium_still_life",
+            "lighting": "soft_studio",
+            "palette": "silver_red_neutral",
+            "logo_placement": "clean_surface_original_svgs",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "original recorder and small red beacon before a verified plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №27: не дата-центр; не №30: один другой корпус, без стойки, телефонов и стрелок; не №17: нет диспетчерских устройств.",
+          "risk": "Конкретная модель поставки неизвестна; корпус только иллюстративный, проверить исходник и не создавать ложную маркировку."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-leningrad-npp2-r01",
+    "number": 2,
+    "idea_id": "news-leningrad-npp2-r01-2",
+    "fingerprint": {
+      "scene_type": "radio_docking_editorial",
+      "environment": "illustrative_fire_service_room_with_photo",
+      "main_subject": "portable_radio_in_charging_dock",
+      "secondary_subjects": [
+        "verified_plant_photo",
+        "shelf"
+      ],
+      "metaphor": "ready_for_operational_communication",
+      "composition": "radio_dock_close_foreground_photo_in_rear_panel",
+      "camera_angle": "eye_level_close",
+      "shot_scale": "close",
+      "lighting": "soft_indoor",
+      "palette": "gray_red_blue",
+      "logo_placement": "clean_margin_original_svg",
+      "logo_entities": [
+        "МДИС"
+      ],
+      "visual_formula": "stationary radio dock with plant photo"
+    },
+    "owner_note": "2"
+  },
+  "generations": [
+    {
+      "id": "news-leningrad-npp2-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "radio_docking_editorial",
+        "environment": "illustrative_fire_service_room_with_generated_plant_view",
+        "main_subject": "portable_radio_in_charging_dock",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "binders",
+          "branding_strip"
+        ],
+        "metaphor": "ready_for_operational_communication",
+        "composition": "radio_left_foreground_window_plant_background_brand_strip_lower_right",
+        "camera_angle": "front_three_quarter",
+        "shot_scale": "medium_environmental",
+        "lighting": "natural_daylight",
+        "palette": "cool_gray_red",
+        "logo_placement": "generated_on_radio_and_bottom_right_strip",
+        "logo_entities": [
+          "Phantom (generated)",
+          "МДИС (generated)"
+        ],
+        "visual_formula": "radio in dock before reference-based plant window; generated logos on radio and lower right strip"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000000120821084d00a0bd0c49e36",
+        "generation_id": "2e9be83c-19fb-4087-90ad-a4efd91def10",
+        "filename": "рация_phantom_на_фоне_аэс.png",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner requested removal of Phantom logo from radio because MDIS does not manufacture radios; rest approved for correction.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL; generated, false radio branding",
+        "site": "reference-based illustration, not direct photo"
+      }
+    },
+    {
+      "id": "news-leningrad-npp2-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "radio_docking_editorial",
+        "environment": "illustrative_fire_service_room_with_generated_plant_view",
+        "main_subject": "portable_radio_in_charging_dock",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "binders",
+          "branding_strip"
+        ],
+        "metaphor": "ready_for_operational_communication",
+        "composition": "radio_left_foreground_window_plant_background_brand_strip_lower_right",
+        "camera_angle": "front_three_quarter",
+        "shot_scale": "medium_environmental",
+        "lighting": "natural_daylight",
+        "palette": "cool_gray_red",
+        "logo_placement": "generated_bottom_right_strip_only",
+        "logo_entities": [
+          "Phantom (generated)",
+          "МДИС (generated)"
+        ],
+        "visual_formula": "unbranded radio in dock before reference-based plant window; generated logos on lower right strip"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000061548210b416d650c008b1c3",
+        "generation_id": "8b7a45f8-f8c9-4e64-b765-d60226cca800",
+        "filename": "безбрендовая_рация_на_фоне_аэс.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "a09cf38ddab6c7eb3f3a52a744593f22eba9cd2ece1e6dcf781a598729f94699"
+      },
+      "review": "Radio brand removed. Owner explicitly accepted. Preserve exact visible image; logos generated and plant reference-based.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "accepted",
+        "branding": "direct SVG overlay not verified",
+        "site": "reference-based illustration",
+        "owner_acceptance": "принято. следующий"
+      }
+    }
+  ],
+  "approved_asset": {
+    "path": "assets/news/leningrad-npp2.webp",
+    "accepted_generation": "news-leningrad-npp2-g02",
+    "owner_acceptance": "принято. следующий",
+    "sha256": "4c56fca80089f9cfb2903444683635a55f682b424d33b83e1589eb6df316c7cb",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 134552,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "88d9783c518f08852001cbaf1363a6f51e7de042",
+    "sha256_if_available": "4c56fca80089f9cfb2903444683635a55f682b424d33b83e1589eb6df316c7cb",
+    "alt": "Радиостанция в зарядной базе на фоне иллюстративного вида Ленинградской АЭС-2",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
+  "similarity_review": [
+    {
+      "round_id": "news-leningrad-npp2-r01",
+      "checked_fingerprints": 118,
+      "comparisons": [
+        {
+          "idea_id": "news-leningrad-npp2-r01-1",
+          "checked": 118,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 22,
+              "ids": [
+                "news-dgk-training-r01-1"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 22,
+              "ids": [
+                "news-dgk-training-g02"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №13: не ящик и не доставка грузом; акцент на назначении пожарной службе."
+        },
+        {
+          "idea_id": "news-leningrad-npp2-r01-2",
+          "checked": 118,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 1,
+              "ids": [
+                "news-asr-r01-2"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 1,
+              "ids": [
+                "news-asr-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №14: радиостанция стоит в зарядной базе, нет руки и полевой сцены; не №30: нет стрелок, телефонов и серверной стойки."
+        },
+        {
+          "idea_id": "news-leningrad-npp2-r01-3",
+          "checked": 118,
+          "max_axis_matches": 2,
+          "nearest": [
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-r01-5"
+              ],
+              "matches": [
+                "camera_angle",
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 1,
+              "ids": [
+                "news-asr-r01-2"
+              ],
+              "matches": [],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №5: пожарная экипировка и журнал, не три группы устройств; не №17: сверху, без сервера и рабочего места."
+        },
+        {
+          "idea_id": "news-leningrad-npp2-r01-4",
+          "checked": 118,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 10,
+              "ids": [
+                "news-rosseti-northwest-r01-2"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 10,
+              "ids": [
+                "news-rosseti-northwest-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №1: нет превращения волны в текст и монитора; не №30: нет стрелок и оборудования."
+        },
+        {
+          "idea_id": "news-leningrad-npp2-r01-5",
+          "checked": 118,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-g01"
+              ],
+              "matches": [
+                "camera_angle"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-g02"
+              ],
+              "matches": [
+                "camera_angle"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №27: не дата-центр; не №30: один другой корпус, без стойки, телефонов и стрелок; не №17: нет диспетчерских устройств."
+        }
+      ],
+      "pairMatches": [
+        {
+          "a": 1,
+          "b": 2,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 3,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 3,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 4,
+          "b": 5,
+          "matches": 0
+        }
+      ],
+      "visual_check": "not performed; ideas only"
+    }
+  ],
+  "updated_at": "2026-12-05",
+  "asset_access": {
+    "status": "archive_available",
+    "archive": "phantom-news-references.zip",
+    "note": "MDIS SVG git blob matches catalog; Phantom SVG archive git blob ee940804fcc6b7ad8e009c05f07acd2457dd1555 SHA256 00f3abb98b796dd794ced517e533cfa43b60b4a422542f1ec85a9b7ca4a0755e differs from registry canonical blob; verify pinned repository before next overlay. Do not equate render reference with direct composition."
+  },
+  "pending_asset": {
+    "path": "assets/news/leningrad-npp2.webp",
+    "accepted_generation": "news-leningrad-npp2-g02",
+    "owner_acceptance": "принято. следующий",
+    "sha256": "4c56fca80089f9cfb2903444683635a55f682b424d33b83e1589eb6df316c7cb",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 134552,
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: final generated edit accepted; no direct SVG or site photo composite verified. Preserve frame."
+  ]
+}

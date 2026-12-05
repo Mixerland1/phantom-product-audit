@@ -1,0 +1,1052 @@
+{
+  "news_id": "news-kudankulam-spares",
+  "sequence": 32,
+  "title": "Поставка ЗИП на АЭС «Куданкулам»",
+  "source_urls": [
+    "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
+  ],
+  "expected_asset": "assets/news/kudankulam-spares.webp",
+  "status": "approved",
+  "rounds": [
+    {
+      "round_id": "news-kudankulam-spares-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_url": "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/",
+        "facts": "Поставлен третий комплект ЗИП для системы записи и документирования оперативных переговоров на АЭС Куданкулам (Индия). Состав и способ доставки не указаны.",
+        "photo": {
+          "page_url": "https://www.atomic-energy.ru/news/2020/12/09/109557",
+          "image_url": "https://www.atomic-energy.ru/files/images/2020/12/kudankulam-npp.jpg",
+          "credit": "Материал ТВЭЛ, автор фотографии отдельно не установлен",
+          "rights": "Reuse permission unconfirmed",
+          "usage": "public exterior photo"
+        }
+      },
+      "ideas": [
+        {
+          "id": "news-kudankulam-spares-r01-1",
+          "number": 1,
+          "title": "Комплект в защитном кейсе",
+          "concept": "Открытый транспортный кейс с аккуратными закрытыми антистатическими упаковками в поролоновых ячейках. Крупный план под углом, рядом отдельная крупная фотография АЭС. Не показывать конкретный состав ЗИП.",
+          "fingerprint": {
+            "scene_type": "protective_case_spares_editorial",
+            "environment": "neutral_packing_studio",
+            "main_subject": "open_foam_protective_case_with_sealed_pouches",
+            "secondary_subjects": [
+              "verified_plant_photo"
+            ],
+            "metaphor": "protected_spares_set",
+            "composition": "open_case_diagonal_beside_photo",
+            "camera_angle": "high_three_quarter",
+            "shot_scale": "medium_still_life",
+            "lighting": "diffuse_studio",
+            "palette": "silver_graphite_yellow",
+            "logo_placement": "case_free_light_area_original_svg",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "open padded case with sealed pouches beside plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only after hash verification"
+            }
+          ],
+          "differentiation": "Не №13: открытая защитная упаковка и комплект, не деревянный ящик на фоне здания.",
+          "risk": "Editorial illustration; actual spare parts contents and delivery method unknown; no claims about real shipment appearance. Photo reuse permission not confirmed."
+        },
+        {
+          "id": "news-kudankulam-spares-r01-2",
+          "number": 2,
+          "title": "Третья поставка",
+          "concept": "Три последовательные металлические инвентарные бирки, третья выделена красным; рядом крупное фото АЭС и одна закрытая упаковка. Без цифр и подписей; три бирки означают три поставки, не три детали.",
+          "fingerprint": {
+            "scene_type": "inventory_sequence_editorial",
+            "environment": "light_inventory_workbench",
+            "main_subject": "three_metal_inventory_tags",
+            "secondary_subjects": [
+              "single_sealed_package",
+              "verified_plant_photo"
+            ],
+            "metaphor": "third_successive_delivery",
+            "composition": "three_tags_in_row_third_red_photo_above",
+            "camera_angle": "top_oblique",
+            "shot_scale": "large_still_life",
+            "lighting": "soft_directional",
+            "palette": "silver_white_red",
+            "logo_placement": "clean_margin_original_svg",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "three inventory tags third highlighted and plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №29: не большое число и не макеты объектов; метафора последовательности поставок.",
+          "risk": "Editorial illustration; actual spare parts contents and delivery method unknown; no claims about real shipment appearance. Photo reuse permission not confirmed."
+        },
+        {
+          "id": "news-kudankulam-spares-r01-3",
+          "number": 3,
+          "title": "Из России в Индию",
+          "concept": "Фотореалистичный редакционный коллаж: две небольшие настольные флажковые карточки России и Индии рядом с нейтральной упаковкой, большая панорама Куданкулама отдельным планом. Никаких маршрутов и утверждений о способе перевозки.",
+          "fingerprint": {
+            "scene_type": "bilateral_supply_editorial",
+            "environment": "neutral_logistics_display",
+            "main_subject": "small_russia_india_flag_cards_and_package",
+            "secondary_subjects": [
+              "verified_plant_photo"
+            ],
+            "metaphor": "international_spares_supply",
+            "composition": "small_flags_and_package_below_wide_photo",
+            "camera_angle": "front_eye_level",
+            "shot_scale": "medium_wide",
+            "lighting": "natural_soft",
+            "palette": "white_saffron_green_blue",
+            "logo_placement": "clean_margin_original_svgs",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "country flag cards and package beneath plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only after hash verification"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №23: не большие флаги на мачтах и не городская энергетика.",
+          "risk": "Editorial illustration; actual spare parts contents and delivery method unknown; no claims about real shipment appearance. Photo reuse permission not confirmed."
+        },
+        {
+          "id": "news-kudankulam-spares-r01-4",
+          "number": 4,
+          "title": "Готовность к обслуживанию",
+          "concept": "Нейтральный технический верстак, руки в перчатках держат закрытый антистатический пакет, рядом инструмент для обслуживания, на стене крупная фотография Куданкулама. Бренд на свободной плашке, не на пакете.",
+          "fingerprint": {
+            "scene_type": "spares_handling_editorial",
+            "environment": "illustrative_service_workbench",
+            "main_subject": "gloved_hands_holding_sealed_antistatic_pouch",
+            "secondary_subjects": [
+              "service_tool",
+              "verified_plant_photo"
+            ],
+            "metaphor": "maintenance_readiness",
+            "composition": "hands_center_package_photo_upper_background",
+            "camera_angle": "side_close",
+            "shot_scale": "medium_close",
+            "lighting": "warm_neutral_workshop",
+            "palette": "neutral_steel_yellow",
+            "logo_placement": "clean_margin_original_svg",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "hands holding sealed spare pack and plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only after hash verification"
+            }
+          ],
+          "differentiation": "Не №14: не рация на местности; не №25: не противопоставление рук.",
+          "risk": "Editorial illustration; actual spare parts contents and delivery method unknown; no claims about real shipment appearance. Photo reuse permission not confirmed."
+        },
+        {
+          "id": "news-kudankulam-spares-r01-5",
+          "number": 5,
+          "title": "Запас для непрерывной работы",
+          "concept": "Панорама станции у моря занимает верхние две трети кадра; внизу на нейтральной поверхности одна аккуратно закрытая упаковка и отдельный оригинальный логотип МДИС. Сдержанный редакционный диптих.",
+          "fingerprint": {
+            "scene_type": "coastal_supply_photo_diptych",
+            "environment": "verified_coastal_plant_photo_and_neutral_surface",
+            "main_subject": "verified_coastal_plant_panorama",
+            "secondary_subjects": [
+              "sealed_spares_package"
+            ],
+            "metaphor": "continuity_through_spares",
+            "composition": "upper_two_thirds_photo_lower_product_strip",
+            "camera_angle": "wide_exterior_view",
+            "shot_scale": "panoramic_wide",
+            "lighting": "daylight",
+            "palette": "turquoise_sand_gray",
+            "logo_placement": "lower_light_strip_original_svg",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "coastal plant panorama above spare package"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №16: не альбом и не парные продуктовые фото; не №13: не ящик в пейзаже.",
+          "risk": "Editorial illustration; actual spare parts contents and delivery method unknown; no claims about real shipment appearance. Photo reuse permission not confirmed."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-kudankulam-spares-r01",
+    "number": 3,
+    "idea_id": "news-kudankulam-spares-r01-3",
+    "fingerprint": {
+      "scene_type": "bilateral_supply_editorial",
+      "environment": "neutral_logistics_display",
+      "main_subject": "small_russia_india_flag_cards_and_package",
+      "secondary_subjects": [
+        "verified_plant_photo"
+      ],
+      "metaphor": "international_spares_supply",
+      "composition": "small_flags_and_package_below_wide_photo",
+      "camera_angle": "front_eye_level",
+      "shot_scale": "medium_wide",
+      "lighting": "natural_soft",
+      "palette": "white_saffron_green_blue",
+      "logo_placement": "clean_margin_original_svgs",
+      "logo_entities": [
+        "Phantom",
+        "МДИС"
+      ],
+      "visual_formula": "country flag cards and package beneath plant photo"
+    },
+    "owner_note": "3"
+  },
+  "generations": [
+    {
+      "id": "news-kudankulam-spares-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "bilateral_supply_editorial",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "desk_flags_and_spare_parts_packaging",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "cartons",
+          "antistatic_pouch",
+          "bubble_wrap",
+          "industrial_case"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_packaging_foreground_plant_rear_upper_logo_banner",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "medium_wide",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_upper_left",
+        "logo_entities": [
+          "Phantom (incorrect generated)",
+          "МДИС (incorrect generated)"
+        ],
+        "visual_formula": "desk flags and packaged spares in front of reference-based coastal plant, incorrect generated upper logos"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000c2b88210b82d36b881a33c10",
+        "generation_id": "b9edc2ee-e146-4ca3-b0ad-34feecc0f49e",
+        "filename": "a_crisp_high_detail_corporate_industrial_deliver.png"
+      },
+      "review": "First visible composition draft. Generator added incorrect logos despite instruction not to draw them. No original SVG overlay yet; stop for owner decision. Plant is reference-based, direct photo retrieval failed.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "awaiting owner decision"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_shipping_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_shipping_containers",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_foreground_three_isolated_containers_middle_plant_background",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_top_banner_and_containers",
+        "logo_entities": [
+          "Phantom (incorrect generated)"
+        ],
+        "visual_formula": "windblown national flags, container shipment metaphor, coastal plant view; flags_foreground_three_isolated_containers_middle_plant_background"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000075408210aff1894504c2197f",
+        "generation_id": "67dbb20a-b7aa-46de-9c61-547f512c82b4",
+        "filename": "a_crisp_photorealistic_high_detail_industrial_po.png",
+        "sha256": "133aa3059ad8917365251d24adc7bf7dfcba09935f80dc4af887f1175cd78b36"
+      },
+      "review": "User rejected top logos, isolated containers and scale.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "superseded"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g03",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_shipping_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_shipping_containers",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_large_container_field_lower_plant_rear",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_container_marks",
+        "logo_entities": [
+          "Phantom (incorrect generated)"
+        ],
+        "visual_formula": "windblown national flags, container shipment metaphor, coastal plant view; flags_left_large_container_field_lower_plant_rear"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000005fb082109d16892b7867809e",
+        "generation_id": "5920932f-afa8-415a-b872-9d299ae6121e",
+        "filename": "a_cinematic_hyper_realistic_high_detail_industri.png",
+        "sha256": "401969ae35e159c65e13f84db5201d7277c90dd1d8a79cbce5529e54cc66c8bf"
+      },
+      "review": "User rejected incorrect logos, excessive container coverage and incorrect surface alignment.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "superseded"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g04",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_shipping_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_shipping_containers",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_three_visible_containers_cropped_lower_left_plant_rear",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_container_marks",
+        "logo_entities": [
+          "Phantom (incorrect generated)"
+        ],
+        "visual_formula": "windblown national flags, container shipment metaphor, coastal plant view; flags_left_three_visible_containers_cropped_lower_left_plant_rear"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000a7f882109db179a9a04b9f1f",
+        "generation_id": "8737109f-ab49-45b2-bae8-6b336d4fcd9a",
+        "filename": "a_crisp_highly_realistic_cinematic_industrial_po.png",
+        "sha256": "f1d065230ecb649dfbaf1c4da4347df656870cccdc1dbe1043ed5926871d5ec0"
+      },
+      "review": "Intermediate image shown automatically; generated marks removed via localized texture reconstruction for next candidate.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "superseded"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g05",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_shipping_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_shipping_containers",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_three_visible_containers_cropped_lower_left_plant_rear",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "perspective_painted_light_panel_main_container_and_two_original_red_symbols",
+        "logo_entities": [
+          "Phantom (original SVG direct composite)"
+        ],
+        "visual_formula": "windblown flags above three cropped visible containers with original perspective-corrected marks; coastal plant backdrop"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000f1fc8210b091d06c6b5811ac",
+        "filename": "kudankulam-32-candidate.png",
+        "sha256": "bfcda8fed0b83329ad0353914219bd28b04e8a40437301fb4d3c772481bbbe4b",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Original SVG rendered and composited onto main container and two smaller marks. Perspective warp and local rib luminance modulation, generated marks removed using local texture reconstruction. No top logos. Awaiting acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "3c0b7b150bcab05a2c2f6bb86da02f1f7c823cc4",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "SVG rendered with CairoSVG; perspective warp, container corrugation luminance modulation; icon cropped from same SVG",
+          "placement_region": "three container faces",
+          "output_verification": "visual inspection of composite",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "qa": {
+        "branding": "original SVG direct composite verified; shaded to surface",
+        "site": "reference-based illustration, not original photo composite",
+        "composition": "awaiting owner decision",
+        "logistics": "editorial metaphor; actual delivery method and scale unknown"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g06",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_barge_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_container_barge",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront",
+          "wake"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_full_barge_horizontal_plant_rear",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_container_marks",
+        "logo_entities": [
+          "Phantom (generated; not verified)"
+        ],
+        "visual_formula": "windblown national flags, container barge and coastal plant; flags_left_full_barge_horizontal_plant_rear"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000a9248210acab449de314c498",
+        "filename": "a_high_detail_realistic_corporate_industrial_port.png",
+        "generation_id": "2175c763-c93d-4786-9f8c-b37d4ec31841"
+      },
+      "review": "Owner: everything fine except incorrect marks.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "superseded",
+        "logistics": "editorial metaphor; actual shipping method and volume not stated"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g07",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_barge_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_container_barge",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront",
+          "wake"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_full_barge_horizontal_plant_rear",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "original_svg_perspective_container_marks",
+        "logo_entities": [
+          "Phantom (original SVG direct composite; light wordmark adaptation)"
+        ],
+        "visual_formula": "windblown national flags, container barge and coastal plant; flags_left_full_barge_horizontal_plant_rear"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000c7c4821097118dbb6a45be36",
+        "filename": "kudankulam-32-barge-original-logo.png"
+      },
+      "review": "Original SVG composite shown; owner requested crop of barge.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "placement_method": "SVG rendering and perspective warp with local corrugation shading; wordmark adapted to light color as previously reported",
+          "source_available_in_compositor": true,
+          "placement_region": "container faces",
+          "output_verification": "prior turn reported direct overlay; source hash independently rechecked at acceptance",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "qa": {
+        "branding": "original SVG composite",
+        "site": "reference-based illustration",
+        "composition": "superseded",
+        "logistics": "editorial metaphor; actual shipping method and volume not stated"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g08",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_barge_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_container_barge",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront",
+          "wake"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_full_barge_horizontal_plant_rear",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_container_marks",
+        "logo_entities": [
+          "Phantom (generated; not verified)"
+        ],
+        "visual_formula": "windblown national flags, container barge and coastal plant; flags_left_full_barge_horizontal_plant_rear"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000b7bc821089e6b1ee6dd0d7f3",
+        "filename": "a_crisp_high_detail_photorealistic_corporate_ind.png",
+        "generation_id": "104044eb-160a-411b-9a71-e982d70bc00c"
+      },
+      "review": "Shift requested again.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "superseded",
+        "logistics": "editorial metaphor; actual shipping method and volume not stated"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g09",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_barge_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_container_barge",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront",
+          "wake"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_barge_shifted_right_cropped_two_containers_plant_rear",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_container_marks",
+        "logo_entities": [
+          "Phantom (generated; not verified)"
+        ],
+        "visual_formula": "windblown national flags, container barge and coastal plant; flags_left_barge_shifted_right_cropped_two_containers_plant_rear"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000003ab48210998297a495b80073",
+        "filename": "a_crisp_hyper_realistic_high_detail_saturated_i.png",
+        "generation_id": "fe2e3467-1ffc-42ea-a5ad-8fd7299cb61a"
+      },
+      "review": "Owner requested 2.5 containers and coherent water perspective.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "superseded",
+        "logistics": "editorial metaphor; actual shipping method and volume not stated"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g10",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_barge_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_container_barge",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront",
+          "wake"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_barge_shifted_right_2_5_containers_raised_shore",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_reference_based_container_marks",
+        "logo_entities": [
+          "Phantom (generated; not verified)"
+        ],
+        "visual_formula": "windblown national flags, container barge and coastal plant; flags_left_barge_shifted_right_2_5_containers_raised_shore"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000065f482108f24d1eb3dff4fe3",
+        "filename": "флаги_и_контейнеровоз_у_куданкуламской_аэс.png",
+        "generation_id": "9bb24a3a-26b8-4d82-8fe7-1b6a0a2fbdf7"
+      },
+      "review": "Owner requested single water plane.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "superseded",
+        "logistics": "editorial metaphor; actual shipping method and volume not stated"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g11",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_barge_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_container_barge",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront",
+          "wake"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_barge_shifted_right_2_5_containers_shared_water_plane",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_reference_based_container_marks",
+        "logo_entities": [
+          "Phantom (generated; not verified)"
+        ],
+        "visual_formula": "windblown national flags, container barge and coastal plant; flags_left_barge_shifted_right_2_5_containers_shared_water_plane"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000008da4821088d9d7dc1e4e170e",
+        "filename": "фантом_у_куданкуламе.png",
+        "generation_id": "2b31e477-3b59-4da9-a423-b9c3ac71a256"
+      },
+      "review": "Owner approved improved perspective and requested course towards plant.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "superseded",
+        "logistics": "editorial metaphor; actual shipping method and volume not stated"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g12",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_barge_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_container_barge",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront",
+          "wake"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_plant_center_left_diagonal_barge_right_visible_wheelhouse",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_container_marks",
+        "logo_entities": [
+          "Phantom (generated; not verified)"
+        ],
+        "visual_formula": "windblown national flags, container barge and coastal plant; flags_left_plant_center_left_diagonal_barge_right_visible_wheelhouse"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000326882109b34b65caf79ff16",
+        "filename": "ultra_realistic_cinematic_high_detail_photoreal.png",
+        "generation_id": "d2b41861-7cf1-4083-bb5e-5b45db7f7fc2"
+      },
+      "review": "Owner requested aft wheelhouse off-frame and two tiers of containers.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "superseded",
+        "logistics": "editorial metaphor; actual shipping method and volume not stated"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g13",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_barge_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_container_barge",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront",
+          "wake"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "generated_container_marks",
+        "logo_entities": [
+          "Phantom (generated; not verified)"
+        ],
+        "visual_formula": "windblown national flags, container barge and coastal plant; flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000717c821084f7919ebdd94453",
+        "filename": "a_cinematic_hyper_realistic_high_detail_industri.png",
+        "generation_id": "48367567-6e9e-4397-971a-59211316e5f7"
+      },
+      "review": "Owner approved scene except logos.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "reference-based illustration",
+        "composition": "superseded",
+        "logistics": "editorial metaphor; actual shipping method and volume not stated"
+      }
+    },
+    {
+      "id": "news-kudankulam-spares-g14",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "container_barge_editorial_montage",
+        "environment": "reference_based_coastal_plant_montage",
+        "main_subject": "russian_indian_flags_on_masts_and_container_barge",
+        "secondary_subjects": [
+          "reference_based_plant_view",
+          "waterfront",
+          "wake"
+        ],
+        "metaphor": "international_spares_supply",
+        "composition": "flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers",
+        "camera_angle": "front_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "bright_daylight",
+        "palette": "blue_saffron_red_green",
+        "logo_placement": "original_svg_perspective_container_marks",
+        "logo_entities": [
+          "Phantom (original SVG direct composite; light wordmark adaptation)"
+        ],
+        "visual_formula": "windblown national flags, container barge and coastal plant; flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000007d6c8210868260c00497a78c",
+        "filename": "kudankulam-32-correct-logo.png",
+        "sha256": "f3288f88f7b0bed5a72be4ed573783089255105229cd5e3619ba5db02c29db04",
+        "width": 1671,
+        "height": 941
+      },
+      "review": "Owner explicitly accepted final original-SVG correction; preserve exact visible frame.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "placement_method": "SVG rendering and perspective warp with local corrugation shading; wordmark adapted to light color as previously reported",
+          "source_available_in_compositor": true,
+          "placement_region": "container faces",
+          "output_verification": "prior turn reported direct overlay; source hash independently rechecked at acceptance",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "qa": {
+        "branding": "original SVG composite",
+        "site": "reference-based illustration",
+        "composition": "accepted",
+        "logistics": "editorial metaphor; actual shipping method and volume not stated",
+        "owner_acceptance": "да, это то что надо. следующий"
+      }
+    }
+  ],
+  "approved_asset": {
+    "path": "assets/news/kudankulam-spares.webp",
+    "accepted_generation": "news-kudankulam-spares-g14",
+    "owner_acceptance": "да, это то что надо. следующий",
+    "sha256": "cfc87a877cbef0d0ecd676b0d3f29e39d4b69b0c373d706f651b3023ed07c9bf",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 238962,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "eec17e8907d85e10a0d5f4346785648c9efe610c",
+    "sha256_if_available": "cfc87a877cbef0d0ecd676b0d3f29e39d4b69b0c373d706f651b3023ed07c9bf",
+    "alt": "Флаги России и Индии, контейнерное судно и иллюстративный вид АЭС «Куданкулам»",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
+  "similarity_review": [
+    {
+      "round_id": "news-kudankulam-spares-r01",
+      "checked_fingerprints": 121,
+      "comparisons": [
+        {
+          "idea_id": "news-kudankulam-spares-r01-1",
+          "checked": 121,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 18,
+              "ids": [
+                "news-phantom-cross-astra-r01-2"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 18,
+              "ids": [
+                "news-phantom-cross-astra-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №13: открытая защитная упаковка и комплект, не деревянный ящик на фоне здания."
+        },
+        {
+          "idea_id": "news-kudankulam-spares-r01-2",
+          "checked": 121,
+          "max_axis_matches": 2,
+          "nearest": [
+            {
+              "sequence": 21,
+              "ids": [
+                "news-phantom-astra-development-r01-3"
+              ],
+              "matches": [
+                "camera_angle",
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 21,
+              "ids": [
+                "news-phantom-astra-development-g01"
+              ],
+              "matches": [
+                "camera_angle",
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №29: не большое число и не макеты объектов; метафора последовательности поставок."
+        },
+        {
+          "idea_id": "news-kudankulam-spares-r01-3",
+          "checked": 121,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-g02"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №23: не большие флаги на мачтах и не городская энергетика."
+        },
+        {
+          "idea_id": "news-kudankulam-spares-r01-4",
+          "checked": 121,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 1,
+              "ids": [
+                "news-asr-g02"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 1,
+              "ids": [
+                "news-asr-g03"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №14: не рация на местности; не №25: не противопоставление рук."
+        },
+        {
+          "idea_id": "news-kudankulam-spares-r01-5",
+          "checked": 121,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 10,
+              "ids": [
+                "news-rosseti-northwest-r01-2"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 10,
+              "ids": [
+                "news-rosseti-northwest-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №16: не альбом и не парные продуктовые фото; не №13: не ящик в пейзаже."
+        }
+      ],
+      "pairMatches": [
+        {
+          "a": 1,
+          "b": 2,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 3,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 3,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 4,
+          "b": 5,
+          "matches": 0
+        }
+      ],
+      "visual_check": "ideas only"
+    }
+  ],
+  "updated_at": "2026-12-05",
+  "asset_access": {
+    "status": "svg_verified_photo_access_blocked",
+    "archive": "phantom-news-references.zip",
+    "note": "MDIS matches pinned git blob and SHA256. Phantom archive CRLF normalized to LF yields exact pinned blob b4ac9586dbc353e5fe6224f4285f291d7adce936 and SHA256 be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46. No direct overlay performed. External photo download failed."
+  },
+  "pending_asset": {
+    "path": "assets/news/kudankulam-spares.webp",
+    "accepted_generation": "news-kudankulam-spares-g14",
+    "owner_acceptance": "да, это то что надо. следующий",
+    "sha256": "cfc87a877cbef0d0ecd676b0d3f29e39d4b69b0c373d706f651b3023ed07c9bf",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 238962,
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+  }
+}

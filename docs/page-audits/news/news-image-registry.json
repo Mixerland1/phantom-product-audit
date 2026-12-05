@@ -1,0 +1,4176 @@
+{
+  "schema": 2,
+  "project": "phantom-news-images",
+  "manifest": "docs/page-audits/news/news-redesign-manifest.json",
+  "updated_at": "2026-12-05",
+  "history_archive": "docs/page-audits/news/archive/2026-12-04-pre-compact/news-image-registry.v1.json",
+  "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
+  "progress": {
+    "total": 33,
+    "accepted": 33,
+    "confirmed": 33,
+    "active": null
+  },
+  "fingerprint_columns": [
+    "ids",
+    "scene_type",
+    "environment",
+    "main_subject",
+    "secondary_subjects",
+    "metaphor",
+    "composition",
+    "camera_angle",
+    "shot_scale",
+    "lighting",
+    "palette",
+    "logo_placement",
+    "logo_entities",
+    "visual_formula"
+  ],
+  "brand_references": {
+    "mdis": {
+      "owner_supplied_svg": {
+        "path": "assets/news/_references/mdis-owner.svg",
+        "git_blob_sha": "27413a3f647a26260954c2c4f9f57c0d68319683",
+        "sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
+        "byte_size": 3483,
+        "source_file_id": "file_000000006f008210bed6cd147facd75f",
+        "source_name": "logo(1).svg"
+      },
+      "owner_supplied_webp": {
+        "source_file_id": "file_000000000878821094e52cd5867c474a",
+        "source_name": "logo.webp",
+        "sha256": "d29fdc1dae5881421e4b9659b871003a0c8f33294de56e057ac0886b74e33ca8",
+        "byte_size": 22772,
+        "width": 2048,
+        "height": 915,
+        "github_path": null
+      },
+      "note": "SVG сохранён побайтно. Растровый оригинал предоставлен владельцем, использован для точного наложения на ASR; SVG и WebP различаются геометрией. Не подменять растровый оригинал SVG без проверки."
+    },
+    "phantom": {
+      "preferred_source": "owner_supplied_svg",
+      "owner_supplied_svg": {
+        "path": "assets/news/_references/phantom-owner.svg",
+        "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+        "sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+        "byte_size": 7097,
+        "source_file_id": "file_000000006c4c8210b9fa38e245b77a55",
+        "source_name": "logo(2).svg"
+      },
+      "owner_supplied_webp": {
+        "source_file_id": "file_00000000864c821092589fa609267e0b",
+        "source_name": "logo(1).webp",
+        "sha256": "764e9bd0321d3902a78f2de8a3e50c0f4a627f503c9dcd8126c432a42b66c55e",
+        "width": 2048,
+        "height": 498,
+        "byte_size": 19216,
+        "github_path": null
+      },
+      "note": "Владелец указал использовать этот официальный логотип. SVG сохранён побайтно, git blob совпадает с локальным оригиналом; имеет фирменные контуры и цвет #1F2937. Предпочитать его прежним файлам сайта при создании новостных иллюстраций. Не заменять общие assets сайта."
+    }
+  },
+  "items": [
+    {
+      "sequence": 1,
+      "news_id": "news-asr",
+      "title": "Переговоры теперь можно читать",
+      "source_urls": [
+        "https://mdis.ru/news/mtskrs-fantom-vashi-peregovory-teper-v-tekste/"
+      ],
+      "expected_asset": "assets/news/asr.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-asr.json",
+      "selected_id": "news-asr-r01-2",
+      "accepted_generation": "news-asr-g05",
+      "master": {
+        "path": "assets/news/asr.webp",
+        "git_blob_sha": "6a390fc7669494bdfe5a162f77e81c1766bb1241",
+        "sha256": "8bb5a284d29d29d7dd4d9ccf7e85b85a8bb4fbef84f50c2ad426df7bbbce4050",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 154820,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-asr-r01-2"
+          ],
+          "physical_sculpture",
+          "studio",
+          "metal_wave_ribbon",
+          [
+            "parallel_strips"
+          ],
+          "wave_to_lines",
+          "diagonal_transformation",
+          "low_oblique",
+          "close",
+          "directional_studio",
+          "silver_blue_gray",
+          "small_editorial_overlay_lower_left",
+          [
+            "Фантом",
+            "МДИС"
+          ],
+          "physical waveform transforms into text lines"
+        ],
+        [
+          [
+            "news-asr-g01"
+          ],
+          "physical_sculpture",
+          "studio",
+          "metal_wave_ribbon",
+          [
+            "parallel_strips"
+          ],
+          "wave_to_lines",
+          "diagonal_transformation",
+          "low_oblique",
+          "close",
+          "directional_studio",
+          "silver_blue_gray",
+          "none",
+          [],
+          "physical waveform transforms into text lines"
+        ],
+        [
+          [
+            "news-asr-g02"
+          ],
+          "workplace_product_photo",
+          "neutral_dispatch_workstation",
+          "desktop_monitor",
+          [
+            "recorded_audio_waveform",
+            "abstract_transcript_lines",
+            "headset",
+            "conversion_chevrons"
+          ],
+          "recorded_speech_to_transcript",
+          "single_monitor_two_visual_regions",
+          "slight_three_quarter_front",
+          "medium_close",
+          "soft_natural",
+          "cool_neutral_blue",
+          "lower_right_unverified_generated",
+          [
+            "МДИС (непроверенная имитация)"
+          ],
+          "audio waveform and transcript on one screen"
+        ],
+        [
+          [
+            "news-asr-g03"
+          ],
+          "workplace_product_photo",
+          "neutral_dispatch_workstation",
+          "desktop_monitor",
+          [
+            "recorded_audio_waveform",
+            "abstract_transcript_lines"
+          ],
+          "recorded_speech_to_transcript",
+          "single_monitor_two_visual_regions",
+          "slight_three_quarter_front",
+          "medium_close",
+          "soft_natural",
+          "cool_neutral_blue",
+          "lower_right",
+          [
+            "МДИС"
+          ],
+          "audio waveform and transcript on one screen"
+        ],
+        [
+          [
+            "news-asr-g04"
+          ],
+          "workplace_product_photo",
+          "neutral_dispatch_workstation",
+          "desktop_monitor",
+          [
+            "audio_waveform",
+            "illustrative_transcript",
+            "headset",
+            "conversion_chevrons"
+          ],
+          "recorded_speech_to_transcript",
+          "single_monitor_two_visual_regions",
+          "slight_three_quarter_front",
+          "medium_close",
+          "soft_natural",
+          "cool_neutral_blue",
+          "lower_right",
+          [
+            "МДИС"
+          ],
+          "audio waveform and transcript on one screen"
+        ],
+        [
+          [
+            "news-asr-g05"
+          ],
+          "workplace_product_photo",
+          "power_station_dispatch_workstation_illustrative",
+          "desktop_monitor",
+          [
+            "audio_waveform",
+            "illustrative_power_station_dialogue",
+            "headset",
+            "conversion_chevrons",
+            "cooling_towers_in_background"
+          ],
+          "recorded_speech_to_transcript",
+          "single_monitor_two_visual_regions",
+          "slight_three_quarter_front",
+          "medium_close",
+          "soft_natural",
+          "cool_neutral_blue",
+          "lower_right",
+          [
+            "МДИС"
+          ],
+          "audio waveform and transcript on one screen"
+        ]
+      ]
+    },
+    {
+      "sequence": 2,
+      "news_id": "news-minprom",
+      "title": "МЦКРС «Фантом» внесён в реестр Минпромторга",
+      "source_urls": [
+        "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/"
+      ],
+      "expected_asset": "assets/news/minprom.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-minprom.json",
+      "selected_id": "news-minprom-r01-2",
+      "accepted_generation": "news-minprom-g02",
+      "master": {
+        "path": "assets/news/minprom.webp",
+        "git_blob_sha": "63829c5e91b84a17328cedf091313572e2b0bc38",
+        "sha256": "d0ce5ce243fbff8aa6a7d145f75e892e2965026c3d35d5c25798d2f472509ae6",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 153140,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-minprom-r01-2"
+          ],
+          "documentary_metaphor",
+          "archive_room",
+          "index_card_and_hand",
+          [
+            "filing_cabinet",
+            "index_cards"
+          ],
+          "inclusion_in_catalog",
+          "depth_of_card_rows",
+          "low_oblique",
+          "close",
+          "warm_industrial",
+          "neutral_warm_gray_red",
+          "single_editorial_brand_on_card",
+          [
+            "Фантом"
+          ],
+          "inserting product into catalog"
+        ],
+        [
+          [
+            "news-minprom-g01"
+          ],
+          "documentary_metaphor",
+          "archive_room",
+          "index_card_and_hand",
+          [
+            "filing_cabinet",
+            "index_cards"
+          ],
+          "inclusion_in_catalog",
+          "depth_of_card_rows",
+          "low_oblique",
+          "close",
+          "warm_industrial",
+          "neutral_warm_gray_red",
+          "single_editorial_brand_on_card",
+          [
+            "МДИС"
+          ],
+          "inserting product into catalog"
+        ],
+        [
+          [
+            "news-minprom-g02"
+          ],
+          "documentary_metaphor",
+          "archive_room",
+          "index_card_and_hand",
+          [
+            "filing_cabinet",
+            "index_cards",
+            "registry_nameplate",
+            "stylized_emblem",
+            "blurred_russian_flag"
+          ],
+          "inclusion_in_catalog",
+          "depth_of_card_rows",
+          "low_oblique",
+          "close",
+          "cool_natural",
+          "cool_blue_gray_red",
+          "single_editorial_brand_on_card",
+          [
+            "МДИС",
+            "Фантом (надпись, не оригинальный SVG)"
+          ],
+          "inserting product into catalog"
+        ],
+        [
+          [
+            "news-minprom-g03"
+          ],
+          "documentary_metaphor",
+          "archive_room",
+          "index_card_and_hand",
+          [
+            "filing_cabinet",
+            "index_cards"
+          ],
+          "inclusion_in_catalog",
+          "depth_of_card_rows",
+          "low_oblique",
+          "close",
+          "cool_natural",
+          "cool_blue_gray_red",
+          "center_on_file_card",
+          [
+            "Phantom"
+          ],
+          "inserting product into catalog"
+        ]
+      ]
+    },
+    {
+      "sequence": 3,
+      "news_id": "news-aviaton",
+      "title": "МДИС разрабатывает новую версию СРДП «Авиатон»",
+      "source_urls": [
+        "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/"
+      ],
+      "expected_asset": "assets/news/aviaton.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-aviaton.json",
+      "selected_id": "news-aviaton-r01-2",
+      "accepted_generation": "news-aviaton-g01",
+      "master": {
+        "path": "assets/news/aviaton.webp",
+        "git_blob_sha": "55c7591624c676eac7f64521ecd2de5f3f768220",
+        "sha256": "b24a869f424b495be956a7c2f44e95d6a46d2aee9236f972d98d1d06595e4049",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 159430,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-aviaton-r01-2",
+            "news-aviaton-g01"
+          ],
+          "aviation_architecture",
+          "generic_airfield",
+          "air_traffic_control_tower",
+          [
+            "passenger_aircraft",
+            "taxiway"
+          ],
+          "aviation_dispatch_context",
+          "tower_and_aircraft_spatial_depth",
+          "ground_level",
+          "wide",
+          "dawn",
+          "blue_amber",
+          "editorial_overlay_sky",
+          [
+            "МДИС"
+          ],
+          "air traffic control tower and aircraft"
+        ]
+      ]
+    },
+    {
+      "sequence": 4,
+      "news_id": "news-cross",
+      "title": "Phantom 5.5.0 для Astra Linux",
+      "source_urls": [
+        "https://mdis.ru/news/fantom-5-5-0/"
+      ],
+      "expected_asset": "assets/news/cross.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-cross.json",
+      "selected_id": "news-cross-r01-1",
+      "accepted_generation": "news-cross-g03",
+      "master": {
+        "path": "assets/news/cross.webp",
+        "git_blob_sha": "f6f058d824464edc76380e1a30d55642d8bab6f8",
+        "sha256": "0959b7ac44a400f3d9d2753ab736439e33b1d205848e7669c5ad3b6ebfc3b59d",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 134552,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-cross-r01-1"
+          ],
+          "glass_layer_still_life",
+          "neutral_design_studio",
+          "stacked_transparent_glass_slabs",
+          [
+            "metal_base"
+          ],
+          "application_on_operating_system",
+          "vertical_layer_stack",
+          "three_quarter",
+          "medium_close",
+          "soft_studio",
+          "silver_blue_red",
+          "one_brand_on_each_layer",
+          [
+            "Phantom",
+            "Astra Linux"
+          ],
+          "Phantom on Astra Linux foundation"
+        ],
+        [
+          [
+            "news-cross-g01"
+          ],
+          "glass_layer_still_life",
+          "generic_server_room",
+          "stacked_transparent_glass_slabs",
+          [
+            "metal_table",
+            "background_monitor",
+            "server_racks"
+          ],
+          "application_on_operating_system",
+          "vertical_layer_stack",
+          "three_quarter",
+          "medium_close",
+          "blue_rim_lighting",
+          "blue_red_black",
+          "one_brand_on_each_layer",
+          [
+            "Phantom (inaccurate generated mark)",
+            "Astra Linux (inaccurate generated mark)",
+            "МДИС (extra generated mark)"
+          ],
+          "Phantom on Astra Linux foundation"
+        ],
+        [
+          [
+            "news-cross-g02"
+          ],
+          "glass_layer_still_life",
+          "generic_server_room",
+          "stacked_transparent_glass_slabs",
+          [
+            "metal_base"
+          ],
+          "application_on_operating_system",
+          "vertical_layer_stack",
+          "three_quarter",
+          "medium_close",
+          "blue_rim_lighting",
+          "silver_blue_red",
+          "upper_glass_plane",
+          [
+            "Phantom"
+          ],
+          "Phantom on Astra Linux foundation"
+        ],
+        [
+          [
+            "news-cross-g03"
+          ],
+          "glass_layer_still_life",
+          "generic_server_room",
+          "stacked_transparent_glass_slabs",
+          [
+            "metal_base"
+          ],
+          "application_on_operating_system",
+          "vertical_layer_stack",
+          "three_quarter",
+          "medium_close",
+          "blue_rim_lighting",
+          "silver_blue_red",
+          "one_brand_on_each_layer",
+          [
+            "Phantom (owner SVG)",
+            "Astra Linux (unverified generated approximation)"
+          ],
+          "Phantom on Astra Linux foundation"
+        ]
+      ]
+    },
+    {
+      "sequence": 5,
+      "news_id": "news-goodwin-eltex",
+      "title": "Подтверждена совместимость «Фантома» с оборудованием Goodwin",
+      "source_urls": [
+        "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/"
+      ],
+      "expected_asset": "assets/news/goodwin-eltex.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-goodwin-eltex.json",
+      "selected_id": "news-goodwin-eltex-r01-5",
+      "accepted_generation": "news-goodwin-eltex-g01",
+      "master": {
+        "path": "assets/news/goodwin-eltex.webp",
+        "git_blob_sha": "d7ef0191993fb5cb2f04c2e42ac167f553699f01",
+        "sha256": "63333cef640b53fc78e8ad9676f32f049323dc74112360393b1cd5cfe64ac30e",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 155738,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-goodwin-eltex-r01-5"
+          ],
+          "telephony_flat_lay",
+          "neutral_matte_surface",
+          "three_distinct_equipment_groups",
+          [
+            "handset",
+            "network_device",
+            "recording_media"
+          ],
+          "three_vendor_interoperability",
+          "triangular_flat_lay",
+          "overhead",
+          "tabletop",
+          "diffuse_studio",
+          "neutral_blue_gray",
+          "separate_editorial_overlay_in_negative_space",
+          [
+            "Phantom",
+            "Goodwin",
+            "Eltex"
+          ],
+          "three technology participants"
+        ],
+        [
+          [
+            "news-goodwin-eltex-g01"
+          ],
+          "telephony_still_life",
+          "generic_server_room",
+          "cordless_phone_desk_phone_and_network_devices",
+          [
+            "generic_network_device",
+            "generic_recording_appliance"
+          ],
+          "three_vendor_interoperability",
+          "equipment_on_desk",
+          "front_three_quarter",
+          "medium_wide",
+          "cool_natural",
+          "neutral_blue_gray",
+          "separate_editorial_overlay_in_negative_space",
+          [
+            "Goodwin (invented)",
+            "Eltex (invented)",
+            "Phantom (generated)"
+          ],
+          "three technology participants"
+        ],
+        [
+          [
+            "news-goodwin-eltex-g02"
+          ],
+          "telephony_still_life",
+          "generic_server_room",
+          "cordless_phone_desk_phone_and_network_devices",
+          [
+            "generic_network_device",
+            "generic_recording_appliance"
+          ],
+          "three_vendor_interoperability",
+          "equipment_on_desk",
+          "front_three_quarter",
+          "medium_wide",
+          "cool_natural",
+          "neutral_blue_gray",
+          "top_center_editorial_overlay",
+          [
+            "Phantom"
+          ],
+          "three technology participants"
+        ]
+      ]
+    },
+    {
+      "sequence": 6,
+      "news_id": "news-siprec-protei",
+      "title": "SIPREC: интеграция с IP-АТС «Протей ТЛ»",
+      "source_urls": [
+        "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/"
+      ],
+      "expected_asset": "assets/news/siprec-protei.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-siprec-protei.json",
+      "selected_id": "news-siprec-protei-r02-2",
+      "accepted_generation": "news-siprec-protei-g02-owner-original",
+      "master": {
+        "path": "assets/news/siprec-protei.webp",
+        "git_blob_sha": "7f8a1afaea61734b20c32d9342ccb584030a0875",
+        "sha256": "1fad3b76239bf3fd49cacce2b033ca2bdaba70ffc5a2c68570383dc211416c54",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 85938,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-siprec-protei-r02-2"
+          ],
+          "physical_dialogue_symbol_still_life",
+          "neutral_gallery_studio",
+          "two_large_speech_bubble_props",
+          [
+            "audio_waveforms",
+            "record_disc"
+          ],
+          "dialogue_preserved_as_recording",
+          "opposed_speech_shapes_and_lower_record_disc",
+          "front_oblique",
+          "large_prop_medium",
+          "diffuse_studio",
+          "silver_blue_red",
+          "matte_area_below_record_disc",
+          [
+            "Phantom",
+            "Протей ТЛ (conditional)"
+          ],
+          "dialogue_preserved_as_recording"
+        ],
+        [
+          [
+            "news-siprec-protei-r01-1"
+          ],
+          "optical_experiment",
+          "optics_lab",
+          "beam_splitter",
+          [
+            "incident_beam",
+            "transmitted_beam",
+            "reflected_beam",
+            "matte_receiver"
+          ],
+          "noninterrupting_signal_copy",
+          "asymmetric_beam_branch",
+          "side_oblique",
+          "macro",
+          "controlled_optical_light",
+          "graphite_cyan_red",
+          "receiver_plate_and_input_side",
+          [
+            "Phantom",
+            "ПРОТЕЙ Технологии"
+          ],
+          "one light beam continues and a copy reaches recording destination"
+        ],
+        [
+          [
+            "news-siprec-protei-g01"
+          ],
+          "optical_experiment",
+          "optics_lab",
+          "beam_splitter",
+          [
+            "incident_beam",
+            "transmitted_beam",
+            "reflected_beam",
+            "matte_receiver"
+          ],
+          "noninterrupting_signal_copy",
+          "asymmetric_beam_branch",
+          "side_oblique",
+          "macro",
+          "controlled_optical_light",
+          "graphite_cyan_red",
+          "none",
+          [],
+          "optical beam splitter and blank receiving plate"
+        ],
+        [
+          [
+            "news-siprec-protei-g02"
+          ],
+          "physical_dialogue_symbol_still_life",
+          "neutral_gallery_studio",
+          "two_large_speech_bubble_props",
+          [
+            "large_audio_waveforms",
+            "converging_light_lines",
+            "red_record_disc"
+          ],
+          "dialogue_preserved_as_recording",
+          "opposed_speech_shapes_and_lower_record_disc",
+          "front_oblique",
+          "large_prop_medium",
+          "diffuse_studio",
+          "silver_blue_red",
+          "lower_right_editorial_overlay",
+          [
+            "Phantom"
+          ],
+          "two large speech bubbles with audio waveforms converge on recording button, original Phantom mark to the right"
+        ],
+        [
+          [
+            "news-siprec-protei-g02-owner-original"
+          ],
+          "physical_dialogue_symbol_still_life",
+          "neutral_gallery_studio",
+          "two_large_speech_bubble_props",
+          [
+            "large_audio_waveforms",
+            "converging_light_lines",
+            "red_record_disc"
+          ],
+          "dialogue_preserved_as_recording",
+          "opposed_speech_shapes_and_lower_record_disc",
+          "front_oblique",
+          "large_prop_medium",
+          "diffuse_studio",
+          "silver_blue_red",
+          "original_two_marks_flanking_record_button_with_dividers",
+          [
+            "Протей ТЛ (unverified generated mark)",
+            "Phantom (unverified generated mark)"
+          ],
+          "two large speech bubbles with audio waveforms converge on red recording button, both original visible brand approximations and vertical dividers retained"
+        ]
+      ]
+    },
+    {
+      "sequence": 7,
+      "news_id": "news-monitoring",
+      "title": "Система мониторинга МЦКРС «Фантом»",
+      "source_urls": [
+        "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/"
+      ],
+      "expected_asset": "assets/news/monitoring.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-monitoring.json",
+      "selected_id": "news-monitoring-r01-3",
+      "accepted_generation": "news-monitoring-g01",
+      "master": {
+        "path": "assets/news/monitoring.webp",
+        "git_blob_sha": "38b50361c221c770a75162feda331d9cb1a041c8",
+        "sha256": "2bf774e152af617482515df1c60eb0c7ff2725d8c788691af92ebca4536987d8",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 188956,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-monitoring-r01-3"
+          ],
+          "product_photo_magnifier_collage",
+          "minimal_product_photo_background",
+          "verified_recorder_photo_and_large_magnifying_glass",
+          [
+            "magnified_front_panel"
+          ],
+          "equipment_health_inspection",
+          "single_product_with_magnifier_foreground",
+          "three_quarter_side",
+          "large_product_closeup",
+          "soft_daylight",
+          "silver_blue_gray",
+          "editorial_negative_space",
+          [
+            "Phantom"
+          ],
+          "equipment_health_inspection"
+        ],
+        [
+          [
+            "news-monitoring-g01"
+          ],
+          "illustrative_server_magnifier_photo",
+          "light_studio",
+          "generic_rackmount_server_and_large_magnifier",
+          [
+            "green_status_lights",
+            "blue_status_light"
+          ],
+          "equipment_health_inspection",
+          "single_product_with_magnifier_foreground",
+          "straight_front",
+          "large_product_closeup",
+          "soft_daylight",
+          "silver_blue_gray",
+          "none",
+          [],
+          "large magnifying glass in front of generic rackmount chassis with status lights"
+        ]
+      ]
+    },
+    {
+      "sequence": 8,
+      "news_id": "news-eltex-phones",
+      "title": "Проверена регистрация телефонов Eltex VP-17P и VP-30P",
+      "source_urls": [
+        "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/"
+      ],
+      "expected_asset": "assets/news/eltex-phones.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-eltex-phones.json",
+      "selected_id": "news-eltex-phones-r01-1",
+      "accepted_generation": "news-eltex-phones-g01",
+      "master": {
+        "path": "assets/news/eltex-phones.webp",
+        "git_blob_sha": "5074d22e3199a43f3d55c3ab674b49e887d014e2",
+        "sha256": "3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 110902,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-eltex-phones-r01-1"
+          ],
+          "paired_product_photo_editorial",
+          "bright_split_studio",
+          "two_verified_phone_product_photos",
+          [
+            "large_check_symbol"
+          ],
+          "two_models_passed_registration_test",
+          "two_equal_product_portraits_under_one_check",
+          "front_three_quarter",
+          "large_product_pair",
+          "soft_diffuse_light",
+          "white_graphite_green",
+          "shared_footer_clear_space",
+          [
+            "Phantom",
+            "Eltex"
+          ],
+          "two_models_passed_registration_test"
+        ],
+        [
+          [
+            "news-eltex-phones-g01"
+          ],
+          "paired_phone_reference_based_generated_illustration",
+          "white_studio",
+          "two_eltex_phone_reference_based_renderings",
+          [
+            "large_green_check",
+            "two_brand_marks",
+            "divider"
+          ],
+          "two_models_passed_registration_test",
+          "two_equal_product_portraits_under_one_check",
+          "front_and_three_quarter",
+          "large_product_pair",
+          "soft_diffuse_light",
+          "white_graphite_green",
+          "footer_pair_with_divider",
+          [
+            "Eltex (unverified generated mark)",
+            "Phantom (nonmatching generated mark)"
+          ],
+          "two recognizable reference-based desk phones below green check with footer marks"
+        ]
+      ]
+    },
+    {
+      "sequence": 9,
+      "news_id": "news-voip-trial",
+      "title": "Тестовая запись VoIP-телефонии в 2025 году",
+      "source_urls": [
+        "https://mdis.ru/news/zapis-ip-telefonii-besplatno/"
+      ],
+      "expected_asset": "assets/news/voip-trial.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-voip-trial.json",
+      "selected_id": "news-voip-trial-r01-1",
+      "accepted_generation": "news-voip-trial-g07",
+      "master": {
+        "path": "assets/news/voip-trial.webp",
+        "git_blob_sha": "9f9827b572d0f49c73e402b4f0c857ed13f4d087",
+        "sha256": "5ed65c94e2183c219a878b22ac4766d458fc63e8ea1a201e878f89e70c33949c",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 161242,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-voip-trial-r01-1"
+          ],
+          "hourglass_headset_still_life",
+          "warm_minimal_studio",
+          "hourglass_and_headset",
+          [
+            "sand_stream"
+          ],
+          "time_limited_voip_trial",
+          "two_objects_asymmetric_side_by_side",
+          "side_eye_level",
+          "large_still_life",
+          "natural_window_light",
+          "warm_ivory_graphite",
+          "clear_background_margin",
+          [
+            "Phantom"
+          ],
+          "time_limited_voip_trial"
+        ],
+        [
+          [
+            "news-voip-trial-g01"
+          ],
+          "hourglass_headset_still_life",
+          "warm_minimal_studio",
+          "hourglass_and_headset",
+          [
+            "sand_stream",
+            "generic_headset"
+          ],
+          "time_limited_voip_trial",
+          "two_objects_asymmetric_side_by_side",
+          "side_eye_level",
+          "large_still_life",
+          "natural_window_light",
+          "warm_ivory_graphite",
+          "lower_right",
+          [
+            "Phantom (incorrect purple mark)"
+          ],
+          "time_limited_voip_trial"
+        ],
+        [
+          [
+            "news-voip-trial-g02"
+          ],
+          "hourglass_headset_still_life",
+          "cool_office",
+          "hourglass_and_headset",
+          [
+            "blue_sand",
+            "generic_phone",
+            "headset",
+            "audio_waveform"
+          ],
+          "time_limited_voip_trial",
+          "two_objects_asymmetric_side_by_side",
+          "side_eye_level",
+          "large_still_life",
+          "natural_window_light",
+          "cool_blue",
+          "top_left",
+          [
+            "Phantom (incorrect blue mark)"
+          ],
+          "time_limited_voip_trial"
+        ],
+        [
+          [
+            "news-voip-trial-g03"
+          ],
+          "hourglass_headset_still_life",
+          "warm_minimal_studio",
+          "hourglass_and_headset",
+          [
+            "sand_stream",
+            "generic_headset",
+            "blue_background_audio_waveform"
+          ],
+          "time_limited_voip_trial",
+          "two_objects_asymmetric_side_by_side",
+          "side_eye_level",
+          "large_still_life",
+          "natural_window_light",
+          "warm_ivory_graphite",
+          "lower_right",
+          [
+            "Phantom"
+          ],
+          "golden hourglass and headset with blue background waveform and original Phantom mark"
+        ],
+        [
+          [
+            "news-voip-trial-g04"
+          ],
+          "hourglass_headset_still_life",
+          "warm_minimal_studio",
+          "hourglass_and_headset",
+          [
+            "sand_stream",
+            "generic_headset",
+            "blue_background_audio_waveform",
+            "real_phantom_pro_level_6_server_photo"
+          ],
+          "time_limited_voip_trial",
+          "two_objects_asymmetric_side_by_side",
+          "side_eye_level",
+          "large_still_life",
+          "natural_window_light",
+          "warm_ivory_graphite",
+          "lower_right",
+          [
+            "Phantom"
+          ],
+          "golden hourglass and headset, real Phantom Pro server on rear table, background waveform and original Phantom mark"
+        ],
+        [
+          [
+            "news-voip-trial-g05"
+          ],
+          "integrated_office_technology_editorial",
+          "warm_domestic_like_room",
+          "hourglass_and_headset_with_voip_workstation",
+          [
+            "golden_hourglass",
+            "headset",
+            "blue_background_waveform",
+            "server_on_rear_surface"
+          ],
+          "time_limited_voip_trial",
+          "foreground_hourglass_and_headset_with_rear_workstation",
+          "eye_level_three_quarter",
+          "medium_wide",
+          "coherent_cinematic_office_daylight",
+          "warm_gold_neutral",
+          "lower_right",
+          [
+            "Phantom"
+          ],
+          "time-limited VoIP recording trial in coherent office setting"
+        ],
+        [
+          [
+            "news-voip-trial-g06"
+          ],
+          "integrated_office_technology_editorial",
+          "modern_office_test_workstation",
+          "hourglass_and_headset_with_voip_workstation",
+          [
+            "sand_stream",
+            "generic_ip_phone",
+            "background_server",
+            "audio_waveform",
+            "desk"
+          ],
+          "time_limited_voip_trial",
+          "foreground_hourglass_and_headset_with_rear_workstation",
+          "eye_level_three_quarter",
+          "medium_wide",
+          "coherent_cinematic_office_daylight",
+          "cool_blue_silver_graphite",
+          "top_left",
+          [
+            "Phantom (incorrect blue generated mark)"
+          ],
+          "time-limited VoIP recording trial in coherent office setting"
+        ],
+        [
+          [
+            "news-voip-trial-g07"
+          ],
+          "integrated_office_technology_editorial",
+          "modern_office_test_workstation",
+          "hourglass_and_headset_with_voip_workstation",
+          [
+            "blue_hourglass_sand",
+            "generic_ip_phone",
+            "headset",
+            "server_resembling_phantom_pro_level_6",
+            "blue_audio_waveform",
+            "laptop"
+          ],
+          "time_limited_voip_trial",
+          "foreground_hourglass_and_headset_with_rear_workstation",
+          "eye_level_three_quarter",
+          "medium_wide",
+          "coherent_cinematic_office_daylight",
+          "cool_blue_silver_graphite",
+          "top_left",
+          [
+            "Phantom (generated red waveform and white wordmark; exact source match not verified)"
+          ],
+          "time-limited VoIP recording trial in coherent office setting"
+        ]
+      ]
+    },
+    {
+      "sequence": 10,
+      "news_id": "news-rosseti-northwest",
+      "title": "Поставка МЦКРС «Фантом» для МЭС Северо-Запада",
+      "source_urls": [
+        "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/"
+      ],
+      "expected_asset": "assets/news/rosseti-northwest.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-rosseti-northwest.json",
+      "selected_id": "news-rosseti-northwest-r01-2",
+      "accepted_generation": "news-rosseti-northwest-g02",
+      "master": {
+        "path": "assets/news/rosseti-northwest.webp",
+        "git_blob_sha": "347c005ca0fb5d4ae99a5361a9c68f0a274ebd07",
+        "sha256": "6d7a7c108ce16cb59ac57dee81311b7491fedfc239d1293758c0130bd4927a3b",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 286626,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-rosseti-northwest-r01-2"
+          ],
+          "landscape_energy_photo",
+          "generic_northwestern_conifer_landscape",
+          "transmission_pylons",
+          [
+            "forest",
+            "mist"
+          ],
+          "power_grid_industry_context",
+          "pylons_receding_into_forest",
+          "elevated_landscape_view",
+          "panoramic_wide",
+          "cold_morning_mist",
+          "steel_blue_forest_green",
+          "clear_sky_editorial_overlay",
+          [
+            "Phantom",
+            "Россети"
+          ],
+          "northern power transmission corridor"
+        ],
+        [
+          [
+            "news-rosseti-northwest-g01"
+          ],
+          "landscape_energy_photo",
+          "generic_northwestern_conifer_landscape",
+          "transmission_pylons",
+          [
+            "forest",
+            "mist"
+          ],
+          "power_grid_industry_context",
+          "pylons_receding_into_forest",
+          "elevated_landscape_view",
+          "panoramic_wide",
+          "warm_sunrise_cold_mist",
+          "blue_gray_forest_green_gold",
+          "top_left_sky_pair_divider",
+          [
+            "Phantom (generated incorrect mark)",
+            "Россети (generated mark with МЭС Северо-Запада, exactness unverified)"
+          ],
+          "northern power transmission corridor"
+        ],
+        [
+          [
+            "news-rosseti-northwest-g02"
+          ],
+          "landscape_energy_photo",
+          "generic_northwestern_conifer_landscape",
+          "transmission_pylons",
+          [
+            "forest",
+            "mist"
+          ],
+          "power_grid_industry_context",
+          "pylons_receding_into_forest",
+          "elevated_landscape_view",
+          "panoramic_wide",
+          "warm_sunrise_cold_mist",
+          "blue_gray_forest_green_gold",
+          "top_left_sky_pair_divider",
+          [
+            "Phantom (exact owner SVG)",
+            "Россети (original generated mark retained per owner feedback)"
+          ],
+          "northern power transmission corridor"
+        ]
+      ]
+    },
+    {
+      "sequence": 11,
+      "news_id": "news-rosseti-inspection",
+      "title": "Проверка МЦКРС «Фантом» для «Россетей»",
+      "source_urls": [
+        "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/"
+      ],
+      "expected_asset": "assets/news/rosseti-inspection.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-rosseti-inspection.json",
+      "selected_id": "news-rosseti-inspection-r01-4",
+      "accepted_generation": "news-rosseti-inspection-g02",
+      "master": {
+        "path": "assets/news/rosseti-inspection.webp",
+        "git_blob_sha": "964856f688d6fb94d7fcb4cf743e1fff12973702",
+        "sha256": "ad812b4683698239f40b8fd8ebb932960d5b2c9b71236ec960d21878add42ca8",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 163134,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-rosseti-inspection-r01-4"
+          ],
+          "industrial_balance_product_metaphor_photo",
+          "minimal_industrial_photo_studio",
+          "balanced_heavy_duty_two_pan_scale",
+          [
+            "recorder_on_left_pan",
+            "calibrated_metal_counterweights_on_right_pan"
+          ],
+          "recording_equipment_meets_requirements",
+          "single_horizontal_beam_with_supported_loads",
+          "slightly_elevated_front_three_quarter",
+          "medium_wide_still_life",
+          "focused_soft_overhead_white_light",
+          "brushed_steel_graphite_cool_gray",
+          "clear_background_margin_for_original_overlay",
+          [
+            "Phantom",
+            "Россети"
+          ],
+          "industrial scale balances a recorder against metal weights"
+        ],
+        [
+          [
+            "news-rosseti-inspection-g01"
+          ],
+          "laboratory_still_life_photo",
+          "illustrative_industrial_test_lab",
+          "rackmount_recorder_and_balanced_scale",
+          [
+            "two_identical_metal_weights",
+            "clipboard_with_checklist",
+            "blurred_signal_monitors"
+          ],
+          "recording_equipment_meets_requirements",
+          "recorder_left_scale_right_checklist_foreground",
+          "slightly_elevated_front_three_quarter",
+          "medium_wide_still_life",
+          "focused_soft_overhead_white_light",
+          "brushed_steel_graphite_cool_gray",
+          "top_banner_and_chassis",
+          [
+            "МДИС (generated)",
+            "Phantom (incorrect generated mark twice)",
+            "Россети (generated)"
+          ],
+          "recorder beside balanced scale and checklist"
+        ],
+        [
+          [
+            "news-rosseti-inspection-g02"
+          ],
+          "laboratory_still_life_photo",
+          "illustrative_industrial_test_lab",
+          "rackmount_recorder_and_balanced_scale",
+          [
+            "two_identical_metal_weights",
+            "clipboard_with_checklist",
+            "blurred_signal_monitors"
+          ],
+          "recording_equipment_meets_requirements",
+          "recorder_left_scale_right_checklist_foreground",
+          "slightly_elevated_front_three_quarter",
+          "medium_wide_still_life",
+          "focused_soft_overhead_white_light",
+          "brushed_steel_graphite_cool_gray",
+          "top_banner_and_chassis",
+          [
+            "МДИС (generated, retained)",
+            "Phantom (owner SVG contours, light wordmark adaptation, twice)",
+            "Россети (generated, retained)"
+          ],
+          "recorder beside balanced scale and checklist"
+        ]
+      ]
+    },
+    {
+      "sequence": 12,
+      "news_id": "news-novovoronezh-npp",
+      "title": "Модернизация системы записи на Нововоронежской АЭС",
+      "source_urls": [
+        "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/"
+      ],
+      "expected_asset": "assets/news/novovoronezh-npp.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-novovoronezh-npp.json",
+      "selected_id": "news-novovoronezh-npp-r01-5",
+      "accepted_generation": "news-novovoronezh-npp-g03",
+      "master": {
+        "path": "assets/news/novovoronezh-npp.webp",
+        "git_blob_sha": "356acf2fd784942507f2214ebbcbd1c8e3e88d71",
+        "sha256": "40426c7f48587c2b73a09d082a2c33d394e2af67c0c1b8ac4a83f575f7db064f",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 288298,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-novovoronezh-npp-r01-5"
+          ],
+          "communications_window_editorial",
+          "generic_communications_room_overlooking_industrial_landscape",
+          "dispatcher_microphone",
+          [
+            "user_supplied_novovoronezh_npp_photo_reference",
+            "illustrative_recorder",
+            "headphones"
+          ],
+          "documentary_recording_for_nuclear_energy",
+          "wide_window_view_microphone_recorder_foreground",
+          "side_window_eye_level",
+          "medium_environmental",
+          "soft_daylight",
+          "cool_neutral_blue",
+          "bottom_left_corner",
+          [
+            "Phantom"
+          ],
+          "recognizable Novovoronezh plant reference through illustrative communications room window"
+        ],
+        [
+          [
+            "news-novovoronezh-npp-g01"
+          ],
+          "communications_window_editorial",
+          "illustrative_communications_room_with_reference_based_exterior",
+          "plant_view_and_dispatcher_microphone",
+          [
+            "user_supplied_novovoronezh_npp_photo_reference",
+            "illustrative_recorder",
+            "headphones"
+          ],
+          "documentary_recording_for_nuclear_energy",
+          "wide_window_view_microphone_recorder_foreground",
+          "side_window_eye_level",
+          "medium_environmental",
+          "natural_window_daylight",
+          "blue_green_neutral_gray",
+          "bottom_left_corner",
+          [],
+          "recognizable Novovoronezh plant reference through illustrative communications room window"
+        ],
+        [
+          [
+            "news-novovoronezh-npp-g02"
+          ],
+          "communications_window_editorial",
+          "illustrative_communications_room_with_reference_based_exterior",
+          "plant_view_and_dispatcher_microphone",
+          [
+            "user_supplied_novovoronezh_npp_photo_reference",
+            "illustrative_recorder",
+            "headphones"
+          ],
+          "documentary_recording_for_nuclear_energy",
+          "wide_window_view_microphone_recorder_foreground",
+          "side_window_eye_level",
+          "medium_environmental",
+          "natural_window_daylight",
+          "blue_green_neutral_gray",
+          "lower_left_over_water",
+          [
+            "Phantom (incorrect generated mark)"
+          ],
+          "recognizable Novovoronezh plant reference through illustrative communications room window"
+        ],
+        [
+          [
+            "news-novovoronezh-npp-g03"
+          ],
+          "communications_window_editorial",
+          "illustrative_communications_room_with_reference_based_exterior",
+          "plant_view_and_dispatcher_microphone",
+          [
+            "user_supplied_novovoronezh_npp_photo_reference",
+            "illustrative_recorder",
+            "headphones"
+          ],
+          "documentary_recording_for_nuclear_energy",
+          "wide_window_view_microphone_recorder_foreground",
+          "side_window_eye_level",
+          "medium_environmental",
+          "natural_window_daylight",
+          "blue_green_neutral_gray",
+          "bottom_left_corner_on_desk",
+          [
+            "Phantom (original contours, light wordmark)"
+          ],
+          "recognizable Novovoronezh plant reference through illustrative communications room window"
+        ]
+      ]
+    },
+    {
+      "sequence": 13,
+      "news_id": "news-rostov-npp-supply",
+      "title": "Поставка оборудования для Ростовской АЭС",
+      "source_urls": [
+        "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-rostovskaya-atomnaya-stantsiya/"
+      ],
+      "expected_asset": "assets/news/rostov-npp-supply.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-rostov-npp-supply.json",
+      "selected_id": "news-rostov-npp-supply-r01-1",
+      "accepted_generation": "news-rostov-npp-supply-g02",
+      "master": {
+        "path": "assets/news/rostov-npp-supply.webp",
+        "git_blob_sha": "b07c56b0aab49a40f7f12c3c2cd7c129407790c6",
+        "sha256": "cf23c01ee022f9b4fa1019246169015d7d84f649268efcea053ce1a7e7e63db5",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 226472,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-rostov-npp-supply-r01-1"
+          ],
+          "delivery_crate_landscape_editorial",
+          "illustrative_open_logistics_foreground_with_rostov_photo",
+          "industrial_shipping_crate",
+          [
+            "actual_rostov_station_photo"
+          ],
+          "delivery_to_named_site",
+          "large_crate_foreground_station_rear",
+          "low_three_quarter_outdoor",
+          "environmental_medium_wide",
+          "natural_daylight",
+          "kraft_steel_blue_green",
+          "crate_label_original_overlay",
+          [
+            "Phantom"
+          ],
+          "shipping crate and named station panorama"
+        ],
+        [
+          [
+            "news-rostov-npp-supply-g01"
+          ],
+          "delivery_crate_landscape_editorial",
+          "illustrative_industrial_foreground_and_reference_based_station_exterior",
+          "wooden_shipping_crate",
+          [
+            "reference_based_Rostov_NPP_exterior",
+            "generated_Rosatom_sign_and_building_labels"
+          ],
+          "delivery_to_named_site",
+          "large_crate_left_foreground_industrial_buildings_rear",
+          "low_three_quarter_outdoor",
+          "environmental_medium_wide",
+          "natural_daylight",
+          "kraft_steel_blue_green",
+          "front_crate_panel",
+          [
+            "Phantom (incorrect generated mark)",
+            "Росатом (generated unverified mark)"
+          ],
+          "shipping crate foreground with illustrative station backdrop"
+        ],
+        [
+          [
+            "news-rostov-npp-supply-g02"
+          ],
+          "delivery_crate_landscape_editorial",
+          "illustrative_industrial_foreground_and_reference_based_station_exterior",
+          "wooden_shipping_crate",
+          [
+            "reference_based_Rostov_NPP_exterior",
+            "generated_Rosatom_sign_and_building_labels"
+          ],
+          "delivery_to_named_site",
+          "large_crate_left_foreground_industrial_buildings_rear",
+          "low_three_quarter_outdoor",
+          "environmental_medium_wide",
+          "natural_daylight",
+          "kraft_steel_blue_green",
+          "front_crate_panel",
+          [
+            "Phantom (original SVG directly composited)",
+            "Росатом (generated unverified mark, unchanged)"
+          ],
+          "shipping crate foreground with illustrative station backdrop"
+        ]
+      ]
+    },
+    {
+      "sequence": 14,
+      "news_id": "news-rosneft-vankor",
+      "title": "Поставка «Фантома» на объекты «Роснефти»",
+      "source_urls": [
+        "https://mdis.ru/news/pao-nk-rosneft/",
+        "https://mdis.ru/news/pao-nk-rosneft./"
+      ],
+      "expected_asset": "assets/news/rosneft-vankor.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-rosneft-vankor.json",
+      "selected_id": "news-rosneft-vankor-r01-1",
+      "accepted_generation": "news-rosneft-vankor-g02",
+      "master": {
+        "path": "assets/news/rosneft-vankor.webp",
+        "git_blob_sha": "407d5df82a28f60cba58c6831fb6b09f53242486",
+        "sha256": "74de8506b5c10515312f9d82a63afe8c44ab626ddc7c7f570ad297759b0b9b80",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 204226,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-rosneft-vankor-r01-1"
+          ],
+          "field_radio_editorial",
+          "snowy_vankor_photo_backdrop",
+          "gloved_hand_holding_radio",
+          [
+            "actual_vankor_photo"
+          ],
+          "communications_in_remote_industry",
+          "radio_foreground_site_rear",
+          "eye_level_close",
+          "environmental_close",
+          "cold_daylight",
+          "white_blue_graphite",
+          "clear_sky_margin",
+          [
+            "Phantom",
+            "Роснефть"
+          ],
+          "field radio and recognizable Vankor"
+        ],
+        [
+          [
+            "news-rosneft-vankor-g01"
+          ],
+          "field_radio_editorial",
+          "illustrative_snowy_oilfield",
+          "winter_worker_holding_radio",
+          [
+            "reference_based_oilfield",
+            "industrial_storage_tank"
+          ],
+          "communications_in_remote_industry",
+          "worker_left_oilfield_right",
+          "eye_level_close",
+          "environmental_close",
+          "winter_twilight",
+          "white_blue_graphite",
+          "bottom_left_and_right_and_tank",
+          [
+            "Phantom (generated)",
+            "Роснефть (generated)"
+          ],
+          "winter worker using radio against snowy oilfield"
+        ],
+        [
+          [
+            "news-rosneft-vankor-g02"
+          ],
+          "field_radio_editorial",
+          "illustrative_snowy_oilfield",
+          "winter_worker_holding_radio",
+          [
+            "reference_based_oilfield",
+            "industrial_storage_tank"
+          ],
+          "communications_in_remote_industry",
+          "worker_left_oilfield_right",
+          "eye_level_close",
+          "environmental_close",
+          "winter_twilight",
+          "white_blue_graphite",
+          "bottom_left_and_right_and_tank",
+          [
+            "Phantom (two generated marks)",
+            "Роснефть (one generated mark on tank)"
+          ],
+          "winter worker using radio against snowy oilfield"
+        ]
+      ]
+    },
+    {
+      "sequence": 15,
+      "news_id": "news-phantom-52",
+      "title": "Выпуск ПО «Фантом» 5.2 для Astra Linux",
+      "source_urls": [
+        "https://mdis.ru/news/fantom-5/"
+      ],
+      "expected_asset": "assets/news/phantom-52.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-phantom-52.json",
+      "selected_id": "news-phantom-52-r01-3",
+      "accepted_generation": "news-phantom-52-g08",
+      "master": {
+        "path": "assets/news/phantom-52.webp",
+        "git_blob_sha": "c2a1fa5a9b22885ef7d2cef08f8143c02992e34f",
+        "sha256": "b3ebfd699490717365d67c4044e09eb36413ac227856b46de6d200ae734fc005",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 314762,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-phantom-52-r01-3"
+          ],
+          "mechanical_interoperation_metaphor_photo",
+          "industrial_studio_surface",
+          "two_meshing_steel_gears",
+          [
+            "contact_of_gear_teeth"
+          ],
+          "software_on_operating_system",
+          "single_pair_of_meshing_gears",
+          "high_three_quarter_macro",
+          "macro_detail",
+          "raking_studio_light",
+          "steel_graphite_blue",
+          "negative_space_original_overlays",
+          [
+            "Phantom",
+            "Astra Linux"
+          ],
+          "meshing gears as OS application relationship"
+        ],
+        [
+          [
+            "news-phantom-52-g01"
+          ],
+          "mechanical_interoperation_metaphor_photo",
+          "dark_brushed_metal_surface",
+          "two_meshing_steel_gears",
+          [
+            "contact_of_gear_teeth"
+          ],
+          "software_on_operating_system",
+          "diagonal_pair_meshing",
+          "high_three_quarter_macro",
+          "macro_detail",
+          "raking_studio_light",
+          "steel_graphite_blue",
+          "opposite_corners",
+          [
+            "Phantom (incorrect generated mark)",
+            "Astra Linux (unverified generated mark)"
+          ],
+          "meshing gears as OS application relationship"
+        ],
+        [
+          [
+            "news-phantom-52-g02"
+          ],
+          "mechanical_interoperation_metaphor_photo",
+          "dark_brushed_metal_surface",
+          "two_meshing_steel_gears",
+          [
+            "contact_of_gear_teeth"
+          ],
+          "software_on_operating_system",
+          "diagonal_pair_meshing",
+          "high_three_quarter_macro",
+          "macro_detail",
+          "raking_studio_light",
+          "steel_graphite_blue",
+          "on_front_faces_of_gears",
+          [
+            "Phantom (generated approximation)",
+            "Astra Linux (generated approximation)"
+          ],
+          "meshing gears as OS application relationship"
+        ],
+        [
+          [
+            "news-phantom-52-g03"
+          ],
+          "mechanical_interoperation_metaphor_photo",
+          "dark_brushed_metal_surface",
+          "two_meshing_steel_gears",
+          [
+            "contact_of_gear_teeth"
+          ],
+          "software_on_operating_system",
+          "diagonal_pair_meshing",
+          "high_three_quarter_macro",
+          "macro_detail",
+          "raking_studio_light",
+          "steel_graphite_blue",
+          "on_front_faces_of_gears",
+          [
+            "Phantom (original owner SVG)",
+            "Astra Linux (historical gray vector from third-party repo)"
+          ],
+          "meshing gears as OS application relationship"
+        ],
+        [
+          [
+            "news-phantom-52-g04"
+          ],
+          "mechanical_interoperation_metaphor_photo",
+          "dark_brushed_metal_surface",
+          "two_meshing_steel_gears",
+          [
+            "contact_of_gear_teeth"
+          ],
+          "software_on_operating_system",
+          "diagonal_pair_meshing",
+          "high_three_quarter_macro",
+          "macro_detail",
+          "raking_studio_light",
+          "steel_graphite_blue",
+          "recessed_engraving_on_front_faces",
+          [
+            "Phantom (generated)",
+            "Astra Linux (generated)"
+          ],
+          "meshing gears as OS application relationship"
+        ],
+        [
+          [
+            "news-phantom-52-g05"
+          ],
+          "mechanical_interoperation_metaphor_photo",
+          "blurred_industrial_server_background",
+          "two_meshing_steel_gears",
+          [
+            "contact_of_gear_teeth"
+          ],
+          "software_on_operating_system",
+          "macro_close_up_interlocking_gears",
+          "oblique_macro",
+          "extreme_closeup",
+          "cool_blue_and_warm_metal_reflections",
+          "steel_graphite_blue",
+          "engraving_on_flat_gear_faces",
+          [
+            "Phantom (incorrect generated mark)",
+            "Astra Linux (generated historical mark)"
+          ],
+          "meshing gears as OS application relationship"
+        ],
+        [
+          [
+            "news-phantom-52-g06"
+          ],
+          "mechanical_interoperation_metaphor_photo",
+          "blurred_industrial_server_background",
+          "two_meshing_steel_gears",
+          [
+            "contact_of_gear_teeth"
+          ],
+          "software_on_operating_system",
+          "macro_close_up_interlocking_gears",
+          "oblique_macro",
+          "extreme_closeup",
+          "cool_blue_and_warm_metal_reflections",
+          "steel_graphite_blue",
+          "engraving_on_flat_gear_faces",
+          [
+            "Phantom (verified original SVG contour depth mask)",
+            "Astra Linux (generated mark unchanged)"
+          ],
+          "meshing gears as OS application relationship"
+        ],
+        [
+          [
+            "news-phantom-52-g07"
+          ],
+          "mechanical_interoperation_metaphor_photo",
+          "blurred_industrial_server_background",
+          "two_meshing_steel_gears",
+          [
+            "contact_of_gear_teeth"
+          ],
+          "software_on_operating_system",
+          "macro_close_up_interlocking_gears",
+          "oblique_macro",
+          "extreme_closeup",
+          "cool_blue_and_warm_metal_reflections",
+          "steel_graphite_blue",
+          "curved_recessed_engraving_on_flat_gear_faces",
+          [
+            "Phantom (generated thick curved engraving)",
+            "Astra Linux (generated curved engraving)"
+          ],
+          "meshing gears as OS application relationship"
+        ],
+        [
+          [
+            "news-phantom-52-g08"
+          ],
+          "mechanical_interoperation_metaphor_photo",
+          "blurred_industrial_server_background",
+          "two_meshing_steel_gears",
+          [
+            "contact_of_gear_teeth"
+          ],
+          "software_on_operating_system",
+          "macro_close_up_interlocking_gears",
+          "oblique_macro",
+          "extreme_closeup",
+          "cool_blue_and_warm_metal_reflections",
+          "steel_graphite_blue",
+          "curved_recessed_engraving_on_flat_gear_faces",
+          [
+            "Phantom (adapted curved engraving, seven bars restored)",
+            "Astra Linux (generated engraving unchanged)"
+          ],
+          "meshing gears as OS application relationship"
+        ]
+      ]
+    },
+    {
+      "sequence": 16,
+      "news_id": "news-rostov-cross-2023",
+      "title": "Поставка Phantom Cross на Ростовскую АЭС",
+      "source_urls": [
+        "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/"
+      ],
+      "expected_asset": "assets/news/rostov-cross-2023.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-rostov-cross-2023.json",
+      "selected_id": "news-rostov-cross-2023-r01-3",
+      "accepted_generation": "news-rostov-cross-2023-g04",
+      "master": {
+        "path": "assets/news/rostov-cross-2023.webp",
+        "git_blob_sha": "c56e353925dd68b3699cad7489931979cb1acc5f",
+        "sha256": "8401d94e461e8ad1ccc5a33552be4c4b35abad600a494fdf43d1f01447833b3d",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 245298,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-rostov-cross-2023-r01-3"
+          ],
+          "photo_album_technology_editorial",
+          "minimal_editorial_table",
+          "open_architectural_photo_album",
+          [
+            "large_actual_rostov_photo",
+            "illustrative_computing_module_photo"
+          ],
+          "hardware_and_software_for_site",
+          "single_open_spread_two_large_images",
+          "top_oblique",
+          "tabletop_medium",
+          "soft_overhead_daylight",
+          "paper_white_blue_graphite",
+          "page_margin",
+          [
+            "Phantom",
+            "Astra Linux"
+          ],
+          "open photographic spread linking station and computing"
+        ],
+        [
+          [
+            "news-rostov-cross-2023-g01"
+          ],
+          "photo_album_technology_editorial",
+          "woodgrain_table_open_photo_album",
+          "open_premium_photo_album",
+          [
+            "reference_based_Rostov_NPP_depiction",
+            "generated_server_hardware"
+          ],
+          "hardware_and_software_for_site",
+          "left_station_page_right_hardware_page",
+          "top_oblique",
+          "tabletop_medium",
+          "soft_warm_studio_daylight",
+          "paper_white_blue_graphite",
+          "right_page_lower_margin_and_server_nameplate",
+          [
+            "Phantom (incorrect generated marks twice)",
+            "Astra Linux (unverified generated mark)"
+          ],
+          "open photographic spread linking station and computing"
+        ],
+        [
+          [
+            "news-rostov-cross-2023-g02"
+          ],
+          "photo_album_technology_editorial",
+          "woodgrain_table_open_photo_album",
+          "open_premium_photo_album",
+          [
+            "owner_supplied_actual_Rostov_NPP_photo",
+            "generated_server_hardware"
+          ],
+          "hardware_and_software_for_site",
+          "left_station_page_right_hardware_page",
+          "top_oblique",
+          "tabletop_medium",
+          "soft_warm_studio_daylight",
+          "paper_white_blue_graphite",
+          "original_main_Phantom_on_right_page_small_Astra_below_and_original_Phantom_on_server_plate",
+          [
+            "Phantom (original SVG directly composited twice)",
+            "Astra Linux (historical third-party SVG)"
+          ],
+          "open photographic spread linking station and computing"
+        ],
+        [
+          [
+            "news-rostov-cross-2023-g03"
+          ],
+          "photo_album_technology_editorial",
+          "woodgrain_table_open_photo_album",
+          "open_premium_photo_album",
+          [
+            "owner_supplied_actual_Rostov_NPP_photo",
+            "generated_server_hardware"
+          ],
+          "hardware_and_software_for_site",
+          "left_station_page_right_hardware_page",
+          "top_oblique",
+          "tabletop_medium",
+          "soft_warm_studio_daylight",
+          "paper_white_blue_graphite",
+          "large_Phantom_on_right_page_small_Astra_below",
+          [
+            "Phantom (generated)",
+            "Astra Linux (generated)"
+          ],
+          "open photographic spread linking station and computing"
+        ],
+        [
+          [
+            "news-rostov-cross-2023-g04"
+          ],
+          "photo_album_technology_editorial",
+          "woodgrain_table_open_photo_album",
+          "open_premium_photo_album",
+          [
+            "reference_based_Rostov_NPP_panorama",
+            "generated_server_hardware",
+            "two_page_captions"
+          ],
+          "hardware_and_software_for_site",
+          "balanced_two_page_photo_spread",
+          "top_oblique",
+          "tabletop_medium",
+          "soft_warm_studio_daylight",
+          "paper_white_blue_graphite",
+          "server_nameplate_only",
+          [
+            "Phantom (generated, not exact SVG overlay)"
+          ],
+          "open photographic spread linking station and computing"
+        ]
+      ]
+    },
+    {
+      "sequence": 17,
+      "news_id": "news-kursk-npp2",
+      "title": "Поставка на Курскую АЭС-2",
+      "source_urls": [
+        "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/"
+      ],
+      "expected_asset": "assets/news/kursk-npp2.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-kursk-npp2.json",
+      "selected_id": "news-kursk-npp2-r01-3",
+      "accepted_generation": "news-kursk-npp2-g03",
+      "master": {
+        "path": "assets/news/kursk-npp2.webp",
+        "git_blob_sha": "024e6cb77013c0f79c84d46a7de924f377cd96cf",
+        "sha256": "ba455aae054df177930384424f824af511ac48212a8d6b5327ded86995aceefd",
+        "transfer_status": "remote_blob_verified",
+        "width": 1599,
+        "height": 900,
+        "byte_size": 226916,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-kursk-npp2-r01-3"
+          ],
+          "headset_construction_poster_editorial",
+          "generic_admin_workplace",
+          "single_dispatch_headset",
+          [
+            "large_actual_kursk_npp2_photo_poster"
+          ],
+          "administrative_communications",
+          "headset_on_desk_poster_on_wall",
+          "side_three_quarter",
+          "medium_interior",
+          "soft_workplace_daylight",
+          "graphite_white_blue",
+          "poster_margin",
+          [
+            "Phantom"
+          ],
+          "headset and actual construction photo on wall"
+        ],
+        [
+          [
+            "news-kursk-npp2-g01"
+          ],
+          "headset_construction_poster_editorial",
+          "illustrative_administrative_workspace",
+          "headset_and_server",
+          [
+            "reference_based_Kursk_NPP2_construction_display",
+            "helmet",
+            "notebook"
+          ],
+          "administrative_communications",
+          "helmet_left_headset_middle_server_right_construction_display_rear",
+          "side_three_quarter",
+          "medium_interior",
+          "soft_workplace_daylight",
+          "graphite_white_blue",
+          "helmet_and_server",
+          [
+            "Phantom (incorrect generated marks)"
+          ],
+          "construction display and administrative communications workspace"
+        ],
+        [
+          [
+            "news-kursk-npp2-g02"
+          ],
+          "headset_construction_poster_editorial",
+          "illustrative_administrative_workspace",
+          "generic_generated_server_and_communications_devices",
+          [
+            "reference_based_Kursk_NPP2_construction_display",
+            "stationary_phone",
+            "dispatcher_microphone",
+            "two_radios"
+          ],
+          "administrative_communications",
+          "phone_left_microphone_center_radios_and_server_right_display_rear",
+          "side_three_quarter",
+          "medium_interior",
+          "soft_workplace_daylight",
+          "graphite_white_blue",
+          "server_and_radio_markings",
+          [
+            "Phantom (incorrect generated marks)"
+          ],
+          "construction display and mixed communications devices"
+        ],
+        [
+          [
+            "news-kursk-npp2-g03"
+          ],
+          "headset_construction_poster_editorial",
+          "illustrative_administrative_workspace",
+          "reference_based_server_and_communications_devices",
+          [
+            "reference_based_Kursk_NPP2_construction_display",
+            "stationary_phone",
+            "dispatcher_microphone",
+            "two_radios"
+          ],
+          "administrative_communications",
+          "phone_left_microphone_center_radios_and_server_right_display_rear",
+          "side_three_quarter",
+          "medium_interior",
+          "soft_workplace_daylight",
+          "graphite_white_blue",
+          "server_side_generated",
+          [
+            "Phantom (unverified generated mark)"
+          ],
+          "construction display and mixed communications devices"
+        ]
+      ]
+    },
+    {
+      "sequence": 18,
+      "news_id": "news-phantom-cross-astra",
+      "title": "Выпуск ПО «Фантом» (Cross) под Astra Linux",
+      "source_urls": [
+        "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
+      ],
+      "expected_asset": "assets/news/phantom-cross-astra.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-phantom-cross-astra.json",
+      "selected_id": "news-phantom-cross-astra-r01-2",
+      "accepted_generation": "news-phantom-cross-astra-g02",
+      "master": {
+        "path": "assets/news/phantom-cross-astra.webp",
+        "git_blob_sha": "0c777906ede0f5f566db092bf20d22965f1435a7",
+        "sha256": "062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 65648,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-phantom-cross-astra-r01-2"
+          ],
+          "brand_placard_still_life",
+          "minimal_light_studio",
+          "three_freestanding_placards",
+          [],
+          "software_stack_as_three_components",
+          "three_placards_horizontal",
+          "front_eye_level",
+          "medium_still_life",
+          "soft_studio",
+          "white_graphite_blue",
+          "placard_faces",
+          [
+            "Phantom",
+            "Astra Linux",
+            "PostgreSQL"
+          ],
+          "three separate placards for software components"
+        ],
+        [
+          [
+            "news-phantom-cross-astra-g01"
+          ],
+          "brand_placard_still_life",
+          "minimal_light_studio",
+          "three_freestanding_placards",
+          [],
+          "software_stack_as_three_components",
+          "three_placards_horizontal",
+          "front_eye_level",
+          "medium_still_life",
+          "soft_studio",
+          "white_graphite_blue",
+          "placard_faces",
+          [
+            "Phantom (generated approximation)",
+            "Astra Linux (unverified generated)",
+            "PostgreSQL (unverified generated)"
+          ],
+          "three freestanding matte branded placards"
+        ],
+        [
+          [
+            "news-phantom-cross-astra-g02"
+          ],
+          "brand_placard_still_life",
+          "minimal_light_studio",
+          "three_freestanding_placards",
+          [],
+          "software_stack_as_three_components",
+          "three_placards_horizontal",
+          "front_eye_level",
+          "medium_still_life",
+          "soft_studio",
+          "white_graphite_blue",
+          "placard_faces",
+          [
+            "Phantom (original SVG direct overlay)",
+            "Astra Linux (unverified generated)",
+            "PostgreSQL (unverified generated)"
+          ],
+          "three freestanding matte branded placards"
+        ]
+      ]
+    },
+    {
+      "sequence": 19,
+      "news_id": "news-radioelectronic-registry",
+      "title": "«Фантом» включён в реестр радиоэлектронной продукции",
+      "source_urls": [
+        "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/"
+      ],
+      "expected_asset": "assets/news/radioelectronic-registry.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-radioelectronic-registry.json",
+      "selected_id": null,
+      "accepted_generation": "news-radioelectronic-registry-g01",
+      "master": {
+        "path": "assets/news/radioelectronic-registry.webp",
+        "git_blob_sha": "bb004db23b08f127dcb76d1daeaf6a631b9bbc00",
+        "sha256": "f69747295b5ff2e4c853d7ebd11480f6452216105e317fa86ac882ba22bb3e00",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 231220,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-radioelectronic-registry-g01"
+          ],
+          "reference_based_pcb_product_editorial",
+          "dark_technology_studio",
+          "three_green_expansion_boards",
+          [
+            "subtle_circuit_light_pattern",
+            "reflective_table"
+          ],
+          "domestic_radioelectronic_product",
+          "three_boards_staggered_diagonally",
+          "three_quarter",
+          "large_product_closeup",
+          "cool_studio",
+          "blue_green",
+          "upper_right_generated",
+          [
+            "Phantom (generated approximation)"
+          ],
+          "three green expansion boards on blue technology background"
+        ]
+      ]
+    },
+    {
+      "sequence": 20,
+      "news_id": "news-production-confirmation",
+      "title": "Заключение Минпромторга о подтверждении производства",
+      "source_urls": [
+        "https://mdis.ru/news/minpromtorg-zaklyucheni/"
+      ],
+      "expected_asset": "assets/news/production-confirmation.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-production-confirmation.json",
+      "selected_id": "news-production-confirmation-r01-2",
+      "accepted_generation": "news-production-confirmation-g05",
+      "master": {
+        "path": "assets/news/production-confirmation.webp",
+        "git_blob_sha": "6838903191d749a4a7c724cfa73d0f8d8628b6d0",
+        "sha256": "04427e6bfa30417d8bc06107f1a3e19292ac04d48154fddf52350df8a2366ccc",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 161650,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-production-confirmation-r01-2"
+          ],
+          "metal_map_metaphor",
+          "technology_studio",
+          "metallic_russia_map",
+          [],
+          "geography_of_domestic_production",
+          "map_dominant_center",
+          "front_oblique",
+          "medium_still_life",
+          "directional_studio",
+          "steel_blue_gray",
+          "map_center",
+          [
+            "Phantom"
+          ],
+          "metal map with original brand"
+        ],
+        [
+          [
+            "news-production-confirmation-g01"
+          ],
+          "metal_map_metaphor",
+          "blue_digital_platform",
+          "metallic_russia_map",
+          [
+            "red_location_marker",
+            "tricolor_ribbon",
+            "factory_icon",
+            "production_caption"
+          ],
+          "geography_of_domestic_production",
+          "raised_map_with_western_location_callout_and_upper_left_brand",
+          "front_oblique",
+          "medium_still_life",
+          "directional_studio",
+          "steel_blue_gray",
+          "moscow_callout_and_upper_left",
+          [
+            "Phantom (generated approximation)",
+            "МДИС (generated approximation)"
+          ],
+          "raised blue Russia map with western location callout and tricolor ribbon"
+        ],
+        [
+          [
+            "news-production-confirmation-g02"
+          ],
+          "metal_map_metaphor",
+          "blue_digital_platform",
+          "metallic_russia_map",
+          [
+            "red_location_marker",
+            "tricolor_ribbon"
+          ],
+          "geography_of_domestic_production",
+          "raised_map_with_western_location_callout_and_upper_left_brand",
+          "front_oblique",
+          "medium_still_life",
+          "directional_studio",
+          "steel_blue_gray",
+          "moscow_callout_and_upper_left",
+          [
+            "Phantom (generated approximation)",
+            "МДИС (generated approximation)"
+          ],
+          "raised blue Russia map with western location callout and tricolor ribbon"
+        ],
+        [
+          [
+            "news-production-confirmation-g03",
+            "news-production-confirmation-g05"
+          ],
+          "metal_map_metaphor",
+          "blue_digital_platform",
+          "metallic_russia_map",
+          [
+            "red_location_marker",
+            "tricolor_ribbon"
+          ],
+          "geography_of_domestic_production",
+          "raised_map_with_western_location_callout_and_upper_left_brand",
+          "front_oblique",
+          "medium_still_life",
+          "directional_studio",
+          "steel_blue_gray",
+          "moscow_callout_and_upper_left",
+          [
+            "Phantom (original SVG direct overlay)",
+            "МДИС (original SVG direct overlay)"
+          ],
+          "raised blue Russia map with western location callout and tricolor ribbon"
+        ],
+        [
+          [
+            "news-production-confirmation-g04"
+          ],
+          "metal_map_metaphor",
+          "blue_digital_platform",
+          "metallic_russia_map",
+          [
+            "red_location_marker",
+            "tricolor_ribbon"
+          ],
+          "geography_of_domestic_production",
+          "raised_map_with_western_location_callout_and_upper_left_brand",
+          "front_oblique",
+          "medium_still_life",
+          "directional_studio",
+          "steel_blue_gray",
+          "moscow_callout_and_upper_left",
+          [
+            "Phantom (reference-based generated)",
+            "МДИС (reference-based generated)"
+          ],
+          "raised blue Russia map with western location callout and tricolor ribbon"
+        ]
+      ]
+    },
+    {
+      "sequence": 21,
+      "news_id": "news-phantom-astra-development",
+      "title": "Начало перевода ПО «Фантом» на Astra Linux",
+      "source_urls": [
+        "https://mdis.ru/news/po-fantom-pod-astra-linux/"
+      ],
+      "expected_asset": "assets/news/phantom-astra-development.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-phantom-astra-development.json",
+      "selected_id": "news-phantom-astra-development-r01-3",
+      "accepted_generation": "news-phantom-astra-development-g02",
+      "master": {
+        "path": "assets/news/phantom-astra-development.webp",
+        "git_blob_sha": "21a97795532bc0c7e6751f9fd23072e34d43ceff",
+        "sha256": "496834827323d08e49b17f8dab57a720f34c7bebe12caf120f192aec0ef79a1b",
+        "transfer_status": "remote_blob_verified",
+        "width": 1599,
+        "height": 900,
+        "byte_size": 167792,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-phantom-astra-development-r01-3"
+          ],
+          "assembly_metaphor_still_life",
+          "engineering_studio",
+          "two_precision_fit_blocks",
+          [
+            "empty_recess"
+          ],
+          "platform_adaptation_in_progress",
+          "one_block_above_recess",
+          "top_oblique",
+          "large_still_life",
+          "studio_raking",
+          "graphite_silver",
+          "block_faces",
+          [
+            "Phantom",
+            "Astra Linux"
+          ],
+          "not yet fitted precision blocks"
+        ],
+        [
+          [
+            "news-phantom-astra-development-g01"
+          ],
+          "assembly_metaphor_still_life",
+          "blue_technology_studio",
+          "two_brushed_metal_puzzle_pieces",
+          [
+            "red_blue_underlighting"
+          ],
+          "platform_adaptation_in_progress",
+          "two_pieces_approaching_side_by_side",
+          "top_oblique",
+          "large_still_life",
+          "studio_raking",
+          "graphite_silver",
+          "piece_faces_and_upper_left",
+          [
+            "Phantom (generated approximation)",
+            "МДИС (generated approximation)",
+            "Astra Linux (unverified generated)",
+            "PostgreSQL (unverified generated)"
+          ],
+          "two metallic puzzle pieces about to connect"
+        ],
+        [
+          [
+            "news-phantom-astra-development-g02"
+          ],
+          "assembly_metaphor_still_life",
+          "blue_technology_studio",
+          "two_brushed_metal_puzzle_pieces",
+          [
+            "red_blue_underlighting"
+          ],
+          "platform_adaptation_in_progress",
+          "two_pieces_approaching_side_by_side",
+          "top_oblique",
+          "large_still_life",
+          "studio_raking",
+          "graphite_silver",
+          "piece_faces_and_upper_left",
+          [
+            "Phantom (original SVG direct overlay)",
+            "МДИС (original SVG direct overlay)",
+            "Astra Linux (unverified generated)",
+            "PostgreSQL (unverified generated)"
+          ],
+          "two metallic puzzle pieces about to connect"
+        ]
+      ]
+    },
+    {
+      "sequence": 22,
+      "news_id": "news-dgk-training",
+      "title": "Выездной практикум для Дальневосточной генерирующей компании",
+      "source_urls": [
+        "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
+      ],
+      "expected_asset": "assets/news/dgk-training.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-dgk-training.json",
+      "selected_id": "news-dgk-training-r01-1",
+      "accepted_generation": "news-dgk-training-g02",
+      "master": {
+        "path": "assets/news/dgk-training.webp",
+        "git_blob_sha": "c413cfa5ab251fa0883d3bd981cf6cba4a65ce16",
+        "sha256": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
+        "transfer_status": "remote_blob_verified",
+        "width": 1599,
+        "height": 900,
+        "byte_size": 231782,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      },
+      "used": [
+        [
+          [
+            "news-dgk-training-r01-1"
+          ],
+          "group_training_editorial",
+          "illustrative_training_classroom",
+          "instructor_and_group_of_engineers",
+          [
+            "presentation_screen"
+          ],
+          "knowledge_transfer_in_group",
+          "instructor_front_participants_foreground",
+          "rear_eye_level",
+          "wide_environmental",
+          "soft_daylight",
+          "neutral_white_blue",
+          "screen_clean_field",
+          [
+            "Phantom"
+          ],
+          "instructor teaching small group"
+        ],
+        [
+          [
+            "news-dgk-training-g01"
+          ],
+          "group_training_editorial",
+          "illustrative_training_classroom",
+          "instructor_and_group_of_engineers",
+          [
+            "presentation_screen"
+          ],
+          "knowledge_transfer_in_group",
+          "instructor_front_participants_foreground",
+          "rear_eye_level",
+          "medium_environmental",
+          "soft_daylight",
+          "neutral_white_blue",
+          "screen_center_generated",
+          [
+            "Phantom (generated approximation)"
+          ],
+          "instructor teaching small group before large screen"
+        ],
+        [
+          [
+            "news-dgk-training-g02"
+          ],
+          "group_training_editorial",
+          "illustrative_spacious_modern_training_classroom",
+          "instructor_and_larger_group_of_engineers",
+          [
+            "large_modern_presentation_screen",
+            "technological_screen_background",
+            "laptops"
+          ],
+          "knowledge_transfer_in_group",
+          "instructor_front_participants_foreground",
+          "rear_eye_level",
+          "wide_environmental",
+          "soft_daylight",
+          "neutral_white_blue",
+          "screen_center_generated",
+          [
+            "Phantom (generated approximation)"
+          ],
+          "wide modern training room, larger audience and technological presentation background"
+        ]
+      ]
+    },
+    {
+      "sequence": 23,
+      "news_id": "news-rosseti-recommendation",
+      "title": "«Фантом» рекомендован для объектов «Россетей»",
+      "source_urls": [
+        "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
+      ],
+      "expected_asset": "assets/news/rosseti-recommendation.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-rosseti-recommendation.json",
+      "selected_id": "news-rosseti-recommendation-r01-3",
+      "used": [
+        [
+          [
+            "news-rosseti-recommendation-r01-3"
+          ],
+          "urban_energy_landscape_editorial",
+          "illustrative_city_at_dusk",
+          "illuminated_city_blocks",
+          [
+            "urban_substation"
+          ],
+          "electric_grid_application_at_city_scale",
+          "cityscape_with_near_substation",
+          "elevated_urban_view",
+          "panoramic_wide",
+          "blue_hour",
+          "blue_amber",
+          "light_sky_margin_rosseti_plus_phantom_and_separate_mdis",
+          [
+            "Phantom",
+            "МДИС",
+            "Россети (название)"
+          ],
+          "illuminated city and urban substation"
+        ],
+        [
+          [
+            "news-rosseti-recommendation-g01"
+          ],
+          "urban_energy_marketing_banner",
+          "illustrative_city_at_dusk",
+          "illuminated_city_blocks",
+          [
+            "urban_substation"
+          ],
+          "electric_grid_application_at_city_scale",
+          "substation_right_city_bottom_large_headline_and_formula_left",
+          "elevated_urban_view",
+          "panoramic_wide",
+          "blue_hour",
+          "blue_amber",
+          "top_left_generated_mdis_phantom_and_formula",
+          [
+            "Phantom (generated incorrect)",
+            "МДИС (generated incorrect)",
+            "Россети (generated unverified)"
+          ],
+          "city and substation with excessive generated headline, duplicated Phantom and neon recommendation badge"
+        ],
+        [
+          [
+            "news-rosseti-recommendation-g02"
+          ],
+          "urban_energy_landscape_editorial",
+          "illustrative_city_at_dusk",
+          "illuminated_city_blocks",
+          [
+            "urban_substation"
+          ],
+          "electric_grid_application_at_city_scale",
+          "substation_right_city_bottom_simple_two_name_formula_in_sky",
+          "elevated_urban_view",
+          "panoramic_wide",
+          "blue_hour",
+          "blue_amber",
+          "upper_left_sky_formula_original_svg",
+          [
+            "Phantom (original SVG)",
+            "Россети (plain typeset name, no emblem)"
+          ],
+          "city and substation with only Rosseti plus original Phantom logo in pale sky"
+        ],
+        [
+          [
+            "news-rosseti-recommendation-g03"
+          ],
+          "urban_energy_landscape_editorial",
+          "illustrative_city_at_dusk",
+          "illuminated_city_blocks",
+          [
+            "urban_substation"
+          ],
+          "electric_grid_application_at_city_scale",
+          "substation_right_city_bottom_simple_two_name_formula_in_sky",
+          "elevated_urban_view",
+          "panoramic_wide",
+          "blue_hour",
+          "blue_amber",
+          "upper_left_sky_formula_original_svg",
+          [
+            "Phantom (original SVG)",
+            "Россети (owner supplied original WebP)"
+          ],
+          "city and substation with only original Rosseti plus original Phantom logos in pale sky"
+        ],
+        [
+          [
+            "news-rosseti-recommendation-g04"
+          ],
+          "corporate_flags_energy_landscape_editorial",
+          "illustrative_city_at_dusk",
+          "two_waving_corporate_flags_on_poles",
+          [
+            "urban_substation",
+            "illuminated_city_blocks"
+          ],
+          "recommendation_symbolized_by_two_brands",
+          "two_large_flags_foreground_substation_right_city_rear",
+          "ground_level_front",
+          "medium_wide_environmental",
+          "blue_hour_warm_utility_lights",
+          "blue_white_amber",
+          "generated_on_flag_fabric",
+          [
+            "Россети (generated unverified)",
+            "Phantom (generated incorrect)"
+          ],
+          "two waving corporate flags before evening city and substation"
+        ],
+        [
+          [
+            "news-rosseti-recommendation-g05"
+          ],
+          "corporate_flags_energy_landscape_editorial",
+          "illustrative_city_at_dusk",
+          "two_waving_corporate_flags_on_poles",
+          [
+            "urban_substation",
+            "illuminated_city_blocks"
+          ],
+          "recommendation_symbolized_by_two_brands",
+          "two_large_flags_foreground_substation_right_city_rear",
+          "ground_level_front",
+          "medium_wide_environmental",
+          "blue_hour_warm_utility_lights",
+          "blue_white_amber",
+          "original_svg_perspective_on_blue_flag",
+          [
+            "Россети (generated retained per owner instruction)",
+            "Phantom (original SVG contours; white wordmark adaptation)"
+          ],
+          "two waving corporate flags before evening city and substation"
+        ],
+        [
+          [
+            "news-rosseti-recommendation-g06"
+          ],
+          "corporate_flags_energy_landscape_editorial",
+          "illustrative_city_at_dusk",
+          "two_waving_corporate_flags_on_poles",
+          [
+            "urban_substation",
+            "illuminated_city_blocks"
+          ],
+          "recommendation_symbolized_by_two_brands",
+          "two_large_flags_foreground_substation_right_city_rear",
+          "ground_level_front",
+          "medium_wide_environmental",
+          "blue_hour_warm_utility_lights",
+          "blue_white_amber",
+          "generated_curved_wordmark_on_blue_flag",
+          [
+            "Россети (generated retained)",
+            "Phantom (generated reference-based, direct SVG overlay not verified)"
+          ],
+          "two waving corporate flags with curved Phantom lettering before evening city and substation"
+        ]
+      ],
+      "accepted_generation": "news-rosseti-recommendation-g06",
+      "master": {
+        "path": "assets/news/rosseti-recommendation.webp",
+        "git_blob_sha": "38ec4f2dcfa8acd7acef7ec162596aa780097497",
+        "sha256": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 168958,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    },
+    {
+      "sequence": 24,
+      "news_id": "news-rzd-project",
+      "title": "Проект МДИС для Куйбышевской железной дороги",
+      "source_urls": [
+        "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
+      ],
+      "expected_asset": "assets/news/rzd-project.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-rzd-project.json",
+      "used": [
+        [
+          [
+            "news-rzd-project-r01-2",
+            "news-rzd-project-g01"
+          ],
+          "paired_locomotive_brand_editorial",
+          "illustrative_electrified_railway_yard",
+          "two_branded_electric_locomotives",
+          [
+            "parallel_tracks",
+            "overhead_wires"
+          ],
+          "railway_project_as_two_brands",
+          "two_parallel_locomotives_staggered_depth",
+          "trackside_three_quarter",
+          "wide_environmental",
+          "natural_daylight",
+          "red_graphite_blue",
+          "large_side_liveries",
+          [
+            "РЖД (generated)",
+            "Phantom (generated reference-based)"
+          ],
+          "red Russian Railways locomotive and graphite Phantom locomotive with large body marks"
+        ]
+      ],
+      "selected_id": "news-rzd-project-r01-2",
+      "accepted_generation": "news-rzd-project-g01",
+      "master": {
+        "path": "assets/news/rzd-project.webp",
+        "git_blob_sha": "a0363a823bca9d89457feb5a3364f04c88b7ed2e",
+        "sha256": "db80d6b8b1eef74793cfc3949dc97d149bdda30dfcf44d6f7e082439acf51009",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 245586,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    },
+    {
+      "sequence": 25,
+      "news_id": "news-ntv-digital-freedom",
+      "title": "«Цифровой мир лишит нас свободы и воли?» – обсуждение на НТВ",
+      "source_urls": [
+        "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
+      ],
+      "expected_asset": "assets/news/ntv-digital-freedom.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-ntv-digital-freedom.json",
+      "selected_id": "news-ntv-digital-freedom-r01-5",
+      "used": [
+        [
+          [
+            "news-ntv-digital-freedom-r01-5"
+          ],
+          "human_robot_conceptual_editorial",
+          "minimal_technology_studio",
+          "human_and_robot_hands",
+          [
+            "negative_space"
+          ],
+          "human_agency_versus_ai",
+          "opposed_hands_with_gap",
+          "front_oblique",
+          "large_still_life",
+          "soft_directional",
+          "steel_blue_gray",
+          "clean_upper_margin",
+          [
+            "МДИС"
+          ],
+          "human hand opposite robotic hand"
+        ],
+        [
+          [
+            "news-ntv-digital-freedom-g01"
+          ],
+          "human_robot_conceptual_editorial",
+          "blue_digital_technology_background",
+          "human_and_robot_hands",
+          [
+            "negative_space"
+          ],
+          "human_agency_versus_ai",
+          "opposed_index_fingertips_glowing_gap",
+          "front_oblique",
+          "large_still_life",
+          "blue_digital_glow",
+          "steel_blue_gray",
+          "upper_left_generated",
+          [
+            "МДИС (generated unverified)"
+          ],
+          "human and robotic index fingers nearly touching at blue light point"
+        ],
+        [
+          [
+            "news-ntv-digital-freedom-g02"
+          ],
+          "human_robot_conceptual_editorial",
+          "blue_digital_technology_background",
+          "human_and_robot_hands",
+          [
+            "negative_space"
+          ],
+          "human_agency_versus_ai",
+          "opposed_index_fingertips_glowing_gap",
+          "front_oblique",
+          "large_still_life",
+          "blue_digital_glow",
+          "steel_blue_gray",
+          "none",
+          [],
+          "human and robotic index fingers nearly touching at blue light point; no logo or text"
+        ]
+      ],
+      "accepted_generation": "news-ntv-digital-freedom-g02",
+      "master": {
+        "path": "assets/news/ntv-digital-freedom.webp",
+        "git_blob_sha": "370b708fbb697df7af450df964cb712d777bdc3f",
+        "sha256": "21960d345a530726ddbb21c25306c63b1eb2d60a38313fce768e9f14a249ec85",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 141968,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    },
+    {
+      "sequence": 26,
+      "news_id": "news-ntv-internet-future",
+      "title": "Сотрудник МДИС выступил экспертом на НТВ",
+      "source_urls": [
+        "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
+      ],
+      "expected_asset": "assets/news/ntv-internet-future.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-ntv-internet-future.json",
+      "selected_id": "news-ntv-internet-future-r01-2",
+      "used": [
+        [
+          [
+            "news-ntv-internet-future-r01-2"
+          ],
+          "connected_house_editorial",
+          "residential_building_at_dusk",
+          "illuminated_apartment_facade",
+          [
+            "residents",
+            "connected_devices"
+          ],
+          "internet_in_every_home",
+          "front_facade_grid",
+          "straight_on",
+          "wide_environmental",
+          "warm_window_light",
+          "blue_amber",
+          "none",
+          [],
+          "connected apartments"
+        ],
+        [
+          [
+            "news-ntv-internet-future-g01"
+          ],
+          "connected_house_editorial",
+          "residential_building_at_dusk",
+          "illuminated_apartment_facade",
+          [
+            "residents",
+            "connected_devices"
+          ],
+          "internet_in_every_home",
+          "apartment_facade_with_glowing_network_arcs",
+          "straight_on",
+          "wide_environmental",
+          "warm_window_light",
+          "blue_amber",
+          "none",
+          [],
+          "apartment building with connected illuminated windows"
+        ],
+        [
+          [
+            "news-ntv-internet-future-g02"
+          ],
+          "connected_house_editorial",
+          "futuristic_residential_complex",
+          "futuristic_connected_apartment_facade",
+          [
+            "network_arcs",
+            "city",
+            "train"
+          ],
+          "internet_in_every_home",
+          "futuristic_apartment_facade_with_network_arcs",
+          "straight_on",
+          "wide_environmental",
+          "warm_window_light",
+          "blue_amber",
+          "none",
+          [],
+          "futuristic connected residential complex"
+        ],
+        [
+          [
+            "news-ntv-internet-future-g03"
+          ],
+          "global_connectivity_conceptual_montage",
+          "earth_orbit_and_connected_landscape",
+          "earth_and_global_network",
+          [
+            "satellite",
+            "city",
+            "train",
+            "farmland",
+            "mountains",
+            "cell_tower"
+          ],
+          "internet_everywhere",
+          "earth_horizon_above_connected_landscape",
+          "composite_orbital_and_landscape",
+          "panoramic_wide",
+          "blue_network_glow",
+          "deep_blue_cyan_gold",
+          "none",
+          [],
+          "global network connecting planet, satellite, urban transport and remote rural landscape"
+        ]
+      ],
+      "accepted_generation": "news-ntv-internet-future-g03",
+      "master": {
+        "path": "assets/news/ntv-internet-future.webp",
+        "git_blob_sha": "935601c742a56f646a301ee613b7c0b83dea41a9",
+        "sha256": "8dea284310a549bfe75042bfb2d32bb7f346a32249788669b31f5de7e4023754",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 238052,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    },
+    {
+      "sequence": 27,
+      "news_id": "news-yarovaya-2018",
+      "title": "Закон Яровой вступает в силу",
+      "source_urls": [
+        "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
+      ],
+      "expected_asset": "assets/news/yarovaya-2018.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-yarovaya-2018.json",
+      "selected_id": "news-yarovaya-2018-r01-2",
+      "used": [
+        [
+          [
+            "news-yarovaya-2018-r01-2"
+          ],
+          "data_center_storage_editorial",
+          "large_data_center",
+          "original_phantom_server_foreground",
+          [
+            "receding_server_racks"
+          ],
+          "large_scale_record_storage",
+          "large_foreground_server_and_receding_data_center_racks",
+          "low_three_quarter_aisle",
+          "wide_environmental",
+          "cool_industrial",
+          "blue_graphite",
+          "direct_original_svg_on_foreground_server",
+          [
+            "Phantom"
+          ],
+          "large Phantom server with rows of data center racks receding into distance"
+        ],
+        [
+          [
+            "news-yarovaya-2018-g01"
+          ],
+          "data_center_storage_editorial",
+          "large_data_center",
+          "generated_reference_based_server_foreground",
+          [
+            "receding_server_racks"
+          ],
+          "large_scale_record_storage",
+          "large_foreground_server_and_receding_data_center_racks",
+          "low_three_quarter_aisle",
+          "wide_environmental",
+          "cool_industrial",
+          "blue_graphite",
+          "generated_on_server_front",
+          [
+            "Phantom (generated incorrect)"
+          ],
+          "large reference-based server fitted in rack foreground; blue-lit rows receding to right"
+        ],
+        [
+          [
+            "news-yarovaya-2018-g02"
+          ],
+          "data_center_storage_editorial",
+          "large_data_center",
+          "generated_reference_based_server_foreground",
+          [
+            "receding_server_racks"
+          ],
+          "large_scale_record_storage",
+          "large_foreground_server_and_receding_data_center_racks",
+          "low_three_quarter_aisle",
+          "wide_environmental",
+          "cool_industrial",
+          "blue_graphite",
+          "direct_original_svg_on_foreground_server_window",
+          [
+            "Phantom (original SVG contours; light wordmark adaptation)"
+          ],
+          "large reference-based server fitted in rack foreground; blue-lit rows receding to right"
+        ]
+      ],
+      "accepted_generation": "news-yarovaya-2018-g02",
+      "master": {
+        "path": "assets/news/yarovaya-2018.webp",
+        "git_blob_sha": "06f457eb11e570e46e44c53ed1d0326251b83a21",
+        "sha256": "3be33f07aa727f6bcf0fd2261959dfdaf4a2e85c450badcda624246215d43ddd",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 204244,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    },
+    {
+      "sequence": 28,
+      "news_id": "news-software-registry",
+      "title": "ПО «Фантом» включено в Единый реестр российского ПО",
+      "source_urls": [
+        "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
+      ],
+      "expected_asset": "assets/news/software-registry.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-software-registry.json",
+      "selected_id": "news-software-registry-r01-1",
+      "used": [
+        [
+          [
+            "news-software-registry-r01-1"
+          ],
+          "digital_registry_symbol_editorial",
+          "minimal_light_technology_studio",
+          "transparent_digital_panel",
+          [
+            "green_check"
+          ],
+          "software_registry_inclusion",
+          "single_panel_centered_with_check",
+          "front_oblique",
+          "large_still_life",
+          "soft_studio",
+          "white_blue_green",
+          "direct_original_svg_in_clean_area",
+          [
+            "Phantom"
+          ],
+          "digital software record and check"
+        ],
+        [
+          [
+            "news-software-registry-g01"
+          ],
+          "digital_registry_symbol_editorial",
+          "blue_digital_technology_studio",
+          "transparent_digital_panel",
+          [
+            "green_check",
+            "russian_tricolor_ribbon",
+            "generated_state_emblem",
+            "generated_caption"
+          ],
+          "software_registry_inclusion",
+          "glass_panel_with_brand_and_registry_caption_check_right",
+          "front_oblique",
+          "large_still_life",
+          "blue_neon_glow",
+          "blue_red_white_green",
+          "generated_on_glass_panel",
+          [
+            "Phantom (generated incorrect)"
+          ],
+          "glass panel with generated Phantom mark, registry caption, emblem and green check against tricolor"
+        ],
+        [
+          [
+            "news-software-registry-g02"
+          ],
+          "digital_registry_symbol_editorial",
+          "blue_digital_technology_studio",
+          "transparent_digital_panel",
+          [
+            "green_check",
+            "russian_tricolor_ribbon",
+            "registry_caption"
+          ],
+          "software_registry_inclusion",
+          "glass_panel_with_brand_and_registry_caption_check_right",
+          "front_oblique",
+          "large_still_life",
+          "blue_neon_glow",
+          "blue_red_white_green",
+          "direct_original_svg_on_glass_panel",
+          [
+            "Phantom (original SVG contours; light wordmark adaptation)"
+          ],
+          "glass panel with original Phantom logo, registry caption and green check against tricolor; no emblem"
+        ],
+        [
+          [
+            "news-software-registry-g03"
+          ],
+          "digital_registry_symbol_editorial",
+          "blue_digital_technology_studio",
+          "transparent_digital_panel",
+          [
+            "green_check",
+            "russian_tricolor_ribbon",
+            "registry_caption"
+          ],
+          "software_registry_inclusion",
+          "glass_panel_with_brand_and_registry_caption_check_right",
+          "front_oblique",
+          "large_still_life",
+          "blue_neon_glow",
+          "blue_red_white_green",
+          "generated_on_glass_panel",
+          [
+            "Phantom (reference-based generated; direct overlay not verified)"
+          ],
+          "glass panel with Phantom, left-aligned two-line registry caption, green check and tricolor"
+        ]
+      ],
+      "accepted_generation": "news-software-registry-g03",
+      "master": {
+        "path": "assets/news/software-registry.webp",
+        "git_blob_sha": "cf0de584f5b75c15d02eee25627fa051324f1a6a",
+        "sha256": "5e6c14739ac904d7b48d5d22efb3774d9d1c0074b9834be633c94fb1c69f86ec",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 122388,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    },
+    {
+      "sequence": 29,
+      "news_id": "news-selective-upgrade",
+      "title": "Комплексное обновление селективной системы записи",
+      "source_urls": [
+        "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/"
+      ],
+      "expected_asset": "assets/news/selective-upgrade.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-selective-upgrade.json",
+      "selected_id": "news-selective-upgrade-r01-2",
+      "used": [
+        [
+          [
+            "news-selective-upgrade-r01-2"
+          ],
+          "network_model_editorial",
+          "minimal_architectural_model_studio",
+          "distributed_industrial_site_models",
+          [
+            "thin_connection_lines"
+          ],
+          "distributed_recording_upgrade",
+          "isometric_array_of_sites",
+          "elevated_three_quarter",
+          "wide_still_life",
+          "diffuse_studio",
+          "white_blue_graphite",
+          "optional_original_svg_in_clean_area",
+          [
+            "Phantom"
+          ],
+          "connected industrial site models"
+        ],
+        [
+          [
+            "news-selective-upgrade-g01"
+          ],
+          "network_model_editorial",
+          "minimal_architectural_model_studio",
+          "giant_glass_number_67_and_industrial_site_models",
+          [
+            "thin_connection_lines",
+            "central_building"
+          ],
+          "distributed_recording_upgrade",
+          "large_number_above_central_building_surrounded_by_models",
+          "elevated_three_quarter",
+          "wide_still_life",
+          "diffuse_studio",
+          "white_blue_graphite",
+          "generated_upper_left_and_central_building",
+          [
+            "Phantom (generated reference-based)"
+          ],
+          "large glass 67 above a network of miniature energy sites"
+        ]
+      ],
+      "accepted_generation": "news-selective-upgrade-g01",
+      "master": {
+        "path": "assets/news/selective-upgrade.webp",
+        "git_blob_sha": "e7b5d22bc2676d07f9086922a411426026614c5f",
+        "sha256": "339fd6ddf2f15aac0b325a767e050ce079dbd2e687ce1471dcf919c4a6d00d9b",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 203642,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    },
+    {
+      "sequence": 30,
+      "news_id": "news-rosseti-east-training",
+      "title": "Обучение службы эксплуатации МЭС Востока",
+      "source_urls": [
+        "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
+      ],
+      "expected_asset": "assets/news/rosseti-east-training.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-rosseti-east-training.json",
+      "selected_id": "news-rosseti-east-training-r01-2",
+      "used": [
+        [
+          [
+            "news-rosseti-east-training-r01-2"
+          ],
+          "telephony_migration_editorial",
+          "light_training_workbench",
+          "legacy_and_modern_telephone",
+          [
+            "subtle_light_arrow"
+          ],
+          "migration_to_ip_telephony",
+          "two_generations_of_phones_diagonal",
+          "high_oblique",
+          "large_still_life",
+          "diffuse_daylight",
+          "white_gray_blue",
+          "optional_original_svg_in_clean_area",
+          [
+            "Phantom"
+          ],
+          "telephone generations and migration"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g01"
+          ],
+          "telephony_migration_editorial",
+          "blue_lit_telecom_workspace",
+          "legacy_and_modern_telephone",
+          [
+            "three_glowing_chevrons",
+            "light_trails",
+            "blurred_server_racks"
+          ],
+          "migration_to_ip_telephony",
+          "old_phone_left_modern_phone_right_arrows_between",
+          "high_oblique",
+          "large_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "generated_on_ip_phone_screen",
+          [
+            "Phantom (generated incorrect)"
+          ],
+          "worn analog phone and modern IP phone with glowing transition arrows"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g02"
+          ],
+          "ip_telephony_signal_flow_editorial",
+          "blue_lit_server_room",
+          "three_modern_ip_phones_and_recording_server",
+          [
+            "multiple_glowing_arrows",
+            "data_trails"
+          ],
+          "centralized_recording_of_ip_telephony",
+          "three_phones_left_arrows_converge_right_server",
+          "three_quarter",
+          "wide_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "generated_on_server_front",
+          [
+            "Phantom (generated incorrect)"
+          ],
+          "three IP phones send luminous streams toward a central recording server"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g03"
+          ],
+          "ip_telephony_signal_flow_editorial",
+          "blue_lit_server_room",
+          "three_ip_phones_and_reference_based_ultra_recorder",
+          [
+            "multiple_glowing_arrows",
+            "data_trails"
+          ],
+          "centralized_recording_of_ip_telephony",
+          "three_phones_left_arrows_converge_right_server",
+          "three_quarter",
+          "wide_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "generated_on_ultra_top",
+          [
+            "Phantom (generated incorrect)"
+          ],
+          "three IP phones send luminous arrows to a reference-based Phantom Ultra"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g04"
+          ],
+          "ip_telephony_signal_flow_editorial",
+          "blue_lit_server_room",
+          "three_ip_phones_and_generic_three_unit_rack",
+          [
+            "multiple_glowing_arrows",
+            "data_trails"
+          ],
+          "centralized_recording_of_ip_telephony",
+          "three_phones_left_arrows_converge_right_server",
+          "three_quarter",
+          "wide_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "generated_floor_reflection",
+          [
+            "Phantom (generated incorrect)"
+          ],
+          "three IP phones and arrows to three generic rack units with floor logo"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g05"
+          ],
+          "ip_telephony_signal_flow_editorial",
+          "blue_lit_server_room",
+          "three_ip_phones_and_three_original_ultra_front_panels_in_illustrative_rack",
+          [
+            "multiple_glowing_arrows",
+            "data_trails"
+          ],
+          "centralized_recording_of_ip_telephony",
+          "three_phones_left_arrows_converge_right_server",
+          "three_quarter",
+          "wide_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "original_svg_perspective_glass_floor",
+          [
+            "Phantom (original SVG; light wordmark adaptation)"
+          ],
+          "three IP phones and luminous arrows toward three original Ultra front panels in illustrative rack, original logo under glass"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g06"
+          ],
+          "ip_telephony_signal_flow_editorial",
+          "blue_lit_server_room",
+          "three_generated_reference_based_ultra_units",
+          [
+            "large_floor_mark"
+          ],
+          "centralized_recording_of_ip_telephony",
+          "rack_centered_without_phones",
+          "three_quarter",
+          "wide_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "large_generated_floor_mark",
+          [
+            "Phantom (generated incorrect)"
+          ],
+          "three centered recorder units with oversized floor mark but missing telephones"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g07"
+          ],
+          "ip_telephony_signal_flow_editorial",
+          "blue_lit_server_room",
+          "three_ip_phones_and_three_original_ultra_front_panels_in_illustrative_rack",
+          [
+            "multiple_glowing_arrows",
+            "data_trails"
+          ],
+          "centralized_recording_of_ip_telephony",
+          "three_phones_left_arrows_converge_right_server",
+          "three_quarter",
+          "wide_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "oversized_original_svg_under_floor_perspective_partially_cropped",
+          [
+            "Phantom (original SVG; light wordmark adaptation)"
+          ],
+          "three phones and luminous arrows toward three original Ultra front panels; oversized original Phantom mark beneath glass partially occluded and cropped"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g08"
+          ],
+          "ip_telephony_signal_flow_editorial",
+          "blue_lit_server_room",
+          "three_ip_phones_and_three_reference_based_ultra_units_in_aligned_rack",
+          [
+            "multiple_glowing_arrows",
+            "data_trails"
+          ],
+          "centralized_recording_of_ip_telephony",
+          "three_phones_left_arrows_converge_right_oblique_rack",
+          "three_quarter",
+          "wide_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "oversized_floor_mark_partially_cropped",
+          [
+            "Phantom (reference-based generated; direct SVG overlay not verified)"
+          ],
+          "three IP phones and arrows to three aligned Ultra front panels in rack with oversized floor mark"
+        ],
+        [
+          [
+            "news-rosseti-east-training-g09"
+          ],
+          "ip_telephony_signal_flow_editorial",
+          "blue_lit_server_room",
+          "three_ip_phones_and_three_reference_based_ultra_units_in_aligned_rack",
+          [
+            "multiple_glowing_arrows",
+            "data_trails"
+          ],
+          "centralized_recording_of_ip_telephony",
+          "three_phones_left_arrows_converge_right_front_aligned_rack",
+          "three_quarter",
+          "wide_still_life",
+          "cool_blue_industrial",
+          "blue_graphite",
+          "oversized_floor_mark_partially_cropped",
+          [
+            "Phantom (reference-based generated; direct SVG overlay not verified)"
+          ],
+          "three IP phones and arrows to three aligned Ultra front panels in rack with oversized floor mark"
+        ]
+      ],
+      "accepted_generation": "news-rosseti-east-training-g09",
+      "master": {
+        "path": "assets/news/rosseti-east-training.webp",
+        "git_blob_sha": "a7396006e1f438bafa15842c54b3689f33e990de",
+        "sha256": "b428be53b282939786b46c62e9eaa64d53fcfb5d803bc1f7f65aab0382dd9dd1",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 210066,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    },
+    {
+      "sequence": 31,
+      "news_id": "news-leningrad-npp2",
+      "title": "Поставка станции записи на Ленинградскую АЭС-2",
+      "source_urls": [
+        "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/"
+      ],
+      "expected_asset": "assets/news/leningrad-npp2.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-leningrad-npp2.json",
+      "selected_id": "news-leningrad-npp2-r01-2",
+      "used": [
+        [
+          [
+            "news-leningrad-npp2-r01-2"
+          ],
+          "radio_docking_editorial",
+          "illustrative_fire_service_room_with_photo",
+          "portable_radio_in_charging_dock",
+          [
+            "verified_plant_photo",
+            "shelf"
+          ],
+          "ready_for_operational_communication",
+          "radio_dock_close_foreground_photo_in_rear_panel",
+          "eye_level_close",
+          "close",
+          "soft_indoor",
+          "gray_red_blue",
+          "clean_margin_original_svg",
+          [
+            "МДИС"
+          ],
+          "stationary radio dock with plant photo"
+        ],
+        [
+          [
+            "news-leningrad-npp2-g01"
+          ],
+          "radio_docking_editorial",
+          "illustrative_fire_service_room_with_generated_plant_view",
+          "portable_radio_in_charging_dock",
+          [
+            "reference_based_plant_view",
+            "binders",
+            "branding_strip"
+          ],
+          "ready_for_operational_communication",
+          "radio_left_foreground_window_plant_background_brand_strip_lower_right",
+          "front_three_quarter",
+          "medium_environmental",
+          "natural_daylight",
+          "cool_gray_red",
+          "generated_on_radio_and_bottom_right_strip",
+          [
+            "Phantom (generated)",
+            "МДИС (generated)"
+          ],
+          "radio in dock before reference-based plant window; generated logos on radio and lower right strip"
+        ],
+        [
+          [
+            "news-leningrad-npp2-g02"
+          ],
+          "radio_docking_editorial",
+          "illustrative_fire_service_room_with_generated_plant_view",
+          "portable_radio_in_charging_dock",
+          [
+            "reference_based_plant_view",
+            "binders",
+            "branding_strip"
+          ],
+          "ready_for_operational_communication",
+          "radio_left_foreground_window_plant_background_brand_strip_lower_right",
+          "front_three_quarter",
+          "medium_environmental",
+          "natural_daylight",
+          "cool_gray_red",
+          "generated_bottom_right_strip_only",
+          [
+            "Phantom (generated)",
+            "МДИС (generated)"
+          ],
+          "unbranded radio in dock before reference-based plant window; generated logos on lower right strip"
+        ]
+      ],
+      "accepted_generation": "news-leningrad-npp2-g02",
+      "master": {
+        "path": "assets/news/leningrad-npp2.webp",
+        "git_blob_sha": "88d9783c518f08852001cbaf1363a6f51e7de042",
+        "sha256": "4c56fca80089f9cfb2903444683635a55f682b424d33b83e1589eb6df316c7cb",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 134552,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    },
+    {
+      "sequence": 32,
+      "news_id": "news-kudankulam-spares",
+      "title": "Поставка ЗИП на АЭС «Куданкулам»",
+      "source_urls": [
+        "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
+      ],
+      "expected_asset": "assets/news/kudankulam-spares.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-kudankulam-spares.json",
+      "selected_id": "news-kudankulam-spares-r01-3",
+      "used": [
+        [
+          [
+            "news-kudankulam-spares-r01-3"
+          ],
+          "bilateral_supply_editorial",
+          "neutral_logistics_display",
+          "small_russia_india_flag_cards_and_package",
+          [
+            "verified_plant_photo"
+          ],
+          "international_spares_supply",
+          "small_flags_and_package_below_wide_photo",
+          "front_eye_level",
+          "medium_wide",
+          "natural_soft",
+          "white_saffron_green_blue",
+          "clean_margin_original_svgs",
+          [
+            "Phantom",
+            "МДИС"
+          ],
+          "country flag cards and package beneath plant photo"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g01"
+          ],
+          "bilateral_supply_editorial",
+          "reference_based_coastal_plant_montage",
+          "desk_flags_and_spare_parts_packaging",
+          [
+            "reference_based_plant_view",
+            "cartons",
+            "antistatic_pouch",
+            "bubble_wrap",
+            "industrial_case"
+          ],
+          "international_spares_supply",
+          "flags_left_packaging_foreground_plant_rear_upper_logo_banner",
+          "front_eye_level",
+          "medium_wide",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_upper_left",
+          [
+            "Phantom (incorrect generated)",
+            "МДИС (incorrect generated)"
+          ],
+          "desk flags and packaged spares in front of reference-based coastal plant, incorrect generated upper logos"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g02"
+          ],
+          "container_shipping_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_shipping_containers",
+          [
+            "reference_based_plant_view",
+            "waterfront"
+          ],
+          "international_spares_supply",
+          "flags_foreground_three_isolated_containers_middle_plant_background",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_top_banner_and_containers",
+          [
+            "Phantom (incorrect generated)"
+          ],
+          "windblown national flags, container shipment metaphor, coastal plant view; flags_foreground_three_isolated_containers_middle_plant_background"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g03"
+          ],
+          "container_shipping_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_shipping_containers",
+          [
+            "reference_based_plant_view",
+            "waterfront"
+          ],
+          "international_spares_supply",
+          "flags_left_large_container_field_lower_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (incorrect generated)"
+          ],
+          "windblown national flags, container shipment metaphor, coastal plant view; flags_left_large_container_field_lower_plant_rear"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g04"
+          ],
+          "container_shipping_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_shipping_containers",
+          [
+            "reference_based_plant_view",
+            "waterfront"
+          ],
+          "international_spares_supply",
+          "flags_left_three_visible_containers_cropped_lower_left_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (incorrect generated)"
+          ],
+          "windblown national flags, container shipment metaphor, coastal plant view; flags_left_three_visible_containers_cropped_lower_left_plant_rear"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g05"
+          ],
+          "container_shipping_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_shipping_containers",
+          [
+            "reference_based_plant_view",
+            "waterfront"
+          ],
+          "international_spares_supply",
+          "flags_left_three_visible_containers_cropped_lower_left_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "perspective_painted_light_panel_main_container_and_two_original_red_symbols",
+          [
+            "Phantom (original SVG direct composite)"
+          ],
+          "windblown flags above three cropped visible containers with original perspective-corrected marks; coastal plant backdrop"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g06"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_full_barge_horizontal_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_full_barge_horizontal_plant_rear"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g07"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_full_barge_horizontal_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "original_svg_perspective_container_marks",
+          [
+            "Phantom (original SVG direct composite; light wordmark adaptation)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_full_barge_horizontal_plant_rear"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g08"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_full_barge_horizontal_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_full_barge_horizontal_plant_rear"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g09"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_barge_shifted_right_cropped_two_containers_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_barge_shifted_right_cropped_two_containers_plant_rear"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g10"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_barge_shifted_right_2_5_containers_raised_shore",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_reference_based_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_barge_shifted_right_2_5_containers_raised_shore"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g11"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_barge_shifted_right_2_5_containers_shared_water_plane",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_reference_based_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_barge_shifted_right_2_5_containers_shared_water_plane"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g12"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_plant_center_left_diagonal_barge_right_visible_wheelhouse",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_plant_center_left_diagonal_barge_right_visible_wheelhouse"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g13"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g14"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "original_svg_perspective_container_marks",
+          [
+            "Phantom (original SVG direct composite; light wordmark adaptation)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers"
+        ]
+      ],
+      "accepted_generation": "news-kudankulam-spares-g14",
+      "master": {
+        "path": "assets/news/kudankulam-spares.webp",
+        "git_blob_sha": "eec17e8907d85e10a0d5f4346785648c9efe610c",
+        "sha256": "cfc87a877cbef0d0ecd676b0d3f29e39d4b69b0c373d706f651b3023ed07c9bf",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 238962,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    },
+    {
+      "sequence": 33,
+      "news_id": "news-mosenergo-history",
+      "title": "Более пяти лет эксплуатации «Фантома» в «Мосэнерго»",
+      "source_urls": [
+        "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
+      ],
+      "expected_asset": "assets/news/mosenergo-history.webp",
+      "status": "approved",
+      "history": "docs/page-audits/news/image-history/news-mosenergo-history.json",
+      "selected_id": "news-mosenergo-history-r01-4",
+      "used": [
+        [
+          [
+            "news-mosenergo-history-r01-4"
+          ],
+          "metal_duration_number_editorial",
+          "neutral_exhibition_space_with_plant_photo",
+          "large_matte_metal_five_plus",
+          [
+            "verified_plant_photo"
+          ],
+          "more_than_five_years_of_operation",
+          "duration_number_foreground_plant_photo_rear",
+          "low_three_quarter",
+          "medium_wide",
+          "directional_daylight",
+          "steel_blue_gray",
+          "clean_margin_original_svg",
+          [
+            "Phantom"
+          ],
+          "metal five plus and real plant photograph"
+        ],
+        [
+          [
+            "news-mosenergo-history-g01"
+          ],
+          "metal_duration_number_editorial",
+          "reference_based_thermal_power_plant_terrace",
+          "large_matte_metal_five_plus",
+          [
+            "reference_based_thermal_power_plant_view",
+            "pipes",
+            "cooling_towers"
+          ],
+          "more_than_five_years_of_operation",
+          "large_metal_five_plus_left_plant_background_upper_right_logo",
+          "low_three_quarter",
+          "wide_environmental",
+          "natural_daylight",
+          "steel_blue_gray",
+          "generated_upper_right",
+          [
+            "Phantom (generated reference-based)"
+          ],
+          "large brushed-metal 5+ on terrace, reference-based thermal plant, Phantom upper right"
+        ],
+        [
+          [
+            "news-mosenergo-history-g02"
+          ],
+          "metal_duration_number_editorial",
+          "reference_based_thermal_power_plant_terrace",
+          "large_matte_metal_five_plus",
+          [
+            "reference_based_thermal_power_plant_view",
+            "pipes",
+            "cooling_towers"
+          ],
+          "more_than_five_years_of_operation",
+          "large_metal_five_plus_left_plant_background_upper_right_logo",
+          "low_three_quarter",
+          "wide_environmental",
+          "natural_daylight",
+          "steel_blue_gray",
+          "original_svg_direct_upper_right",
+          [
+            "Phantom (original SVG direct composite)"
+          ],
+          "large brushed-metal 5+ on terrace, reference-based thermal plant, Phantom upper right"
+        ]
+      ],
+      "accepted_generation": "news-mosenergo-history-g02",
+      "master": {
+        "path": "assets/news/mosenergo-history.webp",
+        "git_blob_sha": "846163362354393a8097c51d5b7f6f06b7eef941",
+        "sha256": "f54545149b194fd710262d7c40504d50a8f804167655dc0a80b72e01f8f690f0",
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 214602,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+      }
+    }
+  ]
+}

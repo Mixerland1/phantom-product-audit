@@ -1,0 +1,340 @@
+{
+  "news_id": "news-dgk-training",
+  "sequence": 22,
+  "title": "Выездной практикум для Дальневосточной генерирующей компании",
+  "source_urls": [
+    "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
+  ],
+  "expected_asset": "assets/news/dgk-training.webp",
+  "status": "approved",
+  "rounds": [
+    {
+      "round_id": "news-dgk-training-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/",
+        "verified_at": "2026-12-04",
+        "summary": "21–22 сентября 2021 года МДИС провела выездной тренинг для специалистов АО «Дальневосточной генерирующей компании»: теория архитектуры и функций МЦКРС «Фантом», практика установки и ввода в промышленную эксплуатацию, вручение сертификатов об успешном прохождении курса. Конкретная площадка и модель оборудования не указаны."
+      },
+      "ideas": [
+        {
+          "id": "news-dgk-training-r01-1",
+          "number": 1,
+          "title": "Выездной тренинг",
+          "concept": "Светлая учебная аудитория: инструктор объясняет материал группе из 4–5 инженеров, вид со спины участников. На свободном участке экрана – оригинальный логотип Phantom, без вымышленного интерфейса.",
+          "fingerprint": {
+            "scene_type": "group_training_editorial",
+            "environment": "illustrative_training_classroom",
+            "main_subject": "instructor_and_group_of_engineers",
+            "secondary_subjects": [
+              "presentation_screen"
+            ],
+            "metaphor": "knowledge_transfer_in_group",
+            "composition": "instructor_front_participants_foreground",
+            "camera_angle": "rear_eye_level",
+            "shot_scale": "wide_environmental",
+            "lighting": "soft_daylight",
+            "palette": "neutral_white_blue",
+            "logo_placement": "screen_clean_field",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "instructor teaching small group"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N17: группа и обучение, не диспетчерская.",
+          "risk": "Постановочная иллюстрация, не документальное фото участников или фактического помещения. Не имитировать документ, интерфейс или неизвестную модель оборудования."
+        },
+        {
+          "id": "news-dgk-training-r01-2",
+          "number": 2,
+          "title": "Практическое занятие",
+          "concept": "Крупный план рук обучающегося, подключающего кабель к оборудованию под руководством инструктора. Использовать настоящий исходник оборудования Phantom либо нейтральное вспомогательное оборудование без ложной идентификации.",
+          "fingerprint": {
+            "scene_type": "hands_on_training_editorial",
+            "environment": "illustrative_training_bench",
+            "main_subject": "hands_connecting_cable",
+            "secondary_subjects": [
+              "instructor_hand",
+              "equipment"
+            ],
+            "metaphor": "learning_by_doing",
+            "composition": "hands_and_connection_foreground",
+            "camera_angle": "high_oblique",
+            "shot_scale": "detail_close",
+            "lighting": "soft_workbench_light",
+            "palette": "neutral_graphite",
+            "logo_placement": "clear_margin_if_used",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "hands-on equipment training"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N19: обучение и жест, не статичные платы; не N07: нет лупы.",
+          "risk": "Постановочная иллюстрация, не документальное фото участников или фактического помещения. Не имитировать документ, интерфейс или неизвестную модель оборудования."
+        },
+        {
+          "id": "news-dgk-training-r01-3",
+          "number": 3,
+          "title": "Сертификат об обучении",
+          "concept": "Два человека обмениваются папкой с сертификатом после практикума. На обложке – оригинальный логотип МДИС. Без вымышленных фамилий, печатей и содержания документа.",
+          "fingerprint": {
+            "scene_type": "course_certificate_handover",
+            "environment": "illustrative_training_room",
+            "main_subject": "hands_handing_over_certificate_folder",
+            "secondary_subjects": [
+              "two_people"
+            ],
+            "metaphor": "successful_training_completion",
+            "composition": "folder_center_two_participants",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "medium_close",
+            "lighting": "natural_daylight",
+            "palette": "neutral_warm",
+            "logo_placement": "folder_cover",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "course completion handover"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N02: вручение после обучения, не реестр; не N16: папка, а не фотоальбом.",
+          "risk": "Постановочная иллюстрация, не документальное фото участников или фактического помещения. Не имитировать документ, интерфейс или неизвестную модель оборудования."
+        },
+        {
+          "id": "news-dgk-training-r01-4",
+          "number": 4,
+          "title": "Конспект инженера",
+          "concept": "Вид сверху: раскрытый блокнот с нейтральными заметками без читаемого текста, ручка и стационарный телефон. Оригинальный Phantom на чистом поле. Акцент на учебной подготовке по записи переговоров.",
+          "fingerprint": {
+            "scene_type": "training_notebook_still_life",
+            "environment": "light_training_desk",
+            "main_subject": "open_notebook_and_pen",
+            "secondary_subjects": [
+              "desk_phone"
+            ],
+            "metaphor": "technical_training_notes",
+            "composition": "asymmetric_top_down_layout",
+            "camera_angle": "overhead",
+            "shot_scale": "tabletop_medium",
+            "lighting": "soft_daylight",
+            "palette": "paper_blue_gray",
+            "logo_placement": "clean_margin",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "engineer notes with phone"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N16: учебные записи, не разворот фотографий; не N05: не сравнение устройств.",
+          "risk": "Постановочная иллюстрация, не документальное фото участников или фактического помещения. Не имитировать документ, интерфейс или неизвестную модель оборудования."
+        },
+        {
+          "id": "news-dgk-training-r01-5",
+          "number": 5,
+          "title": "Наставник рядом",
+          "concept": "Два специалиста за одним рабочим местом: опытный инженер объясняет коллеге практический шаг, оба смотрят на монитор. Крупный план лиц и жеста. На свободном поле – оригинальный Phantom.",
+          "fingerprint": {
+            "scene_type": "mentoring_portrait_editorial",
+            "environment": "illustrative_training_workspace",
+            "main_subject": "two_engineers_in_conversation",
+            "secondary_subjects": [
+              "monitor"
+            ],
+            "metaphor": "individual_practical_mentoring",
+            "composition": "two_profiles_and_gesture",
+            "camera_angle": "side_profile",
+            "shot_scale": "medium_portrait",
+            "lighting": "window_daylight",
+            "palette": "cool_neutral",
+            "logo_placement": "clear_side_margin",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "mentor guiding colleague"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не вариант 1: личный диалог вместо лекции; не N01: люди и обучение вместо интерфейса записи.",
+          "risk": "Постановочная иллюстрация, не документальное фото участников или фактического помещения. Не имитировать документ, интерфейс или неизвестную модель оборудования."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-dgk-training-r01",
+    "number": 1,
+    "idea_id": "news-dgk-training-r01-1",
+    "fingerprint": {
+      "scene_type": "group_training_editorial",
+      "environment": "illustrative_training_classroom",
+      "main_subject": "instructor_and_group_of_engineers",
+      "secondary_subjects": [
+        "presentation_screen"
+      ],
+      "metaphor": "knowledge_transfer_in_group",
+      "composition": "instructor_front_participants_foreground",
+      "camera_angle": "rear_eye_level",
+      "shot_scale": "wide_environmental",
+      "lighting": "soft_daylight",
+      "palette": "neutral_white_blue",
+      "logo_placement": "screen_clean_field",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "instructor teaching small group"
+    }
+  },
+  "generations": [
+    {
+      "id": "news-dgk-training-g01",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "group_training_editorial",
+        "environment": "illustrative_training_classroom",
+        "main_subject": "instructor_and_group_of_engineers",
+        "secondary_subjects": [
+          "presentation_screen"
+        ],
+        "metaphor": "knowledge_transfer_in_group",
+        "composition": "instructor_front_participants_foreground",
+        "camera_angle": "rear_eye_level",
+        "shot_scale": "medium_environmental",
+        "lighting": "soft_daylight",
+        "palette": "neutral_white_blue",
+        "logo_placement": "screen_center_generated",
+        "logo_entities": [
+          "Phantom (generated approximation)"
+        ],
+        "visual_formula": "instructor teaching small group before large screen"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000e9908210907e87114ac8224b",
+        "generation_id": "5364579b-644c-447a-a4c8-467a6a3d9a9e",
+        "filename": "корпоративный_тренинг_с_логотипом_phantom.png"
+      },
+      "review": "Owner requested more spacious classroom, more people, larger modern screen and technological background behind the logo. Generated mark, no verified direct overlay.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "LOGO_QA_FAIL"
+        }
+      ]
+    },
+    {
+      "id": "news-dgk-training-g02",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "group_training_editorial",
+        "environment": "illustrative_spacious_modern_training_classroom",
+        "main_subject": "instructor_and_larger_group_of_engineers",
+        "secondary_subjects": [
+          "large_modern_presentation_screen",
+          "technological_screen_background",
+          "laptops"
+        ],
+        "metaphor": "knowledge_transfer_in_group",
+        "composition": "instructor_front_participants_foreground",
+        "camera_angle": "rear_eye_level",
+        "shot_scale": "wide_environmental",
+        "lighting": "soft_daylight",
+        "palette": "neutral_white_blue",
+        "logo_placement": "screen_center_generated",
+        "logo_entities": [
+          "Phantom (generated approximation)"
+        ],
+        "visual_formula": "wide modern training room, larger audience and technological presentation background"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000017588210940abf65a4c9feda",
+        "generation_id": "1a0375f0-7e58-4574-86ff-2d0334ebc6f1",
+        "filename": "корпоративное_обучение_у_экрана_phantom.png",
+        "sha256": "feeb3568764d5bc204936d793fb8c1ef272c588a24c6f8e701b783ab44defd2e",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 2441540
+      },
+      "review": "Owner explicitly accepted: «да, берем, финализируем сессию. дай промпт для продолжения в новом чате». Preserve displayed frame. Illustrative training scene, not actual photo of DGK participants. Logo generated, direct original compositing not verified.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS"
+        }
+      ]
+    }
+  ],
+  "approved_asset": {
+    "path": "assets/news/dgk-training.webp",
+    "accepted_generation": "news-dgk-training-g02",
+    "owner_acceptance": "да, берем, финализируем сессию. дай промпт для продолжения в новом чате",
+    "sha256": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
+    "width": 1599,
+    "height": 900,
+    "byte_size": 231782,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "c413cfa5ab251fa0883d3bd981cf6cba4a65ce16",
+    "sha256_if_available": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
+    "alt": "Иллюстрация технического практикума: преподаватель, аудитория инженеров и презентационный экран",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
+  "similarity_review": {
+    "checked_fingerprints": 81,
+    "method": "comparison against compact used fingerprints; group classroom, practical hands-on, certificate handover, study notes, mentoring portrait separated by subject and composition",
+    "nearest": "N17 workstation without training, N19 boards without human action, N16 album without study notes; no reuse of prior central metaphor and subject.",
+    "visual_thumbnail_check": "not performed; ideas only"
+  },
+  "updated_at": "2026-12-05",
+  "pending_asset": {
+    "path": "assets/news/dgk-training.webp",
+    "accepted_generation": "news-dgk-training-g02",
+    "owner_acceptance": "да, берем, финализируем сессию. дай промпт для продолжения в новом чате",
+    "sha256": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
+    "width": 1599,
+    "height": 900,
+    "byte_size": 231782,
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: Phantom logo generated; direct original SVG overlay not verified. Preserve accepted image."
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "news_id": "news-mosenergo-history",
+  "sequence": 33,
+  "title": "Более пяти лет эксплуатации «Фантома» в «Мосэнерго»",
+  "source_urls": [
+    "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
+  ],
+  "expected_asset": "assets/news/mosenergo-history.webp",
+  "status": "approved",
+  "rounds": [
+    {
+      "round_id": "news-mosenergo-history-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_url": "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/",
+        "facts": "Системы регистрации диспетчерских переговоров «Фантом» более пяти лет эксплуатируются на ТЭЦ и других предприятиях Мосэнерго; оборудование отвечает требованиям эксплуатации в энергетике и промышленности. Конкретные ТЭЦ, модели, непрерывность и дата начала не указаны.",
+        "photo": {
+          "page_url": "https://commons.wikimedia.org/wiki/File:ТЭЦ-27.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/ТЭЦ-27.jpg",
+          "credit": "ПАО «Мосэнерго»/Анна Самарина",
+          "rights": "CC BY-SA 3.0, attribution and share-alike required for adaptation",
+          "usage": "illustrative photo of a real Mosenergo branch, not evidence of Phantom at that specific station"
+        }
+      },
+      "ideas": [
+        {
+          "id": "news-mosenergo-history-r01-1",
+          "number": 1,
+          "title": "Пять лет – один ритм",
+          "concept": "Большие аналоговые настенные часы на фоне реальной фотографии ТЭЦ Мосэнерго. Вместо повторения цифр – ровная тонкая звуковая дорожка на нейтральной поверхности, как символ многолетней записи. Оригинальный Phantom в свободной области.",
+          "fingerprint": {
+            "scene_type": "industrial_clock_editorial",
+            "environment": "neutral_industrial_wall_with_plant_photo",
+            "main_subject": "large_analog_wall_clock",
+            "secondary_subjects": [
+              "verified_plant_photo",
+              "subtle_audio_trace"
+            ],
+            "metaphor": "long_term_operational_recording",
+            "composition": "clock_off_center_large_plant_photo",
+            "camera_angle": "straight_on",
+            "shot_scale": "medium_environmental",
+            "lighting": "soft_daylight",
+            "palette": "silver_blue_gray",
+            "logo_placement": "clean_margin_original_svg",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "industrial clock and subtle recording trace with plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №9: не песочные часы и не пробный период; постоянная эксплуатация.",
+          "risk": "Editorial metaphor; source does not identify specific CHP plant, model or uninterrupted uptime. Plant photo CC BY-SA 3.0 with attribution and compatible license for adaptation; no claim of actual installation at pictured station."
+        },
+        {
+          "id": "news-mosenergo-history-r01-2",
+          "number": 2,
+          "title": "Через все сезоны",
+          "concept": "Единая панорамная композиция ТЭЦ с плавной сменой четырёх сезонов слева направо, одна и та же архитектура, без деления на карточки. Оригинальный Phantom в светлом небе.",
+          "fingerprint": {
+            "scene_type": "seasonal_time_montage",
+            "environment": "verified_plant_photo_seasonal_interpretation",
+            "main_subject": "single_plant_across_four_seasons",
+            "secondary_subjects": [
+              "seasonal_trees",
+              "sky"
+            ],
+            "metaphor": "enduring_operation_across_seasons",
+            "composition": "continuous_landscape_season_transition",
+            "camera_angle": "wide_exterior_view",
+            "shot_scale": "panoramic_wide",
+            "lighting": "seasonal_daylight",
+            "palette": "cool_warm_seasonal",
+            "logo_placement": "clean_sky_original_svg",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "one plant across seasonal transitions"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №10: смена времени, а не отраслевой пейзаж; не №23: нет города с сетью и флагов.",
+          "risk": "Editorial metaphor; source does not identify specific CHP plant, model or uninterrupted uptime. Plant photo CC BY-SA 3.0 with attribution and compatible license for adaptation; no claim of actual installation at pictured station."
+        },
+        {
+          "id": "news-mosenergo-history-r01-3",
+          "number": 3,
+          "title": "Пять лет на рабочем месте",
+          "concept": "Оригинальный корпус Phantom Pro level 6 на светлой нейтральной рабочей поверхности, рядом скромный перекидной календарь без даты и цифр; позади подлинная фотография ТЭЦ. Логотип МДИС на свободной поверхности.",
+          "fingerprint": {
+            "scene_type": "recorder_calendar_editorial",
+            "environment": "neutral_workbench_with_plant_photo",
+            "main_subject": "original_recorder_and_blank_flip_calendar",
+            "secondary_subjects": [
+              "verified_plant_photo"
+            ],
+            "metaphor": "proven_long_term_service",
+            "composition": "recorder_and_calendar_side_by_side_photo_rear",
+            "camera_angle": "front_three_quarter",
+            "shot_scale": "medium_still_life",
+            "lighting": "diffuse_daylight",
+            "palette": "neutral_gray_blue",
+            "logo_placement": "clean_margin_original_svg",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "original recorder and calendar before plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №27: не стойка и не хранение большого объёма; не №31: нет рации. Модель иллюстративна.",
+          "risk": "Editorial metaphor; source does not identify specific CHP plant, model or uninterrupted uptime. Plant photo CC BY-SA 3.0 with attribution and compatible license for adaptation; no claim of actual installation at pictured station."
+        },
+        {
+          "id": "news-mosenergo-history-r01-4",
+          "number": 4,
+          "title": "Энергия без перерывов",
+          "concept": "Крупная цифра 5 из матового металла как самостоятельный предмет на переднем плане, знак «+» рядом; за ней фото ТЭЦ. Цифры не перекрывают станцию. Оригинальный Phantom отдельно в свободной области.",
+          "fingerprint": {
+            "scene_type": "metal_duration_number_editorial",
+            "environment": "neutral_exhibition_space_with_plant_photo",
+            "main_subject": "large_matte_metal_five_plus",
+            "secondary_subjects": [
+              "verified_plant_photo"
+            ],
+            "metaphor": "more_than_five_years_of_operation",
+            "composition": "duration_number_foreground_plant_photo_rear",
+            "camera_angle": "low_three_quarter",
+            "shot_scale": "medium_wide",
+            "lighting": "directional_daylight",
+            "palette": "steel_blue_gray",
+            "logo_placement": "clean_margin_original_svg",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "metal five plus and real plant photograph"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №29: не распределённая сеть или модели; число обозначает срок, не количество объектов.",
+          "risk": "Editorial metaphor; source does not identify specific CHP plant, model or uninterrupted uptime. Plant photo CC BY-SA 3.0 with attribution and compatible license for adaptation; no claim of actual installation at pictured station."
+        },
+        {
+          "id": "news-mosenergo-history-r01-5",
+          "number": 5,
+          "title": "Следы времени",
+          "concept": "Крупный план стопки пяти слегка разновременных нейтральных технических журналов на столе, поверх – закрытый шестой журнал, рядом фотография ТЭЦ. Без текстов, без вымышленных эксплуатационных данных. Оригинальные Phantom и МДИС в свободной части.",
+          "fingerprint": {
+            "scene_type": "maintenance_log_archive_editorial",
+            "environment": "neutral_engineering_desk",
+            "main_subject": "stack_of_closed_technical_logbooks",
+            "secondary_subjects": [
+              "verified_plant_photo"
+            ],
+            "metaphor": "documented_long_term_operation",
+            "composition": "stacked_logbooks_beside_large_photo",
+            "camera_angle": "high_oblique",
+            "shot_scale": "large_still_life",
+            "lighting": "soft_indoor",
+            "palette": "warm_gray_blue",
+            "logo_placement": "clean_margin_original_svgs",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "five closed technical journals plus another and real plant photo"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct SVG overlay only"
+            }
+          ],
+          "differentiation": "Не №2: не карточка в каталоге и не включение в реестр; не №16: не раскрытый фотоальбом.",
+          "risk": "Editorial metaphor; source does not identify specific CHP plant, model or uninterrupted uptime. Plant photo CC BY-SA 3.0 with attribution and compatible license for adaptation; no claim of actual installation at pictured station."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-mosenergo-history-r01",
+    "number": 4,
+    "idea_id": "news-mosenergo-history-r01-4",
+    "fingerprint": {
+      "scene_type": "metal_duration_number_editorial",
+      "environment": "neutral_exhibition_space_with_plant_photo",
+      "main_subject": "large_matte_metal_five_plus",
+      "secondary_subjects": [
+        "verified_plant_photo"
+      ],
+      "metaphor": "more_than_five_years_of_operation",
+      "composition": "duration_number_foreground_plant_photo_rear",
+      "camera_angle": "low_three_quarter",
+      "shot_scale": "medium_wide",
+      "lighting": "directional_daylight",
+      "palette": "steel_blue_gray",
+      "logo_placement": "clean_margin_original_svg",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "metal five plus and real plant photograph"
+    },
+    "owner_note": "4"
+  },
+  "generations": [
+    {
+      "id": "news-mosenergo-history-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "metal_duration_number_editorial",
+        "environment": "reference_based_thermal_power_plant_terrace",
+        "main_subject": "large_matte_metal_five_plus",
+        "secondary_subjects": [
+          "reference_based_thermal_power_plant_view",
+          "pipes",
+          "cooling_towers"
+        ],
+        "metaphor": "more_than_five_years_of_operation",
+        "composition": "large_metal_five_plus_left_plant_background_upper_right_logo",
+        "camera_angle": "low_three_quarter",
+        "shot_scale": "wide_environmental",
+        "lighting": "natural_daylight",
+        "palette": "steel_blue_gray",
+        "logo_placement": "generated_upper_right",
+        "logo_entities": [
+          "Phantom (generated reference-based)"
+        ],
+        "visual_formula": "large brushed-metal 5+ on terrace, reference-based thermal plant, Phantom upper right"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000040082108c363048a9eb07ea",
+        "generation_id": "d4dc59ad-a788-458b-b58f-3fcdf523025c",
+        "filename": "промышленная_сцена_с_металлическим_5.png",
+        "sha256": "a0fce2adf73693145828cc039876e6e0b37f1d35cf6edb9b306e3b071027795f",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Visible composition shown; user agreed to correction of generated Phantom logo and requested next-work prompt. Exact corrected final not separately accepted.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL",
+        "site": "illustrative reference-based plant; not verified direct photo"
+      }
+    },
+    {
+      "id": "news-mosenergo-history-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "metal_duration_number_editorial",
+        "environment": "reference_based_thermal_power_plant_terrace",
+        "main_subject": "large_matte_metal_five_plus",
+        "secondary_subjects": [
+          "reference_based_thermal_power_plant_view",
+          "pipes",
+          "cooling_towers"
+        ],
+        "metaphor": "more_than_five_years_of_operation",
+        "composition": "large_metal_five_plus_left_plant_background_upper_right_logo",
+        "camera_angle": "low_three_quarter",
+        "shot_scale": "wide_environmental",
+        "lighting": "natural_daylight",
+        "palette": "steel_blue_gray",
+        "logo_placement": "original_svg_direct_upper_right",
+        "logo_entities": [
+          "Phantom (original SVG direct composite)"
+        ],
+        "visual_formula": "large brushed-metal 5+ on terrace, reference-based thermal plant, Phantom upper right"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000008b248210949150e84d83279a",
+        "filename": "mosenergo-33-original-logo.png",
+        "sha256": "4c0c393b7f86ecd461c8db7e81deb610496d3760f872a97e1e48e62370afdbc1",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "User authorized logo-only correction. Removed generated logo by local sky reconstruction and composited original SVG, preserving all pixels outside bounding box x1179..1625 y38..163. Final visual confirmation pending. Final owner acceptance explicitly received 2026-12-05. Exact master SHA-256 matched.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "46d4cc0ff8861473b68288b3a0e826acb24f9df9",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "render original SVG (CRLF normalized to LF with verified hash) via CairoSVG at 440 px width; alpha composite at (1187,43); original colors",
+          "placement_region": "upper right sky",
+          "output_verification": "visual preview inspected; pixel differences confined to logo region",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "qa": {
+        "branding": "LOGO_QA_PASS",
+        "site": "illustrative reference-based plant; not direct photo and not specific installation evidence",
+        "composition": "Owner accepted final g02 on 2026-12-05."
+      }
+    }
+  ],
+  "approved_asset": {
+    "path": "assets/news/mosenergo-history.webp",
+    "accepted_generation": "news-mosenergo-history-g02",
+    "owner_acceptance": "подтверждаю",
+    "sha256": "f54545149b194fd710262d7c40504d50a8f804167655dc0a80b72e01f8f690f0",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 214602,
+    "transfer_status": "remote_blob_verified",
+    "alt": "Металлическая композиция «5+» на фоне иллюстративного вида теплоэлектростанции с логотипом Phantom",
+    "note": "Кадр g02 принят после точного наложения оригинального SVG. Референсный вид станции не является документальной фотографией; права и условия использования внешнего фото проверить отдельно.",
+    "git_blob_sha": "846163362354393a8097c51d5b7f6f06b7eef941",
+    "sha256_if_available": "f54545149b194fd710262d7c40504d50a8f804167655dc0a80b72e01f8f690f0",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
+  "similarity_review": [
+    {
+      "round_id": "news-mosenergo-history-r01",
+      "checked_fingerprints": 136,
+      "comparisons": [
+        {
+          "idea_id": "news-mosenergo-history-r01-1",
+          "checked": 136,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 12,
+              "ids": [
+                "news-novovoronezh-npp-r01-5"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 12,
+              "ids": [
+                "news-novovoronezh-npp-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №9: не песочные часы и не пробный период; постоянная эксплуатация."
+        },
+        {
+          "idea_id": "news-mosenergo-history-r01-2",
+          "checked": 136,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 10,
+              "ids": [
+                "news-rosseti-northwest-r01-2"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 10,
+              "ids": [
+                "news-rosseti-northwest-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №10: смена времени, а не отраслевой пейзаж; не №23: нет города с сетью и флагов."
+        },
+        {
+          "idea_id": "news-mosenergo-history-r01-3",
+          "checked": 136,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-g01"
+              ],
+              "matches": [
+                "camera_angle"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-g02"
+              ],
+              "matches": [
+                "camera_angle"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №27: не стойка и не хранение большого объёма; не №31: нет рации. Модель иллюстративна."
+        },
+        {
+          "idea_id": "news-mosenergo-history-r01-4",
+          "checked": 136,
+          "max_axis_matches": 1,
+          "nearest": [
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-g01"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 5,
+              "ids": [
+                "news-goodwin-eltex-g02"
+              ],
+              "matches": [
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №29: не распределённая сеть или модели; число обозначает срок, не количество объектов."
+        },
+        {
+          "idea_id": "news-mosenergo-history-r01-5",
+          "checked": 136,
+          "max_axis_matches": 2,
+          "nearest": [
+            {
+              "sequence": 30,
+              "ids": [
+                "news-rosseti-east-training-r01-2"
+              ],
+              "matches": [
+                "camera_angle",
+                "shot_scale"
+              ],
+              "hard": false
+            },
+            {
+              "sequence": 30,
+              "ids": [
+                "news-rosseti-east-training-g01"
+              ],
+              "matches": [
+                "camera_angle",
+                "shot_scale"
+              ],
+              "hard": false
+            }
+          ],
+          "hard_collision": false,
+          "differentiation": "Не №2: не карточка в каталоге и не включение в реестр; не №16: не раскрытый фотоальбом."
+        }
+      ],
+      "pairMatches": [
+        {
+          "a": 1,
+          "b": 2,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 1,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 3,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 2,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 3,
+          "b": 4,
+          "matches": 0
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "matches": 0
+        },
+        {
+          "a": 4,
+          "b": 5,
+          "matches": 0
+        }
+      ],
+      "visual_check": "ideas only"
+    }
+  ],
+  "updated_at": "2026-12-05",
+  "candidate_master": {
+    "path": "assets/news/mosenergo-history.webp",
+    "sha256": "f54545149b194fd710262d7c40504d50a8f804167655dc0a80b72e01f8f690f0",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 214602,
+    "archive": "phantom-news-session-31-33.zip",
+    "transfer_status": "local_candidate_prepared_not_uploaded",
+    "generation": "news-mosenergo-history-g02"
+  },
+  "owner_note": "05.12.2026: владелец явно подтвердил финальный исправленный кадр: «подтверждаю».",
+  "pending_asset": {
+    "path": "assets/news/mosenergo-history.webp",
+    "accepted_generation": "news-mosenergo-history-g02",
+    "owner_acceptance": "подтверждаю",
+    "sha256": "f54545149b194fd710262d7c40504d50a8f804167655dc0a80b72e01f8f690f0",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 214602,
+    "transfer_status": "superseded_by_approved_asset",
+    "alt": "Металлическая композиция «5+» на фоне иллюстративного вида теплоэлектростанции с логотипом Phantom",
+    "note": "Кадр g02 принят после точного наложения оригинального SVG. Референсный вид станции не является документальной фотографией; права и условия использования внешнего фото проверить отдельно.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+  }
+}

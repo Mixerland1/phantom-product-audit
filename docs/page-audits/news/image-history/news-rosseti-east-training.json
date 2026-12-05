@@ -1,0 +1,739 @@
+{
+  "news_id": "news-rosseti-east-training",
+  "sequence": 30,
+  "title": "Обучение службы эксплуатации МЭС Востока",
+  "source_urls": [
+    "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
+  ],
+  "expected_asset": "assets/news/rosseti-east-training.webp",
+  "status": "approved",
+  "rounds": [
+    {
+      "round_id": "news-rosseti-east-training-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/",
+        "verified_at": "2026-12-05",
+        "summary": "15–19 ноября 2021 МДИС провела обучение службы эксплуатации МЭС Востока. Теория и практика классических решений на энергообъектах Амурской области, Хабаровского и Приморского края, новых решений с MS SQL; адаптация регистраторов при обновлении ОС и миграции телефонии в IP. Место обучения и конкретные модели не названы."
+      },
+      "ideas": [
+        {
+          "id": "news-rosseti-east-training-r01-1",
+          "number": 1,
+          "title": "Практическое занятие",
+          "concept": "Два специалиста у учебного стенда: наставник показывает на подключение, второй изучает оборудование. Средний боковой план, без аудитории и вымышленных интерфейсов.",
+          "fingerprint": {
+            "scene_type": "hands_on_instruction_editorial",
+            "environment": "illustrative_training_lab",
+            "main_subject": "mentor_and_trainee_at_training_bench",
+            "secondary_subjects": [
+              "telecom_training_equipment"
+            ],
+            "metaphor": "practical_transfer_of_operational_skills",
+            "composition": "two_people_side_view_at_bench",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "medium_environmental",
+            "lighting": "soft_daylight",
+            "palette": "neutral_blue_gray",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "two technicians at training bench"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N22: индивидуальная практика, не лекция.",
+          "risk": "Illustrative scene; no claim to depict actual employees or facilities; no fake software interface."
+        },
+        {
+          "id": "news-rosseti-east-training-r01-2",
+          "number": 2,
+          "title": "Переход на IP",
+          "concept": "Два телефона на светлом учебном столе: классический проводной и современный IP-телефон. Между ними тонкая световая стрелка как метафора миграции. Не утверждать совместимость конкретных моделей.",
+          "fingerprint": {
+            "scene_type": "telephony_migration_editorial",
+            "environment": "light_training_workbench",
+            "main_subject": "legacy_and_modern_telephone",
+            "secondary_subjects": [
+              "subtle_light_arrow"
+            ],
+            "metaphor": "migration_to_ip_telephony",
+            "composition": "two_generations_of_phones_diagonal",
+            "camera_angle": "high_oblique",
+            "shot_scale": "large_still_life",
+            "lighting": "diffuse_daylight",
+            "palette": "white_gray_blue",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "telephone generations and migration"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N08: переход между технологиями, не проверка двух моделей; N05: не сравнение производителей.",
+          "risk": "Illustrative scene; no claim to depict actual employees or facilities; no fake software interface."
+        },
+        {
+          "id": "news-rosseti-east-training-r01-3",
+          "number": 3,
+          "title": "Рабочая тетрадь инженера",
+          "concept": "Вид сверху: раскрытый блокнот с нечитаемыми схемами, кабель с разъёмом, инструменты и руки специалиста. Оригинальный МДИС на свободном участке при необходимости.",
+          "fingerprint": {
+            "scene_type": "technical_learning_flatlay",
+            "environment": "illustrative_training_desk",
+            "main_subject": "open_engineering_notebook",
+            "secondary_subjects": [
+              "hands",
+              "connector",
+              "tools"
+            ],
+            "metaphor": "learning_adaptation_methods",
+            "composition": "notebook_center_tools_around",
+            "camera_angle": "overhead",
+            "shot_scale": "tabletop_medium",
+            "lighting": "warm_daylight",
+            "palette": "gray_white_blue",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "engineering study notes and tools"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N16: рабочие схемы, не фотоальбом.",
+          "risk": "Illustrative scene; no claim to depict actual employees or facilities; no fake software interface."
+        },
+        {
+          "id": "news-rosseti-east-training-r01-4",
+          "number": 4,
+          "title": "Обновление на экране",
+          "concept": "Специалист перед ноутбуком, на экране абстрактный графический индикатор обновления без текста, рядом сетевой кабель. Оригинальный Phantom отдельно.",
+          "fingerprint": {
+            "scene_type": "software_training_editorial",
+            "environment": "illustrative_training_workstation",
+            "main_subject": "technician_laptop_with_abstract_update_progress",
+            "secondary_subjects": [
+              "network_cable"
+            ],
+            "metaphor": "operating_system_upgrade_training",
+            "composition": "over_shoulder_laptop_focus",
+            "camera_angle": "over_shoulder",
+            "shot_scale": "medium_closeup",
+            "lighting": "soft_screen_light",
+            "palette": "blue_graphite",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "technician studying software upgrade"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N01: обучение обновлению, не запись и транскрипция.",
+          "risk": "Illustrative scene; no claim to depict actual employees or facilities; no fake software interface."
+        },
+        {
+          "id": "news-rosseti-east-training-r01-5",
+          "number": 5,
+          "title": "Обучение для Дальнего Востока",
+          "concept": "Реалистичный общий пейзаж дальневосточных сопок и линий электропередачи, на переднем плане крупный план двух инженеров в рабочей одежде с планшетом, обсуждающих учебную схему. Иллюстрация, не документальное фото.",
+          "fingerprint": {
+            "scene_type": "field_learning_editorial",
+            "environment": "illustrative_far_eastern_hills",
+            "main_subject": "two_engineers_reviewing_tablet",
+            "secondary_subjects": [
+              "distant_power_lines",
+              "hills"
+            ],
+            "metaphor": "regional_operational_training",
+            "composition": "engineers_foreground_hills_background",
+            "camera_angle": "front_three_quarter",
+            "shot_scale": "medium_wide",
+            "lighting": "natural_daylight",
+            "palette": "green_steel_blue",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "engineers studying near regional energy infrastructure"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N14: совместное обсуждение, не радиосвязь; N10: люди в центре, не коридор ЛЭП.",
+          "risk": "Illustrative scene; no claim to depict actual employees or facilities; no fake software interface."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-rosseti-east-training-r01",
+    "number": 2,
+    "idea_id": "news-rosseti-east-training-r01-2",
+    "fingerprint": {
+      "scene_type": "telephony_migration_editorial",
+      "environment": "light_training_workbench",
+      "main_subject": "legacy_and_modern_telephone",
+      "secondary_subjects": [
+        "subtle_light_arrow"
+      ],
+      "metaphor": "migration_to_ip_telephony",
+      "composition": "two_generations_of_phones_diagonal",
+      "camera_angle": "high_oblique",
+      "shot_scale": "large_still_life",
+      "lighting": "diffuse_daylight",
+      "palette": "white_gray_blue",
+      "logo_placement": "optional_original_svg_in_clean_area",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "telephone generations and migration"
+    },
+    "owner_note": "2"
+  },
+  "generations": [
+    {
+      "id": "news-rosseti-east-training-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "telephony_migration_editorial",
+        "environment": "blue_lit_telecom_workspace",
+        "main_subject": "legacy_and_modern_telephone",
+        "secondary_subjects": [
+          "three_glowing_chevrons",
+          "light_trails",
+          "blurred_server_racks"
+        ],
+        "metaphor": "migration_to_ip_telephony",
+        "composition": "old_phone_left_modern_phone_right_arrows_between",
+        "camera_angle": "high_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "generated_on_ip_phone_screen",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "worn analog phone and modern IP phone with glowing transition arrows"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000d45c8210b7298ae85088cf21",
+        "generation_id": "cb3ab7cc-57ec-4e73-8381-198c7980693e",
+        "filename": "a_crisp_high_contrast_realistic_corporate_teleco.png"
+      },
+      "review": "Owner chose idea 2. First visible candidate. Generated incorrect Phantom mark on modern phone, misleading implication of Phantom branded telephone; remove mark for correction. Await owner review.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "two generations of telephones and migration arrows",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_modern_ip_phones_and_recording_server",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_server",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "generated_on_server_front",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "three IP phones send luminous streams toward a central recording server"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000031588210b363a3d9ae3ceca5",
+        "generation_id": "c9105f77-979e-449b-bd50-6f5d828f6cec",
+        "filename": "a_glossy_cinematic_high_tech_network_illustratio.png"
+      },
+      "review": "Owner directed conceptual change to multiple modern phones, luminous arrows toward Phantom server. Visible candidate illustrates centralized recording, not actual network topology. Generic generated chassis and incorrect Phantom mark; direct original photo/SVG overlay not verified. Await owner composition review.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "three IP phones, multiple luminous arrows toward server",
+        "product": "generic illustrative server, not original photo",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g03",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_reference_based_ultra_recorder",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_server",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "generated_on_ultra_top",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "three IP phones send luminous arrows to a reference-based Phantom Ultra"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_000000000ff88210999e10d50f84eb42",
+        "generation_id": "96537ae3-48db-4c34-94a3-dfab16ab11ef",
+        "filename": "телефонный_поток_к_серверу_phantom.png",
+        "sha256": "579572551b83ff4ee2785e43ecf6890f73c01426bee3025e8f66de5b3c83bf55",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner supplied Ultra photo; generated device and incorrect logo; owner requested rack back and mark under glass.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "generated; not verified",
+        "product": "generated",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g04",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_generic_three_unit_rack",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_server",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "generated_floor_reflection",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "three IP phones and arrows to three generic rack units with floor logo"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000ae0c8210af6bc6bf61376ea8",
+        "generation_id": "fb7c9d0e-da5d-4148-875c-8bda15d6f35c",
+        "filename": "телефоны_и_серверный_поток_данных.png",
+        "sha256": "4e1cbd45316293ad47f122e0789e7f7e836b877355636e110c175f7a2dc371be",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner requested original equipment and mark instead of generated versions.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "generated; not verified",
+        "product": "generated",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g05",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_three_original_ultra_front_panels_in_illustrative_rack",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_server",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "original_svg_perspective_glass_floor",
+        "logo_entities": [
+          "Phantom (original SVG; light wordmark adaptation)"
+        ],
+        "visual_formula": "three IP phones and luminous arrows toward three original Ultra front panels in illustrative rack, original logo under glass"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000a678821095440d7461846ff9",
+        "filename": "news-30-three-original-servers.png",
+        "sha256": "cddaa9afaa538cdee34e0f7de09eed588dd4386627c3103ca47d0ea21786dac5",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Direct composite: exact owner supplied Ultra photo front face cropped and perspective projected three times into existing rack; color adapted to blue lighting. Rack and surrounding environment illustrative. Generated floor mark locally removed; original SVG rasterized and perspective projected with light wordmark and opacity for glass effect. Preview checked. Await owner acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom Ultra",
+          "repository_path": "assets/products/phantom-ultra-20261117.webp",
+          "pinned_ref": "383b693dba4ba4c14a68736f2751ba93701977df",
+          "git_blob_sha": "413b2489b2f9c97a6cfb1a1350605063751d67fa",
+          "source_sha256": "115faea697399e169e266d5e1448a925ec665cda536af5545dbd3a6208e8e4b8",
+          "source_file_id": "file_0000000091a08210a545561b78d250f5",
+          "placement_method": "Direct crop of original front panel, perspective projected into each of three rack bays, cool lighting adaptation",
+          "accuracy_status": "DIRECT_PHOTO_FRONT_PANEL_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Phantom",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "placement_method": "Direct SVG rasterization, light wordmark adaptation, floor perspective and translucency",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED_WITH_COLOR_ADAPTATION"
+        }
+      ],
+      "qa": {
+        "branding": "direct original SVG geometry, color and perspective adapted",
+        "product": "three exact photo front panels; illustrative rack",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g06",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_generated_reference_based_ultra_units",
+        "secondary_subjects": [
+          "large_floor_mark"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "rack_centered_without_phones",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "large_generated_floor_mark",
+        "logo_entities": [
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "three centered recorder units with oversized floor mark but missing telephones"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000bde0821098a2f51c251d833d",
+        "generation_id": "4e69a1a4-0e9f-462d-8049-bf10864cf471",
+        "filename": "a_highly_detailed_cinematic_studio_like_tech_pro.png",
+        "sha256": "7d94965ece7eb33ff17a86fd341a82248dfaa1032d6772a3e094ee7ba35fa12f",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Generated edit incorrectly removed telephones and changed rack/brand. Rejected by QA; restore g05.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "FAIL",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g07",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_three_original_ultra_front_panels_in_illustrative_rack",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_server",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "oversized_original_svg_under_floor_perspective_partially_cropped",
+        "logo_entities": [
+          "Phantom (original SVG; light wordmark adaptation)"
+        ],
+        "visual_formula": "three phones and luminous arrows toward three original Ultra front panels; oversized original Phantom mark beneath glass partially occluded and cropped"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000a41482109a1c875de3379b0c",
+        "filename": "news-30-large-glass-logo.png",
+        "sha256": "b065b915093fca772525e62c12ee1f71dad7091ae38aa5edaf26ae369b823adf",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner requested logo across whole glass floor; partial cropping acceptable. Restored g05 and removed old small floor mark locally via masked inpainting; directly rasterized exact Phantom SVG, light wordmark adaptation, perspective projected quadrilateral spanning foreground, translucent modulation and telephone occlusion mask. Preview checked. Three original Ultra front-panel composites and arrows retained. Await acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom Ultra",
+          "repository_path": "assets/products/phantom-ultra-20261117.webp",
+          "pinned_ref": "383b693dba4ba4c14a68736f2751ba93701977df",
+          "git_blob_sha": "413b2489b2f9c97a6cfb1a1350605063751d67fa",
+          "source_sha256": "115faea697399e169e266d5e1448a925ec665cda536af5545dbd3a6208e8e4b8",
+          "source_file_id": "file_0000000091a08210a545561b78d250f5",
+          "placement_method": "Direct crop of original front panel, perspective projected into each of three rack bays, cool lighting adaptation",
+          "accuracy_status": "DIRECT_PHOTO_FRONT_PANEL_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Phantom",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "placement_method": "Direct SVG rasterization, light wordmark adaptation, oversized floor perspective projection, translucency and occlusion mask",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED_WITH_COLOR_ADAPTATION",
+          "placement_region": "foreground glass floor; intentional clipping"
+        }
+      ],
+      "qa": {
+        "branding": "direct original SVG geometry, perspective and color adapted",
+        "product": "three original photo front panels retained; illustrative rack",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g08",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_three_reference_based_ultra_units_in_aligned_rack",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_oblique_rack",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "oversized_floor_mark_partially_cropped",
+        "logo_entities": [
+          "Phantom (reference-based generated; direct SVG overlay not verified)"
+        ],
+        "visual_formula": "three IP phones and arrows to three aligned Ultra front panels in rack with oversized floor mark"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000628882109fd439961fb84682",
+        "generation_id": "6106019a-f257-4bea-bcbd-db9e3cffa611",
+        "filename": "идеально_выровненная_стойка_phantom_ultra.png"
+      },
+      "review": "Owner requested flush server alignment. Generated correction retained misalignment per owner; rejected.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "alignment rejected",
+        "branding": "direct overlay not verified",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-east-training-g09",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "ip_telephony_signal_flow_editorial",
+        "environment": "blue_lit_server_room",
+        "main_subject": "three_ip_phones_and_three_reference_based_ultra_units_in_aligned_rack",
+        "secondary_subjects": [
+          "multiple_glowing_arrows",
+          "data_trails"
+        ],
+        "metaphor": "centralized_recording_of_ip_telephony",
+        "composition": "three_phones_left_arrows_converge_right_front_aligned_rack",
+        "camera_angle": "three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "cool_blue_industrial",
+        "palette": "blue_graphite",
+        "logo_placement": "oversized_floor_mark_partially_cropped",
+        "logo_entities": [
+          "Phantom (reference-based generated; direct SVG overlay not verified)"
+        ],
+        "visual_formula": "three IP phones and arrows to three aligned Ultra front panels in rack with oversized floor mark"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000a7348210bd43566849056727",
+        "generation_id": "8fc70958-5822-4e2a-9bc7-eea80e1d2783",
+        "filename": "неоновый_серверный_центр_phantom.png",
+        "sha256": "d89dfd865d68c2dcfddf732c058c24d40022ea878cc7cc4fbb07bdc0e3715475",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner requested alignment again. Last visible image accepted explicitly; front-aligned rack. Generated final edit, direct original photo/SVG composite not established for final frame; preserve exactly.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "accepted",
+        "branding": "direct overlay not verified",
+        "product": "reference-based generated final edit",
+        "owner_acceptance": "принято. следуюший"
+      }
+    }
+  ],
+  "approved_asset": {
+    "path": "assets/news/rosseti-east-training.webp",
+    "accepted_generation": "news-rosseti-east-training-g09",
+    "owner_acceptance": "принято. следуюший",
+    "sha256": "b428be53b282939786b46c62e9eaa64d53fcfb5d803bc1f7f65aab0382dd9dd1",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 210066,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "a7396006e1f438bafa15842c54b3689f33e990de",
+    "sha256_if_available": "b428be53b282939786b46c62e9eaa64d53fcfb5d803bc1f7f65aab0382dd9dd1",
+    "alt": "Три IP-телефона и три условных регистратора в стойке, соединённые световыми стрелками",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
+  "similarity_review": {
+    "checked_fingerprints": 108,
+    "nearest": [
+      {
+        "number": 1,
+        "nearest": [
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "nearest": [
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "nearest": [
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-r01-5"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 16,
+            "ids": [
+              "news-rostov-cross-2023-r01-3"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "nearest": [
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-r01-2"
+            ],
+            "matches": 0
+          },
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-g01"
+            ],
+            "matches": 0
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "nearest": [
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-g01"
+            ],
+            "matches": 2
+          },
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-g02"
+            ],
+            "matches": 2
+          }
+        ]
+      }
+    ],
+    "method": "seven-axis comparison and semantic differentiation; N22 lecture excluded",
+    "visual_thumbnail_check": "ideas only"
+  },
+  "updated_at": "2026-12-05",
+  "pending_asset": {
+    "path": "assets/news/rosseti-east-training.webp",
+    "accepted_generation": "news-rosseti-east-training-g09",
+    "owner_acceptance": "принято. следуюший",
+    "sha256": "b428be53b282939786b46c62e9eaa64d53fcfb5d803bc1f7f65aab0382dd9dd1",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 210066,
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS_AND_PRODUCT: final generated alignment edit accepted, direct original overlays not verified. Preserve frame."
+  ]
+}

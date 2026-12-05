@@ -1,0 +1,84 @@
+"""News-only browser checks: actual user scrolling, no eager-load mutation.
+Run in isolated checkout with Playwright, serving only loopback."""
+import hashlib
+import json
+import os
+import subprocess
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = Path(os.environ.get("NEWS_QA_OUT", "qa-news-scroll"))
+OUT.mkdir(parents=True, exist_ok=True)
+SHA = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+assert SHA == os.environ["AUDIT_SHA"]
+records = json.loads((ROOT / "docs/page-audits/news/news-image-integration-map.json").read_text(encoding="utf-8"))["records"]
+assert len(records) == 33 and len({u for r in records for u in r["legacy_urls"]}) == 34
+for r in records:
+    raw = (ROOT / r["asset"]).read_bytes()
+    assert len(raw) == r["bytes"] and hashlib.sha256(raw).hexdigest() == r["sha256"], r["asset"]
+server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(ROOT)))
+threading.Thread(target=server.serve_forever, daemon=True).start()
+origin = f"http://127.0.0.1:{server.server_port}"
+cases = []
+try:
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        for width in (375, 768, 1024, 1440):
+            for theme in ("light", "dark"):
+                label = f"{width}-{theme}"
+                ctx = browser.new_context(viewport={"width": width, "height": 900}, color_scheme=theme, reduced_motion="reduce")
+                ctx.route("**/*", lambda route: route.continue_() if route.request.url.startswith(origin + "/") and route.request.method in ("GET", "HEAD") else route.abort())
+                page = ctx.new_page()
+                errors = []
+                page.on("pageerror", lambda exc: errors.append(str(exc)))
+                case = {"id": label, "images": [], "errors": errors}
+                cases.append(case)
+                try:
+                    assert page.goto(origin + "/news.html").status == 200
+                    page.evaluate("(t)=>localStorage.setItem('mdis-theme', t)", theme)
+                    assert page.reload().status == 200
+                    assert page.locator("html").get_attribute("data-theme") == theme
+                    assert page.locator(".news-card").count() == 33
+                    assert page.locator("main details").count() == 0
+                    assert page.locator("h1").count() == 1
+                    for r in records:
+                        card = page.locator("#" + r["news_id"])
+                        img = card.locator("img")
+                        assert img.get_attribute("src") == r["asset"]
+                        assert img.get_attribute("alt") == r["alt"]
+                        img.scroll_into_view_if_needed()
+                        img.evaluate("(e)=>e.decode()")
+                        actual = img.evaluate("(e)=>({w:e.naturalWidth,h:e.naturalHeight,box:e.getBoundingClientRect().toJSON(),fit:getComputedStyle(e).objectFit})")
+                        assert (actual["w"], actual["h"]) == (r["width"], r["height"]), r["asset"]
+                        assert abs(actual["box"]["width"] / actual["box"]["height"] - 16/9) < .02 and actual["fit"] == "contain"
+                        case["images"].append(r["asset"])
+                    assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
+                    page.evaluate("scrollTo(0,0)")
+                    page.screenshot(path=str(OUT / f"hub-{label}-full.png"), full_page=True, animations="disabled")
+                    page.locator("#news-asr h3 a").click()
+                    page.wait_for_url(origin + "/news-asr.html")
+                    assert page.locator("h1").count() == 1
+                    assert page.locator(".publication-figure img").get_attribute("src") == records[0]["asset"]
+                    page.locator(".publication-figure img").evaluate("(e)=>e.decode()")
+                    assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
+                    page.screenshot(path=str(OUT / f"article-{label}-full.png"), full_page=True, animations="disabled")
+                    page.locator(".publication-nav a").first.click()
+                    page.wait_for_url(origin + "/news.html#news-asr")
+                    assert not errors, errors
+                    case["status"] = "PASS"
+                except Exception as exc:
+                    case["status"] = "FAIL"
+                    case["failure"] = str(exc)
+                finally:
+                    ctx.close()
+        browser.close()
+finally:
+    server.shutdown()
+    report = {"checkout": SHA, "cases": cases}
+    (OUT / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("NEWS_SCROLL_SUMMARY", json.dumps({"checkout": SHA, "cases": [{"id": c["id"], "status": c.get("status"), "images": len(c["images"]), "failure": c.get("failure")} for c in cases]}, ensure_ascii=False))
+assert len(cases) == 8 and all(c.get("status") == "PASS" for c in cases)

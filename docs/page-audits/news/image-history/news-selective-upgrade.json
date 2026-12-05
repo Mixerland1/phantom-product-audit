@@ -1,0 +1,393 @@
+{
+  "news_id": "news-selective-upgrade",
+  "sequence": 29,
+  "title": "Комплексное обновление селективной системы записи",
+  "source_urls": [
+    "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/"
+  ],
+  "expected_asset": "assets/news/selective-upgrade.webp",
+  "status": "approved",
+  "rounds": [
+    {
+      "round_id": "news-selective-upgrade-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/",
+        "verified_at": "2026-12-05",
+        "summary": "МДИС совместно с ССТ обновили селективную систему регистрации диспетчерских переговоров АО СО ЕЭС на 67 объектах; расширены функции и повышена надежность существующей системы Phantom-Active. Не утверждать отсутствие простоя или конкретное оборудование."
+      },
+      "ideas": [
+        {
+          "id": "news-selective-upgrade-r01-1",
+          "number": 1,
+          "title": "Модернизация без остановки",
+          "concept": "Инженер в рабочей одежде подключает новый модуль к открытому шкафу связи, крупный план рук и оборудования. Остальные блоки работают. Без утверждения о фактическом обновлении без простоя.",
+          "fingerprint": {
+            "scene_type": "maintenance_editorial",
+            "environment": "industrial_telecom_service_area",
+            "main_subject": "engineer_hands_installing_module",
+            "secondary_subjects": [
+              "open_cabinet"
+            ],
+            "metaphor": "technical_modernization",
+            "composition": "hands_and_module_foreground",
+            "camera_angle": "side_close",
+            "shot_scale": "medium_closeup",
+            "lighting": "neutral_industrial",
+            "palette": "steel_blue_gray",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "engineer servicing communications cabinet"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N19: действие инженера, не платы в натюрморте; не N27: нет уходящих стоек.",
+          "risk": "Editorial illustration; no fabricated actual installation or additional claims. No exact model or operational data."
+        },
+        {
+          "id": "news-selective-upgrade-r01-2",
+          "number": 2,
+          "title": "67 объектов – единая система",
+          "concept": "Объёмная композиция из разнесённых миниатюрных промышленных объектов на единой плоскости, соединённых тонкими световыми линиями. Крупное число 67 при согласовании владельца, без карты.",
+          "fingerprint": {
+            "scene_type": "network_model_editorial",
+            "environment": "minimal_architectural_model_studio",
+            "main_subject": "distributed_industrial_site_models",
+            "secondary_subjects": [
+              "thin_connection_lines"
+            ],
+            "metaphor": "distributed_recording_upgrade",
+            "composition": "isometric_array_of_sites",
+            "camera_angle": "elevated_three_quarter",
+            "shot_scale": "wide_still_life",
+            "lighting": "diffuse_studio",
+            "palette": "white_blue_graphite",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "connected industrial site models"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N26: макет объектов, а не планета и интернет; не N20: без карты.",
+          "risk": "Editorial illustration; no fabricated actual installation or additional claims. No exact model or operational data."
+        },
+        {
+          "id": "news-selective-upgrade-r01-3",
+          "number": 3,
+          "title": "До и после",
+          "concept": "Две одинаковые условные панели связи на одном рабочем столе: старая панель приглушена, новая ярко подсвечена. Без псевдоинтерфейсов и конкретных моделей. Визуальный переход от старой к обновлённой системе.",
+          "fingerprint": {
+            "scene_type": "upgrade_comparison_editorial",
+            "environment": "minimal_telecom_studio",
+            "main_subject": "two_abstract_communication_panels",
+            "secondary_subjects": [
+              "light_transition"
+            ],
+            "metaphor": "system_modernization",
+            "composition": "paired_panels_asymmetric_lighting",
+            "camera_angle": "front_three_quarter",
+            "shot_scale": "medium_still_life",
+            "lighting": "contrast_studio",
+            "palette": "gray_blue",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "old and new neutral communications panels"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N08: не проверка телефонов, а модернизация; не N18: не три плашки.",
+          "risk": "Editorial illustration; no fabricated actual installation or additional claims. No exact model or operational data."
+        },
+        {
+          "id": "news-selective-upgrade-r01-4",
+          "number": 4,
+          "title": "Новый импульс",
+          "concept": "Фотореалистичный металлический разъём и световой импульс, проходящий по подключённому кабелю, на нейтральном технологическом фоне. Символ обновления возможностей связи.",
+          "fingerprint": {
+            "scene_type": "signal_pulse_macro",
+            "environment": "dark_telecom_studio",
+            "main_subject": "single_connector_and_cable",
+            "secondary_subjects": [
+              "light_pulse"
+            ],
+            "metaphor": "renewed_communication_capability",
+            "composition": "connector_foreground_cable_diagonal",
+            "camera_angle": "macro_side",
+            "shot_scale": "extreme_closeup",
+            "lighting": "controlled_directional",
+            "palette": "blue_silver",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "light pulse through connector"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N06: не копирование сигнала; не N27: нет серверных стоек.",
+          "risk": "Editorial illustration; no fabricated actual installation or additional claims. No exact model or operational data."
+        },
+        {
+          "id": "news-selective-upgrade-r01-5",
+          "number": 5,
+          "title": "Единый оператор",
+          "concept": "Широкий кадр иллюстративного зала управления энергосистемой: большой экран с абстрактной схемой потоков, силуэты операторов вдалеке. Без имитации конкретного диспетчерского центра, без читаемых данных.",
+          "fingerprint": {
+            "scene_type": "energy_control_room_editorial",
+            "environment": "illustrative_energy_operations_center",
+            "main_subject": "large_wall_display_and_small_operator_silhouettes",
+            "secondary_subjects": [
+              "control_consoles"
+            ],
+            "metaphor": "modernized_dispatch_recording",
+            "composition": "wide_wall_display_dominates",
+            "camera_angle": "rear_wide",
+            "shot_scale": "wide_environmental",
+            "lighting": "soft_blue_screen_light",
+            "palette": "blue_graphite",
+            "logo_placement": "optional_original_svg_in_clean_area",
+            "logo_entities": [
+              "Phantom"
+            ],
+            "visual_formula": "energy control room with panoramic screen"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N12/N17: не микрофон или стол; не N22: не обучение.",
+          "risk": "Editorial illustration; no fabricated actual installation or additional claims. No exact model or operational data."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-selective-upgrade-r01",
+    "number": 2,
+    "idea_id": "news-selective-upgrade-r01-2",
+    "fingerprint": {
+      "scene_type": "network_model_editorial",
+      "environment": "minimal_architectural_model_studio",
+      "main_subject": "distributed_industrial_site_models",
+      "secondary_subjects": [
+        "thin_connection_lines"
+      ],
+      "metaphor": "distributed_recording_upgrade",
+      "composition": "isometric_array_of_sites",
+      "camera_angle": "elevated_three_quarter",
+      "shot_scale": "wide_still_life",
+      "lighting": "diffuse_studio",
+      "palette": "white_blue_graphite",
+      "logo_placement": "optional_original_svg_in_clean_area",
+      "logo_entities": [
+        "Phantom"
+      ],
+      "visual_formula": "connected industrial site models"
+    },
+    "owner_note": "2"
+  },
+  "generations": [
+    {
+      "id": "news-selective-upgrade-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "network_model_editorial",
+        "environment": "minimal_architectural_model_studio",
+        "main_subject": "giant_glass_number_67_and_industrial_site_models",
+        "secondary_subjects": [
+          "thin_connection_lines",
+          "central_building"
+        ],
+        "metaphor": "distributed_recording_upgrade",
+        "composition": "large_number_above_central_building_surrounded_by_models",
+        "camera_angle": "elevated_three_quarter",
+        "shot_scale": "wide_still_life",
+        "lighting": "diffuse_studio",
+        "palette": "white_blue_graphite",
+        "logo_placement": "generated_upper_left_and_central_building",
+        "logo_entities": [
+          "Phantom (generated reference-based)"
+        ],
+        "visual_formula": "large glass 67 above a network of miniature energy sites"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000ab008210b5974beca80f884f",
+        "generation_id": "9e1f6542-fbfb-4274-80a5-3558b80053db",
+        "filename": "сеть_из_67_энергообъектов.png",
+        "sha256": "f444da8bae7e42b5c5606918dd0bd63b5933e6a3011ad927a34ffecebc7984a7",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner accepted the displayed generated illustration. Direct SVG overlay not verified; illustrative network, not actual network topology.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "direct SVG overlay not verified",
+        "owner_acceptance": "годится! следующий!"
+      }
+    }
+  ],
+  "approved_asset": {
+    "path": "assets/news/selective-upgrade.webp",
+    "accepted_generation": "news-selective-upgrade-g01",
+    "owner_acceptance": "годится! следующий!",
+    "sha256": "339fd6ddf2f15aac0b325a767e050ce079dbd2e687ce1471dcf919c4a6d00d9b",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 203642,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "e7b5d22bc2676d07f9086922a411426026614c5f",
+    "sha256_if_available": "339fd6ddf2f15aac0b325a767e050ce079dbd2e687ce1471dcf919c4a6d00d9b",
+    "alt": "Стеклянное число 67 над условной сетью энергетических объектов",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
+  "similarity_review": {
+    "checked_fingerprints": 106,
+    "nearest": [
+      {
+        "number": 1,
+        "nearest": [
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-r01-2"
+            ],
+            "matches": 0
+          },
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-g01"
+            ],
+            "matches": 0
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "nearest": [
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-r01-2"
+            ],
+            "matches": 0
+          },
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-g01"
+            ],
+            "matches": 0
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "nearest": [
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-g01"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 5,
+            "ids": [
+              "news-goodwin-eltex-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "nearest": [
+          {
+            "n": 15,
+            "ids": [
+              "news-phantom-52-g05"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 15,
+            "ids": [
+              "news-phantom-52-g06"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "nearest": [
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      }
+    ],
+    "method": "seven-axis comparison and semantic differentiation",
+    "visual_thumbnail_check": "ideas only"
+  },
+  "updated_at": "2026-12-05",
+  "pending_asset": {
+    "path": "assets/news/selective-upgrade.webp",
+    "accepted_generation": "news-selective-upgrade-g01",
+    "owner_acceptance": "годится! следующий!",
+    "sha256": "339fd6ddf2f15aac0b325a767e050ce079dbd2e687ce1471dcf919c4a6d00d9b",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 203642,
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION: generated marks; preserve accepted frame."
+  ]
+}

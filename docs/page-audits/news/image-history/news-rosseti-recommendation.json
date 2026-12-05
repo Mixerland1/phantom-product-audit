@@ -1,0 +1,768 @@
+{
+  "news_id": "news-rosseti-recommendation",
+  "sequence": 23,
+  "title": "«Фантом» рекомендован для объектов «Россетей»",
+  "source_urls": [
+    "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
+  ],
+  "expected_asset": "assets/news/rosseti-recommendation.webp",
+  "status": "approved",
+  "rounds": [
+    {
+      "round_id": "news-rosseti-recommendation-r01",
+      "created_at": "2026-12-04",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/",
+        "verified_at": "2026-12-04",
+        "summary": "Аттестационная комиссия ДЗО ПАО Россети положительно оценила МЦКРС ФАНТОМ по требованиям информационной безопасности и качества средств защиты информации; функциональные испытания по стандарту ПАО ФСК ЕЭС; рекомендовано применение на объектах Россетей, сообщается об успешной эксплуатации и положительных отзывах. Конкретный объект и модель не указаны."
+      },
+      "ideas": [
+        {
+          "id": "news-rosseti-recommendation-r01-1",
+          "number": 1,
+          "title": "Открытые ворота",
+          "concept": "Открытые створки въезда на условную современную электроподстанцию, за ними трансформаторы. Симметричный широкий кадр с уровня земли. Метафора открытого пути к применению. Логотипы Phantom и МДИС – прямое наложение SVG на свободное светлое поле.",
+          "fingerprint": {
+            "scene_type": "industrial_gateway_editorial",
+            "environment": "illustrative_substation_entrance",
+            "main_subject": "open_industrial_gate",
+            "secondary_subjects": [
+              "transformers"
+            ],
+            "metaphor": "recommendation_opens_path_to_use",
+            "composition": "symmetrical_open_gate_frames_substation",
+            "camera_angle": "ground_level_front",
+            "shot_scale": "wide_environmental",
+            "lighting": "soft_daylight",
+            "palette": "cool_neutral",
+            "logo_placement": "upper_sky_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "open gate framing power substation"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N10: вход, а не коридор ЛЭП; не N11: результат, а не проверка.",
+          "risk": "Условная сцена, не реальный пропуск или режим доступа."
+        },
+        {
+          "id": "news-rosseti-recommendation-r01-2",
+          "number": 2,
+          "title": "Зелёный сигнал",
+          "concept": "Крупный план светящегося зелёного промышленного индикатора на нейтральной панели; в глубине размыт электросетевой объект. Логотипы Phantom и МДИС – прямое наложение SVG на свободное светлое поле.",
+          "fingerprint": {
+            "scene_type": "industrial_indicator_macro",
+            "environment": "illustrative_industrial_panel",
+            "main_subject": "green_industrial_indicator",
+            "secondary_subjects": [
+              "blurred_substation"
+            ],
+            "metaphor": "positive_recommendation_as_green_signal",
+            "composition": "indicator_right_negative_space_left",
+            "camera_angle": "side_oblique",
+            "shot_scale": "macro_detail",
+            "lighting": "focused_soft_light",
+            "palette": "graphite_green_neutral",
+            "logo_placement": "light_left_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "single green signal as positive recommendation"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N08: не галочка над двумя моделями; не N11: нет весов и испытаний.",
+          "risk": "Символическая иллюстрация, не индикация функции Phantom."
+        },
+        {
+          "id": "news-rosseti-recommendation-r01-3",
+          "number": 3,
+          "title": "Город под напряжением",
+          "concept": "Вечерняя панорама современного города: светящиеся кварталы, улицы, окна; в ближнем плане обобщённая городская подстанция. Высокий ракурс. Логотипы Phantom и МДИС – прямое наложение SVG на свободное светлое поле.",
+          "fingerprint": {
+            "scene_type": "urban_energy_landscape_editorial",
+            "environment": "illustrative_city_at_dusk",
+            "main_subject": "illuminated_city_blocks",
+            "secondary_subjects": [
+              "urban_substation"
+            ],
+            "metaphor": "electric_grid_application_at_city_scale",
+            "composition": "cityscape_with_near_substation",
+            "camera_angle": "elevated_urban_view",
+            "shot_scale": "panoramic_wide",
+            "lighting": "blue_hour",
+            "palette": "blue_amber",
+            "logo_placement": "light_sky_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "illuminated city and urban substation"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N10: городская сеть и потребители, не лес и опоры ЛЭП.",
+          "risk": "Не утверждать, что конкретный город обслуживает Phantom."
+        },
+        {
+          "id": "news-rosseti-recommendation-r01-4",
+          "number": 4,
+          "title": "На объекте энергетики",
+          "concept": "Два инженера в нейтральной спецодежде идут вдоль ряда трансформаторов на условной подстанции. Вид сбоку, средне-широкий репортажный кадр. Без раций и эмблем на одежде. Логотипы Phantom и МДИС – прямое наложение SVG на свободное светлое поле.",
+          "fingerprint": {
+            "scene_type": "field_engineer_editorial",
+            "environment": "illustrative_outdoor_substation",
+            "main_subject": "two_engineers_walking",
+            "secondary_subjects": [
+              "transformer_row"
+            ],
+            "metaphor": "equipment_recommended_for_operational_sites",
+            "composition": "engineers_cross_frame_with_transformer_row",
+            "camera_angle": "side_eye_level",
+            "shot_scale": "medium_wide_environmental",
+            "lighting": "natural_overcast",
+            "palette": "steel_blue_neutral",
+            "logo_placement": "clear_sky_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "two engineers walking past transformers"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N14: нет крупного портрета с рацией; не N22: не обучение.",
+          "risk": "Постановочная иллюстрация, не сотрудники Россетей и не документальный кадр."
+        },
+        {
+          "id": "news-rosseti-recommendation-r01-5",
+          "number": 5,
+          "title": "Фантом для электросетей",
+          "concept": "Оригинальное предметное фото комплекса Phantom в переднем плане, позади – размытой глубиной резкости современное распределительное оборудование. Низкий трёхчетвертной ракурс. Модель не подписывать. Логотипы Phantom и МДИС – прямое наложение SVG на свободное светлое поле.",
+          "fingerprint": {
+            "scene_type": "product_energy_editorial",
+            "environment": "illustrative_switchgear_background",
+            "main_subject": "original_phantom_recorder_photo",
+            "secondary_subjects": [
+              "blurred_switchgear"
+            ],
+            "metaphor": "recommended_recording_equipment_for_grid",
+            "composition": "large_product_foreground_switchgear_rear",
+            "camera_angle": "low_three_quarter",
+            "shot_scale": "large_product_closeup",
+            "lighting": "soft_industrial_light",
+            "palette": "silver_blue_gray",
+            "logo_placement": "clear_light_upper_margin",
+            "logo_entities": [
+              "Phantom",
+              "МДИС"
+            ],
+            "visual_formula": "original recorder against switchgear background"
+          },
+          "logos_planned": [
+            {
+              "entity": "Phantom",
+              "reference_path": "assets/news/_references/phantom-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            },
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "accuracy_status": "LOGO_REFERENCE_VERIFIED",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N07: нет лупы; не N11: не испытательная лаборатория; не N17: нет рабочего стола и средств связи.",
+          "risk": "Только оригинальное фото; модель в новости не указана, не подразумевать конкретную поставку."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-rosseti-recommendation-r01",
+    "number": 3,
+    "idea_id": "news-rosseti-recommendation-r01-3",
+    "fingerprint": {
+      "scene_type": "urban_energy_landscape_editorial",
+      "environment": "illustrative_city_at_dusk",
+      "main_subject": "illuminated_city_blocks",
+      "secondary_subjects": [
+        "urban_substation"
+      ],
+      "metaphor": "electric_grid_application_at_city_scale",
+      "composition": "cityscape_with_near_substation",
+      "camera_angle": "elevated_urban_view",
+      "shot_scale": "panoramic_wide",
+      "lighting": "blue_hour",
+      "palette": "blue_amber",
+      "logo_placement": "light_sky_margin_rosseti_plus_phantom_and_separate_mdis",
+      "logo_entities": [
+        "Phantom",
+        "МДИС",
+        "Россети (название)"
+      ],
+      "visual_formula": "illuminated city and urban substation"
+    },
+    "owner_note": "3 и может формулу россети плюс фантом. лого мдис и фантома даю для всей сессии"
+  },
+  "generations": [
+    {
+      "id": "news-rosseti-recommendation-g01",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "urban_energy_marketing_banner",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "illuminated_city_blocks",
+        "secondary_subjects": [
+          "urban_substation"
+        ],
+        "metaphor": "electric_grid_application_at_city_scale",
+        "composition": "substation_right_city_bottom_large_headline_and_formula_left",
+        "camera_angle": "elevated_urban_view",
+        "shot_scale": "panoramic_wide",
+        "lighting": "blue_hour",
+        "palette": "blue_amber",
+        "logo_placement": "top_left_generated_mdis_phantom_and_formula",
+        "logo_entities": [
+          "Phantom (generated incorrect)",
+          "МДИС (generated incorrect)",
+          "Россети (generated unverified)"
+        ],
+        "visual_formula": "city and substation with excessive generated headline, duplicated Phantom and neon recommendation badge"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000b4d48210ac4484cc6d58443f",
+        "generation_id": "1c68e9d2-1a11-491c-ab60-abe14571b33b",
+        "filename": "a_wide_cinematic_professional_marketing_news_thu.png"
+      },
+      "review": "First visible frame. Generator did not follow neutral background constraint and inserted duplicate generated Phantom, incorrect MDIS and unverified Rosseti marks, headline and extra recommendation badge. LOGO_QA_FAIL; not approved. Stop after first visible frame; do not generate or retouch without owner instruction.",
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "МДИС",
+          "accuracy_status": "LOGO_QA_FAIL"
+        },
+        {
+          "entity": "Россети",
+          "accuracy_status": "LOGO_QA_FAIL"
+        }
+      ],
+      "asset_bindings": [],
+      "qa": {
+        "composition": "city and substation present",
+        "branding": "FAIL",
+        "extra_text": "FAIL",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-recommendation-g02",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "urban_energy_landscape_editorial",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "illuminated_city_blocks",
+        "secondary_subjects": [
+          "urban_substation"
+        ],
+        "metaphor": "electric_grid_application_at_city_scale",
+        "composition": "substation_right_city_bottom_simple_two_name_formula_in_sky",
+        "camera_angle": "elevated_urban_view",
+        "shot_scale": "panoramic_wide",
+        "lighting": "blue_hour",
+        "palette": "blue_amber",
+        "logo_placement": "upper_left_sky_formula_original_svg",
+        "logo_entities": [
+          "Phantom (original SVG)",
+          "Россети (plain typeset name, no emblem)"
+        ],
+        "visual_formula": "city and substation with only Rosseti plus original Phantom logo in pale sky"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000092b082108a35a051dd421a1b",
+        "filename": "news-23-rosseti-phantom.png"
+      },
+      "review": "Owner requested remove all text except Rosseti + Phantom and use provided Phantom mark. Precise graphic overlay removal and sky reconstruction on g01, then typeset plain Rosseti and directly composite owner SVG Phantom with original color/geometry. No MDIS, no headline, no recommendation badge. External Rosseti logo verified from Wikimedia original sourced from company but download failed; plain name used instead, no imitation. Await owner review.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand mark",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "5c7fbd92d9478e0689839ce91efcbfd95db614e6",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "CairoSVG original rasterization at width 440 px; proportional alpha composite",
+          "placement_region": "upper sky to right of plus",
+          "output_verification": "Viewed complete output and half-size preview; seven bars and original colors retained",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Россети",
+          "role": "company name only",
+          "verified_external_source": "https://commons.wikimedia.org/wiki/File:Логотип_компании_ПАО_«Россети».png",
+          "source_available_in_compositor": false,
+          "placement_method": "plain typeset company name, not a logo",
+          "accuracy_status": "ASSET_ACCESS_BLOCKED"
+        }
+      ],
+      "qa": {
+        "branding": "Phantom PASS; Rosseti logo not used",
+        "extra_text": "removed except requested formula",
+        "composition": "same industrial scene, reconstructed sky",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-recommendation-g03",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "urban_energy_landscape_editorial",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "illuminated_city_blocks",
+        "secondary_subjects": [
+          "urban_substation"
+        ],
+        "metaphor": "electric_grid_application_at_city_scale",
+        "composition": "substation_right_city_bottom_simple_two_name_formula_in_sky",
+        "camera_angle": "elevated_urban_view",
+        "shot_scale": "panoramic_wide",
+        "lighting": "blue_hour",
+        "palette": "blue_amber",
+        "logo_placement": "upper_left_sky_formula_original_svg",
+        "logo_entities": [
+          "Phantom (original SVG)",
+          "Россети (owner supplied original WebP)"
+        ],
+        "visual_formula": "city and substation with only original Rosseti plus original Phantom logos in pale sky"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000010c4821093b8928abc365524",
+        "filename": "news-23-rosseti-phantom-logos.png",
+        "sha256": "d1abb4319f42a693bd6107d1c8583b2481210e61e05f10372edd1286cae72561",
+        "width": 1672,
+        "height": 941
+      },
+      "review": "Owner supplied exact Rosseti logo and requested its use. Replaced only plain name with directly composited owner WebP, reconstructed underlying sky in that rectangle from previous deterministic background; retained all other pixels including original Phantom and plus. Viewed output thumbnail. Await explicit acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "role": "brand mark",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "5c7fbd92d9478e0689839ce91efcbfd95db614e6",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "CairoSVG original rasterization at width 440 px; proportional alpha composite",
+          "placement_region": "upper sky to right of plus",
+          "output_verification": "Unchanged pixels outside Rosseti rectangle; seven bars and original colors retained",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED"
+        },
+        {
+          "entity": "Россети",
+          "role": "brand mark",
+          "source_file_id": "file_00000000c58c821093b406bee30923a2",
+          "source_name": "image(3).webp",
+          "source_sha256": "c1f02dd91bdeb768328e4b56a4e9d271d428514720f01c94d929f0c3960b0fa0",
+          "source_available_in_compositor": true,
+          "placement_method": "Original transparent WebP alpha composite, Lanczos proportional resize to 362×109",
+          "placement_region": "x171–532 y181–289",
+          "output_verification": "Compared g02 and g03: 19209 changed pixels, all within logo replacement region; viewed preview",
+          "accuracy_status": "ORIGINAL_RASTER_DIRECT_COMPOSITE_VERIFIED"
+        }
+      ],
+      "qa": {
+        "branding": "Both owner supplied original marks directly composited; no extra text",
+        "composition": "same industrial scene, verified unchanged outside local logo region",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-recommendation-g04",
+      "created_at": "2026-12-04",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "corporate_flags_energy_landscape_editorial",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "two_waving_corporate_flags_on_poles",
+        "secondary_subjects": [
+          "urban_substation",
+          "illuminated_city_blocks"
+        ],
+        "metaphor": "recommendation_symbolized_by_two_brands",
+        "composition": "two_large_flags_foreground_substation_right_city_rear",
+        "camera_angle": "ground_level_front",
+        "shot_scale": "medium_wide_environmental",
+        "lighting": "blue_hour_warm_utility_lights",
+        "palette": "blue_white_amber",
+        "logo_placement": "generated_on_flag_fabric",
+        "logo_entities": [
+          "Россети (generated unverified)",
+          "Phantom (generated incorrect)"
+        ],
+        "visual_formula": "two waving corporate flags before evening city and substation"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000442c82108c6b7c9ed95bda1b",
+        "generation_id": "fa0e7088-d910-4cdd-bb70-3dcb8c57cd2c",
+        "filename": "a_crisp_cinematic_high_detail_photorealistic_sce.png"
+      },
+      "review": "Owner requested alternative with two poles and waving Rosseti and Phantom flags. First visible composition candidate. Generator added its own marks despite neutral flags instruction. Phantom incorrect; Rosseti not directly bound. LOGO_QA_FAIL. No acceptance. Stop after visible candidate; retain g03 and g04. If owner approves composition, replace marks from exact provided originals on fabric only.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "two poles, flags, substation and city",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-recommendation-g05",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "corporate_flags_energy_landscape_editorial",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "two_waving_corporate_flags_on_poles",
+        "secondary_subjects": [
+          "urban_substation",
+          "illuminated_city_blocks"
+        ],
+        "metaphor": "recommendation_symbolized_by_two_brands",
+        "composition": "two_large_flags_foreground_substation_right_city_rear",
+        "camera_angle": "ground_level_front",
+        "shot_scale": "medium_wide_environmental",
+        "lighting": "blue_hour_warm_utility_lights",
+        "palette": "blue_white_amber",
+        "logo_placement": "original_svg_perspective_on_blue_flag",
+        "logo_entities": [
+          "Россети (generated retained per owner instruction)",
+          "Phantom (original SVG contours; white wordmark adaptation)"
+        ],
+        "visual_formula": "two waving corporate flags before evening city and substation"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_0000000025d48210b1203f2206b30825",
+        "filename": "news-23-flags-phantom-corrected.png",
+        "sha256": "ffbe7aba5dfcef48188d75b6df9ed82c5200e43eafb33f78ffbbc998710039a3",
+        "width": 1671,
+        "height": 941
+      },
+      "review": "Owner requested only Phantom logo correction. Removed generated logo locally by masked inpainting; directly rasterized original SVG with seven red bars, changed dark wordmark to white for navy cloth, perspective and illumination adapted; viewed preview. 23899 pixels changed. Rosseti mark remains generated, intentionally untouched per owner instruction. Await acceptance.",
+      "asset_bindings": [
+        {
+          "entity": "Phantom",
+          "repository_path": "assets/news/_references/phantom-owner.svg",
+          "pinned_ref": "3bbfdd3a65c7abaaeeced9de4a247d1ee93c6ed5",
+          "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+          "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+          "source_available_in_compositor": true,
+          "placement_method": "Direct CairoSVG rasterization with white wordmark adaptation; perspective warp and fabric light modulation; red symbol retained",
+          "placement_region": "blue flag only",
+          "output_verification": "Viewed full thumbnail; seven bars; 23899 changed pixels",
+          "accuracy_status": "ORIGINAL_SVG_DIRECT_COMPOSITE_VERIFIED_WITH_COLOR_ADAPTATION"
+        },
+        {
+          "entity": "Россети",
+          "accuracy_status": "LOGO_QA_FAIL_GENERATED_RETAINED_PER_OWNER_REQUEST",
+          "placement_method": "unchanged from g04"
+        }
+      ],
+      "qa": {
+        "branding": "Phantom original geometry, color adaptation disclosed; Rosseti generated retained",
+        "composition": "unchanged outside local Phantom replacement",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-rosseti-recommendation-g06",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "corporate_flags_energy_landscape_editorial",
+        "environment": "illustrative_city_at_dusk",
+        "main_subject": "two_waving_corporate_flags_on_poles",
+        "secondary_subjects": [
+          "urban_substation",
+          "illuminated_city_blocks"
+        ],
+        "metaphor": "recommendation_symbolized_by_two_brands",
+        "composition": "two_large_flags_foreground_substation_right_city_rear",
+        "camera_angle": "ground_level_front",
+        "shot_scale": "medium_wide_environmental",
+        "lighting": "blue_hour_warm_utility_lights",
+        "palette": "blue_white_amber",
+        "logo_placement": "generated_curved_wordmark_on_blue_flag",
+        "logo_entities": [
+          "Россети (generated retained)",
+          "Phantom (generated reference-based, direct SVG overlay not verified)"
+        ],
+        "visual_formula": "two waving corporate flags with curved Phantom lettering before evening city and substation"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000d54c8210ae896849f8908dc1",
+        "generation_id": "be2c1ac9-ab7b-4d8e-b445-415dba468662",
+        "filename": "флаги_росетти_и_phantom_на_закате.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "b0642bbd83c06bdf2ffe0cfce10798bdecaf3261a91cd330b19df46bb8df7c37"
+      },
+      "review": "Owner requested lettering follow cloth folds; image generation produced last visible frame, then owner explicitly accepted. Direct source overlay not verified for this generated frame; preserve exactly.",
+      "asset_bindings": [],
+      "qa": {
+        "branding": "LOGO_QA_FAIL; owner accepted despite unverified direct marks",
+        "owner_acceptance": "принято. давай следующую"
+      }
+    }
+  ],
+  "approved_asset": {
+    "path": "assets/news/rosseti-recommendation.webp",
+    "accepted_generation": "news-rosseti-recommendation-g06",
+    "owner_acceptance": "принято. давай следующую",
+    "sha256": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 168958,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "38ec4f2dcfa8acd7acef7ec162596aa780097497",
+    "sha256_if_available": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
+    "alt": "Флаги с обозначениями «Россети» и Phantom на фоне городской подстанции",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
+  "similarity_review": {
+    "checked_fingerprints": 84,
+    "method": "All compact used fingerprints compared across seven axes; semantic comparison of prior central subjects and compositions, five ideas distinct by subject and story.",
+    "nearest": [
+      {
+        "number": 1,
+        "nearest": [
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-g02"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-r01-2"
+            ],
+            "matches": 0
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "nearest": [
+          {
+            "n": 6,
+            "ids": [
+              "news-siprec-protei-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 6,
+            "ids": [
+              "news-siprec-protei-g01"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 15,
+            "ids": [
+              "news-phantom-52-r01-3"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "nearest": [
+          {
+            "n": 10,
+            "ids": [
+              "news-rosseti-northwest-r01-2"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 10,
+            "ids": [
+              "news-rosseti-northwest-g01"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 10,
+            "ids": [
+              "news-rosseti-northwest-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "nearest": [
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g01"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "nearest": [
+          {
+            "n": 7,
+            "ids": [
+              "news-monitoring-r01-3"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 7,
+            "ids": [
+              "news-monitoring-g01"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 19,
+            "ids": [
+              "news-radioelectronic-registry-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      }
+    ],
+    "semantic_notes": "N10 forest transmission corridor; N11 scales/testing; N08 paired phones/check; N14 radio portrait; N22 classroom; N07 magnifier; N17 workstation. No repeated main subject + metaphor + composition.",
+    "visual_thumbnail_check": "not performed; ideas only"
+  },
+  "updated_at": "2026-12-05",
+  "asset_preflight": {
+    "pinned_ref": "56c1b664955aecbf9c94ef16a37c8874d263eb9d",
+    "checked_at": "2026-12-04",
+    "assets": [
+      {
+        "entity": "Phantom",
+        "repository_path": "assets/news/_references/phantom-owner.svg",
+        "git_blob_sha": "b4ac9586dbc353e5fe6224f4285f291d7adce936",
+        "source_sha256": "be5ce7632bac6eb3e559a0a83cd5dd89744cb2356dde5917187ae10cb61e8b46",
+        "source_available_in_compositor": true,
+        "local_file_id": "file_00000000205882108ef3eabb4bde2453",
+        "placement_method": "SVG rasterized with CairoSVG; direct overlay planned",
+        "output_verification": "source opened, seven bars, transparent background; final pending"
+      },
+      {
+        "entity": "МДИС",
+        "repository_path": "assets/news/_references/mdis-owner.svg",
+        "git_blob_sha": "27413a3f647a26260954c2c4f9f57c0d68319683",
+        "source_sha256": "a19fac89fb3dccc420017e93de2622c01919e11be23ebb11e93b1fb7aedea527",
+        "source_available_in_compositor": true,
+        "local_file_id": "file_00000000199882108a4485787c83fdd1",
+        "placement_method": "SVG rasterized with CairoSVG; direct overlay planned",
+        "output_verification": "source opened, transparent background; final pending"
+      }
+    ],
+    "rosseti_treatment": "Use typeset company name plus original Phantom SVG; external mark only if verified file available. Do not generate marks.",
+    "stage": "neutral scene first visible composition candidate; final brand overlay after owner review"
+  },
+  "pending_asset": {
+    "path": "assets/news/rosseti-recommendation.webp",
+    "accepted_generation": "news-rosseti-recommendation-g06",
+    "owner_acceptance": "принято. давай следующую",
+    "sha256": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 168958,
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+  },
+  "owner_exceptions": [
+    "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: last visible generated frame accepted; original direct overlays not established. Do not alter."
+  ]
+}

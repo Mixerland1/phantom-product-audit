@@ -1,0 +1,424 @@
+{
+  "news_id": "news-ntv-digital-freedom",
+  "sequence": 25,
+  "title": "«Цифровой мир лишит нас свободы и воли?» – обсуждение на НТВ",
+  "source_urls": [
+    "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
+  ],
+  "expected_asset": "assets/news/ntv-digital-freedom.webp",
+  "status": "approved",
+  "rounds": [
+    {
+      "round_id": "news-ntv-digital-freedom-r01",
+      "created_at": "2026-12-05",
+      "source_evidence": {
+        "official_page_url": "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/",
+        "verified_at": "2026-12-05",
+        "summary": "21 октября 2020 г. в выпуске НТВ «Мы и наука. Наука и мы» участвовал заместитель генерального директора МДИС Константин Шурунов. Обсуждалось влияние соцсетей и интернета на психику, риски ИИ и свобода воли. Phantom не упомянут."
+      },
+      "ideas": [
+        {
+          "id": "news-ntv-digital-freedom-r01-1",
+          "number": 1,
+          "title": "Человек за экраном",
+          "concept": "Один человек в полутёмной комнате, лицо освещено холодным светом смартфона. На стекле окна отражаются абстрактные световые узоры цифровой среды; без читаемого текста.",
+          "fingerprint": {
+            "scene_type": "human_digital_environment_portrait",
+            "environment": "dark_modern_interior",
+            "main_subject": "person_with_smartphone",
+            "secondary_subjects": [
+              "window_reflections"
+            ],
+            "metaphor": "digital_influence_on_person",
+            "composition": "profile_left_reflections_right",
+            "camera_angle": "side_profile",
+            "shot_scale": "medium_portrait",
+            "lighting": "screen_light",
+            "palette": "cool_blue_gray",
+            "logo_placement": "small_clean_margin",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "person illuminated by phone and digital reflections"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N01: человек, не рабочий монитор; не N14: нет рации или промышленного объекта.",
+          "risk": "Editorial metaphor, not proof of AI harm; no unsupported Phantom product connection. If using actual TV frame verify source and rights."
+        },
+        {
+          "id": "news-ntv-digital-freedom-r01-2",
+          "number": 2,
+          "title": "Цифровой марионеточный театр",
+          "concept": "Рука человека лежит на матовой поверхности, над ней тонкие светящиеся нити, тянущиеся от смартфона к пальцам. Фотореалистичный символ цифрового управления, не буквальная угроза.",
+          "fingerprint": {
+            "scene_type": "conceptual_digital_puppet_editorial",
+            "environment": "minimal_dark_studio",
+            "main_subject": "human_hand_and_light_threads",
+            "secondary_subjects": [
+              "smartphone"
+            ],
+            "metaphor": "digital_control_as_puppetry",
+            "composition": "hand_foreground_threads_above",
+            "camera_angle": "oblique_close",
+            "shot_scale": "large_still_life",
+            "lighting": "controlled_studio_light",
+            "palette": "navy_white",
+            "logo_placement": "clean_margin",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "human hand with symbolic digital puppet threads"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N06: нити символизируют управление, не копирование сигнала.",
+          "risk": "Editorial metaphor, not proof of AI harm; no unsupported Phantom product connection. If using actual TV frame verify source and rights."
+        },
+        {
+          "id": "news-ntv-digital-freedom-r01-3",
+          "number": 3,
+          "title": "Выбор за человеком",
+          "concept": "Один человек на развилке пешеходных дорожек: одна сторона – спокойная природа, другая – современный город с экранами и светом. Цельная постановочная сцена, без текста и буквальных вывесок.",
+          "fingerprint": {
+            "scene_type": "human_choice_landscape_editorial",
+            "environment": "illustrative_urban_park_boundary",
+            "main_subject": "person_at_path_fork",
+            "secondary_subjects": [
+              "city",
+              "trees"
+            ],
+            "metaphor": "freedom_of_choice_in_digital_world",
+            "composition": "central_person_two_paths",
+            "camera_angle": "rear_eye_level",
+            "shot_scale": "wide_environmental",
+            "lighting": "twilight",
+            "palette": "blue_green",
+            "logo_placement": "clean_sky_margin",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "person choosing between paths"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N10/N24: человеческий выбор, не инфраструктурный пейзаж.",
+          "risk": "Editorial metaphor, not proof of AI harm; no unsupported Phantom product connection. If using actual TV frame verify source and rights."
+        },
+        {
+          "id": "news-ntv-digital-freedom-r01-4",
+          "number": 4,
+          "title": "Наука в эфире",
+          "concept": "Стилизованный телевизионный павильон с двумя пустыми креслами и телекамерой крупным планом. При доступности проверенного кадра программы использовать его вместо постановочного фона. МДИС в чистом поле.",
+          "fingerprint": {
+            "scene_type": "broadcast_studio_editorial",
+            "environment": "illustrative_tv_studio",
+            "main_subject": "television_camera_and_chairs",
+            "secondary_subjects": [
+              "studio_lights"
+            ],
+            "metaphor": "public_science_debate",
+            "composition": "camera_foreground_chairs_background",
+            "camera_angle": "three_quarter",
+            "shot_scale": "medium_wide",
+            "lighting": "studio_spotlights",
+            "palette": "dark_blue_neutral",
+            "logo_placement": "clean_margin",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "broadcast camera framing discussion seats"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N22: телесъёмка, не учебный зал; не выдавать постановку за эфир НТВ.",
+          "risk": "Editorial metaphor, not proof of AI harm; no unsupported Phantom product connection. If using actual TV frame verify source and rights."
+        },
+        {
+          "id": "news-ntv-digital-freedom-r01-5",
+          "number": 5,
+          "title": "Человек и искусственный интеллект",
+          "concept": "На нейтральной поверхности настоящая человеческая рука напротив механической кисти робота. Между ними небольшой зазор, мягкий свет, без рукопожатия. Метафора вопроса о границах контроля.",
+          "fingerprint": {
+            "scene_type": "human_robot_conceptual_editorial",
+            "environment": "minimal_technology_studio",
+            "main_subject": "human_and_robot_hands",
+            "secondary_subjects": [
+              "negative_space"
+            ],
+            "metaphor": "human_agency_versus_ai",
+            "composition": "opposed_hands_with_gap",
+            "camera_angle": "front_oblique",
+            "shot_scale": "large_still_life",
+            "lighting": "soft_directional",
+            "palette": "steel_blue_gray",
+            "logo_placement": "clean_upper_margin",
+            "logo_entities": [
+              "МДИС"
+            ],
+            "visual_formula": "human hand opposite robotic hand"
+          },
+          "logos_planned": [
+            {
+              "entity": "МДИС",
+              "reference_path": "assets/news/_references/mdis-owner.svg",
+              "placement_method": "original direct overlay only"
+            }
+          ],
+          "differentiation": "Не N21: не соединение деталей, а противостояние человека и технологии.",
+          "risk": "Editorial metaphor, not proof of AI harm; no unsupported Phantom product connection. If using actual TV frame verify source and rights."
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "round_id": "news-ntv-digital-freedom-r01",
+    "number": 5,
+    "idea_id": "news-ntv-digital-freedom-r01-5",
+    "fingerprint": {
+      "scene_type": "human_robot_conceptual_editorial",
+      "environment": "minimal_technology_studio",
+      "main_subject": "human_and_robot_hands",
+      "secondary_subjects": [
+        "negative_space"
+      ],
+      "metaphor": "human_agency_versus_ai",
+      "composition": "opposed_hands_with_gap",
+      "camera_angle": "front_oblique",
+      "shot_scale": "large_still_life",
+      "lighting": "soft_directional",
+      "palette": "steel_blue_gray",
+      "logo_placement": "clean_upper_margin",
+      "logo_entities": [
+        "МДИС"
+      ],
+      "visual_formula": "human hand opposite robotic hand"
+    },
+    "owner_note": "5"
+  },
+  "generations": [
+    {
+      "id": "news-ntv-digital-freedom-g01",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "human_robot_conceptual_editorial",
+        "environment": "blue_digital_technology_background",
+        "main_subject": "human_and_robot_hands",
+        "secondary_subjects": [
+          "negative_space"
+        ],
+        "metaphor": "human_agency_versus_ai",
+        "composition": "opposed_index_fingertips_glowing_gap",
+        "camera_angle": "front_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "blue_digital_glow",
+        "palette": "steel_blue_gray",
+        "logo_placement": "upper_left_generated",
+        "logo_entities": [
+          "МДИС (generated unverified)"
+        ],
+        "visual_formula": "human and robotic index fingers nearly touching at blue light point"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000797c8210a942ac301b7da956",
+        "generation_id": "2941577d-959f-4af0-9a36-37a0acb2b5de",
+        "filename": "a_cinematic_high_detail_photorealistic_cgi_illus.png"
+      },
+      "review": "Owner selected idea 5. First visible candidate. Generator inserted MDIS approximation; direct SVG overlay not verified. LOGO_QA_FAIL. Await owner review, no automatic edits.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "human and robot hands with small gap",
+        "branding": "FAIL",
+        "owner_acceptance": null
+      }
+    },
+    {
+      "id": "news-ntv-digital-freedom-g02",
+      "created_at": "2026-12-05",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "human_robot_conceptual_editorial",
+        "environment": "blue_digital_technology_background",
+        "main_subject": "human_and_robot_hands",
+        "secondary_subjects": [
+          "negative_space"
+        ],
+        "metaphor": "human_agency_versus_ai",
+        "composition": "opposed_index_fingertips_glowing_gap",
+        "camera_angle": "front_oblique",
+        "shot_scale": "large_still_life",
+        "lighting": "blue_digital_glow",
+        "palette": "steel_blue_gray",
+        "logo_placement": "none",
+        "logo_entities": [],
+        "visual_formula": "human and robotic index fingers nearly touching at blue light point; no logo or text"
+      },
+      "result_locator_if_verified": {
+        "file_id": "file_00000000ac3c8210b1857b2bdf8cca5e",
+        "generation_id": "9fbd3a09-65dc-4e43-9500-3caa3d676226",
+        "filename": "a_hyper_realistic_cinematic_tech_illustration_no.png",
+        "width": 1672,
+        "height": 941,
+        "sha256": "6e52842b0578de3c7736a62f56e4963ddfa384bf5ae9c18de491169cbd9a6cb6"
+      },
+      "review": "Owner requested no logo at all. Edited image removes MDIS, retains overall hand composition, glow and digital background. No text or brand marks. Await acceptance; no pixel-exact preservation asserted.",
+      "asset_bindings": [],
+      "qa": {
+        "composition": "same overall concept",
+        "branding": "no logos requested or visible",
+        "owner_acceptance": "принято. дальше"
+      }
+    }
+  ],
+  "approved_asset": {
+    "path": "assets/news/ntv-digital-freedom.webp",
+    "accepted_generation": "news-ntv-digital-freedom-g02",
+    "owner_acceptance": "принято. дальше",
+    "sha256": "21960d345a530726ddbb21c25306c63b1eb2d60a38313fce768e9f14a249ec85",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 141968,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "370b708fbb697df7af450df964cb712d777bdc3f",
+    "sha256_if_available": "21960d345a530726ddbb21c25306c63b1eb2d60a38313fce768e9f14a249ec85",
+    "alt": "Пальцы человека и робота почти соприкасаются в светящейся точке",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
+  "similarity_review": {
+    "checked_fingerprints": 92,
+    "nearest": [
+      {
+        "number": 1,
+        "nearest": [
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-r01-2"
+            ],
+            "matches": 0
+          },
+          {
+            "n": 1,
+            "ids": [
+              "news-asr-g01"
+            ],
+            "matches": 0
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "nearest": [
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 9,
+            "ids": [
+              "news-voip-trial-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "nearest": [
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-r01-1"
+            ],
+            "matches": 2
+          },
+          {
+            "n": 22,
+            "ids": [
+              "news-dgk-training-g02"
+            ],
+            "matches": 2
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "nearest": [
+          {
+            "n": 4,
+            "ids": [
+              "news-cross-r01-1"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 4,
+            "ids": [
+              "news-cross-g01"
+            ],
+            "matches": 1
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "nearest": [
+          {
+            "n": 6,
+            "ids": [
+              "news-siprec-protei-r02-2"
+            ],
+            "matches": 1
+          },
+          {
+            "n": 6,
+            "ids": [
+              "news-siprec-protei-g02"
+            ],
+            "matches": 1
+          }
+        ]
+      }
+    ],
+    "method": "seven-axis comparison and semantic differentiation",
+    "visual_thumbnail_check": "ideas only"
+  },
+  "updated_at": "2026-12-05",
+  "pending_asset": {
+    "path": "assets/news/ntv-digital-freedom.webp",
+    "accepted_generation": "news-ntv-digital-freedom-g02",
+    "owner_acceptance": "принято. дальше",
+    "sha256": "21960d345a530726ddbb21c25306c63b1eb2d60a38313fce768e9f14a249ec85",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 141968,
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+  }
+}
