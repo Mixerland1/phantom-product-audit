@@ -1,0 +1,608 @@
+[
+  {
+    "id": "news-rosseti-northwest",
+    "route": "news-rosseti-northwest.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/"
+    ],
+    "type": "news",
+    "intent": "Фантом Россети; МЭС Северо-Запада; 64 комплекта",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-voip-trial.html",
+      "news.html#news-rosseti-northwest",
+      "news-rosseti-inspection.html"
+    ],
+    "title": "64 комплекта Фантом для МЭС Северо-Запада – МДИС",
+    "description": "МЭС Северо-Запада закупили 64 комплекта МЦКРС «Фантом» с Astra Linux и PostgreSQL. Поставка МДИС для филиала ПАО «Россети».",
+    "h1": "Поставка МЦКРС «Фантом» для МЭС Северо-Запада",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/",
+      "https://gisp.gov.ru/pp719v2/pub/prod/",
+      "https://portfolio.gisp.gov.ru/nmp/measure/8880371"
+    ],
+    "editorialNote": "Историческая запись 10342235 не объявлена действующей сейчас."
+  },
+  {
+    "id": "news-rosseti-inspection",
+    "route": "news-rosseti-inspection.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/"
+    ],
+    "type": "news",
+    "intent": "Фантом аттестация Россети; инспекционная проверка",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-rosseti-northwest.html",
+      "news.html#news-rosseti-inspection",
+      "news-novovoronezh-npp.html"
+    ],
+    "title": "Фантом прошёл инспекционную проверку для Россетей – МДИС",
+    "description": "Плановая инспекционная проверка производства МЦКРС «Фантом» подтвердила действие заключения аттестационной комиссии и протокола продления.",
+    "h1": "Проверка МЦКРС «Фантом» для «Россетей»",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/"
+    ],
+    "editorialNote": "Исторический статус, номера и даты сохранены; не утверждать действительность заключения сегодня."
+  },
+  {
+    "id": "news-novovoronezh-npp",
+    "route": "news-novovoronezh-npp.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/"
+    ],
+    "type": "news",
+    "intent": "Нововоронежская АЭС; модернизация записи переговоров; МДИС",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-rosseti-inspection.html",
+      "news.html#news-novovoronezh-npp",
+      "news-rostov-npp-supply.html"
+    ],
+    "title": "Модернизация системы записи на Нововоронежской АЭС – МДИС",
+    "description": "МДИС модернизировала систему документальной записи переговоров Нововоронежской АЭС; оборудование соответствовало третьему классу безопасности.",
+    "h1": "Модернизация системы записи на Нововоронежской АЭС",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/",
+      "https://mdis.ru/solution/atom_icon/"
+    ],
+    "editorialNote": "Исправлено название станции; класс безопасности относится к поставленному оборудованию, не всей АЭС или линейке."
+  },
+  {
+    "id": "news-rostov-npp-supply",
+    "route": "news-rostov-npp-supply.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-rostovskaya-atomnaya-stantsiya/"
+    ],
+    "type": "news",
+    "intent": "Ростовская АЭС; поставка Фантом; Astra Linux; импортозамещение",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-novovoronezh-npp.html",
+      "news.html#news-rostov-npp-supply",
+      "news-rosneft-vankor.html"
+    ],
+    "title": "МДИС поставила оборудование Фантом на Ростовскую АЭС – МДИС",
+    "description": "Очередная поставка оборудования записи оперативных переговоров на Ростовскую АЭС. Российская платформа, Astra Linux и PostgreSQL.",
+    "h1": "Поставка оборудования для Ростовской АЭС",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-rostovskaya-atomnaya-stantsiya/",
+      "https://base.garant.ru/403784114/",
+      "https://mdis.ru/solution/atom_icon/"
+    ],
+    "editorialNote": "Версия Cross не приписана именно поставке 2024 года без прямого указания; восстановлен контекст указа."
+  },
+  {
+    "id": "news-rosneft-vankor",
+    "route": "news-rosneft-vankor.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/pao-nk-rosneft/",
+      "https://mdis.ru/news/pao-nk-rosneft./"
+    ],
+    "type": "news",
+    "intent": "Ванкор; Роснефть; Фантом; запись переговоров",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-rostov-npp-supply.html",
+      "news.html#news-rosneft-vankor",
+      "news-phantom-52.html"
+    ],
+    "title": "Фантом поставлен на 45 объектов Роснефти – МДИС",
+    "description": "МДИС поставила комплексы «Фантом» на 45 объектов Роснефти при модернизации оборудования узла связи Ванкорского месторождения.",
+    "h1": "Поставка «Фантома» на объекты «Роснефти»",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/pao-nk-rosneft/",
+      "https://mdis.ru/news/pao-nk-rosneft./",
+      "https://www.rosneft.ru/press/news/item/217919/"
+    ],
+    "editorialNote": "Оба legacy URL сверены, одна публикация. Последнее предложение о составе убирается из видимого текста как служебное."
+  },
+  {
+    "id": "news-phantom-52",
+    "route": "news-phantom-52.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/fantom-5/"
+    ],
+    "type": "news",
+    "intent": "Фантом 5.2; Astra Linux 1.7.5; релиз",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-rosneft-vankor.html",
+      "news.html#news-phantom-52",
+      "news-rostov-cross-2023.html"
+    ],
+    "title": "Релиз Фантом 5.2 для Astra Linux 1.7.5 – МДИС",
+    "description": "В июне 2024 года МДИС выпустила ПО «Фантом» 5.2 для Astra Linux 1.7.5 с ядром 5.15.0-83 и предложила тестовую эксплуатацию.",
+    "h1": "Выпуск ПО «Фантом» 5.2 для Astra Linux",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/fantom-5/"
+    ],
+    "editorialNote": "Связь с релизом 2023 из соседней официальной новости."
+  },
+  {
+    "id": "news-rostov-cross-2023",
+    "route": "news-rostov-cross-2023.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/"
+    ],
+    "type": "news",
+    "intent": "Phantom Cross Ростовская АЭС; Astra Linux; поставка 2023",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-phantom-52.html",
+      "news.html#news-rostov-cross-2023",
+      "news-kursk-npp2.html"
+    ],
+    "title": "Phantom Cross на Astra Linux для Ростовской АЭС – МДИС",
+    "description": "29 сентября 2023 года МДИС поставила на Ростовскую АЭС оборудование «Фантом» с ПО Cross под Astra Linux.",
+    "h1": "Поставка Phantom Cross на Ростовскую АЭС",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/",
+      "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/",
+      "https://mdis.ru/solution/atom_icon/"
+    ],
+    "editorialNote": "Дата поставки отделена от даты публикации; не приписана неподтверждённая конфигурация."
+  },
+  {
+    "id": "news-kursk-npp2",
+    "route": "news-kursk-npp2.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/"
+    ],
+    "type": "news",
+    "intent": "Курская АЭС-2; МЦКРС Фантом; поставка оборудования",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-rostov-cross-2023.html",
+      "news.html#news-kursk-npp2",
+      "news-phantom-cross-astra.html"
+    ],
+    "title": "Оборудование Фантом для Курской АЭС-2 – МДИС",
+    "description": "МДИС поставила комплект МЦКРС «Фантом» для административного корпуса Курской АЭС-2. Поставка состоялась 23 мая 2023 года.",
+    "h1": "Поставка на Курскую АЭС-2",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/",
+      "https://mdis.ru/solution/atom_icon/",
+      "https://atommedia.online/press-releases/ploshchadku-rosatoma-kurskuyu-aes-2-posetili-ministr-stroitelstva-rf-irek-fayzullin-i-gubernator-kur/"
+    ],
+    "editorialNote": "Не утверждать монтаж, ввод в эксплуатацию или конкретную версию ПО."
+  },
+  {
+    "id": "news-phantom-cross-astra",
+    "route": "news-phantom-cross-astra.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
+    ],
+    "type": "news",
+    "intent": "Phantom Cross; Astra Linux; PostgreSQL; система записи",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-kursk-npp2.html",
+      "news.html#news-phantom-cross-astra",
+      "news-radioelectronic-registry.html"
+    ],
+    "title": "Выпуск Phantom Cross для Astra Linux и PostgreSQL – МДИС",
+    "description": "МДИС выпустила ПО Phantom Cross для Astra Linux с PostgreSQL из репозитория ОС. Клиентам предложена тестовая эксплуатация.",
+    "h1": "Выпуск ПО «Фантом» (Cross) под Astra Linux",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/",
+      "https://mdis.ru/news/po-fantom-pod-astra-linux/"
+    ],
+    "editorialNote": "Без номера версии, которого нет в источнике."
+  },
+  {
+    "id": "news-radioelectronic-registry",
+    "route": "news-radioelectronic-registry.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/"
+    ],
+    "type": "news",
+    "intent": "Фантом; реестр радиоэлектронной продукции; Минпромторг",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-phantom-cross-astra.html",
+      "news.html#news-radioelectronic-registry",
+      "news-production-confirmation.html"
+    ],
+    "title": "Фантом включён в реестр радиоэлектронной продукции – МДИС",
+    "description": "В декабре 2022 года МДИС сообщила о включении комплекса регистрации сигналов «Фантом» в реестр радиоэлектронной продукции Минпромторга.",
+    "h1": "«Фантом» включён в реестр радиоэлектронной продукции",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/",
+      "https://gisp.gov.ru/pprf/marketplace/#/product/600fc549-e06a-492c-bc9a-2d437ebf368f",
+      "https://portfolio.gisp.gov.ru/nmp/measure/8880371",
+      "https://mdis.ru/news/minpromtorg-zaklyucheni/"
+    ],
+    "editorialNote": "Старая карточка ГИСП недоступна для проверки; URL сохранён в паспорте, не размещать неподтверждённую ссылку в тексте."
+  },
+  {
+    "id": "news-production-confirmation",
+    "route": "news-production-confirmation.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/minpromtorg-zaklyucheni/"
+    ],
+    "type": "news",
+    "intent": "Минпромторг; постановление 719; российское производство Фантом",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-radioelectronic-registry.html",
+      "news.html#news-production-confirmation",
+      "news-phantom-astra-development.html"
+    ],
+    "title": "Минпромторг подтвердил российское производство Фантом – МДИС",
+    "description": "В октябре 2022 года МДИС сообщила о заключении Минпромторга по подтверждению производства МЦКРС «Фантом» в России по постановлению №719.",
+    "h1": "Заключение Минпромторга о подтверждении производства",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/minpromtorg-zaklyucheni/",
+      "https://portfolio.gisp.gov.ru/nmp/measure/8880371",
+      "https://base.garant.ru/71139412/"
+    ],
+    "editorialNote": "Исправлена ошибочная дата 17 июня на 17 июля 2015 по правовому источнику."
+  },
+  {
+    "id": "news-phantom-astra-development",
+    "route": "news-phantom-astra-development.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/po-fantom-pod-astra-linux/"
+    ],
+    "type": "news",
+    "intent": "перевод Фантом на Astra Linux; PostgreSQL; российская платформа",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-production-confirmation.html",
+      "news.html#news-phantom-astra-development",
+      "news-selective-upgrade.html"
+    ],
+    "title": "МДИС начала перевод Фантом на Astra Linux – МДИС",
+    "description": "В июне 2022 года начались работы по переводу МЦКРС «Фантом» на российскую платформу с планируемыми Astra Linux и PostgreSQL.",
+    "h1": "Начало перевода ПО «Фантом» на Astra Linux",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/po-fantom-pod-astra-linux/"
+    ],
+    "editorialNote": "Сохранена модальность плана, не ретроспективное заявление о готовом продукте."
+  },
+  {
+    "id": "news-selective-upgrade",
+    "route": "news-selective-upgrade.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/"
+    ],
+    "type": "news",
+    "intent": "Phantom Active; селективная запись; СО ЕЭС; 67 объектов",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-phantom-astra-development.html",
+      "news.html#news-selective-upgrade",
+      "news-rosseti-east-training.html"
+    ],
+    "title": "Обновление Phantom Active на 67 объектах СО ЕЭС – МДИС",
+    "description": "МДИС совместно с ССТ обновила систему селективной регистрации диспетчерских переговоров Phantom Active на 67 объектах СО ЕЭС.",
+    "h1": "Комплексное обновление селективной системы записи",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/",
+      "https://mdis.ru/about/history/"
+    ],
+    "editorialNote": "Не придуманы новые функции или показатели надёжности."
+  },
+  {
+    "id": "news-rosseti-east-training",
+    "route": "news-rosseti-east-training.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
+    ],
+    "type": "news",
+    "intent": "МЭС Востока; обучение Фантом; эксплуатация регистраторов",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-selective-upgrade.html",
+      "news.html#news-rosseti-east-training",
+      "news-dgk-training.html"
+    ],
+    "title": "Обучение специалистов МЭС Востока работе с Фантомом – МДИС",
+    "description": "МДИС провела обучение службы эксплуатации МЭС Востока 15–19 ноября 2021 года: регистраторы, MS SQL, обновление ОС и IP-телефония.",
+    "h1": "Обучение службы эксплуатации МЭС Востока",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
+    ],
+    "editorialNote": "MS SQL оставлен в историческом контексте 2021, не выдан за современный стек."
+  },
+  {
+    "id": "news-dgk-training",
+    "route": "news-dgk-training.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
+    ],
+    "type": "news",
+    "intent": "ДГК; обучение МДИС; практикум Фантом",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-rosseti-east-training.html",
+      "news.html#news-dgk-training",
+      "news-rosseti-recommendation.html"
+    ],
+    "title": "Выездной практикум Фантом для ДГК – МДИС",
+    "description": "21–22 сентября 2021 года МДИС обучила сотрудников АО «ДГК» работе с системой записи телефонных разговоров «Фантом».",
+    "h1": "Выездной практикум для Дальневосточной генерирующей компании",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
+    ],
+    "editorialNote": "Исправлено падежное оформление названия ДГК, сертификаты курса не названы профессиональной аттестацией."
+  },
+  {
+    "id": "news-rosseti-recommendation",
+    "route": "news-rosseti-recommendation.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
+    ],
+    "type": "news",
+    "intent": "аттестация Фантом; Россети; рекомендации",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-dgk-training.html",
+      "news.html#news-rosseti-recommendation",
+      "news-rzd-project.html"
+    ],
+    "title": "Аттестация Фантома для объектов Россетей – МДИС",
+    "description": "В 2021 году аттестационная комиссия рекомендовала МЦКРС «Фантом» для объектов Россетей после функциональных испытаний.",
+    "h1": "«Фантом» рекомендован для объектов «Россетей»",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/",
+      "https://www.rosseti.ru/",
+      "https://mdis.ru/about/history/"
+    ],
+    "editorialNote": "Не заявлять действительность аттестации в 2026; конкретный документ проверяется отдельно."
+  },
+  {
+    "id": "news-rzd-project",
+    "route": "news-rzd-project.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
+    ],
+    "type": "news",
+    "intent": "РЖД; Куйбышевская железная дорога; ДРСП; запись служебных переговоров",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-rosseti-recommendation.html",
+      "news.html#news-rzd-project",
+      "news-ntv-digital-freedom.html"
+    ],
+    "title": "Система регистрации переговоров Фантом для РЖД – МДИС",
+    "description": "МДИС реализовала проект документирования служебных переговоров Куйбышевской железной дороги: непрерывная запись, локальное и централизованное хранение.",
+    "h1": "Проект МДИС для Куйбышевской железной дороги",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
+    ],
+    "editorialNote": "Отраслевая инструкция упомянута исторически, без универсального заявления о соответствии нынешним требованиям."
+  },
+  {
+    "id": "news-ntv-digital-freedom",
+    "route": "news-ntv-digital-freedom.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
+    ],
+    "type": "news",
+    "intent": "Константин Шурунов; НТВ; цифровой мир; искусственный интеллект",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-rzd-project.html",
+      "news.html#news-ntv-digital-freedom",
+      "news-ntv-internet-future.html"
+    ],
+    "title": "Эксперт МДИС на НТВ: цифровой мир и свобода воли – МДИС",
+    "description": "Константин Шурунов выступил в программе НТВ «Мы и наука. Наука и мы» 21 октября 2020 года. Тема – цифровая среда и свобода воли.",
+    "h1": "«Цифровой мир лишит нас свободы и воли?» – обсуждение на НТВ",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/",
+      "https://www.youtube.com/watch?v=SDRRFLA4Hcg"
+    ],
+    "editorialNote": "Выпуск и 6 фрагментов ведут к одному недоступному для проверки video ID (возможные таймкоды не получены). Исходная страница сохранена как единственная контекстная ссылка, выводы эксперта не выдуманы."
+  },
+  {
+    "id": "news-ntv-internet-future",
+    "route": "news-ntv-internet-future.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
+    ],
+    "type": "news",
+    "intent": "Константин Шурунов; НТВ; будущее интернета; информационная безопасность",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-ntv-digital-freedom.html",
+      "news.html#news-ntv-internet-future",
+      "news-yarovaya-2018.html"
+    ],
+    "title": "Эксперт МДИС на НТВ: интернет через десять лет – МДИС",
+    "description": "3 сентября 2020 года Константин Шурунов участвовал в программе НТВ о будущем интернета, безопасности информации и спутниковой связи.",
+    "h1": "Сотрудник МДИС выступил экспертом на НТВ",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/",
+      "https://www.youtube.com/watch?v=qErDfvRC9-I"
+    ],
+    "editorialNote": "8 фрагментов недоступны для проверки playback; сохранена исходная подборка, прогнозы не выдаются за сбывшиеся."
+  },
+  {
+    "id": "news-yarovaya-2018",
+    "route": "news-yarovaya-2018.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
+    ],
+    "type": "news",
+    "intent": "закон Яровой 2018; запись переговоров; МДИС",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-ntv-internet-future.html",
+      "news.html#news-yarovaya-2018",
+      "news-software-registry.html"
+    ],
+    "title": "Закон Яровой и системы хранения переговоров в 2018 году – МДИС",
+    "description": "Историческая публикация МДИС о требованиях 2018 года к хранению сообщений операторами связи и задачах промышленных систем записи.",
+    "h1": "Закон Яровой вступает в силу",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/",
+      "https://base.garant.ru/71926532/",
+      "https://www.consultant.ru/document/cons_doc_LAW_296195/035a3fe03e40b2542ab7bec172287f648dce7f51/"
+    ],
+    "editorialNote": "Устранено ошибочное отождествление приказа с законом и неподтверждённое заявление о соответствии СОРМ. Без инструкций по специальному наблюдению."
+  },
+  {
+    "id": "news-software-registry",
+    "route": "news-software-registry.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
+    ],
+    "type": "news",
+    "intent": "Фантом реестр российского ПО; 3128; МДИС",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-yarovaya-2018.html",
+      "news.html#news-software-registry",
+      "news-leningrad-npp2.html"
+    ],
+    "title": "Фантом включён в реестр российского ПО: запись 3128 – МДИС",
+    "description": "ПО «Фантом» включено в единый реестр российского ПО, запись №3128 от 14 марта 2017 года. Правообладатель – МДИС.",
+    "h1": "ПО «Фантом» включено в Единый реестр российского ПО",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/",
+      "https://reestr.digital.gov.ru/reestr/?EX_PAGE_N=18&EX_PAGE_S=40&PAGE_N=1415&PAGE_S=20"
+    ],
+    "editorialNote": "Официальный реестр подтверждает 14.03.2017; исправлена ранее указанная в чате дата 09.03.2017; дата публикации 25.04.2017 остаётся утверждённой."
+  },
+  {
+    "id": "news-leningrad-npp2",
+    "route": "news-leningrad-npp2.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/"
+    ],
+    "type": "news",
+    "intent": "Ленинградская АЭС-2; станция записи Фантом; оперативные переговоры",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-software-registry.html",
+      "news.html#news-leningrad-npp2",
+      "news-kudankulam-spares.html"
+    ],
+    "title": "Станция записи Фантом для Ленинградской АЭС-2 – МДИС",
+    "description": "МДИС отгрузила станцию записи «Фантом» для регистрации оперативных переговоров пожарной части Ленинградской АЭС-2 по четвёртому классу безопасности.",
+    "h1": "Поставка станции записи на Ленинградскую АЭС-2",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/",
+      "https://mdis.ru/solution/atom_icon/"
+    ],
+    "editorialNote": "Не приписаны монтаж и ввод в эксплуатацию или иные классы."
+  },
+  {
+    "id": "news-kudankulam-spares",
+    "route": "news-kudankulam-spares.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
+    ],
+    "type": "news",
+    "intent": "Куданкулам; ЗИП; система записи переговоров; МДИС",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-leningrad-npp2.html",
+      "news.html#news-kudankulam-spares",
+      "news-mosenergo-history.html"
+    ],
+    "title": "Поставка ЗИП для системы записи на АЭС Куданкулам – МДИС",
+    "description": "МДИС поставила третий комплект запасных частей и принадлежностей для системы документирования оперативных переговоров на АЭС «Куданкулам» в Индии.",
+    "h1": "Поставка ЗИП на АЭС «Куданкулам»",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/",
+      "https://mdis.ru/solution/atom_icon/",
+      "https://mdis.ru/about/history/"
+    ],
+    "editorialNote": "Не раскрыт состав ЗИП, не придуманы количество каналов, модель или даты первых поставок."
+  },
+  {
+    "id": "news-mosenergo-history",
+    "route": "news-mosenergo-history.html",
+    "productionUrl": null,
+    "legacyUrls": [
+      "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
+    ],
+    "type": "news",
+    "intent": "Мосэнерго; Фантом; эксплуатация системы записи; ТЭЦ",
+    "cta": "Все новости / предыдущая / следующая",
+    "internalLinks": [
+      "news-kudankulam-spares.html",
+      "news.html#news-mosenergo-history",
+      "phantom-home.html"
+    ],
+    "title": "Более пяти лет эксплуатации систем Фантом в Мосэнерго – МДИС",
+    "description": "В 2017 году МДИС сообщала о более чем пятилетней эксплуатации систем записи диспетчерских переговоров «Фантом» на предприятиях Мосэнерго.",
+    "h1": "Более пяти лет эксплуатации «Фантома» в «Мосэнерго»",
+    "indexability": "noindex,nofollow",
+    "sources": [
+      "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/",
+      "https://mdis.ru/about/history/"
+    ],
+    "editorialNote": "Пять лет – исторический период на дату публикации, не текущий срок эксплуатации."
+  }
+]

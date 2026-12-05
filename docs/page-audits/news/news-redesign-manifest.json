@@ -3,7 +3,7 @@
   "baselineMain": "11f5f2857b94a06a50f6ed2e4de84c323a698c9e",
   "newsBlob": "e793d21163f4b9fa38aadb07ba19bc6c8c31e2ec",
   "sourceAudit": "docs/page-audits/news/2026-12-03-67db4c2.md",
-  "routeStatus": "PARTIAL_9_OF_33_LOCAL_ARTICLES",
+  "routeStatus": "ALL_33_LOCAL_ARTICLES_IMPLEMENTED_PENDING_QA",
   "sortStatus": "OWNER_APPROVED_CHRONOLOGICAL_DESCENDING",
   "imageSpecStatus": "APPROVED_REMOTE_VERIFIED_ALL_33",
   "records": [
@@ -304,7 +304,8 @@
       "estimatedPublicationYear": 2025,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 10,
-      "approvedPublicationDate": "2025-02-13"
+      "approvedPublicationDate": "2025-02-13",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 11,
@@ -333,7 +334,8 @@
       "estimatedPublicationYear": 2024,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 11,
-      "approvedPublicationDate": "2024-11-22"
+      "approvedPublicationDate": "2024-11-22",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 12,
@@ -362,7 +364,8 @@
       "estimatedPublicationYear": 2024,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 12,
-      "approvedPublicationDate": "2024-10-01"
+      "approvedPublicationDate": "2024-10-01",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 13,
@@ -391,7 +394,8 @@
       "estimatedPublicationYear": 2024,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 13,
-      "approvedPublicationDate": "2024-10-01"
+      "approvedPublicationDate": "2024-10-01",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 14,
@@ -421,7 +425,8 @@
       "estimatedPublicationYear": 2024,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 14,
-      "approvedPublicationDate": "2024-10-01"
+      "approvedPublicationDate": "2024-10-01",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 15,
@@ -450,7 +455,8 @@
       "estimatedPublicationYear": 2024,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 15,
-      "approvedPublicationDate": "2024-06-03"
+      "approvedPublicationDate": "2024-06-03",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 16,
@@ -479,7 +485,8 @@
       "estimatedPublicationYear": 2023,
       "yearEvidence": "Поставка 29.09.2023. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 16,
-      "approvedPublicationDate": "2023-10-27"
+      "approvedPublicationDate": "2023-10-27",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 17,
@@ -508,7 +515,8 @@
       "estimatedPublicationYear": 2023,
       "yearEvidence": "Поставка 23.05.2023. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 17,
-      "approvedPublicationDate": "2023-10-27"
+      "approvedPublicationDate": "2023-10-27",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 18,
@@ -537,7 +545,8 @@
       "estimatedPublicationYear": 2023,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 18,
-      "approvedPublicationDate": "2023-06-09"
+      "approvedPublicationDate": "2023-06-09",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 19,
@@ -566,7 +575,8 @@
       "estimatedPublicationYear": 2022,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 19,
-      "approvedPublicationDate": "2022-12-15"
+      "approvedPublicationDate": "2022-12-15",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 20,
@@ -595,7 +605,8 @@
       "estimatedPublicationYear": 2022,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 20,
-      "approvedPublicationDate": "2022-10-17"
+      "approvedPublicationDate": "2022-10-17",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 21,
@@ -624,7 +635,8 @@
       "estimatedPublicationYear": 2022,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 21,
-      "approvedPublicationDate": "2022-06-09"
+      "approvedPublicationDate": "2022-06-09",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 22,
@@ -653,7 +665,8 @@
       "estimatedPublicationYear": 2021,
       "yearEvidence": "История МДИС относит обновление 67 объектов СО ЕЭС к 2021 году. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 29,
-      "approvedPublicationDate": "2021-12-27"
+      "approvedPublicationDate": "2021-12-27",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 23,
@@ -682,7 +695,8 @@
       "estimatedPublicationYear": 2021,
       "yearEvidence": "Обучение 15–19.11.2021. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 30,
-      "approvedPublicationDate": "2021-12-27"
+      "approvedPublicationDate": "2021-12-27",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 24,
@@ -711,7 +725,8 @@
       "estimatedPublicationYear": 2021,
       "yearEvidence": "Обучение 21–22.09.2021. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 22,
-      "approvedPublicationDate": "2021-10-13"
+      "approvedPublicationDate": "2021-10-13",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 25,
@@ -740,7 +755,8 @@
       "estimatedPublicationYear": 2021,
       "yearEvidence": "История МДИС относит положительную аттестацию Россетей к 2021 году. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 23,
-      "approvedPublicationDate": "2021-08-26"
+      "approvedPublicationDate": "2021-08-26",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 26,
@@ -769,7 +785,8 @@
       "estimatedPublicationYear": 2020,
       "yearEvidence": "Год предположительно восстановлен по порядку архива МДИС и опорным датам событий. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 24,
-      "approvedPublicationDate": "2020-12-03"
+      "approvedPublicationDate": "2020-12-03",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 27,
@@ -798,7 +815,8 @@
       "estimatedPublicationYear": 2020,
       "yearEvidence": "Эфир 21.10.2020. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 25,
-      "approvedPublicationDate": "2020-11-10"
+      "approvedPublicationDate": "2020-11-10",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 28,
@@ -827,7 +845,8 @@
       "estimatedPublicationYear": 2020,
       "yearEvidence": "Эфир 03.09.2020. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 26,
-      "approvedPublicationDate": "2020-10-20"
+      "approvedPublicationDate": "2020-10-20",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 29,
@@ -856,7 +875,8 @@
       "estimatedPublicationYear": 2018,
       "yearEvidence": "Вступление закона в силу 01.07.2018. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 27,
-      "approvedPublicationDate": "2018-06-25"
+      "approvedPublicationDate": "2018-06-25",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 30,
@@ -885,7 +905,8 @@
       "estimatedPublicationYear": null,
       "yearEvidence": "Архив нарушает хронологию; недостаточно данных для конкретного года. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 28,
-      "approvedPublicationDate": "2017-04-25"
+      "approvedPublicationDate": "2017-04-25",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 31,
@@ -914,7 +935,8 @@
       "estimatedPublicationYear": 2017,
       "yearEvidence": "История МДИС: завершение монтажа и наладки на Ленинградской АЭС-2 в 2017 году; год поставки предварительно отнесён к тому же году. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 31,
-      "approvedPublicationDate": "2017-04-25"
+      "approvedPublicationDate": "2017-04-25",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 32,
@@ -943,7 +965,8 @@
       "estimatedPublicationYear": null,
       "yearEvidence": "Архив нарушает хронологию; недостаточно данных для конкретного года. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 32,
-      "approvedPublicationDate": "2017-04-25"
+      "approvedPublicationDate": "2017-04-25",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     },
     {
       "sequence": 33,
@@ -972,7 +995,8 @@
       "estimatedPublicationYear": null,
       "yearEvidence": "Архив нарушает хронологию; недостаточно данных для конкретного года. Владелец утвердил дату и порядок 05.12.2026.",
       "sourceSequence": 33,
-      "approvedPublicationDate": "2017-04-25"
+      "approvedPublicationDate": "2017-04-25",
+      "fullPageStatus": "IMPLEMENTED_EDITORIAL_RESEARCH_PENDING_RUNTIME_QA"
     }
   ],
   "imageCreationSkill": ".agents/skills/phantom-news-image-creator/SKILL.md",

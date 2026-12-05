@@ -135,15 +135,21 @@ try:
                     assert article_nav.locator('a[href="news.html"]').get_attribute("aria-current") is None
                     assert article_nav.locator('a[href="news.html"]').get_attribute("data-section-current") is None
                     assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
-                    for rec in records:
-                        if rec["stage1_hub_href"] != rec["full_page_proposed"]:
-                            continue
+                    assert all(rec["stage1_hub_href"] == rec["full_page_proposed"] for rec in records)
+                    for idx, rec in enumerate(records):
                         assert page.goto(origin + "/" + rec["full_page_proposed"]).status == 200
                         assert page.locator("h1").count() == 1
                         assert page.locator(".publication-figure img").get_attribute("src") == rec["asset"]
                         assert page.locator(".publication-copy").inner_text().strip()
                         assert page.locator('meta[name="robots"]').get_attribute("content") == "noindex, nofollow"
                         assert page.locator(".news-publication-switcher .solutions-switcher-label").get_attribute("href") == rec["hub"]
+                        prev = records[idx-1]["full_page_proposed"] if idx else "phantom-home.html"
+                        nxt = records[idx+1]["full_page_proposed"] if idx < len(records)-1 else "phantom-home.html"
+                        assert page.locator(".news-publication-switcher .solutions-switcher-neighbor--previous").get_attribute("href") == prev
+                        assert page.locator(".news-publication-switcher .solutions-switcher-neighbor--next").get_attribute("href") == nxt
+                        assert page.locator(".publication-figure img").evaluate("(e)=>e.decode().then(()=>e.naturalWidth)") == rec["width"]
+                        assert page.locator(".publication-figure").evaluate("(e)=>getComputedStyle(e).cssFloat") == "none"
+                        assert page.locator(".publication-content").evaluate("(e)=>e.getBoundingClientRect().width") <= 722
                         assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
                     assert not errors, errors
                     case["status"] = "PASS"
