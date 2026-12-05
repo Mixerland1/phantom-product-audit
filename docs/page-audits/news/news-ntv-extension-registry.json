@@ -61,9 +61,10 @@
       "news_id": "news-ntv-ai-free-will-2023",
       "episode_date": "2023-05-18",
       "source_url": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
-      "status": "ideas_offered",
+      "status": "selected",
       "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
-      "history": "image-history/news-ntv-ai-free-will-2023.json"
+      "history": "image-history/news-ntv-ai-free-will-2023.json",
+      "selected_id": 2
     },
     {
       "news_id": "news-ntv-infosec-2022",

@@ -2,7 +2,7 @@
   "news_id": "news-ntv-ai-free-will-2023",
   "source": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
   "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
-  "status": "ideas_offered",
+  "status": "selected",
   "rounds": [
     {
       "round": 1,
@@ -81,6 +81,21 @@
       "similarity_review": "Compared with accepted chip montage, chained laptop and archived digital freedom opposed hands. Concepts use distinct subjects and no people; optical maze differs from prior SIPREC beam splitter by top-down physical maze and choice metaphor. Brain model is physical rather than prior screen illustration."
     }
   ],
-  "selected": null,
+  "selected": {
+    "round": 1,
+    "id": 2,
+    "title": "Марионетка без нитей",
+    "description": "Фотореалистичный шарнирный механический манекен, над ним свободно висят оборванные нити. Без человека и театральной сцены, крупный план на холодном фоне.",
+    "fp": [
+      "mechanical_puppet_still_life",
+      "neutral_photo_studio",
+      "articulated_mechanical_puppet",
+      "autonomy_from_external_control",
+      "puppet_below_loose_threads",
+      "front_eye_level",
+      "medium_close"
+    ],
+    "asset_binding": "Generic mechanical mannequin, no named product or logo; no external assets required."
+  },
   "candidates": []
 }
