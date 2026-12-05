@@ -3484,8 +3484,34 @@
         "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/"
       ],
       "expected_asset": "assets/news/leningrad-npp2.webp",
-      "status": "ideas_offered",
-      "history": "docs/page-audits/news/image-history/news-leningrad-npp2.json"
+      "status": "selected",
+      "history": "docs/page-audits/news/image-history/news-leningrad-npp2.json",
+      "selected_id": "news-leningrad-npp2-r01-2",
+      "used": [
+        [
+          [
+            "news-leningrad-npp2-r01-2"
+          ],
+          "radio_docking_editorial",
+          "illustrative_fire_service_room_with_photo",
+          "portable_radio_in_charging_dock",
+          [
+            "verified_plant_photo",
+            "shelf"
+          ],
+          "ready_for_operational_communication",
+          "radio_dock_close_foreground_photo_in_rear_panel",
+          "eye_level_close",
+          "close",
+          "soft_indoor",
+          "gray_red_blue",
+          "clean_margin_original_svg",
+          [
+            "МДИС"
+          ],
+          "stationary radio dock with plant photo"
+        ]
+      ]
     },
     {
       "sequence": 32,
