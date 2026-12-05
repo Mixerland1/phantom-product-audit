@@ -2,7 +2,7 @@
   "news_id": "news-ntv-ai-free-will-2023",
   "source": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
   "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
-  "status": "selected",
+  "status": "candidate_shown",
   "rounds": [
     {
       "round": 1,
@@ -97,5 +97,23 @@
     ],
     "asset_binding": "Generic mechanical mannequin, no named product or logo; no external assets required."
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "g01",
+      "generation_id": "d4d71e22-0fc6-452e-aac5-6984a7facb3e",
+      "file_id": "file_00000000b9188210bc8472df30b8591b",
+      "status": "awaiting_owner_decision",
+      "asset_bindings": [],
+      "qa": "No people, visible text or brand marks. Severed control threads and mechanical figure present. Conceptual android illustration rather than actual product photo; owner decision required. GitHub image master not imported.",
+      "fingerprint": [
+        "mechanical_puppet_editorial",
+        "dark_technology_lab",
+        "humanoid_android_and_severed_threads",
+        "autonomy_from_external_control",
+        "center_android_open_arms_under_broken_crossbar",
+        "low_angle",
+        "medium_close"
+      ]
+    }
+  ]
 }

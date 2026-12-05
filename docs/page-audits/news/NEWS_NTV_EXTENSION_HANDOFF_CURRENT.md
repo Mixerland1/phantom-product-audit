@@ -2,3 +2,5 @@
 Original 33 accepted and confirmed masters preserved. Extension 2/4 accepted, 0/4 remotely confirmed. Microchips and AI ban g01 accepted; exact displayed compositions converted to WebP locally (hashes in histories). Transfer pending. Next: AI free will episode 18.05.2023, RUTUBE description confirms participant, uploader not verified official; seek authorized video before embedding. Five concepts offered; await choice. No site or main changes.
 
 Owner selected concept 2: mechanical marionette under severed control threads. Generate one candidate only.
+
+Candidate g01 displayed; await owner acceptance before preparing the WebP master or moving to the fourth episode. No site or main changes.
