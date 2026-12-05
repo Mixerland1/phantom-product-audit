@@ -2,7 +2,7 @@
   "news_id": "news-ntv-ai-ban-2024",
   "source": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
   "source_status": "RUTUBE programme channel title and description confirm 19.12.2024 and Shurunov as sceptic; playback not verified",
-  "status": "ideas_offered",
+  "status": "selected",
   "rounds": [
     {
       "round": 1,
@@ -81,6 +81,22 @@
       "similarity_review": "Compared with prior registry fingerprints and accepted chip composition: no repeated map/chip-centered montage, scales, opposed human/robot hands, server rack or studio participants. Generic objects, no logos or named product."
     }
   ],
-  "selected": null,
+  "selected": {
+    "round": 1,
+    "id": "owner-01",
+    "title": "ИИ под замком",
+    "description": "Открытый ноутбук с абстрактной визуализацией нейросети на экране, корпус и экран опутаны массивной стальной цепью, крупный навесной замок на переднем плане. Фотореалистичный предметный кадр, без текста, людей и брендов.",
+    "fp": [
+      "chained_laptop_editorial_still_life",
+      "neutral_dark_technology_studio",
+      "open_laptop_wrapped_in_chain_and_large_padlock",
+      "restriction_of_ai",
+      "single_laptop_center_chain_lock_foreground",
+      "front_three_quarter",
+      "medium_close"
+    ],
+    "asset_binding": "Generic unbranded objects only; no external assets required.",
+    "similarity_review": "Distinct physical restraint metaphor and chained laptop composition; not the previous chip montage or archived digital freedom hand scene."
+  },
   "candidates": []
 }
