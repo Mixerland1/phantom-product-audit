@@ -3,9 +3,9 @@
   "baseline": "83b9f250be44373553af884a8b208810872a9ab2",
   "scope": "Дополнительные эфиры НТВ, отдельно от 33 принятых архивных иллюстраций",
   "progress": {
-    "accepted": 2,
+    "accepted": 3,
     "total": 4,
-    "active": "news-ntv-ai-free-will-2023"
+    "active": "news-ntv-infosec-2022"
   },
   "owner_rules": {
     "no_people": true,
@@ -61,18 +61,29 @@
       "news_id": "news-ntv-ai-free-will-2023",
       "episode_date": "2023-05-18",
       "source_url": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
-      "status": "candidate_shown",
+      "status": "approved_pending_asset",
       "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
       "history": "image-history/news-ntv-ai-free-will-2023.json",
       "selected_id": 2,
-      "candidate_id": "g03"
+      "candidate_id": "g03",
+      "master": {
+        "expected_path": "assets/news/ntv-ai-free-will-2023.webp",
+        "local_path": "/mnt/data/ntv-ai-free-will-2023.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 268392,
+        "sha256": "8b9db743d0a967a1a54e6c78524f0a6ce810c8ea1b7fce421228baa767995737",
+        "expected_git_blob_sha": "6b68e6b07c97832ba887fd20791b8afde8074dbc",
+        "import_status": "pending; local bytes verified, remote blob not confirmed"
+      }
     },
     {
       "news_id": "news-ntv-infosec-2022",
       "episode_date": "2022-06-30",
       "source_url": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/",
-      "status": "planned",
-      "source_status": "reverify source before authoring"
+      "status": "ideas_offered",
+      "source_status": "RUTUBE description confirms episode 30.06.2022 and participant as sceptic; uploader xCoder not verified official. Official/authorized video still needed for embed.",
+      "history": "image-history/news-ntv-infosec-2022.json"
     }
   ],
   "rejected_previous": "Four generic fictional studio scenes rejected; do not use or regenerate this visual formula."

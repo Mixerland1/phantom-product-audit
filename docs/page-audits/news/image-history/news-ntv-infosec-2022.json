@@ -1,0 +1,86 @@
+{
+  "news_id": "news-ntv-infosec-2022",
+  "source": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/",
+  "source_status": "RUTUBE description confirms episode 30.06.2022 and participant as sceptic; uploader xCoder not verified official. Official/authorized video still needed for embed.",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round": 1,
+      "ideas": [
+        {
+          "id": 1,
+          "title": "Трещина в идеальной защите",
+          "description": "Светящийся кристалл данных внутри толстого прозрачного защитного куба. Тонкая трещина только что прошла по грани; один красный импульс проникает внутрь. Метафора уязвимости, не реального инцидента.",
+          "fp": [
+            "glass_security_metaphor_photo",
+            "dark_optical_studio",
+            "cracked_glass_cube_and_data_crystal",
+            "imperfection_of_absolute_security",
+            "single_cube_with_diagonal_crack",
+            "three_quarter",
+            "close"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Последний рубеж",
+          "description": "Физическая модель трёх концентрических защитных колец вокруг носителя данных. Красный световой импульс миновал внешние кольца и остановился на внутреннем. Вид сверху, действие читается сразу.",
+          "fp": [
+            "physical_security_model",
+            "matte_technology_tabletop",
+            "concentric_metal_rings",
+            "defense_in_depth",
+            "concentric_rings_with_inbound_pulse",
+            "overhead",
+            "tabletop"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Эффект домино",
+          "description": "Ряд металлических пластин в момент падения; последний элемент упирается в массивный неподвижный блок. Метафора каскадного сбоя и локализации последствий.",
+          "fp": [
+            "kinetic_domino_photo",
+            "neutral_industrial_studio",
+            "falling_metal_domino_tiles",
+            "cascading_failure_containment",
+            "diagonal_falling_row_stopped_by_block",
+            "low_side",
+            "medium_close"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Подмена сигнала",
+          "description": "На лабораторном столе несколько прозрачных оптоволоконных кабелей с холодным светом; один яркий красный импульс выделяется на фоне одинаковых потоков. Макросъёмка, без имитации реального интерфейса.",
+          "fp": [
+            "fiber_optic_macro_photo",
+            "optical_test_bench",
+            "fiber_optic_bundle",
+            "anomalous_signal_detection",
+            "parallel_fibers_with_one_contrasting_pulse",
+            "side_macro",
+            "extreme_closeup"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Неуязвимый сейф?",
+          "description": "Массивная закрытая стальная дверь хранилища; тонкая полоска света из небольшого вентиляционного отверстия подчёркивает вопрос, существует ли абсолютно закрытая система. Без замков и цепей в кадре.",
+          "fp": [
+            "architectural_security_photo",
+            "generic_secure_storage_corridor",
+            "steel_vault_door_and_light_gap",
+            "limits_of_perimeter_security",
+            "off_center_door_with_small_light_leak",
+            "low_oblique",
+            "wide_environmental"
+          ]
+        }
+      ],
+      "similarity_review": "No chains, padlocks, robot characters, people, chips as central subject or repeated TV studio. Glass cube differs from archived layered slabs and registry panel by breach narrative; rings differ from optical splitter by concentric defense concept; fiber optics use anomaly instead of recording branch. All five represent questions, not real incidents."
+    }
+  ],
+  "selected": null,
+  "candidates": []
+}

@@ -2,7 +2,7 @@
   "news_id": "news-ntv-ai-free-will-2023",
   "source": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
   "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
-  "status": "candidate_shown",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round": 1,
@@ -138,7 +138,7 @@
       "id": "g03",
       "generation_id": "c02a1ab4-d198-4322-b00d-2b2e07bc2954",
       "file_id": "file_00000000bf94821087797ad8fb59e589",
-      "status": "awaiting_owner_decision",
+      "status": "owner_accepted",
       "asset_bindings": [],
       "qa": "No chains or locks. Dynamic movement and broken puppet cords. Human hand (no face), AI lettering and holographic brain added by generator, deviations from brief; owner decision required. No asset imported.",
       "fingerprint": [
@@ -155,5 +155,19 @@
   "revision": {
     "candidate": "g03",
     "brief": "Mechanical marionette actively severs thin textile puppet control cords with its own hands. Clearly visible taut cords, frayed ends separating, wooden control crossbar falling, dynamic asymmetric posture. Strictly no chains, metal links, locks, AI lettering, logos, people or screen graphics. 16:9."
+  },
+  "owner_acceptance": {
+    "message": "берем. дальше",
+    "deviation_accepted": true
+  },
+  "master": {
+    "expected_path": "assets/news/ntv-ai-free-will-2023.webp",
+    "local_path": "/mnt/data/ntv-ai-free-will-2023.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 268392,
+    "sha256": "8b9db743d0a967a1a54e6c78524f0a6ce810c8ea1b7fce421228baa767995737",
+    "expected_git_blob_sha": "6b68e6b07c97832ba887fd20791b8afde8074dbc",
+    "import_status": "pending; local bytes verified, remote blob not confirmed"
   }
 }
