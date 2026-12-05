@@ -52,6 +52,11 @@ try:
                     assert page.locator(".editorial-tabs").count() == 0
                     assert page.locator(".news-hero-motion").get_attribute("aria-hidden") == "true"
                     assert page.locator(".news-hero-pulse").count() == 4
+                    page.wait_for_function("document.querySelector('.news-hero-signals').dataset.veinsReady === 'true'")
+                    assert int(page.locator(".news-hero-signals").get_attribute("data-veins-active")) >= 1
+                    traces = page.locator(".news-hero-pulse").evaluate_all("""els => els.map(e=>({samples:Number(e.dataset.veinSamples), mean:Number(e.dataset.veinMean), positive:Number(e.dataset.veinPositive), active:e.style.display!=='none'}))""")
+                    assert all(p["samples"] > 100 and p["mean"] > .25 and p["positive"] > .50 for p in traces if p["active"]), traces
+                    case["vein_traces"] = traces
                     assert page.locator(".news-hero-panels i").count() == 4
                     assert page.locator(".news-hero-panels i").first.evaluate("(e)=>getComputedStyle(e).animationName") == "none"
                     assert page.locator(".news-hero-pulse").first.evaluate("(e)=>getComputedStyle(e).animationName") == "none"
