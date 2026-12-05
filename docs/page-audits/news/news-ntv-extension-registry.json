@@ -100,7 +100,7 @@
     }
   ],
   "rejected_previous": "Four generic fictional studio scenes rejected; do not use or regenerate this visual formula.",
-  "integration_status": "37 local pages and cards; six RUTUBE embeds startup verified; 296 article browser cases PASS at ed4d73719710fdeeaf996b00a606e325bf11a998; rights, deployed CSP, visual review and release pending",
+  "integration_status": "Owner accepted preview news section after merged PR #144/#145; 37 articles, 37 approved images, 37 SEO passports; 296/296 news browser cases, 6 embedded players and 14/14 chapter click playback verified. Migration registry ready; production release not authorized.",
   "videos": [
     {
       "id": "news-ntv-internet-future",
@@ -168,5 +168,18 @@
         "result": "PASS startup >=5 seconds; not full-duration verification"
       }
     }
-  ]
+  ],
+  "owner_acceptance": {
+    "date": "2026-12-06",
+    "status": "PREVIEW_OWNER_ACCEPTED",
+    "main": "ea8f8e17ab8e7351c6c8d5775c1e344e1a594a0b",
+    "prs": [
+      144,
+      145
+    ],
+    "newsQaRun": 47568723705,
+    "livePlaybackRun": 47568723693,
+    "standEvidence": "owner reported acceptance; no independent server hash or updater log received",
+    "production": "NOT_AUTHORIZED"
+  }
 }
