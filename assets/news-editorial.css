@@ -34,3 +34,11 @@ html[data-theme=dark] .news-card__links a.news-card__primary{color:#ff9baa}
 .news-card a:focus-visible,.publication a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 @media(min-width:901px){.news-card h3{min-height:2.54em}}
 @media(max-width:650px){.news-card__body{padding:19px}.publication{padding:26px 0 48px}.publication-heading h1:after{width:44px}.publication-copy{font-size:16px}.publication-nav{margin-bottom:24px}}
+
+/* Stage 1 QA: visible focus, adequate editorial hit areas, no hidden interactive media. */
+.news-card h3 a{display:block;min-height:24px}
+.news-card__links a,.publication-nav a,.publication-related a,.publication-neighbors a{display:inline-flex;align-items:center;min-height:32px;padding-block:4px}
+.news-card__links a:focus-visible,.news-card h3 a:focus-visible{outline-offset:2px}
+.publication-neighbors{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px 24px;font-size:15px}
+.publication-neighbors a:last-child{max-width:440px}
+@media(max-width:650px){.news-card__links a,.publication-nav a,.publication-related a,.publication-neighbors a{min-height:44px}.publication-neighbors{flex-direction:column}}
