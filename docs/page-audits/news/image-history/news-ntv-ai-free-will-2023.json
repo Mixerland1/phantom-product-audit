@@ -2,7 +2,7 @@
   "news_id": "news-ntv-ai-free-will-2023",
   "source": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
   "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
-  "status": "revision_requested",
+  "status": "candidate_shown",
   "rounds": [
     {
       "round": 1,
@@ -133,6 +133,23 @@
         "close"
       ],
       "owner_feedback": "у нас цепи были в прошлом принтскрине. это повтор"
+    },
+    {
+      "id": "g03",
+      "generation_id": "c02a1ab4-d198-4322-b00d-2b2e07bc2954",
+      "file_id": "file_00000000bf94821087797ad8fb59e589",
+      "status": "awaiting_owner_decision",
+      "asset_bindings": [],
+      "qa": "No chains or locks. Dynamic movement and broken puppet cords. Human hand (no face), AI lettering and holographic brain added by generator, deviations from brief; owner decision required. No asset imported.",
+      "fingerprint": [
+        "mechanical_puppet_editorial",
+        "dark_technology_environment",
+        "android_breaking_puppet_cords",
+        "autonomy_from_external_control",
+        "diagonal_android_reaching_from_controller_toward_light",
+        "low_oblique",
+        "medium_wide"
+      ]
     }
   ],
   "revision": {

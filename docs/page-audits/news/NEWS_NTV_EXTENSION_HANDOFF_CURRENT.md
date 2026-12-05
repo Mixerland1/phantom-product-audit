@@ -10,3 +10,5 @@ Owner rejected static g01; g02 requested to show active rupture of control strin
 Candidate g02 shown; dynamic action present but chains replaced intended control threads and repeat previous motif. AI lettering added. Wait for owner decision. No site or main changes.
 
 Owner rejected g02 because chains repeat the previous illustration. g03: original marionette cords, active rupture and falling wooden controller; no chains or locks. No site changes.
+
+Candidate g03 shown; no repeated chains. Human hand and AI lettering are unrequested deviations. Wait for owner decision. No site or main changes.
