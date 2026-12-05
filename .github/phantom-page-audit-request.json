@@ -3,60 +3,46 @@
   "page": "support.html",
   "benchmark": [
     {
-      "id": "atlassian",
-      "url": "https://support.atlassian.com/",
-      "host": "atlassian.com",
-      "why": "Enterprise software support by app and deployment model",
+      "id": "redhat",
+      "url": "https://docs.redhat.com/en",
+      "host": "redhat.com",
+      "why": "Enterprise Linux product documentation search and index",
       "asset_hosts": [
-        "images.ctfassets.net",
-        "fonts.googleapis.com",
-        "fonts.gstatic.com",
-        "atl-paas.net",
-        "atlassian.com"
-      ]
-    },
-    {
-      "id": "netapp",
-      "url": "https://www.netapp.com/support-and-training/",
-      "host": "netapp.com",
-      "why": "Enterprise data storage and infrastructure support",
-      "asset_hosts": [
-        "fonts.googleapis.com",
-        "fonts.gstatic.com",
-        "static.netapp.com"
-      ]
-    },
-    {
-      "id": "apple",
-      "url": "https://support.apple.com/",
-      "host": "apple.com",
-      "why": "Supplementary minimal product selector and visual hierarchy",
-      "asset_hosts": [
-        "apple.com",
-        "apple-mapkit.com",
+        "redhat.com",
+        "redhatstatic.com",
         "fonts.googleapis.com",
         "fonts.gstatic.com"
       ]
     },
     {
-      "id": "microsoft",
-      "url": "https://support.microsoft.com/en-us/",
-      "host": "microsoft.com",
-      "why": "Enterprise and consumer software search and product selection",
+      "id": "gitlab",
+      "url": "https://docs.gitlab.com/",
+      "host": "gitlab.com",
+      "why": "Enterprise self-managed software documentation by user task",
       "asset_hosts": [
-        "microsoft.com",
-        "microsoftonline.com",
-        "s-microsoft.com",
-        "akamaized.net"
+        "gitlab.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
       ]
     },
     {
-      "id": "axisdocs",
-      "url": "https://help.axis.com/en-us",
-      "host": "axis.com",
-      "why": "Recording and security technical documentation catalog",
+      "id": "cloudflare",
+      "url": "https://developers.cloudflare.com/",
+      "host": "cloudflare.com",
+      "why": "Supplementary enterprise infrastructure documentation navigation",
       "asset_hosts": [
-        "axis.com",
+        "cloudflare.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ]
+    },
+    {
+      "id": "netappdocs",
+      "url": "https://docs.netapp.com/",
+      "host": "netapp.com",
+      "why": "Enterprise storage product documentation and category filters",
+      "asset_hosts": [
+        "netapp.com",
         "fonts.googleapis.com",
         "fonts.gstatic.com"
       ]
