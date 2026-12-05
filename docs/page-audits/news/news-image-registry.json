@@ -3578,8 +3578,34 @@
         "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
       ],
       "expected_asset": "assets/news/kudankulam-spares.webp",
-      "status": "ideas_offered",
-      "history": "docs/page-audits/news/image-history/news-kudankulam-spares.json"
+      "status": "selected",
+      "history": "docs/page-audits/news/image-history/news-kudankulam-spares.json",
+      "selected_id": "news-kudankulam-spares-r01-3",
+      "used": [
+        [
+          [
+            "news-kudankulam-spares-r01-3"
+          ],
+          "bilateral_supply_editorial",
+          "neutral_logistics_display",
+          "small_russia_india_flag_cards_and_package",
+          [
+            "verified_plant_photo"
+          ],
+          "international_spares_supply",
+          "small_flags_and_package_below_wide_photo",
+          "front_eye_level",
+          "medium_wide",
+          "natural_soft",
+          "white_saffron_green_blue",
+          "clean_margin_original_svgs",
+          [
+            "Phantom",
+            "МДИС"
+          ],
+          "country flag cards and package beneath plant photo"
+        ]
+      ]
     },
     {
       "sequence": 33,
