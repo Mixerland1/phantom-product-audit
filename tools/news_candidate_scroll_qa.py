@@ -78,7 +78,22 @@ try:
                     page.screenshot(path=str(OUT / f"article-{label}-full.png"), full_page=True, animations="disabled")
                     assert page.locator(".publication-intro").count() == 1
                     assert page.locator(".publication-figure figcaption").count() == 0
-                    assert page.locator(".publication-content").evaluate("(e)=>getComputedStyle(e).display") == "flow-root"
+                    assert page.locator(".publication-content").evaluate("(e)=>getComputedStyle(e).display") == "block"
+                    assert page.locator(".publication-figure").evaluate("(e)=>getComputedStyle(e).cssFloat") == "none"
+                    layout = page.evaluate("""() => {
+                        const rect = s => document.querySelector(s).getBoundingClientRect();
+                        const h = rect('.publication-heading'), f = rect('.publication-figure'),
+                              im = rect('.publication-figure img'), lead = rect('.publication-intro'),
+                              body = rect('.publication-copy');
+                        return {heading: h.width, width: f.width, ratio: im.width / im.height,
+                                aligned: Math.abs(h.left-f.left)<2 && Math.abs(f.left-lead.left)<2 && Math.abs(f.left-body.left)<2,
+                                ordered: f.bottom<=lead.top && lead.bottom<=body.top,
+                                bodyWidth:body.width};
+                    }""")
+                    assert layout["aligned"] and layout["ordered"], layout
+                    assert layout["width"] <= 722 and layout["bodyWidth"] <= 722, layout
+                    assert abs(layout["ratio"] - 16/9) < .02, layout
+                    case["article_layout"] = layout
                     assert page.locator(".publication-copy ul li").count() == 3
                     assert page.locator(".news-publication-switcher").evaluate("(e)=>getComputedStyle(e).position") == "sticky"
                     assert page.locator(".news-publication-switcher .solutions-switcher-neighbor--previous").get_attribute("href") == "phantom-home.html"
