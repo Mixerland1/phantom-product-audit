@@ -6,7 +6,7 @@
     "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
   ],
   "expected_asset": "assets/news/mosenergo-history.webp",
-  "status": "generated",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round_id": "news-mosenergo-history-r01",
@@ -300,7 +300,7 @@
         "width": 1672,
         "height": 941
       },
-      "review": "User authorized logo-only correction. Removed generated logo by local sky reconstruction and composited original SVG, preserving all pixels outside bounding box x1179..1625 y38..163. Final visual confirmation pending.",
+      "review": "User authorized logo-only correction. Removed generated logo by local sky reconstruction and composited original SVG, preserving all pixels outside bounding box x1179..1625 y38..163. Final visual confirmation pending. Final owner acceptance explicitly received 2026-12-05. Exact master SHA-256 matched.",
       "asset_bindings": [
         {
           "entity": "Phantom",
@@ -319,7 +319,7 @@
       "qa": {
         "branding": "LOGO_QA_PASS",
         "site": "illustrative reference-based plant; not direct photo and not specific installation evidence",
-        "composition": "agreed to logo-only correction; final confirmation pending"
+        "composition": "Owner accepted final g02 on 2026-12-05."
       }
     }
   ],
@@ -543,5 +543,17 @@
     "transfer_status": "local_candidate_prepared_not_uploaded",
     "generation": "news-mosenergo-history-g02"
   },
-  "owner_note": "да. давай промпт по дальнейшей работе"
+  "owner_note": "05.12.2026: владелец явно подтвердил финальный исправленный кадр: «подтверждаю».",
+  "pending_asset": {
+    "path": "assets/news/mosenergo-history.webp",
+    "accepted_generation": "news-mosenergo-history-g02",
+    "owner_acceptance": "подтверждаю",
+    "sha256": "f54545149b194fd710262d7c40504d50a8f804167655dc0a80b72e01f8f690f0",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 214602,
+    "transfer_status": "local_master_prepared_not_uploaded",
+    "alt": "Металлическая композиция «5+» на фоне иллюстративного вида теплоэлектростанции с логотипом Phantom",
+    "note": "Кадр g02 принят после точного наложения оригинального SVG. Референсный вид станции не является документальной фотографией; права и условия использования внешнего фото проверить отдельно."
+  }
 }

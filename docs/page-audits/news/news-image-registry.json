@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 32,
+    "accepted": 33,
     "confirmed": 0,
-    "active": "news-mosenergo-history"
+    "active": null
   },
   "fingerprint_columns": [
     "ids",
@@ -3957,7 +3957,7 @@
         "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
       ],
       "expected_asset": "assets/news/mosenergo-history.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-mosenergo-history.json",
       "selected_id": "news-mosenergo-history-r01-4",
       "used": [
@@ -4031,7 +4031,14 @@
           ],
           "large brushed-metal 5+ on terrace, reference-based thermal plant, Phantom upper right"
         ]
-      ]
+      ],
+      "accepted_generation": "news-mosenergo-history-g02",
+      "master": {
+        "path": "assets/news/mosenergo-history.webp",
+        "git_blob_sha": null,
+        "sha256": "f54545149b194fd710262d7c40504d50a8f804167655dc0a80b72e01f8f690f0",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     }
   ]
 }
