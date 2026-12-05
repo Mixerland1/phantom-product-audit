@@ -1,0 +1,92 @@
+name: Phantom NTV live playback diagnostic
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - '.github/workflows/phantom-ntv-live-diagnostic.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rutube:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.57.0 && python -m playwright install --with-deps chromium
+      - name: Observe actual embeds on local candidate pages
+        shell: bash
+        run: |
+          python - <<'PY'
+          import asyncio, json, pathlib, subprocess, threading, functools
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from playwright.async_api import async_playwright
+          root = pathlib.Path.cwd()
+          registry = json.loads((root/'docs/page-audits/news/news-ntv-extension-registry.json').read_text())
+          server = ThreadingHTTPServer(('127.0.0.1',0), functools.partial(SimpleHTTPRequestHandler,directory=str(root)))
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          out = pathlib.Path('qa-ntv-live')
+          out.mkdir(exist_ok=True)
+          print('CHECKOUT', subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),flush=True)
+          async def probe(browser, item):
+              ctx = await browser.new_context(viewport={'width':1280,'height':900})
+              page = await ctx.new_page()
+              errors = []
+              responses = []
+              page.on('requestfailed',lambda r: errors.append({'host':r.url.split('/')[2] if '://' in r.url else '', 'failure':r.failure}) if 'rutube' in r.url else None)
+              page.on('response',lambda r: responses.append({'status':r.status,'kind':r.request.resource_type}) if r.url.startswith(item['embed']) and r.request.resource_type=='document' else None)
+              result = {'id':item['id'],'expected_embed':item['embed'],'status':'UNVERIFIED'}
+              try:
+                  await page.add_init_script("""window.__rtEvents=[];window.addEventListener('message',e=>{if(e.origin==='https://rutube.ru'){try{let d=typeof e.data==='string'?JSON.parse(e.data):e.data;if(d&&typeof d.type==='string'&&d.type.startsWith('player:'))window.__rtEvents.push({type:d.type,data:d.type==='player:currentTime'||d.type==='player:changeState'?d.data:null});}catch(_){}}});""")
+                  await page.goto(f"http://127.0.0.1:{server.server_port}/{item['id']}.html",wait_until='domcontentloaded',timeout=20000)
+                  iframe=page.locator('.publication-video iframe')
+                  assert await iframe.count()==1
+                  assert await iframe.get_attribute('src')==item['embed']
+                  await iframe.scroll_into_view_if_needed(timeout=10000)
+                  await iframe.wait_for(state='visible',timeout=10000)
+                  await page.wait_for_timeout(5000)
+                  frame=await (await iframe.element_handle()).content_frame()
+                  result['frame_url']=frame.url if frame else None
+                  if frame:
+                      result['frame_title']=await frame.title()
+                      result['frame_text_before']=(await frame.locator('body').inner_text(timeout=5000))[:700]
+                      # Actual user-like click on the visible player, no autoplay permission bypass.
+                      await iframe.click(timeout=10000)
+                      await page.wait_for_timeout(25000)
+                      result['frame_text_after']=(await frame.locator('body').inner_text(timeout=5000))[:700]
+                  events=await page.evaluate('window.__rtEvents')
+                  result['event_types']=sorted({e['type'] for e in events})
+                  result['time_samples']=[e['data'] for e in events if e['type']=='player:currentTime'][-20:]
+                  result['states']=[e['data'] for e in events if e['type']=='player:changeState'][-10:]
+                  result['content_start_event']='player:playStart' in result['event_types']
+                  # Raw evidence, not an automatic PASS: ads and playback must be distinguished in review.
+              except Exception as exc:
+                  result['exception']=str(exc)[:700]
+              finally:
+                  result['embed_http']=responses
+                  result['request_failures']=errors[:20]
+                  try: await page.screenshot(path=str(out/(item['id']+'.png')),timeout=5000)
+                  except Exception: pass
+                  await ctx.close()
+              print('NTV_LIVE_RESULT',json.dumps(result,ensure_ascii=False),flush=True)
+              return result
+          async def main():
+              async with async_playwright() as p:
+                  browser=await p.chromium.launch()
+                  results=await asyncio.gather(*(probe(browser,i) for i in registry['videos']))
+                  await browser.close()
+              (out/'results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
+          asyncio.run(main())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ntv-live-evidence
+          path: qa-ntv-live/
+          retention-days: 7
