@@ -2,7 +2,7 @@
   "news_id": "news-ntv-ai-free-will-2023",
   "source": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
   "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round": 1,
@@ -168,6 +168,6 @@
     "bytes": 268392,
     "sha256": "8b9db743d0a967a1a54e6c78524f0a6ce810c8ea1b7fce421228baa767995737",
     "expected_git_blob_sha": "6b68e6b07c97832ba887fd20791b8afde8074dbc",
-    "import_status": "pending; local bytes verified, remote blob not confirmed"
+    "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
   }
 }

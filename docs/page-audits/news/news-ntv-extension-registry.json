@@ -5,7 +5,8 @@
   "progress": {
     "accepted": 4,
     "total": 4,
-    "active": null
+    "active": null,
+    "remote_verified": 4
   },
   "owner_rules": {
     "no_people": true,
@@ -22,7 +23,7 @@
       "episode_date": "2024-05-16",
       "source_url": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
       "source_status": "owner confirmed title/date/participation; playback not independently verified",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "image-history/news-ntv-microchips-2024.json",
       "selected_id": 4,
       "candidate_id": "g01",
@@ -34,7 +35,7 @@
         "bytes": 258832,
         "sha256": "4a0a14d5127f5bc9c22a39dfe9b9db958fe789c3f0dce90afbfcac174ac3a227",
         "expected_git_blob_sha": "450e42d9d3e3f4f1416f09ead7184c823a069e88",
-        "import_status": "pending; local bytes verified, remote blob not confirmed"
+        "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
       }
     },
     {
@@ -42,7 +43,7 @@
       "episode_date": "2024-12-19",
       "source_url": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
       "source_status": "RUTUBE programme channel title and description confirm 19.12.2024 and Shurunov as sceptic; playback not verified",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "image-history/news-ntv-ai-ban-2024.json",
       "selected_id": "owner-01",
       "candidate_id": "g01",
@@ -54,14 +55,14 @@
         "bytes": 163248,
         "sha256": "740382cf71c833ec7f2a7e98c811be31fab8d69fe45d1fa3b47feeadf5fd95c0",
         "expected_git_blob_sha": "706ba3118bb93fbeeec6390f1b5b270df21069f0",
-        "import_status": "pending; local bytes verified, remote blob not confirmed"
+        "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
       }
     },
     {
       "news_id": "news-ntv-ai-free-will-2023",
       "episode_date": "2023-05-18",
       "source_url": "https://rutube.ru/video/531895fb51065dd07cda394e4034cc7b/",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "source_status": "RUTUBE description confirms episode 18.05.2023 and participant as sceptic; uploader is not verified official; seek official publication/authorized player before embedding",
       "history": "image-history/news-ntv-ai-free-will-2023.json",
       "selected_id": 2,
@@ -74,14 +75,14 @@
         "bytes": 268392,
         "sha256": "8b9db743d0a967a1a54e6c78524f0a6ce810c8ea1b7fce421228baa767995737",
         "expected_git_blob_sha": "6b68e6b07c97832ba887fd20791b8afde8074dbc",
-        "import_status": "pending; local bytes verified, remote blob not confirmed"
+        "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
       }
     },
     {
       "news_id": "news-ntv-infosec-2022",
       "episode_date": "2022-06-30",
       "source_url": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "source_status": "RUTUBE description confirms episode 30.06.2022 and participant as sceptic; uploader xCoder not verified official. Official/authorized video still needed for embed.",
       "history": "image-history/news-ntv-infosec-2022.json",
       "selected_id": 5,
@@ -94,7 +95,7 @@
         "bytes": 238886,
         "sha256": "d431e8f3b3310cb5984e4a2da61c9b44d9b04381e70eda296dfb536953098a3b",
         "expected_git_blob_sha": "72d07896bf37d29a41a353bb21e2aaeb0a683ba1",
-        "import_status": "pending; local bytes verified, remote blob not confirmed"
+        "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
       }
     }
   ],

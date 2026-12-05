@@ -2,7 +2,7 @@
   "news_id": "news-ntv-microchips-2024",
   "source": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
   "source_status": "owner confirmed title/date/participation; playback not independently verified",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round": 1,
@@ -128,6 +128,6 @@
     "bytes": 258832,
     "sha256": "4a0a14d5127f5bc9c22a39dfe9b9db958fe789c3f0dce90afbfcac174ac3a227",
     "expected_git_blob_sha": "450e42d9d3e3f4f1416f09ead7184c823a069e88",
-    "import_status": "pending; local bytes verified, remote blob not confirmed"
+    "import_status": "remote Git blob SHA and size verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed in Codex report"
   }
 }
