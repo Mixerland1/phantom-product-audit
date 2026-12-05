@@ -2,7 +2,7 @@
   "news_id": "news-ntv-infosec-2022",
   "source": "https://rutube.ru/video/407daf7af94665f122770f736600b80b/",
   "source_status": "RUTUBE description confirms episode 30.06.2022 and participant as sceptic; uploader xCoder not verified official. Official/authorized video still needed for embed.",
-  "status": "ideas_offered",
+  "status": "selected",
   "rounds": [
     {
       "round": 1,
@@ -81,6 +81,22 @@
       "similarity_review": "No chains, padlocks, robot characters, people, chips as central subject or repeated TV studio. Glass cube differs from archived layered slabs and registry panel by breach narrative; rings differ from optical splitter by concentric defense concept; fiber optics use anomaly instead of recording branch. All five represent questions, not real incidents."
     }
   ],
-  "selected": null,
+  "selected": {
+    "round": 1,
+    "id": 5,
+    "title": "Неуязвимый сейф?",
+    "description": "Массивная закрытая стальная дверь хранилища; тонкая полоска света из небольшого вентиляционного отверстия подчёркивает вопрос, существует ли абсолютно закрытая система. Без замков и цепей в кадре.",
+    "fp": [
+      "architectural_security_photo",
+      "generic_secure_storage_corridor",
+      "steel_vault_door_and_light_gap",
+      "limits_of_perimeter_security",
+      "off_center_door_with_small_light_leak",
+      "low_oblique",
+      "wide_environmental"
+    ],
+    "asset_binding": "Generic unbranded vault door and corridor; no external assets required.",
+    "visual_direction": "Photorealistic dramatic secure data vault, heavy closed steel door, narrow light leak makes the security paradox immediately legible. No chains, padlocks, people, text, brands or fictitious interfaces."
+  },
   "candidates": []
 }
