@@ -2,7 +2,7 @@
   "news_id": "news-ntv-microchips-2024",
   "source": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
   "source_status": "owner confirmed title/date/participation; playback not independently verified",
-  "status": "candidate_shown",
+  "status": "approved_pending_asset",
   "rounds": [
     {
       "round": 1,
@@ -102,7 +102,7 @@
       "id": "g01",
       "generation_id": "a9413d15-e036-43c8-8a5d-3ccf829446dd",
       "file_id": "file_0000000022d08210b5f14e36aebb8821",
-      "status": "awaiting_owner_decision",
+      "status": "owner_accepted",
       "asset_bindings": [],
       "qa": "No people, logo or text; visible map and glowing circuit traces depart from selected neutral no-map concept; owner decision required. GitHub image master not imported.",
       "fingerprint": [
@@ -115,5 +115,19 @@
         "wide"
       ]
     }
-  ]
+  ],
+  "owner_acceptance": {
+    "message": "годится. дальше",
+    "map_deviation_accepted": true
+  },
+  "master": {
+    "expected_path": "assets/news/ntv-microchips-2024.webp",
+    "local_path": "/mnt/data/ntv-microchips-2024.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 258832,
+    "sha256": "4a0a14d5127f5bc9c22a39dfe9b9db958fe789c3f0dce90afbfcac174ac3a227",
+    "expected_git_blob_sha": "450e42d9d3e3f4f1416f09ead7184c823a069e88",
+    "import_status": "pending; local bytes verified, remote blob not confirmed"
+  }
 }

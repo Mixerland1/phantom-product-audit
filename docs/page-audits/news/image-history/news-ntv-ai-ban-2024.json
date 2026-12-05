@@ -1,0 +1,86 @@
+{
+  "news_id": "news-ntv-ai-ban-2024",
+  "source": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
+  "source_status": "RUTUBE programme channel title and description confirm 19.12.2024 and Shurunov as sceptic; playback not verified",
+  "status": "ideas_offered",
+  "rounds": [
+    {
+      "round": 1,
+      "ideas": [
+        {
+          "id": 1,
+          "title": "Красный выключатель",
+          "description": "На лабораторном столе компактный вычислительный модуль, рядом крупный физический аварийный выключатель под прозрачной крышкой. Символ контроля над ИИ.",
+          "fp": [
+            "industrial_control_still_life",
+            "electronics_lab",
+            "emergency_stop_switch",
+            "human_control_of_ai",
+            "switch_foreground_compute_module_rear",
+            "low_side",
+            "close"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Граница дозволенного",
+          "description": "Ряд тонких световых дорожек на матовой поверхности упирается в непрозрачный красный барьер. Фотография физической инсталляции, без карт и текста.",
+          "fp": [
+            "physical_light_installation",
+            "minimal_gallery",
+            "light_tracks_and_barrier",
+            "limits_of_ai",
+            "parallel_tracks_blocked_by_transverse_barrier",
+            "low_frontal",
+            "medium"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "ИИ под контролем",
+          "description": "Открытый ноутбук с абстрактной нейросетевой визуализацией рядом с закрытым бумажным сводом правил, без читаемых надписей. Сдержанный офисный натюрморт.",
+          "fp": [
+            "regulation_desk_photo",
+            "neutral_office",
+            "laptop_and_rulebook",
+            "technology_governance",
+            "asymmetric_two_objects",
+            "overhead",
+            "tabletop"
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Робот за стеклом",
+          "description": "Промышленная роботизированная рука остановлена за прозрачным защитным ограждением. Пустой производственный участок, отражения и дневной свет.",
+          "fp": [
+            "robotics_environment_photo",
+            "industrial_test_cell",
+            "stationary_robot_arm",
+            "regulated_autonomy",
+            "arm_behind_safety_glass",
+            "side_eye_level",
+            "wide"
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Разомкнутая цепь",
+          "description": "Макро реального электрического разъединителя с видимым зазором между контактами. Холодный металл, один красный акцент. Метафора ограничения работы системы.",
+          "fp": [
+            "electrical_macro_photo",
+            "electrical_test_bench",
+            "open_circuit_disconnect",
+            "interrupted_operation",
+            "separated_contacts_with_gap",
+            "oblique_macro",
+            "extreme_closeup"
+          ]
+        }
+      ],
+      "similarity_review": "Compared with prior registry fingerprints and accepted chip composition: no repeated map/chip-centered montage, scales, opposed human/robot hands, server rack or studio participants. Generic objects, no logos or named product."
+    }
+  ],
+  "selected": null,
+  "candidates": []
+}

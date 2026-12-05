@@ -1,4 +1,2 @@
 # NTV extension – 05.12.2026
-Original 33 accepted and confirmed masters preserved. Four additional episodes in separate queue; first microchips 16.05.2024 confirmed by owner. Neutral thematic images without people, fictional studios, overlays or brands. Round 1: owner selected concept 4, microchip market. One candidate requested; no people, logos or text. Prior four studio candidates rejected. Do not modify original registry, manifest or HTML until approved assets and separate integration. Embed official RUTUBE players without autoplay during integration; playback and CSP verification pending. Main and AEZA unchanged.
-
-Candidate g01 displayed; map is an unrequested deviation from the selected concept. Wait for owner decision. No asset import or site changes.
+Original 33 accepted and confirmed masters preserved. Extension 1/4 accepted, 0/4 remotely confirmed. Microchips g01 accepted with map; exact displayed composition converted to WebP locally (hash in history). Transfer to GitHub pending. Next: AI ban episode 19.12.2024, verified RUTUBE description, five concepts offered, wait for selection. No site or main changes.

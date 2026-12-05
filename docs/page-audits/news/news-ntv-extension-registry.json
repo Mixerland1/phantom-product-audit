@@ -3,9 +3,9 @@
   "baseline": "83b9f250be44373553af884a8b208810872a9ab2",
   "scope": "Дополнительные эфиры НТВ, отдельно от 33 принятых архивных иллюстраций",
   "progress": {
-    "accepted": 0,
+    "accepted": 1,
     "total": 4,
-    "active": "news-ntv-microchips-2024"
+    "active": "news-ntv-ai-ban-2024"
   },
   "owner_rules": {
     "no_people": true,
@@ -22,17 +22,28 @@
       "episode_date": "2024-05-16",
       "source_url": "https://rutube.ru/video/576d73c0c33d05cf283a2ded413b52ac/",
       "source_status": "owner confirmed title/date/participation; playback not independently verified",
-      "status": "candidate_shown",
+      "status": "approved_pending_asset",
       "history": "image-history/news-ntv-microchips-2024.json",
       "selected_id": 4,
-      "candidate_id": "g01"
+      "candidate_id": "g01",
+      "master": {
+        "expected_path": "assets/news/ntv-microchips-2024.webp",
+        "local_path": "/mnt/data/ntv-microchips-2024.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 258832,
+        "sha256": "4a0a14d5127f5bc9c22a39dfe9b9db958fe789c3f0dce90afbfcac174ac3a227",
+        "expected_git_blob_sha": "450e42d9d3e3f4f1416f09ead7184c823a069e88",
+        "import_status": "pending; local bytes verified, remote blob not confirmed"
+      }
     },
     {
       "news_id": "news-ntv-ai-ban-2024",
       "episode_date": "2024-12-19",
       "source_url": "https://rutube.ru/video/e39b45edd63a2a7851679f43f8c9e668/",
-      "source_status": "participant confirmed in public description; inconsistent episode year in retrieved page vs search, confirm before publication",
-      "status": "planned"
+      "source_status": "RUTUBE programme channel title and description confirm 19.12.2024 and Shurunov as sceptic; playback not verified",
+      "status": "ideas_offered",
+      "history": "image-history/news-ntv-ai-ban-2024.json"
     },
     {
       "news_id": "news-ntv-ai-free-will-2023",
