@@ -3,61 +3,62 @@
   "page": "support.html",
   "benchmark": [
     {
-      "id": "axis",
-      "url": "https://www.axis.com/support",
+      "id": "atlassian",
+      "url": "https://support.atlassian.com/",
+      "host": "atlassian.com",
+      "why": "Enterprise software support by app and deployment model",
+      "asset_hosts": [
+        "images.ctfassets.net",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "atl-paas.net",
+        "atlassian.com"
+      ]
+    },
+    {
+      "id": "netapp",
+      "url": "https://www.netapp.com/support-and-training/",
+      "host": "netapp.com",
+      "why": "Enterprise data storage and infrastructure support",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "static.netapp.com"
+      ]
+    },
+    {
+      "id": "apple",
+      "url": "https://support.apple.com/",
+      "host": "apple.com",
+      "why": "Supplementary minimal product selector and visual hierarchy",
+      "asset_hosts": [
+        "apple.com",
+        "apple-mapkit.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ]
+    },
+    {
+      "id": "microsoft",
+      "url": "https://support.microsoft.com/en-us/",
+      "host": "microsoft.com",
+      "why": "Enterprise and consumer software search and product selection",
+      "asset_hosts": [
+        "microsoft.com",
+        "microsoftonline.com",
+        "s-microsoft.com",
+        "akamaized.net"
+      ]
+    },
+    {
+      "id": "axisdocs",
+      "url": "https://help.axis.com/en-us",
       "host": "axis.com",
-      "why": "Professional recording and network security support hub",
+      "why": "Recording and security technical documentation catalog",
       "asset_hosts": [
+        "axis.com",
         "fonts.googleapis.com",
-        "fonts.gstatic.com",
-        "cdn.axis.com",
-        "help.axis.com"
-      ]
-    },
-    {
-      "id": "cisco",
-      "url": "https://www.cisco.com/c/en/us/support/index.html",
-      "host": "cisco.com",
-      "why": "Enterprise networking support by product and resource",
-      "asset_hosts": [
-        "fonts.googleapis.com",
-        "fonts.gstatic.com",
-        "cisco.com"
-      ]
-    },
-    {
-      "id": "siemens",
-      "url": "https://www.siemens.com/en-gb/support/",
-      "host": "siemens.com",
-      "why": "Industrial B2B support navigation and service segmentation",
-      "asset_hosts": [
-        "fonts.googleapis.com",
-        "fonts.gstatic.com",
-        "assets.siemens.com",
-        "siemens.com"
-      ]
-    },
-    {
-      "id": "motorola",
-      "url": "https://support.motorolasolutions.com/s/support-search?language=en_US",
-      "host": "motorolasolutions.com",
-      "why": "Mission-critical communications support search and document filters",
-      "asset_hosts": [
-        "fonts.googleapis.com",
-        "fonts.gstatic.com",
-        "motorolasolutions.com"
-      ]
-    },
-    {
-      "id": "dell",
-      "url": "https://www.dell.com/support/home/en-us",
-      "host": "dell.com",
-      "why": "Enterprise hardware identification and direct manual access",
-      "asset_hosts": [
-        "fonts.googleapis.com",
-        "fonts.gstatic.com",
-        "dell.com",
-        "dellcdn.com"
+        "fonts.gstatic.com"
       ]
     }
   ]
