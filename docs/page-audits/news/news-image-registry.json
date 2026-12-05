@@ -7,9 +7,9 @@
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
     "total": 33,
-    "accepted": 31,
+    "accepted": 32,
     "confirmed": 0,
-    "active": "news-kudankulam-spares"
+    "active": "news-mosenergo-history"
   },
   "fingerprint_columns": [
     "ids",
@@ -3578,7 +3578,7 @@
         "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
       ],
       "expected_asset": "assets/news/kudankulam-spares.webp",
-      "status": "generated",
+      "status": "approved_pending_asset",
       "history": "docs/page-audits/news/image-history/news-kudankulam-spares.json",
       "selected_id": "news-kudankulam-spares-r01-3",
       "used": [
@@ -3723,8 +3723,231 @@
             "Phantom (original SVG direct composite)"
           ],
           "windblown flags above three cropped visible containers with original perspective-corrected marks; coastal plant backdrop"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g06"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_full_barge_horizontal_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_full_barge_horizontal_plant_rear"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g07"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_full_barge_horizontal_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "original_svg_perspective_container_marks",
+          [
+            "Phantom (original SVG direct composite; light wordmark adaptation)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_full_barge_horizontal_plant_rear"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g08"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_full_barge_horizontal_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_full_barge_horizontal_plant_rear"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g09"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_barge_shifted_right_cropped_two_containers_plant_rear",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_barge_shifted_right_cropped_two_containers_plant_rear"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g10"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_barge_shifted_right_2_5_containers_raised_shore",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_reference_based_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_barge_shifted_right_2_5_containers_raised_shore"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g11"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_barge_shifted_right_2_5_containers_shared_water_plane",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_reference_based_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_barge_shifted_right_2_5_containers_shared_water_plane"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g12"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_plant_center_left_diagonal_barge_right_visible_wheelhouse",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_plant_center_left_diagonal_barge_right_visible_wheelhouse"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g13"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "generated_container_marks",
+          [
+            "Phantom (generated; not verified)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers"
+        ],
+        [
+          [
+            "news-kudankulam-spares-g14"
+          ],
+          "container_barge_editorial_montage",
+          "reference_based_coastal_plant_montage",
+          "russian_indian_flags_on_masts_and_container_barge",
+          [
+            "reference_based_plant_view",
+            "waterfront",
+            "wake"
+          ],
+          "international_spares_supply",
+          "flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers",
+          "front_eye_level",
+          "wide_environmental",
+          "bright_daylight",
+          "blue_saffron_red_green",
+          "original_svg_perspective_container_marks",
+          [
+            "Phantom (original SVG direct composite; light wordmark adaptation)"
+          ],
+          "windblown national flags, container barge and coastal plant; flags_left_plant_center_left_diagonal_cropped_barge_right_two_tiers"
         ]
-      ]
+      ],
+      "accepted_generation": "news-kudankulam-spares-g14",
+      "master": {
+        "path": "assets/news/kudankulam-spares.webp",
+        "git_blob_sha": null,
+        "sha256": "cfc87a877cbef0d0ecd676b0d3f29e39d4b69b0c373d706f651b3023ed07c9bf",
+        "transfer_status": "local_master_prepared_not_uploaded"
+      }
     },
     {
       "sequence": 33,
@@ -3734,7 +3957,8 @@
         "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
       ],
       "expected_asset": "assets/news/mosenergo-history.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-mosenergo-history.json"
     }
   ]
 }
