@@ -6,7 +6,7 @@
     "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/"
   ],
   "expected_asset": "assets/news/monitoring.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-monitoring-r01",
@@ -307,7 +307,38 @@
       "logos": []
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/monitoring.webp",
+    "git_blob_sha": "38b50361c221c770a75162feda331d9cb1a041c8",
+    "sha256_if_available": "2bf774e152af617482515df1c60eb0c7ff2725d8c788691af92ebca4536987d8",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 188956,
+    "format": "webp",
+    "alt": "Увеличительное стекло выделяет индикаторы состояния условного стоечного сервера",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-monitoring-g01",
+      "accepted": true,
+      "source_file_id": "file_0000000067708210a33957288509fd03"
+    },
+    "transfer_status": "remote_blob_verified",
+    "source_original": {
+      "filename": "сервер_под_увеличительным_стеклом.png",
+      "source_file_id": "file_0000000067708210a33957288509fd03",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 2207227,
+      "sha256": "5ff090fe066156803027cf9930672dd63c5857466f16468b7c65f52bc4d70fe7"
+    },
+    "local_master_filename": "monitoring.webp",
+    "note": "Кадр принят без логотипа, изображение условное. Не представлять как фотографию конкретной модели Phantom. Не переделывать.",
+    "accepted_generation": "news-monitoring-g01",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 6,
     "prior_fingerprints_compared": 24,
@@ -993,7 +1024,7 @@
     ],
     "conclusion": "Все пять различаются предметом, средой и композиционным принципом; N01 и N05 требуют особого внимания при вариантах 3–4. Принятые бинарные мастера пока не в GitHub, контроль по отпечаткам. Astra Linux относится к платформе, но не центральной теме новости, поэтому запланирован Phantom без лишних логотипов."
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "pending_asset": {
     "path": "assets/news/monitoring.webp",
     "git_blob_sha": null,
@@ -1010,7 +1041,7 @@
       "accepted": true,
       "source_file_id": "file_0000000067708210a33957288509fd03"
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
+    "transfer_status": "superseded_by_approved_asset",
     "source_original": {
       "filename": "сервер_под_увеличительным_стеклом.png",
       "source_file_id": "file_0000000067708210a33957288509fd03",
@@ -1020,7 +1051,8 @@
       "sha256": "5ff090fe066156803027cf9930672dd63c5857466f16468b7c65f52bc4d70fe7"
     },
     "local_master_filename": "monitoring.webp",
-    "note": "Кадр принят без логотипа, изображение условное. Не представлять как фотографию конкретной модели Phantom. Не переделывать."
+    "note": "Кадр принят без логотипа, изображение условное. Не представлять как фотографию конкретной модели Phantom. Не переделывать.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     {

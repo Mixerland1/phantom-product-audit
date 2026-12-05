@@ -6,7 +6,7 @@
     "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/"
   ],
   "expected_asset": "assets/news/leningrad-npp2.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-leningrad-npp2-r01",
@@ -322,7 +322,24 @@
       }
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/leningrad-npp2.webp",
+    "accepted_generation": "news-leningrad-npp2-g02",
+    "owner_acceptance": "принято. следующий",
+    "sha256": "4c56fca80089f9cfb2903444683635a55f682b424d33b83e1589eb6df316c7cb",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 134552,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "88d9783c518f08852001cbaf1363a6f51e7de042",
+    "sha256_if_available": "4c56fca80089f9cfb2903444683635a55f682b424d33b83e1589eb6df316c7cb",
+    "alt": "Радиостанция в зарядной базе на фоне иллюстративного вида Ленинградской АЭС-2",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": [
     {
       "round_id": "news-leningrad-npp2-r01",
@@ -542,7 +559,8 @@
     "width": 1600,
     "height": 900,
     "byte_size": 134552,
-    "transfer_status": "local_master_prepared_not_uploaded"
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: final generated edit accepted; no direct SVG or site photo composite verified. Preserve frame."

@@ -6,7 +6,7 @@
     "https://mdis.ru/news/fantom-5-5-0/"
   ],
   "expected_asset": "assets/news/cross.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-cross-r01",
@@ -523,7 +523,39 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/cross.webp",
+    "git_blob_sha": "f6f058d824464edc76380e1a30d55642d8bab6f8",
+    "sha256_if_available": "0959b7ac44a400f3d9d2753ab736439e33b1d205848e7669c5ad3b6ebfc3b59d",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 134552,
+    "format": "webp",
+    "alt": "Две стеклянные пластины с обозначениями Phantom 5.5.0 и Astra Linux",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-cross-g03",
+      "accepted": true,
+      "source_note": "Найден именно файл, прикреплённый владельцем с указанием «именно вот этот финальный»; мастер изготовлен пропорциональным ресайзом с минимальным кропом, без изменения содержания.",
+      "source_file_id": "file_0000000034e48210b2f7d12da53fab51"
+    },
+    "transfer_status": "remote_blob_verified",
+    "note": "Именно выбранный владельцем кадр. Подлинность обоих начертаний в данном вложении не подтверждена; исключение только для этой новости. Бинарная передача в GitHub не выполнена.",
+    "source_original": {
+      "filename": "Стеклянные плакетки Phantom и Astra Linux.webp",
+      "source_file_id": "file_0000000034e48210b2f7d12da53fab51",
+      "width": 1670,
+      "height": 941,
+      "byte_size": 88894,
+      "sha256": "187e9e7c6c6ac3f9ff2397e8130bb29a1c8fb9117599a6c22a41fd7693d73bab"
+    },
+    "local_master_filename": "cross-owner-final.webp",
+    "accepted_generation": "news-cross-g03",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 3,
     "prior_fingerprints_compared": 12,
@@ -927,7 +959,7 @@
     ],
     "conclusion": "Все пять существенно отличаются от предыдущих выбранных и сгенерированных концепций; сравнены отпечатки, а не все бинарные файлы."
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "selected_logos_review": {
     "phantom": {
       "path": "assets/logos/phantom-black.svg",
@@ -977,7 +1009,7 @@
       "source_note": "Найден именно файл, прикреплённый владельцем с указанием «именно вот этот финальный»; мастер изготовлен пропорциональным ресайзом с минимальным кропом, без изменения содержания.",
       "source_file_id": "file_0000000034e48210b2f7d12da53fab51"
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
+    "transfer_status": "superseded_by_approved_asset",
     "note": "Именно выбранный владельцем кадр. Подлинность обоих начертаний в данном вложении не подтверждена; исключение только для этой новости. Бинарная передача в GitHub не выполнена.",
     "source_original": {
       "filename": "Стеклянные плакетки Phantom и Astra Linux.webp",
@@ -987,6 +1019,7 @@
       "byte_size": 88894,
       "sha256": "187e9e7c6c6ac3f9ff2397e8130bb29a1c8fb9117599a6c22a41fd7693d73bab"
     },
-    "local_master_filename": "cross-owner-final.webp"
+    "local_master_filename": "cross-owner-final.webp",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   }
 }

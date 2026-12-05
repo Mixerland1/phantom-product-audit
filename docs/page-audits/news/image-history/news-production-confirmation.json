@@ -6,7 +6,7 @@
     "https://mdis.ru/news/minpromtorg-zaklyucheni/"
   ],
   "expected_asset": "assets/news/production-confirmation.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-production-confirmation-r01",
@@ -448,14 +448,31 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/production-confirmation.webp",
+    "accepted_generation": "news-production-confirmation-g05",
+    "owner_acceptance": "берем. следующую давай",
+    "sha256": "04427e6bfa30417d8bc06107f1a3e19292ac04d48154fddf52350df8a2366ccc",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 161650,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "6838903191d749a4a7c724cfa73d0f8d8628b6d0",
+    "sha256_if_available": "04427e6bfa30417d8bc06107f1a3e19292ac04d48154fddf52350df8a2366ccc",
+    "alt": "Рельефная карта России с отметкой местоположения и лентой цветов российского флага",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "checked_fingerprints": 73,
     "method": "comparison against compact used fingerprints; distinct subject and composition",
     "nearest": "N02 registry/document theme but different composition; N18 placards vs single illuminated panel; N19 boards vs actual chassis or factory-wide context.",
     "visual_thumbnail_check": "not performed; ideas only"
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "owner_directed_revision": {
     "instruction": "2 только не в центре, а в москве. лого мдис тоже наверное нужно?",
     "decision": "Place Phantom at Moscow in western European Russia, smaller MДИС logo separate in nearby clear area; mark company, not verified production address. Neutral composition preview before direct original overlay.",
@@ -484,6 +501,7 @@
     "width": 1600,
     "height": 900,
     "byte_size": 161650,
-    "transfer_status": "local_master_prepared_not_uploaded"
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   }
 }

@@ -4,7 +4,7 @@
   "archive": "phantom-news-verified-33.zip",
   "archive_sha256": "4cd53ab63bed788cc2600a6d4d7c14048418b104c45dd156b32ae5f51610b404",
   "verified_at": "2026-12-05",
-  "status": "LOCAL_VERIFIED_REMOTE_NOT_UPLOADED",
+  "status": "REMOTE_VERIFIED",
   "total_bytes": 6241562,
   "records": [
     {
@@ -18,7 +18,10 @@
       "news_id": "news-asr",
       "accepted_generation": "news-asr-g05",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "6a390fc7669494bdfe5a162f77e81c1766bb1241",
+      "remote_size": 154820,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 2,
@@ -31,7 +34,10 @@
       "news_id": "news-minprom",
       "accepted_generation": "news-minprom-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "63829c5e91b84a17328cedf091313572e2b0bc38",
+      "remote_size": 153140,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 3,
@@ -44,7 +50,10 @@
       "news_id": "news-aviaton",
       "accepted_generation": "news-aviaton-g01",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "55c7591624c676eac7f64521ecd2de5f3f768220",
+      "remote_size": 159430,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 4,
@@ -57,7 +66,10 @@
       "news_id": "news-cross",
       "accepted_generation": "news-cross-g03",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "f6f058d824464edc76380e1a30d55642d8bab6f8",
+      "remote_size": 134552,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 5,
@@ -70,7 +82,10 @@
       "news_id": "news-goodwin-eltex",
       "accepted_generation": "news-goodwin-eltex-g01",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "d7ef0191993fb5cb2f04c2e42ac167f553699f01",
+      "remote_size": 155738,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 6,
@@ -83,7 +98,10 @@
       "news_id": "news-siprec-protei",
       "accepted_generation": "news-siprec-protei-g02-owner-original",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "7f8a1afaea61734b20c32d9342ccb584030a0875",
+      "remote_size": 85938,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 7,
@@ -96,7 +114,10 @@
       "news_id": "news-monitoring",
       "accepted_generation": "news-monitoring-g01",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "38b50361c221c770a75162feda331d9cb1a041c8",
+      "remote_size": 188956,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 8,
@@ -109,7 +130,10 @@
       "news_id": "news-eltex-phones",
       "accepted_generation": "news-eltex-phones-g01",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "5074d22e3199a43f3d55c3ab674b49e887d014e2",
+      "remote_size": 110902,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 9,
@@ -122,7 +146,10 @@
       "news_id": "news-voip-trial",
       "accepted_generation": "news-voip-trial-g07",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "9f9827b572d0f49c73e402b4f0c857ed13f4d087",
+      "remote_size": 161242,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 10,
@@ -135,7 +162,10 @@
       "news_id": "news-rosseti-northwest",
       "accepted_generation": "news-rosseti-northwest-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "347c005ca0fb5d4ae99a5361a9c68f0a274ebd07",
+      "remote_size": 286626,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 11,
@@ -148,7 +178,10 @@
       "news_id": "news-rosseti-inspection",
       "accepted_generation": "news-rosseti-inspection-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "964856f688d6fb94d7fcb4cf743e1fff12973702",
+      "remote_size": 163134,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 12,
@@ -161,7 +194,10 @@
       "news_id": "news-novovoronezh-npp",
       "accepted_generation": "news-novovoronezh-npp-g03",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "356acf2fd784942507f2214ebbcbd1c8e3e88d71",
+      "remote_size": 288298,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 13,
@@ -174,7 +210,10 @@
       "news_id": "news-rostov-npp-supply",
       "accepted_generation": "news-rostov-npp-supply-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "b07c56b0aab49a40f7f12c3c2cd7c129407790c6",
+      "remote_size": 226472,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 14,
@@ -187,7 +226,10 @@
       "news_id": "news-rosneft-vankor",
       "accepted_generation": "news-rosneft-vankor-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "407d5df82a28f60cba58c6831fb6b09f53242486",
+      "remote_size": 204226,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 15,
@@ -200,7 +242,10 @@
       "news_id": "news-phantom-52",
       "accepted_generation": "news-phantom-52-g08",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "c2a1fa5a9b22885ef7d2cef08f8143c02992e34f",
+      "remote_size": 314762,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 16,
@@ -213,7 +258,10 @@
       "news_id": "news-rostov-cross-2023",
       "accepted_generation": "news-rostov-cross-2023-g04",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "c56e353925dd68b3699cad7489931979cb1acc5f",
+      "remote_size": 245298,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 17,
@@ -226,7 +274,10 @@
       "news_id": "news-kursk-npp2",
       "accepted_generation": "news-kursk-npp2-g03",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "024e6cb77013c0f79c84d46a7de924f377cd96cf",
+      "remote_size": 226916,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 18,
@@ -239,7 +290,10 @@
       "news_id": "news-phantom-cross-astra",
       "accepted_generation": "news-phantom-cross-astra-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "0c777906ede0f5f566db092bf20d22965f1435a7",
+      "remote_size": 65648,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 19,
@@ -252,7 +306,10 @@
       "news_id": "news-radioelectronic-registry",
       "accepted_generation": "news-radioelectronic-registry-g01",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "bb004db23b08f127dcb76d1daeaf6a631b9bbc00",
+      "remote_size": 231220,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 20,
@@ -265,7 +322,10 @@
       "news_id": "news-production-confirmation",
       "accepted_generation": "news-production-confirmation-g05",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "6838903191d749a4a7c724cfa73d0f8d8628b6d0",
+      "remote_size": 161650,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 21,
@@ -278,7 +338,10 @@
       "news_id": "news-phantom-astra-development",
       "accepted_generation": "news-phantom-astra-development-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "21a97795532bc0c7e6751f9fd23072e34d43ceff",
+      "remote_size": 167792,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 22,
@@ -291,7 +354,10 @@
       "news_id": "news-dgk-training",
       "accepted_generation": "news-dgk-training-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "c413cfa5ab251fa0883d3bd981cf6cba4a65ce16",
+      "remote_size": 231782,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 23,
@@ -304,7 +370,10 @@
       "news_id": "news-rosseti-recommendation",
       "accepted_generation": "news-rosseti-recommendation-g06",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "38ec4f2dcfa8acd7acef7ec162596aa780097497",
+      "remote_size": 168958,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 24,
@@ -317,7 +386,10 @@
       "news_id": "news-rzd-project",
       "accepted_generation": "news-rzd-project-g01",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "a0363a823bca9d89457feb5a3364f04c88b7ed2e",
+      "remote_size": 245586,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 25,
@@ -330,7 +402,10 @@
       "news_id": "news-ntv-digital-freedom",
       "accepted_generation": "news-ntv-digital-freedom-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "370b708fbb697df7af450df964cb712d777bdc3f",
+      "remote_size": 141968,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 26,
@@ -343,7 +418,10 @@
       "news_id": "news-ntv-internet-future",
       "accepted_generation": "news-ntv-internet-future-g03",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "935601c742a56f646a301ee613b7c0b83dea41a9",
+      "remote_size": 238052,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 27,
@@ -356,7 +434,10 @@
       "news_id": "news-yarovaya-2018",
       "accepted_generation": "news-yarovaya-2018-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "06f457eb11e570e46e44c53ed1d0326251b83a21",
+      "remote_size": 204244,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 28,
@@ -369,7 +450,10 @@
       "news_id": "news-software-registry",
       "accepted_generation": "news-software-registry-g03",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "cf0de584f5b75c15d02eee25627fa051324f1a6a",
+      "remote_size": 122388,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 29,
@@ -382,7 +466,10 @@
       "news_id": "news-selective-upgrade",
       "accepted_generation": "news-selective-upgrade-g01",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "e7b5d22bc2676d07f9086922a411426026614c5f",
+      "remote_size": 203642,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 30,
@@ -395,7 +482,10 @@
       "news_id": "news-rosseti-east-training",
       "accepted_generation": "news-rosseti-east-training-g09",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "a7396006e1f438bafa15842c54b3689f33e990de",
+      "remote_size": 210066,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 31,
@@ -408,7 +498,10 @@
       "news_id": "news-leningrad-npp2",
       "accepted_generation": "news-leningrad-npp2-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "88d9783c518f08852001cbaf1363a6f51e7de042",
+      "remote_size": 134552,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 32,
@@ -421,7 +514,10 @@
       "news_id": "news-kudankulam-spares",
       "accepted_generation": "news-kudankulam-spares-g14",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "eec17e8907d85e10a0d5f4346785648c9efe610c",
+      "remote_size": 238962,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     },
     {
       "sequence": 33,
@@ -434,7 +530,13 @@
       "news_id": "news-mosenergo-history",
       "accepted_generation": "news-mosenergo-history-g02",
       "owner_accepted": true,
-      "remote_verified": false
+      "remote_verified": true,
+      "remote_git_blob_sha": "846163362354393a8097c51d5b7f6f06b7eef941",
+      "remote_size": 214602,
+      "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
     }
-  ]
+  ],
+  "remote_verified_at": "2026-12-05",
+  "remote_verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+  "remote_verified_count": 33
 }

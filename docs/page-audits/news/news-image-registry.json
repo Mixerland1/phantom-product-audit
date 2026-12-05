@@ -8,7 +8,7 @@
   "progress": {
     "total": 33,
     "accepted": 33,
-    "confirmed": 0,
+    "confirmed": 33,
     "active": null
   },
   "fingerprint_columns": [
@@ -79,15 +79,19 @@
         "https://mdis.ru/news/mtskrs-fantom-vashi-peregovory-teper-v-tekste/"
       ],
       "expected_asset": "assets/news/asr.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-asr.json",
       "selected_id": "news-asr-r01-2",
       "accepted_generation": "news-asr-g05",
       "master": {
         "path": "assets/news/asr.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "6a390fc7669494bdfe5a162f77e81c1766bb1241",
         "sha256": "8bb5a284d29d29d7dd4d9ccf7e85b85a8bb4fbef84f50c2ad426df7bbbce4050",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 154820,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -242,15 +246,19 @@
         "https://mdis.ru/news/mtskrs-fantom-v-reestre-rossiyskoy-promyshlennoy-produktsii-minpromtorga/"
       ],
       "expected_asset": "assets/news/minprom.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-minprom.json",
       "selected_id": "news-minprom-r01-2",
       "accepted_generation": "news-minprom-g02",
       "master": {
         "path": "assets/news/minprom.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "63829c5e91b84a17328cedf091313572e2b0bc38",
         "sha256": "d0ce5ce243fbff8aa6a7d145f75e892e2965026c3d35d5c25798d2f472509ae6",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 153140,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -359,15 +367,19 @@
         "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/"
       ],
       "expected_asset": "assets/news/aviaton.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-aviaton.json",
       "selected_id": "news-aviaton-r01-2",
       "accepted_generation": "news-aviaton-g01",
       "master": {
         "path": "assets/news/aviaton.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "55c7591624c676eac7f64521ecd2de5f3f768220",
         "sha256": "b24a869f424b495be956a7c2f44e95d6a46d2aee9236f972d98d1d06595e4049",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 159430,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -404,15 +416,19 @@
         "https://mdis.ru/news/fantom-5-5-0/"
       ],
       "expected_asset": "assets/news/cross.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-cross.json",
       "selected_id": "news-cross-r01-1",
       "accepted_generation": "news-cross-g03",
       "master": {
         "path": "assets/news/cross.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "f6f058d824464edc76380e1a30d55642d8bab6f8",
         "sha256": "0959b7ac44a400f3d9d2753ab736439e33b1d205848e7669c5ad3b6ebfc3b59d",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 134552,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -519,15 +535,19 @@
         "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/"
       ],
       "expected_asset": "assets/news/goodwin-eltex.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-goodwin-eltex.json",
       "selected_id": "news-goodwin-eltex-r01-5",
       "accepted_generation": "news-goodwin-eltex-g01",
       "master": {
         "path": "assets/news/goodwin-eltex.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "d7ef0191993fb5cb2f04c2e42ac167f553699f01",
         "sha256": "63333cef640b53fc78e8ad9676f32f049323dc74112360393b1cd5cfe64ac30e",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 155738,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -614,15 +634,19 @@
         "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/"
       ],
       "expected_asset": "assets/news/siprec-protei.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-siprec-protei.json",
       "selected_id": "news-siprec-protei-r02-2",
       "accepted_generation": "news-siprec-protei-g02-owner-original",
       "master": {
         "path": "assets/news/siprec-protei.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "7f8a1afaea61734b20c32d9342ccb584030a0875",
         "sha256": "1fad3b76239bf3fd49cacce2b033ca2bdaba70ffc5a2c68570383dc211416c54",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 85938,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -757,15 +781,19 @@
         "https://mdis.ru/news/sistema-monitoringa-v-mtskrs-fantom/"
       ],
       "expected_asset": "assets/news/monitoring.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-monitoring.json",
       "selected_id": "news-monitoring-r01-3",
       "accepted_generation": "news-monitoring-g01",
       "master": {
         "path": "assets/news/monitoring.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "38b50361c221c770a75162feda331d9cb1a041c8",
         "sha256": "2bf774e152af617482515df1c60eb0c7ff2725d8c788691af92ebca4536987d8",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 188956,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -821,15 +849,19 @@
         "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/"
       ],
       "expected_asset": "assets/news/eltex-phones.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-eltex-phones.json",
       "selected_id": "news-eltex-phones-r01-1",
       "accepted_generation": "news-eltex-phones-g01",
       "master": {
         "path": "assets/news/eltex-phones.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "5074d22e3199a43f3d55c3ab674b49e887d014e2",
         "sha256": "3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 110902,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -890,15 +922,19 @@
         "https://mdis.ru/news/zapis-ip-telefonii-besplatno/"
       ],
       "expected_asset": "assets/news/voip-trial.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-voip-trial.json",
       "selected_id": "news-voip-trial-r01-1",
       "accepted_generation": "news-voip-trial-g07",
       "master": {
         "path": "assets/news/voip-trial.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "9f9827b572d0f49c73e402b4f0c857ed13f4d087",
         "sha256": "5ed65c94e2183c219a878b22ac4766d458fc63e8ea1a201e878f89e70c33949c",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 161242,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -1108,15 +1144,19 @@
         "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/"
       ],
       "expected_asset": "assets/news/rosseti-northwest.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-rosseti-northwest.json",
       "selected_id": "news-rosseti-northwest-r01-2",
       "accepted_generation": "news-rosseti-northwest-g02",
       "master": {
         "path": "assets/news/rosseti-northwest.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "347c005ca0fb5d4ae99a5361a9c68f0a274ebd07",
         "sha256": "6d7a7c108ce16cb59ac57dee81311b7491fedfc239d1293758c0130bd4927a3b",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 286626,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -1201,15 +1241,19 @@
         "https://mdis.ru/news/mtskrs-fantom-proshel-proverku-na-sootvetstvie-trebovaniyam-pao-rosseti-/"
       ],
       "expected_asset": "assets/news/rosseti-inspection.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-rosseti-inspection.json",
       "selected_id": "news-rosseti-inspection-r01-4",
       "accepted_generation": "news-rosseti-inspection-g02",
       "master": {
         "path": "assets/news/rosseti-inspection.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "964856f688d6fb94d7fcb4cf743e1fff12973702",
         "sha256": "ad812b4683698239f40b8fd8ebb932960d5b2c9b71236ec960d21878add42ca8",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 163134,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -1298,15 +1342,19 @@
         "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/"
       ],
       "expected_asset": "assets/news/novovoronezh-npp.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-novovoronezh-npp.json",
       "selected_id": "news-novovoronezh-npp-r01-5",
       "accepted_generation": "news-novovoronezh-npp-g03",
       "master": {
         "path": "assets/news/novovoronezh-npp.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "356acf2fd784942507f2214ebbcbd1c8e3e88d71",
         "sha256": "40426c7f48587c2b73a09d082a2c33d394e2af67c0c1b8ac4a83f575f7db064f",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 288298,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -1413,15 +1461,19 @@
         "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-rostovskaya-atomnaya-stantsiya/"
       ],
       "expected_asset": "assets/news/rostov-npp-supply.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-rostov-npp-supply.json",
       "selected_id": "news-rostov-npp-supply-r01-1",
       "accepted_generation": "news-rostov-npp-supply-g02",
       "master": {
         "path": "assets/news/rostov-npp-supply.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "b07c56b0aab49a40f7f12c3c2cd7c129407790c6",
         "sha256": "cf23c01ee022f9b4fa1019246169015d7d84f649268efcea053ce1a7e7e63db5",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 226472,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -1505,15 +1557,19 @@
         "https://mdis.ru/news/pao-nk-rosneft./"
       ],
       "expected_asset": "assets/news/rosneft-vankor.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-rosneft-vankor.json",
       "selected_id": "news-rosneft-vankor-r01-1",
       "accepted_generation": "news-rosneft-vankor-g02",
       "master": {
         "path": "assets/news/rosneft-vankor.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "407d5df82a28f60cba58c6831fb6b09f53242486",
         "sha256": "74de8506b5c10515312f9d82a63afe8c44ab626ddc7c7f570ad297759b0b9b80",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 204226,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -1597,15 +1653,19 @@
         "https://mdis.ru/news/fantom-5/"
       ],
       "expected_asset": "assets/news/phantom-52.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-phantom-52.json",
       "selected_id": "news-phantom-52-r01-3",
       "accepted_generation": "news-phantom-52-g08",
       "master": {
         "path": "assets/news/phantom-52.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "c2a1fa5a9b22885ef7d2cef08f8143c02992e34f",
         "sha256": "b3ebfd699490717365d67c4044e09eb36413ac227856b46de6d200ae734fc005",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 314762,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -1825,15 +1885,19 @@
         "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/"
       ],
       "expected_asset": "assets/news/rostov-cross-2023.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-rostov-cross-2023.json",
       "selected_id": "news-rostov-cross-2023-r01-3",
       "accepted_generation": "news-rostov-cross-2023-g04",
       "master": {
         "path": "assets/news/rostov-cross-2023.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "c56e353925dd68b3699cad7489931979cb1acc5f",
         "sha256": "8401d94e461e8ad1ccc5a33552be4c4b35abad600a494fdf43d1f01447833b3d",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 245298,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -1966,15 +2030,19 @@
         "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/"
       ],
       "expected_asset": "assets/news/kursk-npp2.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-kursk-npp2.json",
       "selected_id": "news-kursk-npp2-r01-3",
       "accepted_generation": "news-kursk-npp2-g03",
       "master": {
         "path": "assets/news/kursk-npp2.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "024e6cb77013c0f79c84d46a7de924f377cd96cf",
         "sha256": "ba455aae054df177930384424f824af511ac48212a8d6b5327ded86995aceefd",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1599,
+        "height": 900,
+        "byte_size": 226916,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -2083,15 +2151,19 @@
         "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
       ],
       "expected_asset": "assets/news/phantom-cross-astra.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-phantom-cross-astra.json",
       "selected_id": "news-phantom-cross-astra-r01-2",
       "accepted_generation": "news-phantom-cross-astra-g02",
       "master": {
         "path": "assets/news/phantom-cross-astra.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "0c777906ede0f5f566db092bf20d22965f1435a7",
         "sha256": "062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 65648,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -2170,15 +2242,19 @@
         "https://mdis.ru/news/reestr-radioelektronnoy-produktsii/"
       ],
       "expected_asset": "assets/news/radioelectronic-registry.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-radioelectronic-registry.json",
       "selected_id": null,
       "accepted_generation": "news-radioelectronic-registry-g01",
       "master": {
         "path": "assets/news/radioelectronic-registry.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "bb004db23b08f127dcb76d1daeaf6a631b9bbc00",
         "sha256": "f69747295b5ff2e4c853d7ebd11480f6452216105e317fa86ac882ba22bb3e00",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 231220,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -2214,15 +2290,19 @@
         "https://mdis.ru/news/minpromtorg-zaklyucheni/"
       ],
       "expected_asset": "assets/news/production-confirmation.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-production-confirmation.json",
       "selected_id": "news-production-confirmation-r01-2",
       "accepted_generation": "news-production-confirmation-g05",
       "master": {
         "path": "assets/news/production-confirmation.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "6838903191d749a4a7c724cfa73d0f8d8628b6d0",
         "sha256": "04427e6bfa30417d8bc06107f1a3e19292ac04d48154fddf52350df8a2366ccc",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 161650,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -2354,15 +2434,19 @@
         "https://mdis.ru/news/po-fantom-pod-astra-linux/"
       ],
       "expected_asset": "assets/news/phantom-astra-development.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-phantom-astra-development.json",
       "selected_id": "news-phantom-astra-development-r01-3",
       "accepted_generation": "news-phantom-astra-development-g02",
       "master": {
         "path": "assets/news/phantom-astra-development.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "21a97795532bc0c7e6751f9fd23072e34d43ceff",
         "sha256": "496834827323d08e49b17f8dab57a720f34c7bebe12caf120f192aec0ef79a1b",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1599,
+        "height": 900,
+        "byte_size": 167792,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -2448,15 +2532,19 @@
         "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
       ],
       "expected_asset": "assets/news/dgk-training.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-dgk-training.json",
       "selected_id": "news-dgk-training-r01-1",
       "accepted_generation": "news-dgk-training-g02",
       "master": {
         "path": "assets/news/dgk-training.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "c413cfa5ab251fa0883d3bd981cf6cba4a65ce16",
         "sha256": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1599,
+        "height": 900,
+        "byte_size": 231782,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       },
       "used": [
         [
@@ -2537,7 +2625,7 @@
         "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
       ],
       "expected_asset": "assets/news/rosseti-recommendation.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-rosseti-recommendation.json",
       "selected_id": "news-rosseti-recommendation-r01-3",
       "used": [
@@ -2711,9 +2799,13 @@
       "accepted_generation": "news-rosseti-recommendation-g06",
       "master": {
         "path": "assets/news/rosseti-recommendation.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "38ec4f2dcfa8acd7acef7ec162596aa780097497",
         "sha256": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 168958,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     },
     {
@@ -2724,7 +2816,7 @@
         "https://mdis.ru/news/kompaniya-mdis-realizovala-krupnyy-proekt-v-oao-rzhd/"
       ],
       "expected_asset": "assets/news/rzd-project.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-rzd-project.json",
       "used": [
         [
@@ -2757,9 +2849,13 @@
       "accepted_generation": "news-rzd-project-g01",
       "master": {
         "path": "assets/news/rzd-project.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "a0363a823bca9d89457feb5a3364f04c88b7ed2e",
         "sha256": "db80d6b8b1eef74793cfc3949dc97d149bdda30dfcf44d6f7e082439acf51009",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 245586,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     },
     {
@@ -2770,7 +2866,7 @@
         "https://mdis.ru/news/tsifrovoy-mir-lishit-nas-svobody-i-voli/"
       ],
       "expected_asset": "assets/news/ntv-digital-freedom.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-ntv-digital-freedom.json",
       "selected_id": "news-ntv-digital-freedom-r01-5",
       "used": [
@@ -2842,9 +2938,13 @@
       "accepted_generation": "news-ntv-digital-freedom-g02",
       "master": {
         "path": "assets/news/ntv-digital-freedom.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "370b708fbb697df7af450df964cb712d777bdc3f",
         "sha256": "21960d345a530726ddbb21c25306c63b1eb2d60a38313fce768e9f14a249ec85",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 141968,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     },
     {
@@ -2855,7 +2955,7 @@
         "https://mdis.ru/news/nash-sotrudnik-vystupil-ekspertom-na-kanale-ntv/"
       ],
       "expected_asset": "assets/news/ntv-internet-future.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-ntv-internet-future.json",
       "selected_id": "news-ntv-internet-future-r01-2",
       "used": [
@@ -2952,9 +3052,13 @@
       "accepted_generation": "news-ntv-internet-future-g03",
       "master": {
         "path": "assets/news/ntv-internet-future.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "935601c742a56f646a301ee613b7c0b83dea41a9",
         "sha256": "8dea284310a549bfe75042bfb2d32bb7f346a32249788669b31f5de7e4023754",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 238052,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     },
     {
@@ -2965,7 +3069,7 @@
         "https://mdis.ru/news/zakon-yarovoy-vstupaet-v-silu/"
       ],
       "expected_asset": "assets/news/yarovaya-2018.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-yarovaya-2018.json",
       "selected_id": "news-yarovaya-2018-r01-2",
       "used": [
@@ -3039,9 +3143,13 @@
       "accepted_generation": "news-yarovaya-2018-g02",
       "master": {
         "path": "assets/news/yarovaya-2018.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "06f457eb11e570e46e44c53ed1d0326251b83a21",
         "sha256": "3be33f07aa727f6bcf0fd2261959dfdaf4a2e85c450badcda624246215d43ddd",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 204244,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     },
     {
@@ -3052,7 +3160,7 @@
         "https://mdis.ru/news/fantom-vklyuchyen-v-edinyy-reestr-rossiyskogo-po/"
       ],
       "expected_asset": "assets/news/software-registry.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-software-registry.json",
       "selected_id": "news-software-registry-r01-1",
       "used": [
@@ -3155,9 +3263,13 @@
       "accepted_generation": "news-software-registry-g03",
       "master": {
         "path": "assets/news/software-registry.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "cf0de584f5b75c15d02eee25627fa051324f1a6a",
         "sha256": "5e6c14739ac904d7b48d5d22efb3774d9d1c0074b9834be633c94fb1c69f86ec",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 122388,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     },
     {
@@ -3168,7 +3280,7 @@
         "https://mdis.ru/news/kompleksnoe-obnovlenie-selektivnoy-sistemy-registratsii-dispetcherskikh-peregovorov/"
       ],
       "expected_asset": "assets/news/selective-upgrade.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-selective-upgrade.json",
       "selected_id": "news-selective-upgrade-r01-2",
       "used": [
@@ -3221,9 +3333,13 @@
       "accepted_generation": "news-selective-upgrade-g01",
       "master": {
         "path": "assets/news/selective-upgrade.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "e7b5d22bc2676d07f9086922a411426026614c5f",
         "sha256": "339fd6ddf2f15aac0b325a767e050ce079dbd2e687ce1471dcf919c4a6d00d9b",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 203642,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     },
     {
@@ -3234,7 +3350,7 @@
         "https://mdis.ru/news/kompaniey-mdis-bylo-provedeno-obuchenie-dlya-sotrudnikov-sluzhby-ekspluatatsii/"
       ],
       "expected_asset": "assets/news/rosseti-east-training.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-rosseti-east-training.json",
       "selected_id": "news-rosseti-east-training-r01-2",
       "used": [
@@ -3471,9 +3587,13 @@
       "accepted_generation": "news-rosseti-east-training-g09",
       "master": {
         "path": "assets/news/rosseti-east-training.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "a7396006e1f438bafa15842c54b3689f33e990de",
         "sha256": "b428be53b282939786b46c62e9eaa64d53fcfb5d803bc1f7f65aab0382dd9dd1",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 210066,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     },
     {
@@ -3484,7 +3604,7 @@
         "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/"
       ],
       "expected_asset": "assets/news/leningrad-npp2.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-leningrad-npp2.json",
       "selected_id": "news-leningrad-npp2-r01-2",
       "used": [
@@ -3565,9 +3685,13 @@
       "accepted_generation": "news-leningrad-npp2-g02",
       "master": {
         "path": "assets/news/leningrad-npp2.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "88d9783c518f08852001cbaf1363a6f51e7de042",
         "sha256": "4c56fca80089f9cfb2903444683635a55f682b424d33b83e1589eb6df316c7cb",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 134552,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     },
     {
@@ -3578,7 +3702,7 @@
         "https://mdis.ru/news/postavka-zip-na-aes-kudankulam/"
       ],
       "expected_asset": "assets/news/kudankulam-spares.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-kudankulam-spares.json",
       "selected_id": "news-kudankulam-spares-r01-3",
       "used": [
@@ -3944,9 +4068,13 @@
       "accepted_generation": "news-kudankulam-spares-g14",
       "master": {
         "path": "assets/news/kudankulam-spares.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "eec17e8907d85e10a0d5f4346785648c9efe610c",
         "sha256": "cfc87a877cbef0d0ecd676b0d3f29e39d4b69b0c373d706f651b3023ed07c9bf",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 238962,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     },
     {
@@ -3957,7 +4085,7 @@
         "https://mdis.ru/news/bolee-5-let-na-predpriyatiyakh-mosenergo-ekspluatiruetsya-oborudovanie-zao-mdis-/"
       ],
       "expected_asset": "assets/news/mosenergo-history.webp",
-      "status": "approved_pending_asset",
+      "status": "approved",
       "history": "docs/page-audits/news/image-history/news-mosenergo-history.json",
       "selected_id": "news-mosenergo-history-r01-4",
       "used": [
@@ -4035,9 +4163,13 @@
       "accepted_generation": "news-mosenergo-history-g02",
       "master": {
         "path": "assets/news/mosenergo-history.webp",
-        "git_blob_sha": null,
+        "git_blob_sha": "846163362354393a8097c51d5b7f6f06b7eef941",
         "sha256": "f54545149b194fd710262d7c40504d50a8f804167655dc0a80b72e01f8f690f0",
-        "transfer_status": "local_master_prepared_not_uploaded"
+        "transfer_status": "remote_blob_verified",
+        "width": 1600,
+        "height": 900,
+        "byte_size": 214602,
+        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
       }
     }
   ]

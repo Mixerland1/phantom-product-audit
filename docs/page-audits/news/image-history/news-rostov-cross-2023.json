@@ -6,7 +6,7 @@
     "https://mdis.ru/news/rostovskaya-atomnaya-stantsiya/"
   ],
   "expected_asset": "assets/news/rostov-cross-2023.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-rostov-cross-2023-r01",
@@ -525,7 +525,38 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/rostov-cross-2023.webp",
+    "git_blob_sha": "c56e353925dd68b3699cad7489931979cb1acc5f",
+    "sha256_if_available": "8401d94e461e8ad1ccc5a33552be4c4b35abad600a494fdf43d1f01447833b3d",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 245298,
+    "format": "webp",
+    "alt": "Разворот фотоальбома с Ростовской АЭС и иллюстрацией оборудования Phantom Cross",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-rostov-cross-2023-g04",
+      "accepted": true,
+      "source_file_id": "file_00000000a4b88210a3b0f177a896e962"
+    },
+    "transfer_status": "remote_blob_verified",
+    "source_original": {
+      "filename": "премиальный_разворот_аэс_и_phantom_cross.png",
+      "source_file_id": "file_00000000a4b88210a3b0f177a896e962",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 2334067,
+      "sha256": "a014120024d13581c024eabb5aea087bf9f0ede90b194ac5eb3386f99b46e517"
+    },
+    "local_master_filename": "rostov-cross-2023.webp",
+    "note": "WebP q90, minimal center crop, no visual retouch. Exact accepted g04, not earlier g02. Logo and hardware not independently verified.",
+    "accepted_generation": "news-rostov-cross-2023-g04",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 15,
     "prior_fingerprints_compared": 60,
@@ -2118,7 +2149,7 @@
     "conclusion": "Все пять включают фото Ростовской АЭС; различаются центральные объекты и принципы композиции. Не повторять ящик N13, диспетчерскую N12, шестерни N15, радиостанцию N14. Сравнение по реестру.",
     "missing_fingerprints": 0
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "generation_preflight": {
     "date": "2026-12-04",
     "candidate_id": "news-rostov-cross-2023-g01",
@@ -2410,7 +2441,7 @@
       "accepted": true,
       "source_file_id": "file_00000000a4b88210a3b0f177a896e962"
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
+    "transfer_status": "superseded_by_approved_asset",
     "source_original": {
       "filename": "премиальный_разворот_аэс_и_phantom_cross.png",
       "source_file_id": "file_00000000a4b88210a3b0f177a896e962",
@@ -2420,7 +2451,8 @@
       "sha256": "a014120024d13581c024eabb5aea087bf9f0ede90b194ac5eb3386f99b46e517"
     },
     "local_master_filename": "rostov-cross-2023.webp",
-    "note": "WebP q90, minimal center crop, no visual retouch. Exact accepted g04, not earlier g02. Logo and hardware not independently verified."
+    "note": "WebP q90, minimal center crop, no visual retouch. Exact accepted g04, not earlier g02. Logo and hardware not independently verified.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     {

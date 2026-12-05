@@ -6,7 +6,7 @@
     "https://mdis.ru/news/podtverzhdena-sovmestimost-mtskrs-fantom-s-oborudovaniem-goodwin/"
   ],
   "expected_asset": "assets/news/goodwin-eltex.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-goodwin-eltex-r01",
@@ -514,7 +514,36 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/goodwin-eltex.webp",
+    "git_blob_sha": "d7ef0191993fb5cb2f04c2e42ac167f553699f01",
+    "sha256_if_available": "63333cef640b53fc78e8ad9676f32f049323dc74112360393b1cd5cfe64ac30e",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 155738,
+    "format": "webp",
+    "alt": "Иллюстрация взаимодействия беспроводной и стационарной телефонии с системой записи переговоров",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-goodwin-eltex-g01",
+      "accepted": true,
+      "source_file_id": "file_0000000008408210b3ed6b1b5c740433"
+    },
+    "transfer_status": "remote_blob_verified",
+    "source_original": {
+      "filename": "Интеграция Goodwin, Eltex и Phantom.webp",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 100728,
+      "sha256": "33951d93b541624167a33c43d776531837e5004971a270c1c287cf79f156fc34"
+    },
+    "note": "Сохранить именно утверждённое владельцем изображение. Точность знаков и согласование Eltex не подтверждены. Не выдавать иллюстрацию за фото реальных моделей или схему подключения. Перед публикацией проверить разрешение на использование знаков. Бинарная передача в GitHub пока не выполнена.",
+    "accepted_generation": "news-goodwin-eltex-g01",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 4,
     "prior_fingerprints_compared": 16,
@@ -1018,7 +1047,7 @@
     ],
     "conclusion": "Нет повторов по семи осям. Сравнение по отпечаткам, не полный бинарный контроль."
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "selected_logos_review": {
     "phantom": {
       "path": "assets/news/_references/phantom-owner.svg",
@@ -1053,7 +1082,7 @@
       "accepted": true,
       "source_file_id": "file_0000000008408210b3ed6b1b5c740433"
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
+    "transfer_status": "superseded_by_approved_asset",
     "source_original": {
       "filename": "Интеграция Goodwin, Eltex и Phantom.webp",
       "width": 1672,
@@ -1061,7 +1090,8 @@
       "byte_size": 100728,
       "sha256": "33951d93b541624167a33c43d776531837e5004971a270c1c287cf79f156fc34"
     },
-    "note": "Сохранить именно утверждённое владельцем изображение. Точность знаков и согласование Eltex не подтверждены. Не выдавать иллюстрацию за фото реальных моделей или схему подключения. Перед публикацией проверить разрешение на использование знаков. Бинарная передача в GitHub пока не выполнена."
+    "note": "Сохранить именно утверждённое владельцем изображение. Точность знаков и согласование Eltex не подтверждены. Не выдавать иллюстрацию за фото реальных моделей или схему подключения. Перед публикацией проверить разрешение на использование знаков. Бинарная передача в GitHub пока не выполнена.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     {

@@ -5,7 +5,7 @@
   "sourceAudit": "docs/page-audits/news/2026-12-03-67db4c2.md",
   "routeStatus": "PROPOSED_OWNER_INTEGRATOR_REVIEW",
   "sortStatus": "official_source_order_pending_verified_years",
-  "imageSpecStatus": "PROPOSED_PENDING_LAYOUT_QA",
+  "imageSpecStatus": "APPROVED_REMOTE_VERIFIED_ALL_33",
   "records": [
     {
       "sequence": 1,
@@ -23,9 +23,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Микрофон на рабочем столе диспетчера; звуковая волна переходит в абстрактные горизонтальные линии текста без букв. Не изображать ИИ-аналитику или интерфейс продукта.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "8bb5a284d29d29d7dd4d9ccf7e85b85a8bb4fbef84f50c2ad426df7bbbce4050",
+      "imageGitBlobSha": "6a390fc7669494bdfe5a162f77e81c1766bb1241",
+      "imageBytes": 154820,
+      "imageAlt": "Иллюстрация преобразования аудиозаписи диспетчерских переговоров электростанции в текст",
+      "acceptedGeneration": "news-asr-g05"
     },
     {
       "sequence": 2,
@@ -43,9 +48,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Нейтральная папка официальных документов на столе, фон из российского промышленного производства. Без герба, печатей, реестровых номеров, флага и поддельных сертификатов.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "d0ce5ce243fbff8aa6a7d145f75e892e2965026c3d35d5c25798d2f472509ae6",
+      "imageGitBlobSha": "63829c5e91b84a17328cedf091313572e2b0bc38",
+      "imageBytes": 153140,
+      "imageAlt": "Иллюстрация внесения комплекса «Фантом» в реестр российской промышленной продукции",
+      "acceptedGeneration": "news-minprom-g02"
     },
     {
       "sequence": 3,
@@ -63,9 +73,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Современная диспетчерская аэропорта, силуэт самолёта на перроне через окно, рабочее место в процессе разработки. Не показывать конкретное изделие или действующую систему как выпущенную.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "b24a869f424b495be956a7c2f44e95d6a46d2aee9236f972d98d1d06595e4049",
+      "imageGitBlobSha": "55c7591624c676eac7f64521ecd2de5f3f768220",
+      "imageBytes": 159430,
+      "imageAlt": "Диспетчерская вышка аэропорта и пассажирский самолёт на рассвете",
+      "acceptedGeneration": "news-aviaton-g01"
     },
     {
       "sequence": 4,
@@ -83,9 +98,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Крупный план нейтрального серверного оборудования и световой абстракции программного обновления; не изображать логотип Astra Linux или интерфейс Phantom Cross.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "0959b7ac44a400f3d9d2753ab736439e33b1d205848e7669c5ad3b6ebfc3b59d",
+      "imageGitBlobSha": "f6f058d824464edc76380e1a30d55642d8bab6f8",
+      "imageBytes": 134552,
+      "imageAlt": "Две стеклянные пластины с обозначениями Phantom 5.5.0 и Astra Linux",
+      "acceptedGeneration": "news-cross-g03"
     },
     {
       "sequence": 5,
@@ -103,9 +123,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Абстрактный технический стенд испытаний: нейтральная беспроводная трубка, сетевые кабели и измерительный прибор; без имитации моделей Goodwin/Eltex.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "63333cef640b53fc78e8ad9676f32f049323dc74112360393b1cd5cfe64ac30e",
+      "imageGitBlobSha": "d7ef0191993fb5cb2f04c2e42ac167f553699f01",
+      "imageBytes": 155738,
+      "imageAlt": "Иллюстрация взаимодействия беспроводной и стационарной телефонии с системой записи переговоров",
+      "acceptedGeneration": "news-goodwin-eltex-g01"
     },
     {
       "sequence": 6,
@@ -123,9 +148,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Две группы сетевых соединений сходятся к единой точке записи; визуальная метафора централизованного SIPREC, без псевдосхемы реального подключения и без читаемых надписей.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "1fad3b76239bf3fd49cacce2b033ca2bdaba70ffc5a2c68570383dc211416c54",
+      "imageGitBlobSha": "7f8a1afaea61734b20c32d9342ccb584030a0875",
+      "imageBytes": 85938,
+      "imageAlt": "Два символа речевого диалога со звуковыми волнами, направленными к красному индикатору записи",
+      "acceptedGeneration": "news-siprec-protei-g02-owner-original"
     },
     {
       "sequence": 7,
@@ -143,9 +173,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Рабочий монитор инженера с абстрактными графиками состояния и рядом нейтральные стойки; без реальных значений или вымышленного скриншота Phantom.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "2bf774e152af617482515df1c60eb0c7ff2725d8c788691af92ebca4536987d8",
+      "imageGitBlobSha": "38b50361c221c770a75162feda331d9cb1a041c8",
+      "imageBytes": 188956,
+      "imageAlt": "Увеличительное стекло выделяет индикаторы состояния условного стоечного сервера",
+      "acceptedGeneration": "news-monitoring-g01"
     },
     {
       "sequence": 8,
@@ -163,9 +198,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Два нейтральных телефонных устройства на лабораторном столе, испытательные кабели; если показаны VP-17P/VP-30P, только проверенные предметные фото. Не генерировать их внешний вид.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572",
+      "imageGitBlobSha": "5074d22e3199a43f3d55c3ab674b49e887d014e2",
+      "imageBytes": 110902,
+      "imageAlt": "Два IP-телефона Eltex, изображённые по предметным фотографиям, под зелёной галочкой",
+      "acceptedGeneration": "news-eltex-phones-g01"
     },
     {
       "sequence": 9,
@@ -183,9 +223,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Сотрудник тестирует офисную связь у настольного IP-телефона и ноутбука, без брендов; историческое предложение 2025 года, не образ действующей акции.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "5ed65c94e2183c219a878b22ac4766d458fc63e8ea1a201e878f89e70c33949c",
+      "imageGitBlobSha": "9f9827b572d0f49c73e402b4f0c857ed13f4d087",
+      "imageBytes": 161242,
+      "imageAlt": "Песочные часы, гарнитура, IP-телефон и сервер на рабочем месте со звуковой волной",
+      "acceptedGeneration": "news-voip-trial-g07"
     },
     {
       "sequence": 10,
@@ -203,9 +248,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Линии электропередачи и подстанция в северном пейзаже, нейтральный кадр без узнаваемой реальной площадки и корпоративных знаков.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "6d7a7c108ce16cb59ac57dee81311b7491fedfc239d1293758c0130bd4927a3b",
+      "imageGitBlobSha": "347c005ca0fb5d4ae99a5361a9c68f0a274ebd07",
+      "imageBytes": 286626,
+      "imageAlt": "Линии электропередачи в северном хвойном лесу на рассвете",
+      "acceptedGeneration": "news-rosseti-northwest-g02"
     },
     {
       "sequence": 11,
@@ -223,9 +273,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Инженерный лабораторный стенд, измерительные щупы и контрольный лист без читаемого текста; проверка соответствия, не фальшивое заключение.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "ad812b4683698239f40b8fd8ebb932960d5b2c9b71236ec960d21878add42ca8",
+      "imageGitBlobSha": "964856f688d6fb94d7fcb4cf743e1fff12973702",
+      "imageBytes": 163134,
+      "imageAlt": "Регистратор, контрольные весы и лист проверки в условной лаборатории",
+      "acceptedGeneration": "news-rosseti-inspection-g02"
     },
     {
       "sequence": 12,
@@ -243,9 +298,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Условная промышленная диспетчерская энергоблока с акцентом на модернизацию, без визуальной претензии на конкретную АЭС и без поддельного оборудования.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "40426c7f48587c2b73a09d082a2c33d394e2af67c0c1b8ac4a83f575f7db064f",
+      "imageGitBlobSha": "356acf2fd784942507f2214ebbcbd1c8e3e88d71",
+      "imageBytes": 288298,
+      "imageAlt": "Микрофон и регистратор у окна с видом на Нововоронежскую АЭС, иллюстрация на основе фотографии станции",
+      "acceptedGeneration": "news-novovoronezh-npp-g03"
     },
     {
       "sequence": 13,
@@ -263,9 +323,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Закрытая промышленная транспортная тара на нейтральном производственном складе, фон энергообъекта; не изображать фактическую поставку документальным кадром.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "cf23c01ee022f9b4fa1019246169015d7d84f649268efcea053ce1a7e7e63db5",
+      "imageGitBlobSha": "b07c56b0aab49a40f7f12c3c2cd7c129407790c6",
+      "imageBytes": 226472,
+      "imageAlt": "Транспортировочный ящик с логотипом Phantom на фоне иллюстрации Ростовской АЭС",
+      "acceptedGeneration": "news-rostov-npp-supply-g02"
     },
     {
       "sequence": 14,
@@ -284,9 +349,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Северный нефтепромысловый пейзаж с вышками связи и технологическими сооружениями вдали, без ложной атрибуции и географически идентифицируемой площадки.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "74de8506b5c10515312f9d82a63afe8c44ab626ddc7c7f570ad297759b0b9b80",
+      "imageGitBlobSha": "407d5df82a28f60cba58c6831fb6b09f53242486",
+      "imageBytes": 204226,
+      "imageAlt": "Рабочий с радиостанцией на фоне заснеженного нефтепромысла, иллюстрация по фото Ванкора",
+      "acceptedGeneration": "news-rosneft-vankor-g02"
     },
     {
       "sequence": 15,
@@ -304,9 +374,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Инженерный ноутбук и нейтральный серверный модуль, визуальная метафора программной версии; композиция отличается от Cross 5.5.0, без цифр и фиктивного UI.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "b3ebfd699490717365d67c4044e09eb36413ac227856b46de6d200ae734fc005",
+      "imageGitBlobSha": "c2a1fa5a9b22885ef7d2cef08f8143c02992e34f",
+      "imageBytes": 314762,
+      "imageAlt": "Две стальные шестерни с изогнутыми гравировками Phantom и Astra Linux",
+      "acceptedGeneration": "news-phantom-52-g08"
     },
     {
       "sequence": 16,
@@ -324,9 +399,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Нейтральная диспетчерская энергетического предприятия в тёплом рассветном освещении, акцент на программной записи; не повторять складскую сцену N13.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "8401d94e461e8ad1ccc5a33552be4c4b35abad600a494fdf43d1f01447833b3d",
+      "imageGitBlobSha": "c56e353925dd68b3699cad7489931979cb1acc5f",
+      "imageBytes": 245298,
+      "imageAlt": "Разворот фотоальбома с Ростовской АЭС и иллюстрацией оборудования Phantom Cross",
+      "acceptedGeneration": "news-rostov-cross-2023-g04"
     },
     {
       "sequence": 17,
@@ -341,12 +421,17 @@
       ],
       "previewHtml": "news-kursk-npp2.html",
       "assetMaster": "assets/news/kursk-npp2.webp",
-      "masterWidth": 1600,
+      "masterWidth": 1599,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Нейтральное современное административное здание на фоне условного строящегося промышленного комплекса, не выдавать его за реальное здание Курской АЭС-2.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "ba455aae054df177930384424f824af511ac48212a8d6b5327ded86995aceefd",
+      "imageGitBlobSha": "024e6cb77013c0f79c84d46a7de924f377cd96cf",
+      "imageBytes": 226916,
+      "imageAlt": "Иллюстрация поставки оборудования связи: сервер, телефоны, микрофон и радиостанции на фоне Курской АЭС-2",
+      "acceptedGeneration": "news-kursk-npp2-g03"
     },
     {
       "sequence": 18,
@@ -364,9 +449,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Программная интеграция как два соединённых абстрактных световых слоя над рабочей станцией, без вымышленного UI; подлинные знаки Linux/PostgreSQL допустимы при проверенной уместности.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79",
+      "imageGitBlobSha": "0c777906ede0f5f566db092bf20d22965f1435a7",
+      "imageBytes": 65648,
+      "imageAlt": "Три отдельные матовые панели с обозначениями программного обеспечения и операционной системы",
+      "acceptedGeneration": "news-phantom-cross-astra-g02"
     },
     {
       "sequence": 19,
@@ -384,9 +474,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Макросъёмка нейтральной печатной платы рядом с простой папкой учётных документов; без имитации платы Phantom, реестровой записи, штампов и номеров.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "f69747295b5ff2e4c853d7ebd11480f6452216105e317fa86ac882ba22bb3e00",
+      "imageGitBlobSha": "bb004db23b08f127dcb76d1daeaf6a631b9bbc00",
+      "imageBytes": 231220,
+      "imageAlt": "Три печатные платы на синем технологическом фоне, иллюстрация радиоэлектронной продукции",
+      "acceptedGeneration": "news-radioelectronic-registry-g01"
     },
     {
       "sequence": 20,
@@ -404,9 +499,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Нейтральная электронная производственная линия и контроль качества, без удостоверений и поддельных официальных знаков.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "04427e6bfa30417d8bc06107f1a3e19292ac04d48154fddf52350df8a2366ccc",
+      "imageGitBlobSha": "6838903191d749a4a7c724cfa73d0f8d8628b6d0",
+      "imageBytes": 161650,
+      "imageAlt": "Рельефная карта России с отметкой местоположения и лентой цветов российского флага",
+      "acceptedGeneration": "news-production-confirmation-g05"
     },
     {
       "sequence": 21,
@@ -421,12 +521,17 @@
       ],
       "previewHtml": "news-phantom-astra-development.html",
       "assetMaster": "assets/news/phantom-astra-development.webp",
-      "masterWidth": 1600,
+      "masterWidth": 1599,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Рабочее место разработчика: экран с нерезким абстрактным кодом, инструментальная среда, незавершённый проект; без обещания готовой версии.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "496834827323d08e49b17f8dab57a720f34c7bebe12caf120f192aec0ef79a1b",
+      "imageGitBlobSha": "21a97795532bc0c7e6751f9fd23072e34d43ceff",
+      "imageBytes": 167792,
+      "imageAlt": "Два металлических элемента пазла, соединяемые в единую композицию",
+      "acceptedGeneration": "news-phantom-astra-development-g02"
     },
     {
       "sequence": 22,
@@ -441,12 +546,17 @@
       ],
       "previewHtml": "news-dgk-training.html",
       "assetMaster": "assets/news/dgk-training.webp",
-      "masterWidth": 1600,
+      "masterWidth": 1599,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Небольшая группа инженеров на очном техническом занятии; нейтральное учебное помещение, не изображать реальных участников.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
+      "imageGitBlobSha": "c413cfa5ab251fa0883d3bd981cf6cba4a65ce16",
+      "imageBytes": 231782,
+      "imageAlt": "Иллюстрация технического практикума: преподаватель, аудитория инженеров и презентационный экран",
+      "acceptedGeneration": "news-dgk-training-g02"
     },
     {
       "sequence": 23,
@@ -464,9 +574,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Инженер на фоне условной электроподстанции с планшетом, визуальная метафора испытаний и эксплуатации; не имитировать официальный акт.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
+      "imageGitBlobSha": "38ec4f2dcfa8acd7acef7ec162596aa780097497",
+      "imageBytes": 168958,
+      "imageAlt": "Флаги с обозначениями «Россети» и Phantom на фоне городской подстанции",
+      "acceptedGeneration": "news-rosseti-recommendation-g06"
     },
     {
       "sequence": 24,
@@ -484,9 +599,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Железнодорожный узел, рельсы и условная диспетчерская связь, без ложной атрибуции РЖД и привязки к конкретному участку.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "db80d6b8b1eef74793cfc3949dc97d149bdda30dfcf44d6f7e082439acf51009",
+      "imageGitBlobSha": "a0363a823bca9d89457feb5a3364f04c88b7ed2e",
+      "imageBytes": 245586,
+      "imageAlt": "Иллюстрация двух электровозов с обозначениями РЖД и Phantom на параллельных путях",
+      "acceptedGeneration": "news-rzd-project-g01"
     },
     {
       "sequence": 25,
@@ -504,9 +624,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Телестудия с нейтральной камерой и абстрактным экраном, метафора цифровой свободы через полупрозрачную сетку; никаких лиц реального эксперта, вымышленного логотипа НТВ или поддельного кадра передачи.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "21960d345a530726ddbb21c25306c63b1eb2d60a38313fce768e9f14a249ec85",
+      "imageGitBlobSha": "370b708fbb697df7af450df964cb712d777bdc3f",
+      "imageBytes": 141968,
+      "imageAlt": "Пальцы человека и робота почти соприкасаются в светящейся точке",
+      "acceptedGeneration": "news-ntv-digital-freedom-g02"
     },
     {
       "sequence": 26,
@@ -524,9 +649,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Телевизионный микрофон и цифровые сетевые линии на фоне нейтральной студии, отличная от N25 композиция; без реального лица; подлинный знак НТВ допустим.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "8dea284310a549bfe75042bfb2d32bb7f346a32249788669b31f5de7e4023754",
+      "imageGitBlobSha": "935601c742a56f646a301ee613b7c0b83dea41a9",
+      "imageBytes": 238052,
+      "imageAlt": "Земля, спутник, город и сельская местность, объединённые цифровой сетью",
+      "acceptedGeneration": "news-ntv-internet-future-g03"
     },
     {
       "sequence": 27,
@@ -544,9 +674,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Нейтральная папка нормативных документов и серверная связь, без поддельного закона, политических портретов и официальных печатей.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "3be33f07aa727f6bcf0fd2261959dfdaf4a2e85c450badcda624246215d43ddd",
+      "imageGitBlobSha": "06f457eb11e570e46e44c53ed1d0326251b83a21",
+      "imageBytes": 204244,
+      "imageAlt": "Иллюстративный сервер с логотипом Phantom на фоне рядов серверных стоек",
+      "acceptedGeneration": "news-yarovaya-2018-g02"
     },
     {
       "sequence": 28,
@@ -564,9 +699,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Абстрактный экран каталога программного обеспечения с пиктограммами и линиями без букв, рядом нейтральная рабочая станция; не подделывать государственный реестр.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "5e6c14739ac904d7b48d5d22efb3774d9d1c0074b9834be633c94fb1c69f86ec",
+      "imageGitBlobSha": "cf0de584f5b75c15d02eee25627fa051324f1a6a",
+      "imageBytes": 122388,
+      "imageAlt": "Прозрачная панель с обозначением Phantom, зелёной галочкой и российским триколором",
+      "acceptedGeneration": "news-software-registry-g03"
     },
     {
       "sequence": 29,
@@ -584,9 +724,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Условный диспетчерский пульт и группа кабельных подключений с визуальным акцентом на обновление, не создавать фиктивную электрическую схему.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "339fd6ddf2f15aac0b325a767e050ce079dbd2e687ce1471dcf919c4a6d00d9b",
+      "imageGitBlobSha": "e7b5d22bc2676d07f9086922a411426026614c5f",
+      "imageBytes": 203642,
+      "imageAlt": "Стеклянное число 67 над условной сетью энергетических объектов",
+      "acceptedGeneration": "news-selective-upgrade-g01"
     },
     {
       "sequence": 30,
@@ -604,9 +749,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Практическое занятие инженеров с нейтральным сетевым оборудованием, окно с дальневосточным зимним пейзажем; не повторять N22 и не изображать конкретных участников.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "b428be53b282939786b46c62e9eaa64d53fcfb5d803bc1f7f65aab0382dd9dd1",
+      "imageGitBlobSha": "a7396006e1f438bafa15842c54b3689f33e990de",
+      "imageBytes": 210066,
+      "imageAlt": "Три IP-телефона и три условных регистратора в стойке, соединённые световыми стрелками",
+      "acceptedGeneration": "news-rosseti-east-training-g09"
     },
     {
       "sequence": 31,
@@ -624,9 +774,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Нейтральная пожарная диспетчерская на промышленном объекте с радиосвязью, не изображать настоящую пожарную часть или станцию Phantom.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "4c56fca80089f9cfb2903444683635a55f682b424d33b83e1589eb6df316c7cb",
+      "imageGitBlobSha": "88d9783c518f08852001cbaf1363a6f51e7de042",
+      "imageBytes": 134552,
+      "imageAlt": "Радиостанция в зарядной базе на фоне иллюстративного вида Ленинградской АЭС-2",
+      "acceptedGeneration": "news-leningrad-npp2-g02"
     },
     {
       "sequence": 32,
@@ -644,9 +799,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Промышленная тара с запасными компонентами и нейтральный фон морского промышленного порта в тропиках, не выдавать сцену за фото поставки в Индию.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "cfc87a877cbef0d0ecd676b0d3f29e39d4b69b0c373d706f651b3023ed07c9bf",
+      "imageGitBlobSha": "eec17e8907d85e10a0d5f4346785648c9efe610c",
+      "imageBytes": 238962,
+      "imageAlt": "Флаги России и Индии, контейнерное судно и иллюстративный вид АЭС «Куданкулам»",
+      "acceptedGeneration": "news-kudankulam-spares-g14"
     },
     {
       "sequence": 33,
@@ -664,9 +824,14 @@
       "masterWidth": 1600,
       "masterHeight": 900,
       "aspectRatio": "16:9",
-      "imageStatus": "PLANNED_NOT_CREATED",
+      "imageStatus": "APPROVED_REMOTE_VERIFIED",
       "scene": "Силуэт городской теплоэлектроцентрали в зимнем городе, акцент на долговременной эксплуатации; без ложной атрибуции и географически точного здания.",
-      "sceneStatus": "UNSELECTED_SEED_ONLY"
+      "sceneStatus": "UNSELECTED_SEED_ONLY",
+      "imageSha256": "f54545149b194fd710262d7c40504d50a8f804167655dc0a80b72e01f8f690f0",
+      "imageGitBlobSha": "846163362354393a8097c51d5b7f6f06b7eef941",
+      "imageBytes": 214602,
+      "imageAlt": "Металлическая композиция «5+» на фоне иллюстративного вида теплоэлектростанции с логотипом Phantom",
+      "acceptedGeneration": "news-mosenergo-history-g02"
     }
   ],
   "imageCreationSkill": ".agents/skills/phantom-news-image-creator/SKILL.md",

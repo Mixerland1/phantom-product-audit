@@ -6,7 +6,7 @@
     "https://mdis.ru/news/mtskrs-fantom-uspeshno-vnedrena-podderzhka-protokola-siprec-dlya-zapisi-peregovorov/"
   ],
   "expected_asset": "assets/news/siprec-protei.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-siprec-protei-r01",
@@ -1406,7 +1406,38 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/siprec-protei.webp",
+    "git_blob_sha": "7f8a1afaea61734b20c32d9342ccb584030a0875",
+    "sha256_if_available": "1fad3b76239bf3fd49cacce2b033ca2bdaba70ffc5a2c68570383dc211416c54",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 85938,
+    "format": "webp",
+    "alt": "Два символа речевого диалога со звуковыми волнами, направленными к красному индикатору записи",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-siprec-protei-g02-owner-original",
+      "accepted": true,
+      "source_file_id": "file_0000000044bc821087f61f3d8f70e952"
+    },
+    "transfer_status": "remote_blob_verified",
+    "source_original": {
+      "filename": "Интеграция записи Протей ТЛ и Phantom.webp",
+      "source_file_id": "file_0000000044bc821087f61f3d8f70e952",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 53496,
+      "sha256": "9706c771a3933e9699d21bad7f160f5a93759bddbd8501667986b353b28921c2"
+    },
+    "local_master_filename": "siprec-protei.webp",
+    "note": "Принят именно приложенный владельцем исходный кадр до ретуши; не изменять. Обе имитации знаков не подтверждены оригиналами, RIGHTS_REVIEW перед публикацией. Бинарный мастер не подтверждён в GitHub.",
+    "accepted_generation": "news-siprec-protei-g02-owner-original",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 5,
     "prior_fingerprints_compared": 19,
@@ -1964,7 +1995,7 @@
     ],
     "conclusion": "Все пять различаются по предмету, смыслу и композиции. Сравнены выбранные и все зарегистрированные генерации, включая отклонённые. Бинарные мастера не в GitHub; полный визуальный/пиксельный контроль не проведён."
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "revision_options": [
     {
       "generation_id": "news-siprec-protei-g01",
@@ -2051,7 +2082,7 @@
       "accepted": true,
       "source_file_id": "file_0000000044bc821087f61f3d8f70e952"
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
+    "transfer_status": "superseded_by_approved_asset",
     "source_original": {
       "filename": "Интеграция записи Протей ТЛ и Phantom.webp",
       "source_file_id": "file_0000000044bc821087f61f3d8f70e952",
@@ -2061,7 +2092,8 @@
       "sha256": "9706c771a3933e9699d21bad7f160f5a93759bddbd8501667986b353b28921c2"
     },
     "local_master_filename": "siprec-protei.webp",
-    "note": "Принят именно приложенный владельцем исходный кадр до ретуши; не изменять. Обе имитации знаков не подтверждены оригиналами, RIGHTS_REVIEW перед публикацией. Бинарный мастер не подтверждён в GitHub."
+    "note": "Принят именно приложенный владельцем исходный кадр до ретуши; не изменять. Обе имитации знаков не подтверждены оригиналами, RIGHTS_REVIEW перед публикацией. Бинарный мастер не подтверждён в GitHub.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     {

@@ -6,7 +6,7 @@
     "https://mdis.ru/news/po-fantom-cross-pod-astra-linux/"
   ],
   "expected_asset": "assets/news/phantom-cross-astra.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-phantom-cross-astra-r01",
@@ -372,14 +372,31 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/phantom-cross-astra.webp",
+    "accepted_generation": "news-phantom-cross-astra-g02",
+    "owner_acceptance": "принимаем. дальше",
+    "sha256": "062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 65648,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "0c777906ede0f5f566db092bf20d22965f1435a7",
+    "sha256_if_available": "062633c84f9b2cac0655767e19264d1bd79fa3bc41b3e8a894a0fa6f94a14c79",
+    "alt": "Три отдельные матовые панели с обозначениями программного обеспечения и операционной системы",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "checked_fingerprints": 69,
     "method": "seven axes versus used; pairwise concepts separated by distinct scene and subject",
     "nearest": "N04/N15 same news theme, distinct physical metaphor; N01 monitor scene differs from portrait; N13 shipment differs from software trial handover",
     "visual_thumbnail_check": "not performed; ideas only"
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "pending_asset": {
     "path": "assets/news/phantom-cross-astra.webp",
     "accepted_generation": "news-phantom-cross-astra-g02",
@@ -388,7 +405,8 @@
     "width": 1600,
     "height": 900,
     "byte_size": 65648,
-    "transfer_status": "local_master_prepared_not_uploaded"
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: Astra Linux and PostgreSQL generated, not verified or directly composited; Phantom SVG direct overlay verified. Preserve exact accepted frame."

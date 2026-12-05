@@ -6,7 +6,7 @@
     "https://mdis.ru/news/vyezdnoy-praktikum-dlya-ao-dalnevostochnoy-generiruyushchey-kompanii/"
   ],
   "expected_asset": "assets/news/dgk-training.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-dgk-training-r01",
@@ -298,14 +298,31 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/dgk-training.webp",
+    "accepted_generation": "news-dgk-training-g02",
+    "owner_acceptance": "да, берем, финализируем сессию. дай промпт для продолжения в новом чате",
+    "sha256": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
+    "width": 1599,
+    "height": 900,
+    "byte_size": 231782,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "c413cfa5ab251fa0883d3bd981cf6cba4a65ce16",
+    "sha256_if_available": "08a1ed34a70958d120269a2a3a616bad6d420921f187c12a8b9a0a136f020a52",
+    "alt": "Иллюстрация технического практикума: преподаватель, аудитория инженеров и презентационный экран",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "checked_fingerprints": 81,
     "method": "comparison against compact used fingerprints; group classroom, practical hands-on, certificate handover, study notes, mentoring portrait separated by subject and composition",
     "nearest": "N17 workstation without training, N19 boards without human action, N16 album without study notes; no reuse of prior central metaphor and subject.",
     "visual_thumbnail_check": "not performed; ideas only"
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "pending_asset": {
     "path": "assets/news/dgk-training.webp",
     "accepted_generation": "news-dgk-training-g02",
@@ -314,7 +331,8 @@
     "width": 1599,
     "height": 900,
     "byte_size": 231782,
-    "transfer_status": "local_master_prepared_not_uploaded"
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: Phantom logo generated; direct original SVG overlay not verified. Preserve accepted image."

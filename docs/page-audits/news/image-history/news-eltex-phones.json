@@ -6,7 +6,7 @@
     "https://mdis.ru/news/mtskrs-fantom-i-ip-telefony-elteks-vp-17p-vp-30p/"
   ],
   "expected_asset": "assets/news/eltex-phones.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-eltex-phones-r01",
@@ -342,7 +342,38 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/eltex-phones.webp",
+    "git_blob_sha": "5074d22e3199a43f3d55c3ab674b49e887d014e2",
+    "sha256_if_available": "3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 110902,
+    "format": "webp",
+    "alt": "Два IP-телефона Eltex, изображённые по предметным фотографиям, под зелёной галочкой",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-eltex-phones-g01",
+      "accepted": true,
+      "source_file_id": "file_000000008c5882108fa9a3253716b002"
+    },
+    "transfer_status": "remote_blob_verified",
+    "source_original": {
+      "filename": "совместимость_телефонов_eltex_и_phantom.png",
+      "source_file_id": "file_000000008c5882108fa9a3253716b002",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 1855191,
+      "sha256": "83804fcf3739ea30c8763155ee797329ed7ce8da06d9262f69f3986d603432d1"
+    },
+    "local_master_filename": "eltex-phones.webp",
+    "note": "Не переделывать принятый кадр; знак Phantom отличается от оригинала.",
+    "accepted_generation": "news-eltex-phones-g01",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 7,
     "prior_fingerprints_compared": 26,
@@ -1078,7 +1109,7 @@
     ],
     "conclusion": "Все пять различаются; варианты с телефонами не повторяют три группы устройств N05. Сравнение по реестровым отпечаткам, предыдущие мастера не в GitHub. Фотографии моделей и знак Eltex проверить до генерации."
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "asset_preflight": {
     "checked_at": "2026-12-04",
     "status": "REFERENCES_SUPPLIED",
@@ -1120,7 +1151,7 @@
       "accepted": true,
       "source_file_id": "file_000000008c5882108fa9a3253716b002"
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
+    "transfer_status": "superseded_by_approved_asset",
     "source_original": {
       "filename": "совместимость_телефонов_eltex_и_phantom.png",
       "source_file_id": "file_000000008c5882108fa9a3253716b002",
@@ -1130,7 +1161,8 @@
       "sha256": "83804fcf3739ea30c8763155ee797329ed7ce8da06d9262f69f3986d603432d1"
     },
     "local_master_filename": "eltex-phones.webp",
-    "note": "Не переделывать принятый кадр; знак Phantom отличается от оригинала."
+    "note": "Не переделывать принятый кадр; знак Phantom отличается от оригинала.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     {

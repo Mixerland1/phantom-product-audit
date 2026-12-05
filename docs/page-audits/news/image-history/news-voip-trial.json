@@ -6,7 +6,7 @@
     "https://mdis.ru/news/zapis-ip-telefonii-besplatno/"
   ],
   "expected_asset": "assets/news/voip-trial.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-voip-trial-r01",
@@ -569,7 +569,38 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/voip-trial.webp",
+    "git_blob_sha": "9f9827b572d0f49c73e402b4f0c857ed13f4d087",
+    "sha256_if_available": "5ed65c94e2183c219a878b22ac4766d458fc63e8ea1a201e878f89e70c33949c",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 161242,
+    "format": "webp",
+    "alt": "Песочные часы, гарнитура, IP-телефон и сервер на рабочем месте со звуковой волной",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-voip-trial-g07",
+      "accepted": true,
+      "source_file_id": "file_00000000403c8210ade0e65f7ca24815"
+    },
+    "transfer_status": "remote_blob_verified",
+    "source_original": {
+      "filename": "фантом_офисная_технология_и_время.png",
+      "source_file_id": "file_00000000403c8210ade0e65f7ca24815",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 1918437,
+      "sha256": "b51bfdabb6c68992739cc57bbc1b4d9f219c8acadf86528913a3dfa0db5a8aca"
+    },
+    "local_master_filename": "voip-trial.webp",
+    "note": "Принят именно g07. Генеративный кадр; точное наложение логотипа и фотографии сервера не подтверждено. Не переделывать. Историческая пробная акция 2025 года.",
+    "accepted_generation": "news-voip-trial-g07",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 8,
     "prior_fingerprints_compared": 28,
@@ -1352,7 +1383,7 @@
     "conclusion": "Все пять различаются; оценка по доступным отпечаткам, предыдущие мастера не в GitHub. Не повторять N06 и N08. Исторический характер акции обязателен.",
     "missing_fingerprints": 0
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "revision_options": [
     {
       "generation_id": "news-voip-trial-g01",
@@ -1416,7 +1447,7 @@
       "accepted": true,
       "source_file_id": "file_00000000403c8210ade0e65f7ca24815"
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
+    "transfer_status": "superseded_by_approved_asset",
     "source_original": {
       "filename": "фантом_офисная_технология_и_время.png",
       "source_file_id": "file_00000000403c8210ade0e65f7ca24815",
@@ -1426,7 +1457,8 @@
       "sha256": "b51bfdabb6c68992739cc57bbc1b4d9f219c8acadf86528913a3dfa0db5a8aca"
     },
     "local_master_filename": "voip-trial.webp",
-    "note": "Принят именно g07. Генеративный кадр; точное наложение логотипа и фотографии сервера не подтверждено. Не переделывать. Историческая пробная акция 2025 года."
+    "note": "Принят именно g07. Генеративный кадр; точное наложение логотипа и фотографии сервера не подтверждено. Не переделывать. Историческая пробная акция 2025 года.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     {

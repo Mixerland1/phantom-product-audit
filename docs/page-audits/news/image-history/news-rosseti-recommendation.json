@@ -6,7 +6,7 @@
     "https://mdis.ru/news/oborudovanie-fantom-rekomendovano-k-ustanovke-na-obektakh-pao-rosseti/"
   ],
   "expected_asset": "assets/news/rosseti-recommendation.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-rosseti-recommendation-r01",
@@ -566,7 +566,24 @@
       }
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/rosseti-recommendation.webp",
+    "accepted_generation": "news-rosseti-recommendation-g06",
+    "owner_acceptance": "принято. давай следующую",
+    "sha256": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 168958,
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "38ec4f2dcfa8acd7acef7ec162596aa780097497",
+    "sha256_if_available": "99edab7193f62f6c45ca184da7e9e4224e2947d8b28bd0c96a5478af97cc70d8",
+    "alt": "Флаги с обозначениями «Россети» и Phantom на фоне городской подстанции",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "checked_fingerprints": 84,
     "method": "All compact used fingerprints compared across seven axes; semantic comparison of prior central subjects and compositions, five ideas distinct by subject and story.",
@@ -742,7 +759,8 @@
     "width": 1600,
     "height": 900,
     "byte_size": 168958,
-    "transfer_status": "local_master_prepared_not_uploaded"
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS: last visible generated frame accepted; original direct overlays not established. Do not alter."

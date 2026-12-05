@@ -6,7 +6,7 @@
     "https://mdis.ru/news/mtskrs-fantom-vashi-peregovory-teper-v-tekste/"
   ],
   "expected_asset": "assets/news/asr.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-asr-r01",
@@ -567,7 +567,28 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/asr.webp",
+    "git_blob_sha": "6a390fc7669494bdfe5a162f77e81c1766bb1241",
+    "sha256_if_available": "8bb5a284d29d29d7dd4d9ccf7e85b85a8bb4fbef84f50c2ad426df7bbbce4050",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 154820,
+    "format": "webp",
+    "alt": "Иллюстрация преобразования аудиозаписи диспетчерских переговоров электростанции в текст",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-asr-g05",
+      "accepted": true
+    },
+    "transfer_status": "remote_blob_verified",
+    "note": "Условный пример расшифровки, не интерфейс Фантом. При публикации обозначить иллюстративность вне изображения. Отвергнутые бинарные варианты не добавлять.",
+    "accepted_generation": "news-asr-g05",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 0,
     "manifest_unique_records": 33,
@@ -647,7 +668,7 @@
     ],
     "conclusion": "Все пять существенно различаются. В рабочей ветке реестр был пуст; assets/news отсутствует (404), сравнение с неизвестными изображениями вне GitHub невозможно."
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "revision_options": [
     {
       "generation_id": "news-asr-g01",
@@ -718,7 +739,8 @@
       "generation_id": "news-asr-g05",
       "accepted": true
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
-    "note": "Условный пример расшифровки, не интерфейс Фантом. При публикации обозначить иллюстративность вне изображения. Отвергнутые бинарные варианты не добавлять."
+    "transfer_status": "superseded_by_approved_asset",
+    "note": "Условный пример расшифровки, не интерфейс Фантом. При публикации обозначить иллюстративность вне изображения. Отвергнутые бинарные варианты не добавлять.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   }
 }

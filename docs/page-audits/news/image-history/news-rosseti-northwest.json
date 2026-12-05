@@ -6,7 +6,7 @@
     "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/"
   ],
   "expected_asset": "assets/news/rosseti-northwest.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-rosseti-northwest-r01",
@@ -369,7 +369,38 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/rosseti-northwest.webp",
+    "git_blob_sha": "347c005ca0fb5d4ae99a5361a9c68f0a274ebd07",
+    "sha256_if_available": "6d7a7c108ce16cb59ac57dee81311b7491fedfc239d1293758c0130bd4927a3b",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 286626,
+    "format": "webp",
+    "alt": "Линии электропередачи в северном хвойном лесу на рассвете",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-rosseti-northwest-g02",
+      "accepted": true,
+      "source_file_id": "file_0000000061cc8210b2789b230980b5bd"
+    },
+    "transfer_status": "remote_blob_verified",
+    "source_original": {
+      "filename": "rosseti-northwest-g02.png",
+      "source_file_id": "file_0000000061cc8210b2789b230980b5bd",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 2381390,
+      "sha256": "20623dbd631631fdafe989fe887bf865bb3137c7bbc4b6ae98848323ce148c4f"
+    },
+    "local_master_filename": "rosseti-northwest.webp",
+    "note": "Принят g02. Прямое наложение оригинального Phantom SVG подтверждено; правый знак оставлен как в g01 по решению владельца, точность не подтверждена. WebP с минимальным кропом до 16:9, без визуальной ретуши.",
+    "accepted_generation": "news-rosseti-northwest-g02",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 9,
     "prior_fingerprints_compared": 35,
@@ -1325,7 +1356,7 @@
     "conclusion": "Все пять различаются по главному объекту, метафоре и композиции; сравнение по зарегистрированным отпечаткам, предыдущие мастера не в GitHub. Не повторять N03, N04, N07 и N09; проверить внешние знаки и доступность исходного оборудования после выбора.",
     "missing_fingerprints": 0
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "generation_preflight": {
     "date": "2026-12-04",
     "candidate_id": "news-rosseti-northwest-g01",
@@ -1366,7 +1397,7 @@
       "accepted": true,
       "source_file_id": "file_0000000061cc8210b2789b230980b5bd"
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
+    "transfer_status": "superseded_by_approved_asset",
     "source_original": {
       "filename": "rosseti-northwest-g02.png",
       "source_file_id": "file_0000000061cc8210b2789b230980b5bd",
@@ -1376,7 +1407,8 @@
       "sha256": "20623dbd631631fdafe989fe887bf865bb3137c7bbc4b6ae98848323ce148c4f"
     },
     "local_master_filename": "rosseti-northwest.webp",
-    "note": "Принят g02. Прямое наложение оригинального Phantom SVG подтверждено; правый знак оставлен как в g01 по решению владельца, точность не подтверждена. WebP с минимальным кропом до 16:9, без визуальной ретуши."
+    "note": "Принят g02. Прямое наложение оригинального Phantom SVG подтверждено; правый знак оставлен как в g01 по решению владельца, точность не подтверждена. WebP с минимальным кропом до 16:9, без визуальной ретуши.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     {

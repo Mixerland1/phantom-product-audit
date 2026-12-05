@@ -6,7 +6,7 @@
     "https://mdis.ru/news/filial-ao-kontsern-rosenergoatom-novovoronezhskoy-atomnaya-stantsiya-/"
   ],
   "expected_asset": "assets/news/novovoronezh-npp.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-novovoronezh-npp-r01",
@@ -389,7 +389,38 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/novovoronezh-npp.webp",
+    "git_blob_sha": "356acf2fd784942507f2214ebbcbd1c8e3e88d71",
+    "sha256_if_available": "40426c7f48587c2b73a09d082a2c33d394e2af67c0c1b8ac4a83f575f7db064f",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 288298,
+    "format": "webp",
+    "alt": "Микрофон и регистратор у окна с видом на Нововоронежскую АЭС, иллюстрация на основе фотографии станции",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-novovoronezh-npp-g03",
+      "accepted": true,
+      "source_file_id": "file_000000008f3c821085de43a517bde62d"
+    },
+    "transfer_status": "remote_blob_verified",
+    "source_original": {
+      "filename": "novovoronezh-npp-g03.png",
+      "source_file_id": "file_000000008f3c821085de43a517bde62d",
+      "width": 1672,
+      "height": 941,
+      "byte_size": 2277772,
+      "sha256": "ab0de25a0d43066b55e31aa89b2eeee39e54bcefeb8addd38e6f2e9fe08fc346"
+    },
+    "local_master_filename": "novovoronezh-npp.webp",
+    "note": "Принят g03. Мастер 1600×900 WebP q90, минимальный центрированный кроп. Фон перерисован по фото владельца; права на фото не установлены, корпус и интерьер иллюстративные. Прямое наложение контуров Phantom с адаптированным светлым цветом.",
+    "accepted_generation": "news-novovoronezh-npp-g03",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 11,
     "prior_fingerprints_compared": 41,
@@ -1495,7 +1526,7 @@
     "conclusion": "Все пять имеют разные центральные объекты/композиции; учтены N01, N04, N07, N09, N10, N11. Сравнение по реестру, предыдущие мастера не в GitHub.",
     "missing_fingerprints": 0
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "pending_asset": {
     "path": "assets/news/novovoronezh-npp.webp",
     "git_blob_sha": null,
@@ -1512,7 +1543,7 @@
       "accepted": true,
       "source_file_id": "file_000000008f3c821085de43a517bde62d"
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
+    "transfer_status": "superseded_by_approved_asset",
     "source_original": {
       "filename": "novovoronezh-npp-g03.png",
       "source_file_id": "file_000000008f3c821085de43a517bde62d",
@@ -1522,6 +1553,7 @@
       "sha256": "ab0de25a0d43066b55e31aa89b2eeee39e54bcefeb8addd38e6f2e9fe08fc346"
     },
     "local_master_filename": "novovoronezh-npp.webp",
-    "note": "Принят g03. Мастер 1600×900 WebP q90, минимальный центрированный кроп. Фон перерисован по фото владельца; права на фото не установлены, корпус и интерьер иллюстративные. Прямое наложение контуров Phantom с адаптированным светлым цветом."
+    "note": "Принят g03. Мастер 1600×900 WebP q90, минимальный центрированный кроп. Фон перерисован по фото владельца; права на фото не установлены, корпус и интерьер иллюстративные. Прямое наложение контуров Phantom с адаптированным светлым цветом.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   }
 }

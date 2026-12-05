@@ -6,7 +6,7 @@
     "https://mdis.ru/news/razrabotkoy-novoy-versii-sistemy-registratsii-dispetcherskikh-peregovorov-srdp-aviaton-/"
   ],
   "expected_asset": "assets/news/aviaton.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-aviaton-r01",
@@ -331,7 +331,28 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/aviaton.webp",
+    "git_blob_sha": "55c7591624c676eac7f64521ecd2de5f3f768220",
+    "sha256_if_available": "b24a869f424b495be956a7c2f44e95d6a46d2aee9236f972d98d1d06595e4049",
+    "width": 1600,
+    "height": 900,
+    "byte_size": 159430,
+    "format": "webp",
+    "alt": "Диспетчерская вышка аэропорта и пассажирский самолёт на рассвете",
+    "derivative_paths": [],
+    "owner_acceptance": {
+      "date": "2026-12-04",
+      "generation_id": "news-aviaton-g01",
+      "accepted": true
+    },
+    "transfer_status": "remote_blob_verified",
+    "note": "Утверждённая композиция сохранена. Точное совпадение с исходным логотипом не подтверждено; бинарная передача в GitHub пока не выполнена.",
+    "accepted_generation": "news-aviaton-g01",
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 2,
     "prior_fingerprints_compared": 10,
@@ -675,7 +696,7 @@
     ],
     "conclusion": "Все пять существенно отличаются друг от друга и всех выбранных/сгенерированных отпечатков ASR и Минпромторга. Не повторять монитор с расшифровкой, металлическую волну или картотеку. Сравнение по отпечаткам; финальные бинарные файлы предыдущих новостей пока не подтверждены в GitHub."
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "pending_asset": {
     "path": "assets/news/aviaton.webp",
     "git_blob_sha": null,
@@ -691,7 +712,8 @@
       "generation_id": "news-aviaton-g01",
       "accepted": true
     },
-    "transfer_status": "local_master_prepared_not_uploaded",
-    "note": "Утверждённая композиция сохранена. Точное совпадение с исходным логотипом не подтверждено; бинарная передача в GitHub пока не выполнена."
+    "transfer_status": "superseded_by_approved_asset",
+    "note": "Утверждённая композиция сохранена. Точное совпадение с исходным логотипом не подтверждено; бинарная передача в GitHub пока не выполнена.",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   }
 }

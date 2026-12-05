@@ -6,7 +6,7 @@
     "https://mdis.ru/news/kurskaya-aes-2-energoblok-1-i-2-/"
   ],
   "expected_asset": "assets/news/kursk-npp2.webp",
-  "status": "approved_pending_asset",
+  "status": "approved",
   "rounds": [
     {
       "round_id": "news-kursk-npp2-r01",
@@ -447,7 +447,25 @@
       ]
     }
   ],
-  "approved_asset": null,
+  "approved_asset": {
+    "path": "assets/news/kursk-npp2.webp",
+    "accepted_generation": "news-kursk-npp2-g03",
+    "owner_acceptance": "годится. давай следующий",
+    "sha256": "ba455aae054df177930384424f824af511ac48212a8d6b5327ded86995aceefd",
+    "width": 1599,
+    "height": 900,
+    "byte_size": 226916,
+    "source_file_id": "file_00000000aa6882108f571b559f8907b5",
+    "transfer_status": "remote_blob_verified",
+    "git_blob_sha": "024e6cb77013c0f79c84d46a7de924f377cd96cf",
+    "sha256_if_available": "ba455aae054df177930384424f824af511ac48212a8d6b5327ded86995aceefd",
+    "alt": "Иллюстрация поставки оборудования связи: сервер, телефоны, микрофон и радиостанции на фоне Курской АЭС-2",
+    "format": "webp",
+    "derivative_paths": [],
+    "verified_at": "2026-12-05",
+    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+  },
   "similarity_review": {
     "prior_selected_count": 16,
     "prior_fingerprints_compared": 65,
@@ -2153,7 +2171,7 @@
     "conclusion": "Все пять включают фото названного объекта; строительная тематика и административный контекст. Не повторять ящик N13, диспетчерскую N12, альбом N16. Сравнение по реестру.",
     "missing_fingerprints": 0
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "generation_preflight": {
     "date": "2026-12-04",
     "candidate_id": "news-kursk-npp2-g01",
@@ -2474,7 +2492,8 @@
     "height": 900,
     "byte_size": 226916,
     "source_file_id": "file_00000000aa6882108f571b559f8907b5",
-    "transfer_status": "local_master_prepared_not_uploaded"
+    "transfer_status": "superseded_by_approved_asset",
+    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
   },
   "owner_exceptions": [
     "OWNER_ACCEPTED_EXCEPTION_UNVERIFIED_BRANDS",
