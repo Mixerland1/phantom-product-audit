@@ -3484,7 +3484,8 @@
         "https://mdis.ru/news/postavka-na-leningradskuyu-aes-2/"
       ],
       "expected_asset": "assets/news/leningrad-npp2.webp",
-      "status": "planned"
+      "status": "ideas_offered",
+      "history": "docs/page-audits/news/image-history/news-leningrad-npp2.json"
     },
     {
       "sequence": 32,
