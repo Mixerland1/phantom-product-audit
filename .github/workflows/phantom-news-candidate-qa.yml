@@ -81,7 +81,7 @@ jobs:
       - name: Reference article Lighthouse
         env:
           AUDIT_SHA: ${{ github.event.pull_request.head.sha }}
-        run: python tools/page_audit_lighthouse.py --page news-asr.html --expected-sha "$AUDIT_SHA" --out qa-reference-lighthouse --lighthouse "$RUNNER_TEMP/phantom-lighthouse/node_modules/.bin/lighthouse"
+        run: python tools/page_audit_lighthouse.py --page news-asr.html --request-file .github/phantom-page-audit-request.json --expected-sha "$AUDIT_SHA" --out qa-reference-lighthouse --lighthouse "$RUNNER_TEMP/phantom-lighthouse/node_modules/.bin/lighthouse"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
