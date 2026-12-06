@@ -59,6 +59,22 @@ try:
                 assert page.locator(".support-formats").count()==0
                 assert page.locator("#faq .support-faq-grid a").count()==4
                 assert page.locator("#faq .support-faq-grid a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==["faq.html#general","faq.html#versions","faq.html#archive","faq.html#commercial"]
+                # Audit F09: descriptions start at the same height within each visual FAQ row.
+                faq_geometry=page.locator("#faq .support-faq-grid > a").evaluate_all("""es=>es.map(e=>({top:e.getBoundingClientRect().top,description:e.querySelector(':scope > span').getBoundingClientRect().top}))""")
+                for top in {round(g["top"]) for g in faq_geometry}:
+                    row=[g["description"] for g in faq_geometry if abs(g["top"]-top)<1]
+                    assert max(row)-min(row)<1, (width,theme,faq_geometry)
+                # Audit F08: the actual empty input boundary must be >=3:1 on both adjacent surfaces.
+                field_contrast=page.locator("#sr-name").evaluate("""e=>{
+                    const rgb=v=>v.match(/[\\d.]+/g).slice(0,3).map(Number);
+                    const lum=v=>rgb(v).map(x=>{x/=255;return x<=.04045?x/12.92:((x+.055)/1.055)**2.4}).reduce((a,x,i)=>a+x*[.2126,.7152,.0722][i],0);
+                    const contrast=(a,b)=>{let x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+                    const s=getComputedStyle(e);
+                    return [contrast(s.borderTopColor,s.backgroundColor),contrast(s.borderTopColor,getComputedStyle(e.closest('form')).backgroundColor)];
+                }""")
+                assert min(field_contrast)>=3, (theme,field_contrast)
+                assert page.locator('label[for="sr-pbx"]').text_content()=="Модель и\u00a0версия АТС"
+                assert page.locator('label[for="sr-error"]').text_content()=="Сообщение об\u00a0ошибке"
                 assert page.locator("#sr-product").get_attribute("required") is None
                 assert page.locator("#sr-os").get_attribute("required") is None
                 assert page.locator("#sr-product option").first.inner_text()=="Выберите"
