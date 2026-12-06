@@ -48,6 +48,8 @@ try:
                 assert page.locator(".support-hero-contacts a").count()==2
                 assert page.locator(".site-consultation").count()==0
                 assert page.locator(".support-formats").count()==0
+                assert page.locator("#faq a").count()==4
+                assert page.locator("#faq a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==["faq.html#general","faq.html#versions","faq.html#archive","faq.html#commercial"]
                 assert page.locator("#sr-product").get_attribute("required") is None
                 assert page.locator("#sr-os").get_attribute("required") is None
                 assert page.locator("#sr-product option").first.inner_text()=="Выберите"
