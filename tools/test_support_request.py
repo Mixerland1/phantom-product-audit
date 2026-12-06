@@ -46,6 +46,12 @@ try:
                 assert page.locator("html").get_attribute("data-theme")==theme
                 assert page.locator(".support-product").count()==6
                 assert page.locator(".support-hero-contacts a").count()==2
+                assert page.locator(".site-consultation").count()==0
+                assert page.locator(".support-formats").count()==0
+                assert page.locator("#sr-product").get_attribute("required") is None
+                assert page.locator("#sr-os").get_attribute("required") is None
+                assert page.locator("#sr-product option").first.inner_text()=="Выберите"
+                assert page.locator("#sr-os option").first.inner_text()=="Выберите"
                 assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","faq","certificates","resources"]
                 assert page.locator("#certificates a[href='certificates.html']").count()==1
                 assert page.locator("#contact a[href='contacts.html']").count()==0

@@ -39,6 +39,8 @@ try:
                 cases.append(case)
                 try:
                     assert page.goto(origin + "/news.html").status == 200
+                    assert page.locator(".site-consultation").count() == 0
+                    assert page.locator('script[src*="site-consultation.js"]').count() == 0
                     page.evaluate("(t)=>localStorage.setItem('mdis-theme', t)", theme)
                     assert page.reload().status == 200
                     assert page.locator("html").get_attribute("data-theme") == theme
@@ -145,6 +147,8 @@ try:
                     page.locator(".news-publication-switcher .solutions-switcher-label").click()
                     page.wait_for_url(origin + "/news.html#news-asr")
                     assert page.goto(origin + "/articles.html").status == 200
+                    assert page.locator(".site-consultation").count() == 0
+                    assert page.locator('script[src*="site-consultation.js"]').count() == 0
                     assert page.locator(".editorial-tabs").count() == 0
                     article_nav = page.locator(".site-mobile-popover" if width <= 1080 else ".site-nav")
                     assert article_nav.locator('a[href="articles.html"]').get_attribute("aria-current") == "page"
