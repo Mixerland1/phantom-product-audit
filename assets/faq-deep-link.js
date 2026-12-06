@@ -1,21 +1,32 @@
 /* Reveal only an explicitly linked question; preserve native category navigation. */
 (()=>{
  "use strict";
- function reveal(){
+ function target(){
    let id;
-   try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
-   if(!/^faq-[a-z0-9-]+$/.test(id))return;
+   try{id=decodeURIComponent(location.hash.slice(1));}catch{return null;}
+   if(!/^faq-[a-z0-9-]+$/.test(id))return null;
    const question=document.getElementById(id);
-   if(!(question instanceof HTMLDetailsElement)||!question.classList.contains("faq-item"))return;
-   const summary=question.querySelector("summary");
-   if(!summary)return;
-   question.open=true;
-   summary.focus({preventScroll:true});
-   question.scrollIntoView({block:"start",behavior:"instant"});
+   return question instanceof HTMLDetailsElement&&question.classList.contains("faq-item")?question:null;
  }
- // Defer loads after shared navigation is mounted. On initial fragment navigation,
- // repeat only the scroll on load if images/layout have shifted.
- reveal();
+ function reveal(){
+   const question=target();
+   if(!question)return;
+   question.open=true;
+   // Native fragment navigation can reset focus after deferred scripts. Focus
+   // after the browser has settled the fragment and sticky layout.
+   requestAnimationFrame(()=>requestAnimationFrame(()=>{
+     if(target()!==question||!question.open)return;
+     const summary=question.querySelector("summary");
+     if(!summary)return;
+     summary.focus({preventScroll:true});
+     question.scrollIntoView({block:"start",behavior:"instant"});
+   }));
+ }
+ const initial=target();
+ if(initial)initial.open=true;
+ if(document.readyState==="complete")reveal();
+ else window.addEventListener("load",()=>{
+   if(target()===initial&&initial?.open)reveal();
+ },{once:true});
  window.addEventListener("hashchange",reveal);
- window.addEventListener("load",()=>{const q=document.getElementById(location.hash.slice(1));if(q?.matches("details.faq-item[open]")&&q.contains(document.activeElement))q.scrollIntoView({block:"start",behavior:"instant"});},{once:true});
 })();
