@@ -1,47 +1,63 @@
 {
-    "schema": 1,
-    "page": "news.html",
-    "benchmark": [
-        {
-            "id": "asc",
-            "url": "https://www.asctechnologies.com/press-releases/page-1/",
-            "host": "asctechnologies.com",
-            "why": "Recording/compliance B2B press releases",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com"
-            ]
-        },
-        {
-            "id": "motorola",
-            "url": "https://www.motorolasolutions.com/newsroom.html",
-            "host": "motorolasolutions.com",
-            "why": "Mission-critical communications newsroom",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com",
-                "motorola.com"
-            ]
-        },
-        {
-            "id": "verint",
-            "url": "https://www.verint.com/press-room/",
-            "host": "verint.com",
-            "why": "Enterprise interaction recording and analytics press archive",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com"
-            ]
-        },
-        {
-            "id": "axis",
-            "url": "https://newsroom.axis.com/en-us?post_type%5Bpress-release%5D=press-release",
-            "host": "axis.com",
-            "why": "Network security and recording systems press release listing",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com"
-            ]
-        }
-    ]
+  "schema": 1,
+  "page": "support.html",
+  "benchmark": [
+    {
+      "id": "cisco",
+      "url": "https://www.cisco.com/c/en/us/support/index.html",
+      "host": "cisco.com",
+      "why": "Enterprise technical support hub: documentation, downloads and support entry",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "cisco.com"
+      ]
+    },
+    {
+      "id": "yeastar",
+      "url": "https://support.yeastar.com/hc/en-us",
+      "host": "support.yeastar.com",
+      "why": "Communications vendor knowledge base and support requests",
+      "asset_hosts": [
+        "theme.zdassets.com",
+        "static.zdassets.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "yeastar.com"
+      ]
+    },
+    {
+      "id": "audiocodes",
+      "url": "https://www.audiocodes.com/customer-self-service-knowledge-base",
+      "host": "audiocodes.com",
+      "why": "Technical guides, video, firmware and support navigation for telephony",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "audiocodes.com"
+      ]
+    },
+    {
+      "id": "3cx",
+      "url": "https://www.3cx.com/docs/",
+      "host": "3cx.com",
+      "why": "Public product documentation and technical troubleshooting navigation",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "3cx.com"
+      ]
+    },
+    {
+      "id": "yeastar-docs",
+      "url": "https://help.yeastar.com/en/",
+      "host": "help.yeastar.com",
+      "why": "Product documentation entry in a B2B telecom knowledge hub",
+      "asset_hosts": [
+        "yeastar.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ]
+    }
+  ]
 }

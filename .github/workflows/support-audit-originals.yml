@@ -1,0 +1,110 @@
+name: Support audit original document verification (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/support-audit-originals.yml'
+permissions:
+  contents: read
+jobs:
+  originals:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: eb3b3ff1af23b3359c5d628366da8231b05ae9f7
+          persist-credentials: false
+      - name: Inspect immutable local documents and compare official bytes
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = "eb3b3ff1af23b3359c5d628366da8231b05ae9f7"
+          mkdir -p audit-originals
+          python - <<'PY'
+          import json, hashlib, subprocess, zipfile, re, urllib.request, urllib.parse, concurrent.futures
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          out=Path("audit-originals")
+          index=json.loads(Path("assets/support/search-index.json").read_text())["items"]
+          manifests={}
+          for name in ("pdf","word","legacy-media"):
+              for rec in json.loads(Path(f"assets/support/{name}-manifest.json").read_text()):
+                  manifests[rec.get("path") or rec["target"]]=rec
+          class SafeRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  u=urllib.parse.urlsplit(newurl)
+                  if u.scheme!="https" or u.hostname not in ("mdis.ru","www.mdis.ru") or u.username or u.password:
+                      raise ValueError("redirect outside official HTTPS")
+                  return super().redirect_request(req,fp,code,msg,headers,newurl)
+          opener=urllib.request.build_opener(SafeRedirect())
+          def fetch(url, expected=None, video=False):
+              u=urllib.parse.urlsplit(url)
+              if u.scheme!="https" or u.hostname not in ("mdis.ru","www.mdis.ru") or u.username or u.password:
+                  return {"status":"BLOCKED","reason":"not approved origin"}
+              h={"User-Agent":"MDIS-document-integrity-audit/1.0","Accept-Encoding":"identity"}
+              if video:h["Range"]="bytes=0-4095"
+              try:
+                  with opener.open(urllib.request.Request(url,headers=h),timeout=15) as resp:
+                      meta={"http":resp.status,"mime":resp.headers.get("Content-Type"),"url":resp.geturl()}
+                      if video:
+                          raw=resp.read(4096)
+                          return {**meta,"status":"VIDEO_HEADER_OK" if b"ftyp" in raw[:32] else "BLOCKED","signature":raw[:16].hex(),"content_range":resp.headers.get("Content-Range")}
+                      digest=hashlib.sha256();n=0
+                      limit=max(expected+1048576,1048576)
+                      while True:
+                          data=resp.read(262144)
+                          if not data:break
+                          n+=len(data);digest.update(data)
+                          if n>limit:return {**meta,"status":"MISMATCH","reason":"official response larger than expected","bytes_at_least":n}
+                      return {**meta,"status":"FETCHED","bytes":n,"sha256":digest.hexdigest()}
+              except Exception as e:return {"status":"BLOCKED","reason":str(e)[:250]}
+          def one(item):
+              href=item["href"];title=item["title"];rec=manifests.get(href)
+              result={"title":title,"path":href,"product":item["product"],"context":item["context"]}
+              if not rec:
+                  result["official"]=fetch(href,video=True);return result
+              p=Path(href);key=p.stem;raw=p.read_bytes()
+              result["local"]={"bytes":len(raw),"sha256":hashlib.sha256(raw).hexdigest()}
+              result["source"]=rec["source"]
+              result["official"]=fetch(rec["source"],rec["bytes"])
+              f=result["official"]
+              if f["status"]=="FETCHED":f["status"]="MATCH" if f["bytes"]==len(raw) and f["sha256"]==result["local"]["sha256"] else "MISMATCH"
+              try:
+                  if p.suffix.lower()==".pdf":
+                      info=subprocess.run(["pdfinfo",str(p)],capture_output=True,text=True,timeout=30)
+                      result["metadata"]=info.stdout[:4000];result["pdfinfo_exit"]=info.returncode
+                      txt=out/(key+".txt")
+                      proc=subprocess.run(["pdftotext","-layout",str(p),str(txt)],capture_output=True,timeout=60)
+                      result["extract_exit"]=proc.returncode
+                      result["text_chars"]=len(txt.read_text(errors="replace")) if txt.exists() else 0
+                      proc=subprocess.run(["pdftoppm","-f","1","-l","1","-r","72","-jpeg","-singlefile",str(p),str(out/key)],capture_output=True,timeout=30)
+                      result["preview_exit"]=proc.returncode
+                  elif p.suffix.lower()==".docx":
+                      with zipfile.ZipFile(p) as z:
+                          root=ET.fromstring(z.read("word/document.xml"))
+                          t="\n".join("".join(e.itertext()) for e in root.iter() if e.tag.endswith("}t"))
+                      (out/(key+".txt")).write_text(t);result["text_chars"]=len(t)
+                  elif p.suffix.lower()==".doc":
+                      proc=subprocess.run(["antiword",str(p)],capture_output=True,timeout=30)
+                      t=proc.stdout.decode("utf-8","replace");(out/(key+".txt")).write_text(t);result["extract_exit"]=proc.returncode;result["text_chars"]=len(t)
+                  elif p.suffix.lower()==".zip":
+                      with zipfile.ZipFile(p) as z:result["archive_entries"]=z.namelist();result["archive_crc_ok"]=z.testzip() is None
+                  else:
+                      result["archive_inspection"]="RAR signature previously verified; no extraction or execution"
+              except Exception as e:result["inspection_error"]=str(e)[:250]
+              return result
+          items=[x for x in index if x["kind"]=="document"]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+              results=[]
+              for result in pool.map(one,items):
+                  results.append(result)
+                  print("AUDIT_ORIGINAL",json.dumps({k:v for k,v in result.items() if k not in ("metadata","archive_entries")},ensure_ascii=False),flush=True)
+                  (out/"report.json").write_text(json.dumps(results,ensure_ascii=False,indent=2))
+          print("AUDIT_ORIGINAL_SUMMARY",json.dumps({s:sum(r["official"]["status"]==s for r in results) for s in set(r["official"]["status"] for r in results)}),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: support-originals-evidence
+          path: audit-originals/
+          retention-days: 14
