@@ -215,7 +215,7 @@
       <a class="footer-pultex" href="https://pultex.pro/" target="_blank" rel="noopener" aria-label="PultEx"><img class="footer-pultex-color" src="assets/logos/pultex.svg" alt="PultEx"><img class="footer-pultex-white" src="assets/logos/pultex-white.svg" alt=""></a>
     </div></div></div>
     <div class="footer-contact-zone">
-      <div class="footer-map" aria-hidden="true"><img src="assets/map2.0b139232.png" alt=""><div class="footer-pin"><i></i><i></i><i></i><b></b></div></div>
+      <div class="footer-map" aria-hidden="true"><img src="assets/map2.0b139232.webp" alt="" loading="lazy" decoding="async"><div class="footer-pin"><i></i><i></i><i></i><b></b></div></div>
       <div class="wrap footer-in footer-next">
       <div class="footer-details"><b>ООО «МДИС»</b><address>123022, Россия, г. Москва, ул. 1905 года, д. 7, стр. 1</address><a class="footer-directions-link" href="contacts.html">Контакты и&nbsp;схема проезда</a><a class="footer-general-phone" href="tel:+74957833379">+7 (495) 783-33-79</a></div>
       <div class="footer-channel"><b>Отдел продаж</b><a href="mailto:sales@mdis.ru">sales@mdis.ru</a></div>

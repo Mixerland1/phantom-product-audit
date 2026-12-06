@@ -289,6 +289,7 @@
       .site-header .site-mobile-footer .site-mobile-all:hover,.site-header .site-mobile-footer .site-mobile-all:focus-visible{color:var(--red);outline:2px solid var(--red);outline-offset:1px}
     }
     @media(max-width:560px){:root{--site-header-height:58px}.site-header .site-header-in{gap:8px}.site-header .site-brand-logo{width:98px}.site-header .site-theme-toggle,.site-header .site-mobile-menu>summary{width:34px;height:34px}.site-header .site-theme-toggle svg{width:16px;height:16px}.site-header .site-mobile-popover{top:42px;right:-4px}}
+    @media(max-width:360px){.site-header .site-header-in{gap:6px}.site-header .site-dev-progress{padding-inline:5px;gap:4px}}
   `;
   document.head.appendChild(style);
 })();

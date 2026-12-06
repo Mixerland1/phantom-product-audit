@@ -37,6 +37,47 @@ def guard(route):
 try:
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
+        # F03/F04/F05: narrow screens on preview and public-like local origins.
+        for narrow_width in (320,375):
+            for narrow_theme in ("light","dark"):
+                for preview in (True,False):
+                    origin=base if preview else "http://phantom-qa.invalid/"
+                    ctx=browser.new_context(viewport={"width":narrow_width,"height":812},color_scheme=narrow_theme,reduced_motion="reduce")
+                    def local_only(route):
+                        url=route.request.url
+                        if route.request.method!="GET":
+                            route.abort()
+                        elif url.startswith(base):
+                            route.continue_()
+                        elif not preview and url.startswith(origin):
+                            route.fulfill(response=route.fetch(url=base+url[len(origin):],max_redirects=0))
+                        else:
+                            route.abort()
+                    ctx.route("**/*",local_only)
+                    page=ctx.new_page()
+                    page.goto(origin+"support.html")
+                    assert page.locator("html").get_attribute("data-theme")==narrow_theme
+                    assert page.locator(".site-dev-progress").count()==int(preview)
+                    logo=page.locator(".site-brand-logo")
+                    assert abs(logo.bounding_box()["width"]-98)<1,logo.bounding_box()
+                    assert page.evaluate("document.documentElement.scrollWidth")<=narrow_width
+                    menu=page.locator(".site-mobile-menu > summary")
+                    menu.click()
+                    assert menu.evaluate("e=>e.parentElement.open")
+                    assert page.evaluate("document.documentElement.scrollWidth")<=narrow_width
+                    menu.click()
+                    for selector in (".footer-support > a",".footer-support .footer-legal a"):
+                        for link in page.locator(selector).all():
+                            box=link.bounding_box()
+                            assert box["height"]>=24 and box["width"]>=24,(selector,box)
+                    image=page.locator(".footer-map > img")
+                    assert image.get_attribute("loading")=="lazy"
+                    assert image.get_attribute("src")=="assets/map2.0b139232.webp"
+                    image.scroll_into_view_if_needed()
+                    assert image.evaluate("async e=>{await e.decode();return e.naturalWidth>0&&e.naturalHeight>0}")
+                    page.screenshot(path=str(OUT/f"shared-{narrow_width}-{narrow_theme}-{'dev' if preview else 'public'}.png"),full_page=True)
+                    print(f"PASS shared {narrow_width} {narrow_theme} dev={preview}",flush=True)
+                    ctx.close()
         for width,height in ((375,812),(768,900),(1024,768),(1440,900)):
             for theme in ("light","dark"):
                 ctx=browser.new_context(viewport={"width":width,"height":height},reduced_motion="reduce")
