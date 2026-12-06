@@ -782,9 +782,14 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
+                                elif filename in {"support.html", "faq.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
+                                    require(page.locator("main > section.site-consultation").count() == 0,
+                                            "Support and editorial pages must not inject a commercial engineer consultation")
+                                    require(page.locator('script[src*="site-consultation.js"]').count() == 0,
+                                            "Contextually inappropriate consultation script must not be loaded")
                                 elif filename != "migration-progress.html":
                                     require(page.locator('main > section.site-consultation').count() == 1,
-                                            "Every public-facing page must end with one shared engineer consultation section")
+                                            "Consultation-enabled page must retain its shared engineer consultation section")
                                     require(page.locator('main > section.site-consultation').is_visible(),
                                             "Shared engineer consultation is hidden")
                                     require(page.locator('#site-consultation-form').count() == 1,
