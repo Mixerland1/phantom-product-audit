@@ -52,7 +52,7 @@
     if(!form.reportValidity()||!consent.checked)return;
     const draft=makeDraft();
     // Long mailto URLs are not reliable in every operating system.
-    if(draft.href.length>1800){
+    if(draft.href.length>6000){
       draftText.value="Тема: "+draft.subject+"\n\n"+draft.body;
       fallback.hidden=false;
       draftText.focus();
@@ -60,6 +60,8 @@
       status.hidden=false;
       return;
     }
+    status.textContent="Подтвердите отправку обращения в почтовом приложении.";
+    status.hidden=false;
     window.location.href = draft.href;
   });
   syncTopic();
