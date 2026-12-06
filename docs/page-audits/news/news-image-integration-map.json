@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "baseline_asset_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
-  "verification": "33 original masters preserved; 4 additional exact remote Git blobs and sizes verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed by Codex report; automated byte QA pending. N08 revised on owner request 2026-12-06; new exact local master hashes recorded, Git import pending.",
+  "verification": "33 original masters preserved; 4 additional exact WebP masters imported and verified against SHA-256, byte size and Git blob SHA in commit a083fe16f3c1682f0633616027ac707b1cdcb363. N08 revised on owner request 2026-12-06; the accepted generation and prior approved version remain recorded in history.",
   "route_status": "ALL_37_LOCAL_ARTICLES_IMPLEMENTED_PENDING_QA",
   "release_status": "BLOCKED_PENDING_RIGHTS_AND_RELEASE_REVIEW",
   "records": [
@@ -1091,5 +1091,5 @@
     }
   ],
   "sort_status": "ORIGINAL_33_OWNER_APPROVED_PLUS_4_BROADCAST_DATES_DESCENDING",
-  "extension_asset_commit": "feb9a36db7fc82af23e76b9f1206b5db16bd398f"
+  "extension_asset_commit": "a083fe16f3c1682f0633616027ac707b1cdcb363"
 }
