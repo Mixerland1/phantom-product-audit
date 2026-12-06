@@ -580,6 +580,13 @@ def inspect_nav(page, filename: str, width: int):
         require(nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == support_cycle[(pos-1)%len(support_cycle)], "Support previous route mismatch")
         require(nav.locator(".solutions-switcher-neighbor--next").get_attribute("href") == support_cycle[(pos+1)%len(support_cycle)], "Support next route mismatch")
         require(nav.evaluate("(el) => getComputedStyle(el).position") == "sticky", "Support navigation must be sticky")
+        nav.evaluate("(el) => window.scrollTo({top: window.scrollY + el.getBoundingClientRect().top + 140, behavior: 'instant'})")
+        page.wait_for_function("""() => {
+            const nav = document.querySelector('.support-context-switcher');
+            const header = document.querySelector('.site-header');
+            return Math.abs(nav.getBoundingClientRect().top - header.getBoundingClientRect().bottom) <= 3;
+        }""")
+        page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
         require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == "Поддержка" if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == "Поддержка", "Support current-section highlight mismatch")
     if filename == "support.html":
         for anchor in ["general", "versions", "archive", "commercial"]:

@@ -62,9 +62,16 @@ try:
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support-phantom-cross.html"
                 page.locator('.support-hero-actions a[href="#contact"]').click()
                 page.wait_for_url(base+"support.html#contact")
+                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support-stantsiya-zapisi.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support-stantsiya-zapisi.html"
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
                 nav.scroll_into_view_if_needed()
+                nav.locator(".solutions-switcher-control").last.click()
+                page.wait_for_url(base+"faq.html")
+                assert page.locator("nav.support-context-switcher").count()==1
+                page.locator("nav.support-context-switcher .solutions-switcher-control").first.click()
+                page.wait_for_url(base+"support.html#contact")
+                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
                 page.goto(base+"support.html")
                 assert page.locator('#generations a[href="connection-schemes.html"]').count()==1
                 for section, target in (("faq","faq.html"),("certificates","certificates.html"),("schemes","connection-schemes.html")):
