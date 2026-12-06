@@ -22,19 +22,13 @@
   const isCrmProduct=source
     ?pathname.endsWith('/02_Готовый_вариант_Интеграция_Фантом_и_1С_CRM.html')
     :pathname==='/'||pathname.endsWith('/index.html');
-  // Keep local-page order aligned with assets/site-header.js > products; catalog is the hub.
-  // Granulex is external; PultEx is a local separate link below the menu divider and closes the local product cycle.
-  const productPages=source?[
-    {path:'05_Готовый_вариант_Селективная_запись.html',name:'Селективная запись'},
-    {path:'02_Готовый_вариант_Интеграция_Фантом_и_1С_CRM.html',name:'Интеграция с&nbsp;1С:CRM'}
-  ]:[
-    {path:'telephone-recording.html',name:'Запись телефонных переговоров'},
-    {path:'dispatcher-recording.html',name:'Запись диспетчерских переговоров'},
-    {path:'ip-telephony.html',name:'Запись IP-телефонии'},
-    {path:'selective-recording.html',name:'Селективная запись'},
-    {path:'index.html',name:'Интеграция Фантом и&nbsp;CRM'},
-    {path:'connection-schemes.html',name:'Схемы подключения МЦКРС «Фантом»'},
-    {path:'phantom-cross.html',name:'Phantom Cross 5.5'},
+  // Product cycle: catalog is the hub; Granulex external.
+  const productPages=[
+    {path:'phantom-boards.html',name:'Интерфейсные платы'},
+    {path:'phantom-cross.html',name:'Phantom Cross'},
+    {path:'phantom-active.html',name:'Phantom Active'},
+    {path:'stantsiya-zapisi.html',name:'Станция записи'},
+    {path:source?'11_Готовый_вариант_Авиатон.html':'aviaton.html',name:'Авиатон'},
     {path:'pultex.html',name:'PultEx'}
   ];
   const servicePages=[
@@ -68,20 +62,26 @@
     {path:'support-phantom-active.html',name:'Документация Phantom Active'},
     {path:'support-phantom-cross.html',name:'Документация Phantom Cross 5.5'},
     {path:'support-phantom-ultra.html',name:'Документация Phantom Ultra'},
-    {path:'support-stantsiya-zapisi.html',name:'Документация станции записи'}
+    {path:'support-stantsiya-zapisi.html',name:'Документация станции записи'},
+    {path:'connection-schemes.html',name:'Схемы подключения'}
   ];
   const solutionPages=[
     {path:'solutions.html',name:'Все решения'},
     {path:'atom-energy.html',name:'Атомная энергетика'},
-    {path:'commercial.html',name:'Коммерческие предприятия'},
+    {path:source?'03_Готовый_вариант_Электроэнергетика.html':'electroenergetika.html',name:'Электроэнергетика'},
     {path:'industrial.html',name:'Промышленные предприятия'},
-    {path:'auto-dealers.html',name:'Автосалоны'},
+    {path:'commercial.html',name:'Коммерческие предприятия'},
+    {path:source?'10_Готовый_вариант_Авиация_и_транспорт.html':'aviation-transport.html',name:'Авиация и\u00a0транспорт'},
     {path:'government.html',name:'Госструктуры'},
     {path:'financial.html',name:'Финансовые организации'},
-    {path:source?'03_Готовый_вариант_Электроэнергетика.html':'electroenergetika.html',name:'Электроэнергетика'},
-    {path:source?'10_Готовый_вариант_Авиация_и_транспорт.html':'aviation-transport.html',name:'Авиация и\u00a0транспорт'}
+    {path:'auto-dealers.html',name:'Автосалоны'},
+    {path:'telephone-recording.html',name:'Запись телефонных переговоров'},
+    {path:'dispatcher-recording.html',name:'Запись диспетчерских переговоров'},
+    {path:'ip-telephony.html',name:'Запись IP\u2011телефонии'},
+    {path:source?'05_Готовый_вариант_Селективная_запись.html':'selective-recording.html',name:'Селективная запись'},
+    {path:source?'02_Готовый_вариант_Интеграция_Фантом_и_1С_CRM.html':'index.html',name:'Интеграция с\u00a01С:CRM'}
   ];
-  const solutionIndex=solutionPages.findIndex(page=>pathname.endsWith('/'+page.path));
+  const solutionIndex=isCrmProduct?solutionPages.length-1:solutionPages.findIndex(page=>pathname.endsWith('/'+page.path));
   const productIndex=productPages.findIndex(page=>pathname.endsWith('/'+page.path));
   const serviceIndex=source?-1:servicePages.findIndex(page=>pathname.endsWith('/'+page.path));
   const companyIndex=source?-1:companyPages.findIndex(page=>pathname.endsWith('/'+page.path));
@@ -89,17 +89,17 @@
   const documentationIndex=source?-1:documentationPages.findIndex(page=>pathname.endsWith('/'+page.path));
   const isTechnical=technicalIndex>0; // Cross itself retains its standard product-menu neighbors.
   const isDocumentation=documentationIndex!==-1;
-  const isProduct=isCrmProduct||productIndex!==-1;
+  const isProduct=productIndex!==-1;
   const isSolution=solutionIndex!==-1;
   const isService=serviceIndex!==-1;
   const isCompany=companyIndex!==-1;
   if(hero&&(isCompany||isDocumentation||isTechnical||isProduct||isSolution||isService)&&!document.querySelector('.solutions-switcher')&&!document.querySelector('.product-switcher')){
     const pages=isCompany?companyPages:(isDocumentation?documentationPages:(isTechnical?technicalPages:(isProduct?productPages:(isSolution?solutionPages:servicePages))));
-    const currentIndex=isCompany?companyIndex:(isDocumentation?documentationIndex:(isTechnical?technicalIndex:(isProduct?(productIndex===-1?productPages.findIndex(page=>page.path.endsWith('index.html')):productIndex):(isSolution?solutionIndex:serviceIndex))));
+    const currentIndex=isCompany?companyIndex:(isDocumentation?documentationIndex:(isTechnical?technicalIndex:(isProduct?productIndex:(isSolution?solutionIndex:serviceIndex))));
     const navigationName=isCompany?'Переход между разделами компании':(isDocumentation?'Переход между документами':(isTechnical?'Переход между техническими модулями':(isProduct?'Переход между продуктами':(isSolution?'Переход между решениями':'Переход между услугами'))));
     const previousName=isCompany?'Предыдущий раздел компании':(isDocumentation?'Предыдущий раздел документации':(isTechnical?'Предыдущий модуль':(isProduct?'Предыдущий продукт':(isSolution?'Предыдущее решение':'Предыдущая услуга'))));
     const nextName=isCompany?'Следующий раздел компании':(isDocumentation?'Следующий раздел документации':(isTechnical?'Следующий модуль':(isProduct?'Следующий продукт':(isSolution?'Следующее решение':'Следующая услуга'))));
-    const allLabel=isCompany?'О компании':(isDocumentation?'Вся поддержка':((isTechnical||isProduct)?'Все продукты':(isSolution?'Все решения':'Все услуги')));
+    const allLabel=isCompany?'О компании':(isDocumentation?'Техническая поддержка':((isTechnical||isProduct)?'Все продукты':(isSolution?'Все решения':'Все услуги')));
     const allLink=isCompany?'company.html':(isDocumentation?'support.html':((isTechnical||isProduct)?(source?homePath+'#products':'phantom-catalog.html'):(isSolution?'solutions.html':'services.html')));
     // The services hub is the permanent central link, not a duplicate neighbour.
     // Cycle the three actual services independently; the hub retains its own switcher.
