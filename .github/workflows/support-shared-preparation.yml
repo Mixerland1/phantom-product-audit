@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 10
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -25,8 +26,8 @@ jobs:
         run: |
           set -eu
           test "$(git rev-parse HEAD)" = "$HEAD_SHA"
-          test "$(git rev-parse HEAD^)" = "b5bdaecdc3b84f0d7ea04395a0a628e76e96f1a3"
-          test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/support-shared-preparation.yml"
+          git merge-base --is-ancestor b5bdaecdc3b84f0d7ea04395a0a628e76e96f1a3 HEAD
+          test "$(git diff --name-only b5bdaecdc3b84f0d7ea04395a0a628e76e96f1a3 HEAD)" = ".github/workflows/support-shared-preparation.yml"
           python - <<'PY'
           from pathlib import Path
           from PIL import Image
