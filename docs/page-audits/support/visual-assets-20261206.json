@@ -19,7 +19,8 @@
     "sha256": "7ea95cea74bd0bc43c828d8cec5ad447ef0160dcbd895c6b7e8632b57d460d16",
     "git_blob_sha": "e1deb2e87a9424262f06bb22b5c674f3810eaad7",
     "original_sha256": "ff6dc766038ee17afd11898b0c2eddf80bf6ae2dfc4905fe60a6e3ba3c83c90e",
-    "original_bytes": 1703674
+    "original_bytes": 1703674,
+    "usage": "superseded by v2 inline vector scene; retained historical asset"
   },
   {
     "key": "certificates",
@@ -30,7 +31,8 @@
     "sha256": "faf6fb034321cf15ce4034190058ae41b4b02cc333ee5b8b08212aff6c295afd",
     "git_blob_sha": "15dd9977c2a94d23bec38c750a19134740916251",
     "original_sha256": "1f0bf2c963bdf6eb083562c026b3cc79b419634e724a48cb2c1841a5eb5f0b4d",
-    "original_bytes": 1858422
+    "original_bytes": 1858422,
+    "usage": "superseded by v2 inline vector scene; retained historical asset"
   },
   {
     "key": "schemes",
@@ -41,6 +43,19 @@
     "sha256": "890a123c1c41f98c7fa3a78063452c130fd25fd499b481074e6278fc9fde3d9c",
     "git_blob_sha": "85ca4ce13fb4deb21bae29bfbb4bf6568cb5c033",
     "original_sha256": "e6e8a6dfed6bc19b6ee2065c8a240d87cb8f0583b9af94527420d68c0b82fcca",
-    "original_bytes": 1660296
+    "original_bytes": 1660296,
+    "usage": "superseded by v2 inline vector scene; retained historical asset"
+  },
+  {
+    "key": "schemes-devices-v2",
+    "path": "assets/backgrounds/support-schemes-devices-v2.webp",
+    "width": 1648,
+    "height": 928,
+    "bytes": 116766,
+    "sha256": "7a9797a537994dc49d4975583e6a43091483ff08905da65b5579c26204230dac",
+    "git_blob_sha": "f25c390adbe6732ff1d1af9c9b54805ca235b287",
+    "format": "webp lossless with alpha",
+    "usage": "active device-only sprite; no wires or animated dots; Git transfer pending",
+    "source_note": "Five equipment cutouts and three junctions from prior approved schemes artwork. Handheld radio and desk IP phone from generated revision, cut out and color matched; all platforms and wires drawn as vectors."
   }
 ]
