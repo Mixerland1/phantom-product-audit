@@ -7,6 +7,7 @@ on:
       - '**/*.html'
       - 'assets/**'
       - 'tools/browser_qa.py'
+      - 'tools/test_support_request.py'
       - 'tools/final_migration_audit.py'
       - 'tools/verify_requisites_pdfs.py'
       - '.github/workflows/phantom-browser-qa.yml'
@@ -35,6 +36,8 @@ jobs:
         run: python tools/verify_requisites_pdfs.py
       - name: Final migration audit (55 canonical pages, links, original assets)
         run: python tools/final_migration_audit.py
+      - name: Support request validation and consent (no actual mail)
+        run: python tools/test_support_request.py
       - name: Original file checks and Chromium on all canonical pages at 4 widths and 2 themes
         run: python tools/browser_qa.py
       - name: Upload QA report and failure screenshots
