@@ -100,6 +100,13 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
 .support-hub .support-heading-link:hover,.support-hub .support-heading-link:focus-visible{color:var(--support-accent)}
 .support-hub .support-schemes-link{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin-top:8px;color:var(--support-accent);font-weight:650;font-size:14px;text-decoration:none}
 .support-hub .support-schemes-link:hover{text-decoration:underline;text-underline-offset:3px}
+.support-hub .support-schemes-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.support-hub .support-schemes-grid a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;min-height:60px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font-weight:700;line-height:1.35;text-decoration:none}
+.support-hub .support-schemes-grid a span{flex-shrink:0;color:var(--support-accent)}
+.support-hub .support-schemes-grid a:hover,.support-hub .support-schemes-grid a:focus-visible{border-color:var(--support-accent);background:var(--soft);color:var(--support-accent)}
+@media(max-width:900px){.support-hub .support-schemes-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.support-hub .support-schemes-grid{gap:8px;margin-top:18px}.support-hub .support-schemes-grid a{padding:12px;min-height:54px;font-size:14px}}
+@media(max-width:360px){.support-hub .support-schemes-grid{grid-template-columns:1fr}}
 </style></head><body><header class="header"></header><main class="support-hub">
   <section class="hero support-hero">
     <div class="wrap hero-in">
@@ -219,6 +226,17 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
       </nav>
     </div>
   </section>
-</main><footer class="footer" aria-label="Контакты компании"></footer><script src="assets/footer-next.js?v=20261206-grouped-nav"></script><script src="assets/site-header.js?v=20261206-grouped-nav"></script><script src="assets/support-search.js?v=20261206-1" defer></script>
+  <section class="support-section" id="schemes">
+    <div class="wrap">
+      <h2><a class="support-heading-link" href="connection-schemes.html">Схемы подключения</a></h2>
+      <nav class="support-schemes-grid" aria-label="Схемы подключения">
+        <a href="connection-schemes.html#ip-principle">Общая IP‑схема <span aria-hidden="true">→</span></a>
+        <a href="connection-schemes.html#tricom">ТРИКОМ GIP <span aria-hidden="true">→</span></a>
+        <a href="connection-schemes.html#minicom">МиниКом DX500 <span aria-hidden="true">→</span></a>
+        <a href="connection-schemes.html#protocols">SIP / H.323 <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </section>
+</main><footer class="footer" aria-label="Контакты компании"></footer><script src="assets/footer-next.js?v=20261206-support-nav"></script><script src="assets/site-header.js?v=20261206-support-nav"></script><script src="assets/support-search.js?v=20261206-1" defer></script>
 <script src="assets/support-request.js?v=20261206-1" defer></script>
 </body></html>

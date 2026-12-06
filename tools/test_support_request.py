@@ -54,10 +54,27 @@ try:
                 assert page.locator("#sr-os").get_attribute("required") is None
                 assert page.locator("#sr-product option").first.inner_text()=="Выберите"
                 assert page.locator("#sr-os option").first.inner_text()=="Выберите"
-                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","faq","certificates"]
+                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","faq","certificates","schemes"]
                 assert page.locator("#resources").count()==0
+                nav=page.locator("nav.support-context-switcher")
+                assert nav.count()==1
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="connection-schemes.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support-phantom-cross.html"
+                page.locator('.support-hero-actions a[href="#contact"]').click()
+                page.wait_for_url(base+"support.html#contact")
+                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support-stantsiya-zapisi.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support-stantsiya-zapisi.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
+                nav.scroll_into_view_if_needed()
+                nav.locator(".solutions-switcher-control").last.click()
+                page.wait_for_url(base+"faq.html")
+                assert page.locator("nav.support-context-switcher").count()==1
+                page.locator("nav.support-context-switcher .solutions-switcher-control").first.click()
+                page.wait_for_url(base+"support.html#contact")
+                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
+                page.goto(base+"support.html")
                 assert page.locator('#generations a[href="connection-schemes.html"]').count()==1
-                for section, target in (("faq","faq.html"),("certificates","certificates.html")):
+                for section, target in (("faq","faq.html"),("certificates","certificates.html"),("schemes","connection-schemes.html")):
                     link=page.locator(f'#{section} h2 a[href="{target}"]')
                     assert link.count()==1 and link.is_visible()
                     initial=link.evaluate("(e)=>getComputedStyle(e).color")
@@ -139,6 +156,24 @@ try:
                 page.locator("#sr-consent").uncheck()
                 form.scroll_into_view_if_needed()
                 page.screenshot(path=str(OUT/f"support-form-{width}-{theme}.png"),full_page=True)
+                # Verify four direct scheme routes, grid geometry and real anchor navigation.
+                scheme_links = ["connection-schemes.html#ip-principle","connection-schemes.html#tricom","connection-schemes.html#minicom","connection-schemes.html#protocols"]
+                scheme_grid = page.locator("#schemes .support-schemes-grid")
+                assert scheme_grid.locator("a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==scheme_links
+                boxes = [scheme_grid.locator("a").nth(i).bounding_box() for i in range(4)]
+                assert all(box and box["height"]>=44 and box["x"]>=0 and box["x"]+box["width"]<=width for box in boxes)
+                if width>900:
+                    assert max(box["y"] for box in boxes)-min(box["y"] for box in boxes)<1
+                else:
+                    assert abs(boxes[0]["y"]-boxes[1]["y"])<1 and abs(boxes[2]["y"]-boxes[3]["y"])<1 and boxes[2]["y"]>boxes[0]["y"]
+                for target in scheme_links:
+                    page.locator(f'#schemes a[href="{target}"]').click()
+                    page.wait_for_url(base+target)
+                    anchor = target.split("#")[1]
+                    section = page.locator(f'[id="{anchor}"]')
+                    assert section.count()==1 and section.is_visible()
+                    assert section.locator("h2").is_visible()
+                    page.goto(base+"support.html")
                 # Click all five visible categories and verify real anchor navigation.
                 for target in cert_links:
                     page.locator(f'#certificates a[href="{target}"]').click()
@@ -147,7 +182,7 @@ try:
                     assert page.locator(f'[id="{anchor}"]').count()==1
                     assert page.locator(f'[id="{anchor}"]').is_visible()
                     page.goto(base+"support.html")
-                for selector,target in (("#faq h2 a","faq.html"),("#certificates h2 a","certificates.html"),(".support-schemes-link","connection-schemes.html")):
+                for selector,target in (("#faq h2 a","faq.html"),("#certificates h2 a","certificates.html"),(".support-schemes-link","connection-schemes.html"),("#schemes h2 a","connection-schemes.html")):
                     page.locator(selector).click()
                     page.wait_for_url(base+target)
                     assert page.locator("h1").count()==1
@@ -157,6 +192,8 @@ try:
                 assert page.locator("h1").count()==1
                 assert "Согласие" in page.locator("h1").inner_text()
                 assert page.locator('main a[href="support.html#contact"]').count()==1
+                assert page.locator('nav.support-context-switcher .solutions-switcher-label[href="support.html"]').count()==1
+                assert page.locator('nav.support-context-switcher .solutions-switcher-neighbor--next[href="faq.html"]').count()==1
                 assert page.locator("form").count()==0
                 assert page.locator('meta[name="robots"]').get_attribute("content")=="noindex, nofollow"
                 assert not errors, errors
