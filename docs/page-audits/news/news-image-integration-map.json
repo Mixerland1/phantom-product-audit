@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "baseline_asset_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
-  "verification": "33 original masters preserved; 4 additional exact WebP masters imported and verified against SHA-256, byte size and Git blob SHA in commit a083fe16f3c1682f0633616027ac707b1cdcb363. N08 revised on owner request 2026-12-06; the accepted generation and prior approved version remain recorded in history.",
+  "verification": "33 original masters preserved; the approved Eltex WebP is imported and verified against SHA-256, byte size and Git blob SHA in commit 7381770a895457b0e51f807731a31d74210626cc, and the three support backgrounds in commit af92bf82f0d699c4fe32455cb5bf937843f57e36. N08 revised on owner request 2026-12-06; the accepted generation and prior approved version remain recorded in history.",
   "route_status": "ALL_37_LOCAL_ARTICLES_IMPLEMENTED_PENDING_QA",
   "release_status": "BLOCKED_PENDING_RIGHTS_AND_RELEASE_REVIEW",
   "records": [
@@ -1091,5 +1091,5 @@
     }
   ],
   "sort_status": "ORIGINAL_33_OWNER_APPROVED_PLUS_4_BROADCAST_DATES_DESCENDING",
-  "extension_asset_commit": "a083fe16f3c1682f0633616027ac707b1cdcb363"
+  "extension_asset_commit": "7381770a895457b0e51f807731a31d74210626cc"
 }
