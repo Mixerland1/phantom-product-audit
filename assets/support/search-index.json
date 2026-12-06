@@ -474,197 +474,251 @@
     {
       "kind": "faq",
       "title": "Что такое МЦКРС «Фантом»?",
-      "href": "faq.html#general"
+      "href": "faq.html#faq-system-purpose"
     },
     {
       "kind": "faq",
       "title": "Какие виды сигналов можно записывать?",
-      "href": "faq.html#general"
+      "href": "faq.html#faq-signal-types"
     },
     {
       "kind": "faq",
       "title": "Может ли система записи влиять на работу линии?",
-      "href": "faq.html#general"
+      "href": "faq.html#faq-line-impact"
     },
     {
       "kind": "faq",
       "title": "Является ли Phantom специальным техническим средством?",
-      "href": "faq.html#general"
+      "href": "faq.html#faq-special-technical-means"
     },
     {
       "kind": "faq",
       "title": "Является ли Phantom подслушивающим устройством?",
-      "href": "faq.html#general"
+      "href": "faq.html#faq-eavesdropping-device"
     },
     {
       "kind": "faq",
       "title": "Что учитывать при выборе системы записи?",
-      "href": "faq.html#general"
+      "href": "faq.html#faq-selection-criteria"
     },
     {
       "kind": "faq",
       "title": "Какие поколения ПО Phantom используются?",
-      "href": "faq.html#versions"
+      "href": "faq.html#faq-software-generations"
     },
     {
       "kind": "faq",
       "title": "На каких операционных системах работает Phantom?",
-      "href": "faq.html#versions"
+      "href": "faq.html#faq-operating-systems"
     },
     {
       "kind": "faq",
       "title": "Есть ли версия Phantom для Astra Linux?",
-      "href": "faq.html#versions"
+      "href": "faq.html#faq-astra-linux"
     },
     {
       "kind": "faq",
       "title": "Как обновить установленную версию Phantom?",
-      "href": "faq.html#versions"
+      "href": "faq.html#faq-update-version"
     },
     {
       "kind": "faq",
       "title": "Можно ли менять настройки канала без остановки записи?",
-      "href": "faq.html#versions"
+      "href": "faq.html#faq-change-channel-settings"
     },
     {
       "kind": "faq",
       "title": "С какими АТС совместим Phantom?",
-      "href": "faq.html#telephony"
+      "href": "faq.html#faq-pbx-compatibility"
     },
     {
       "kind": "faq",
       "title": "Можно ли установить аналоговые и цифровые платы в один компьютер?",
-      "href": "faq.html#telephony"
+      "href": "faq.html#faq-mixed-interface-boards"
     },
     {
       "kind": "faq",
       "title": "Сколько каналов может записывать один регистратор?",
-      "href": "faq.html#telephony"
+      "href": "faq.html#faq-channel-capacity"
     },
     {
       "kind": "faq",
       "title": "Что делать, если готового способа подключения к АТС нет?",
-      "href": "faq.html#telephony"
+      "href": "faq.html#faq-custom-pbx-connection"
     },
     {
       "kind": "faq",
       "title": "Сохраняется ли номер абонента вместе с записью?",
-      "href": "faq.html#telephony"
+      "href": "faq.html#faq-subscriber-number"
     },
     {
       "kind": "faq",
       "title": "Можно ли исключать отдельные линии или абонентов из записи?",
-      "href": "faq.html#telephony"
+      "href": "faq.html#faq-exclude-lines"
     },
     {
       "kind": "faq",
       "title": "Как организовать длительное хранение записей?",
-      "href": "faq.html#archive"
+      "href": "faq.html#faq-long-term-storage"
     },
     {
       "kind": "faq",
       "title": "В каком формате хранятся записи?",
-      "href": "faq.html#archive"
+      "href": "faq.html#faq-storage-format"
     },
     {
       "kind": "faq",
       "title": "Можно ли выгрузить аудиозапись?",
-      "href": "faq.html#archive"
+      "href": "faq.html#faq-export-audio"
     },
     {
       "kind": "faq",
       "title": "Можно ли экспортировать список записей?",
-      "href": "faq.html#archive"
+      "href": "faq.html#faq-export-list"
     },
     {
       "kind": "faq",
       "title": "Как рассчитать необходимый объём архива?",
-      "href": "faq.html#archive"
+      "href": "faq.html#faq-archive-capacity"
     },
     {
       "kind": "faq",
       "title": "Можно ли хранить дополнительную копию записей?",
-      "href": "faq.html#archive"
+      "href": "faq.html#faq-duplicate-server"
     },
     {
       "kind": "faq",
       "title": "Можно ли преобразовать запись разговора в текст?",
-      "href": "faq.html#archive"
+      "href": "faq.html#faq-speech-to-text"
     },
     {
       "kind": "faq",
       "title": "Можно ли ограничивать доступ пользователей к архиву?",
-      "href": "faq.html#security"
+      "href": "faq.html#faq-archive-access"
     },
     {
       "kind": "faq",
       "title": "Можно ли ограничить доступ конкретными станциями или каналами?",
-      "href": "faq.html#security"
+      "href": "faq.html#faq-station-channel-access"
     },
     {
       "kind": "faq",
       "title": "Можно ли работать с архивом по сети?",
-      "href": "faq.html#security"
+      "href": "faq.html#faq-network-archive"
     },
     {
       "kind": "faq",
       "title": "Есть ли журнал действий пользователей?",
-      "href": "faq.html#security"
+      "href": "faq.html#faq-user-audit-log"
     },
     {
       "kind": "faq",
       "title": "Можно ли видеть состояние системы и каналов?",
-      "href": "faq.html#security"
+      "href": "faq.html#faq-system-channel-status"
     },
     {
       "kind": "faq",
       "title": "Есть ли мониторинг состояния регистратора?",
-      "href": "faq.html#security"
+      "href": "faq.html#faq-recorder-monitoring"
     },
     {
       "kind": "faq",
       "title": "Где найти документацию для установленной версии Phantom?",
-      "href": "faq.html#updates"
+      "href": "faq.html#faq-version-documentation"
     },
     {
       "kind": "faq",
       "title": "Куда обратиться при проблеме после обновления?",
-      "href": "faq.html#updates"
+      "href": "faq.html#faq-problem-after-update"
     },
     {
       "kind": "faq",
       "title": "Может ли модернизация сохранить часть существующего оборудования?",
-      "href": "faq.html#updates"
+      "href": "faq.html#faq-retain-equipment"
     },
     {
       "kind": "faq",
       "title": "Можно ли пройти обучение по работе с Phantom?",
-      "href": "faq.html#updates"
+      "href": "faq.html#faq-training"
     },
     {
       "kind": "faq",
       "title": "Сколько стоит Phantom?",
-      "href": "faq.html#commercial"
+      "href": "faq.html#faq-price"
     },
     {
       "kind": "faq",
       "title": "Есть ли актуальный прайс-лист?",
-      "href": "faq.html#commercial"
+      "href": "faq.html#faq-price-list"
     },
     {
       "kind": "faq",
       "title": "Какие условия гарантии и обслуживания?",
-      "href": "faq.html#commercial"
+      "href": "faq.html#faq-warranty"
     },
     {
       "kind": "faq",
       "title": "Как рассчитывается стоимость поставки в регионы?",
-      "href": "faq.html#commercial"
+      "href": "faq.html#faq-regional-delivery"
     },
     {
       "kind": "faq",
       "title": "Возможна ли пробная эксплуатация?",
-      "href": "faq.html#commercial"
+      "href": "faq.html#faq-trial-operation"
+    },
+    {
+      "kind": "resource",
+      "title": "Аттестация ПАО «Россети»",
+      "href": "certificates.html#rosseti",
+      "detail": "Сертификаты и лицензии"
+    },
+    {
+      "kind": "resource",
+      "title": "Сертификаты",
+      "href": "certificates.html#minprom",
+      "detail": "Сертификаты и лицензии"
+    },
+    {
+      "kind": "resource",
+      "title": "Патенты",
+      "href": "certificates.html#software-registration",
+      "detail": "Сертификаты и лицензии"
+    },
+    {
+      "kind": "resource",
+      "title": "Лицензии",
+      "href": "certificates.html#licenses",
+      "detail": "Сертификаты и лицензии"
+    },
+    {
+      "kind": "resource",
+      "title": "Дипломы",
+      "href": "rewards.html#diplomas",
+      "detail": "Сертификаты и лицензии"
+    },
+    {
+      "kind": "resource",
+      "title": "Общая IP‑схема",
+      "href": "connection-schemes.html#ip-principle",
+      "detail": "Схемы подключения"
+    },
+    {
+      "kind": "resource",
+      "title": "ТРИКОМ GIP",
+      "href": "connection-schemes.html#tricom",
+      "detail": "Схемы подключения"
+    },
+    {
+      "kind": "resource",
+      "title": "МиниКом DX500",
+      "href": "connection-schemes.html#minicom",
+      "detail": "Схемы подключения"
+    },
+    {
+      "kind": "resource",
+      "title": "SIP / H.323",
+      "href": "connection-schemes.html#protocols",
+      "detail": "Схемы подключения"
     }
   ]
 }

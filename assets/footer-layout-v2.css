@@ -67,3 +67,7 @@ html[data-theme="dark"] #site-footer .footer-contact-zone::after{
 
 /* Fine adjustment of office marker on original local map. */
 #site-footer .footer-contact-zone .footer-pin{top:calc(55% - 40px)!important;right:calc(39% - 55px)!important;left:auto!important;transform:none!important}
+
+/* Minimum pointer targets for compact support and legal links. */
+#site-footer .footer-contact-zone .footer-support > a,
+#site-footer .footer-contact-zone .footer-support .footer-legal a{display:inline-flex;align-items:center;min-height:24px;min-width:24px}

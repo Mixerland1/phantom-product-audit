@@ -1,6 +1,7 @@
 """Read-only browser test of support request. No mail or server submissions."""
 import hashlib
 import json
+import subprocess
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -11,6 +12,14 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "qa-artifacts"
 OUT.mkdir(exist_ok=True)
+subprocess.run(["node",str(ROOT/"tools/build_support_search_index.mjs"),"--check"],cwd=ROOT,check=True)
+# Preserve the original artwork and the verified lossless WebP derivative.
+original_map=ROOT/"assets/map2.0b139232.png"
+webp_map=ROOT/"assets/map2.0b139232.webp"
+assert hashlib.sha256(original_map.read_bytes()).hexdigest()=="d08b254b9e6d48211021bd1ed1ff733595422817a08d47990ac8fc98232afa23"
+assert original_map.read_bytes()==(ROOT/"assets/contact-map-granulex.png").read_bytes()
+assert hashlib.sha256(webp_map.read_bytes()).hexdigest()=="4df7647918265abcb51f5c9b4b5bed68755077b13604b270eef9431288d98f49"
+assert webp_map.stat().st_size<original_map.stat().st_size
 for entry in json.loads((ROOT / "docs/page-audits/support/visual-assets-20261206.json").read_text(encoding="utf-8")):
     raw = (ROOT / entry["path"]).read_bytes()
     assert len(raw) == entry["bytes"] and hashlib.sha256(raw).hexdigest() == entry["sha256"], entry["path"]
@@ -35,6 +44,47 @@ def guard(route):
 try:
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
+        # F03/F04/F05: narrow screens on preview and public-like local origins.
+        for narrow_width in (320,375):
+            for narrow_theme in ("light","dark"):
+                for preview in (True,False):
+                    origin=base if preview else "http://phantom-qa.invalid/"
+                    ctx=browser.new_context(viewport={"width":narrow_width,"height":812},color_scheme=narrow_theme,reduced_motion="reduce")
+                    def local_only(route):
+                        url=route.request.url
+                        if route.request.method!="GET":
+                            route.abort()
+                        elif url.startswith(base):
+                            route.continue_()
+                        elif not preview and url.startswith(origin):
+                            route.fulfill(response=route.fetch(url=base+url[len(origin):],max_redirects=0))
+                        else:
+                            route.abort()
+                    ctx.route("**/*",local_only)
+                    page=ctx.new_page()
+                    page.goto(origin+"support.html")
+                    assert page.locator("html").get_attribute("data-theme")==narrow_theme
+                    assert page.locator(".site-dev-progress").count()==int(preview)
+                    logo=page.locator(".site-brand-logo")
+                    assert abs(logo.bounding_box()["width"]-98)<1,logo.bounding_box()
+                    assert page.evaluate("document.documentElement.scrollWidth")<=narrow_width
+                    menu=page.locator(".site-mobile-menu > summary")
+                    menu.click()
+                    assert menu.evaluate("e=>e.parentElement.open")
+                    assert page.evaluate("document.documentElement.scrollWidth")<=narrow_width
+                    menu.click()
+                    for selector in (".footer-support > a",".footer-support .footer-legal a"):
+                        for link in page.locator(selector).all():
+                            box=link.bounding_box()
+                            assert box["height"]>=24 and box["width"]>=24,(selector,box)
+                    image=page.locator(".footer-map > img")
+                    assert image.get_attribute("loading")=="lazy"
+                    assert image.get_attribute("src")=="assets/map2.0b139232.webp"
+                    image.scroll_into_view_if_needed()
+                    assert image.evaluate("async e=>{await e.decode();return e.naturalWidth>0&&e.naturalHeight>0}")
+                    page.screenshot(path=str(OUT/f"shared-{narrow_width}-{narrow_theme}-{'dev' if preview else 'public'}.png"),full_page=True)
+                    print(f"PASS shared {narrow_width} {narrow_theme} dev={preview}",flush=True)
+                    ctx.close()
         for width,height in ((375,812),(768,900),(1024,768),(1440,900)):
             for theme in ("light","dark"):
                 ctx=browser.new_context(viewport={"width":width,"height":height},reduced_motion="reduce")
@@ -59,6 +109,54 @@ try:
                 assert page.locator(".support-formats").count()==0
                 assert page.locator("#faq .support-faq-grid a").count()==4
                 assert page.locator("#faq .support-faq-grid a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==["faq.html#general","faq.html#versions","faq.html#archive","faq.html#commercial"]
+                # Audit F09: descriptions start at the same height within each visual FAQ row.
+                faq_geometry=page.locator("#faq .support-faq-grid > a").evaluate_all("""es=>es.map(e=>({top:e.getBoundingClientRect().top,description:e.querySelector(':scope > span').getBoundingClientRect().top}))""")
+                for top in {round(g["top"]) for g in faq_geometry}:
+                    row=[g["description"] for g in faq_geometry if abs(g["top"]-top)<1]
+                    assert max(row)-min(row)<1, (width,theme,faq_geometry)
+                # Audit F08: the actual empty input boundary must be >=3:1 on both adjacent surfaces.
+                field_contrast=page.locator("#sr-name").evaluate("""e=>{
+                    const rgb=v=>v.match(/[\\d.]+/g).slice(0,3).map(Number);
+                    const lum=v=>rgb(v).map(x=>{x/=255;return x<=.04045?x/12.92:((x+.055)/1.055)**2.4}).reduce((a,x,i)=>a+x*[.2126,.7152,.0722][i],0);
+                    const contrast=(a,b)=>{let x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+                    const s=getComputedStyle(e);
+                    return [contrast(s.borderTopColor,s.backgroundColor),contrast(s.borderTopColor,getComputedStyle(e.closest('form')).backgroundColor)];
+                }""")
+                assert min(field_contrast)>=3, (theme,field_contrast)
+                assert page.locator('label[for="sr-pbx"]').text_content()=="Модель и\u00a0версия АТС"
+                assert page.locator('label[for="sr-error"]').text_content()=="Сообщение об\u00a0ошибке"
+                search=page.locator("#support-search-query")
+                search.wait_for(state="visible")
+                for query,href in (("Как обновить установленную версию Phantom","faq.html#faq-update-version"),("сертификат","certificates.html#minprom"),("схемы подключения","connection-schemes.html#ip-principle")):
+                    page.goto(base+"support.html")
+                    search.fill(query)
+                    search.press("Enter")
+                    result=page.locator(f'#support-results-list a[href="{href}"]')
+                    assert result.count()==1,(query,href)
+                    result.click()
+                    page.wait_for_url(base+href)
+                    if href.startswith("faq.html#"):
+                        target=page.locator("#faq-update-version")
+                        assert target.get_attribute("open") is not None
+                        page.wait_for_function("document.activeElement === document.querySelector(\'#faq-update-version summary\')")
+                        assert target.locator(".faq-answer").is_visible()
+                        assert target.locator("summary").evaluate("""e=>{
+                            const nav=document.querySelector(".support-context-switcher");
+                            return e.getBoundingClientRect().top>=nav.getBoundingClientRect().bottom-1
+                        }"""), "Question must not be hidden behind sticky navigation"
+                    else:
+                        assert page.locator("#"+href.split("#")[1]).count()==1
+                if width==1440 and theme=="light":
+                    data=json.loads((ROOT/"assets/support/search-index.json").read_text(encoding="utf-8"))
+                    assert len(data["items"])==100
+                    page.goto(base+"faq.html")
+                    for item in [x for x in data["items"] if x["kind"]=="faq"]:
+                        page.goto(base+item["href"])
+                        target=page.locator("#"+item["href"].split("#")[1])
+                        page.wait_for_function("id=>document.getElementById(id)?.open && document.activeElement===document.getElementById(id).querySelector(\'summary\')",arg=item["href"].split("#")[1])
+                        assert target.locator(".faq-answer").is_visible(),item
+                    assert len({x["href"] for x in data["items"] if x["kind"]=="faq"})==39
+                page.goto(base+"support.html")
                 assert page.locator("#sr-product").get_attribute("required") is None
                 assert page.locator("#sr-os").get_attribute("required") is None
                 assert page.locator("#sr-product option").first.inner_text()=="Выберите"

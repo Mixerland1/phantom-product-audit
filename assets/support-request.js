@@ -56,11 +56,11 @@
       draftText.value="Тема: "+draft.subject+"\n\n"+draft.body;
       fallback.hidden=false;
       draftText.focus();
-      status.textContent="Скопируйте текст обращения и отправьте его на support@mdis.ru.";
+      status.textContent="Скопируйте текст обращения и отправьте его на support@mdis.ru.";
       status.hidden=false;
       return;
     }
-    status.textContent="Подтвердите отправку обращения в почтовом приложении.";
+    status.textContent="Подтвердите отправку обращения в почтовом приложении.";
     status.hidden=false;
     window.location.href = draft.href;
   });
