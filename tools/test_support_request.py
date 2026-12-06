@@ -156,7 +156,7 @@ try:
                 page.goto(base+"support-consent.html")
                 assert page.locator("h1").count()==1
                 assert "Согласие" in page.locator("h1").inner_text()
-                assert page.locator('a[href="support.html#contact"]').count()==1
+                assert page.locator('main a[href="support.html#contact"]').count()==1
                 assert page.locator("form").count()==0
                 assert page.locator('meta[name="robots"]').get_attribute("content")=="noindex, nofollow"
                 assert not errors, errors
