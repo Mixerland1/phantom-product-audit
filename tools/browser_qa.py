@@ -194,14 +194,16 @@ def inspect_nav(page, filename: str, width: int):
                 "Contacts must be a visible top-level desktop menu link")
         require(page.locator('.site-nav > a[href="contacts.html"]').is_visible(),
                 "Desktop Contacts link is hidden")
+        support = page.locator('.site-nav > a[href="support.html"]')
+        require(support.count() == 1 and support.is_visible() and support.inner_text().strip() == "Поддержка",
+                "Support must be one direct desktop link")
         groups = page.locator(".site-nav details.site-menu")
         labels = [group.locator("summary").inner_text().strip() for group in groups.all()]
-        require(labels == ["Решения", "Продукты", "Услуги", "Поддержка", "Компания"],
+        require(labels == ["Решения", "Продукты", "Услуги", "Компания"],
                 f"Desktop menu labels: {labels}")
         for label, expected in [
             ("Компания", "certificates.html"),
             ("Услуги", "services.html"),
-            ("Поддержка", "faq.html"),
         ]:
             idx = labels.index(label)
             group = groups.nth(idx)
@@ -227,14 +229,16 @@ def inspect_nav(page, filename: str, width: int):
                 "Mobile Contacts direct link missing")
         require(mobile.locator('nav.site-mobile-popover > a[href="contacts.html"]').is_visible(),
                 "Mobile Contacts direct link is hidden")
+        support = mobile.locator('nav.site-mobile-popover > a[href="support.html"]')
+        require(support.count() == 1 and support.is_visible() and support.inner_text().strip() == "Поддержка",
+                "Support must be one direct mobile link")
         groups = mobile.locator("details.site-mobile-group")
         labels = [group.locator("summary").inner_text().strip() for group in groups.all()]
-        require(labels == ["Решения", "Продукты", "Услуги", "Поддержка", "Компания"],
+        require(labels == ["Решения", "Продукты", "Услуги", "Компания"],
                 f"Mobile menu labels: {labels}")
         for label, route in [
             ("Компания", "certificates.html"),
             ("Услуги", "services.html"),
-            ("Поддержка", "faq.html"),
         ]:
             group = groups.nth(labels.index(label))
             group.locator("summary").click()

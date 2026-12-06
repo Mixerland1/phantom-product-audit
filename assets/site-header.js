@@ -37,7 +37,6 @@
     modernization:page('modernization.html','modernization.html','modernization.html'),
     training:page('training.html','training.html','training.html'),
     support:page('support.html','support.html','support.html'),
-    faq:page('faq.html','faq.html','faq.html'),
     company:page('company.html','company.html','company.html'),
     contacts:page('contacts.html','contacts.html','contacts.html'),
     clients:page('clients.html','clients.html','clients.html'),
@@ -52,12 +51,6 @@
     solutions:page('solutions.html','solutions.html','solutions.html'),
     privacy:page('privacy-policy.html','privacy-policy.html','privacy-policy.html'),
     cookie:page('cookie-policy.html','cookie-policy.html','cookie-policy.html'),
-    docs2:page('support-phantom-2.html','support-phantom-2.html','support-phantom-2.html'),
-    docs4:page('support-phantom-4.html','support-phantom-4.html','support-phantom-4.html'),
-    docsActive:page('support-phantom-active.html','support-phantom-active.html','support-phantom-active.html'),
-    docsCross:page('support-phantom-cross.html','support-phantom-cross.html','support-phantom-cross.html'),
-    docsUltra:page('support-phantom-ultra.html','support-phantom-ultra.html','support-phantom-ultra.html'),
-    docsStation:page('support-stantsiya-zapisi.html','support-stantsiya-zapisi.html','support-stantsiya-zapisi.html'),
     ipTelephony:page('ip-telephony.html','ip-telephony.html','ip-telephony.html'),
     electro:page('03_Готовый_вариант_Электроэнергетика.html','electroenergetika.html','electroenergetika.html'),
     aviation:page('10_Готовый_вариант_Авиация_и_транспорт.html','aviation-transport.html','aviation-transport.html'),
@@ -110,21 +103,7 @@
     {label:'Комплексная модернизация',href:paths.modernization},
     {label:'Обучение',href:paths.training}
   ];
-  // Both groups use the same disclosure component as Products/Services.
-  // FAQ categories link directly into the new local FAQ; product documentation has separate pages.
-  const supportItems=[
-    {label:'База вопросов',href:paths.faq},
-    {label:'Общие вопросы',href:paths.faq+'#general'},
-    {label:'Установка системы',href:paths.faq+'#versions'},
-    {label:'Функции системы',href:paths.faq+'#archive'},
-    {label:'Коммерческие вопросы',href:paths.faq+'#commercial'},
-    {label:'Phantom 2',href:paths.docs2},
-    {label:'Phantom 4',href:paths.docs4},
-    {label:'Phantom Active',href:paths.docsActive},
-    {label:'Phantom Cross 5.5',href:paths.docsCross},
-    {label:'Фантом Ультра',href:paths.docsUltra},
-    {label:'Станция записи',href:paths.docsStation}
-  ];
+  // Support is a direct route; all documentation and FAQ links live on its hub.
   // Migrate company pages individually; keep future pages on official URLs until completed.
   const companyItems=[
     {label:'Наши клиенты',href:paths.clients},
@@ -150,8 +129,11 @@
   const newsLink=`<a href="${paths.news}"${isNewsPage?' aria-current="page"':(isNewsArticle?' data-section-current="true"':'')}>Новости</a>`;
   const articlesLink=`<a href="${paths.articles}"${isArticlesPage?' aria-current="page"':''}>Статьи</a>`;
   const contactLink=`<a href="${paths.contacts}"${isContactsPage?' aria-current="page"':''}>Контакты</a>`;
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${desktopMenu('Продукты',products,paths.catalog,'Системы записи Phantom',false,productFooterLinks)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Поддержка',supportItems,paths.support,'Вся поддержка',true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${mobileMenu('Продукты',products,paths.catalog,'Системы записи Phantom',productFooterLinks)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Поддержка',supportItems,paths.support,'Вся поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
+  const isSupportHub=/\/support\.html$/.test(pathname);
+  const isSupportChild=/\/(?:support-[a-z0-9-]+|faq)\.html$/.test(pathname);
+  const supportLink=`<a href="${paths.support}"${isSupportHub?' aria-current="page"':(isSupportChild?' data-section-current="true"':'')}>Поддержка</a>`;
+  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${desktopMenu('Продукты',products,paths.catalog,'Системы записи Phantom',false,productFooterLinks)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${supportLink}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${mobileMenu('Продукты',products,paths.catalog,'Системы записи Phantom',productFooterLinks)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${supportLink}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';
@@ -161,11 +143,10 @@
   const isCurrent=item=>{try{const url=new URL(item.href,location.href);return url.origin===location.origin&&decodeURIComponent(url.pathname).replace(/\/+$/,'')===currentPath}catch(error){return false}};
   // Technical subpages belong to the Phantom Cross product family, but not to extra dropdown cards.
   const isTechnicalSubpage=/\/(?:phantom-monitoring|phantom-asr)\.html$/.test(currentPath);
-  const isSupportPage=/\/(?:support(?:-[a-z0-9-]+)?|faq)\.html$/.test(currentPath);
   const isSolutionsHub=/\/solutions\.html$/.test(currentPath);
   const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|certificates|requisites|partners|rewards|history|reviews)\.html$/.test(currentPath);
   const isServicesHub=/\/services\.html$/.test(currentPath);
-  const currentGroup=isCompanyLegalPage?4:(isSupportPage?3:(isTechnicalSubpage?1:((isServicesHub||services.some(isCurrent))?2:((isSolutionsHub||solutions.some(isCurrent))?0:((products.some(isCurrent)||productFooterLinks.some(isCurrent))?1:-1)))));
+  const currentGroup=isCompanyLegalPage?3:(isTechnicalSubpage?1:((isServicesHub||services.some(isCurrent))?2:((isSolutionsHub||solutions.some(isCurrent))?0:((products.some(isCurrent)||productFooterLinks.some(isCurrent))?1:-1))));
   if(currentGroup>=0){
     const desktopGroups=header.querySelectorAll('.site-menu');
     const mobileGroups=header.querySelectorAll('.site-mobile-group');
