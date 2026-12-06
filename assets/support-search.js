@@ -43,8 +43,8 @@ const clear=document.getElementById("support-search-clear");
 const unavailable=document.getElementById("support-search-unavailable");
 if(!form||!input||!region||!heading||!status||!list||!clear||!unavailable)return;
 const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n;};
-const groups=[["product","Продукты"],["document","Документы и видео"],["faq","Частые вопросы"]];
-const size=bytes=>new Intl.NumberFormat("ru-RU",{maximumFractionDigits:2}).format(bytes>=1000000?bytes/1000000:bytes/1000)+(bytes>=1000000?" МБ":" КБ");
+const groups=[["product","Продукты"],["document","Документы и видео"],["faq","Частые вопросы"]];
+const size=bytes=>new Intl.NumberFormat("ru-RU",{maximumFractionDigits:2}).format(bytes>=1000000?bytes/1000000:bytes/1000)+(bytes>=1000000?" МБ":" КБ");
 function render(items){
  list.replaceChildren();
  for(const [kind,label] of groups){
@@ -55,23 +55,23 @@ function render(items){
      const li=el("li","support-result-item"),link=el("a","support-result-link",item.title);
      link.href=item.href;
      if(kind==="document"){
-       link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",item.title+" (в новой вкладке)");
+       link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",item.title+" (в новой вкладке)");
        const arrow=el("span","support-external-arrow"," ↗");arrow.setAttribute("aria-hidden","true");link.append(arrow);
-       const meta=[item.product,item.format,item.bytes?size(item.bytes):"Оригинал на mdis.ru"].filter(Boolean).join(" · ");
+       const meta=[item.product,item.format,item.bytes?size(item.bytes):"Оригинал на mdis.ru"].filter(Boolean).join(" · ");
        li.append(link,el("p","support-result-meta",meta));
        if(item.detail)li.append(el("p","support-result-meta",item.detail));
-       const context=el("a","support-context-link","В разделе "+item.product);context.href=item.context;li.append(context);
+       const context=el("a","support-context-link","В разделе "+item.product);context.href=item.context;li.append(context);
      }else{
-       li.append(link);if(kind==="faq")li.append(el("p","support-result-meta","Перейти к частым вопросам"));
+       li.append(link);if(kind==="faq")li.append(el("p","support-result-meta","Перейти к частым вопросам"));
      }
      ul.append(li);
    }
    group.append(ul);list.append(group);
  }
  if(!items.length){
-   const p=el("p","support-result-meta","Попробуйте другое название или выберите продукт в каталоге.");
+   const p=el("p","support-result-meta","Попробуйте другое название или выберите продукт в каталоге.");
    const a=el("a","support-context-link","Каталог документации");a.href="#generations";
-   const b=el("a","support-context-link","Обратиться в поддержку");b.href="#contact";
+   const b=el("a","support-context-link","Обратиться в поддержку");b.href="#contact";
    const actions=el("div","support-inline");actions.append(a,b);list.append(p,actions);
  }
 }
@@ -82,10 +82,10 @@ fetch("assets/support/search-index.json?v=20261206-1",{credentials:"same-origin"
    if(data.items.filter(x=>x.kind==="product").length!==6||data.items.filter(x=>x.kind==="document").length!==46||data.items.filter(x=>x.kind==="faq").length!==39)throw Error("Index inventory");
    form.addEventListener("submit",event=>{
      event.preventDefault();
-     if(!tokens(input.value).length){input.setCustomValidity("Введите название продукта или документа");input.reportValidity();return;}
+     if(!tokens(input.value).length){input.setCustomValidity("Введите название продукта или документа");input.reportValidity();return;}
      input.setCustomValidity("");
      const items=rankSearch(data.items,input.value);
-     render(items);status.textContent=items.length?"Найдено: "+items.length:"Ничего не найдено";
+     render(items);status.textContent=items.length?"Найдено: "+items.length:"Ничего не найдено";
      region.hidden=false;heading.focus({preventScroll:true});region.scrollIntoView({block:"start",behavior:"instant"});
    });
    input.addEventListener("input",()=>input.setCustomValidity(""));
