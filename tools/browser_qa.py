@@ -238,7 +238,7 @@ def inspect_office_map(page, width: int):
     def camera():
         return root.evaluate("""e => ({
             pin: [e.querySelector('.office-map-marker').style.left,e.querySelector('.office-map-marker').style.top],
-            tiles: [...e.querySelectorAll('.office-map-tile')].map(i=>[i.src,i.style.left,i.style.top,i.style.width,i.style.height])
+            tiles: [...e.querySelectorAll('.office-map-tile')].map(i=>[i.src,i.style.left,i.style.top,i.style.width,i.style.height]).sort((a,b)=>a[0].localeCompare(b[0]))
         })""")
 
     def near(p, q, tolerance=.15):
