@@ -89,9 +89,10 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
 .support-hub .support-consent-links a{display:inline-block;padding-block:5px;text-underline-offset:3px}
 .support-hub .support-submit{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .support-hub .support-submit .support-field-note{margin:0}
-.support-hub .support-certificate-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:24px}
+.support-hub .support-certificate-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:24px}
+.support-hub .support-certificate-grid>a{grid-column:span 2}
+.support-hub .support-certificate-grid>a:nth-last-child(-n+2){grid-column:span 3}
 .support-hub .support-certificate-grid .support-faq-link{min-height:84px;gap:8px;justify-content:space-between}
-@media(max-width:900px){.support-hub .support-certificate-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.support-hub .support-certificate-grid>a{grid-column:span 2}.support-hub .support-certificate-grid>a:nth-last-child(-n+2){grid-column:span 3}}
 @media(max-width:600px){.support-hub .support-certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}.support-hub .support-certificate-grid>a,.support-hub .support-certificate-grid>a:nth-last-child(-n+2){grid-column:auto}.support-hub .support-certificate-grid>a:last-child{grid-column:1/-1}}
 @media(max-width:360px){.support-hub .support-certificate-grid{grid-template-columns:1fr}}
 .support-hub .support-service-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
