@@ -13,34 +13,34 @@
   {
     "key": "faq",
     "path": "assets/backgrounds/support-faq-hero.webp",
-    "width": 1672,
+    "width": 1671,
     "height": 941,
-    "bytes": 66560,
-    "sha256": "7ea95cea74bd0bc43c828d8cec5ad447ef0160dcbd895c6b7e8632b57d460d16",
-    "git_blob_sha": "e1deb2e87a9424262f06bb22b5c674f3810eaad7",
-    "original_sha256": "ff6dc766038ee17afd11898b0c2eddf80bf6ae2dfc4905fe60a6e3ba3c83c90e",
-    "original_bytes": 1703674
+    "bytes": 48070,
+    "sha256": "475e8c1075e8dbaa044670150c5b0549ddb6e615ef6b272a3952b710d263c763",
+    "git_blob_sha": "1e1370777fe3d8151ecbba6d158465a3ebba4d29",
+    "original_sha256": "475e8c1075e8dbaa044670150c5b0549ddb6e615ef6b272a3952b710d263c763",
+    "original_bytes": 48070
   },
   {
     "key": "certificates",
     "path": "assets/backgrounds/support-certificates-hero.webp",
-    "width": 1672,
+    "width": 1671,
     "height": 941,
-    "bytes": 100522,
-    "sha256": "faf6fb034321cf15ce4034190058ae41b4b02cc333ee5b8b08212aff6c295afd",
-    "git_blob_sha": "15dd9977c2a94d23bec38c750a19134740916251",
-    "original_sha256": "1f0bf2c963bdf6eb083562c026b3cc79b419634e724a48cb2c1841a5eb5f0b4d",
-    "original_bytes": 1858422
+    "bytes": 55474,
+    "sha256": "936fdee24b661d4c6a947a0e6bd450c2decfe375e3fbbfa05f2d41d55a169bc7",
+    "git_blob_sha": "dfd48cd3d4e451eed5125415557bdd33cffd5a35",
+    "original_sha256": "936fdee24b661d4c6a947a0e6bd450c2decfe375e3fbbfa05f2d41d55a169bc7",
+    "original_bytes": 55474
   },
   {
     "key": "schemes",
     "path": "assets/backgrounds/support-schemes-hero.webp",
-    "width": 1672,
+    "width": 1671,
     "height": 941,
-    "bytes": 65198,
-    "sha256": "890a123c1c41f98c7fa3a78063452c130fd25fd499b481074e6278fc9fde3d9c",
-    "git_blob_sha": "85ca4ce13fb4deb21bae29bfbb4bf6568cb5c033",
-    "original_sha256": "e6e8a6dfed6bc19b6ee2065c8a240d87cb8f0583b9af94527420d68c0b82fcca",
-    "original_bytes": 1660296
+    "bytes": 61540,
+    "sha256": "37dff6e8ee652aae0c891801cd7b5619266b143be0e02169bb55d68ce9c6192e",
+    "git_blob_sha": "42a05ee8ed21460f00872415df0cf9aaef234e68",
+    "original_sha256": "37dff6e8ee652aae0c891801cd7b5619266b143be0e02169bb55d68ce9c6192e",
+    "original_bytes": 61540
   }
 ]

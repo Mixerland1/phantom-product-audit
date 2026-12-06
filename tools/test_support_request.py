@@ -289,24 +289,51 @@ try:
                         assert hero.locator("h1").inner_text()=="Частые вопросы"
                     page.wait_for_function("() => document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
                     assert hero.locator(".support-art-motion").evaluate("(e)=>getComputedStyle(e).backgroundImage.includes('support-"+kind+"-hero.webp')")
-                    assert page.evaluate("""async kind => {const image=new Image();image.src='assets/backgrounds/support-'+kind+'-hero.webp';await image.decode();return image.naturalWidth===1672&&image.naturalHeight===941}""",kind)
-                    assert hero.locator(".support-art-motion").evaluate("""e=>{const a=[...e.querySelectorAll('.support-art-track')],b=[...e.querySelectorAll('.support-art-pulse')];return a.length===3&&a.every((x,i)=>x.getAttribute('d')===b[i].getAttribute('d'))}""")
-                    pulse=hero.locator(".support-art-pulse").first
-                    phase=pulse.evaluate("e=>getComputedStyle(e).strokeDashoffset")
-                    page.wait_for_function("(old)=>getComputedStyle(document.querySelector('.support-art-pulse')).strokeDashoffset!==old",arg=phase)
+                    assert page.evaluate("""async kind => {const image=new Image();image.src='assets/backgrounds/support-'+kind+'-hero.webp';await image.decode();return image.naturalWidth===1671&&image.naturalHeight===941}""",kind)
+                    # Cover crop and SVG share one coordinate system in every viewport/theme.
+                    assert hero.locator(".support-art-motion").evaluate("""e=>{
+                        const r=e.getBoundingClientRect(),svg=e.querySelector('svg'),m=svg.getScreenCTM();
+                        const s=Math.max(r.width/1671,r.height/941),x=r.x+(r.width-1671*s)/2,y=r.y+(r.height-941*s)/2;
+                        const style=getComputedStyle(e);
+                        return svg.viewBox.baseVal.width===1671&&svg.viewBox.baseVal.height===941
+                            &&svg.getAttribute('preserveAspectRatio')==='xMidYMid slice'
+                            &&Math.max(Math.abs(m.a-s),Math.abs(m.d-s),Math.abs(m.e-x),Math.abs(m.f-y))<.5
+                            &&style.backgroundSize.split(',').every(v=>v.trim()==='cover')
+                            &&style.pointerEvents==='none';
+                    }""")
+                    assert hero.locator(".support-art-track,.support-art-halo").count()==0
+                    selector=".support-art-node" if kind=="certificates" else ".support-art-pulse"
+                    objects=hero.locator(selector)
+                    assert objects.count()=={"faq":4,"certificates":18,"schemes":10}[kind]
+                    assert hero.locator(".support-art-pulse" if kind=="certificates" else ".support-art-node").count()==0
+                    if kind=="certificates":
+                        positions=objects.evaluate_all("es=>es.map(e=>[e.getAttribute('cx'),e.getAttribute('cy')])")
+                        assert len({tuple(p) for p in positions})==18
+                        assert objects.evaluate_all("es=>new Set(es.map(e=>e.getAnimations()[0].effect.getTiming().duration)).size>1")
+                        phase=objects.evaluate_all("es=>es.map(e=>Number(getComputedStyle(e).opacity))")
+                        page.wait_for_function("old=>[...document.querySelectorAll('.support-art-node')].some((e,i)=>Math.abs(Number(getComputedStyle(e).opacity)-old[i])>.005)",arg=phase)
+                        assert positions==objects.evaluate_all("es=>es.map(e=>[e.getAttribute('cx'),e.getAttribute('cy')])")
+                    else:
+                        assert objects.evaluate_all("""es=>es.every(e=>e.getTotalLength()>0&&e.getAttribute('pathLength')==='100'&&(e.getAttribute('d').match(/M/g)||[]).length===1)&&new Set(es.map(e=>getComputedStyle(e).animationDirection)).size===2""")
+                        phase=objects.evaluate_all("es=>es.map(e=>getComputedStyle(e).strokeDashoffset)")
+                        page.wait_for_function("old=>[...document.querySelectorAll('.support-art-pulse')].every((e,i)=>getComputedStyle(e).strokeDashoffset!==old[i])",arg=phase)
                     assert page.evaluate("document.documentElement.scrollWidth")<=width
                     page.screenshot(path=str(OUT/f"support-{kind}-hero-{width}-{theme}.png"))
                     toggle=hero.locator(".support-art-toggle")
                     toggle.focus()
                     toggle.press("Enter")
                     assert toggle.get_attribute("aria-pressed")=="true"
-                    assert pulse.evaluate("e=>getComputedStyle(e).animationPlayState")=="paused"
+                    page.wait_for_function("s=>[...document.querySelectorAll(s)].every(e=>e.getAnimations().length===1&&e.getAnimations()[0].playState==='paused'&&!e.getAnimations()[0].pending)",arg=selector)
+                    times=objects.evaluate_all("es=>es.map(e=>e.getAnimations()[0].currentTime)")
+                    page.wait_for_timeout(120)
+                    assert times==objects.evaluate_all("es=>es.map(e=>e.getAnimations()[0].currentTime)")
                     toggle.click()
                     page.wait_for_function("() => document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
                     page.evaluate("window.scrollTo({top:document.body.scrollHeight,behavior:'instant'})")
                     page.wait_for_function("() => !document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
+                    page.wait_for_function("s=>[...document.querySelectorAll(s)].every(e=>e.getAnimations().length===1&&e.getAnimations()[0].playState==='paused'&&!e.getAnimations()[0].pending)",arg=selector)
                     page.emulate_media(reduced_motion="reduce")
-                    assert toggle.is_hidden() and pulse.is_hidden()
+                    assert toggle.is_hidden() and hero.locator(".support-art-motion svg").is_hidden()
                     ctx.close()
                     print(f"PASS support artwork {filename} {width} {theme}",flush=True)
         ctx=browser.new_context(java_script_enabled=False)
