@@ -75,6 +75,39 @@ try:
                 assert min(field_contrast)>=3, (theme,field_contrast)
                 assert page.locator('label[for="sr-pbx"]').text_content()=="Модель и\u00a0версия АТС"
                 assert page.locator('label[for="sr-error"]').text_content()=="Сообщение об\u00a0ошибке"
+                search=page.locator("#support-search-query")
+                search.wait_for(state="visible")
+                for query,href in (("Как обновить установленную версию Phantom","faq.html#faq-update-version"),("сертификат","certificates.html#minprom"),("схемы подключения","connection-schemes.html#ip-principle")):
+                    page.goto(base+"support.html")
+                    search.fill(query)
+                    search.press("Enter")
+                    result=page.locator(f'#support-results-list a[href="{href}"]')
+                    assert result.count()==1,(query,href)
+                    result.click()
+                    page.wait_for_url(base+href)
+                    if href.startswith("faq.html#"):
+                        target=page.locator("#faq-update-version")
+                        assert target.get_attribute("open") is not None
+                        assert target.locator("summary").evaluate("e=>document.activeElement===e")
+                        assert target.locator(".faq-answer").is_visible()
+                        assert target.locator("summary").evaluate("""e=>{
+                            const nav=document.querySelector(".support-context-switcher");
+                            return e.getBoundingClientRect().top>=nav.getBoundingClientRect().bottom-1
+                        }"""), "Question must not be hidden behind sticky navigation"
+                    else:
+                        assert page.locator("#"+href.split("#")[1]).count()==1
+                if width==1440 and theme=="light":
+                    data=json.loads((ROOT/"assets/support/search-index.json").read_text(encoding="utf-8"))
+                    assert len(data["items"])==100
+                    page.goto(base+"faq.html")
+                    for item in [x for x in data["items"] if x["kind"]=="faq"]:
+                        page.goto(base+item["href"])
+                        target=page.locator("#"+item["href"].split("#")[1])
+                        assert target.get_attribute("open") is not None,item
+                        assert target.locator("summary").evaluate("e=>document.activeElement===e"),item
+                        assert target.locator(".faq-answer").is_visible(),item
+                    assert len({x["href"] for x in data["items"] if x["kind"]=="faq"})==39
+                page.goto(base+"support.html")
                 assert page.locator("#sr-product").get_attribute("required") is None
                 assert page.locator("#sr-os").get_attribute("required") is None
                 assert page.locator("#sr-product option").first.inner_text()=="Выберите"
