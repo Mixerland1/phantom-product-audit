@@ -90,16 +90,34 @@ function build(sources,products,manifests,videos){
    const title=clean(d[0].match(/<summary\b[^>]*>([\s\S]*?)<\/summary>/i)?.[1]??"");
    const id=nearest(faq,d.index,"section");
    if(!title||!id)fail("Missing FAQ title or category");
-   items.push({kind:"faq",title,href:"faq.html#"+id});count++;
+   const questionId=d[0].match(/^<details\b[^>]*\bid="(faq-[a-z0-9-]+)"/i)?.[1];
+   if(!questionId)fail("Missing stable FAQ anchor: "+title);
+   items.push({kind:"faq",title,href:"faq.html#"+questionId});count++;
  }
- if(count!==39||items.length!==91||new Set(items.filter(x=>x.kind==="faq").map(x=>x.title)).size!==39)fail("FAQ inventory mismatch");
+ if(count!==39||items.length!==91||new Set(items.filter(x=>x.kind==="faq").map(x=>x.title)).size!==39||new Set(items.filter(x=>x.kind==="faq").map(x=>x.href)).size!==39)fail("FAQ inventory mismatch");
+ const resources=[
+   ["support-certificate-grid","Сертификаты и лицензии",5],
+   ["support-schemes-grid","Схемы подключения",4]
+ ];
+ for(const [cls,detail,expected] of resources){
+   const nav=main("support.html").match(new RegExp('<nav\\b[^>]*class="'+cls+'"[^>]*>([\\s\\S]*?)<\\/nav>','i'))?.[1]??fail("Missing resource grid: "+cls);
+   const links=[...nav.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)];
+   if(links.length!==expected)fail("Resource count: "+cls);
+   for(const a of links){
+     const href=a[1],title=clean(a[2].replace(/<span\b[^>]*aria-hidden="true"[^>]*>[\s\S]*?<\/span>/gi,""));
+     const [page,id]=href.split("#");
+     if(!title||!id||!["certificates.html","rewards.html","connection-schemes.html"].includes(page)||!main(page).includes('id="'+id+'"'))fail("Bad resource target: "+href);
+     items.push({kind:"resource",title,href,detail});
+   }
+ }
+
  for(const item of items)if(/&(?:[a-z]+|#\w+);/i.test([item.title,item.detail??""].join(" ")))fail("Unhandled HTML entity: "+item.title);
  return {schema:1,items};
 }
-const paths=[...products.map(p=>p[0]),...manifests,"faq.html"];
+const paths=[...products.map(p=>p[0]),...manifests,"faq.html","support.html","certificates.html","rewards.html","connection-schemes.html"];
 const sources=Object.fromEntries(paths.map(p=>[p,readFileSync(resolve(root,p),"utf8")]));
 const output=JSON.stringify(build(sources,products,manifests,videos),null,2)+"\n";
 const target=resolve(root,"assets/support/search-index.json");
 if(Buffer.byteLength(output)>102400)throw new Error("Index exceeds 100 KiB");
 if(process.argv.includes("--check")){if(readFileSync(target,"utf8")!==output)throw new Error("Search index is stale");}else writeFileSync(target,output);
-console.log("Support search index: 91 records (6 products, 46 documents, 39 FAQ)");
+console.log("Support search index: 100 records (6 products, 46 documents, 39 FAQ, 9 resource categories)");
