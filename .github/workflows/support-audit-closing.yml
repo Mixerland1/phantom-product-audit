@@ -1,0 +1,163 @@
+name: Support audit closing evidence (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/support-audit-closing.yml'
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: eb3b3ff1af23b3359c5d628366da8231b05ae9f7
+          persist-credentials: false
+      - run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = "eb3b3ff1af23b3359c5d628366da8231b05ae9f7"
+          mkdir -p closing-static
+          git rev-parse HEAD | tee closing-static/checkout.txt
+          git ls-tree -r HEAD -- support.html assets .agents/skills/phantom-page-audit docs tools > closing-static/tree.txt
+          python tools/final_migration_audit.py
+          cp docs/PHANTOM_FINAL_MIGRATION_46.json closing-static/migration.json
+          git restore -- docs/PHANTOM_FINAL_MIGRATION_46.json
+          node tools/build_support_search_index.mjs --check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: support-closing-static
+          path: closing-static/
+          retention-days: 14
+  interaction:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: eb3b3ff1af23b3359c5d628366da8231b05ae9f7
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+      - name: Keyboard, field contrast, row geometry, full animation cycle
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = "eb3b3ff1af23b3359c5d628366da8231b05ae9f7"
+          mkdir -p closing-browser
+          python - <<'PY'
+          import asyncio,json,re,time
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+          from threading import Thread
+          from playwright.async_api import async_playwright
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a):pass
+          server=ThreadingHTTPServer(("127.0.0.1",0),Quiet)
+          Thread(target=server.serve_forever,daemon=True).start()
+          base=f"http://127.0.0.1:{server.server_port}/"
+          out=Path("closing-browser")
+          async def guard(route):
+              if route.request.url.startswith(base) and route.request.method=="GET": await route.continue_()
+              else: await route.abort()
+          def emit(d):
+              print("CLOSING_CASE",json.dumps(d,ensure_ascii=False),flush=True)
+          async def case(browser,engine,width,theme):
+              ident=f"{engine}-{width}-{theme}"
+              d={"id":ident,"engine":engine,"version":browser.version,"width":width,"theme":theme}
+              ctx=await browser.new_context(viewport={"width":width,"height":900},color_scheme=theme,reduced_motion="no-preference")
+              await ctx.route("**/*",guard)
+              await ctx.add_init_script("""Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async t=>{if(window.__denyClipboard)throw Error('denied');window.__copied=t}}})""")
+              page=await ctx.new_page()
+              errors=[]; failed=[]
+              page.on("pageerror",lambda e: errors.append(str(e)))
+              page.on("requestfailed",lambda req:failed.append({"url":req.url,"failure":req.failure}))
+              try:
+                  await page.goto(base+"support.html")
+                  await page.locator("#support-search-query").wait_for(state="visible")
+                  await page.locator(".support-motion-toggle").wait_for(state="visible")
+                  d["system_theme"]=await page.locator("html").get_attribute("data-theme")
+                  d["geometry"]=await page.locator(".support-product,.support-faq-grid>a,.support-certificate-grid>a").evaluate_all("""es=>es.map(e=>{let h=e.querySelector('strong'),s=e.querySelector('span:not([aria-hidden])');let r=e.getBoundingClientRect(),hr=h?.getBoundingClientRect();return {text:h?.textContent,x:r.x,y:r.y,w:r.width,h:r.height,lines:hr?Math.round(hr.height/parseFloat(getComputedStyle(h).lineHeight)):null,descriptionY:s?.getBoundingClientRect().y??null}})""")
+                  d["resources"]=await page.evaluate("""()=>performance.getEntriesByType('resource').map(e=>({name:e.name,bytes:e.transferSize}))""")
+                  d["images"]=await page.locator("img").evaluate_all("es=>es.map(e=>({url:e.currentSrc,loaded:e.complete&&e.naturalWidth>0,w:e.naturalWidth,h:e.naturalHeight}))")
+                  d["unsafeLinks"]=await page.locator('a[href]').evaluate_all("""es=>es.filter(e=>/^(javascript:|http:)/i.test(e.getAttribute('href'))||(e.target==='_blank'&&!/noopener|noreferrer/.test(e.rel))).map(e=>({href:e.getAttribute('href'),rel:e.rel}))""")
+                  d["ariaSnapshot"]=await page.locator("main").aria_snapshot()
+                  if engine=="chromium":
+                      hero=page.locator(".support-hero")
+                      await page.wait_for_function("document.querySelector('.support-hero').hasAttribute('data-motion-active')")
+                      pulse=page.locator(".support-motion-pulse")
+                      d["initial_motion"]=await pulse.evaluate_all("es=>es.map(e=>({duration:e.getAnimations()[0].effect.getTiming().duration,time:e.getAnimations()[0].currentTime,offset:getComputedStyle(e).strokeDashoffset}))")
+                      duration=await hero.evaluate("e=>Math.max(...e.getAnimations({subtree:true}).map(a=>a.effect.getTiming().duration).filter(Number.isFinite))")
+                      d["longest_cycle_ms"]=duration
+                      start=time.monotonic()
+                      for i in range(5):
+                          await page.screenshot(path=str(out/f"{ident}-motion-{i}.jpg"),type="jpeg",quality=65)
+                          if i<4:await asyncio.sleep(duration/4000+.15)
+                      d["observed_motion_ms"]=round((time.monotonic()-start)*1000)
+                      d["final_motion"]=await pulse.evaluate_all("es=>es.map(e=>({time:e.getAnimations()[0].currentTime,offset:getComputedStyle(e).strokeDashoffset}))")
+                      await page.locator(".support-motion-toggle").focus()
+                      await page.keyboard.press("Space")
+                      d["pause_keyboard"]=await page.locator(".support-motion-toggle").get_attribute("aria-pressed")=="true"
+                  summary=page.locator("#prepare summary")
+                  await summary.focus()
+                  await page.keyboard.press("Space")
+                  d["details_space"]=await page.locator("#prepare").get_attribute("open") is not None
+                  await page.keyboard.press("Tab")
+                  d["details_next_focus"]=await page.evaluate("document.activeElement.id")
+                  await page.keyboard.press("Shift+Tab")
+                  d["details_reverse_focus"]=await page.evaluate("document.activeElement.tagName")
+                  await page.locator("#sr-topic").select_option("update")
+                  d["update_note"]=await page.locator("#sr-update-note").is_visible()
+                  await page.locator("#sr-name").fill("Audit Test")
+                  await page.locator("#sr-email").fill("audit@example.invalid")
+                  await page.locator("#sr-description").fill("Тест "*780)
+                  await page.locator("#sr-consent").focus()
+                  await page.keyboard.press("Space")
+                  d["consent_keyboard"]=await page.locator("#sr-consent").is_checked()
+                  await page.locator("#support-request-form button[type=submit]").focus()
+                  await page.keyboard.press("Enter")
+                  d["long_draft"]=await page.locator("#sr-fallback").is_visible()
+                  if d["long_draft"]:
+                      await page.locator("#sr-copy").focus()
+                      await page.keyboard.press("Enter")
+                      await page.wait_for_function("window.__copied && window.__copied.length>100")
+                      d["copy_success"]=True
+                      await page.evaluate("window.__denyClipboard=true")
+                      await page.locator("#sr-copy").click()
+                      await page.wait_for_function("document.activeElement.id==='sr-draft-text'")
+                      d["copy_denied"]=await page.locator("#sr-draft-text").evaluate("e=>e.selectionEnd-e.selectionStart===e.value.length")
+                  d["fields"]=await page.locator(".support-field input,.support-field textarea,.support-field select,#support-search-query").evaluate_all("""es=>es.filter(e=>e.getBoundingClientRect().width>0).map(e=>{let s=getComputedStyle(e);return {id:e.id,border:s.borderTopColor,bg:s.backgroundColor,parentBg:getComputedStyle(e.closest('form')).backgroundColor,color:s.color}})""")
+                  await page.add_style_tag(content="main * {line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important} main p {margin-bottom:2em!important}")
+                  d["text_spacing_width"]=await page.evaluate("document.documentElement.scrollWidth")
+                  d["text_spacing_visible"]=await page.locator("#sr-fallback").is_visible()
+                  await page.screenshot(path=str(out/f"{ident}-spacing.jpg"),type="jpeg",quality=65,full_page=True)
+                  d["page_errors"]=errors
+                  d["request_failed"]=failed
+              except Exception as e:
+                  d["exception"]=str(e)
+              finally:
+                  (out/f"{ident}.json").write_text(json.dumps(d,ensure_ascii=False,indent=2))
+                  emit({k:v for k,v in d.items() if k not in ("geometry","ariaSnapshot","resources","images","fields","initial_motion","final_motion","request_failed")})
+                  await ctx.close()
+          async def main():
+              async with async_playwright() as pw:
+                  for engine in ("chromium","firefox","webkit"):
+                      browser=await getattr(pw,engine).launch()
+                      # 8 responsive Chromium cases, 4 each other engine.
+                      widths=(375,768,1024,1440) if engine=="chromium" else (375,1440)
+                      await asyncio.gather(*(case(browser,engine,w,t) for w in widths for t in ("light","dark")))
+                      await browser.close()
+              server.shutdown()
+          asyncio.run(main())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: support-closing-browser
+          path: closing-browser/
+          retention-days: 14
