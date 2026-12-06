@@ -55,7 +55,13 @@ try:
                 assert page.locator("#sr-product option").first.inner_text()=="Выберите"
                 assert page.locator("#sr-os option").first.inner_text()=="Выберите"
                 assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","faq","certificates","resources"]
-                assert page.locator("#certificates a[href='certificates.html']").count()==1
+                cert_links = ["certificates.html#rosseti","certificates.html#minprom","certificates.html#software-registration","certificates.html#licenses","rewards.html#diplomas"]
+                assert page.locator("#certificates a").count()==5
+                assert page.locator("#certificates a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==cert_links
+                for target in cert_links:
+                    filename, anchor = target.split("#")
+                    response = page.request.get(base+filename)
+                    assert response.status == 200 and f'id="{anchor}"' in response.text(), target
                 assert page.locator("#contact a[href='contacts.html']").count()==0
                 assert page.locator("#contact a[href^='mailto:sales@mdis.ru']").count()==0
                 assert page.locator(".support-hero-contacts a[href='mailto:support@mdis.ru']").count()==1
@@ -110,6 +116,14 @@ try:
                 page.locator("#sr-consent").uncheck()
                 form.scroll_into_view_if_needed()
                 page.screenshot(path=str(OUT/f"support-form-{width}-{theme}.png"),full_page=True)
+                # Click all five visible categories and verify real anchor navigation.
+                for target in cert_links:
+                    page.locator(f'#certificates a[href="{target}"]').click()
+                    page.wait_for_url(base+target)
+                    anchor = target.split("#")[1]
+                    assert page.locator(f'[id="{anchor}"]').count()==1
+                    assert page.locator(f'[id="{anchor}"]').is_visible()
+                    page.goto(base+"support.html")
                 # Independent consent document, no synthetic mailing.
                 page.goto(base+"support-consent.html")
                 assert page.locator("h1").count()==1
