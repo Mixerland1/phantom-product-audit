@@ -1,0 +1,46 @@
+[
+  {
+    "key": "eltex",
+    "path": "assets/news/eltex-phones.webp",
+    "width": 1600,
+    "height": 900,
+    "bytes": 130542,
+    "sha256": "5976353e1c43a0d5b2c4a65701f0daf9bef4552415ea6dace6f9d103f34a5bff",
+    "git_blob_sha": "2d32b8dae6c48162d3dcff93b1acbf6e090e7816",
+    "original_sha256": "940068bf214df99bd615f0edab6d9c829fda0c072f28a9c8ca37040ba4c92dc0",
+    "original_bytes": 1948147
+  },
+  {
+    "key": "faq",
+    "path": "assets/backgrounds/support-faq-hero.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 66560,
+    "sha256": "7ea95cea74bd0bc43c828d8cec5ad447ef0160dcbd895c6b7e8632b57d460d16",
+    "git_blob_sha": "e1deb2e87a9424262f06bb22b5c674f3810eaad7",
+    "original_sha256": "ff6dc766038ee17afd11898b0c2eddf80bf6ae2dfc4905fe60a6e3ba3c83c9e",
+    "original_bytes": 1703674
+  },
+  {
+    "key": "certificates",
+    "path": "assets/backgrounds/support-certificates-hero.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 100522,
+    "sha256": "faf6fb034321cf15ce4034190058ae41b4b02cc333ee5b8b08212aff6c295afd",
+    "git_blob_sha": "15dd9977c2a94d23bec38c750a19134740916251",
+    "original_sha256": "1f0bf2c963bdf6eb083562c026b3cc79b419634e724a48cb2c1841a5eb5f0b4d",
+    "original_bytes": 1858422
+  },
+  {
+    "key": "schemes",
+    "path": "assets/backgrounds/support-schemes-hero.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 65198,
+    "sha256": "890a123c1c41f98c7fa3a78063452c130fd25fd499b481074e6278fc9fde3d9c",
+    "git_blob_sha": "85ca4ce13fb4deb21bae29bfbb4bf6568cb5c033",
+    "original_sha256": "e6e8a6dfed6bc19b6ee2065c8a240d87cb8f0583b9af94527420d68c0b82fcca",
+    "original_bytes": 1660296
+  }
+]

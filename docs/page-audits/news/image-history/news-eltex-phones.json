@@ -340,39 +340,88 @@
           "accuracy_status": "unverified_generated_approximation"
         }
       ]
+    },
+    {
+      "id": "news-eltex-phones-g02-owner",
+      "created_at": "2026-12-06",
+      "prompt_summary": "Новый техно-фон, знак Phantom по оригинальному SVG владельца, сохранена композиция.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "paired_phone_reference_based_generated_illustration",
+        "environment": "pale_blue_corporate_network_background",
+        "main_subject": "two_eltex_phone_reference_based_renderings",
+        "secondary_subjects": [
+          "large_green_check",
+          "two_brand_marks",
+          "divider"
+        ],
+        "metaphor": "two_models_passed_registration_test",
+        "composition": "two_equal_product_portraits_under_one_check",
+        "camera_angle": "front_and_three_quarter",
+        "shot_scale": "large_product_pair",
+        "lighting": "soft_diffuse_light",
+        "palette": "steel_blue_white_graphite_green",
+        "logo_placement": "footer_pair_with_divider",
+        "logo_entities": [
+          "Eltex",
+          "Phantom (reference-based generated mark)"
+        ],
+        "visual_formula": "two recognizable reference-based desk phones below green check with footer marks"
+      },
+      "result_locator_if_verified": {
+        "generation_id": "2a60cc24-e9e6-4220-95f1-1f67ccc7c979",
+        "conversation_file_id": "file_0000000036e88210a645eb76e1d82944",
+        "github_asset": null
+      },
+      "review": {
+        "owner_acceptance": true,
+        "decision": "approved_by_owner_pending_asset",
+        "reviewed_at": "2026-12-06",
+        "owner_feedback": "для элтекса принимаем, остальные бэкграунды тоже. давай их используем",
+        "visual_observation": "Принятый генеративный результат; не точное векторное наложение и не документальная фотография.",
+        "logo_qa": "OWNER_ACCEPTED_REFERENCE_BASED_GENERATION",
+        "technical_check": "WebP 1600×900, 130542 bytes, SHA256 5976353e1c43a0d5b2c4a65701f0daf9bef4552415ea6dace6f9d103f34a5bff."
+      },
+      "logos": [
+        {
+          "entity": "Phantom",
+          "accuracy_status": "OWNER_APPROVED_REFERENCE_BASED_NOT_PIXEL_EXACT",
+          "reference_path": "assets/news/_references/phantom-owner.svg"
+        },
+        {
+          "entity": "Eltex",
+          "accuracy_status": "OWNER_APPROVED_GENERATED_MARK"
+        }
+      ]
     }
   ],
   "approved_asset": {
     "path": "assets/news/eltex-phones.webp",
-    "git_blob_sha": "5074d22e3199a43f3d55c3ab674b49e887d014e2",
-    "sha256_if_available": "3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572",
+    "git_blob_sha": null,
+    "sha256_if_available": "5976353e1c43a0d5b2c4a65701f0daf9bef4552415ea6dace6f9d103f34a5bff",
     "width": 1600,
     "height": 900,
-    "byte_size": 110902,
+    "byte_size": 130542,
     "format": "webp",
-    "alt": "Два IP-телефона Eltex, изображённые по предметным фотографиям, под зелёной галочкой",
+    "alt": "Иллюстрация двух IP-телефонов Eltex с зелёной галочкой и фирменными знаками Eltex и Phantom",
     "derivative_paths": [],
     "owner_acceptance": {
-      "date": "2026-12-04",
-      "generation_id": "news-eltex-phones-g01",
+      "date": "2026-12-06",
+      "generation_id": "news-eltex-phones-g02-owner",
       "accepted": true,
-      "source_file_id": "file_000000008c5882108fa9a3253716b002"
+      "source_file_id": "file_0000000036e88210a645eb76e1d82944"
     },
-    "transfer_status": "remote_blob_verified",
+    "transfer_status": "local_master_verified_pending_git_import",
     "source_original": {
-      "filename": "совместимость_телефонов_eltex_и_phantom.png",
-      "source_file_id": "file_000000008c5882108fa9a3253716b002",
+      "filename": "ip_телефония_интеграция_eltex_и_phantom.png",
+      "source_file_id": "file_0000000036e88210a645eb76e1d82944",
       "width": 1672,
       "height": 941,
-      "byte_size": 1855191,
-      "sha256": "83804fcf3739ea30c8763155ee797329ed7ce8da06d9262f69f3986d603432d1"
+      "byte_size": 1948147,
+      "sha256": "940068bf214df99bd615f0edab6d9c829fda0c072f28a9c8ca37040ba4c92dc0"
     },
     "local_master_filename": "eltex-phones.webp",
-    "note": "Не переделывать принятый кадр; знак Phantom отличается от оригинала.",
-    "accepted_generation": "news-eltex-phones-g01",
-    "verified_at": "2026-12-05",
-    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
-    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+    "accepted_generation": "news-eltex-phones-g02-owner",
+    "note": "Использовать принятый новый кадр; прежняя версия заменяется. Не перерисовывать."
   },
   "similarity_review": {
     "prior_selected_count": 7,
@@ -1109,7 +1158,7 @@
     ],
     "conclusion": "Все пять различаются; варианты с телефонами не повторяют три группы устройств N05. Сравнение по реестровым отпечаткам, предыдущие мастера не в GitHub. Фотографии моделей и знак Eltex проверить до генерации."
   },
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "asset_preflight": {
     "checked_at": "2026-12-04",
     "status": "REFERENCES_SUPPLIED",
@@ -1138,31 +1187,32 @@
   "pending_asset": {
     "path": "assets/news/eltex-phones.webp",
     "git_blob_sha": null,
-    "sha256_if_available": "3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572",
+    "sha256_if_available": "5976353e1c43a0d5b2c4a65701f0daf9bef4552415ea6dace6f9d103f34a5bff",
     "width": 1600,
     "height": 900,
-    "byte_size": 110902,
+    "byte_size": 130542,
     "format": "webp",
-    "alt": "Два IP-телефона Eltex, изображённые по предметным фотографиям, под зелёной галочкой",
+    "alt": "Иллюстрация двух IP-телефонов Eltex с зелёной галочкой и фирменными знаками Eltex и Phantom",
     "derivative_paths": [],
     "owner_acceptance": {
-      "date": "2026-12-04",
-      "generation_id": "news-eltex-phones-g01",
+      "date": "2026-12-06",
+      "generation_id": "news-eltex-phones-g02-owner",
       "accepted": true,
-      "source_file_id": "file_000000008c5882108fa9a3253716b002"
+      "source_file_id": "file_0000000036e88210a645eb76e1d82944"
     },
-    "transfer_status": "superseded_by_approved_asset",
+    "transfer_status": "local_master_verified_pending_git_import",
     "source_original": {
-      "filename": "совместимость_телефонов_eltex_и_phantom.png",
-      "source_file_id": "file_000000008c5882108fa9a3253716b002",
+      "filename": "ip_телефония_интеграция_eltex_и_phantom.png",
+      "source_file_id": "file_0000000036e88210a645eb76e1d82944",
       "width": 1672,
       "height": 941,
-      "byte_size": 1855191,
-      "sha256": "83804fcf3739ea30c8763155ee797329ed7ce8da06d9262f69f3986d603432d1"
+      "byte_size": 1948147,
+      "sha256": "940068bf214df99bd615f0edab6d9c829fda0c072f28a9c8ca37040ba4c92dc0"
     },
     "local_master_filename": "eltex-phones.webp",
-    "note": "Не переделывать принятый кадр; знак Phantom отличается от оригинала.",
-    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+    "accepted_generation": "news-eltex-phones-g02-owner",
+    "note": "Использовать принятый новый кадр; прежняя версия заменяется. Не перерисовывать.",
+    "expected_git_blob_sha": "2d32b8dae6c48162d3dcff93b1acbf6e090e7816"
   },
   "owner_exceptions": [
     {
@@ -1170,6 +1220,46 @@
       "scope": "news-eltex-phones only",
       "rule": "Владелец принял первый показанный кадр. Не ретушировать и не заменять.",
       "limitations": "Знак Phantom не совпадает с исходником; отдельная визуальная сверка нижнего знака Eltex не проведена."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "news-eltex-phones only",
+      "rule": "Владелец заменил прежнее согласование на новую генерацию.",
+      "limitations": "Генеративная иллюстрация; не точное векторное наложение. Права на публикацию отдельно."
+    }
+  ],
+  "superseded_approved_assets": [
+    {
+      "path": "assets/news/eltex-phones.webp",
+      "git_blob_sha": "5074d22e3199a43f3d55c3ab674b49e887d014e2",
+      "sha256_if_available": "3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572",
+      "width": 1600,
+      "height": 900,
+      "byte_size": 110902,
+      "format": "webp",
+      "alt": "Два IP-телефона Eltex, изображённые по предметным фотографиям, под зелёной галочкой",
+      "derivative_paths": [],
+      "owner_acceptance": {
+        "date": "2026-12-04",
+        "generation_id": "news-eltex-phones-g01",
+        "accepted": true,
+        "source_file_id": "file_000000008c5882108fa9a3253716b002"
+      },
+      "transfer_status": "remote_blob_verified",
+      "source_original": {
+        "filename": "совместимость_телефонов_eltex_и_phantom.png",
+        "source_file_id": "file_000000008c5882108fa9a3253716b002",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 1855191,
+        "sha256": "83804fcf3739ea30c8763155ee797329ed7ce8da06d9262f69f3986d603432d1"
+      },
+      "local_master_filename": "eltex-phones.webp",
+      "note": "Не переделывать принятый кадр; знак Phantom отличается от оригинала.",
+      "accepted_generation": "news-eltex-phones-g01",
+      "verified_at": "2026-12-05",
+      "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+      "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
     }
   ]
 }
