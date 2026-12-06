@@ -1,0 +1,181 @@
+name: FAQ keyboard and lazy-image targeted recheck (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/faq-39-targeted-recheck.yml'
+permissions:
+  contents: read
+jobs:
+  recheck:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ceab61d73400f4a363fcfb6defb7c06ba12a1c39
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+          from functools import partial
+          from threading import Thread
+          from urllib.parse import urlsplit
+          import json,subprocess,re
+          from playwright.sync_api import sync_playwright
+          ROOT=Path.cwd()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="ceab61d73400f4a363fcfb6defb7c06ba12a1c39"
+          OUT=ROOT/"qa-faq-targeted";OUT.mkdir(exist_ok=True)
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*args):pass
+          server=ThreadingHTTPServer(("127.0.0.1",0),partial(Quiet,directory=str(ROOT)))
+          Thread(target=server.serve_forever,daemon=True).start()
+          base=f"http://127.0.0.1:{server.server_port}/"
+          ids=re.findall(r'<details class="faq-item" id="([^"]+)"',(ROOT/"faq.html").read_text())
+          assert len(ids)==len(set(ids))==39
+          records=[]
+          def save():
+              (OUT/"report.json").write_text(json.dumps({"checkout":"ceab61d73400f4a363fcfb6defb7c06ba12a1c39","cases":records},ensure_ascii=False,indent=2))
+          def restrict(ctx):
+              ctx.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base) and r.request.method in ("GET","HEAD") else r.abort())
+          def state(page):
+              return page.evaluate("""() => {let e=document.activeElement;let r=e.getBoundingClientRect();let s=getComputedStyle(e);let nav=document.querySelector('.support-context-switcher');let h=document.querySelector('.site-header');let top=Math.max(nav?.getBoundingClientRect().bottom||0,h?.getBoundingClientRect().bottom||0);let x=r.left+r.width/2,y=r.top+r.height/2;let hit=document.elementFromPoint(x,y);return {tag:e.tagName,id:e.closest('details.faq-item')?.id||null,focusVisible:e.matches(':focus-visible'),outline:s.outlineStyle,outlineWidth:s.outlineWidth,outlineColor:s.outlineColor,top:r.top,bottom:r.bottom,navBottom:top,centerHit:!!hit&&(hit===e||e.contains(hit)),viewportHeight:innerHeight}}""")
+          try:
+              with sync_playwright() as pw:
+                  for engine in ("chromium","firefox","webkit"):
+                      browser=getattr(pw,engine).launch()
+                      for width in (375,1440):
+                          for theme in ("light","dark"):
+                              viewport={"width":width,"height":812 if width==375 else 900}
+                              case={"engine":engine,"version":browser.version,"width":width,"theme":theme,"keys":[],"map":{},"pageerrors":[]}
+                              records.append(case)
+                              ctx=browser.new_context(viewport=viewport,color_scheme=theme,reduced_motion="reduce")
+                              restrict(ctx)
+                              page=ctx.new_page()
+                              page.on("pageerror",lambda e:case["pageerrors"].append(str(e)))
+                              page.goto(base+"faq.html",wait_until="load")
+                              seen=set()
+                              # Real Tab traversal, no programmatic focus and no preceding pointer click.
+                              for _ in range(250):
+                                  page.keyboard.press("Tab")
+                                  g=state(page)
+                                  if g["tag"]!="SUMMARY" or g["id"] not in ids or g["id"] in seen:continue
+                                  q=page.locator("#"+g["id"])
+                                  seen.add(g["id"])
+                                  e={"id":g["id"],"initial":g}
+                                  try:
+                                      assert not q.evaluate("e=>e.open")
+                                      page.keyboard.press("Space");assert q.evaluate("e=>e.open")
+                                      page.keyboard.press("Enter");assert not q.evaluate("e=>e.open")
+                                      e["after"]=state(page)
+                                      e["ok"]=g["focusVisible"] and g["outline"]!="none" and g["outlineWidth"]!="0px" and g["centerHit"] and g["top"]>=g["navBottom"]-2 and e["after"]["focusVisible"]
+                                      if g["id"] in (ids[0],ids[18],ids[-1]) or not e["ok"]:
+                                          if g["id"] in (ids[0],ids[18],ids[-1]):
+                                              page.keyboard.press("Space")
+                                          page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-{g['id']}.png"))
+                                          if q.evaluate("e=>e.open"):page.keyboard.press("Space")
+                                  except Exception as exc:e.update(ok=False,error=str(exc)[:1000])
+                                  case["keys"].append(e)
+                                  if len(seen)==39:break
+                              ctx.close()
+                              # Fresh context, no historical navigation or racing decode on an unrequested lazy image.
+                              ctx=browser.new_context(viewport=viewport,color_scheme=theme,reduced_motion="reduce")
+                              restrict(ctx);page=ctx.new_page()
+                              requests=[];errors=[]
+                              page.on("requestfailed",lambda r:requests.append({"event":"failed","url":r.url,"failure":r.failure}) if "map2." in r.url else None)
+                              page.on("response",lambda r:requests.append({"event":"response","url":r.url,"status":r.status}) if "map2." in r.url else None)
+                              page.on("pageerror",lambda e:errors.append(str(e)))
+                              try:
+                                  page.goto(base+"faq.html",wait_until="load")
+                                  img=page.locator(".footer-map>img")
+                                  assert img.get_attribute("loading")=="lazy"
+                                  img.scroll_into_view_if_needed()
+                                  page.wait_for_function("""() => {let i=document.querySelector('.footer-map>img');return i?.complete&&i.naturalWidth===2980&&i.naturalHeight===1440}""",timeout=12000)
+                                  case["map"]["natural"]=img.evaluate("e=>[e.naturalWidth,e.naturalHeight]")
+                                  case["map"]["decoded"]=img.evaluate("async e=>{await e.decode();return true}")
+                                  page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-footer.png"))
+                                  case["map"]["ok"]=True
+                              except Exception as exc:case["map"].update(ok=False,error=str(exc)[:1000])
+                              case["map"]["requests"]=requests;case["map"]["pageerrors"]=errors
+                              ctx.close()
+                              case["ok"]=len(seen)==39 and all(x["ok"] for x in case["keys"]) and case["map"]["ok"] and not case["pageerrors"]
+                              save();print("FAQ_RECHECK",engine,width,theme,len(seen),sum(x["ok"] for x in case["keys"]),case["map"]["ok"],flush=True)
+                      browser.close()
+          finally:server.shutdown()
+          print("RECHECK_SUMMARY",json.dumps({"cases":len(records),"passed_cases":sum(x["ok"] for x in records),"keys":sum(len(x["keys"]) for x in records),"passed_keys":sum(e["ok"] for x in records for e in x["keys"]),"maps":sum(x["map"]["ok"] for x in records)}))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: faq-targeted-recheck
+          path: qa-faq-targeted/
+          retention-days: 14
+  benchmark-asc-faq:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ceab61d73400f4a363fcfb6defb7c06ba12a1c39
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          import json,re
+          from playwright.sync_api import sync_playwright
+          out=Path("qa-asc-faq");out.mkdir(exist_ok=True)
+          cases=[]
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for width,height in ((1440,900),(375,812)):
+                  ctx=browser.new_context(viewport={"width":width,"height":height},locale="de-DE",reduced_motion="reduce",service_workers="block")
+                  hosts=("asctechnologies.com","fonts.googleapis.com","fonts.gstatic.com")
+                  def route(r):
+                      u=urlsplit(r.request.url)
+                      if r.request.method in ("GET","HEAD") and u.scheme=="https" and any(u.hostname==h or u.hostname.endswith("."+h) for h in hosts):r.continue_()
+                      else:r.abort()
+                  ctx.route("**/*",route)
+                  page=ctx.new_page()
+                  case={"width":width,"height":height,"status":"BLOCKED"}
+                  try:
+                      r=page.goto("https://www.asctechnologies.com/de/loesungen/technologien/",wait_until="domcontentloaded",timeout=35000)
+                      case["http"]=r.status if r else None
+                      page.wait_for_timeout(800)
+                      reject=page.get_by_role("button",name=re.compile("^alle ablehnen$",re.I))
+                      # Only explicit rejection of all optional cookies; no acceptance.
+                      if reject.count()==1 and reject.is_visible():
+                          reject.click(timeout=5000)
+                          case["cookie_rejected"]=not reject.is_visible()
+                      h=page.get_by_text("FAQ: Alles, was Sie über unsere Call Monitoring Software wissen müssen",exact=True)
+                      h.scroll_into_view_if_needed(timeout=15000)
+                      page.wait_for_timeout(500)
+                      page.screenshot(path=str(out/f"asc-faq-{width}.jpg"),type="jpeg",quality=90)
+                      case["heading"]=h.inner_text()
+                      case["status"]="CAPTURED" if case["http"]==200 else "BLOCKED"
+                  except Exception as exc:case["error"]=str(exc)[:800]
+                  finally:ctx.close()
+                  cases.append(case)
+              browser.close()
+          (out/"report.json").write_text(json.dumps(cases,ensure_ascii=False,indent=2))
+          print("ASC_FAQ",cases)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: faq-asc-benchmark
+          path: qa-asc-faq/
+          retention-days: 14
