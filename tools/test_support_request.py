@@ -45,6 +45,10 @@ try:
                 assert button.is_enabled()
                 assert page.locator("html").get_attribute("data-theme")==theme
                 assert page.locator(".support-product").count()==6
+                assert page.locator(".support-hero-motion").count()==1
+                assert page.locator(".support-motion-toggle").is_hidden()
+                assert page.locator(".support-hero").get_attribute("data-motion-active") is None
+                assert page.locator(".support-motion-pulse").first.is_hidden()
                 assert page.locator(".support-hero-contacts a").count()==2
                 assert page.locator(".site-consultation").count()==0
                 assert page.locator(".support-formats").count()==0
@@ -199,11 +203,69 @@ try:
                 assert not errors, errors
                 ctx.close()
                 print(f"PASS support request {width} {theme}",flush=True)
+        # Separate real-motion contexts: all themes/widths, actual progress, pause/resume,
+        # exact shared track geometry, stationary layout, off-screen pause, reduced-motion change.
+        for width,height in ((375,812),(768,900),(1024,768),(1440,900)):
+            for theme in ("light","dark"):
+                ctx=browser.new_context(viewport={"width":width,"height":height},reduced_motion="no-preference")
+                ctx.route("**/*",guard)
+                ctx.add_init_script(f"localStorage.setItem('mdis-theme','{theme}')")
+                page=ctx.new_page()
+                errors=[]
+                page.on("pageerror",lambda e: errors.append(str(e)))
+                page.goto(base+"support.html")
+                hero=page.locator(".support-hero")
+                toggle=hero.locator(".support-motion-toggle")
+                pulse=hero.locator(".support-motion-pulse").first
+                page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
+                assert toggle.is_visible() and toggle.get_attribute("aria-pressed")=="false"
+                assert hero.locator(".support-motion-track").count()==8
+                assert hero.locator(".support-motion-pulse").count()==8
+                geometry=hero.locator(".support-hero-motion").evaluate("""el => {
+                    const tracks=[...el.querySelectorAll('.support-motion-track')];
+                    const pulses=[...el.querySelectorAll('.support-motion-pulse')];
+                    return tracks.every((track,i)=>track.getAttribute('d')===pulses[i].getAttribute('d') && Math.abs(track.getTotalLength()-pulses[i].getTotalLength())<.01);
+                }""")
+                assert geometry
+                bounds=hero.bounding_box()
+                phase=pulse.evaluate("el=>getComputedStyle(el).strokeDashoffset")
+                page.wait_for_function("(old) => getComputedStyle(document.querySelector('.support-motion-pulse')).strokeDashoffset!==old",arg=phase)
+                # Compare the first hero position over a live animation interval.
+                later=hero.bounding_box()
+                assert all(abs(bounds[key]-later[key])<.5 for key in ("x","y","width","height"))
+                assert page.evaluate("document.documentElement.scrollWidth")<=width
+                assert hero.locator(".support-hero-motion").evaluate("el=>getComputedStyle(el).pointerEvents")=="none"
+                page.screenshot(path=str(OUT/f"support-hero-motion-{width}-{theme}.png"))
+                # The pause control is a real keyboard-accessible button.
+                toggle.focus()
+                toggle.press("Enter")
+                assert toggle.get_attribute("aria-pressed")=="true"
+                assert pulse.evaluate("el=>getComputedStyle(el).animationPlayState")=="paused"
+                frozen=pulse.evaluate("el=>getComputedStyle(el).strokeDashoffset")
+                page.wait_for_timeout(150)
+                assert pulse.evaluate("el=>getComputedStyle(el).strokeDashoffset")==frozen
+                toggle.click()
+                assert toggle.get_attribute("aria-pressed")=="false"
+                page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
+                page.evaluate("window.scrollTo({top:document.body.scrollHeight,behavior:'instant'})")
+                page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
+                assert pulse.evaluate("el=>getComputedStyle(el).animationPlayState")=="paused"
+                page.evaluate("window.scrollTo({top:0,behavior:'instant'})")
+                page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
+                page.emulate_media(reduced_motion="reduce")
+                page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
+                assert toggle.is_hidden() and pulse.is_hidden()
+                assert not errors,errors
+                ctx.close()
+                print(f"PASS support hero motion {width} {theme}",flush=True)
         ctx=browser.new_context(java_script_enabled=False)
         ctx.route("**/*",guard)
         page=ctx.new_page()
         page.goto(base+"support.html")
         assert page.locator('#support-request-form button[type="submit"]').is_disabled()
+        assert page.locator(".support-hero-motion").is_visible()
+        assert page.locator(".support-motion-toggle").is_hidden()
+        assert page.locator(".support-hero").get_attribute("data-motion-ready") is None
         assert page.locator(".support-hero-contacts a[href='mailto:support@mdis.ru']").count()==1
         ctx.close()
         browser.close()
