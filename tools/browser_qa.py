@@ -140,12 +140,15 @@ def inspect_active_underline_hover(page, filename: str, width: int):
     """The current top-level nav underline yields to a different hovered item."""
     if width != 1440 or filename not in {
         "connection-schemes.html", "atom-energy.html", "training.html",
-        "company.html", "faq.html", "news.html",
+        "company.html", "faq.html", "support.html", "news.html",
     }:
         return
     if filename == "news.html":
         active = page.locator('.site-nav > a[href="news.html"][aria-current="page"]')
         other = page.locator(".site-nav > details.site-menu").nth(1).locator("summary")
+    elif filename in {"faq.html", "support.html"}:
+        active = page.locator('.site-nav > a[href="support.html"][aria-current="page"], .site-nav > a[href="support.html"][data-section-current="true"]')
+        other = page.locator('.site-nav > a[href="news.html"]')
     else:
         active = page.locator(".site-nav > details.site-menu--current > summary")
         other = page.locator('.site-nav > a[href="news.html"]')
