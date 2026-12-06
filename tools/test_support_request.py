@@ -246,9 +246,19 @@ try:
                 toggle.press("Enter")
                 assert toggle.get_attribute("aria-pressed")=="true"
                 assert pulse.evaluate("el=>getComputedStyle(el).animationPlayState")=="paused"
-                frozen=pulse.evaluate("el=>getComputedStyle(el).strokeDashoffset")
+                # A CSS pause can be pending until the next rendering update.
+                # Wait for the animation's ready promise, not just computed CSS;
+                # then require the actual animation clock AND rendered phase to stay fixed.
+                frozen=pulse.evaluate("""async el => {
+                    const animation=el.getAnimations()[0];
+                    if(!animation) throw new Error('Missing pulse animation');
+                    await animation.ready;
+                    await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+                    if(animation.pending || animation.playState!=='paused') throw new Error('Pause not committed');
+                    return {phase:getComputedStyle(el).strokeDashoffset,time:animation.currentTime};
+                }""")
                 page.wait_for_timeout(150)
-                assert pulse.evaluate("el=>getComputedStyle(el).strokeDashoffset")==frozen
+                assert pulse.evaluate("""el=>({phase:getComputedStyle(el).strokeDashoffset,time:el.getAnimations()[0].currentTime})""")==frozen
                 toggle.click()
                 assert toggle.get_attribute("aria-pressed")=="false"
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
