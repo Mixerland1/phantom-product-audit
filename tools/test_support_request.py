@@ -288,25 +288,53 @@ try:
                     if kind=="faq":
                         assert hero.locator("h1").inner_text()=="Частые вопросы"
                     page.wait_for_function("() => document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
-                    assert hero.locator(".support-art-motion").evaluate("(e)=>getComputedStyle(e).backgroundImage.includes('support-"+kind+"-hero.webp')")
-                    assert page.evaluate("""async kind => {const image=new Image();image.src='assets/backgrounds/support-'+kind+'-hero.webp';await image.decode();return image.naturalWidth===1672&&image.naturalHeight===941}""",kind)
-                    assert hero.locator(".support-art-motion").evaluate("""e=>{const a=[...e.querySelectorAll('.support-art-track')],b=[...e.querySelectorAll('.support-art-pulse')];return a.length===3&&a.every((x,i)=>x.getAttribute('d')===b[i].getAttribute('d'))}""")
-                    pulse=hero.locator(".support-art-pulse").first
-                    phase=pulse.evaluate("e=>getComputedStyle(e).strokeDashoffset")
-                    page.wait_for_function("(old)=>getComputedStyle(document.querySelector('.support-art-pulse')).strokeDashoffset!==old",arg=phase)
+                    assert hero.locator(".support-art-motion svg").count()==1
+                    assert hero.locator(".support-art-motion").evaluate("e=>getComputedStyle(e).backgroundImage")=="none"
+                    assert hero.locator(".support-art-motion text").count()==0
+                    if kind=="schemes":
+                        assert hero.locator(".support-art-motion image").count()==1
+                        assert page.evaluate("""async () => {const image=new Image();image.src='assets/backgrounds/support-schemes-devices-v2.webp';await image.decode();return image.naturalWidth===1648&&image.naturalHeight===928}""")
+                    else:
+                        assert hero.locator(".support-art-motion image").count()==0
+                        assert hero.locator(".support-art-platform").count()==0
+                    if kind=="certificates":
+                        assert hero.locator(".support-art-pulse").count()==0
+                        assert hero.locator(".support-art-node").count()>=35
+                        assert hero.locator(".support-art-node").evaluate_all("""nodes=>nodes.every(n=>[...document.querySelectorAll('.support-art-mesh')].some(p=>p.getAttribute('d').split(/[ML]/).slice(1).some(pair=>pair.trim()===n.getAttribute('cx')+' '+n.getAttribute('cy'))))""")
+                        periods=hero.locator(".support-art-node").evaluate_all("nodes=>nodes.map(n=>n.style.getPropertyValue('--node-period'))")
+                        assert len(set(periods))>4
+                        target=hero.locator(".support-art-node").first
+                        coords=target.evaluate("e=>[e.getAttribute('cx'),e.getAttribute('cy')]")
+                        page.wait_for_function("""() => [...document.querySelectorAll('.support-art-node')].some(n=>Number(getComputedStyle(n).opacity)>.25)""",timeout=15000)
+                        assert target.evaluate("e=>[e.getAttribute('cx'),e.getAttribute('cy')]")==coords
+                    else:
+                        assert hero.locator(".support-art-node").count()==0
+                        assert hero.locator(".support-art-motion").evaluate("""e=>{const a=[...e.querySelectorAll('.support-art-track')],b=[...e.querySelectorAll('.support-art-pulse')];return a.length>=8&&a.length===b.length&&a.every((x,i)=>x.getAttribute('d')===b[i].getAttribute('d'))&&b.some(p=>p.dataset.direction==='reverse')&&b.some(p=>p.dataset.direction==='forward')}""")
+                        target=hero.locator(".support-art-pulse").first
+                        phase=target.evaluate("e=>getComputedStyle(e).strokeDashoffset")
+                        page.wait_for_function("(old)=>getComputedStyle(document.querySelector('.support-art-pulse')).strokeDashoffset!==old",arg=phase)
                     assert page.evaluate("document.documentElement.scrollWidth")<=width
                     page.screenshot(path=str(OUT/f"support-{kind}-hero-{width}-{theme}.png"))
                     toggle=hero.locator(".support-art-toggle")
                     toggle.focus()
                     toggle.press("Enter")
                     assert toggle.get_attribute("aria-pressed")=="true"
-                    assert pulse.evaluate("e=>getComputedStyle(e).animationPlayState")=="paused"
+                    frozen=target.evaluate("""async el => {
+                        const a=el.getAnimations()[0];
+                        if(!a)throw new Error('Missing motion');
+                        await a.ready;
+                        await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+                        if(a.pending||a.playState!=='paused')throw new Error('Pause not committed');
+                        return [a.currentTime,getComputedStyle(el).opacity,getComputedStyle(el).strokeDashoffset];
+                    }""")
+                    page.wait_for_timeout(150)
+                    assert target.evaluate("el=>[el.getAnimations()[0].currentTime,getComputedStyle(el).opacity,getComputedStyle(el).strokeDashoffset]")==frozen
                     toggle.click()
                     page.wait_for_function("() => document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
                     page.evaluate("window.scrollTo({top:document.body.scrollHeight,behavior:'instant'})")
                     page.wait_for_function("() => !document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
                     page.emulate_media(reduced_motion="reduce")
-                    assert toggle.is_hidden() and pulse.is_hidden()
+                    assert toggle.is_hidden() and target.is_hidden()
                     ctx.close()
                     print(f"PASS support artwork {filename} {width} {theme}",flush=True)
         ctx=browser.new_context(java_script_enabled=False)
