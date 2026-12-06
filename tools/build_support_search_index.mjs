@@ -94,7 +94,7 @@ function build(sources,products,manifests,videos){
    if(!questionId)fail("Missing stable FAQ anchor: "+title);
    items.push({kind:"faq",title,href:"faq.html#"+questionId});count++;
  }
- if(count!==39||items.length!==91||new Set(items.filter(x=>x.kind==="faq").map(x=>x.title)).size!==39||new Set(items.filter(x=>x.kind==="faq").map(x=>x.href)).size!==39)fail("FAQ inventory mismatch");
+ if(count!==40||items.length!==92||new Set(items.filter(x=>x.kind==="faq").map(x=>x.title)).size!==40||new Set(items.filter(x=>x.kind==="faq").map(x=>x.href)).size!==40)fail("FAQ inventory mismatch");
  const resources=[
    ["support-certificate-grid","Сертификаты и лицензии",5],
    ["support-schemes-grid","Схемы подключения",4]
@@ -120,4 +120,4 @@ const output=JSON.stringify(build(sources,products,manifests,videos),null,2)+"\n
 const target=resolve(root,"assets/support/search-index.json");
 if(Buffer.byteLength(output)>102400)throw new Error("Index exceeds 100 KiB");
 if(process.argv.includes("--check")){if(readFileSync(target,"utf8")!==output)throw new Error("Search index is stale");}else writeFileSync(target,output);
-console.log("Support search index: 100 records (6 products, 46 documents, 39 FAQ, 9 resource categories)");
+console.log("Support search index: 101 records (6 products, 46 documents, 40 FAQ, 9 resource categories)");

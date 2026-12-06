@@ -578,6 +578,11 @@
     },
     {
       "kind": "faq",
+      "title": "Как сжатие (компрессия) влияет на качество аудиозаписи?",
+      "href": "faq.html#faq-audio-compression"
+    },
+    {
+      "kind": "faq",
       "title": "Как рассчитать необходимый объём архива?",
       "href": "faq.html#faq-archive-capacity"
     },

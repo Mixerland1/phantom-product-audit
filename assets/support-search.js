@@ -5,7 +5,7 @@ function normalize(value){
  return String(value??"").normalize("NFKC").toLowerCase().replace(/ё/g,"е").replace(/фантом/g,"phantom");
 }
 function tokens(value){
- return (normalize(value).match(/[a-zа-я0-9]+(?:\.[0-9]+)*/g)??[]).map(word=>/^обнов(?:л|и)/.test(word)?"обнов":/^сертификат(?:ы|а|ов|ам|ами|ах)?$/.test(word)?"сертификат":/^схем(?:а|ы|у|е|ой|ам|ами|ах)?$/.test(word)?"схем":/^лицензи(?:я|и|ю|ей|й|ям|ями|ях)$/.test(word)?"лицензи":word);
+ return (normalize(value).match(/[a-zа-я0-9]+(?:\.[0-9]+)*/g)??[]).map(word=>/^обнов(?:л|и)/.test(word)?"обнов":/^сертификат(?:ы|а|ов|ам|ами|ах)?$/.test(word)?"сертификат":/^схем(?:а|ы|у|е|ой|ам|ами|ах)?$/.test(word)?"схем":/^лицензи(?:я|и|ю|ей|й|ям|ями|ях)$/.test(word)?"лицензи":/^компресси(?:я|и|ю|ей|й)$/.test(word)||/^сжати(?:е|я|ю|ем|и)$/.test(word)?"сжатие":word);
 }
 function rankSearch(items,query){
  const q=tokens(query);if(!q.length)return [];
@@ -76,11 +76,11 @@ function render(items){
    const actions=el("div","support-inline");actions.append(a,b);list.append(p,actions);
  }
 }
-fetch("assets/support/search-index.json?v=20261207-2",{credentials:"same-origin",cache:"default",redirect:"error"})
+fetch("assets/support/search-index.json?v=20261207-faq39-1",{credentials:"same-origin",cache:"default",redirect:"error"})
  .then(response=>{if(!response.ok)throw Error("Index response");return response.json();})
  .then(data=>{
-   if(data.schema!==1||!Array.isArray(data.items)||data.items.length!==100||!data.items.every(valid))throw Error("Index validation");
-   if(data.items.filter(x=>x.kind==="product").length!==6||data.items.filter(x=>x.kind==="document").length!==46||data.items.filter(x=>x.kind==="faq").length!==39||data.items.filter(x=>x.kind==="resource").length!==9||new Set(data.items.filter(x=>x.kind==="faq"||x.kind==="resource").map(x=>x.href)).size!==48)throw Error("Index inventory");
+   if(data.schema!==1||!Array.isArray(data.items)||data.items.length!==101||!data.items.every(valid))throw Error("Index validation");
+   if(data.items.filter(x=>x.kind==="product").length!==6||data.items.filter(x=>x.kind==="document").length!==46||data.items.filter(x=>x.kind==="faq").length!==40||data.items.filter(x=>x.kind==="resource").length!==9||new Set(data.items.filter(x=>x.kind==="faq"||x.kind==="resource").map(x=>x.href)).size!==49)throw Error("Index inventory");
    form.addEventListener("submit",event=>{
      event.preventDefault();
      if(!tokens(input.value).length){input.setCustomValidity("Введите название продукта или документа");input.reportValidity();return;}
