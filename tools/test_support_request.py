@@ -127,7 +127,7 @@ try:
                 assert page.locator('label[for="sr-error"]').text_content()=="Сообщение об\u00a0ошибке"
                 search=page.locator("#support-search-query")
                 search.wait_for(state="visible")
-                for query,href in (("Как обновить установленную версию Phantom","faq.html#faq-update-version"),("сертификат","certificates.html#minprom"),("схемы подключения","connection-schemes.html#ip-principle")):
+                for query,href in (("Как обновить установленную версию Phantom","faq.html#faq-update-version"),("компрессия","faq.html#faq-audio-compression"),("сжатие","faq.html#faq-audio-compression"),("сертификат","certificates.html#minprom"),("схемы подключения","connection-schemes.html#ip-principle")):
                     page.goto(base+"support.html")
                     search.fill(query)
                     search.press("Enter")
@@ -136,9 +136,9 @@ try:
                     result.click()
                     page.wait_for_url(base+href)
                     if href.startswith("faq.html#"):
-                        target=page.locator("#faq-update-version")
+                        target=page.locator("#"+href.split("#")[1])
                         assert target.get_attribute("open") is not None
-                        page.wait_for_function("document.activeElement === document.querySelector(\'#faq-update-version summary\')")
+                        page.wait_for_function("id=>document.activeElement===document.getElementById(id)?.querySelector('summary')",arg=href.split("#")[1])
                         assert target.locator(".faq-answer").is_visible()
                         assert target.locator("summary").evaluate("""e=>{
                             const nav=document.querySelector(".support-context-switcher");
@@ -148,14 +148,14 @@ try:
                         assert page.locator("#"+href.split("#")[1]).count()==1
                 if width==1440 and theme=="light":
                     data=json.loads((ROOT/"assets/support/search-index.json").read_text(encoding="utf-8"))
-                    assert len(data["items"])==100
+                    assert len(data["items"])==101
                     page.goto(base+"faq.html")
                     for item in [x for x in data["items"] if x["kind"]=="faq"]:
                         page.goto(base+item["href"])
                         target=page.locator("#"+item["href"].split("#")[1])
                         page.wait_for_function("id=>document.getElementById(id)?.open && document.activeElement===document.getElementById(id).querySelector(\'summary\')",arg=item["href"].split("#")[1])
                         assert target.locator(".faq-answer").is_visible(),item
-                    assert len({x["href"] for x in data["items"] if x["kind"]=="faq"})==39
+                    assert len({x["href"] for x in data["items"] if x["kind"]=="faq"})==40
                 page.goto(base+"support.html")
                 assert page.locator("#sr-product").get_attribute("required") is None
                 assert page.locator("#sr-os").get_attribute("required") is None

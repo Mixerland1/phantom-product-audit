@@ -29,4 +29,21 @@
    if(target()===initial&&initial?.open)reveal();
  },{once:true});
  window.addEventListener("hashchange",reveal);
+ // Native focus scrolling may leave a wrapped summary partly outside the
+ // viewport (notably Firefox). Only correct actual keyboard focus, never
+ // focus another element or force a scroll after a pointer click.
+ document.addEventListener("focusin",event=>{
+   const summary=event.target;
+   if(!(summary instanceof HTMLElement)||!summary.matches(".faq-item > summary"))return;
+   requestAnimationFrame(()=>requestAnimationFrame(()=>{
+     if(document.activeElement!==summary||!summary.matches(":focus-visible"))return;
+     const r=summary.getBoundingClientRect();
+     const top=Math.max(0,...Array.from(document.querySelectorAll(".site-header,.support-context-switcher"),e=>e.getBoundingClientRect().bottom))+12;
+     const bottom=window.innerHeight-12;
+     let delta=0;
+     if(r.top<top||r.height>bottom-top)delta=r.top-top;
+     else if(r.bottom>bottom)delta=r.bottom-bottom;
+     if(Math.abs(delta)>1)window.scrollBy({top:delta,behavior:"instant"});
+   }));
+ });
 })();
