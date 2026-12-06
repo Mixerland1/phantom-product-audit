@@ -412,7 +412,7 @@
     },
     "transfer_status": "remote_blob_verified",
     "verified_at": "2026-12-06",
-    "verified_at_commit": "a083fe16f3c1682f0633616027ac707b1cdcb363",
+    "verified_at_commit": "7381770a895457b0e51f807731a31d74210626cc",
     "source_original": {
       "filename": "ip_телефония_интеграция_eltex_и_phantom.png",
       "source_file_id": "file_0000000036e88210a645eb76e1d82944",
