@@ -177,6 +177,176 @@ def inspect_active_underline_hover(page, filename: str, width: int):
             "Current nav underline did not return after pointer left navigation")
 
 
+# Deterministic image response for browser QA only. Do not query OSM servers
+# repeatedly in CI or mistake a synthetic screenshot for real map evidence.
+OFFICE_TILE_URL = "https://tile.openstreetmap.org/**"
+OFFICE_TILE_FIXTURE = (
+    '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">'
+    '<rect width="256" height="256" fill="#e9f0ef"/>'
+    '<path d="M0 128H256M128 0V256" stroke="#a8b7b4" stroke-width="2"/>'
+    '<text x="128" y="115" font-size="12" text-anchor="middle" fill="#445954">QA TEST TILE</text>'
+    '</svg>'
+)
+
+
+def fulfill_office_tile(route):
+    route.fulfill(status=200, content_type="image/svg+xml", body=OFFICE_TILE_FIXTURE)
+
+
+def inspect_office_map(page, width: int):
+    """Test approved map behavior, not live third-party routing or tile availability."""
+    from urllib.parse import parse_qs
+
+    link = page.locator(".office-actions a")
+    require(link.count() == 1 and link.is_visible(), "Office route link missing")
+    destination = urlsplit(link.get_attribute("href"))
+    params = parse_qs(destination.query)
+    require(destination.scheme == "https" and destination.netloc == "yandex.ru"
+            and destination.path == "/maps/"
+            and params.get("rtext") == ["~55.763107,37.559358"]
+            and params.get("rtt") == ["auto"],
+            "Yandex route must lead to the approved office entrance coordinates")
+    require(link.get_attribute("target") == "_blank"
+            and {"noopener", "noreferrer"}.issubset(set(link.get_attribute("rel").split())),
+            "External route link must open safely in a new tab")
+
+    root = page.locator("#office-map .office-local-map")
+    require(root.count() == 1 and root.is_visible(), "Interactive office map missing")
+    require(root.get_attribute("tabindex") == "0", "Map must support keyboard focus")
+    require(page.locator("#office-map iframe,#show-office-map").count() == 0,
+            "Map must be immediately available without iframe or extra click")
+    require(root.locator('.office-map-attribution a[href="https://www.openstreetmap.org/copyright"]').is_visible(),
+            "OpenStreetMap attribution missing")
+    page.wait_for_function("""() => {
+        const tiles = [...document.querySelectorAll('#office-map .office-map-tile')];
+        return tiles.length > 0 && tiles.every(i => i.complete && i.naturalWidth === 256
+            && /^https:\/\/tile\.openstreetmap\.org\/\d+\/\d+\/\d+\.png$/.test(i.src));
+    }""")
+    require(root.locator(".office-map-unavailable").is_hidden(), "Map error despite loaded test tiles")
+    route = root.locator(".office-map-route")
+    surface = root.locator(".office-map-route-over")
+    tunnel = root.locator(".office-map-route-tunnel")
+    marker = root.locator(".office-map-marker")
+    stairs = root.locator(".office-map-stairs")
+    parking = root.locator(".office-map-parking")
+    walk = root.locator('button[data-mode="walk"]')
+    auto = root.locator('button[data-mode="auto"]')
+
+    def point(locator):
+        return locator.evaluate("e => [parseFloat(e.style.left), parseFloat(e.style.top)]")
+
+    def camera():
+        return root.evaluate("""e => ({
+            pin: [e.querySelector('.office-map-marker').style.left,e.querySelector('.office-map-marker').style.top],
+            tiles: [...e.querySelectorAll('.office-map-tile')].map(i=>[i.src,i.style.left,i.style.top,i.style.width,i.style.height]).sort((a,b)=>a[0].localeCompare(b[0]))
+        })""")
+
+    def near(p, q, tolerance=.15):
+        return len(p) == len(q) and all(abs(x-y) <= tolerance for x,y in zip(p,q))
+
+    def last_point(locator):
+        return locator.evaluate("e => {const p=e.getPointAtLength(e.getTotalLength());return [p.x,p.y]}")
+
+    def route_length():
+        return surface.evaluate("e => e.getTotalLength()")
+
+    def assert_walk():
+        require(root.get_attribute("data-mode") == "walk"
+                and walk.get_attribute("aria-pressed") == "true"
+                and auto.get_attribute("aria-pressed") == "false", "Walking mode state incorrect")
+        require(route.is_visible() and route_length() > 0
+                and tunnel.evaluate("e => e.getTotalLength()") > 0,
+                "Walking surface/tunnel route not drawn")
+        require(near(last_point(surface), point(marker)), "Walking route does not end at office entrance")
+        require(stairs.count() == 2 and all(s.is_visible() for s in stairs.all())
+                and parking.is_hidden(), "Walking waypoints incorrect")
+        require(surface.evaluate("e=>getComputedStyle(e).stroke") == "rgb(23, 100, 183)",
+                "Walking route color incorrect")
+
+    assert_walk()
+    require(marker.is_visible() and root.locator(".office-map-start").is_visible(),
+            "Office pin or route start missing")
+    initial_camera = camera()
+    walk_path = surface.get_attribute("d")
+    # Close any mobile navigation popup before using map controls.
+    mobile_menu = page.locator(".site-mobile-menu")
+    if mobile_menu.get_attribute("open") is not None:
+        mobile_menu.locator(":scope > summary").click()
+    root.scroll_into_view_if_needed()
+    require(walk.locator('img[src="assets/icons/office-pedestrian.svg"]').count() == 1
+            and auto.locator('img[src="assets/icons/office-car.svg"]').count() == 1,
+            "Approved map mode icons missing")
+    size = 64 if width <= 600 else 70
+    for button in (walk, auto):
+        box = button.bounding_box()
+        require(box and abs(box["width"]-size)<.5 and abs(box["height"]-size)<.5,
+                "Map mode control size changed")
+
+    auto.click()
+    require(root.get_attribute("data-mode") == "auto"
+            and auto.get_attribute("aria-pressed") == "true"
+            and walk.get_attribute("aria-pressed") == "false", "Driving mode state incorrect")
+    require(surface.get_attribute("d") != walk_path and route_length() > 0
+            and not tunnel.get_attribute("d"), "Driving route did not replace walking route")
+    require(camera() == initial_camera, "Switching route moved or zoomed the map")
+    require(parking.is_visible() and all(s.is_hidden() for s in stairs.all()),
+            "Driving waypoints incorrect")
+    end, pin = last_point(surface), point(marker)
+    midpoint = [(a+b)/2 for a,b in zip(end,pin)]
+    require(near(point(parking), midpoint, .3), "Parking waypoint is not between route end and entrance")
+    require(surface.evaluate("e=>getComputedStyle(e).stroke") == "rgb(227, 15, 45)",
+            "Driving route color incorrect")
+    walk.focus()
+    walk.press("Enter")
+    assert_walk()
+    require(camera() == initial_camera and surface.get_attribute("d") == walk_path,
+            "Returning to walking mode changed map camera or route")
+
+    # Real keyboard and wheel events. The QA context requests reduced motion,
+    # so zoom geometry settles immediately without timing-dependent interpolation.
+    root.focus()
+    before = route_length()
+    root.press("+")
+    require(route_length() > before, "Keyboard zoom-in did not increase route geometry")
+    before_pin = point(marker)
+    root.press("ArrowRight")
+    require(near(point(marker), [before_pin[0]-80,before_pin[1]]),
+            "Keyboard pan did not move route and entrance together")
+    assert_walk()
+    root.press("Home")
+    require(camera() == initial_camera and surface.get_attribute("d") == walk_path,
+            "Home did not restore the original fitted camera")
+    bounds = root.bounding_box()
+    require(bounds and bounds["width"] > 0 and bounds["height"] > 0, "Map has no layout")
+    page.mouse.move(bounds["x"]+bounds["width"]*.65, bounds["y"]+bounds["height"]*.55)
+    before = route_length()
+    page.mouse.wheel(0,-120)
+    page.wait_for_function("old=>document.querySelector('#office-map .office-map-route-over').getTotalLength()>old+.1", arg=before)
+    assert_walk()
+    root.focus()
+    root.press("Home")
+    require(camera() == initial_camera and surface.get_attribute("d") == walk_path,
+            "Map did not recover its fitted position after wheel zoom")
+    # One independent offline-error scenario, not an actual network failure.
+    if width == 375 and page.locator("html").get_attribute("data-theme") == "light":
+        offline = page.context.new_page()
+        try:
+            offline.route(OFFICE_TILE_URL, lambda r: r.abort())
+            offline.goto(page.url, wait_until="domcontentloaded", timeout=25000)
+            fallback = offline.locator("#office-map .office-map-unavailable")
+            fallback.wait_for(state="visible", timeout=10000)
+            target = urlsplit(fallback.locator("a").get_attribute("href"))
+            query = parse_qs(target.query)
+            require(target.scheme == "https" and target.netloc == "yandex.ru"
+                    and target.path == "/maps/"
+                    and query.get("pt") == ["37.559358,55.763107"],
+                    "Offline fallback does not point to the approved office entrance")
+            print("PASS contacts map synthetic offline fallback", flush=True)
+        finally:
+            offline.close()
+    print(f"PASS contacts map synthetic tiles / mode / keyboard / wheel {width}", flush=True)
+
+
 def inspect_nav(page, filename: str, width: int):
     """Exercise real shared header disclosures and their local routes."""
     require(page.locator(".site-header").count() == 1, "Shared header missing")
@@ -473,17 +643,7 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('main address').count() == 1, "Office address not semantic")
         require("123022" in page.locator('main address').inner_text(),
                 "Contact address must use verified index 123022")
-        require(page.locator('a[href="https://yandex.com/maps/org/mdis/1055025379/"]').count() == 1,
-                "Verified Yandex route link is missing")
-        iframe = page.locator('#office-map iframe')
-        require(iframe.count() == 1, "Office map iframe must be present on page load")
-        require(iframe.get_attribute('src').startswith(
-                "https://www.openstreetmap.org/export/embed.html"),
-                "Office map source missing on page load")
-        require(iframe.get_attribute('loading') == 'eager',
-                "Office map should load immediately without user action")
-        require(page.locator('#show-office-map').count() == 0,
-                "Office map must not require a click to appear")
+        inspect_office_map(page, width)
         require(page.locator('.dept-list > li').count() == 3,
                 "Development, production and quality direct extensions missing")
         require("783-33-79" in page.locator('#departments .section-lead').inner_text(),
@@ -518,7 +678,7 @@ def inspect_nav(page, filename: str, width: int):
         mobile_menu = page.locator(".site-mobile-menu")
         if mobile_menu.get_attribute("open") is not None:
             mobile_menu.locator(":scope > summary").click()
-        page.screenshot(path=str(SHOTS / f"contacts-final-{width}-{page.locator('html').get_attribute('data-theme')}.png"),
+        page.screenshot(path=str(SHOTS / f"contacts-test-tiles-{width}-{page.locator('html').get_attribute('data-theme')}.png"),
                         full_page=True, timeout=15000)
         if width == 375 and page.locator('html').get_attribute('data-theme') == 'light':
             page.locator('nav.solutions-switcher .solutions-switcher-control').last.click()
@@ -729,6 +889,8 @@ def main():
                             page.on("pageerror", lambda error: errors.append(str(error)))
                             ident = f"{filename} {width}px {theme}"
                             try:
+                                if filename == "contacts.html":
+                                    page.route(OFFICE_TILE_URL, fulfill_office_tile)
                                 response = page.goto(base + quote(filename), wait_until="load", timeout=25000)
                                 require(response is not None and response.status == 200, "HTML returned non-200")
                                 require(page.locator("h1").count() == 1, "Missing or duplicated H1")
@@ -1053,6 +1215,9 @@ def main():
                                                     full_page=True, timeout=15000)
                                 except Exception:
                                     pass
+                            finally:
+                                if filename == "contacts.html":
+                                    page.unroute(OFFICE_TILE_URL, fulfill_office_tile)
                         context.close()
             finally:
                 browser.close()
