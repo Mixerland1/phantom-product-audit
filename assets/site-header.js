@@ -103,7 +103,7 @@
     {label:'Комплексная модернизация',href:paths.modernization},
     {label:'Обучение',href:paths.training}
   ];
-  // Support is a direct route; all documentation and FAQ links live on its hub.
+  // Support exposes five task categories and a single hub overview link.
   // Migrate company pages individually; keep future pages on official URLs until completed.
   const companyItems=[
     {label:'Наши клиенты',href:paths.clients},
