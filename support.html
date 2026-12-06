@@ -48,22 +48,6 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
 .support-hub .support-inline{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:14px}
 .support-hub .support-inline a,.support-hub .support-context-link{display:inline-flex;align-items:center;min-height:44px;color:var(--support-accent);font-weight:650;font-size:14px;text-decoration:underline;text-underline-offset:3px}
 .support-hub .support-inline a:hover,.support-hub .support-context-link:hover{text-decoration-thickness:2px}
-.support-hub .support-resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
-.support-hub .support-resource{min-width:0;padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
-.support-hub .support-resource h3,.support-hub .support-prepare h3,.support-hub .support-formats h3{margin:0;color:var(--ink);font-size:20px;line-height:1.3;font-weight:700}
-.support-hub .support-resource p,.support-hub .support-prepare p,.support-hub .support-formats p{margin:9px 0 0;color:var(--muted);line-height:1.6}
-.support-hub .support-resource .support-inline{margin-top:7px}
-.support-hub .support-resource .support-subhead{margin-top:19px;font-size:16px}
-.support-hub .support-contact-grid{display:grid;grid-template-columns:.94fr 1.06fr;gap:20px;margin-top:24px;align-items:start}
-.support-hub .support-contact-panel{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:26px;min-width:0}
-.support-hub .support-contact-panel h3{font-size:22px;margin:0;color:var(--ink);line-height:1.3}
-.support-hub .support-contact-panel p{margin:10px 0 0;color:var(--muted)}
-.support-hub .support-contact-actions{display:flex;flex-direction:column;gap:10px;align-items:stretch;margin-top:18px}
-.support-hub .support-contact-panel .support-mail-note{font-size:13px;margin-top:12px}
-.support-hub .support-prepare{min-width:0;padding:10px 0}
-.support-hub .support-checklist{list-style:none;padding:0;margin:13px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 17px}
-.support-hub .support-checklist li{position:relative;padding-left:22px;color:var(--ink);line-height:1.45;min-width:0}
-.support-hub .support-checklist li:before{content:"✓";position:absolute;left:0;top:0;color:var(--support-accent);font-weight:800}
 .support-hub .support-formats{margin-top:30px}
 .support-hub .support-format-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px}
 .support-hub .support-format-grid article{min-width:0;border-top:2px solid var(--line);padding-top:12px}
@@ -87,6 +71,33 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
 @media(max-width:600px){.wrap{width:min(calc(100% - 32px),var(--max))}.support-hub > .hero{padding:32px 0}.support-hub .hero-in{gap:20px}.support-hub .hero h1{font-size:clamp(34px,9vw,42px)}.support-hub .hero-subtitle{font-size:20px}.support-hub .support-search-slot{margin-top:17px}.support-hub .support-search-row input{font-size:16px;padding:10px}.support-hub .support-search-row .support-button{padding:10px 12px}.support-hub .support-hero-actions{margin-top:14px}.support-hub .support-hero-contacts{gap:0 12px}.support-hub .support-hero-contacts a{min-height:44px}.support-hub .hero-panel{padding:14px}.support-hub .support-panel-head{margin-bottom:12px}.support-hub .support-products{gap:8px}.support-hub .support-product{padding:10px;min-height:88px;grid-template-columns:minmax(0,1fr) 12px;column-gap:3px}.support-hub .support-product strong{font-size:14px}.support-hub .support-product span{font-size:12px}.support-hub .support-product .support-arrow{font-size:17px}.support-hub .support-section{padding:36px 0}.support-hub .support-faq-grid{gap:8px;margin-top:18px}.support-hub .support-faq-link{min-height:105px;padding:12px}.support-hub .support-faq-link strong{font-size:15px}.support-hub .support-faq-link span{font-size:13px}.support-hub .support-resource-grid,.support-hub .support-format-grid,.support-hub .support-checklist{grid-template-columns:1fr}.support-hub .support-resource,.support-hub .support-contact-panel{padding:18px}.support-hub .support-contact-grid{margin-top:18px}.support-hub .support-inline{gap:0 14px}}
 @media(max-width:360px){.support-hub .support-product{min-height:84px;padding:8px}.support-hub .support-products{grid-template-columns:1fr}.support-hub .support-faq-grid{grid-template-columns:1fr}.support-hub .support-search-row{gap:5px}.support-hub .support-search-row .support-button{padding:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.support-hub *{transition:none!important}}
+
+.support-hub .support-request-form{max-width:980px;margin:24px auto 0;padding:clamp(18px,3vw,32px);border:1px solid var(--line);border-radius:14px;background:var(--canvas)}
+.support-hub .support-request-form fieldset{margin:0;padding:0;border:0;min-width:0}
+.support-hub .support-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.support-hub .support-field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.support-hub .support-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.support-hub .wide{grid-column:1/-1}
+.support-hub .support-field label{font-size:14px;font-weight:650;color:var(--ink)}
+.support-hub .support-field :is(input,select,textarea){width:100%;min-width:0;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit;line-height:1.45}
+.support-hub .support-field textarea{resize:vertical;min-height:90px}
+html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
+.support-hub .support-field :is(select,textarea):focus-visible{outline:3px solid var(--support-focus);outline-offset:3px}
+.support-hub .support-field-note{color:var(--muted);font-size:14px;margin:0 0 12px}
+.support-hub .support-technical{border:1px solid var(--line);border-radius:8px;padding:0 16px;margin:18px 0;background:var(--paper)}
+.support-hub .support-technical summary{min-height:48px;display:list-item;padding:12px 0;cursor:pointer;font-weight:650}
+.support-hub .support-technical[open] .support-field-grid{padding:10px 0 16px}
+.support-hub .support-consent{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:10px;margin:22px 0;color:var(--ink);font-size:14px}
+.support-hub .support-consent input{width:20px;height:20px;margin:3px 0;accent-color:var(--support-button);cursor:pointer}
+.support-hub .support-consent label{display:block;cursor:pointer}
+.support-hub .support-consent-links{margin-top:5px;font-size:13px;color:var(--support-accent)}
+.support-hub .support-consent-links a{display:inline-block;padding-block:5px;text-underline-offset:3px}
+.support-hub .support-submit{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.support-hub .support-submit .support-field-note{margin:0}
+.support-hub .support-certificates{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.support-hub .support-certificates>a{flex-shrink:0;gap:10px}
+.support-hub .support-service-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+@media(max-width:600px){.support-hub .support-field-grid,.support-hub .support-service-links{grid-template-columns:1fr}.support-hub .support-field :is(input,textarea,select){font-size:16px}.support-hub .support-certificates{flex-direction:column;align-items:flex-start}.support-hub .support-submit{align-items:flex-start;flex-direction:column}.support-hub .support-submit button{width:100%}}
 </style><link rel="stylesheet" href="assets/site-consultation.css?v=20261118-dark-fields-v1">
 </head><body><header class="header"></header><main class="support-hub">
   <section class="hero support-hero">
@@ -114,7 +125,7 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
       <nav class="hero-panel" id="generations" aria-labelledby="support-catalog-title">
         <div class="support-panel-head"><h2 id="support-catalog-title">Документация</h2><p>Выберите свою систему</p></div>
         <div class="support-products" id="other-docs">
-          <a class="support-product" href="support-phantom-cross.html"><strong>Phantom Cross 5.5</strong><span>Astra Linux</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="cross-docs" href="support-phantom-cross.html"><strong>Phantom Cross 5.5</strong><span>Astra Linux</span><span class="support-arrow" aria-hidden="true">→</span></a>
           <a class="support-product" id="phantom-4" href="support-phantom-4.html"><strong>Phantom 4.10</strong><span>Windows</span><span class="support-arrow" aria-hidden="true">→</span></a>
           <a class="support-product" id="phantom-active" href="support-phantom-active.html"><strong>Phantom Active</strong><span>Руководства и&nbsp;инструкции</span><span class="support-arrow" aria-hidden="true">→</span></a>
           <a class="support-product" id="phantom-2" href="support-phantom-2.html"><strong>Phantom 2.3</strong><span>Дистрибутивы и&nbsp;инструкции</span><span class="support-arrow" aria-hidden="true">→</span></a>
@@ -133,7 +144,65 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
       <div id="support-results-list"></div>
     </div>
   </section>
-  <section class="support-section white" id="faq">
+  <section class="support-section white" id="contact">
+    <div class="wrap">
+      <h2>Обращение в&nbsp;поддержку</h2>
+      <p class="support-intro">Заполните форму, чтобы специалисты могли разобраться в&nbsp;вашем вопросе.</p>
+      <form class="support-request-form" id="support-request-form" method="post" aria-describedby="sr-required">
+        <fieldset id="sr-fields" disabled>
+          <legend class="support-sr-only">Сведения для&nbsp;обращения</legend>
+          <p id="sr-required" class="support-field-note">* Обязательные поля</p>
+          <div class="support-field-grid">
+            <div class="support-field"><label for="sr-name">Имя *</label><input id="sr-name" name="name" type="text" maxlength="120" autocomplete="name" required></div>
+            <div class="support-field"><label for="sr-organization">Организация</label><input id="sr-organization" name="organization" type="text" maxlength="200" autocomplete="organization"></div>
+            <div class="support-field"><label for="sr-email">Электронная почта *</label><input id="sr-email" name="email" type="email" maxlength="254" autocomplete="email" required></div>
+            <div class="support-field"><label for="sr-phone">Телефон</label><input id="sr-phone" name="phone" type="tel" maxlength="40" autocomplete="tel"></div>
+            <div class="support-field"><label for="sr-product">Продукт</label><select id="sr-product" name="product"><option value="">Выберите (необязательно)</option><option value="cross">Phantom Cross</option><option value="4">Phantom 4</option><option value="active">Phantom Active</option><option value="2">Phantom 2</option><option value="ultra">Phantom Ultra</option><option value="station">Станция записи</option><option value="other">Другой / не знаю</option></select></div>
+            <div class="support-field"><label for="sr-version">Версия ПО</label><input id="sr-version" name="version" type="text" maxlength="80" autocomplete="off"></div>
+            <div class="support-field"><label for="sr-os">Операционная система</label><select id="sr-os" name="os"><option value="">Выберите (необязательно)</option><option value="astra">Astra Linux</option><option value="windows">Windows</option><option value="other">Другая / не знаю</option></select></div>
+            <div class="support-field"><label for="sr-topic">Тип обращения *</label><select id="sr-topic" name="topic" required><option value="">Выберите</option><option value="issue">Неисправность / ошибка</option><option value="update">Обновление ПО</option><option value="install">Установка и настройка</option><option value="compatibility">Совместимость</option><option value="question">Другой вопрос</option></select></div>
+            <p class="support-field-note wide" id="sr-update-note" hidden>Для&nbsp;получения актуального ПО укажите установленную версию, тип плат и&nbsp;подключённых линий в&nbsp;дополнительных сведениях. Перед&nbsp;обновлением необходимо проверить совместимость.</p>
+            <div class="support-field wide"><label for="sr-description">Описание проблемы или вопроса *</label><textarea id="sr-description" name="description" rows="5" maxlength="4000" required placeholder="Опишите ваш вопрос"></textarea></div>
+          </div>
+          <details class="support-technical" id="prepare">
+            <summary>Дополнительные технические сведения</summary>
+            <div class="support-field-grid">
+              <div class="support-field"><label for="sr-model">Модель или исполнение регистратора</label><input id="sr-model" name="model" type="text" maxlength="120" autocomplete="off"></div>
+              <div class="support-field"><label for="sr-board">Тип / модель интерфейсной платы</label><input id="sr-board" name="board" type="text" maxlength="120" autocomplete="off"></div>
+              <div class="support-field"><label for="sr-lines">Типы подключённых линий</label><input id="sr-lines" name="lines" type="text" maxlength="160" autocomplete="off"></div>
+              <div class="support-field"><label for="sr-pbx">Модель и версия АТС</label><input id="sr-pbx" name="pbx" type="text" maxlength="120" autocomplete="off"></div>
+              <div class="support-field"><label for="sr-since">Когда появилась проблема</label><input id="sr-since" name="since" type="text" maxlength="120" autocomplete="off"></div>
+              <div class="support-field"><label for="sr-changes">Что изменилось перед появлением</label><input id="sr-changes" name="changes" type="text" maxlength="200" autocomplete="off"></div>
+              <div class="support-field wide"><label for="sr-error">Сообщение об ошибке</label><textarea id="sr-error" name="error" rows="2" maxlength="1000"></textarea></div>
+            </div>
+            <p class="support-field-note">Если часть сведений неизвестна, оставьте поля пустыми. Не&nbsp;указывайте пароли и&nbsp;другую конфиденциальную информацию.</p>
+          </details>
+          <div class="support-consent">
+            <input id="sr-consent" name="consent" type="checkbox" value="2026-12-06" required>
+            <div><label for="sr-consent">Я даю согласие ООО «МДИС» на&nbsp;обработку моих персональных данных для&nbsp;рассмотрения обращения и&nbsp;ответа на&nbsp;него *</label><div class="support-consent-links"><a href="support-consent.html" target="_blank" rel="noopener">Согласие на&nbsp;обработку персональных данных</a> · <a href="privacy-policy.html" target="_blank" rel="noopener">Политика конфиденциальности</a></div></div>
+          </div>
+          <div class="support-submit"><button class="support-button" type="submit">Отправить обращение</button></div>
+          <p class="support-field-note" id="sr-status" role="status" hidden></p>
+          <div class="support-field" id="sr-fallback" hidden>
+            <label for="sr-draft-text">Текст обращения</label>
+            <textarea id="sr-draft-text" rows="8" readonly></textarea>
+            <div class="support-submit"><button class="support-button secondary" type="button" id="sr-copy">Скопировать текст обращения</button><a href="mailto:support@mdis.ru">Открыть почту</a></div>
+          </div>
+        </fieldset>
+        <noscript><p>Для&nbsp;обращения напишите на&nbsp;<a href="mailto:support@mdis.ru">support@mdis.ru</a>.</p></noscript>
+      </form>
+      <div class="support-inline"><a href="contacts.html">Контакты подразделений МДИС</a><a href="mailto:sales@mdis.ru">Вопросы поставки и&nbsp;коммерческих предложений</a></div>
+      <div class="support-formats">
+        <h3>Форматы технической помощи</h3>
+        <div class="support-format-grid">
+          <article><h4>Консультация</h4><p>Описание системы и&nbsp;проблемы по&nbsp;телефону или&nbsp;электронной почте.</p></article>
+          <article><h4>Удалённое подключение</h4><p>По&nbsp;согласованию с&nbsp;заказчиком. Способ безопасного доступа должен соответствовать требованиям инфраструктуры объекта.</p></article>
+          <article><h4>Выезд специалиста</h4><p>По&nbsp;согласованию. Доступность, сроки и&nbsp;условия зависят от&nbsp;конкретного обращения.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="support-section" id="faq">
     <div class="wrap">
       <h2>Частые вопросы</h2>
       <p class="support-intro">Ответы по&nbsp;установке, эксплуатации и&nbsp;совместимости Phantom. Совместимость зависит от&nbsp;типа линий, модели и&nbsp;версии АТС и&nbsp;способа записи. Для&nbsp;нового проекта подтвердите её по&nbsp;документации или&nbsp;результатам тестирования.</p>
@@ -146,65 +215,23 @@ html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);bor
       <div class="support-inline"><a href="faq.html">Вся база вопросов</a><a href="ip-telephony.html">Запись IP&#8209;телефонии</a><a href="telephone-recording.html">Запись телефонных переговоров</a></div>
     </div>
   </section>
-  <section class="support-section" id="resources">
-    <div class="wrap">
-      <h2>Обновление и&nbsp;обслуживание</h2>
-      <p class="support-intro">Для&nbsp;разных поколений Phantom предназначены разные инструкции и&nbsp;дистрибутивы. Перед&nbsp;применением документа проверьте соответствие установленной версии ПО.</p>
-      <div class="support-resource-grid">
-        <article class="support-resource">
-          <h3>Обновление ПО</h3>
-          <p>Для&nbsp;получения актуального ПО укажите установленную версию, тип плат и&nbsp;тип подключённых линий. Единого установочного файла для&nbsp;всех поколений Phantom нет.</p>
-          <p>Переход между поколениями может потребовать проверки оборудования, драйверов, ОС и&nbsp;базы данных. Инструкции для&nbsp;старых Windows-систем не&nbsp;следует применять к&nbsp;Phantom Cross. Материалы Phantom 2.3 предназначены для&nbsp;сопровождения ранее установленных систем, а&nbsp;не&nbsp;как рекомендация для&nbsp;нового проекта.</p>
-          <div class="support-inline"><a href="mailto:support@mdis.ru?subject=%D0%9E%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%9F%D0%9E%20Phantom">Уточнить обновление ПО</a></div>
-        </article>
-        <article class="support-resource" id="cross-docs">
-          <h3>Руководства Phantom Cross 5.5.2</h3>
-          <p>Установка, администрирование и&nbsp;работа пользователя. Сверьте версию руководства с&nbsp;установленным ПО.</p>
-          <div class="support-inline"><a href="support-phantom-cross.html#install">Установка и&nbsp;первичная настройка</a><a href="support-phantom-cross.html#admin">Руководство администратора</a><a href="support-phantom-cross.html#user">Руководство пользователя</a></div>
-        </article>
-        <article class="support-resource">
-          <h3>Дополнительные услуги</h3>
-          <p>Если меняются платы, сервер, ОС, телефонная инфраструктура или&nbsp;архитектура системы, это задача модернизации. Для&nbsp;освоения установки, настройки и&nbsp;работы с&nbsp;Phantom предусмотрено обучение, для&nbsp;новой функции или&nbsp;интеграции – персональные решения. Неисправность установленной системы следует направлять в&nbsp;техподдержку.</p>
-          <div class="support-inline"><a href="modernization.html">Комплексная модернизация</a><a href="training.html">Обучение по&nbsp;Phantom</a><a href="personal-solutions.html">Персональные решения</a></div>
-        </article>
-        <article class="support-resource">
-          <h3>Продукты и&nbsp;официальные документы</h3><p>Для&nbsp;Phantom 4 доступны инструкции по&nbsp;установке, VoIP, эксплуатации и&nbsp;администрированию Windows-конфигураций. Для&nbsp;Phantom Active – руководства, инструкции OSV и&nbsp;HiPath и&nbsp;опубликованные брошюры. Для&nbsp;Ultra и&nbsp;станции записи – материалы по&nbsp;эксплуатации.</p>
-          <div class="support-inline"><a href="phantom-cross.html">Phantom Cross</a><a href="phantom-active.html">Phantom Active</a><a href="phantom-ultra.html">Фантом Ультра</a><a href="stantsiya-zapisi.html">Станция записи</a></div>
-          <div class="support-inline"><a href="certificates.html">Сертификаты и&nbsp;лицензии</a><a href="contacts.html">Контакты подразделений МДИС</a></div>
-        </article>
-      </div>
+  <section class="support-section white" id="certificates">
+    <div class="wrap support-certificates">
+      <div><h2>Сертификаты и&nbsp;лицензии</h2><p class="support-intro">Официальные документы МДИС по&nbsp;продуктам и&nbsp;компании.</p></div>
+      <a class="support-button secondary" href="certificates.html">Сертификаты и&nbsp;лицензии <span aria-hidden="true">→</span></a>
     </div>
   </section>
-  <section class="support-section white" id="contact">
+  <section class="support-section" id="resources">
     <div class="wrap">
-      <h2>Обращение в&nbsp;поддержку</h2>
-      <p class="support-intro">Опишите проблему и&nbsp;конфигурацию системы. Это поможет специалистам понять исходную конфигурацию.</p>
-      <div class="support-contact-grid">
-        <div class="support-contact-panel">
-          <h3>Служба технической поддержки</h3>
-          <div class="support-contact-actions">
-            <a class="support-button" href="mailto:support@mdis.ru?subject=%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0%20%D0%9C%D0%A6%D0%9A%D0%A0%D0%A1%20%C2%AB%D0%A4%D0%B0%D0%BD%D1%82%D0%BE%D0%BC%C2%BB&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D1%80%D0%BE%D1%88%D1%83%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%87%D1%8C%20%D1%81%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BE%D0%B9%20%D0%9C%D0%A6%D0%9A%D0%A0%D0%A1%20%C2%AB%D0%A4%D0%B0%D0%BD%D1%82%D0%BE%D0%BC%C2%BB.%0A%0A%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F%20Phantom%3A%0A%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%3A%0A%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%B0%3A%0A%D0%A2%D0%B8%D0%BF%D1%8B%20%D0%BB%D0%B8%D0%BD%D0%B8%D0%B9%3A%0A%D0%A2%D0%B8%D0%BF%20%2F%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%BF%D0%BB%D0%B0%D1%82%D1%8B%3A%0A%D0%90%D0%A2%D0%A1%20%2F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%3A%0A%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B%3A%0A%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BF%D0%BE%D1%8F%D0%B2%D0%B8%D0%BB%D0%B0%D1%81%D1%8C%3A%0A%D0%A7%D1%82%D0%BE%20%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D0%BB%D0%BE%D1%81%D1%8C%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%20%D0%BF%D0%BE%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%3A">Написать в&nbsp;поддержку</a>
-            <a class="support-button secondary" href="tel:+74957833379">+7 (495) 783-33-79</a>
-          </div>
-          <p class="support-mail-note">Кнопка письма откроет почтовое приложение с&nbsp;заполненным черновиком на&nbsp;support@mdis.ru. Сообщение не&nbsp;отправляется автоматически.</p>
-          <p>По&nbsp;вопросам новой поставки и&nbsp;коммерческого предложения: <a href="mailto:sales@mdis.ru">sales@mdis.ru</a></p>
-        </div>
-        <div class="support-prepare" id="prepare">
-          <h3>Что указать в&nbsp;обращении</h3>
-          <ul class="support-checklist"><li>Модель или исполнение Phantom</li><li>Версия программного обеспечения</li><li>Операционная система</li><li>Тип интерфейсных плат (если применяются)</li><li>Типы подключённых линий</li><li>Модель и&nbsp;версия АТС (для&nbsp;вопросов телефонии)</li><li>Краткое описание проблемы</li><li>Когда проблема появилась</li><li>Что изменялось перед её появлением</li><li>Сообщение об&nbsp;ошибке или скриншот (если есть)</li></ul>
-          <p>Если часть сведений неизвестна, начните с&nbsp;описания системы и&nbsp;проблемы. Доступную без&nbsp;вскрытия оборудования маркировку или&nbsp;фотографию можно приложить к&nbsp;письму, не&nbsp;нарушая условия эксплуатации.</p>
-        </div>
-      </div>
-      <div class="support-formats">
-        <h3>Форматы технической помощи</h3>
-        <div class="support-format-grid">
-          <article><h4>Консультация</h4><p>Описание системы и&nbsp;проблемы по&nbsp;телефону или&nbsp;электронной почте.</p></article>
-          <article><h4>Удалённое подключение</h4><p>По&nbsp;согласованию с&nbsp;заказчиком. Способ безопасного доступа должен соответствовать требованиям инфраструктуры объекта.</p></article>
-          <article><h4>Выезд специалиста</h4><p>По&nbsp;согласованию. Доступность, сроки и&nbsp;условия зависят от&nbsp;конкретного обращения.</p></article>
-        </div>
+      <h2>Дополнительные услуги</h2>
+      <div class="support-service-links">
+        <a class="support-faq-link" href="modernization.html"><strong>Комплексная модернизация</strong><span>Изменение оборудования и&nbsp;архитектуры системы →</span></a>
+        <a class="support-faq-link" href="training.html"><strong>Обучение</strong><span>Установка, настройка и&nbsp;работа с&nbsp;Phantom →</span></a>
+        <a class="support-faq-link" href="personal-solutions.html"><strong>Персональные решения</strong><span>Новые функции и&nbsp;интеграции →</span></a>
       </div>
     </div>
   </section>
 </main><footer class="footer" aria-label="Контакты компании"></footer><script src="assets/footer-next.js?v=20261124-footer-local-v3"></script><script src="assets/site-header.js?v=20261206-support-link"></script><script src="assets/site-consultation.js?v=20261117-unified-v1"></script>
 <script src="assets/support-search.js?v=20261206-1" defer></script>
+<script src="assets/support-request.js?v=20261206-1" defer></script>
 </body></html>

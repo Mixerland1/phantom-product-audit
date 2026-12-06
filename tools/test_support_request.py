@@ -1,0 +1,123 @@
+"""Read-only browser test of support request. No mail or server submissions."""
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from threading import Thread
+from urllib.parse import parse_qs, urlsplit
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "qa-artifacts"
+OUT.mkdir(exist_ok=True)
+source = (ROOT / "assets/support-request.js").read_text(encoding="utf-8")
+assignment = "window.location.href = draft.href;"
+assert source.count(assignment) == 1
+# Replace only the OS mail handoff in memory; no test hook in shipped code.
+probe = source.replace(assignment, "window.__supportDraft = draft.href;")
+class QuietHandler(SimpleHTTPRequestHandler):
+    def log_message(self, *args): pass
+server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(ROOT)))
+Thread(target=server.serve_forever, daemon=True).start()
+base = f"http://127.0.0.1:{server.server_port}/"
+def guard(route):
+    url=route.request.url
+    if not url.startswith(base) or route.request.method != "GET":
+        route.abort()
+    elif url.split("?")[0] == base + "assets/support-request.js":
+        route.fulfill(status=200, content_type="application/javascript", body=probe)
+    else:
+        route.continue_()
+try:
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        for width,height in ((375,812),(768,900),(1024,768),(1440,900)):
+            for theme in ("light","dark"):
+                ctx=browser.new_context(viewport={"width":width,"height":height},reduced_motion="reduce")
+                ctx.route("**/*",guard)
+                ctx.add_init_script(f"localStorage.setItem('mdis-theme','{theme}')")
+                page=ctx.new_page()
+                errors=[]
+                page.on("pageerror",lambda e: errors.append(str(e)))
+                page.goto(base+"support.html")
+                form=page.locator("#support-request-form")
+                button=form.locator('button[type="submit"]')
+                button.wait_for()
+                assert button.is_enabled()
+                assert page.locator("html").get_attribute("data-theme")==theme
+                assert page.locator(".support-product").count()==6
+                assert page.locator(".support-hero-contacts a").count()==2
+                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","faq","certificates","resources"]
+                assert page.locator("#certificates a[href='certificates.html']").count()==1
+                assert page.locator("#contact a[href='contacts.html']").count()==1
+                assert not page.locator("#sr-consent").is_checked()
+                assert form.locator("a[href='support-consent.html']").count()==1
+                assert form.locator("a[href='privacy-policy.html']").count()==1
+                button.click()
+                assert page.evaluate("window.__supportDraft === undefined")
+                page.locator("#sr-name").fill("Test")
+                page.locator("#sr-email").fill("invalid")
+                page.locator("#sr-topic").select_option("update")
+                assert page.locator("#sr-update-note").is_visible()
+                page.locator("#sr-description").fill("Test issue")
+                page.locator("#sr-consent").check()
+                button.click()
+                assert page.evaluate("window.__supportDraft === undefined")
+                page.locator("#sr-email").fill("test@example.invalid")
+                page.locator("#sr-consent").uncheck()
+                button.click()
+                assert page.evaluate("window.__supportDraft === undefined")
+                page.locator("#sr-consent").check()
+                page.locator("#sr-name").fill("   ")
+                button.click()
+                assert page.evaluate("window.__supportDraft === undefined")
+                page.locator("#sr-name").fill("Test")
+                page.locator("#sr-product").select_option("cross")
+                page.locator("#sr-version").fill("5.5.2")
+                page.locator("#prepare summary").click()
+                page.locator("#sr-board").fill("Test board")
+                page.locator("#sr-lines").fill("Test lines")
+                button.click()
+                draft=page.evaluate("window.__supportDraft")
+                assert draft and urlsplit(draft).path=="support@mdis.ru"
+                parsed=parse_qs(urlsplit(draft).query)
+                assert parsed["subject"]==["Обновление ПО Phantom"]
+                body=parsed["body"][0]
+                for part in ("Test","test@example.invalid","Phantom Cross","5.5.2","Test board","Test lines","Согласие на обработку персональных данных","2026-12-06"):
+                    assert part in body, part
+                assert "Подтвердите отправку" in page.locator("#sr-status").inner_text()
+                page.locator("#sr-description").fill("Длинное описание " * 200)
+                page.evaluate("delete window.__supportDraft")
+                button.click()
+                assert page.locator("#sr-fallback").is_visible()
+                assert "Длинное описание" in page.locator("#sr-draft-text").input_value()
+                assert page.evaluate("window.__supportDraft === undefined")
+                page.locator("#sr-description").fill("Test")
+                assert page.locator("#sr-fallback").is_hidden()
+                assert page.evaluate("document.documentElement.scrollWidth")<=width
+                assert not errors, errors
+                page.locator("#prepare summary").click()
+                page.locator("#sr-consent").uncheck()
+                form.scroll_into_view_if_needed()
+                page.screenshot(path=str(OUT/f"support-form-{width}-{theme}.png"),full_page=True)
+                # Independent consent document, no synthetic mailing.
+                page.goto(base+"support-consent.html")
+                assert page.locator("h1").count()==1
+                assert "Согласие" in page.locator("h1").inner_text()
+                assert page.locator('a[href="support.html#contact"]').count()==1
+                assert page.locator("form").count()==0
+                assert page.locator('meta[name="robots"]').get_attribute("content")=="noindex, nofollow"
+                assert not errors, errors
+                ctx.close()
+                print(f"PASS support request {width} {theme}",flush=True)
+        ctx=browser.new_context(java_script_enabled=False)
+        ctx.route("**/*",guard)
+        page=ctx.new_page()
+        page.goto(base+"support.html")
+        assert page.locator('#support-request-form button[type="submit"]').is_disabled()
+        assert page.locator(".support-hero-contacts a[href='mailto:support@mdis.ru']").count()==1
+        ctx.close()
+        browser.close()
+        print("PASS support request: no-JS fallback, 8 responsive cases; no mail sent",flush=True)
+finally:
+    server.shutdown()
+    server.server_close()
