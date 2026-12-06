@@ -1,47 +1,47 @@
 {
-    "schema": 1,
-    "page": "news.html",
-    "benchmark": [
-        {
-            "id": "asc",
-            "url": "https://www.asctechnologies.com/press-releases/page-1/",
-            "host": "asctechnologies.com",
-            "why": "Recording/compliance B2B press releases",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com"
-            ]
-        },
-        {
-            "id": "motorola",
-            "url": "https://www.motorolasolutions.com/newsroom.html",
-            "host": "motorolasolutions.com",
-            "why": "Mission-critical communications newsroom",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com",
-                "motorola.com"
-            ]
-        },
-        {
-            "id": "verint",
-            "url": "https://www.verint.com/press-room/",
-            "host": "verint.com",
-            "why": "Enterprise interaction recording and analytics press archive",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com"
-            ]
-        },
-        {
-            "id": "axis",
-            "url": "https://newsroom.axis.com/en-us?post_type%5Bpress-release%5D=press-release",
-            "host": "axis.com",
-            "why": "Network security and recording systems press release listing",
-            "asset_hosts": [
-                "fonts.googleapis.com",
-                "fonts.gstatic.com"
-            ]
-        }
-    ]
+  "schema": 1,
+  "page": "support.html",
+  "benchmark": [
+    {
+      "id": "axis",
+      "url": "https://www.axis.com/support",
+      "host": "axis.com",
+      "why": "Product documentation and support navigation",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ]
+    },
+    {
+      "id": "motorola",
+      "url": "https://support.motorolasolutions.com/s/support-search?language=en_US",
+      "host": "support.motorolasolutions.com",
+      "why": "Technical support knowledge search and documents",
+      "asset_hosts": [
+        "motorolasolutions.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ]
+    },
+    {
+      "id": "genetec",
+      "url": "https://www.genetec.com/support/technical-assistance",
+      "host": "genetec.com",
+      "why": "B2B recording and security technical assistance hub",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ]
+    },
+    {
+      "id": "motorola-hub",
+      "url": "https://www.motorolasolutions.com/en_xu/managed-support-services/customer-hub.html",
+      "host": "motorolasolutions.com",
+      "why": "Support workflows and documentation",
+      "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com"
+      ]
+    }
+  ]
 }
