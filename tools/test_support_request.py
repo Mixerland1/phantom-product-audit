@@ -13,6 +13,13 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "qa-artifacts"
 OUT.mkdir(exist_ok=True)
 subprocess.run(["node",str(ROOT/"tools/build_support_search_index.mjs"),"--check"],cwd=ROOT,check=True)
+# Preserve the original artwork and the verified lossless WebP derivative.
+original_map=ROOT/"assets/map2.0b139232.png"
+webp_map=ROOT/"assets/map2.0b139232.webp"
+assert hashlib.sha256(original_map.read_bytes()).hexdigest()=="d08b254b9e6d48211021bd1ed1ff733595422817a08d47990ac8fc98232afa23"
+assert original_map.read_bytes()==(ROOT/"assets/contact-map-granulex.png").read_bytes()
+assert hashlib.sha256(webp_map.read_bytes()).hexdigest()=="4df7647918265abcb51f5c9b4b5bed68755077b13604b270eef9431288d98f49"
+assert webp_map.stat().st_size<original_map.stat().st_size
 for entry in json.loads((ROOT / "docs/page-audits/support/visual-assets-20261206.json").read_text(encoding="utf-8")):
     raw = (ROOT / entry["path"]).read_bytes()
     assert len(raw) == entry["bytes"] and hashlib.sha256(raw).hexdigest() == entry["sha256"], entry["path"]
