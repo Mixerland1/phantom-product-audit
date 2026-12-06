@@ -58,6 +58,19 @@ try:
                 cert_links = ["certificates.html#rosseti","certificates.html#minprom","certificates.html#software-registration","certificates.html#licenses","rewards.html#diplomas"]
                 assert page.locator("#certificates a").count()==5
                 assert page.locator("#certificates a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==cert_links
+                grid = page.locator(".support-certificate-grid")
+                bounds = grid.bounding_box()
+                cards = [grid.locator("a").nth(i).bounding_box() for i in range(5)]
+                # Every visual row must fill the grid horizontally; no empty final cell.
+                for top in {round(card["y"]) for card in cards}:
+                    row = [card for card in cards if abs(card["y"]-top)<1]
+                    assert abs(min(card["x"] for card in row)-bounds["x"])<2
+                    assert abs(max(card["x"]+card["width"] for card in row)-(bounds["x"]+bounds["width"]))<2
+                if width>600:
+                    assert abs(cards[0]["y"]-cards[2]["y"])<1
+                    assert cards[3]["y"]>cards[0]["y"]
+                    assert abs(cards[3]["y"]-cards[4]["y"])<1
+                    assert abs(cards[3]["width"]-cards[4]["width"])<2
                 for target in cert_links:
                     filename, anchor = target.split("#")
                     response = page.request.get(base+filename)
