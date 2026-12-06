@@ -396,7 +396,7 @@
   ],
   "approved_asset": {
     "path": "assets/news/eltex-phones.webp",
-    "git_blob_sha": null,
+    "git_blob_sha": "2d32b8dae6c48162d3dcff93b1acbf6e090e7816",
     "sha256_if_available": "5976353e1c43a0d5b2c4a65701f0daf9bef4552415ea6dace6f9d103f34a5bff",
     "width": 1600,
     "height": 900,
@@ -410,7 +410,9 @@
       "accepted": true,
       "source_file_id": "file_0000000036e88210a645eb76e1d82944"
     },
-    "transfer_status": "local_master_verified_pending_git_import",
+    "transfer_status": "remote_blob_verified",
+    "verified_at": "2026-12-06",
+    "verified_at_commit": "a083fe16f3c1682f0633616027ac707b1cdcb363",
     "source_original": {
       "filename": "ip_телефония_интеграция_eltex_и_phantom.png",
       "source_file_id": "file_0000000036e88210a645eb76e1d82944",
@@ -1200,7 +1202,7 @@
       "accepted": true,
       "source_file_id": "file_0000000036e88210a645eb76e1d82944"
     },
-    "transfer_status": "local_master_verified_pending_git_import",
+    "transfer_status": "superseded_by_approved_asset",
     "source_original": {
       "filename": "ip_телефония_интеграция_eltex_и_phantom.png",
       "source_file_id": "file_0000000036e88210a645eb76e1d82944",
