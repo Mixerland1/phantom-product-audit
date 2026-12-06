@@ -314,9 +314,24 @@ try:
                         page.wait_for_function("old=>[...document.querySelectorAll('.support-art-node')].some((e,i)=>Math.abs(Number(getComputedStyle(e).opacity)-old[i])>.005)",arg=phase)
                         assert positions==objects.evaluate_all("es=>es.map(e=>[e.getAttribute('cx'),e.getAttribute('cy')])")
                     else:
-                        assert objects.evaluate_all("""es=>es.every(e=>e.getTotalLength()>0&&e.getAttribute('pathLength')==='100'&&(e.getAttribute('d').match(/M/g)||[]).length===1)&&new Set(es.map(e=>getComputedStyle(e).animationDirection)).size===2""")
-                        phase=objects.evaluate_all("es=>es.map(e=>getComputedStyle(e).strokeDashoffset)")
-                        page.wait_for_function("old=>[...document.querySelectorAll('.support-art-pulse')].every((e,i)=>getComputedStyle(e).strokeDashoffset!==old[i])",arg=phase)
+                        routes=hero.locator(".support-art-route")
+                        assert routes.count()==objects.count()
+                        assert objects.evaluate_all("""es=>es.every(e=>e.tagName==='circle'&&Number(e.getAttribute('r'))===2.7&&getComputedStyle(e).stroke==='none'&&e.getAnimations().length===1)&&new Set(es.map(e=>e.getAnimations()[0].effect.getTiming().direction)).size===2""")
+                        assert routes.evaluate_all("""es=>es.every(e=>e.getTotalLength()>0&&(e.getAttribute('d').match(/M/g)||[]).length===1&&getComputedStyle(e).stroke==='none')""")
+                        phase=objects.evaluate_all("es=>es.map(e=>getComputedStyle(e).transform)")
+                        page.wait_for_function("old=>[...document.querySelectorAll('.support-art-pulse')].every((e,i)=>getComputedStyle(e).transform!==old[i])",arg=phase)
+                        # Verify moving centres against original route geometry in SVG units.
+                        assert objects.evaluate_all("""es=>es.every(e=>{
+                            const route=e.previousElementSibling,a=e.getAnimations()[0],t=a.effect.getComputedTiming().progress;
+                            const p=route.getPointAtLength(t*route.getTotalLength());
+                            const m=new DOMMatrix(getComputedStyle(e).transform);
+                            return Math.hypot(m.e-p.x,m.f-p.y)<3;
+                        })""")
+                    if kind=="schemes" and width>900:
+                        assert hero.locator(".wrap").evaluate("""e=>{
+                            const h=e.querySelector('h1'),r=h.getBoundingClientRect();
+                            return r.left<=Math.max(33,(innerWidth-1440)/2+1)&&r.width<=Math.min(741,innerWidth*.53+1);
+                        }""")
                     assert page.evaluate("document.documentElement.scrollWidth")<=width
                     page.screenshot(path=str(OUT/f"support-{kind}-hero-{width}-{theme}.png"))
                     toggle=hero.locator(".support-art-toggle")
