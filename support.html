@@ -181,8 +181,13 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
             <input id="sr-consent" name="consent" type="checkbox" value="2026-12-06" required>
             <div><label for="sr-consent">Я даю согласие ООО «МДИС» на&nbsp;обработку моих персональных данных для&nbsp;рассмотрения обращения и&nbsp;ответа на&nbsp;него *</label><div class="support-consent-links"><a href="support-consent.html" target="_blank" rel="noopener">Согласие на&nbsp;обработку персональных данных</a> · <a href="privacy-policy.html" target="_blank" rel="noopener">Политика конфиденциальности</a></div></div>
           </div>
-          <div class="support-submit"><button class="support-button" type="submit">Отправить обращение</button><p class="support-field-note">Для&nbsp;отправки откроется ваше почтовое приложение.</p></div>
+          <div class="support-submit"><button class="support-button" type="submit">Отправить обращение</button></div>
           <p class="support-field-note" id="sr-status" role="status" hidden></p>
+          <div class="support-field" id="sr-fallback" hidden>
+            <label for="sr-draft-text">Текст обращения</label>
+            <textarea id="sr-draft-text" rows="8" readonly></textarea>
+            <div class="support-submit"><button class="support-button secondary" type="button" id="sr-copy">Скопировать текст обращения</button><a href="mailto:support@mdis.ru">Открыть почту</a></div>
+          </div>
         </fieldset>
         <noscript><p>Для&nbsp;обращения напишите на&nbsp;<a href="mailto:support@mdis.ru">support@mdis.ru</a>.</p></noscript>
       </form>
