@@ -414,7 +414,7 @@ def inspect_nav(page, filename: str, width: int):
     if filename == "faq.html":
         for anchor in ["general", "versions", "archive", "commercial"]:
             require(page.locator(f"#{anchor}").count() == 1, f"FAQ anchor missing: {anchor}")
-    if filename in {"company.html", "clients.html", "certificates.html", "requisites.html", "partners.html", "rewards.html", "history.html"}:
+    if filename in {"company.html", "clients.html", "requisites.html", "partners.html", "rewards.html", "history.html"}:
         require(page.locator('.solutions-switcher-label[href="company.html"]').count() == 1,
                 "Company cycle link missing")
     if filename == "news.html":
@@ -566,6 +566,21 @@ def inspect_nav(page, filename: str, width: int):
     if filename == "services.html":
         require(page.locator('a[href="personal-solutions.html"]').count() >= 1,
                 "Services hub missing personal solutions")
+    support_cycle = ["support.html#generations", "support-phantom-cross.html", "support-phantom-4.html",
+                     "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html",
+                     "support-stantsiya-zapisi.html", "support.html#contact", "faq.html",
+                     "certificates.html", "connection-schemes.html"]
+    support_page = "support.html#generations" if filename == "support.html" else filename
+    if support_page in support_cycle:
+        pos = support_cycle.index(support_page)
+        nav = page.locator("nav.support-context-switcher")
+        require(nav.count() == 1, f"{filename} must have exactly one support navigation strip")
+        require(nav.evaluate("(el) => el.previousElementSibling?.matches('.hero')"), "Support navigation must follow hero")
+        require(nav.locator('a.solutions-switcher-label[href="support.html"]').count() == 1, "Support hub link missing")
+        require(nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == support_cycle[(pos-1)%len(support_cycle)], "Support previous route mismatch")
+        require(nav.locator(".solutions-switcher-neighbor--next").get_attribute("href") == support_cycle[(pos+1)%len(support_cycle)], "Support next route mismatch")
+        require(nav.evaluate("(el) => getComputedStyle(el).position") == "sticky", "Support navigation must be sticky")
+        require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == "Поддержка" if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == "Поддержка", "Support current-section highlight mismatch")
     if filename == "support.html":
         for anchor in ["general", "versions", "archive", "commercial"]:
             require(page.locator(f'a[href="faq.html#{anchor}"]').count() >= 1,

@@ -56,6 +56,16 @@ try:
                 assert page.locator("#sr-os option").first.inner_text()=="Выберите"
                 assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","faq","certificates","schemes"]
                 assert page.locator("#resources").count()==0
+                nav=page.locator("nav.support-context-switcher")
+                assert nav.count()==1
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="connection-schemes.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support-phantom-cross.html"
+                page.locator('.support-hero-actions a[href="#contact"]').click()
+                page.wait_for_url(base+"support.html#contact")
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support-stantsiya-zapisi.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
+                nav.scroll_into_view_if_needed()
+                page.goto(base+"support.html")
                 assert page.locator('#generations a[href="connection-schemes.html"]').count()==1
                 for section, target in (("faq","faq.html"),("certificates","certificates.html"),("schemes","connection-schemes.html")):
                     link=page.locator(f'#{section} h2 a[href="{target}"]')
@@ -175,6 +185,8 @@ try:
                 assert page.locator("h1").count()==1
                 assert "Согласие" in page.locator("h1").inner_text()
                 assert page.locator('main a[href="support.html#contact"]').count()==1
+                assert page.locator('nav.support-context-switcher .solutions-switcher-label[href="support.html"]').count()==1
+                assert page.locator('nav.support-context-switcher .solutions-switcher-neighbor--next[href="faq.html"]').count()==1
                 assert page.locator("form").count()==0
                 assert page.locator('meta[name="robots"]').get_attribute("content")=="noindex, nofollow"
                 assert not errors, errors

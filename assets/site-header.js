@@ -138,7 +138,7 @@
   const articlesLink=`<a href="${paths.articles}"${isArticlesPage?' aria-current="page"':''}>Статьи</a>`;
   const contactLink=`<a href="${paths.contacts}"${isContactsPage?' aria-current="page"':''}>Контакты</a>`;
   const isSupportHub=/\/support\.html$/.test(pathname);
-  const isSupportChild=/\/(?:support-[a-z0-9-]+|faq|connection-schemes)\.html$/.test(pathname);
+  const isSupportChild=/\/(?:support-[a-z0-9-]+|faq|connection-schemes|certificates)\.html$/.test(pathname);
   const supportItems=[
     {label:'Документация по продуктам',href:paths.support+'#generations'},
     {label:'Обращение в поддержку',href:paths.support+'#contact'},
@@ -158,7 +158,7 @@
   // Technical subpages belong to the Phantom Cross product family, but not to extra dropdown cards.
   const isTechnicalSubpage=/\/(?:phantom-monitoring|phantom-asr)\.html$/.test(currentPath);
   const isSolutionsHub=/\/solutions\.html$/.test(currentPath);
-  const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|certificates|requisites|partners|rewards|history|reviews)\.html$/.test(currentPath);
+  const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|requisites|partners|rewards|history|reviews)\.html$/.test(currentPath);
   const isServicesHub=/\/services\.html$/.test(currentPath);
   const currentGroup=isCompanyLegalPage?4:((isSupportHub||isSupportChild)?3:(isTechnicalSubpage?1:((isServicesHub||services.some(isCurrent))?2:((isSolutionsHub||solutions.some(isCurrent))?0:((products.some(isCurrent)||/\/(?:phantom-(?:catalog|pro-level-[56]|pc-2|ultra|micro)|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1)))));
   if(currentGroup>=0){

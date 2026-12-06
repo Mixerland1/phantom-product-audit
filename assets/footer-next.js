@@ -5,7 +5,7 @@
     brand.innerHTML='<img class="brand-logo-light" src="assets/logos/phantom-black.svg" alt="Фантом"><img class="brand-logo-dark" src="assets/logos/phantom.svg" alt="">';
   }
 
-  const hero=document.querySelector('.hero');
+  const hero=document.querySelector('.hero')||(/\/support-consent\.html$/.test(location.pathname)?document.querySelector('.legal-head'):null);
   const sectionLink=document.querySelector('.hero .crumb a[href*="electroenergetika"]');
   const drilldownPage=/\/attestation-fsk-ees\.html$/.test(location.pathname);
   if(drilldownPage&&hero&&sectionLink&&!document.querySelector('.context-nav')){
@@ -41,7 +41,6 @@
   const companyPages=[
     {path:'company.html',name:'О компании'},
     {path:'clients.html',name:'Наши клиенты'},
-    {path:'certificates.html',name:'Сертификаты и лицензии'},
     {path:'requisites.html',name:'Реквизиты'},
     {path:'contacts.html',name:'Контакты'},
     {path:'partners.html',name:'Партнёры'},
@@ -54,17 +53,24 @@
     {path:'phantom-monitoring.html',name:'Мониторинг Фантом'},
     {path:'phantom-asr.html',name:'ASR – переговоры в тексте'}
   ];
-  // Six support documents are local pages under the support hub.
+  // Support follows the five header categories; expand documentation in hub-card order.
+  // The consent document is a child of the contact task, not a separate carousel item.
   const documentationPages=[
-    {path:'faq.html',name:'База вопросов'},
-    {path:'support-phantom-2.html',name:'Документация Phantom 2'},
+    {path:'support.html#generations',name:'Документация по продуктам'},
+    {path:'support-phantom-cross.html',name:'Документация Phantom Cross 5.5'},
     {path:'support-phantom-4.html',name:'Документация Phantom 4'},
     {path:'support-phantom-active.html',name:'Документация Phantom Active'},
-    {path:'support-phantom-cross.html',name:'Документация Phantom Cross 5.5'},
+    {path:'support-phantom-2.html',name:'Документация Phantom 2'},
     {path:'support-phantom-ultra.html',name:'Документация Phantom Ultra'},
     {path:'support-stantsiya-zapisi.html',name:'Документация станции записи'},
+    {path:'support.html#contact',name:'Обращение в поддержку'},
+    {path:'faq.html',name:'Частые вопросы'},
+    {path:'certificates.html',name:'Сертификаты и лицензии'},
     {path:'connection-schemes.html',name:'Схемы подключения'}
   ];
+  const supportHub=/\/support\.html$/.test(pathname);
+  const supportConsent=/\/support-consent\.html$/.test(pathname);
+  const supportPosition=()=>supportHub?(location.hash==='#contact'?7:0):(supportConsent?7:documentationPages.findIndex(page=>pathname.endsWith('/'+page.path)));
   const solutionPages=[
     {path:'solutions.html',name:'Все решения'},
     {path:'atom-energy.html',name:'Атомная энергетика'},
@@ -86,7 +92,7 @@
   const serviceIndex=source?-1:servicePages.findIndex(page=>pathname.endsWith('/'+page.path));
   const companyIndex=source?-1:companyPages.findIndex(page=>pathname.endsWith('/'+page.path));
   const technicalIndex=source?-1:technicalPages.findIndex(page=>pathname.endsWith('/'+page.path));
-  const documentationIndex=source?-1:documentationPages.findIndex(page=>pathname.endsWith('/'+page.path));
+  const documentationIndex=supportPosition();
   const isTechnical=technicalIndex>0; // Cross itself retains its standard product-menu neighbors.
   const isDocumentation=documentationIndex!==-1;
   const isProduct=productIndex!==-1;
@@ -96,14 +102,15 @@
   if(hero&&(isCompany||isDocumentation||isTechnical||isProduct||isSolution||isService)&&!document.querySelector('.solutions-switcher')&&!document.querySelector('.product-switcher')){
     const pages=isCompany?companyPages:(isDocumentation?documentationPages:(isTechnical?technicalPages:(isProduct?productPages:(isSolution?solutionPages:servicePages))));
     const currentIndex=isCompany?companyIndex:(isDocumentation?documentationIndex:(isTechnical?technicalIndex:(isProduct?productIndex:(isSolution?solutionIndex:serviceIndex))));
-    const navigationName=isCompany?'Переход между разделами компании':(isDocumentation?'Переход между документами':(isTechnical?'Переход между техническими модулями':(isProduct?'Переход между продуктами':(isSolution?'Переход между решениями':'Переход между услугами'))));
-    const previousName=isCompany?'Предыдущий раздел компании':(isDocumentation?'Предыдущий раздел документации':(isTechnical?'Предыдущий модуль':(isProduct?'Предыдущий продукт':(isSolution?'Предыдущее решение':'Предыдущая услуга'))));
-    const nextName=isCompany?'Следующий раздел компании':(isDocumentation?'Следующий раздел документации':(isTechnical?'Следующий модуль':(isProduct?'Следующий продукт':(isSolution?'Следующее решение':'Следующая услуга'))));
+    const navigationName=isCompany?'Переход между разделами компании':(isDocumentation?'Переход между разделами поддержки':(isTechnical?'Переход между техническими модулями':(isProduct?'Переход между продуктами':(isSolution?'Переход между решениями':'Переход между услугами'))));
+    const previousName=isCompany?'Предыдущий раздел компании':(isDocumentation?'Предыдущий раздел поддержки':(isTechnical?'Предыдущий модуль':(isProduct?'Предыдущий продукт':(isSolution?'Предыдущее решение':'Предыдущая услуга'))));
+    const nextName=isCompany?'Следующий раздел компании':(isDocumentation?'Следующий раздел поддержки':(isTechnical?'Следующий модуль':(isProduct?'Следующий продукт':(isSolution?'Следующее решение':'Следующая услуга'))));
     const allLabel=isCompany?'О компании':(isDocumentation?'Техническая поддержка':((isTechnical||isProduct)?'Все продукты':(isSolution?'Все решения':'Все услуги')));
     const allLink=isCompany?'company.html':(isDocumentation?'support.html':((isTechnical||isProduct)?(source?homePath+'#products':'phantom-catalog.html'):(isSolution?'solutions.html':'services.html')));
     // The services hub is the permanent central link, not a duplicate neighbour.
     // Cycle the three actual services independently; the hub retains its own switcher.
     const pageAt=offset=>{
+      if(isDocumentation)return documentationPages[(supportPosition()+offset+documentationPages.length)%documentationPages.length];
       if(isService&&serviceIndex>0){
         const detailPages=servicePages.slice(1);
         return detailPages[(serviceIndex-1+offset+detailPages.length)%detailPages.length];
@@ -125,6 +132,21 @@
     next.title=`${nextName}: ${pageAt(1).name}`;
     previous.addEventListener('click',()=>{window.location.href=pageAt(-1).path});
     next.addEventListener('click',()=>{window.location.href=pageAt(1).path});
+    if(isDocumentation){
+      document.documentElement.classList.add('support-context-page');
+      switcher.classList.add('support-context-switcher');
+      const syncSupportNeighbors=()=>{
+        for(const [offset,control,name,selector] of [[-1,previous,previousName,'.solutions-switcher-neighbor--previous'],[1,next,nextName,'.solutions-switcher-neighbor--next']]){
+          const target=pageAt(offset);
+          const link=switcher.querySelector(selector);
+          link.href=target.path;link.textContent=target.name;
+          control.setAttribute('aria-label',name+': '+target.name);control.title=name+': '+target.name;
+        }
+      };
+      if(supportHub)window.addEventListener('hashchange',syncSupportNeighbors);
+      syncSupportNeighbors();
+      if(typeof ResizeObserver==='function')new ResizeObserver(()=>document.documentElement.style.setProperty('--support-strip-height',switcher.getBoundingClientRect().height+'px')).observe(switcher);
+    }
     hero.insertAdjacentElement('afterend',switcher);
   }
 
@@ -177,6 +199,7 @@
     const style=document.createElement('style');
     style.id='context-nav-style';
     style.textContent='.context-nav,.solutions-switcher{position:sticky;top:var(--site-header-height,64px);z-index:25;border-block:1px solid var(--line);background:var(--paper);box-shadow:0 10px 24px #2633470b}.context-nav .wrap{display:flex;align-items:center;min-height:58px}.context-nav a{display:inline-flex;align-items:center;gap:14px;color:var(--muted);font-size:10px;font-weight:900;letter-spacing:.13em;line-height:1;text-decoration:none;text-transform:uppercase}.context-nav a svg{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;padding:10px;border:1px solid var(--line);border-radius:50%;background:var(--paper);box-shadow:0 7px 16px #26334714;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;transition:transform .18s,border-color .18s,background .18s,color .18s,box-shadow .18s}.context-nav a:hover,.context-nav a:focus-visible{color:var(--red);outline:none}.context-nav a:hover svg,.context-nav a:focus-visible svg{border-color:var(--red);background:var(--red);color:#fff;box-shadow:0 10px 22px #e30f2d30;transform:translateX(-2px)}.solutions-switcher .wrap{display:flex;align-items:center;min-height:58px}.solutions-switcher-layout{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;width:100%;gap:18px}.solutions-switcher-toolbar{display:flex;align-items:center;gap:14px}.solutions-switcher-neighbor{overflow:hidden;color:var(--muted);font-size:10px;font-weight:900;letter-spacing:.1em;line-height:1.15;text-decoration:none;text-transform:uppercase;white-space:nowrap;text-overflow:ellipsis}.solutions-switcher-neighbor--previous{justify-self:end;text-align:right}.solutions-switcher-neighbor--next{justify-self:start;text-align:left}.solutions-switcher-neighbor:hover,.solutions-switcher-neighbor:focus-visible,.solutions-switcher-label:hover,.solutions-switcher-label:focus-visible{color:var(--red);outline:none}.solutions-switcher-label{min-width:118px;color:var(--muted);font-size:10px;font-weight:900;letter-spacing:.13em;line-height:1;text-align:center;text-decoration:none;text-transform:uppercase}.solutions-switcher-control{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--ink);box-shadow:0 7px 16px #26334714;cursor:pointer;transition:transform .18s,border-color .18s,background .18s,color .18s}.solutions-switcher-control svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}.solutions-switcher-control:hover,.solutions-switcher-control:focus-visible{border-color:var(--red);background:var(--red);color:#fff;box-shadow:0 10px 22px #e30f2d30;outline:none}.solutions-switcher-control:first-child:hover,.solutions-switcher-control:first-child:focus-visible{transform:translateX(-2px)}.solutions-switcher-control:last-child:hover,.solutions-switcher-control:last-child:focus-visible{transform:translateX(2px)}@media(max-width:700px){.solutions-switcher-layout{gap:9px}.solutions-switcher-toolbar{gap:8px}.solutions-switcher-label{min-width:92px;font-size:9px}.solutions-switcher-neighbor{font-size:9px;letter-spacing:.07em}}@media(max-width:480px){.solutions-switcher .wrap{min-height:88px}.solutions-switcher-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:10px 12px;padding:10px 0}.solutions-switcher-toolbar{grid-column:1/-1;grid-row:1;justify-self:center}.solutions-switcher-neighbor{display:block;max-width:100%;overflow-wrap:anywhere;white-space:normal;font-size:9px;line-height:1.3}.solutions-switcher-neighbor--previous{grid-column:1;grid-row:2;justify-self:start;text-align:left}.solutions-switcher-neighbor--next{grid-column:2;grid-row:2;justify-self:end;text-align:right}}';
+    style.textContent+='html.support-context-page main :is(section[id],article[id],div[id],nav[id],a[id],h2[id],h3[id]):not(.hero *){scroll-margin-top:calc(var(--site-header-height,64px) + var(--support-strip-height,60px) + 18px)}.support-context-switcher .solutions-switcher-neighbor{white-space:normal;overflow-wrap:anywhere;line-height:1.3}.support-context-switcher .solutions-switcher-control:focus-visible,.support-context-switcher a:focus-visible{outline:2px solid var(--red);outline-offset:3px}@media(max-width:480px){html.support-context-page{--support-strip-height:90px}}';
     document.head.appendChild(style);
   }
 
