@@ -48,16 +48,26 @@ try:
                 assert page.locator(".support-hero-contacts a").count()==2
                 assert page.locator(".site-consultation").count()==0
                 assert page.locator(".support-formats").count()==0
-                assert page.locator("#faq a").count()==4
-                assert page.locator("#faq a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==["faq.html#general","faq.html#versions","faq.html#archive","faq.html#commercial"]
+                assert page.locator("#faq .support-faq-grid a").count()==4
+                assert page.locator("#faq .support-faq-grid a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==["faq.html#general","faq.html#versions","faq.html#archive","faq.html#commercial"]
                 assert page.locator("#sr-product").get_attribute("required") is None
                 assert page.locator("#sr-os").get_attribute("required") is None
                 assert page.locator("#sr-product option").first.inner_text()=="Выберите"
                 assert page.locator("#sr-os option").first.inner_text()=="Выберите"
-                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","faq","certificates","resources"]
+                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","faq","certificates"]
+                assert page.locator("#resources").count()==0
+                assert page.locator('#generations a[href="connection-schemes.html"]').count()==1
+                for section, target in (("faq","faq.html"),("certificates","certificates.html")):
+                    link=page.locator(f'#{section} h2 a[href="{target}"]')
+                    assert link.count()==1 and link.is_visible()
+                    initial=link.evaluate("(e)=>getComputedStyle(e).color")
+                    link.hover()
+                    page.wait_for_timeout(250)
+                    assert link.evaluate("(e)=>getComputedStyle(e).color")!=initial
+                    page.mouse.move(1,1)
                 cert_links = ["certificates.html#rosseti","certificates.html#minprom","certificates.html#software-registration","certificates.html#licenses","rewards.html#diplomas"]
-                assert page.locator("#certificates a").count()==5
-                assert page.locator("#certificates a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==cert_links
+                assert page.locator("#certificates .support-certificate-grid a").count()==5
+                assert page.locator("#certificates .support-certificate-grid a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==cert_links
                 grid = page.locator(".support-certificate-grid")
                 bounds = grid.bounding_box()
                 cards = [grid.locator("a").nth(i).bounding_box() for i in range(5)]
@@ -136,6 +146,11 @@ try:
                     anchor = target.split("#")[1]
                     assert page.locator(f'[id="{anchor}"]').count()==1
                     assert page.locator(f'[id="{anchor}"]').is_visible()
+                    page.goto(base+"support.html")
+                for selector,target in (("#faq h2 a","faq.html"),("#certificates h2 a","certificates.html"),(".support-schemes-link","connection-schemes.html")):
+                    page.locator(selector).click()
+                    page.wait_for_url(base+target)
+                    assert page.locator("h1").count()==1
                     page.goto(base+"support.html")
                 # Independent consent document, no synthetic mailing.
                 page.goto(base+"support-consent.html")

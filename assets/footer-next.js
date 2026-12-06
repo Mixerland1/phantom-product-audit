@@ -39,7 +39,7 @@
   ];
   const servicePages=[
     {path:'services.html',name:'Все услуги'},
-    {path:'personal-solutions.html',name:'Персональные решения'},
+    {path:'personal-solutions.html',name:'Индивидуальная разработка'},
     {path:'modernization.html',name:'Комплексная модернизация'},
     {path:'training.html',name:'Обучение'}
   ];
