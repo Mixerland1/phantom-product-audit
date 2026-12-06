@@ -304,11 +304,25 @@ try:
                     assert hero.locator(".support-art-track,.support-art-halo").count()==0
                     selector=".support-art-node" if kind=="certificates" else ".support-art-pulse"
                     objects=hero.locator(selector)
-                    assert objects.count()=={"faq":4,"certificates":18,"schemes":10}[kind]
+                    assert objects.count()=={"faq":4,"certificates":115,"schemes":10}[kind]
                     assert hero.locator(".support-art-pulse" if kind=="certificates" else ".support-art-node").count()==0
                     if kind=="certificates":
                         positions=objects.evaluate_all("es=>es.map(e=>[e.getAttribute('cx'),e.getAttribute('cy')])")
-                        assert len({tuple(p) for p in positions})==18
+                        assert len({tuple(p) for p in positions})==115
+                        assert objects.evaluate_all("""es=>{
+                            const zones={left:0,floor:0,right:0};
+                            for(const e of es){
+                                const x=+e.getAttribute('cx'),y=+e.getAttribute('cy'),zone=e.dataset.meshZone;
+                                if(!(zone in zones)||!Number.isFinite(x)||!Number.isFinite(y))return false;
+                                if(zone==='left'&&!(x<450&&y>=535&&y<725))return false;
+                                if(zone==='floor'&&!(x<1000&&y>=725&&y<928))return false;
+                                if(zone==='right'&&!(x>1000&&y>=480&&y<860))return false;
+                                zones[zone]++;
+                            }
+                            return zones.left===45&&zones.floor===44&&zones.right===26;
+                        }""")
+                        assert hero.locator(".support-art-motion svg").evaluate("e=>getComputedStyle(e).maskImage==='none'")
+                        assert objects.evaluate_all("es=>es.every(e=>(getComputedStyle(e).filter.match(/drop-shadow/g)||[]).length===3)")
                         assert objects.evaluate_all("es=>new Set(es.map(e=>e.getAnimations()[0].effect.getTiming().duration)).size>1")
                         phase=objects.evaluate_all("es=>es.map(e=>Number(getComputedStyle(e).opacity))")
                         page.wait_for_function("old=>[...document.querySelectorAll('.support-art-node')].some((e,i)=>Math.abs(Number(getComputedStyle(e).opacity)-old[i])>.005)",arg=phase)
@@ -316,6 +330,7 @@ try:
                     else:
                         routes=hero.locator(".support-art-route")
                         assert routes.count()==objects.count()
+                        assert objects.evaluate_all("es=>es.every(e=>(getComputedStyle(e).filter.match(/drop-shadow/g)||[]).length===3)")
                         assert objects.evaluate_all("""es=>es.every(e=>e.tagName==='circle'&&Number(e.getAttribute('r'))===2.7&&getComputedStyle(e).stroke==='none'&&e.getAnimations().length===1)&&new Set(es.map(e=>e.getAnimations()[0].effect.getTiming().direction)).size===2""")
                         assert routes.evaluate_all("""es=>es.every(e=>e.getTotalLength()>0&&(e.getAttribute('d').match(/M/g)||[]).length===1&&getComputedStyle(e).stroke==='none')""")
                         phase=objects.evaluate_all("es=>es.map(e=>getComputedStyle(e).transform)")
