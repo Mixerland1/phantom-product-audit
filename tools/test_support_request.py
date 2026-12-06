@@ -323,7 +323,7 @@ try:
                     toggle.focus()
                     toggle.press("Enter")
                     assert toggle.get_attribute("aria-pressed")=="true"
-                    page.wait_for_function("s=>[...document.querySelectorAll(s)].every(e=>e.getAnimations().length===1&&e.getAnimations()[0].playState==='paused')",arg=selector)
+                    page.wait_for_function("s=>[...document.querySelectorAll(s)].every(e=>e.getAnimations().length===1&&e.getAnimations()[0].playState==='paused'&&!e.getAnimations()[0].pending)",arg=selector)
                     times=objects.evaluate_all("es=>es.map(e=>e.getAnimations()[0].currentTime)")
                     page.wait_for_timeout(120)
                     assert times==objects.evaluate_all("es=>es.map(e=>e.getAnimations()[0].currentTime)")
@@ -331,7 +331,7 @@ try:
                     page.wait_for_function("() => document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
                     page.evaluate("window.scrollTo({top:document.body.scrollHeight,behavior:'instant'})")
                     page.wait_for_function("() => !document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
-                    page.wait_for_function("s=>[...document.querySelectorAll(s)].every(e=>e.getAnimations().length===1&&e.getAnimations()[0].playState==='paused')",arg=selector)
+                    page.wait_for_function("s=>[...document.querySelectorAll(s)].every(e=>e.getAnimations().length===1&&e.getAnimations()[0].playState==='paused'&&!e.getAnimations()[0].pending)",arg=selector)
                     page.emulate_media(reduced_motion="reduce")
                     assert toggle.is_hidden() and hero.locator(".support-art-motion svg").is_hidden()
                     ctx.close()
