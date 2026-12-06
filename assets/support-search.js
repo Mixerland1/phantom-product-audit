@@ -62,7 +62,7 @@ function render(items){
        if(item.detail)li.append(el("p","support-result-meta",item.detail));
        const context=el("a","support-context-link","В разделе "+item.product);context.href=item.context;li.append(context);
      }else{
-       li.append(link);if(kind==="faq")li.append(el("p","support-result-meta","Перейти к разделу базы вопросов"));
+       li.append(link);if(kind==="faq")li.append(el("p","support-result-meta","Перейти к частым вопросам"));
      }
      ul.append(li);
    }
