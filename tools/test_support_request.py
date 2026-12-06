@@ -1,4 +1,6 @@
 """Read-only browser test of support request. No mail or server submissions."""
+import hashlib
+import json
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -9,6 +11,9 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "qa-artifacts"
 OUT.mkdir(exist_ok=True)
+for entry in json.loads((ROOT / "docs/page-audits/support/visual-assets-20261206.json").read_text(encoding="utf-8")):
+    raw = (ROOT / entry["path"]).read_bytes()
+    assert len(raw) == entry["bytes"] and hashlib.sha256(raw).hexdigest() == entry["sha256"], entry["path"]
 source = (ROOT / "assets/support-request.js").read_text(encoding="utf-8")
 assignment = "window.location.href = draft.href;"
 assert source.count(assignment) == 1
@@ -241,9 +246,19 @@ try:
                 toggle.press("Enter")
                 assert toggle.get_attribute("aria-pressed")=="true"
                 assert pulse.evaluate("el=>getComputedStyle(el).animationPlayState")=="paused"
-                frozen=pulse.evaluate("el=>getComputedStyle(el).strokeDashoffset")
+                # A CSS pause can be pending until the next rendering update.
+                # Wait for the animation's ready promise, not just computed CSS;
+                # then require the actual animation clock AND rendered phase to stay fixed.
+                frozen=pulse.evaluate("""async el => {
+                    const animation=el.getAnimations()[0];
+                    if(!animation) throw new Error('Missing pulse animation');
+                    await animation.ready;
+                    await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+                    if(animation.pending || animation.playState!=='paused') throw new Error('Pause not committed');
+                    return {phase:getComputedStyle(el).strokeDashoffset,time:animation.currentTime};
+                }""")
                 page.wait_for_timeout(150)
-                assert pulse.evaluate("el=>getComputedStyle(el).strokeDashoffset")==frozen
+                assert pulse.evaluate("""el=>({phase:getComputedStyle(el).strokeDashoffset,time:el.getAnimations()[0].currentTime})""")==frozen
                 toggle.click()
                 assert toggle.get_attribute("aria-pressed")=="false"
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
@@ -258,6 +273,42 @@ try:
                 assert not errors,errors
                 ctx.close()
                 print(f"PASS support hero motion {width} {theme}",flush=True)
+        # Three approved backgrounds: 24 live-motion cases; verify actual loading and pause.
+        for filename,kind in (("faq.html","faq"),("certificates.html","certificates"),("connection-schemes.html","schemes")):
+            for width,height in ((375,812),(768,900),(1024,768),(1440,900)):
+                for theme in ("light","dark"):
+                    ctx=browser.new_context(viewport={"width":width,"height":height},reduced_motion="no-preference")
+                    ctx.route("**/*",guard)
+                    ctx.add_init_script(f"localStorage.setItem('mdis-theme','{theme}')")
+                    page=ctx.new_page()
+                    page.goto(base+filename)
+                    hero=page.locator(".support-art-hero")
+                    assert hero.get_attribute("data-art")==kind
+                    assert page.locator("nav.support-context-switcher").count()==1
+                    if kind=="faq":
+                        assert hero.locator("h1").inner_text()=="Частые вопросы"
+                    page.wait_for_function("() => document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
+                    assert hero.locator(".support-art-motion").evaluate("(e)=>getComputedStyle(e).backgroundImage.includes('support-"+kind+"-hero.webp')")
+                    assert page.evaluate("""async kind => {const image=new Image();image.src='assets/backgrounds/support-'+kind+'-hero.webp';await image.decode();return image.naturalWidth===1672&&image.naturalHeight===941}""",kind)
+                    assert hero.locator(".support-art-motion").evaluate("""e=>{const a=[...e.querySelectorAll('.support-art-track')],b=[...e.querySelectorAll('.support-art-pulse')];return a.length===3&&a.every((x,i)=>x.getAttribute('d')===b[i].getAttribute('d'))}""")
+                    pulse=hero.locator(".support-art-pulse").first
+                    phase=pulse.evaluate("e=>getComputedStyle(e).strokeDashoffset")
+                    page.wait_for_function("(old)=>getComputedStyle(document.querySelector('.support-art-pulse')).strokeDashoffset!==old",arg=phase)
+                    assert page.evaluate("document.documentElement.scrollWidth")<=width
+                    page.screenshot(path=str(OUT/f"support-{kind}-hero-{width}-{theme}.png"))
+                    toggle=hero.locator(".support-art-toggle")
+                    toggle.focus()
+                    toggle.press("Enter")
+                    assert toggle.get_attribute("aria-pressed")=="true"
+                    assert pulse.evaluate("e=>getComputedStyle(e).animationPlayState")=="paused"
+                    toggle.click()
+                    page.wait_for_function("() => document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
+                    page.evaluate("window.scrollTo({top:document.body.scrollHeight,behavior:'instant'})")
+                    page.wait_for_function("() => !document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
+                    page.emulate_media(reduced_motion="reduce")
+                    assert toggle.is_hidden() and pulse.is_hidden()
+                    ctx.close()
+                    print(f"PASS support artwork {filename} {width} {theme}",flush=True)
         ctx=browser.new_context(java_script_enabled=False)
         ctx.route("**/*",guard)
         page=ctx.new_page()

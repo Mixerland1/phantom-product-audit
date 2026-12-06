@@ -2,7 +2,7 @@
   "schema": 2,
   "project": "phantom-news-images",
   "manifest": "docs/page-audits/news/news-redesign-manifest.json",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "history_archive": "docs/page-audits/news/archive/2026-12-04-pre-compact/news-image-registry.v1.json",
   "legacy_blob_sha": "c123fa26b9850d3b0c78e2f8565305aedda6bfd5",
   "progress": {
@@ -852,16 +852,16 @@
       "status": "approved",
       "history": "docs/page-audits/news/image-history/news-eltex-phones.json",
       "selected_id": "news-eltex-phones-r01-1",
-      "accepted_generation": "news-eltex-phones-g01",
+      "accepted_generation": "news-eltex-phones-g02-owner",
       "master": {
         "path": "assets/news/eltex-phones.webp",
-        "git_blob_sha": "5074d22e3199a43f3d55c3ab674b49e887d014e2",
-        "sha256": "3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572",
+        "git_blob_sha": "2d32b8dae6c48162d3dcff93b1acbf6e090e7816",
+        "sha256": "5976353e1c43a0d5b2c4a65701f0daf9bef4552415ea6dace6f9d103f34a5bff",
         "transfer_status": "remote_blob_verified",
         "width": 1600,
         "height": 900,
-        "byte_size": 110902,
-        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+        "byte_size": 130542,
+        "verified_at_commit": "7381770a895457b0e51f807731a31d74210626cc"
       },
       "used": [
         [

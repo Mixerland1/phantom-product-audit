@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "baseline_asset_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
-  "verification": "33 original masters preserved; 4 additional exact remote Git blobs and sizes verified at feb9a36db7fc82af23e76b9f1206b5db16bd398f; SHA-256 confirmed by Codex report; automated byte QA pending.",
+  "verification": "33 original masters preserved; the approved Eltex WebP is imported and verified against SHA-256, byte size and Git blob SHA in commit 7381770a895457b0e51f807731a31d74210626cc, and the three support backgrounds in commit af92bf82f0d699c4fe32455cb5bf937843f57e36. N08 revised on owner request 2026-12-06; the accepted generation and prior approved version remain recorded in history.",
   "route_status": "ALL_37_LOCAL_ARTICLES_IMPLEMENTED_PENDING_QA",
   "release_status": "BLOCKED_PENDING_RIGHTS_AND_RELEASE_REVIEW",
   "records": [
@@ -220,11 +220,11 @@
       "asset": "assets/news/eltex-phones.webp",
       "width": 1600,
       "height": 900,
-      "bytes": 110902,
-      "alt": "Два IP-телефона Eltex, изображённые по предметным фотографиям, под зелёной галочкой",
-      "git_blob_sha": "5074d22e3199a43f3d55c3ab674b49e887d014e2",
-      "sha256": "3691eae646b6cd9b98e5bb3af841f9fdff68755fcfff2903b1f1ba9023845572",
-      "accepted_generation": "news-eltex-phones-g01",
+      "bytes": 130542,
+      "alt": "Иллюстрация двух IP-телефонов Eltex с зелёной галочкой и фирменными знаками Eltex и Phantom",
+      "git_blob_sha": "2d32b8dae6c48162d3dcff93b1acbf6e090e7816",
+      "sha256": "5976353e1c43a0d5b2c4a65701f0daf9bef4552415ea6dace6f9d103f34a5bff",
+      "accepted_generation": "news-eltex-phones-g02-owner",
       "editorial_disclosure": "Иллюстрация к новости, не документальная фотография внедрения, поставки или конкретного оборудования.",
       "rights_release_status": "REVIEW_REQUIRED_BEFORE_PUBLICATION",
       "history": "docs/page-audits/news/image-history/news-eltex-phones.json",
@@ -1091,5 +1091,5 @@
     }
   ],
   "sort_status": "ORIGINAL_33_OWNER_APPROVED_PLUS_4_BROADCAST_DATES_DESCENDING",
-  "extension_asset_commit": "feb9a36db7fc82af23e76b9f1206b5db16bd398f"
+  "extension_asset_commit": "7381770a895457b0e51f807731a31d74210626cc"
 }
