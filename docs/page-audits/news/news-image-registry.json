@@ -249,16 +249,16 @@
       "status": "approved",
       "history": "docs/page-audits/news/image-history/news-minprom.json",
       "selected_id": "news-minprom-r01-2",
-      "accepted_generation": "news-minprom-g02",
+      "accepted_generation": "news-minprom-g20261206-owner",
       "master": {
         "path": "assets/news/minprom.webp",
-        "git_blob_sha": "63829c5e91b84a17328cedf091313572e2b0bc38",
-        "sha256": "d0ce5ce243fbff8aa6a7d145f75e892e2965026c3d35d5c25798d2f472509ae6",
+        "git_blob_sha": "79c4c2363eb7775a22ba6950fcf7e6985b63fe1f",
+        "sha256": "ca25202ef6c4231fa54670db6bdbc6fd41c59ed75a8aeb73860f82bbacf3c7cc",
         "transfer_status": "remote_blob_verified",
         "width": 1600,
         "height": 900,
-        "byte_size": 153140,
-        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+        "byte_size": 157378,
+        "verified_at_commit": "3dbee8b7a8be487acbcc847ec56cc544880cf114"
       },
       "used": [
         [
@@ -356,6 +356,34 @@
             "Phantom"
           ],
           "inserting product into catalog"
+        ],
+        [
+          [
+            "news-minprom-g20261206-owner"
+          ],
+          "documentary_metaphor",
+          "archive_room",
+          "index_card_and_hand",
+          [
+            "filing_cabinet",
+            "index_cards",
+            "registry_nameplate",
+            "stylized_emblem",
+            "blurred_russian_flag"
+          ],
+          "inclusion_in_catalog",
+          "depth_of_card_rows",
+          "low_oblique",
+          "close",
+          "cool_natural",
+          "cool_blue_gray_red",
+          "editorial_brand_on_card_and_stylized_emblem_on_nameplate",
+          [
+            "МДИС (generated)",
+            "Фантом (надпись)",
+            "Герб РФ (стилизованная генерация, не верифицирован)"
+          ],
+          "Перерисована стилизованная государственная символика на табличке; соответствие официальному оригиналу не подтверждено. Не официальный документ."
         ]
       ]
     },
@@ -637,16 +665,16 @@
       "status": "approved",
       "history": "docs/page-audits/news/image-history/news-siprec-protei.json",
       "selected_id": "news-siprec-protei-r02-2",
-      "accepted_generation": "news-siprec-protei-g02-owner-original",
+      "accepted_generation": "news-siprec-protei-g20261206-owner",
       "master": {
         "path": "assets/news/siprec-protei.webp",
-        "git_blob_sha": "7f8a1afaea61734b20c32d9342ccb584030a0875",
-        "sha256": "1fad3b76239bf3fd49cacce2b033ca2bdaba70ffc5a2c68570383dc211416c54",
+        "git_blob_sha": "10a26b8c07ffa2b1fd1accd2fc1c9f9dc2ee7",
+        "sha256": "37d21f6dcc04c8729ccc276a56418847f8c5951f80bb4b784e6074fcfb0c98c8",
         "transfer_status": "remote_blob_verified",
         "width": 1600,
         "height": 900,
-        "byte_size": 85938,
-        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+        "byte_size": 62114,
+        "verified_at_commit": "3dbee8b7a8be487acbcc847ec56cc544880cf114"
       },
       "used": [
         [
@@ -770,6 +798,31 @@
             "Phantom (unverified generated mark)"
           ],
           "two large speech bubbles with audio waveforms converge on red recording button, both original visible brand approximations and vertical dividers retained"
+        ],
+        [
+          [
+            "news-siprec-protei-g20261206-owner"
+          ],
+          "physical_dialogue_symbol_still_life",
+          "neutral_gallery_studio",
+          "two_large_speech_bubble_props",
+          [
+            "large_audio_waveforms",
+            "converging_light_lines",
+            "red_record_disc"
+          ],
+          "dialogue_preserved_as_recording",
+          "opposed_speech_shapes_and_lower_record_disc",
+          "front_oblique",
+          "large_prop_medium",
+          "diffuse_studio",
+          "silver_blue_red",
+          "marks_flanking_record_button",
+          [
+            "Протей ТЛ (generated mark)",
+            "Phantom (reference-based generated mark)"
+          ],
+          "Заменён выдуманный знак справа на красный знак Phantom по визуальному референсу; метафора диалога и записи сохранена. Точное совпадение с оригинальным SVG не установлено."
         ]
       ]
     },
@@ -1560,16 +1613,16 @@
       "status": "approved",
       "history": "docs/page-audits/news/image-history/news-rosneft-vankor.json",
       "selected_id": "news-rosneft-vankor-r01-1",
-      "accepted_generation": "news-rosneft-vankor-g02",
+      "accepted_generation": "news-rosneft-vankor-g20261206-owner",
       "master": {
         "path": "assets/news/rosneft-vankor.webp",
-        "git_blob_sha": "407d5df82a28f60cba58c6831fb6b09f53242486",
-        "sha256": "74de8506b5c10515312f9d82a63afe8c44ab626ddc7c7f570ad297759b0b9b80",
+        "git_blob_sha": "5dc8df8d036d44f224cb356b8b6276e39882d406",
+        "sha256": "c90bee2eaedbe14fec56967e57c29bf6316a003bb58373738ecc196d9bfc9113",
         "transfer_status": "remote_blob_verified",
         "width": 1600,
         "height": 900,
-        "byte_size": 204226,
-        "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
+        "byte_size": 235474,
+        "verified_at_commit": "3dbee8b7a8be487acbcc847ec56cc544880cf114"
       },
       "used": [
         [
@@ -1642,6 +1695,30 @@
             "Роснефть (one generated mark on tank)"
           ],
           "winter worker using radio against snowy oilfield"
+        ],
+        [
+          [
+            "news-rosneft-vankor-g20261206-owner"
+          ],
+          "field_radio_editorial",
+          "illustrative_snowy_oilfield",
+          "winter_worker_holding_radio",
+          [
+            "reference_based_oilfield",
+            "industrial_storage_tank"
+          ],
+          "communications_in_remote_industry",
+          "worker_left_oilfield_right",
+          "eye_level_close",
+          "environmental_close",
+          "winter_twilight",
+          "white_blue_graphite",
+          "bottom_right_and_tank",
+          [
+            "Phantom (generated reference-based mark)",
+            "Роснефть (generated mark on tank)"
+          ],
+          "Убран дублирующий знак Phantom слева внизу; правый знак и композиция с нефтепромыслом сохранены."
         ]
       ]
     },

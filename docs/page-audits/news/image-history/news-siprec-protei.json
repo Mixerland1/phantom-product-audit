@@ -1404,39 +1404,89 @@
           "note": "Знак в выбранном владельцем кадре отличается от проверенного SVG; не объявлять совпадение."
         }
       ]
+    },
+    {
+      "id": "news-siprec-protei-g20261206-owner",
+      "created_at": "2026-12-06",
+      "derived_from": "news-siprec-protei-g02-owner-original",
+      "prompt_summary": "Заменён выдуманный знак справа на красный знак Phantom по визуальному референсу; метафора диалога и записи сохранена. Точное совпадение с оригинальным SVG не установлено.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "physical_dialogue_symbol_still_life",
+        "environment": "neutral_gallery_studio",
+        "main_subject": "two_large_speech_bubble_props",
+        "secondary_subjects": [
+          "large_audio_waveforms",
+          "converging_light_lines",
+          "red_record_disc"
+        ],
+        "metaphor": "dialogue_preserved_as_recording",
+        "composition": "opposed_speech_shapes_and_lower_record_disc",
+        "camera_angle": "front_oblique",
+        "shot_scale": "large_prop_medium",
+        "lighting": "diffuse_studio",
+        "palette": "silver_blue_red",
+        "logo_placement": "marks_flanking_record_button",
+        "logo_entities": [
+          "Протей ТЛ (generated mark)",
+          "Phantom (reference-based generated mark)"
+        ],
+        "visual_formula": "Заменён выдуманный знак справа на красный знак Phantom по визуальному референсу; метафора диалога и записи сохранена. Точное совпадение с оригинальным SVG не установлено."
+      },
+      "result_locator_if_verified": {
+        "generation_id": "f4c4a549-bcf2-4a55-ba88-edc3c4826ef3",
+        "conversation_file_id": "file_0000000003188210ac850f30392036ac",
+        "github_asset": "assets/news/siprec-protei.webp"
+      },
+      "review": {
+        "owner_acceptance": true,
+        "decision": "approved_for_preview_remote_blob_verified",
+        "reviewed_at": "2026-12-06",
+        "owner_feedback": "ок давай задание кодексу их подставить",
+        "visual_observation": "Заменён выдуманный знак справа на красный знак Phantom по визуальному референсу; метафора диалога и записи сохранена. Точное совпадение с оригинальным SVG не установлено.",
+        "logo_qa": "OWNER_ACCEPTED_PREVIEW_REFERENCE_BASED_NOT_PIXEL_EXACT",
+        "technical_check": "WebP 1600×900, 62114 bytes, SHA-256 37d21f6dcc04c8729ccc276a56418847f8c5951f80bb4b784e6074fcfb0c98c8, Git blob 10a26b8c07ffa2b1fd1accd2fc1c9f9dc2ee7 verified against archive and remote tree at 3dbee8b7a8be487acbcc847ec56cc544880cf114."
+      },
+      "logos": [
+        {
+          "entity": "Протей ТЛ (generated mark)",
+          "accuracy_status": "NOT_VERIFIED_PIXEL_EXACT",
+          "rights_status": "RIGHTS_REVIEW"
+        },
+        {
+          "entity": "Phantom (reference-based generated mark)",
+          "accuracy_status": "NOT_VERIFIED_PIXEL_EXACT",
+          "rights_status": "RIGHTS_REVIEW"
+        }
+      ]
     }
   ],
   "approved_asset": {
     "path": "assets/news/siprec-protei.webp",
-    "git_blob_sha": "7f8a1afaea61734b20c32d9342ccb584030a0875",
-    "sha256_if_available": "1fad3b76239bf3fd49cacce2b033ca2bdaba70ffc5a2c68570383dc211416c54",
+    "git_blob_sha": "10a26b8c07ffa2b1fd1accd2fc1c9f9dc2ee7",
+    "sha256_if_available": "37d21f6dcc04c8729ccc276a56418847f8c5951f80bb4b784e6074fcfb0c98c8",
     "width": 1600,
     "height": 900,
-    "byte_size": 85938,
+    "byte_size": 62114,
     "format": "webp",
     "alt": "Два символа речевого диалога со звуковыми волнами, направленными к красному индикатору записи",
     "derivative_paths": [],
     "owner_acceptance": {
-      "date": "2026-12-04",
-      "generation_id": "news-siprec-protei-g02-owner-original",
+      "date": "2026-12-06",
+      "generation_id": "news-siprec-protei-g20261206-owner",
       "accepted": true,
-      "source_file_id": "file_0000000044bc821087f61f3d8f70e952"
+      "source_file_id": "file_0000000003188210ac850f30392036ac"
     },
     "transfer_status": "remote_blob_verified",
     "source_original": {
-      "filename": "Интеграция записи Протей ТЛ и Phantom.webp",
-      "source_file_id": "file_0000000044bc821087f61f3d8f70e952",
-      "width": 1672,
-      "height": 941,
-      "byte_size": 53496,
-      "sha256": "9706c771a3933e9699d21bad7f160f5a93759bddbd8501667986b353b28921c2"
+      "filename": "инновационная_аудиосвязь_с_брендингом.png",
+      "source_file_id": "file_0000000003188210ac850f30392036ac"
     },
     "local_master_filename": "siprec-protei.webp",
-    "note": "Принят именно приложенный владельцем исходный кадр до ретуши; не изменять. Обе имитации знаков не подтверждены оригиналами, RIGHTS_REVIEW перед публикацией. Бинарный мастер не подтверждён в GitHub.",
-    "accepted_generation": "news-siprec-protei-g02-owner-original",
-    "verified_at": "2026-12-05",
-    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
-    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+    "note": "Заменён выдуманный знак справа на красный знак Phantom по визуальному референсу; метафора диалога и записи сохранена. Точное совпадение с оригинальным SVG не установлено. Иллюстрация к новости, не документальная фотография; права и точность знаков подлежат отдельной проверке до production.",
+    "accepted_generation": "news-siprec-protei-g20261206-owner",
+    "verified_at": "2026-12-06",
+    "verified_at_commit": "3dbee8b7a8be487acbcc847ec56cc544880cf114",
+    "verification_method": "Archive WebP dimensions, SHA-256 and Git blob SHA computed independently; remote Git tree blob SHA and byte size matched exact inventory"
   },
   "similarity_review": {
     "prior_selected_count": 5,
@@ -1995,7 +2045,7 @@
     ],
     "conclusion": "Все пять различаются по предмету, смыслу и композиции. Сравнены выбранные и все зарегистрированные генерации, включая отклонённые. Бинарные мастера не в GitHub; полный визуальный/пиксельный контроль не проведён."
   },
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "revision_options": [
     {
       "generation_id": "news-siprec-protei-g01",
@@ -2066,41 +2116,53 @@
       }
     }
   ],
-  "pending_asset": {
-    "path": "assets/news/siprec-protei.webp",
-    "git_blob_sha": null,
-    "sha256_if_available": "1fad3b76239bf3fd49cacce2b033ca2bdaba70ffc5a2c68570383dc211416c54",
-    "width": 1600,
-    "height": 900,
-    "byte_size": 85938,
-    "format": "webp",
-    "alt": "Два символа речевого диалога со звуковыми волнами, направленными к красному индикатору записи",
-    "derivative_paths": [],
-    "owner_acceptance": {
-      "date": "2026-12-04",
-      "generation_id": "news-siprec-protei-g02-owner-original",
-      "accepted": true,
-      "source_file_id": "file_0000000044bc821087f61f3d8f70e952"
-    },
-    "transfer_status": "superseded_by_approved_asset",
-    "source_original": {
-      "filename": "Интеграция записи Протей ТЛ и Phantom.webp",
-      "source_file_id": "file_0000000044bc821087f61f3d8f70e952",
-      "width": 1672,
-      "height": 941,
-      "byte_size": 53496,
-      "sha256": "9706c771a3933e9699d21bad7f160f5a93759bddbd8501667986b353b28921c2"
-    },
-    "local_master_filename": "siprec-protei.webp",
-    "note": "Принят именно приложенный владельцем исходный кадр до ретуши; не изменять. Обе имитации знаков не подтверждены оригиналами, RIGHTS_REVIEW перед публикацией. Бинарный мастер не подтверждён в GitHub.",
-    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
-  },
+  "pending_asset": null,
   "owner_exceptions": [
     {
       "date": "2026-12-04",
       "scope": "news-siprec-protei only",
       "rule": "Владелец явно принял приложенный кадр до ретуши вместо исправленного варианта. Сохранить конкретное вложение и не заменять его. Визуальная приёмка не означает LOGO_QA_PASS или разрешение на публикацию.",
       "limitations": "Оба знака – непроверенные генеративные приближения. RIGHTS_REVIEW."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "news-siprec-protei",
+      "rule": "Владелец утвердил замену для preview.",
+      "limitations": "Заменён выдуманный знак справа на красный знак Phantom по визуальному референсу; метафора диалога и записи сохранена. Точное совпадение с оригинальным SVG не установлено. Права и точность символики не считаются подтверждёнными."
+    }
+  ],
+  "superseded_approved_assets": [
+    {
+      "path": "assets/news/siprec-protei.webp",
+      "git_blob_sha": "7f8a1afaea61734b20c32d9342ccb584030a0875",
+      "sha256_if_available": "1fad3b76239bf3fd49cacce2b033ca2bdaba70ffc5a2c68570383dc211416c54",
+      "width": 1600,
+      "height": 900,
+      "byte_size": 85938,
+      "format": "webp",
+      "alt": "Два символа речевого диалога со звуковыми волнами, направленными к красному индикатору записи",
+      "derivative_paths": [],
+      "owner_acceptance": {
+        "date": "2026-12-04",
+        "generation_id": "news-siprec-protei-g02-owner-original",
+        "accepted": true,
+        "source_file_id": "file_0000000044bc821087f61f3d8f70e952"
+      },
+      "transfer_status": "remote_blob_verified",
+      "source_original": {
+        "filename": "Интеграция записи Протей ТЛ и Phantom.webp",
+        "source_file_id": "file_0000000044bc821087f61f3d8f70e952",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 53496,
+        "sha256": "9706c771a3933e9699d21bad7f160f5a93759bddbd8501667986b353b28921c2"
+      },
+      "local_master_filename": "siprec-protei.webp",
+      "note": "Принят именно приложенный владельцем исходный кадр до ретуши; не изменять. Обе имитации знаков не подтверждены оригиналами, RIGHTS_REVIEW перед публикацией. Бинарный мастер не подтверждён в GitHub.",
+      "accepted_generation": "news-siprec-protei-g02-owner-original",
+      "verified_at": "2026-12-05",
+      "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+      "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
     }
   ]
 }
