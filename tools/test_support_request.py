@@ -48,7 +48,10 @@ try:
                 assert page.locator(".support-hero-contacts a").count()==2
                 assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","faq","certificates","resources"]
                 assert page.locator("#certificates a[href='certificates.html']").count()==1
-                assert page.locator("#contact a[href='contacts.html']").count()==1
+                assert page.locator("#contact a[href='contacts.html']").count()==0
+                assert page.locator("#contact a[href^='mailto:sales@mdis.ru']").count()==0
+                assert page.locator(".support-hero-contacts a[href='mailto:support@mdis.ru']").count()==1
+                assert page.locator(".support-hero-contacts a[href='tel:+74957833379']").count()==1
                 assert not page.locator("#sr-consent").is_checked()
                 assert form.locator("a[href='support-consent.html']").count()==1
                 assert form.locator("a[href='privacy-policy.html']").count()==1
