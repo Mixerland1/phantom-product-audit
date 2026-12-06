@@ -5,7 +5,7 @@ function normalize(value){
  return String(value??"").normalize("NFKC").toLowerCase().replace(/ё/g,"е").replace(/фантом/g,"phantom");
 }
 function tokens(value){
- return (normalize(value).match(/[a-zа-я0-9]+(?:\.[0-9]+)*/g)??[]).map(word=>/^обнов(?:л|и)/.test(word)?"обнов":word);
+ return (normalize(value).match(/[a-zа-я0-9]+(?:\.[0-9]+)*/g)??[]).map(word=>/^обнов(?:л|и)/.test(word)?"обнов":/^сертификат(?:ы|а|ов|ам|ами|ах)?$/.test(word)?"сертификат":/^схем(?:а|ы|у|е|ой|ам|ами|ах)?$/.test(word)?"схем":/^лицензи(?:я|и|ю|ей|й|ям|ями|ях)$/.test(word)?"лицензи":word);
 }
 function rankSearch(items,query){
  const q=tokens(query);if(!q.length)return [];
@@ -22,12 +22,13 @@ function rankSearch(items,query){
 }
 const pages=new Set(["support-phantom-cross.html","support-phantom-4.html","support-phantom-active.html","support-phantom-2.html","support-phantom-ultra.html","support-stantsiya-zapisi.html"]);
 const external=new Set(["https://mdis.ru/upload/iblock/c92/c92d52d725a8b52f6388e629b0c1d53e.mp4","https://mdis.ru/upload/iblock/698/698df4b84c9601a56bd472681149a94c.mp4"]);
-const contexts=new Set(["general","versions","telephony","archive","security","updates","commercial"]);
+const resourceHrefs=new Set(["certificates.html#rosseti","certificates.html#minprom","certificates.html#software-registration","certificates.html#licenses","rewards.html#diplomas","connection-schemes.html#ip-principle","connection-schemes.html#tricom","connection-schemes.html#minicom","connection-schemes.html#protocols"]);
 const validContext=value=>typeof value==="string"&&pages.has(value.split("#")[0])&&/^[a-z0-9-]+\.html(?:#[a-z0-9-]+)?$/.test(value);
 function valid(item){
  if(!item||typeof item.title!=="string"||!item.title.trim()||typeof item.href!=="string")return false;
  if(item.kind==="product")return pages.has(item.href);
- if(item.kind==="faq")return /^faq\.html#[a-z]+$/.test(item.href)&&contexts.has(item.href.split("#")[1]);
+ if(item.kind==="faq")return /^faq\.html#faq-[a-z0-9-]+$/.test(item.href);
+ if(item.kind==="resource")return resourceHrefs.has(item.href)&&typeof item.detail==="string";
  if(item.kind!=="document"||typeof item.product!=="string"||!validContext(item.context))return false;
  const page=item.context.split("#")[0].replace(/\.html$/,"");
  if(external.has(item.href))return item.format==="MP4";
@@ -43,7 +44,7 @@ const clear=document.getElementById("support-search-clear");
 const unavailable=document.getElementById("support-search-unavailable");
 if(!form||!input||!region||!heading||!status||!list||!clear||!unavailable)return;
 const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n;};
-const groups=[["product","Продукты"],["document","Документы и видео"],["faq","Частые вопросы"]];
+const groups=[["product","Продукты"],["document","Документы и видео"],["faq","Частые вопросы"],["resource","Сертификаты и\u00a0схемы"]];
 const size=bytes=>new Intl.NumberFormat("ru-RU",{maximumFractionDigits:2}).format(bytes>=1000000?bytes/1000000:bytes/1000)+(bytes>=1000000?" МБ":" КБ");
 function render(items){
  list.replaceChildren();
@@ -62,7 +63,7 @@ function render(items){
        if(item.detail)li.append(el("p","support-result-meta",item.detail));
        const context=el("a","support-context-link","В разделе "+item.product);context.href=item.context;li.append(context);
      }else{
-       li.append(link);if(kind==="faq")li.append(el("p","support-result-meta","Перейти к частым вопросам"));
+       li.append(link);if(kind==="faq")li.append(el("p","support-result-meta","Открыть ответ"));if(kind==="resource")li.append(el("p","support-result-meta",item.detail));
      }
      ul.append(li);
    }
@@ -75,11 +76,11 @@ function render(items){
    const actions=el("div","support-inline");actions.append(a,b);list.append(p,actions);
  }
 }
-fetch("assets/support/search-index.json?v=20261206-1",{credentials:"same-origin",cache:"default",redirect:"error"})
+fetch("assets/support/search-index.json?v=20261207-2",{credentials:"same-origin",cache:"default",redirect:"error"})
  .then(response=>{if(!response.ok)throw Error("Index response");return response.json();})
  .then(data=>{
-   if(data.schema!==1||!Array.isArray(data.items)||data.items.length!==91||!data.items.every(valid))throw Error("Index validation");
-   if(data.items.filter(x=>x.kind==="product").length!==6||data.items.filter(x=>x.kind==="document").length!==46||data.items.filter(x=>x.kind==="faq").length!==39)throw Error("Index inventory");
+   if(data.schema!==1||!Array.isArray(data.items)||data.items.length!==100||!data.items.every(valid))throw Error("Index validation");
+   if(data.items.filter(x=>x.kind==="product").length!==6||data.items.filter(x=>x.kind==="document").length!==46||data.items.filter(x=>x.kind==="faq").length!==39||data.items.filter(x=>x.kind==="resource").length!==9||new Set(data.items.filter(x=>x.kind==="faq"||x.kind==="resource").map(x=>x.href)).size!==48)throw Error("Index inventory");
    form.addEventListener("submit",event=>{
      event.preventDefault();
      if(!tokens(input.value).length){input.setCustomValidity("Введите название продукта или документа");input.reportValidity();return;}
