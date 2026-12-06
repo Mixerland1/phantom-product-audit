@@ -202,6 +202,8 @@ def inspect_nav(page, filename: str, width: int):
         require(labels == ["Решения", "Продукты", "Услуги", "Поддержка", "Компания"],
                 f"Desktop menu labels: {labels}")
         for label, expected in [
+            ("Решения", "solutions.html"),
+            ("Продукты", "phantom-catalog.html"),
             ("Компания", "certificates.html"),
             ("Услуги", "services.html"),
             ("Поддержка", "support.html"),
@@ -214,6 +216,15 @@ def inspect_nav(page, filename: str, width: int):
             if expected == "services.html":
                 item = group.locator('.site-menu-all[href="services.html"]')
             require(item.count() == 1 and item.is_visible(), f"{label} missing local route {expected}")
+            if label in {"Решения", "Продукты"}:
+                actual = group.locator(".site-menu-group-links a").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
+                expected_routes = (["atom-energy.html", "electroenergetika.html", "industrial.html", "commercial.html",
+                                    "aviation-transport.html", "government.html", "financial.html", "auto-dealers.html",
+                                    "telephone-recording.html", "dispatcher-recording.html", "ip-telephony.html",
+                                    "selective-recording.html", "index.html"] if label == "Решения" else
+                                   ["phantom-catalog.html#telephone-recording", "phantom-boards.html", "phantom-cross.html",
+                                    "phantom-active.html", "https://granulex.ru/", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"])
+                require(actual == expected_routes, f"{label} routes: {actual}")
             if label == "Поддержка":
                 require(group.locator('a[href="support.html#generations"],a[href="support.html#contact"],a[href="faq.html"],a[href="certificates.html"],a[href="connection-schemes.html"]').count() == 5,
                         "Support category routes missing")
@@ -240,6 +251,8 @@ def inspect_nav(page, filename: str, width: int):
         require(labels == ["Решения", "Продукты", "Услуги", "Поддержка", "Компания"],
                 f"Mobile menu labels: {labels}")
         for label, route in [
+            ("Решения", "solutions.html"),
+            ("Продукты", "phantom-catalog.html"),
             ("Компания", "certificates.html"),
             ("Услуги", "services.html"),
             ("Поддержка", "support.html"),
@@ -249,6 +262,15 @@ def inspect_nav(page, filename: str, width: int):
             require(group.get_attribute("open") is not None, f"Mobile {label} did not open")
             require(group.locator(f'a[href="{route}"]').count() >= 1,
                     f"Mobile {label} missing {route}")
+            if label in {"Решения", "Продукты"}:
+                actual = group.locator(".site-menu-group-links a").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
+                expected_routes = (["atom-energy.html", "electroenergetika.html", "industrial.html", "commercial.html",
+                                    "aviation-transport.html", "government.html", "financial.html", "auto-dealers.html",
+                                    "telephone-recording.html", "dispatcher-recording.html", "ip-telephony.html",
+                                    "selective-recording.html", "index.html"] if label == "Решения" else
+                                   ["phantom-catalog.html#telephone-recording", "phantom-boards.html", "phantom-cross.html",
+                                    "phantom-active.html", "https://granulex.ru/", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"])
+                require(actual == expected_routes, f"{label} routes: {actual}")
             if label == "Поддержка":
                 require(group.locator('a[href="support.html#generations"],a[href="support.html#contact"],a[href="faq.html"],a[href="certificates.html"],a[href="connection-schemes.html"]').count() == 5,
                         "Support category routes missing")
@@ -714,8 +736,8 @@ def main():
                                             "Solutions hub must have one navigation strip immediately after hero")
                                     require(hub_nav.locator('a.solutions-switcher-label[href="solutions.html"]').count() == 1,
                                             "Solutions hub navigation center must link to solutions.html")
-                                    require(hub_nav.locator('a.solutions-switcher-neighbor--previous[href="aviation-transport.html"]').count() == 1,
-                                            "Solutions hub previous neighbour must be Aviation and Transport")
+                                    require(hub_nav.locator('a.solutions-switcher-neighbor--previous[href="index.html"]').count() == 1,
+                                            "Solutions hub previous neighbour must be CRM integration")
                                     require(hub_nav.locator('a.solutions-switcher-neighbor--next[href="atom-energy.html"]').count() == 1,
                                             "Solutions hub next neighbour must be Atomic Energy")
                                     require(hub_nav.evaluate("(el) => el.previousElementSibling?.matches('section.hero')"),

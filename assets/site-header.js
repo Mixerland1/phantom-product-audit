@@ -61,42 +61,50 @@
     ultra:page('09_Фантом_Ультра.html','phantom-ultra.html','phantom-ultra.html'),
     aviaton:page('11_Готовый_вариант_Авиатон.html','aviaton.html','aviaton.html')
   };
-  const solutions=[
-    {label:'Атомная энергетика',href:paths.atom},
-    {label:'Коммерческие предприятия',href:paths.commercial},
-    {label:'Промышленные предприятия',href:paths.industrial},
-    {label:'Автосалоны',href:paths.autoDealers},
-    {label:'Госструктуры',href:paths.government},
-    {label:'Финансовые организации',href:paths.financial},
-    {label:'Электроэнергетика',href:paths.electro},
-    {label:'Авиация и\u00a0транспорт',href:paths.aviation},
+  const solutionGroups=[
+    {title:'По\u00a0отраслям',items:[
+      {label:'Атомная энергетика',href:paths.atom},
+      {label:'Электроэнергетика',href:paths.electro},
+      {label:'Промышленные предприятия',href:paths.industrial},
+      {label:'Коммерческие предприятия',href:paths.commercial},
+      {label:'Авиация и\u00a0транспорт',href:paths.aviation},
+      {label:'Госструктуры',href:paths.government},
+      {label:'Финансовые организации',href:paths.financial},
+      {label:'Автосалоны',href:paths.autoDealers}
+    ]},
+    {title:'По\u00a0задачам',items:[
+      {label:'Запись телефонных переговоров',href:paths.telephone},
+      {label:'Запись диспетчерских переговоров',href:paths.dispatcher},
+      {label:'Запись IP\u2011телефонии',href:paths.ipTelephony},
+      {label:'Селективная запись',href:paths.selective},
+      {label:'Интеграция с\u00a01С:CRM',href:paths.crm}
+    ]}
   ];
-  const products=[
-    {label:'Запись телефонных переговоров',href:paths.telephone},
-    {label:'Запись диспетчерских переговоров',href:paths.dispatcher},
-    {label:'Запись IP-телефонии',href:paths.ipTelephony},
-    {label:'Селективная запись',href:paths.selective},
-    {label:'Системы записи Phantom',href:paths.catalog},
-    {label:'Интеграция Фантом и\u00a0CRM',href:paths.crm},
-    {label:'Схемы подключения МЦКРС «Фантом»',href:paths.schemes},
-    {label:'Phantom Cross 5.5',href:paths.cross}
+  const productGroups=[
+    {title:'Оборудование',items:[
+      {label:'Регистраторы Phantom',href:paths.catalog+'#telephone-recording'},
+      {label:'Интерфейсные платы',href:'phantom-boards.html'}
+    ]},
+    {title:'Программное обеспечение',items:[
+      {label:'Phantom Cross',href:paths.cross},
+      {label:'Phantom Active',href:'phantom-active.html'},
+      {label:'Granulex',href:'https://granulex.ru/'}
+    ]},
+    {title:'Специализированные комплексы',items:[
+      {label:'Станция записи',href:'stantsiya-zapisi.html'},
+      {label:'Авиатон',href:paths.aviaton},
+      {label:'PultEx',href:paths.pultex}
+    ]}
   ];
-  const productFooterLinks=[
-    {label:'Granulex',href:'https://granulex.ru/'},
-    {label:'PultEx',href:paths.pultex}
-  ];
+  const solutions=solutionGroups.flatMap(g=>g.items);
+  const products=productGroups.flatMap(g=>g.items);
   const cards=list=>list.map(item=>`<a class="site-menu-card" href="${item.href}">${item.label}<b aria-hidden="true">↗</b></a>`).join('');
-  const desktopMenu=(label,list,allHref,allLabel,edge=false,footerLinks=null)=>{
-    const footer=footerLinks
-      ?`<div class="site-menu-footer">${footerLinks.map(item=>`<a class="site-menu-all" href="${item.href}">${item.label}<b aria-hidden="true">→</b></a>`).join('')}</div>`
-      :`<a class="site-menu-all" href="${allHref}">${allLabel}<b aria-hidden="true">→</b></a>`;
-    return `<details class="site-menu${edge?' site-menu--edge':''}"><summary>${label}<i aria-hidden="true"></i></summary><section class="site-menu-panel"><div class="site-menu-list">${cards(list)}</div>${footer}</section></details>`;
+  const groupedCards=groups=>groups.map(g=>`<div class="site-menu-group"><div class="site-menu-group-title">${g.title}</div><div class="site-menu-group-links">${g.items.map(item=>`<a class="site-menu-card" href="${item.href}">${item.label}</a>`).join('')}</div></div>`).join('');
+  const desktopMenu=(label,list,allHref,allLabel,edge=false,groups=null,single=false)=>{
+    return `<details class="site-menu${edge?' site-menu--edge':''}"><summary>${label}<i aria-hidden="true"></i></summary><section class="site-menu-panel${groups?' site-menu-panel--grouped site-menu-panel--'+groups.length:''}${single?' site-menu-panel--single':''}"><div class="site-menu-list${groups?' site-menu-list--grouped':''}">${groups?groupedCards(groups):cards(list)}</div><a class="site-menu-all" href="${allHref}">${allLabel}<b aria-hidden="true">→</b></a></section></details>`;
   };
-  const mobileMenu=(label,list,allHref,allLabel,footerLinks=null)=>{
-    const footer=footerLinks
-      ?`<div class="site-mobile-footer">${footerLinks.map(item=>`<a class="site-mobile-all" href="${item.href}">${item.label}</a>`).join('')}</div>`
-      :`<a class="site-mobile-all" href="${allHref}">${allLabel}</a>`;
-    return `<details class="site-mobile-group"><summary>${label}<i aria-hidden="true"></i></summary><div>${cards(list)}${footer}</div></details>`;
+  const mobileMenu=(label,list,allHref,allLabel,groups=null)=>{
+    return `<details class="site-mobile-group"><summary>${label}<i aria-hidden="true"></i></summary><div${groups?' class="site-mobile-grouped"':''}>${groups?groupedCards(groups):cards(list)}<a class="site-mobile-all" href="${allHref}">${allLabel}</a></div></details>`;
   };
   const services=[
     {label:'Индивидуальная разработка',href:paths.personal},
@@ -130,7 +138,7 @@
   const articlesLink=`<a href="${paths.articles}"${isArticlesPage?' aria-current="page"':''}>Статьи</a>`;
   const contactLink=`<a href="${paths.contacts}"${isContactsPage?' aria-current="page"':''}>Контакты</a>`;
   const isSupportHub=/\/support\.html$/.test(pathname);
-  const isSupportChild=/\/(?:support-[a-z0-9-]+|faq)\.html$/.test(pathname);
+  const isSupportChild=/\/(?:support-[a-z0-9-]+|faq|connection-schemes)\.html$/.test(pathname);
   const supportItems=[
     {label:'Документация по продуктам',href:paths.support+'#generations'},
     {label:'Обращение в поддержку',href:paths.support+'#contact'},
@@ -138,8 +146,8 @@
     {label:'Сертификаты и лицензии',href:paths.certificates},
     {label:'Схемы подключения',href:paths.schemes}
   ];
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${desktopMenu('Продукты',products,paths.catalog,'Системы записи Phantom',false,productFooterLinks)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Поддержка',supportItems,paths.support,'Техническая поддержка',true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${mobileMenu('Продукты',products,paths.catalog,'Системы записи Phantom',productFooterLinks)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Поддержка',supportItems,paths.support,'Техническая поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
+  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Поддержка',supportItems,paths.support,'Техническая поддержка',true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Поддержка',supportItems,paths.support,'Техническая поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';
@@ -152,7 +160,7 @@
   const isSolutionsHub=/\/solutions\.html$/.test(currentPath);
   const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|certificates|requisites|partners|rewards|history|reviews)\.html$/.test(currentPath);
   const isServicesHub=/\/services\.html$/.test(currentPath);
-  const currentGroup=isCompanyLegalPage?4:((isSupportHub||isSupportChild)?3:(isTechnicalSubpage?1:((isServicesHub||services.some(isCurrent))?2:((isSolutionsHub||solutions.some(isCurrent))?0:((products.some(isCurrent)||productFooterLinks.some(isCurrent))?1:-1)))));
+  const currentGroup=isCompanyLegalPage?4:((isSupportHub||isSupportChild)?3:(isTechnicalSubpage?1:((isServicesHub||services.some(isCurrent))?2:((isSolutionsHub||solutions.some(isCurrent))?0:((products.some(isCurrent)||/\/(?:phantom-(?:catalog|pro-level-[56]|pc-2|ultra|micro)|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1)))));
   if(currentGroup>=0){
     const desktopGroups=header.querySelectorAll('.site-menu');
     const mobileGroups=header.querySelectorAll('.site-mobile-group');
@@ -233,6 +241,19 @@
     .site-header .site-menu--edge .site-menu-panel{left:auto;right:-16px}
     .site-header .site-menu-panel{position:absolute;top:calc(var(--site-header-height) - 4px);left:-16px;width:396px;padding:12px 14px 15px;border:1px solid var(--line);border-radius:12px;background:var(--paper);box-shadow:0 18px 42px #12203620}
     .site-header .site-menu-list{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+    .site-header .site-menu-panel--grouped{width:min(540px,calc(100vw - 32px));max-height:calc(100dvh - var(--site-header-height) - 12px);overflow-y:auto;overscroll-behavior:contain}
+    .site-header .site-menu-panel--3{width:min(580px,calc(100vw - 32px))}
+    .site-header .site-menu-list--grouped{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .site-header .site-menu-panel--3 .site-menu-list--grouped{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .site-header .site-menu-group{min-width:0}
+    .site-header .site-menu-group-title{padding:7px 8px;color:var(--muted);font-size:12px;font-weight:650;line-height:1.35}
+    .site-header .site-menu-group-links{display:grid;gap:2px}
+    .site-header .site-menu-group-links .site-menu-card{min-height:32px;padding:7px 8px;font-weight:500;overflow-wrap:anywhere}
+    .site-header .site-menu-panel--single{width:min(312px,calc(100vw - 32px))}
+    .site-header .site-menu-panel--single .site-menu-list{grid-template-columns:1fr}
+    .site-header .site-menu-panel--single .site-menu-card{min-height:39px}
+    .site-header .site-menu-panel--single .site-menu-all{padding:12px 8px 3px;font-size:13px}
+    @media(min-width:1081px){.site-header .site-nav>.site-menu:nth-child(2) .site-menu-panel--grouped{left:50%;transform:translateX(-42%)}}
     .site-header .site-menu-card{position:relative;display:flex;align-items:center;min-height:46px;padding:9px 27px 9px 10px;border:1px solid transparent;border-radius:8px;color:var(--ink);font-size:12.5px;font-weight:600;line-height:1.25;text-decoration:none;transition:border-color .18s,background .18s,color .18s}
     .site-header .site-menu-card b{position:absolute;right:10px;color:var(--red);font-size:13px}
     .site-header .site-menu-card:hover,.site-header .site-menu-card:focus-visible{border-color:var(--line);background:var(--soft);color:var(--red);outline:none}
@@ -259,6 +280,10 @@
       .site-header .site-mobile-popover{position:absolute;top:44px;right:0;display:grid;min-width:min(336px,calc(100vw - 32px));max-height:calc(100vh - var(--site-header-height) - 12px);max-height:calc(100dvh - var(--site-header-height) - 12px);overflow-y:auto;overscroll-behavior:contain;padding:6px;border:1px solid var(--line);border-radius:10px;background:var(--paper);box-shadow:0 18px 42px #12203624}.site-header .site-mobile-popover>a{display:block;padding:10px 11px;border-radius:6px;color:var(--ink);font-size:13px;font-weight:600;text-decoration:none}.site-header .site-mobile-popover>a:hover,.site-header .site-mobile-popover>a:focus-visible{background:var(--soft);color:var(--red);outline:none}
       .site-header .site-mobile-group{border-bottom:1px solid var(--line)}.site-header .site-mobile-group:last-of-type{border-bottom:0}.site-header .site-mobile-group summary{display:flex;align-items:center;justify-content:space-between;padding:10px 11px;color:var(--ink);font-size:13px;font-weight:650;cursor:pointer;list-style:none}.site-header .site-mobile-group--current>summary{color:var(--red)}.site-header .site-mobile-group summary::-webkit-details-marker{display:none}.site-header .site-mobile-group summary:before,.site-header .site-mobile-group summary:after{content:none!important}.site-header .site-mobile-group summary i{width:6px;height:6px;border-right:1.4px solid currentColor;border-bottom:1.4px solid currentColor;transform:translateY(-2px) rotate(45deg)}.site-header .site-mobile-group[open] summary i{transform:translateY(2px) rotate(225deg)}
       .site-header .site-mobile-group>div{display:grid;gap:3px;padding:0 5px 8px}.site-header .site-mobile-group .site-menu-card{min-height:0;padding:8px 26px 8px 8px;font-size:12.5px}.site-header .site-mobile-group .site-menu-card b{right:8px}.site-header .site-mobile-all{padding:8px;color:var(--red);font-size:11.5px;font-weight:700;text-decoration:none}
+      .site-header .site-mobile-grouped .site-menu-group+.site-menu-group{border-top:1px solid var(--line);margin-top:5px;padding-top:5px}
+      .site-header .site-mobile-grouped .site-menu-group-title{padding:7px 8px 3px}
+      .site-header .site-mobile-grouped .site-menu-group-links .site-menu-card{padding:8px;min-height:36px}
+      .site-header .site-mobile-grouped .site-mobile-all{border-top:1px solid var(--line);margin-top:5px;padding:11px 8px;font-size:12.5px}
       .site-header .site-mobile-footer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:6px;padding-top:8px;border-top:1px solid var(--line)}
       .site-header .site-mobile-footer .site-mobile-all{display:block;padding:10px 8px;border-radius:6px;background:var(--soft);color:var(--ink);text-align:center}
       .site-header .site-mobile-footer .site-mobile-all:hover,.site-header .site-mobile-footer .site-mobile-all:focus-visible{color:var(--red);outline:2px solid var(--red);outline-offset:1px}
