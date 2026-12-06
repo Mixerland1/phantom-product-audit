@@ -147,7 +147,7 @@ def inspect_active_underline_hover(page, filename: str, width: int):
         active = page.locator('.site-nav > a[href="news.html"][aria-current="page"]')
         other = page.locator(".site-nav > details.site-menu").nth(1).locator("summary")
     elif filename in {"faq.html", "support.html"}:
-        active = page.locator('.site-nav > a[href="support.html"][aria-current="page"], .site-nav > a[href="support.html"][data-section-current="true"]')
+        active = page.locator(".site-nav > details.site-menu--current > summary")
         other = page.locator('.site-nav > a[href="news.html"]')
     else:
         active = page.locator(".site-nav > details.site-menu--current > summary")
@@ -197,16 +197,14 @@ def inspect_nav(page, filename: str, width: int):
                 "Contacts must be a visible top-level desktop menu link")
         require(page.locator('.site-nav > a[href="contacts.html"]').is_visible(),
                 "Desktop Contacts link is hidden")
-        support = page.locator('.site-nav > a[href="support.html"]')
-        require(support.count() == 1 and support.is_visible() and support.inner_text().strip() == "Поддержка",
-                "Support must be one direct desktop link")
         groups = page.locator(".site-nav details.site-menu")
         labels = [group.locator("summary").inner_text().strip() for group in groups.all()]
-        require(labels == ["Решения", "Продукты", "Услуги", "Компания"],
+        require(labels == ["Решения", "Продукты", "Услуги", "Поддержка", "Компания"],
                 f"Desktop menu labels: {labels}")
         for label, expected in [
             ("Компания", "certificates.html"),
             ("Услуги", "services.html"),
+            ("Поддержка", "support.html"),
         ]:
             idx = labels.index(label)
             group = groups.nth(idx)
@@ -216,6 +214,11 @@ def inspect_nav(page, filename: str, width: int):
             if expected == "services.html":
                 item = group.locator('.site-menu-all[href="services.html"]')
             require(item.count() == 1 and item.is_visible(), f"{label} missing local route {expected}")
+            if label == "Поддержка":
+                require(group.locator('a[href="support.html#generations"],a[href="support.html#contact"],a[href="faq.html"],a[href="certificates.html"],a[href="connection-schemes.html"]').count() == 5,
+                        "Support category routes missing")
+                require(group.locator('a[href="support.html"]').inner_text().strip().startswith("Техническая поддержка"),
+                        "Support hub label mismatch")
             if label == "Компания":
                 require(group.locator('a[href="contacts.html"]').count() == 1,
                         "Company desktop dropdown has no Contacts link")
@@ -232,22 +235,25 @@ def inspect_nav(page, filename: str, width: int):
                 "Mobile Contacts direct link missing")
         require(mobile.locator('nav.site-mobile-popover > a[href="contacts.html"]').is_visible(),
                 "Mobile Contacts direct link is hidden")
-        support = mobile.locator('nav.site-mobile-popover > a[href="support.html"]')
-        require(support.count() == 1 and support.is_visible() and support.inner_text().strip() == "Поддержка",
-                "Support must be one direct mobile link")
         groups = mobile.locator("details.site-mobile-group")
         labels = [group.locator("summary").inner_text().strip() for group in groups.all()]
-        require(labels == ["Решения", "Продукты", "Услуги", "Компания"],
+        require(labels == ["Решения", "Продукты", "Услуги", "Поддержка", "Компания"],
                 f"Mobile menu labels: {labels}")
         for label, route in [
             ("Компания", "certificates.html"),
             ("Услуги", "services.html"),
+            ("Поддержка", "support.html"),
         ]:
             group = groups.nth(labels.index(label))
             group.locator("summary").click()
             require(group.get_attribute("open") is not None, f"Mobile {label} did not open")
             require(group.locator(f'a[href="{route}"]').count() >= 1,
                     f"Mobile {label} missing {route}")
+            if label == "Поддержка":
+                require(group.locator('a[href="support.html#generations"],a[href="support.html#contact"],a[href="faq.html"],a[href="certificates.html"],a[href="connection-schemes.html"]').count() == 5,
+                        "Support category routes missing")
+                require(group.locator('a[href="support.html"]').inner_text().strip().startswith("Техническая поддержка"),
+                        "Support hub label mismatch")
             if label == "Компания":
                 require(group.locator('a[href="contacts.html"]').count() == 1,
                         "Company mobile dropdown has no Contacts link")

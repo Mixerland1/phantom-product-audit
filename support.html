@@ -95,8 +95,11 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
 .support-hub .support-certificate-grid .support-faq-link{min-height:84px;gap:8px;justify-content:space-between}
 @media(max-width:600px){.support-hub .support-certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}.support-hub .support-certificate-grid>a,.support-hub .support-certificate-grid>a:nth-last-child(-n+2){grid-column:auto}.support-hub .support-certificate-grid>a:last-child{grid-column:1/-1}}
 @media(max-width:360px){.support-hub .support-certificate-grid{grid-template-columns:1fr}}
-.support-hub .support-service-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
-@media(max-width:600px){.support-hub .support-field-grid,.support-hub .support-service-links{grid-template-columns:1fr}.support-hub .support-field :is(input,textarea,select){font-size:16px}.support-hub .support-submit{align-items:flex-start;flex-direction:column}.support-hub .support-submit button{width:100%}}
+@media(max-width:600px){.support-hub .support-field-grid{grid-template-columns:1fr}.support-hub .support-field :is(input,textarea,select){font-size:16px}.support-hub .support-submit{align-items:flex-start;flex-direction:column}.support-hub .support-submit button{width:100%}}
+.support-hub .support-heading-link{color:inherit;text-decoration:none;transition:color .18s ease}
+.support-hub .support-heading-link:hover,.support-hub .support-heading-link:focus-visible{color:var(--support-accent)}
+.support-hub .support-schemes-link{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin-top:8px;color:var(--support-accent);font-weight:650;font-size:14px;text-decoration:none}
+.support-hub .support-schemes-link:hover{text-decoration:underline;text-underline-offset:3px}
 </style></head><body><header class="header"></header><main class="support-hub">
   <section class="hero support-hero">
     <div class="wrap hero-in">
@@ -130,6 +133,7 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
           <a class="support-product" id="phantom-ultra" href="support-phantom-ultra.html"><strong>Phantom Ultra</strong><span>Руководство и&nbsp;инструкция</span><span class="support-arrow" aria-hidden="true">→</span></a>
           <a class="support-product" id="station-recording" href="support-stantsiya-zapisi.html"><strong>Станция записи</strong><span>ТУ и&nbsp;руководство</span><span class="support-arrow" aria-hidden="true">→</span></a>
         </div>
+        <a class="support-schemes-link" href="connection-schemes.html">Схемы подключения <span aria-hidden="true">→</span></a>
       </nav>
     </div>
   </section>
@@ -193,7 +197,7 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
   </section>
   <section class="support-section" id="faq">
     <div class="wrap">
-      <h2>Частые вопросы</h2>
+      <h2><a class="support-heading-link" href="faq.html">Частые вопросы</a></h2>
       <p class="support-intro">Ответы по&nbsp;установке, эксплуатации и&nbsp;совместимости Phantom. Совместимость зависит от&nbsp;типа линий, модели и&nbsp;версии АТС и&nbsp;способа записи. Для&nbsp;нового проекта подтвердите её по&nbsp;документации или&nbsp;результатам тестирования.</p>
       <div class="support-faq-grid">
         <a class="support-faq-link" id="faq-general" href="faq.html#general"><strong>Общие вопросы</strong><span>Назначение и&nbsp;возможности системы <span aria-hidden="true">→</span></span></a>
@@ -205,7 +209,7 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
   </section>
   <section class="support-section white" id="certificates">
     <div class="wrap">
-      <h2>Сертификаты и&nbsp;лицензии</h2>
+      <h2><a class="support-heading-link" href="certificates.html">Сертификаты и&nbsp;лицензии</a></h2>
       <nav class="support-certificate-grid" aria-label="Категории официальных документов">
         <a class="support-faq-link" href="certificates.html#rosseti"><strong>Аттестация ПАО&nbsp;«Россети»</strong><span aria-hidden="true">→</span></a>
         <a class="support-faq-link" href="certificates.html#minprom"><strong>Сертификаты</strong><span aria-hidden="true">→</span></a>
@@ -215,16 +219,6 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
       </nav>
     </div>
   </section>
-  <section class="support-section" id="resources">
-    <div class="wrap">
-      <h2>Дополнительные услуги</h2>
-      <div class="support-service-links">
-        <a class="support-faq-link" href="modernization.html"><strong>Комплексная модернизация</strong><span>Изменение оборудования и&nbsp;архитектуры системы →</span></a>
-        <a class="support-faq-link" href="training.html"><strong>Обучение</strong><span>Установка, настройка и&nbsp;работа с&nbsp;Phantom →</span></a>
-        <a class="support-faq-link" href="personal-solutions.html"><strong>Персональные решения</strong><span>Новые функции и&nbsp;интеграции →</span></a>
-      </div>
-    </div>
-  </section>
-</main><footer class="footer" aria-label="Контакты компании"></footer><script src="assets/footer-next.js?v=20261124-footer-local-v3"></script><script src="assets/site-header.js?v=20261206-support-link"></script><script src="assets/support-search.js?v=20261206-1" defer></script>
+</main><footer class="footer" aria-label="Контакты компании"></footer><script src="assets/footer-next.js?v=20261206-service-label"></script><script src="assets/site-header.js?v=20261206-support-categories"></script><script src="assets/support-search.js?v=20261206-1" defer></script>
 <script src="assets/support-request.js?v=20261206-1" defer></script>
 </body></html>

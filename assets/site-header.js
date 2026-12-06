@@ -99,11 +99,11 @@
     return `<details class="site-mobile-group"><summary>${label}<i aria-hidden="true"></i></summary><div>${cards(list)}${footer}</div></details>`;
   };
   const services=[
-    {label:'Персональные решения',href:paths.personal},
+    {label:'Индивидуальная разработка',href:paths.personal},
     {label:'Комплексная модернизация',href:paths.modernization},
     {label:'Обучение',href:paths.training}
   ];
-  // Support is a direct route; all documentation and FAQ links live on its hub.
+  // Support exposes five task categories and a single hub overview link.
   // Migrate company pages individually; keep future pages on official URLs until completed.
   const companyItems=[
     {label:'Наши клиенты',href:paths.clients},
@@ -131,9 +131,15 @@
   const contactLink=`<a href="${paths.contacts}"${isContactsPage?' aria-current="page"':''}>Контакты</a>`;
   const isSupportHub=/\/support\.html$/.test(pathname);
   const isSupportChild=/\/(?:support-[a-z0-9-]+|faq)\.html$/.test(pathname);
-  const supportLink=`<a href="${paths.support}"${isSupportHub?' aria-current="page"':(isSupportChild?' data-section-current="true"':'')}>Поддержка</a>`;
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${desktopMenu('Продукты',products,paths.catalog,'Системы записи Phantom',false,productFooterLinks)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${supportLink}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${mobileMenu('Продукты',products,paths.catalog,'Системы записи Phantom',productFooterLinks)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${supportLink}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
+  const supportItems=[
+    {label:'Документация по продуктам',href:paths.support+'#generations'},
+    {label:'Обращение в поддержку',href:paths.support+'#contact'},
+    {label:'Частые вопросы',href:'faq.html'},
+    {label:'Сертификаты и лицензии',href:paths.certificates},
+    {label:'Схемы подключения',href:paths.schemes}
+  ];
+  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${desktopMenu('Продукты',products,paths.catalog,'Системы записи Phantom',false,productFooterLinks)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Поддержка',supportItems,paths.support,'Техническая поддержка',true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения Phantom')}${mobileMenu('Продукты',products,paths.catalog,'Системы записи Phantom',productFooterLinks)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Поддержка',supportItems,paths.support,'Техническая поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';
@@ -146,7 +152,7 @@
   const isSolutionsHub=/\/solutions\.html$/.test(currentPath);
   const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|certificates|requisites|partners|rewards|history|reviews)\.html$/.test(currentPath);
   const isServicesHub=/\/services\.html$/.test(currentPath);
-  const currentGroup=isCompanyLegalPage?3:(isTechnicalSubpage?1:((isServicesHub||services.some(isCurrent))?2:((isSolutionsHub||solutions.some(isCurrent))?0:((products.some(isCurrent)||productFooterLinks.some(isCurrent))?1:-1))));
+  const currentGroup=isCompanyLegalPage?4:((isSupportHub||isSupportChild)?3:(isTechnicalSubpage?1:((isServicesHub||services.some(isCurrent))?2:((isSolutionsHub||solutions.some(isCurrent))?0:((products.some(isCurrent)||productFooterLinks.some(isCurrent))?1:-1)))));
   if(currentGroup>=0){
     const desktopGroups=header.querySelectorAll('.site-menu');
     const mobileGroups=header.querySelectorAll('.site-mobile-group');
