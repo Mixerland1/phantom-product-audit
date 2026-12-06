@@ -3,42 +3,58 @@
   "page": "support.html",
   "benchmark": [
     {
-      "id": "axis",
-      "url": "https://www.axis.com/support",
-      "host": "axis.com",
-      "why": "Product documentation and support navigation",
+      "id": "cisco",
+      "url": "https://www.cisco.com/c/en/us/support/index.html",
+      "host": "cisco.com",
+      "why": "Enterprise technical support hub: documentation, downloads and support entry",
       "asset_hosts": [
         "fonts.googleapis.com",
-        "fonts.gstatic.com"
+        "fonts.gstatic.com",
+        "cisco.com"
       ]
     },
     {
-      "id": "motorola",
-      "url": "https://support.motorolasolutions.com/s/support-search?language=en_US",
-      "host": "support.motorolasolutions.com",
-      "why": "Technical support knowledge search and documents",
+      "id": "yeastar",
+      "url": "https://support.yeastar.com/hc/en-us",
+      "host": "support.yeastar.com",
+      "why": "Communications vendor knowledge base and support requests",
       "asset_hosts": [
-        "motorolasolutions.com",
+        "theme.zdassets.com",
+        "static.zdassets.com",
         "fonts.googleapis.com",
-        "fonts.gstatic.com"
+        "fonts.gstatic.com",
+        "yeastar.com"
       ]
     },
     {
-      "id": "genetec",
-      "url": "https://www.genetec.com/support/technical-assistance",
-      "host": "genetec.com",
-      "why": "B2B recording and security technical assistance hub",
+      "id": "audiocodes",
+      "url": "https://www.audiocodes.com/customer-self-service-knowledge-base",
+      "host": "audiocodes.com",
+      "why": "Technical guides, video, firmware and support navigation for telephony",
       "asset_hosts": [
         "fonts.googleapis.com",
-        "fonts.gstatic.com"
+        "fonts.gstatic.com",
+        "audiocodes.com"
       ]
     },
     {
-      "id": "motorola-hub",
-      "url": "https://www.motorolasolutions.com/en_xu/managed-support-services/customer-hub.html",
-      "host": "motorolasolutions.com",
-      "why": "Support workflows and documentation",
+      "id": "3cx",
+      "url": "https://www.3cx.com/docs/",
+      "host": "3cx.com",
+      "why": "Public product documentation and technical troubleshooting navigation",
       "asset_hosts": [
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "3cx.com"
+      ]
+    },
+    {
+      "id": "yeastar-docs",
+      "url": "https://help.yeastar.com/en/",
+      "host": "help.yeastar.com",
+      "why": "Product documentation entry in a B2B telecom knowledge hub",
+      "asset_hosts": [
+        "yeastar.com",
         "fonts.googleapis.com",
         "fonts.gstatic.com"
       ]
