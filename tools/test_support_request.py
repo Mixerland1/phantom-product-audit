@@ -1,6 +1,7 @@
 """Read-only browser test of support request. No mail or server submissions."""
 import hashlib
 import json
+import subprocess
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -11,6 +12,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "qa-artifacts"
 OUT.mkdir(exist_ok=True)
+subprocess.run(["node",str(ROOT/"tools/build_support_search_index.mjs"),"--check"],cwd=ROOT,check=True)
 for entry in json.loads((ROOT / "docs/page-audits/support/visual-assets-20261206.json").read_text(encoding="utf-8")):
     raw = (ROOT / entry["path"]).read_bytes()
     assert len(raw) == entry["bytes"] and hashlib.sha256(raw).hexdigest() == entry["sha256"], entry["path"]
@@ -88,7 +90,7 @@ try:
                     if href.startswith("faq.html#"):
                         target=page.locator("#faq-update-version")
                         assert target.get_attribute("open") is not None
-                        assert target.locator("summary").evaluate("e=>document.activeElement===e")
+                        page.wait_for_function("document.activeElement === document.querySelector(\'#faq-update-version summary\')")
                         assert target.locator(".faq-answer").is_visible()
                         assert target.locator("summary").evaluate("""e=>{
                             const nav=document.querySelector(".support-context-switcher");
@@ -103,8 +105,7 @@ try:
                     for item in [x for x in data["items"] if x["kind"]=="faq"]:
                         page.goto(base+item["href"])
                         target=page.locator("#"+item["href"].split("#")[1])
-                        assert target.get_attribute("open") is not None,item
-                        assert target.locator("summary").evaluate("e=>document.activeElement===e"),item
+                        page.wait_for_function("id=>document.getElementById(id)?.open && document.activeElement===document.getElementById(id).querySelector(\'summary\')",arg=item["href"].split("#")[1])
                         assert target.locator(".faq-answer").is_visible(),item
                     assert len({x["href"] for x in data["items"] if x["kind"]=="faq"})==39
                 page.goto(base+"support.html")
