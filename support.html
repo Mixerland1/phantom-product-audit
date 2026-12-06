@@ -89,10 +89,13 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
 .support-hub .support-consent-links a{display:inline-block;padding-block:5px;text-underline-offset:3px}
 .support-hub .support-submit{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .support-hub .support-submit .support-field-note{margin:0}
-.support-hub .support-certificates{display:flex;align-items:center;justify-content:space-between;gap:24px}
-.support-hub .support-certificates>a{flex-shrink:0;gap:10px}
+.support-hub .support-certificate-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:24px}
+.support-hub .support-certificate-grid .support-faq-link{min-height:84px;gap:8px;justify-content:space-between}
+@media(max-width:900px){.support-hub .support-certificate-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.support-hub .support-certificate-grid>a{grid-column:span 2}.support-hub .support-certificate-grid>a:nth-last-child(-n+2){grid-column:span 3}}
+@media(max-width:600px){.support-hub .support-certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}.support-hub .support-certificate-grid>a,.support-hub .support-certificate-grid>a:nth-last-child(-n+2){grid-column:auto}.support-hub .support-certificate-grid>a:last-child{grid-column:1/-1}}
+@media(max-width:360px){.support-hub .support-certificate-grid{grid-template-columns:1fr}}
 .support-hub .support-service-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
-@media(max-width:600px){.support-hub .support-field-grid,.support-hub .support-service-links{grid-template-columns:1fr}.support-hub .support-field :is(input,textarea,select){font-size:16px}.support-hub .support-certificates{flex-direction:column;align-items:flex-start}.support-hub .support-submit{align-items:flex-start;flex-direction:column}.support-hub .support-submit button{width:100%}}
+@media(max-width:600px){.support-hub .support-field-grid,.support-hub .support-service-links{grid-template-columns:1fr}.support-hub .support-field :is(input,textarea,select){font-size:16px}.support-hub .support-submit{align-items:flex-start;flex-direction:column}.support-hub .support-submit button{width:100%}}
 </style></head><body><header class="header"></header><main class="support-hub">
   <section class="hero support-hero">
     <div class="wrap hero-in">
@@ -200,9 +203,15 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
     </div>
   </section>
   <section class="support-section white" id="certificates">
-    <div class="wrap support-certificates">
-      <div><h2>Сертификаты и&nbsp;лицензии</h2><p class="support-intro">Официальные документы МДИС по&nbsp;продуктам и&nbsp;компании.</p></div>
-      <a class="support-button secondary" href="certificates.html">Сертификаты и&nbsp;лицензии <span aria-hidden="true">→</span></a>
+    <div class="wrap">
+      <h2>Сертификаты и&nbsp;лицензии</h2>
+      <nav class="support-certificate-grid" aria-label="Категории официальных документов">
+        <a class="support-faq-link" href="certificates.html#rosseti"><strong>Аттестация ПАО&nbsp;«Россети»</strong><span aria-hidden="true">→</span></a>
+        <a class="support-faq-link" href="certificates.html#minprom"><strong>Сертификаты</strong><span aria-hidden="true">→</span></a>
+        <a class="support-faq-link" href="certificates.html#software-registration"><strong>Патенты</strong><span aria-hidden="true">→</span></a>
+        <a class="support-faq-link" href="certificates.html#licenses"><strong>Лицензии</strong><span aria-hidden="true">→</span></a>
+        <a class="support-faq-link" href="rewards.html#diplomas"><strong>Дипломы</strong><span aria-hidden="true">→</span></a>
+      </nav>
     </div>
   </section>
   <section class="support-section" id="resources">
