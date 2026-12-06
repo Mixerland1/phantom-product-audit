@@ -420,37 +420,97 @@
           "git_blob_sha": "c1e8ecd75945321db3b240beb581396d86492ad9"
         }
       ]
+    },
+    {
+      "id": "news-minprom-g20261206-owner",
+      "created_at": "2026-12-06",
+      "derived_from": "news-minprom-g02",
+      "prompt_summary": "Перерисована стилизованная государственная символика на табличке; соответствие официальному оригиналу не подтверждено. Не официальный документ.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "documentary_metaphor",
+        "environment": "archive_room",
+        "main_subject": "index_card_and_hand",
+        "secondary_subjects": [
+          "filing_cabinet",
+          "index_cards",
+          "registry_nameplate",
+          "stylized_emblem",
+          "blurred_russian_flag"
+        ],
+        "metaphor": "inclusion_in_catalog",
+        "composition": "depth_of_card_rows",
+        "camera_angle": "low_oblique",
+        "shot_scale": "close",
+        "lighting": "cool_natural",
+        "palette": "cool_blue_gray_red",
+        "logo_placement": "editorial_brand_on_card_and_stylized_emblem_on_nameplate",
+        "logo_entities": [
+          "МДИС (generated)",
+          "Фантом (надпись)",
+          "Герб РФ (стилизованная генерация, не верифицирован)"
+        ],
+        "visual_formula": "Перерисована стилизованная государственная символика на табличке; соответствие официальному оригиналу не подтверждено. Не официальный документ."
+      },
+      "result_locator_if_verified": {
+        "generation_id": "7f93b2da-eca3-4511-b414-ed0cf78adbf3",
+        "conversation_file_id": "file_0000000082f4821089ede14eff57b814",
+        "github_asset": "assets/news/minprom.webp"
+      },
+      "review": {
+        "owner_acceptance": true,
+        "decision": "approved_for_preview_remote_blob_verified",
+        "reviewed_at": "2026-12-06",
+        "owner_feedback": "ок давай задание кодексу их подставить",
+        "visual_observation": "Перерисована стилизованная государственная символика на табличке; соответствие официальному оригиналу не подтверждено. Не официальный документ.",
+        "logo_qa": "OWNER_ACCEPTED_PREVIEW_REFERENCE_BASED_NOT_PIXEL_EXACT",
+        "technical_check": "WebP 1600×900, 157378 bytes, SHA-256 ca25202ef6c4231fa54670db6bdbc6fd41c59ed75a8aeb73860f82bbacf3c7cc, Git blob 79c4c2363eb7775a22ba6950fcf7e6985b63fe1f verified against archive and remote tree at 3dbee8b7a8be487acbcc847ec56cc544880cf114."
+      },
+      "logos": [
+        {
+          "entity": "МДИС (generated)",
+          "accuracy_status": "NOT_VERIFIED_PIXEL_EXACT",
+          "rights_status": "RIGHTS_REVIEW"
+        },
+        {
+          "entity": "Фантом (надпись)",
+          "accuracy_status": "NOT_VERIFIED_PIXEL_EXACT",
+          "rights_status": "RIGHTS_REVIEW"
+        },
+        {
+          "entity": "Герб РФ (стилизованная генерация, не верифицирован)",
+          "accuracy_status": "NOT_VERIFIED_PIXEL_EXACT",
+          "rights_status": "RIGHTS_REVIEW"
+        }
+      ]
     }
   ],
   "approved_asset": {
     "path": "assets/news/minprom.webp",
-    "git_blob_sha": "63829c5e91b84a17328cedf091313572e2b0bc38",
-    "sha256_if_available": "d0ce5ce243fbff8aa6a7d145f75e892e2965026c3d35d5c25798d2f472509ae6",
+    "git_blob_sha": "79c4c2363eb7775a22ba6950fcf7e6985b63fe1f",
+    "sha256_if_available": "ca25202ef6c4231fa54670db6bdbc6fd41c59ed75a8aeb73860f82bbacf3c7cc",
     "width": 1600,
     "height": 900,
-    "byte_size": 153140,
+    "byte_size": 157378,
     "format": "webp",
     "alt": "Иллюстрация внесения комплекса «Фантом» в реестр российской промышленной продукции",
     "derivative_paths": [],
     "owner_acceptance": {
-      "date": "2026-12-04",
-      "generation_id": "news-minprom-g02",
+      "date": "2026-12-06",
+      "generation_id": "news-minprom-g20261206-owner",
       "accepted": true,
-      "source_file_id": "file_000000002398821097e0b2fa25213941"
+      "source_file_id": "file_0000000082f4821089ede14eff57b814"
     },
     "transfer_status": "remote_blob_verified",
     "source_original": {
-      "filename": "Фантом в реестре российской продукции.webp",
-      "width": 1672,
-      "height": 941,
-      "byte_size": 101930,
-      "sha256": "27bc652615b473ef83eee6524f1160b93fa938b443f871a91fa70c6cb8ca484e"
+      "filename": "реестр_промышленной_продукции_и_фантом.png",
+      "source_file_id": "file_0000000082f4821089ede14eff57b814"
     },
-    "note": "Утверждённый владельцем вариант с текстом и стилизованной государственной символикой; исключение только для этой иллюстрации. Подлинность знаков не подтверждена; при публикации указать иллюстративность вне изображения, не представлять как официальный документ. Бинарная передача в GitHub не выполнена: контейнер не разрешает DNS github.com/api.github.com, файловый мост не отдаёт байты для create_blob.",
-    "accepted_generation": "news-minprom-g02",
-    "verified_at": "2026-12-05",
-    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
-    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+    "local_master_filename": "minprom.webp",
+    "note": "Перерисована стилизованная государственная символика на табличке; соответствие официальному оригиналу не подтверждено. Не официальный документ. Иллюстрация к новости, не документальная фотография; права и точность знаков подлежат отдельной проверке до production.",
+    "accepted_generation": "news-minprom-g20261206-owner",
+    "verified_at": "2026-12-06",
+    "verified_at_commit": "3dbee8b7a8be487acbcc847ec56cc544880cf114",
+    "verification_method": "Archive WebP dimensions, SHA-256 and Git blob SHA computed independently; remote Git tree blob SHA and byte size matched exact inventory"
   },
   "similarity_review": {
     "prior_selected_count": 1,
@@ -559,7 +619,7 @@
     ],
     "conclusion": "Все пять различаются; не повторяют ASR (монитор с волной и расшифровкой, гарнитура). Не использовать поддельный реестр, печать, герб, сертификат или неподтверждённую модель оборудования."
   },
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "correction": {
     "status": "superseded_by_owner_selection",
     "instruction": "Сохранить концепцию картотеки: одна карточка одинакового формата с остальными, рука вставляет её в ряд. Только оригинальный знак Phantom из assets/logos/phantom-black.svg, без МДИС, герба, флага, надписей и вымышленных реквизитов. Генерация чистой сцены, точное наложение SVG.",
@@ -570,39 +630,51 @@
     "selected_at": "2026-12-04",
     "result_generation_id": "news-minprom-g03"
   },
-  "pending_asset": {
-    "path": "assets/news/minprom.webp",
-    "git_blob_sha": null,
-    "sha256_if_available": "d0ce5ce243fbff8aa6a7d145f75e892e2965026c3d35d5c25798d2f472509ae6",
-    "width": 1600,
-    "height": 900,
-    "byte_size": 153140,
-    "format": "webp",
-    "alt": "Иллюстрация внесения комплекса «Фантом» в реестр российской промышленной продукции",
-    "derivative_paths": [],
-    "owner_acceptance": {
-      "date": "2026-12-04",
-      "generation_id": "news-minprom-g02",
-      "accepted": true,
-      "source_file_id": "file_000000002398821097e0b2fa25213941"
-    },
-    "transfer_status": "superseded_by_approved_asset",
-    "source_original": {
-      "filename": "Фантом в реестре российской продукции.webp",
-      "width": 1672,
-      "height": 941,
-      "byte_size": 101930,
-      "sha256": "27bc652615b473ef83eee6524f1160b93fa938b443f871a91fa70c6cb8ca484e"
-    },
-    "note": "Утверждённый владельцем вариант с текстом и стилизованной государственной символикой; исключение только для этой иллюстрации. Подлинность знаков не подтверждена; при публикации указать иллюстративность вне изображения, не представлять как официальный документ. Бинарная передача в GitHub не выполнена: контейнер не разрешает DNS github.com/api.github.com, файловый мост не отдаёт байты для create_blob.",
-    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
-  },
+  "pending_asset": null,
   "owner_exceptions": [
     {
       "date": "2026-12-04",
       "scope": "news-minprom only",
       "rule": "Владелец явно выбрал приложенный вариант g02 вместо очищенной версии. Не изменять его содержание; общие ограничения скилла не отменены.",
       "limitations": "Стилизованный герб, флаг, надписи и приблизительный знак МДИС не проверены на соответствие официальным оригиналам."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "news-minprom",
+      "rule": "Владелец утвердил замену для preview.",
+      "limitations": "Перерисована стилизованная государственная символика на табличке; соответствие официальному оригиналу не подтверждено. Не официальный документ. Права и точность символики не считаются подтверждёнными."
+    }
+  ],
+  "superseded_approved_assets": [
+    {
+      "path": "assets/news/minprom.webp",
+      "git_blob_sha": "63829c5e91b84a17328cedf091313572e2b0bc38",
+      "sha256_if_available": "d0ce5ce243fbff8aa6a7d145f75e892e2965026c3d35d5c25798d2f472509ae6",
+      "width": 1600,
+      "height": 900,
+      "byte_size": 153140,
+      "format": "webp",
+      "alt": "Иллюстрация внесения комплекса «Фантом» в реестр российской промышленной продукции",
+      "derivative_paths": [],
+      "owner_acceptance": {
+        "date": "2026-12-04",
+        "generation_id": "news-minprom-g02",
+        "accepted": true,
+        "source_file_id": "file_000000002398821097e0b2fa25213941"
+      },
+      "transfer_status": "remote_blob_verified",
+      "source_original": {
+        "filename": "Фантом в реестре российской продукции.webp",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 101930,
+        "sha256": "27bc652615b473ef83eee6524f1160b93fa938b443f871a91fa70c6cb8ca484e"
+      },
+      "note": "Утверждённый владельцем вариант с текстом и стилизованной государственной символикой; исключение только для этой иллюстрации. Подлинность знаков не подтверждена; при публикации указать иллюстративность вне изображения, не представлять как официальный документ. Бинарная передача в GitHub не выполнена: контейнер не разрешает DNS github.com/api.github.com, файловый мост не отдаёт байты для create_blob.",
+      "accepted_generation": "news-minprom-g02",
+      "verified_at": "2026-12-05",
+      "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+      "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
     }
   ]
 }

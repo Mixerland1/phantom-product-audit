@@ -434,39 +434,88 @@
           "rights_status": "not_assessed"
         }
       ]
+    },
+    {
+      "id": "news-rosneft-vankor-g20261206-owner",
+      "created_at": "2026-12-06",
+      "derived_from": "news-rosneft-vankor-g02",
+      "prompt_summary": "Убран дублирующий знак Phantom слева внизу; правый знак и композиция с нефтепромыслом сохранены.",
+      "fingerprint_actual_or_intended": {
+        "scene_type": "field_radio_editorial",
+        "environment": "illustrative_snowy_oilfield",
+        "main_subject": "winter_worker_holding_radio",
+        "secondary_subjects": [
+          "reference_based_oilfield",
+          "industrial_storage_tank"
+        ],
+        "metaphor": "communications_in_remote_industry",
+        "composition": "worker_left_oilfield_right",
+        "camera_angle": "eye_level_close",
+        "shot_scale": "environmental_close",
+        "lighting": "winter_twilight",
+        "palette": "white_blue_graphite",
+        "logo_placement": "bottom_right_and_tank",
+        "logo_entities": [
+          "Phantom (generated reference-based mark)",
+          "Роснефть (generated mark on tank)"
+        ],
+        "visual_formula": "Убран дублирующий знак Phantom слева внизу; правый знак и композиция с нефтепромыслом сохранены."
+      },
+      "result_locator_if_verified": {
+        "generation_id": "1a995a0d-49e8-456c-b8e4-f1204ef46cd5",
+        "conversation_file_id": "file_00000000f880821080bb2260dcb78586",
+        "github_asset": "assets/news/rosneft-vankor.webp"
+      },
+      "review": {
+        "owner_acceptance": true,
+        "decision": "approved_for_preview_remote_blob_verified",
+        "reviewed_at": "2026-12-06",
+        "owner_feedback": "ок давай задание кодексу их подставить",
+        "visual_observation": "Убран дублирующий знак Phantom слева внизу; правый знак и композиция с нефтепромыслом сохранены.",
+        "logo_qa": "OWNER_ACCEPTED_PREVIEW_REFERENCE_BASED_NOT_PIXEL_EXACT",
+        "technical_check": "WebP 1600×900, 235474 bytes, SHA-256 c90bee2eaedbe14fec56967e57c29bf6316a003bb58373738ecc196d9bfc9113, Git blob 5dc8df8d036d44f224cb356b8b6276e39882d406 verified against archive and remote tree at 3dbee8b7a8be487acbcc847ec56cc544880cf114."
+      },
+      "logos": [
+        {
+          "entity": "Phantom (generated reference-based mark)",
+          "accuracy_status": "NOT_VERIFIED_PIXEL_EXACT",
+          "rights_status": "RIGHTS_REVIEW"
+        },
+        {
+          "entity": "Роснефть (generated mark on tank)",
+          "accuracy_status": "NOT_VERIFIED_PIXEL_EXACT",
+          "rights_status": "RIGHTS_REVIEW"
+        }
+      ]
     }
   ],
   "approved_asset": {
     "path": "assets/news/rosneft-vankor.webp",
-    "git_blob_sha": "407d5df82a28f60cba58c6831fb6b09f53242486",
-    "sha256_if_available": "74de8506b5c10515312f9d82a63afe8c44ab626ddc7c7f570ad297759b0b9b80",
+    "git_blob_sha": "5dc8df8d036d44f224cb356b8b6276e39882d406",
+    "sha256_if_available": "c90bee2eaedbe14fec56967e57c29bf6316a003bb58373738ecc196d9bfc9113",
     "width": 1600,
     "height": 900,
-    "byte_size": 204226,
+    "byte_size": 235474,
     "format": "webp",
     "alt": "Рабочий с радиостанцией на фоне заснеженного нефтепромысла, иллюстрация по фото Ванкора",
     "derivative_paths": [],
     "owner_acceptance": {
-      "date": "2026-12-04",
-      "generation_id": "news-rosneft-vankor-g02",
+      "date": "2026-12-06",
+      "generation_id": "news-rosneft-vankor-g20261206-owner",
       "accepted": true,
-      "source_file_id": "file_00000000ce5c821089295053db4dda9e"
+      "source_file_id": "file_00000000f880821080bb2260dcb78586"
     },
     "transfer_status": "remote_blob_verified",
     "source_original": {
-      "filename": "зимний_нефтепромысел_с_логотипами_phantom.png",
-      "source_file_id": "file_00000000ce5c821089295053db4dda9e",
-      "width": 1672,
-      "height": 941,
-      "byte_size": 2160723,
-      "sha256": "781308a997f34b142490c5153fa9bd8140317c1627dd2de0d4ab12523327387e"
+      "filename": "зимняя_смена_на_нефтеперерабатывающем_заводе.png",
+      "source_file_id": "file_00000000f880821080bb2260dcb78586"
     },
     "local_master_filename": "rosneft-vankor.webp",
-    "note": "Из принятого g02, WebP q90 1600×900, минимальный кроп, без ретуши. Два знака Phantom и знак Роснефти генеративные, не подтверждены как оригиналы. Фон reference-based illustration.",
-    "accepted_generation": "news-rosneft-vankor-g02",
-    "verified_at": "2026-12-05",
-    "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
-    "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
+    "note": "Убран дублирующий знак Phantom слева внизу; правый знак и композиция с нефтепромыслом сохранены. Иллюстрация к новости, не документальная фотография; права и точность знаков подлежат отдельной проверке до production.",
+    "accepted_generation": "news-rosneft-vankor-g20261206-owner",
+    "verified_at": "2026-12-06",
+    "verified_at_commit": "3dbee8b7a8be487acbcc847ec56cc544880cf114",
+    "verification_method": "Archive WebP dimensions, SHA-256 and Git blob SHA computed independently; remote Git tree blob SHA and byte size matched exact inventory"
   },
   "similarity_review": {
     "prior_selected_count": 13,
@@ -1750,7 +1799,7 @@
     "conclusion": "Все пять включают фото Ванкорского месторождения. Разные сюжеты: полевая связь, дальность, масштаб проекта, узел связи, северные условия. Не повторять ящик N13, диспетчерскую N12, весы N11. Сравнение по реестру.",
     "missing_fingerprints": 0
   },
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "generation_preflight": {
     "date": "2026-12-04",
     "candidate_id": "news-rosneft-vankor-g01",
@@ -1972,41 +2021,53 @@
     ],
     "generation_instruction": "Exactly one photorealistic 16:9 winter industrial editorial scene, close-up of insulated work glove holding generic black handheld radio with distant snowy Vankor oilfield inspired by recorded public visual reference. Natural cold daylight, coherent perspective, sparse industrial silhouette, blank sky for later genuine logos. Absolutely no text, brands, symbols, logos, markings or invented signage. Stop after first displayed frame."
   },
-  "pending_asset": {
-    "path": "assets/news/rosneft-vankor.webp",
-    "git_blob_sha": null,
-    "sha256_if_available": "74de8506b5c10515312f9d82a63afe8c44ab626ddc7c7f570ad297759b0b9b80",
-    "width": 1600,
-    "height": 900,
-    "byte_size": 204226,
-    "format": "webp",
-    "alt": "Рабочий с радиостанцией на фоне заснеженного нефтепромысла, иллюстрация по фото Ванкора",
-    "derivative_paths": [],
-    "owner_acceptance": {
-      "date": "2026-12-04",
-      "generation_id": "news-rosneft-vankor-g02",
-      "accepted": true,
-      "source_file_id": "file_00000000ce5c821089295053db4dda9e"
-    },
-    "transfer_status": "superseded_by_approved_asset",
-    "source_original": {
-      "filename": "зимний_нефтепромысел_с_логотипами_phantom.png",
-      "source_file_id": "file_00000000ce5c821089295053db4dda9e",
-      "width": 1672,
-      "height": 941,
-      "byte_size": 2160723,
-      "sha256": "781308a997f34b142490c5153fa9bd8140317c1627dd2de0d4ab12523327387e"
-    },
-    "local_master_filename": "rosneft-vankor.webp",
-    "note": "Из принятого g02, WebP q90 1600×900, минимальный кроп, без ретуши. Два знака Phantom и знак Роснефти генеративные, не подтверждены как оригиналы. Фон reference-based illustration.",
-    "resolved_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412"
-  },
+  "pending_asset": null,
   "owner_exceptions": [
     {
       "date": "2026-12-04",
       "scope": "N14 only",
       "rule": "Явно принят g02; не переделывать.",
       "limitations": "Дублированный Phantom, непроверенные знаки и референсный фон."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "news-rosneft-vankor",
+      "rule": "Владелец утвердил замену для preview.",
+      "limitations": "Убран дублирующий знак Phantom слева внизу; правый знак и композиция с нефтепромыслом сохранены. Права и точность символики не считаются подтверждёнными."
+    }
+  ],
+  "superseded_approved_assets": [
+    {
+      "path": "assets/news/rosneft-vankor.webp",
+      "git_blob_sha": "407d5df82a28f60cba58c6831fb6b09f53242486",
+      "sha256_if_available": "74de8506b5c10515312f9d82a63afe8c44ab626ddc7c7f570ad297759b0b9b80",
+      "width": 1600,
+      "height": 900,
+      "byte_size": 204226,
+      "format": "webp",
+      "alt": "Рабочий с радиостанцией на фоне заснеженного нефтепромысла, иллюстрация по фото Ванкора",
+      "derivative_paths": [],
+      "owner_acceptance": {
+        "date": "2026-12-04",
+        "generation_id": "news-rosneft-vankor-g02",
+        "accepted": true,
+        "source_file_id": "file_00000000ce5c821089295053db4dda9e"
+      },
+      "transfer_status": "remote_blob_verified",
+      "source_original": {
+        "filename": "зимний_нефтепромысел_с_логотипами_phantom.png",
+        "source_file_id": "file_00000000ce5c821089295053db4dda9e",
+        "width": 1672,
+        "height": 941,
+        "byte_size": 2160723,
+        "sha256": "781308a997f34b142490c5153fa9bd8140317c1627dd2de0d4ab12523327387e"
+      },
+      "local_master_filename": "rosneft-vankor.webp",
+      "note": "Из принятого g02, WebP q90 1600×900, минимальный кроп, без ретуши. Два знака Phantom и знак Роснефти генеративные, не подтверждены как оригиналы. Фон reference-based illustration.",
+      "accepted_generation": "news-rosneft-vankor-g02",
+      "verified_at": "2026-12-05",
+      "verified_at_commit": "f8f49a89d86ae4caabb2da7fcc32ecded4dd8412",
+      "verification_method": "Local SHA-256 verified before import; remote Git tree blob SHA and byte size matched exact inventory"
     }
   ]
 }
