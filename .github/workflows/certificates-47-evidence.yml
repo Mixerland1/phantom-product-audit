@@ -1,0 +1,56 @@
+name: Certificates №47 audit evidence (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/certificates-47-evidence.yml'
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 01a6dd237b2f8abd1b46d5d75a1fd79361632ff5
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+          npm install --prefix "$RUNNER_TEMP/phantom-audit-deps" --no-audit --no-fund --ignore-scripts axe-core@4.10.3
+      - run: python tools/page_audit_evidence.py --page certificates.html --expected-sha "01a6dd237b2f8abd1b46d5d75a1fd79361632ff5" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certificates-47-evidence
+          path: qa-page-evidence/
+          retention-days: 14
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 01a6dd237b2f8abd1b46d5d75a1fd79361632ff5
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --prefix "$RUNNER_TEMP/phantom-lighthouse" --ignore-scripts --no-audit --no-fund lighthouse@13.6.0
+      - run: python tools/page_audit_lighthouse.py --page certificates.html --request-file .github/phantom-page-audit-request.json --expected-sha "01a6dd237b2f8abd1b46d5d75a1fd79361632ff5" --out qa-lighthouse --lighthouse "$RUNNER_TEMP/phantom-lighthouse/node_modules/.bin/lighthouse"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certificates-47-lighthouse
+          path: qa-lighthouse/
+          retention-days: 14
