@@ -7,7 +7,12 @@
    requestAnimationFrame(()=>requestAnimationFrame(()=>{
      if(document.activeElement!==target||!target.matches(":focus-visible"))return;
      const r=target.getBoundingClientRect();
-     const top=Math.max(0,...Array.from(document.querySelectorAll(".site-header,.support-context-switcher"),e=>{const b=e.getBoundingClientRect();return b.top<=12?b.bottom:0}))+12;
+     const head=document.querySelector(".site-header");
+     const h=head?.getBoundingClientRect();
+     const headBottom=h&&h.top<=12?Math.max(0,h.bottom):0;
+     const strip=document.querySelector(".support-context-switcher")?.getBoundingClientRect();
+     const stripBottom=strip&&strip.top<=headBottom+2&&strip.bottom>0?strip.bottom:0;
+     const top=Math.max(headBottom,stripBottom)+12;
      const bottom=window.innerHeight-12;
      let delta=0;
      if(r.top<top||r.height>bottom-top)delta=r.top-top;
