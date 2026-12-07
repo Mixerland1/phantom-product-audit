@@ -1,0 +1,11 @@
+# №41 — документация Phantom 4: приёмка кандидата с ограничениями, 08.12.2026
+Владелец ответил «ок» на предложение принять №41 с указанными ограничениями и передать PR №204 интегратору. Это подтверждение кандидата, а не отдельное разрешение аудитору на merge, изменение реестра или публикацию.
+
+- Прогресс приёмки владельцем: 6/11 страниц поддержки (№05, №39, №47, №23, №43, №41); №41 ожидает интеграции.
+- Старый URL: https://mdis.ru/support/phantom-4/; новый файл: support-phantom-4.html.
+- Base main: 96ec1e69d0ececfe0fdc44e1700fae11e43a148e; exact accepted candidate: f198247e95929f8fa96ea17f1ad0c3542ca2be0b; [PR204](https://github.com/Mixerland1/phantom-product-audit/pull/204).
+- F41-01–06 исправлены, общий CI 456/456 page-width-theme PASS, независимый QA 372/372 events, 216/216 anchor, 84/84 native downloads with SHA, 498/498 keyboard, 24/24 date queries, zero confirmed main-content axe contrast violations, zero JS errors. Original files untouched.
+- [148-критериальная ведомость](2026-12-07-f198247-postfix-ledger.md): PASS121, FAIL1 (SEO-12 release), BLOCKED17, NOT_RUN4, N/A5. Приёмка с ограничениями не меняет эти технические вердикты.
+- Ограничения: ручная проверка axe incomplete, экранные дикторы и реальный zoom, полное воспроизведение видео во всех браузерах, исчерпывающая инженерная проверка документов, повторные Lighthouse measurements, релизное SEO и аналитика. Не объявлять весь аудит PASS.
+- Integration manifest: support-phantom-4.html; assets/support/search-index.json (3 metadata rows); assets/support-search.js и support.html (cache-bust); tools/build_support_search_index.mjs (воспроизводимый индекс, original title aliases). Shared header/footer and original assets unchanged.
+- Интегратору: проверить актуальный main и exact head SHA, отсутствие конфликтов и чужих изменений; при неизменной базе интегрировать PR204; после merge проверить дерево, source HTML, поисковый индекс (node tools/build_support_search_index.mjs --check), результаты CI. Если main изменился, повторить релевантные регрессионные проверки до merge. Перенести принятые отчёты в docs отдельным документационным PR, без слияния evidence-only PR202/203/205 целиком. Реестр, AEZA, production отдельно, без разрешения не менять.
