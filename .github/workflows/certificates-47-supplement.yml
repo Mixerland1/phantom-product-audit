@@ -1,0 +1,281 @@
+name: Certificates №47 supplemental audit (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/certificates-47-supplement.yml'
+permissions:
+  contents: read
+jobs:
+  documents:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 01a6dd237b2f8abd1b46d5d75a1fd79361632ff5
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          import urllib.request,urllib.error,hashlib,json,re,subprocess,tempfile
+          from concurrent.futures import ThreadPoolExecutor
+          ROOT=Path.cwd();OUT=ROOT/"qa-cert-originals";OUT.mkdir(exist_ok=True)
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="01a6dd237b2f8abd1b46d5d75a1fd79361632ff5"
+          certs=list(dict.fromkeys(re.findall(r'href="(https://mdis\.ru/upload/iblock/[^"]+\.pdf)"',(ROOT/"certificates.html").read_text())))
+          assert len(certs)==14
+          awards=[x for x in json.loads((ROOT/"assets/original-asset-manifest.json").read_text()) if x["path"].startswith("assets/awards/")]
+          assert len(awards)==5
+          local=[]
+          for x in awards:
+              p=ROOT/x["path"];b=p.read_bytes()
+              local.append(dict(x,actual_bytes=len(b),actual_sha256=hashlib.sha256(b).hexdigest(),ok=b.startswith(b"%PDF-") and len(b)==x["bytes"] and hashlib.sha256(b).hexdigest()==x["sha256"]))
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*a,**kw):return None
+          opener=urllib.request.build_opener(NoRedirect())
+          def get(url):
+              item={"url":url,"status":"BLOCKED"}
+              try:
+                  # Bounded HTTPS public GET, no authentication, no redirect, no artifact copy.
+                  with opener.open(urllib.request.Request(url,headers={"User-Agent":"MDIS-migration-audit/1.0","Accept":"application/pdf,*/*"}),timeout=14) as r:
+                      item.update(http=r.status,content_type=r.headers.get("Content-Type",""))
+                      b=r.read(16*1024*1024+1)
+                      item.update(bytes=len(b),sha256=hashlib.sha256(b).hexdigest())
+                      if len(b)<=16*1024*1024 and r.status==200 and b.startswith(b"%PDF-") and b"%%EOF" in b[-2048:]:
+                          with tempfile.NamedTemporaryFile(suffix=".pdf") as tmp:
+                              tmp.write(b);tmp.flush()
+                              res=subprocess.run(["pdfinfo",tmp.name],capture_output=True,text=True,timeout=15)
+                              m=re.search(r"^Pages:\s*(\d+)",res.stdout,re.M)
+                              item["pages"]=int(m.group(1)) if m else None
+                              item["status"]="PDF_OK" if res.returncode==0 and m else "PARSE_FAIL"
+                      else:item["status"]="NOT_PDF_OR_LIMIT"
+              except Exception as e:item["error"]=str(e)[:350]
+              return item
+          with ThreadPoolExecutor(max_workers=4) as ex:remote=list(ex.map(get,certs+[x["source"] for x in awards]))
+          for x in local:
+              y=next(r for r in remote if r["url"]==x["source"])
+              x["fresh_equal"]=y.get("sha256")==x["sha256"] if y["status"]=="PDF_OK" else None
+          # The separately approved government registry URL, GET only.
+          registry={"url":"https://reestr.digital.gov.ru/reestr/304478/","status":"BLOCKED"}
+          try:
+              with opener.open(registry["url"],timeout=14) as r:
+                  registry.update(http=r.status,content_type=r.headers.get("Content-Type",""))
+                  b=r.read(2*1024*1024)
+                  registry["contains_3128"]=b"3128" in b
+                  registry["status"]="HTTP_RESPONSE"
+          except Exception as e:registry["error"]=str(e)[:350]
+          (OUT/"report.json").write_text(json.dumps({"checkout":"01a6dd237b2f8abd1b46d5d75a1fd79361632ff5","remote":remote,"local_awards":local,"registry":registry},ensure_ascii=False,indent=2))
+          print("CERT_ORIGINALS",len(remote),sum(x["status"]=="PDF_OK" for x in remote),"local",sum(x["ok"] for x in local),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cert-originals-metadata-only
+          path: qa-cert-originals/
+          retention-days: 14
+  interactions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 01a6dd237b2f8abd1b46d5d75a1fd79361632ff5
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+          from functools import partial
+          from threading import Thread
+          from urllib.parse import urlsplit
+          import json,subprocess
+          from playwright.sync_api import sync_playwright
+          ROOT=Path.cwd()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="01a6dd237b2f8abd1b46d5d75a1fd79361632ff5"
+          OUT=ROOT/"qa-cert-specific";OUT.mkdir(exist_ok=True)
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a):pass
+          server=ThreadingHTTPServer(("127.0.0.1",0),partial(Quiet,directory=str(ROOT)))
+          Thread(target=server.serve_forever,daemon=True).start()
+          base=f"http://127.0.0.1:{server.server_port}/"
+          records=[]
+          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"01a6dd237b2f8abd1b46d5d75a1fd79361632ff5","cases":records},ensure_ascii=False,indent=2))
+          try:
+              with sync_playwright() as pw:
+                  for engine in ("chromium","firefox","webkit"):
+                      browser=getattr(pw,engine).launch()
+                      for width in (375,1440):
+                          for theme in ("light","dark"):
+                              case={"engine":engine,"version":browser.version,"width":width,"theme":theme,"events":[],"keyboard":[],"pageerrors":[]}
+                              records.append(case)
+                              ctx=browser.new_context(viewport={"width":width,"height":812 if width==375 else 900},color_scheme=theme,reduced_motion="reduce")
+                              def guard(route):
+                                  u=route.request.url
+                                  if route.request.method!="GET":route.abort()
+                                  elif u.startswith(base):route.continue_()
+                                  elif u.startswith("https://mdis.ru/upload/iblock/") and u.endswith(".pdf") and route.request.is_navigation_request():
+                                      # Actual destination/new-tab behaviour only. No external PDF bytes here.
+                                      route.fulfill(status=200,content_type="text/html",body="<title>Intercepted official PDF link</title>")
+                                  else:route.abort()
+                              ctx.route("**/*",guard)
+                              page=ctx.new_page()
+                              page.on("pageerror",lambda e:case["pageerrors"].append(str(e)))
+                              def record(name,fn):
+                                  try:case["events"].append({"name":name,"ok":True,"evidence":fn()})
+                                  except Exception as e:case["events"].append({"name":name,"ok":False,"error":str(e)[:800]})
+                              def category(id):
+                                  page.goto(base+"support.html",wait_until="load")
+                                  a=page.locator(f'#certificates a[href="certificates.html#{id}"]')
+                                  a.click();page.wait_for_url(base+"certificates.html#"+id)
+                                  page.wait_for_function("""id=>{const t=document.getElementById(id).querySelector('h2').getBoundingClientRect();const n=document.querySelector('.support-context-switcher').getBoundingClientRect();return t.top>=n.bottom-2&&t.top<innerHeight}""",arg=id,timeout=5000)
+                                  return page.locator("#"+id+" h2").bounding_box()
+                              for id in ("rosseti","minprom","software-registration","licenses"):record("category:"+id,lambda id=id:category(id))
+                              page.goto(base+"certificates.html",wait_until="load")
+                              archive=page.locator("details.archive")
+                              def open_archive():
+                                  s=archive.locator("summary")
+                                  s.click();assert archive.evaluate("e=>e.open")
+                                  s.focus();s.press("Space");assert not archive.evaluate("e=>e.open")
+                                  s.press("Enter");assert archive.evaluate("e=>e.open")
+                                  page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-archive.png"))
+                                  return archive.locator('a').count()
+                              record("archive",open_archive)
+                              # Ensure archive open even if modality assertion failed.
+                              if not archive.evaluate("e=>e.open"):archive.locator("summary").click()
+                              links=page.locator('main a[href^="https://mdis.ru/upload/iblock/"][href$=".pdf"]')
+                              case["document_count"]=links.count()
+                              for i in range(links.count()):
+                                  a=links.nth(i);url=a.get_attribute("href")
+                                  def popup(a=a,url=url):
+                                      assert a.get_attribute("target")=="_blank"
+                                      assert "noopener" in (a.get_attribute("rel") or "").split()
+                                      with ctx.expect_page(timeout=8000) as ev:a.click()
+                                      pop=ev.value
+                                      try:
+                                          pop.wait_for_load_state("domcontentloaded")
+                                          assert pop.url==url,(pop.url,url)
+                                          assert pop.evaluate("window.opener===null")
+                                          return {"url":pop.url,"intercepted":True}
+                                      finally:pop.close()
+                                  record("pdf_destination:"+str(i+1),popup)
+                              def diploma():
+                                  a=page.locator('details.archive a[href="rewards.html"]')
+                                  a.click();page.wait_for_url(base+"rewards.html")
+                                  assert page.locator("#diplomas .award-card").count()==5
+                                  return page.locator("#diplomas .award-card a[href$='.pdf']").evaluate_all("es=>es.map(e=>e.getAttribute('href'))")
+                              record("diplomas",diploma)
+                              def contact():
+                                  page.goto(base+"certificates.html",wait_until="load")
+                                  return page.evaluate("""() => ({requestedDocumentVisible:[...document.querySelectorAll('main h2')].some(e=>e.textContent.includes('Нужен документ')&&e.getBoundingClientRect().height>0),genericVisible:!!document.querySelector('.site-consultation')?.getBoundingClientRect().height,contactTarget:document.getElementById('contact')?.outerHTML.slice(0,200)})""")
+                              record("contact_context_observation",contact)
+                              def map_decode():
+                                  i=page.locator(".footer-map>img")
+                                  assert i.get_attribute("loading")=="lazy"
+                                  i.scroll_into_view_if_needed()
+                                  page.wait_for_function("()=>{const i=document.querySelector('.footer-map>img');return i?.complete&&i.naturalWidth===2980&&i.naturalHeight===1440}",timeout=12000)
+                                  assert i.evaluate("async e=>{await e.decode();return true}")
+                                  page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-footer.png"))
+                                  return i.evaluate("e=>[e.naturalWidth,e.naturalHeight]")
+                              record("map",map_decode)
+                              # Fresh keyboard context, do not mix earlier pointer interactions.
+                              page.goto(base+"certificates.html",wait_until="load")
+                              page.reload(wait_until="load")
+                              seen=set()
+                              for _ in range(120):
+                                  page.keyboard.press("Tab")
+                                  page.evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r))))")
+                                  g=page.evaluate("""()=>{let e=document.activeElement,r=e.getBoundingClientRect(),s=getComputedStyle(e),x=r.left+r.width/2,y=r.top+r.height/2,h=document.elementFromPoint(x,y);return {tag:e.tagName,text:e.textContent.trim().slice(0,100),href:e.getAttribute('href'),top:r.top,bottom:r.bottom,width:r.width,height:r.height,focusVisible:e.matches(':focus-visible'),outline:s.outlineStyle,centerHit:!!h&&(h===e||e.contains(h)),viewport:innerHeight,offscreen:r.bottom<=0||r.top>=innerHeight}}""")
+                                  key=json.dumps([g["tag"],g["text"],g["href"]],ensure_ascii=False)
+                                  if g["tag"]=="BODY" or key in seen:break
+                                  seen.add(key);case["keyboard"].append(g)
+                                  if not g["centerHit"] or g["offscreen"]:page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-key-{len(seen)}.png"))
+                              ctx.close();save()
+                              print("CERT_CASE",engine,width,theme,len(case["events"]),sum(x["ok"] for x in case["events"]),flush=True)
+                      browser.close()
+          finally:server.shutdown()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cert-specific-evidence
+          path: qa-cert-specific/
+          retention-days: 14
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 01a6dd237b2f8abd1b46d5d75a1fd79361632ff5
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - run: |
+          cat > "$RUNNER_TEMP/cert-benchmark.json" <<'JSON'
+          {
+            "schema": 1,
+            "page": "certificates.html",
+            "benchmark": [
+              {
+                "id": "hirschmann",
+                "url": "https://www.doc.hirschmann.com/certificates.html",
+                "host": "doc.hirschmann.com",
+                "why": "Industrial network equipment certificates and document findability",
+                "asset_hosts": [
+                  "hirschmann.com"
+                ]
+              },
+              {
+                "id": "zyxel",
+                "url": "https://www.zyxel.com/service-provider/global/en/sustainability/sustainability-downloads",
+                "host": "zyxel.com",
+                "why": "Telecom certificates, dates and direct download table",
+                "asset_hosts": [
+                  "zyxel.com",
+                  "fonts.googleapis.com",
+                  "fonts.gstatic.com"
+                ]
+              },
+              {
+                "id": "tkf",
+                "url": "https://www.tkf-telecom.eu/en/servicecenter/certificates",
+                "host": "tkf-telecom.eu",
+                "why": "Telecom component certification document collection",
+                "asset_hosts": [
+                  "tkf-telecom.eu",
+                  "fonts.googleapis.com",
+                  "fonts.gstatic.com"
+                ]
+              },
+              {
+                "id": "tr-electronic",
+                "url": "https://www.tr-electronic.com/service/downloads/certificates",
+                "host": "tr-electronic.com",
+                "why": "Industrial manufacturer general and technical certificates; fallback comparator",
+                "asset_hosts": [
+                  "tr-electronic.com",
+                  "fonts.googleapis.com",
+                  "fonts.gstatic.com"
+                ]
+              }
+            ]
+          }
+          JSON
+          python tools/page_audit_benchmark.py --page certificates.html --request-file "$RUNNER_TEMP/cert-benchmark.json" --expected-sha "01a6dd237b2f8abd1b46d5d75a1fd79361632ff5" --out qa-cert-benchmark
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cert-benchmark-evidence
+          path: qa-cert-benchmark/
+          retention-days: 14
