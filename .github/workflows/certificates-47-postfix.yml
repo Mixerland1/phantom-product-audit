@@ -1,0 +1,298 @@
+name: Certificates №47 post-fix independent audit (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/certificates-47-postfix.yml'
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+          npm install --prefix "$RUNNER_TEMP/phantom-audit-deps" --no-audit --no-fund --ignore-scripts axe-core@4.10.3
+      - run: python tools/page_audit_evidence.py --page certificates.html --expected-sha "62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certificates-47-postfix-evidence
+          path: qa-page-evidence/
+          retention-days: 14
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --prefix "$RUNNER_TEMP/phantom-lighthouse" --ignore-scripts --no-audit --no-fund lighthouse@13.6.0
+      - run: python tools/page_audit_lighthouse.py --page certificates.html --request-file .github/phantom-page-audit-request.json --expected-sha "62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3" --out qa-lighthouse --lighthouse "$RUNNER_TEMP/phantom-lighthouse/node_modules/.bin/lighthouse"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certificates-47-postfix-lighthouse
+          path: qa-lighthouse/
+          retention-days: 14
+  keyboard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+          from functools import partial
+          from threading import Thread
+          import json,subprocess
+          from playwright.sync_api import sync_playwright
+          ROOT=Path.cwd()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3"
+          OUT=ROOT/"qa-cert-keys";OUT.mkdir(exist_ok=True)
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a):pass
+          server=ThreadingHTTPServer(("127.0.0.1",0),partial(Quiet,directory=str(ROOT)))
+          Thread(target=server.serve_forever,daemon=True).start()
+          base=f"http://127.0.0.1:{server.server_port}/"
+          cases=[]
+          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3","cases":cases},ensure_ascii=False,indent=2))
+          def state(page):
+              return page.evaluate("""()=>{let e=document.activeElement;window.__auditIds??=new WeakMap;window.__auditNext??=0;if(!window.__auditIds.has(e))window.__auditIds.set(e,++window.__auditNext);let r=e.getBoundingClientRect(),s=getComputedStyle(e),x=r.left+r.width/2,y=r.top+r.height/2,h=document.elementFromPoint(x,y);let nav=document.querySelector('.support-context-switcher'),head=document.querySelector('.site-header');return {node:window.__auditIds.get(e),tag:e.tagName,text:e.textContent.trim().slice(0,100),href:e.getAttribute('href'),className:String(e.className),inMain:!!e.closest('main'),isArchive:e.matches('details.archive > summary'),top:r.top,bottom:r.bottom,width:r.width,height:r.height,focusVisible:e.matches(':focus-visible'),outline:s.outlineStyle,outlineWidth:s.outlineWidth,boxShadow:s.boxShadow,centerHit:!!h&&(h===e||e.contains(h)),viewport:innerHeight,navBottom:Math.max(0,head?.getBoundingClientRect().bottom||0,nav?.getBoundingClientRect().bottom||0),offscreen:r.bottom<=0||r.top>=innerHeight}}""")
+          try:
+              with sync_playwright() as pw:
+                  for engine in ("chromium","firefox","webkit"):
+                      browser=getattr(pw,engine).launch()
+                      for width in (375,1440):
+                          for theme in ("light","dark"):
+                              case={"engine":engine,"version":browser.version,"width":width,"theme":theme,"keys":[],"pageerrors":[]}
+                              cases.append(case)
+                              ctx=browser.new_context(viewport={"width":width,"height":812 if width==375 else 900},color_scheme=theme,reduced_motion="reduce")
+                              ctx.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base) and r.request.method=="GET" else r.abort())
+                              page=ctx.new_page();page.on("pageerror",lambda e:case["pageerrors"].append(str(e)))
+                              page.goto(base+"certificates.html",wait_until="load")
+                              seen=set()
+                              for i in range(180):
+                                  page.keyboard.press("Tab")
+                                  page.evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r))))")
+                                  g=state(page)
+                                  if g["tag"]=="BODY":
+                                      # Browsers may briefly move focus to the chrome at the end of traversal.
+                                      if seen:case["termination"]="body_after_traversal";break
+                                      continue
+                                  if g["node"] in seen:case["termination"]="actual_node_cycle";break
+                                  seen.add(g["node"])
+                                  row={"initial":g}
+                                  if g["offscreen"] or not g["centerHit"] or g["bottom"]>g["viewport"]+1:
+                                      page.wait_for_timeout(500)
+                                      row["settled"]=state(page)
+                                  end=row.get("settled",g)
+                                  row["ok"]=end["focusVisible"] and end["centerHit"] and not end["offscreen"] and end["bottom"]<=end["viewport"]+1
+                                  if not row["ok"]:page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-key-{i}.png"))
+                                  case["keys"].append(row)
+                                  if g["isArchive"]:
+                                      page.keyboard.press("Space")
+                                      case["archive_keyboard_open"]=page.locator("details.archive").evaluate("e=>e.open")
+                              case["document_keys"]=len({x["initial"]["href"] for x in case["keys"] if (x["initial"]["href"] or "").startswith("https://mdis.ru/upload/iblock/")})
+                              case["target_sizes"]=page.locator("main a.doc-link,main details.archive > summary").evaluate_all("""es=>es.filter(e=>e.getClientRects().length).map(e=>{let r=e.getBoundingClientRect();return {text:e.textContent.trim(),href:e.getAttribute('href'),width:r.width,height:r.height}})""")
+                              case["complete_document_traversal"]=case["document_keys"]==14
+                              save();print("CERT_KEYS",engine,width,theme,len(case["keys"]),sum(x["ok"] for x in case["keys"]),case["document_keys"],case.get("termination"),flush=True)
+                              ctx.close()
+                      browser.close()
+          finally:server.shutdown()
+          print("CERT_KEY_SUMMARY",json.dumps({"contexts":len(cases),"keys":sum(len(c["keys"]) for c in cases),"visible_keys":sum(e["ok"] for c in cases for e in c["keys"]),"complete_document_contexts":sum(c["complete_document_traversal"] for c in cases)}),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cert-postfix-keyboard
+          path: qa-cert-keys/
+          retention-days: 14
+  interactions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+          from functools import partial
+          from threading import Thread
+          from urllib.parse import urlsplit
+          import json,subprocess
+          from playwright.sync_api import sync_playwright
+          ROOT=Path.cwd()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3"
+          OUT=ROOT/"qa-cert-specific";OUT.mkdir(exist_ok=True)
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a):pass
+          server=ThreadingHTTPServer(("127.0.0.1",0),partial(Quiet,directory=str(ROOT)))
+          Thread(target=server.serve_forever,daemon=True).start()
+          base=f"http://127.0.0.1:{server.server_port}/"
+          records=[]
+          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3","cases":records},ensure_ascii=False,indent=2))
+          try:
+              with sync_playwright() as pw:
+                  for engine in ("chromium","firefox","webkit"):
+                      browser=getattr(pw,engine).launch()
+                      for width in (375,1440):
+                          for theme in ("light","dark"):
+                              case={"engine":engine,"version":browser.version,"width":width,"theme":theme,"events":[],"keyboard":[],"pageerrors":[]}
+                              records.append(case)
+                              ctx=browser.new_context(viewport={"width":width,"height":812 if width==375 else 900},color_scheme=theme,reduced_motion="reduce")
+                              def guard(route):
+                                  u=route.request.url
+                                  if route.request.method!="GET":route.abort()
+                                  elif u.startswith(base):route.continue_()
+                                  elif u.startswith("https://mdis.ru/upload/iblock/") and u.endswith(".pdf") and route.request.is_navigation_request():
+                                      # Actual destination/new-tab behaviour only. No external PDF bytes here.
+                                      route.fulfill(status=200,content_type="text/html",body="<title>Intercepted official PDF link</title>")
+                                  else:route.abort()
+                              ctx.route("**/*",guard)
+                              page=ctx.new_page()
+                              page.on("pageerror",lambda e:case["pageerrors"].append(str(e)))
+                              def record(name,fn):
+                                  try:case["events"].append({"name":name,"ok":True,"evidence":fn()})
+                                  except Exception as e:case["events"].append({"name":name,"ok":False,"error":str(e)[:800]})
+                              def category(id):
+                                  page.goto(base+"support.html",wait_until="load")
+                                  a=page.locator(f'#certificates a[href="certificates.html#{id}"]')
+                                  a.click();page.wait_for_url(base+"certificates.html#"+id)
+                                  page.wait_for_function("""id=>{const t=document.getElementById(id).querySelector('h2').getBoundingClientRect();const n=document.querySelector('.support-context-switcher').getBoundingClientRect();return t.top>=n.bottom-2&&t.top<innerHeight}""",arg=id,timeout=5000)
+                                  return page.locator("#"+id+" h2").bounding_box()
+                              for id in ("rosseti","minprom","software-registration","licenses"):record("category:"+id,lambda id=id:category(id))
+                              page.goto(base+"certificates.html",wait_until="load")
+                              archive=page.locator("details.archive")
+                              def open_archive():
+                                  s=archive.locator("summary")
+                                  s.click();assert archive.evaluate("e=>e.open")
+                                  s.focus();s.press("Space");assert not archive.evaluate("e=>e.open")
+                                  s.press("Enter");assert archive.evaluate("e=>e.open")
+                                  page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-archive.png"))
+                                  return archive.locator('a').count()
+                              record("archive",open_archive)
+                              # Ensure archive open even if modality assertion failed.
+                              if not archive.evaluate("e=>e.open"):archive.locator("summary").click()
+                              links=page.locator('main a[href^="https://mdis.ru/upload/iblock/"][href$=".pdf"]')
+                              case["document_count"]=links.count()
+                              for i in range(links.count()):
+                                  a=links.nth(i);url=a.get_attribute("href")
+                                  def popup(a=a,url=url):
+                                      assert a.get_attribute("target")=="_blank"
+                                      assert "noopener" in (a.get_attribute("rel") or "").split()
+                                      with ctx.expect_page(timeout=8000) as ev:a.click()
+                                      pop=ev.value
+                                      try:
+                                          pop.wait_for_load_state("domcontentloaded")
+                                          assert pop.url==url,(pop.url,url)
+                                          assert pop.evaluate("window.opener===null")
+                                          return {"url":pop.url,"intercepted":True}
+                                      finally:pop.close()
+                                  record("pdf_destination:"+str(i+1),popup)
+                              def diploma():
+                                  a=page.locator('main a[href="rewards.html#diplomas"]')
+                                  a.click();page.wait_for_url(base+"rewards.html#diplomas")
+                                  assert page.locator("#diplomas .award-card").count()==5
+                                  return page.locator("#diplomas .award-card a[href$='.pdf']").evaluate_all("es=>es.map(e=>e.getAttribute('href'))")
+                              record("diplomas",diploma)
+                              def contact():
+                                  page.goto(base+"certificates.html",wait_until="load")
+                                  assert page.locator("#contact h2").is_visible()
+                                  assert page.locator(".site-consultation").count()==0
+                                  a=page.locator('#contact a[href^="mailto:sales@mdis.ru"]')
+                                  assert a.count()==1 and a.is_visible()
+                                  # Intercept the click locally; do not launch the mail app or send anything.
+                                  page.evaluate("""()=>{document.querySelector('#contact a[href^="mailto:sales@mdis.ru"]').addEventListener('click',e=>{e.preventDefault();window.__documentMail=e.currentTarget.getAttribute('href')},{once:true})}""")
+                                  a.click()
+                                  mail=page.evaluate("window.__documentMail")
+                                  from urllib.parse import parse_qs,urlsplit
+                                  parts=urlsplit(mail)
+                                  q=parse_qs(parts.query)
+                                  assert parts.path=="sales@mdis.ru" and "Запрос сертификата" in q["subject"][0] and "Какой документ" in q["body"][0]
+                                  return {"document_request":True,"mailto_intercepted":True,"recipient":parts.path,"subject":q["subject"][0]}
+                              record("document_request",contact)
+                              def index_route(id):
+                                  page.goto(base+"certificates.html",wait_until="load")
+                                  page.locator(f'#types a[href="#{id}"]').click()
+                                  page.wait_for_url(base+"certificates.html#"+id)
+                                  page.wait_for_function("""id=>{const t=document.getElementById(id).querySelector('h2').getBoundingClientRect();const n=document.querySelector('.support-context-switcher').getBoundingClientRect();return t.top>=n.bottom-2&&t.top<innerHeight}""",arg=id,timeout=5000)
+                                  return page.locator("#"+id+" h2").bounding_box()
+                              for id in ("rosseti","minprom","software-register","iso","declarations","licenses","software-registration","archive","contact"):record("index:"+id,lambda id=id:index_route(id))
+                              page.goto(base+"certificates.html",wait_until="load")
+                              def pdf_inventory():
+                                  links=page.locator('main a[href^="https://mdis.ru/upload/iblock/"][href$=".pdf"]')
+                                  labels=links.evaluate_all("es=>es.map(e=>e.getAttribute('aria-label'))")
+                                  assert len(labels)==14 and len(set(labels))==14 and all(x.startswith("Открыть PDF: ") and "в новой вкладке" in x for x in labels)
+                                  return labels
+                              record("pdf_accessible_names",pdf_inventory)
+                              def map_decode():
+                                  i=page.locator(".footer-map>img")
+                                  assert i.get_attribute("loading")=="lazy"
+                                  i.scroll_into_view_if_needed()
+                                  page.wait_for_function("()=>{const i=document.querySelector('.footer-map>img');return i?.complete&&i.naturalWidth===2980&&i.naturalHeight===1440}",timeout=12000)
+                                  assert i.evaluate("async e=>{await e.decode();return true}")
+                                  page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-footer.png"))
+                                  return i.evaluate("e=>[e.naturalWidth,e.naturalHeight]")
+                              record("map",map_decode)
+                              # Fresh keyboard context, do not mix earlier pointer interactions.
+                              page.goto(base+"certificates.html",wait_until="load")
+                              page.reload(wait_until="load")
+                              seen=set()
+                              for _ in range(120):
+                                  page.keyboard.press("Tab")
+                                  page.evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r))))")
+                                  g=page.evaluate("""()=>{let e=document.activeElement,r=e.getBoundingClientRect(),s=getComputedStyle(e),x=r.left+r.width/2,y=r.top+r.height/2,h=document.elementFromPoint(x,y);return {tag:e.tagName,text:e.textContent.trim().slice(0,100),href:e.getAttribute('href'),top:r.top,bottom:r.bottom,width:r.width,height:r.height,focusVisible:e.matches(':focus-visible'),outline:s.outlineStyle,centerHit:!!h&&(h===e||e.contains(h)),viewport:innerHeight,offscreen:r.bottom<=0||r.top>=innerHeight}}""")
+                                  key=json.dumps([g["tag"],g["text"],g["href"]],ensure_ascii=False)
+                                  if g["tag"]=="BODY" or key in seen:break
+                                  seen.add(key);case["keyboard"].append(g)
+                                  if not g["centerHit"] or g["offscreen"]:page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-key-{len(seen)}.png"))
+                              ctx.close();save()
+                              print("CERT_CASE",engine,width,theme,len(case["events"]),sum(x["ok"] for x in case["events"]),flush=True)
+                      browser.close()
+          finally:server.shutdown()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cert-postfix-interactions
+          path: qa-cert-specific/
+          retention-days: 14
