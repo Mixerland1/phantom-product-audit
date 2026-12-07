@@ -535,12 +535,21 @@ def inspect_nav(page, filename: str, width: int):
             src = f"assets/schemes/{img}"
             if img == "protocols-sip-h323.webp":
                 src += "?v=20261116-lan123"
+            if img == "tricom-gip.webp":
+                src += "?v=20261207-gsm"
             require(page.locator(f'img[src="{src}"]').count() == 1,
                     f"Connection scheme image missing: {img}")
             require(page.locator(f'a.scheme-fullsize[href="{src}"]').count() == 1,
                     f"Full-size connection scheme URL is stale: {img}")
+            require(page.locator(f'a.scheme-image-link[href="{src}"][tabindex="-1"]').count() == 1,
+                    f"Image pointer link must match compact keyboard link: {img}")
+            require(page.locator(f'img[src="{src}"]').evaluate("e=>Math.abs(e.getBoundingClientRect().height/e.getBoundingClientRect().width-1086/1448)<.01"),
+                    f"Connection scheme space must be reserved before lazy load: {img}")
         require(page.locator("a[href^='https://mdis.ru/']").count() == 0,
                 "Connection schemes link to legacy site")
+        require(page.locator("#request h2").is_visible() and page.locator('#request a[href^="mailto:sales@mdis.ru"]').count()==1,
+                "Connection-specific request missing")
+        require(page.locator(".constraint").count()==0, "Public audit commentary must be absent")
     if filename in {"personal-solutions.html", "modernization.html", "training.html"}:
         require(page.locator('.solutions-switcher-label[href="services.html"]').count() == 1,
                 "Service hub link missing")
@@ -996,7 +1005,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "faq.html", "certificates.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
+                                elif filename in {"support.html", "faq.html", "certificates.html", "connection-schemes.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Support and editorial pages must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
