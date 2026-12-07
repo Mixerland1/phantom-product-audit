@@ -1,0 +1,111 @@
+name: Schemes №23 audit evidence (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/schemes-23-evidence.yml'
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+          npm install --prefix "$RUNNER_TEMP/phantom-audit-deps" --no-audit --no-fund --ignore-scripts axe-core@4.10.3
+      - run: python tools/page_audit_evidence.py --page connection-schemes.html --expected-sha "580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: schemes-23-evidence
+          path: qa-page-evidence/
+          retention-days: 14
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --prefix "$RUNNER_TEMP/phantom-lighthouse" --ignore-scripts --no-audit --no-fund lighthouse@13.6.0
+      - run: python tools/page_audit_lighthouse.py --page connection-schemes.html --request-file .github/phantom-page-audit-request.json --expected-sha "580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8" --out qa-lighthouse --lighthouse "$RUNNER_TEMP/phantom-lighthouse/node_modules/.bin/lighthouse"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: schemes-23-lighthouse
+          path: qa-lighthouse/
+          retention-days: 14
+  assets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pillow
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import json, hashlib, subprocess, shutil, urllib.request, io
+          from concurrent.futures import ThreadPoolExecutor
+          root=Path.cwd()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8"
+          out=root/"qa-schemes-assets";out.mkdir(exist_ok=True)
+          sources=[["ip-principle","printsipialnaya-skhema-registratsii-ip-trafika/","915/915427e39cbd70c1a371d10f7932f0d9.jpg"],["tricom-gip","minikom-/","5a1/5a15cd438461e2d75dce96cb3b8b65bb.jpg"],["minicom-dx500","skhemy-podklyucheniya/","3d7/3d7b42155ad929c99107cd6fc51fccd2.JPG"],["protocols-sip-h323","registratsiya-ip-trafika-s-raznymi-protokolami/","1ef/1efeaa68c3d7e8f73fb15c9c16bf34fa.jpg"]]
+          def inspect(row):
+              name,page,path=row
+              f=root/"assets/schemes"/(name+".webp")
+              b=f.read_bytes()
+              with Image.open(f) as im:
+                  im.load()
+                  d={"file":str(f.relative_to(root)),"sha256":hashlib.sha256(b).hexdigest(),"git_blob":subprocess.check_output(["git","hash-object",str(f)],text=True).strip(),"size":len(b),"dimensions":list(im.size),"format":im.format}
+                  im.convert("RGB").save(out/(name+"-current.png"))
+              d["source"]="https://mdis.ru/upload/iblock/"+path
+              try:
+                  req=urllib.request.Request(d["source"],headers={"User-Agent":"MDIS-migration-audit/1.0"})
+                  with urllib.request.urlopen(req,timeout=15) as r:
+                      d["http"]=r.status;d["content_type"]=r.headers.get("Content-Type","")
+                      orig=r.read(8*1024*1024+1)
+                  if len(orig)>8*1024*1024:raise ValueError("size limit")
+                  with Image.open(io.BytesIO(orig)) as im:
+                      im.load();d["original_dimensions"]=list(im.size);d["original_format"]=im.format
+                      im.convert("RGB").save(out/(name+"-source.png"))
+                  d["original_sha256"]=hashlib.sha256(orig).hexdigest()
+                  d["source_status"]="DECODED"
+              except Exception as e:
+                  d["source_status"]="BLOCKED";d["error"]=str(e)
+              return d
+          with ThreadPoolExecutor(max_workers=4) as ex: results=list(ex.map(inspect,sources))
+          (out/"report.json").write_text(json.dumps({"checkout":"580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8","images":results},ensure_ascii=False,indent=2))
+          print("SCHEMES_ASSETS",json.dumps(results,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: schemes-23-asset-comparison
+          path: qa-schemes-assets/
+          retention-days: 14
