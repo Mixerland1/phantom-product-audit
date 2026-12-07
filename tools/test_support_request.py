@@ -385,6 +385,14 @@ try:
                     assert page.locator("nav.support-context-switcher").count()==1
                     if kind=="faq":
                         assert hero.locator("h1").inner_text()=="Частые вопросы"
+                    if kind=="certificates":
+                        assert page.locator("#contact h2").is_visible()
+                        assert page.locator(".site-consultation").count()==0
+                        assert page.locator("#types .document-index a").count()==9
+                        assert page.locator('main a[href="rewards.html#diplomas"]').count()==1
+                        assert page.locator('main a[href^="https://mdis.ru/upload/iblock/"][href$=".pdf"]').count()==14
+                        assert page.locator("#declarations").inner_text().find("МВД.03.001755")>=0
+                        assert page.locator("#declarations").inner_text().find("19.08.2028")==-1
                     page.wait_for_function("() => document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
                     assert hero.locator(".support-art-motion").evaluate("(e)=>getComputedStyle(e).backgroundImage.includes('support-"+kind+"-hero.webp')")
                     assert page.evaluate("""async kind => {const image=new Image();image.src='assets/backgrounds/support-'+kind+'-hero.webp';await image.decode();return image.naturalWidth===1671&&image.naturalHeight===941}""",kind)

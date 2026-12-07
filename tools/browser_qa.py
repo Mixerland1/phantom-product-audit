@@ -996,7 +996,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "faq.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
+                                elif filename in {"support.html", "faq.html", "certificates.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Support and editorial pages must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
@@ -1008,6 +1008,15 @@ def main():
                                             "Shared engineer consultation is hidden")
                                     require(page.locator('#site-consultation-form').count() == 1,
                                             "Shared engineer consultation form is missing")
+                                if filename == "certificates.html":
+                                    require(page.locator("#contact h2").is_visible(), "Document-specific request must remain visible")
+                                    require(page.locator('#contact a[href^="mailto:sales@mdis.ru"]').count() == 1, "Document request mailto missing")
+                                    pdfs = page.locator('main a[href^="https://mdis.ru/upload/iblock/"][href$=".pdf"]')
+                                    require(pdfs.count() == 14, "Original PDF inventory changed")
+                                    labels = pdfs.evaluate_all("es=>es.map(e=>e.getAttribute('aria-label'))")
+                                    require(all(labels) and len(set(labels)) == 14, "PDF accessible names must be unique")
+                                    require(page.locator('main a[href="rewards.html#diplomas"]').count() == 1, "Direct diploma route missing")
+                                    require(page.locator("#types .document-index a").count() == 9, "Document index routes changed")
                                 if filename == "phantom-home.html":
                                     switcher = page.locator("a.solutions-switcher-label")
                                     require(switcher.count() == 1, "Solutions hub link is missing or duplicated")
