@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3
+          ref: cca7ffd3f863bd82124485da0ec77f12bdfd3ea2
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -25,7 +25,7 @@ jobs:
           python -m pip install playwright==1.57.0
           python -m playwright install --with-deps chromium firefox webkit
           npm install --prefix "$RUNNER_TEMP/phantom-audit-deps" --no-audit --no-fund --ignore-scripts axe-core@4.10.3
-      - run: python tools/page_audit_evidence.py --page certificates.html --expected-sha "62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
+      - run: python tools/page_audit_evidence.py --page certificates.html --expected-sha "cca7ffd3f863bd82124485da0ec77f12bdfd3ea2" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -38,7 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3
+          ref: cca7ffd3f863bd82124485da0ec77f12bdfd3ea2
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -47,7 +47,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm install --prefix "$RUNNER_TEMP/phantom-lighthouse" --ignore-scripts --no-audit --no-fund lighthouse@13.6.0
-      - run: python tools/page_audit_lighthouse.py --page certificates.html --request-file .github/phantom-page-audit-request.json --expected-sha "62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3" --out qa-lighthouse --lighthouse "$RUNNER_TEMP/phantom-lighthouse/node_modules/.bin/lighthouse"
+      - run: python tools/page_audit_lighthouse.py --page certificates.html --request-file .github/phantom-page-audit-request.json --expected-sha "cca7ffd3f863bd82124485da0ec77f12bdfd3ea2" --out qa-lighthouse --lighthouse "$RUNNER_TEMP/phantom-lighthouse/node_modules/.bin/lighthouse"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -60,7 +60,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3
+          ref: cca7ffd3f863bd82124485da0ec77f12bdfd3ea2
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -77,7 +77,7 @@ jobs:
           import json,subprocess
           from playwright.sync_api import sync_playwright
           ROOT=Path.cwd()
-          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3"
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="cca7ffd3f863bd82124485da0ec77f12bdfd3ea2"
           OUT=ROOT/"qa-cert-keys";OUT.mkdir(exist_ok=True)
           class Quiet(SimpleHTTPRequestHandler):
               def log_message(self,*a):pass
@@ -85,7 +85,7 @@ jobs:
           Thread(target=server.serve_forever,daemon=True).start()
           base=f"http://127.0.0.1:{server.server_port}/"
           cases=[]
-          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3","cases":cases},ensure_ascii=False,indent=2))
+          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"cca7ffd3f863bd82124485da0ec77f12bdfd3ea2","cases":cases},ensure_ascii=False,indent=2))
           def state(page):
               return page.evaluate("""()=>{let e=document.activeElement;window.__auditIds??=new WeakMap;window.__auditNext??=0;if(!window.__auditIds.has(e))window.__auditIds.set(e,++window.__auditNext);let r=e.getBoundingClientRect(),s=getComputedStyle(e),x=r.left+r.width/2,y=r.top+r.height/2,h=document.elementFromPoint(x,y);let nav=document.querySelector('.support-context-switcher'),head=document.querySelector('.site-header');return {node:window.__auditIds.get(e),tag:e.tagName,text:e.textContent.trim().slice(0,100),href:e.getAttribute('href'),className:String(e.className),inMain:!!e.closest('main'),isArchive:e.matches('details.archive > summary'),top:r.top,bottom:r.bottom,width:r.width,height:r.height,focusVisible:e.matches(':focus-visible'),outline:s.outlineStyle,outlineWidth:s.outlineWidth,boxShadow:s.boxShadow,centerHit:!!h&&(h===e||e.contains(h)),viewport:innerHeight,navBottom:Math.max(0,head?.getBoundingClientRect().bottom||0,nav?.getBoundingClientRect().bottom||0),offscreen:r.bottom<=0||r.top>=innerHeight}}""")
           try:
@@ -143,7 +143,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3
+          ref: cca7ffd3f863bd82124485da0ec77f12bdfd3ea2
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -161,7 +161,7 @@ jobs:
           import json,subprocess
           from playwright.sync_api import sync_playwright
           ROOT=Path.cwd()
-          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3"
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="cca7ffd3f863bd82124485da0ec77f12bdfd3ea2"
           OUT=ROOT/"qa-cert-specific";OUT.mkdir(exist_ok=True)
           class Quiet(SimpleHTTPRequestHandler):
               def log_message(self,*a):pass
@@ -169,7 +169,7 @@ jobs:
           Thread(target=server.serve_forever,daemon=True).start()
           base=f"http://127.0.0.1:{server.server_port}/"
           records=[]
-          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"62b28a5e3bdbc7d76537d45805a27a2c3d75e9d3","cases":records},ensure_ascii=False,indent=2))
+          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"cca7ffd3f863bd82124485da0ec77f12bdfd3ea2","cases":records},ensure_ascii=False,indent=2))
           try:
               with sync_playwright() as pw:
                   for engine in ("chromium","firefox","webkit"):
