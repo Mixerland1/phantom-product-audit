@@ -62,6 +62,9 @@ function build(sources,products,manifests,videos){
      const section=ownId??nearest(html,a.index,"section");
      const context=page+(section?"#"+section:"");
      const fields=[...a[0].matchAll(/<(?:p|span|div)\b[^>]*class="(?:doc-version|doc-date|doc-detail|document-attrs|original-title|filename)"[^>]*>([\s\S]*?)<\/(?:p|span|div)>/gi)].map(x=>clean(x[1])).filter(Boolean);
+     // Preserve the original document label for search without duplicating visible card headings.
+     const originalLabel=a[0].match(/^<article\b[^>]*\bdata-search-original-title="([^"]+)"/i)?.[1];
+     if(originalLabel)fields.push(clean(originalLabel));
      for(const link of links){
        const href=link[1],ext=href.split(".").at(-1).toUpperCase(),d=docs.get(href);
        if(seen.has(href))fail("Duplicate file: "+href);seen.add(href);
