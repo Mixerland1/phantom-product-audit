@@ -208,7 +208,7 @@ jobs:
           failures=[(c["engine"],c["width"],c["theme"],e) for c in cases for e in c["events"] if not e["ok"]]
           keyboard_failures=[(c["engine"],c["width"],c["theme"],e) for c in cases for e in c["keyboard"] if not e["ok"]]
           page_errors=[(c["engine"],c["width"],c["theme"],c["pageerrors"]) for c in cases if c["pageerrors"]]
-          assert all(len(c["events"])==30 and c["keyboard"] for c in cases),[(c["engine"],len(c["events"])) for c in cases]
+          assert all(len(c["events"])==31 and c["keyboard"] for c in cases),[(c["engine"],len(c["events"])) for c in cases]
           assert not failures and not keyboard_failures and not page_errors,(failures,keyboard_failures,page_errors)
           PY
       - uses: actions/upload-artifact@v4
