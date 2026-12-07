@@ -1,0 +1,191 @@
+name: Schemes №23 supplemental audit (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/schemes-23-supplement.yml'
+permissions:
+  contents: read
+jobs:
+  interactions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+          from functools import partial
+          from threading import Thread
+          from urllib.parse import urljoin
+          import json,subprocess
+          from playwright.sync_api import sync_playwright
+          ROOT=Path.cwd()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8"
+          OUT=ROOT/"qa-schemes-specific";OUT.mkdir(exist_ok=True)
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a):pass
+          server=ThreadingHTTPServer(("127.0.0.1",0),partial(Quiet,directory=str(ROOT)))
+          Thread(target=server.serve_forever,daemon=True).start()
+          base=f"http://127.0.0.1:{server.server_port}/"
+          ids=("ip-principle","tricom","minicom","protocols")
+          cases=[]
+          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8","cases":cases},ensure_ascii=False,indent=2))
+          def geom(page,id):
+              return page.evaluate("""id=>{const e=document.getElementById(id),h=e.querySelector('h2').getBoundingClientRect(),i=e.querySelector('img'),r=i.getBoundingClientRect(),n=document.querySelector('.support-context-switcher').getBoundingClientRect();return {headingTop:h.top,headingBottom:h.bottom,navBottom:n.bottom,viewport:innerHeight,scrollY:scrollY,imageHeight:r.height,imageWidth:r.width,complete:i.complete,natural:[i.naturalWidth,i.naturalHeight]}}""",id)
+          try:
+              with sync_playwright() as pw:
+                  for engine in ("chromium","firefox","webkit"):
+                      browser=getattr(pw,engine).launch()
+                      for width in (375,1440):
+                          for theme in ("light","dark"):
+                              case={"engine":engine,"version":browser.version,"width":width,"theme":theme,"events":[],"keyboard":[],"pageerrors":[]}
+                              cases.append(case)
+                              ctx=browser.new_context(viewport={"width":width,"height":812 if width==375 else 900},color_scheme=theme,reduced_motion="reduce")
+                              ctx.add_init_script(f"localStorage.setItem('mdis-theme','{theme}')")
+                              ctx.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base) and r.request.method=="GET" else r.abort())
+                              page=ctx.new_page();page.on("pageerror",lambda e:case["pageerrors"].append(str(e)))
+                              def record(name,fn):
+                                  try:case["events"].append({"name":name,"ok":True,"evidence":fn()})
+                                  except Exception as e:case["events"].append({"name":name,"ok":False,"error":str(e)[:800]})
+                              def visit(id,hub):
+                                  page.goto(base+("support.html" if hub else "connection-schemes.html"),wait_until="load")
+                                  a=page.locator(f'#schemes a[href="connection-schemes.html#{id}"]' if hub else f'#navigation a[href="#{id}"]')
+                                  a.click();page.wait_for_url(base+"connection-schemes.html#"+id)
+                                  page.evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r))))")
+                                  first=geom(page,id)
+                                  i=page.locator("#"+id+" img.scheme-image")
+                                  # Allow native lazy trigger; record whether navigation itself led to load.
+                                  page.wait_for_timeout(300)
+                                  after=geom(page,id)
+                                  i.scroll_into_view_if_needed()
+                                  page.wait_for_function("id=>{let i=document.getElementById(id).querySelector('img');return i.complete&&i.naturalWidth===1448&&i.naturalHeight===1086}",arg=id,timeout=10000)
+                                  assert i.evaluate("async e=>{await e.decode();return true}")
+                                  return {"initial":first,"after_300ms":after,"decoded":geom(page,id),"heading_visible_after_nav":after["headingTop"]>=after["navBottom"]-2 and after["headingTop"]<after["viewport"]}
+                              for id in ids:
+                                  record("hub:"+id,lambda id=id:visit(id,True))
+                                  record("jump:"+id,lambda id=id:visit(id,False))
+                              def fullsize(id):
+                                  page.goto(base+"connection-schemes.html",wait_until="load")
+                                  a=page.locator("#"+id+" a.scheme-fullsize");img=a.locator("img")
+                                  img.scroll_into_view_if_needed()
+                                  assert img.evaluate("async e=>{await e.decode();return e.naturalWidth===1448&&e.naturalHeight===1086}")
+                                  href=a.get_attribute("href");assert href==img.get_attribute("src")
+                                  with ctx.expect_page(timeout=8000) as ev:a.click()
+                                  pop=ev.value
+                                  try:
+                                      pop.wait_for_load_state("load")
+                                      assert pop.url==urljoin(base,href)
+                                      assert pop.evaluate("window.opener===null")
+                                      assert pop.locator("img").first.evaluate("async e=>{await e.decode();return e.naturalWidth===1448&&e.naturalHeight===1086}")
+                                      return {"href":href,"actual_image":True}
+                                  finally:pop.close()
+                              for id in ids:record("fullsize:"+id,lambda id=id:fullsize(id))
+                              page.goto(base+"connection-schemes.html",wait_until="load")
+                              record("request_observation",lambda:page.evaluate("""()=>({specificVisible:[...document.querySelectorAll('main h2')].some(e=>e.textContent.includes('Нужна схема')&&e.getBoundingClientRect().height>0),genericVisible:!!document.querySelector('.site-consultation')?.getBoundingClientRect().height})"""))
+                              def map_decode():
+                                  i=page.locator(".footer-map>img")
+                                  i.scroll_into_view_if_needed()
+                                  page.wait_for_function("()=>{let i=document.querySelector('.footer-map>img');return i?.complete&&i.naturalWidth===2980&&i.naturalHeight===1440}",timeout=12000)
+                                  assert i.evaluate("async e=>{await e.decode();return true}")
+                                  return True
+                              record("map",map_decode)
+                              page.goto(base+"connection-schemes.html",wait_until="load")
+                              seen=set()
+                              for k in range(160):
+                                  page.keyboard.press("Tab")
+                                  page.evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r))))")
+                                  g=page.evaluate("""()=>{let e=document.activeElement;window.__auditIds??=new WeakMap;window.__auditNext??=0;if(!window.__auditIds.has(e))window.__auditIds.set(e,++window.__auditNext);let r=e.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,h=document.elementFromPoint(x,y);return {node:window.__auditIds.get(e),tag:e.tagName,text:e.textContent.trim().slice(0,100),href:e.getAttribute('href'),className:String(e.className),top:r.top,bottom:r.bottom,width:r.width,height:r.height,focusVisible:e.matches(':focus-visible'),centerHit:!!h&&(h===e||e.contains(h)),viewport:innerHeight,offscreen:r.bottom<=0||r.top>=innerHeight}}""")
+                                  if g["tag"]=="BODY":
+                                      if seen:break
+                                      continue
+                                  if g["node"] in seen:break
+                                  seen.add(g["node"]);case["keyboard"].append(g)
+                              ctx.close();save()
+                              print("SCHEME_CASE",engine,width,theme,len(case["events"]),sum(x["ok"] for x in case["events"]),len(case["keyboard"]),flush=True)
+                      browser.close()
+          finally:server.shutdown()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: schemes-specific-evidence
+          path: qa-schemes-specific/
+          retention-days: 14
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - run: |
+          cat > "$RUNNER_TEMP/schemes-benchmark.json" <<'JSON'
+          {
+            "schema": 1,
+            "page": "connection-schemes.html",
+            "benchmark": [
+              {
+                "id": "cisco",
+                "url": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/configExamples/cucm_b_recording-use-cases.html",
+                "host": "www.cisco.com",
+                "why": "Recording call flows and figure captions",
+                "asset_hosts": [
+                  "cisco.com"
+                ]
+              },
+              {
+                "id": "3cx",
+                "url": "https://www.3cx.com/docs/sip-trunk/telstra-enterprise-australia/",
+                "host": "www.3cx.com",
+                "why": "Network topology diagram and concise context",
+                "asset_hosts": [
+                  "3cx.com"
+                ]
+              },
+              {
+                "id": "yeastar",
+                "url": "https://help.yeastar.com/en/p-series-cloud-edition/integrations/yeastar-p-series-pbx-system/interconnect-two-yeastar-p-series-pbx-systems.html",
+                "host": "help.yeastar.com",
+                "why": "Technical PBX topology, labels and adjacent instructions",
+                "asset_hosts": [
+                  "yeastar.com"
+                ]
+              },
+              {
+                "id": "asterisk",
+                "url": "https://docs.asterisk.org/Configuration/Channel-Drivers/SIP/Configuring-res_pjsip/PJSIP-Configuration-Sections-and-Relationships/",
+                "host": "docs.asterisk.org",
+                "why": "Technical diagram and explanatory text",
+                "asset_hosts": [
+                  "asterisk.org",
+                  "readthedocs.io"
+                ]
+              }
+            ]
+          }
+          JSON
+          python tools/page_audit_benchmark.py --page connection-schemes.html --request-file "$RUNNER_TEMP/schemes-benchmark.json" --expected-sha "580dcbd34e0908d7a96e4d9a69adf3b42d19bbb8" --out qa-schemes-benchmark
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: schemes-benchmark-evidence
+          path: qa-schemes-benchmark/
+          retention-days: 14
