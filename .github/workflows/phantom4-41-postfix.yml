@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: eb59c0f0caa0628878530aaa9b1555e79c211ec4
+          ref: f198247e95929f8fa96ea17f1ad0c3542ca2be0b
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -33,7 +33,7 @@ jobs:
           from playwright.sync_api import sync_playwright
           ROOT=Path.cwd()
           AXE=Path(os.environ['RUNNER_TEMP'])/'phantom4-axe/node_modules/axe-core/axe.min.js'
-          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="eb59c0f0caa0628878530aaa9b1555e79c211ec4"
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="f198247e95929f8fa96ea17f1ad0c3542ca2be0b"
           OUT=ROOT/"qa-phantom4-specific";OUT.mkdir(exist_ok=True)
           class Quiet(SimpleHTTPRequestHandler):
               def log_message(self,*a):pass
@@ -44,7 +44,7 @@ jobs:
           docs={x["path"]:x for kind in ("pdf","word") for x in json.loads((ROOT/f"assets/support/{kind}-manifest.json").read_text()) if x["page"]==name}
           assert len(docs)==7
           cases=[]
-          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"eb59c0f0caa0628878530aaa9b1555e79c211ec4","cases":cases},ensure_ascii=False,indent=2))
+          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"f198247e95929f8fa96ea17f1ad0c3542ca2be0b","cases":cases},ensure_ascii=False,indent=2))
           def frames(p):p.evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r))))")
           def state(p):
               return p.evaluate("""()=>{let e=document.activeElement;window.__auditIds??=new WeakMap;window.__auditNext??=0;if(!window.__auditIds.has(e))window.__auditIds.set(e,++window.__auditNext);let r=e.getBoundingClientRect(),h=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return {node:window.__auditIds.get(e),tag:e.tagName,text:e.textContent.trim().slice(0,100),href:e.getAttribute('href'),top:r.top,bottom:r.bottom,width:r.width,height:r.height,focusVisible:e.matches(':focus-visible'),centerHit:!!h&&(h===e||e.contains(h)),viewport:innerHeight,offscreen:r.bottom<=0||r.top>=innerHeight}}""")
