@@ -76,7 +76,7 @@ function render(items){
    const actions=el("div","support-inline");actions.append(a,b);list.append(p,actions);
  }
 }
-fetch("assets/support/search-index.json?v=20261207-faq39-1",{credentials:"same-origin",cache:"default",redirect:"error"})
+fetch("assets/support/search-index.json?v=20261207-cross43-1",{credentials:"same-origin",cache:"default",redirect:"error"})
  .then(response=>{if(!response.ok)throw Error("Index response");return response.json();})
  .then(data=>{
    if(data.schema!==1||!Array.isArray(data.items)||data.items.length!==101||!data.items.every(valid))throw Error("Index validation");

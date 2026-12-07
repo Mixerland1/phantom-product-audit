@@ -525,6 +525,11 @@ def inspect_nav(page, filename: str, width: int):
                      "phantom-ultra.html"]:
             require(page.locator(f'.product-image[href="{href}"]').count() == 1,
                     f"Catalog model card missing route {href}")
+    if filename == "support-phantom-cross.html":
+        require(page.locator("main .doc-card a.doc-open").count() == 3, "Cross manual count changed")
+        require(page.locator("#user .doc-date").inner_text().replace("\xa0", " ").endswith("28.07.2026"), "Cross user guide edition missing")
+        require(page.locator("#guide a").count() == 3, "Cross role index missing")
+        require(page.locator("#request a[href^='mailto:support@mdis.ru']").count() == 1, "Cross support request missing")
     if filename == "connection-schemes.html":
         expected = ["ip-principle", "tricom", "minicom", "protocols"]
         for anchor in expected:
