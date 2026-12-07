@@ -1,0 +1,100 @@
+name: Schemes №23 owner-approved localized asset correction (temporary)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/schemes-23-image-correction.yml'
+permissions:
+  contents: write
+jobs:
+  correct-image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 39186a79984b573e03e891f1e011cfa79eb9481c
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pillow==11.3.0 numpy==2.2.6 opencv-python-headless==4.12.0.88
+      - run: |
+          python - <<'PY'
+          from PIL import Image,ImageDraw
+          import numpy as np, cv2
+          from pathlib import Path
+          import hashlib,subprocess,re,json
+          root=Path.cwd()
+          p=root/"assets/schemes/tricom-gip.webp"
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="39186a79984b573e03e891f1e011cfa79eb9481c"
+          before=p.read_bytes()
+          assert hashlib.sha256(before).hexdigest()=="a6114f6616051eeeea95eb9a7efb44ceb8ed3e7641bfa3f7f2d123f398a04cdb"
+          im=Image.open(p).convert("RGB")
+          a=np.array(im)
+          assert im.size==(1448,1086)
+          y,x=np.indices(a.shape[:2])
+          R,G,B=[a[:,:,i].astype("int16") for i in range(3)]
+          mask=(((x>=143)&(x<=198)&(y>=636)&(y<=659)) & (R-G>5)&(R-B>5)).astype("uint8")*255
+          fixed=cv2.inpaint(a,mask,3,cv2.INPAINT_TELEA)
+          S=4
+          overlay=Image.new("L",(1448*S,1086*S),0)
+          d=ImageDraw.Draw(overlay)
+          pts=[(191.4,635.5),(191.4,727),(191.2,732),(190,736),(187.8,739),(184.6,741),(180.5,742),(177.5,742)]
+          d.line([(round(xx*S),round(yy*S)) for xx,yy in pts],fill=255,width=4*S,joint="curve")
+          alpha=np.asarray(overlay.resize(im.size,Image.Resampling.LANCZOS)).astype(float)/255
+          alpha[(x<174)|(x>198)|(y<634)|(y>746)]=0
+          color=np.array([234,14,20])
+          result=np.rint(fixed*(1-alpha[:,:,None])+color*alpha[:,:,None]).astype("uint8")
+          changed=np.any(result!=a,axis=2)
+          assert 0<int(changed.sum())<2000
+          assert not np.any(changed & ~((x>=140)&(x<=200)&(y>=634)&(y<=746)))
+          Image.fromarray(result).save(p,format="WEBP",lossless=True,method=6)
+          assert np.array_equal(np.array(Image.open(p).convert("RGB")),result)
+          out=Path("qa-scheme-edit")
+          out.mkdir(exist_ok=True)
+          im.crop((95,540,265,790)).resize((680,1000)).save(out/"before.png")
+          Image.fromarray(result).crop((95,540,265,790)).resize((680,1000)).save(out/"after.png")
+          Image.fromarray(result).save(out/"current.png")
+          rows=[]
+          for name in ["ip-principle","tricom-gip","minicom-dx500","protocols-sip-h323"]:
+              f=root/"assets/schemes"/(name+".webp")
+              data=f.read_bytes()
+              with Image.open(f) as img:
+                  img.load()
+                  assert img.size==(1448,1086)
+              rows.append({"name":name,"size":len(data),"blob":subprocess.check_output(["git","hash-object",str(f)],text=True).strip(),"sha256":hashlib.sha256(data).hexdigest(),"format":"WebP lossless (VP8L)" if b"VP8L" in data[:40] else "WebP (VP8)"})
+          for r,expected in zip(rows,["f8269199d46093554e192fd62a9a802b63793deb",None,"268223b7b5e54b022409449757075e8e4b49fe8b","130d07703be538e19e5cdbbaf273791cd9309590"]):
+              if expected:assert r["blob"]==expected
+          doc=root/"docs/SCHEMES_ASSETS.md"
+          s=doc.read_text()
+          for r in rows:
+              pattern=r"(\| [^|\n]+ \| "+chr(96)+re.escape(r["name"])+r"\.webp"+chr(96)+r" \| )[^|]+(\| 1448×1086 \| )[^|]+(\|)"
+              s,n=re.subn(pattern,lambda m:m[1]+f'{r["size"]:,}'.replace(","," ")+" байт "+m[2]+chr(96)+r["blob"]+chr(96)+" "+m[3],s)
+              assert n==1,(r,n)
+          total=sum(r["size"] for r in rows)
+          s=s.replace("Дата актуализации: 12.11.2026.","Дата актуализации: 07.12.2026.")
+          s=s.replace("Формат всех изображений — WebP VP8 (с потерями).","Формат изображений — WebP. ТРИКОМ GIP после точечной правки сохранён без потерь (VP8L); другие три файла оставлены без изменений.")
+          s=s.replace("559 574 байта",f"{total:,}".replace(","," ")+" байт")
+          s=s.replace("## История и проверки","## История и проверки\n\n- 07.12.2026: F23-03/04, по согласованию владельца, локально восстановлено соединение нижнего GSM-шлюза с верхним регистратором на схеме ТРИКОМ; изменено "+str(int(changed.sum()))+" пикселей, все остальные пиксели идентичны исходному WebP после декодирования. Формат без потерь выбран для сохранения остальной графики. Три другие схемы не менялись. Актуальная четвёртая схема включает ранее согласованную правку PR #101 (Lan1/Lan2/Lan3).")
+          doc.write_text(s)
+          report={"old_sha256":hashlib.sha256(before).hexdigest(),"changed_pixels":int(changed.sum()),"bbox":[int(x[changed].min()),int(y[changed].min()),int(x[changed].max()),int(y[changed].max())],"outside_mask_identical":True,"images":rows,"total":total}
+          (out/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print("SCHEME_EDIT",json.dumps(report,ensure_ascii=False))
+          PY
+      - name: Commit only approved asset and internal register to exact fix branch
+        run: |
+          set -eu
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/schemes/tricom-gip.webp docs/SCHEMES_ASSETS.md
+          test "$(git diff --cached --name-only | wc -l)" -eq 2
+          git commit -m "fix(schemes): correct lower GSM connection and refresh image register"
+          git push origin HEAD:refs/heads/fix/schemes-23-20261207
+          git rev-parse HEAD
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: schemes-23-localized-image-diff
+          path: qa-scheme-edit/
+          retention-days: 14
