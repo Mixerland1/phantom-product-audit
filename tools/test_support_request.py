@@ -171,6 +171,8 @@ try:
                     assert page.locator(".faq-item summary .faq-toggle svg").count()==42
                     assert page.locator(".faq-index-links span").all_text_contents()==["6","5","7","8","7","4","5"]
                     assert page.locator(".faq-index > strong").count()==0
+                    assert page.locator("#related h2").text_content()=="Документация"
+                    assert page.locator("#related .category-chips a").evaluate_all("(els)=>els.map(e=>[e.getAttribute('href'),e.textContent])")==[["support-phantom-cross.html","Phantom Cross"],["support-phantom-active.html","Phantom Active"],["support-phantom-4.html","Phantom 4"],["support-phantom-2.html","Phantom 2"],["support-phantom-ultra.html","Phantom Ultra"],["support-stantsiya-zapisi.html","Станция записи"],["connection-schemes.html","Схемы подключения"]]
                     for question,href,label in (("faq-version-documentation","support.html#generations","Документация"),("faq-operating-systems","support.html#generations","Документация по версиям"),("faq-export-audio","support-phantom-cross.html#user","Руководство пользователя Phantom Cross"),("faq-duplicate-server","phantom-cross.html#duplicate","Дублирование записей"),("faq-warranty","modernization.html#service","Гарантийное и послегарантийное обслуживание")):
                         link=page.locator(f"#{question} .faq-more a[href='{href}']")
                         assert link.count()==1 and link.text_content().replace("\xa0"," ").strip().startswith(label),question
