@@ -552,8 +552,51 @@ def inspect_nav(page, filename: str, width: int):
                     f"Connection scheme space must be reserved before lazy load: {img}")
         require(page.locator("a[href^='https://mdis.ru/']").count() == 0,
                 "Connection schemes link to legacy site")
-        require(page.locator("#request h2").is_visible() and page.locator('#request a[href^="mailto:sales@mdis.ru"]').count()==1,
-                "Connection-specific request missing")
+        require(page.locator(".scheme-list > li").count() == 4, "Expected four ordered scheme cards")
+        require(page.locator(".scheme-number").all_text_contents() == ["01", "02", "03", "04"], "Scheme numbering is not separately styled")
+        require(page.locator("#project-checklist").inner_text().strip() == "", "Unnecessary project checklist is still present")
+        require(page.locator("main > section.site-consultation").count() == 1, "Shared consultation missing")
+        require(page.locator("#site-consultation-heading").inner_text().replace("\\xa0", " ").strip() == "Подберём конфигурацию под вашу задачу", "Wrong consultation heading")
+        require(page.locator("#site-consultation-form").count() == 1, "Shared consultation form missing")
+        require(page.get_by_text("Нужна схема для вашей АТС?", exact=True).count() == 0, "Old request still present")
+        for anchor in expected:
+            card = page.locator(f"#{anchor} .scheme-card")
+            card.locator(".scheme-fullsize").scroll_into_view_if_needed()
+            preview = card.locator(".scheme-image")
+            preview.evaluate("e=>e.decode()")
+            rect = preview.bounding_box()
+            require(rect["height"] <= page.evaluate("innerHeight") - 100, f"Preview taller than useful viewport: {anchor}")
+            copy = card.locator(".scheme-copy").bounding_box()
+            figure = card.locator(".diagram").bounding_box()
+            require((copy["x"] + copy["width"] <= figure["x"] + 1) if width >= 768 else (copy["y"] + copy["height"] <= figure["y"] + 1), f"Wrong responsive scheme composition: {anchor}")
+            trigger = card.locator(".scheme-fullsize")
+            require(trigger.inner_text().strip() == "Развернуть", "Wrong action label")
+            trigger.click()
+            viewer = page.locator("#scheme-viewer")
+            viewer.wait_for(state="visible")
+            large = viewer.locator(".scheme-viewer-image")
+            large.evaluate("e=>e.decode()")
+            require(large.evaluate("e=>e.naturalWidth===1448 && e.naturalHeight===1086"), f"Original image resolution lost: {anchor}")
+            expanded = large.bounding_box()["width"]
+            require(expanded >= rect["width"] * 1.10, f"Expanded scheme did not grow: {anchor}")
+            viewer.locator('[data-viewer="in"]').click()
+            require(large.bounding_box()["width"] > expanded * 1.2, f"Zoom did not enlarge scheme: {anchor}")
+            viewer.locator('[data-viewer="out"]').click()
+            require(abs(large.bounding_box()["width"] - expanded) <= 3, f"Zoom out mismatch: {anchor}")
+            viewer.locator('[data-viewer="fit"]').click()
+            stage = viewer.locator(".scheme-viewer-stage").bounding_box()
+            fitted = large.bounding_box()
+            require(fitted["width"] <= stage["width"] and fitted["height"] <= stage["height"], f"Fit action clips scheme: {anchor}")
+            page.keyboard.press("Escape")
+            viewer.wait_for(state="hidden")
+            page.wait_for_function("(id)=>document.activeElement===document.querySelector('#'+id+' .scheme-fullsize')", arg=anchor)
+            trigger.press("Enter")
+            viewer.wait_for(state="visible")
+            viewer.locator('[data-viewer="close"]').click()
+            viewer.wait_for(state="hidden")
+            page.wait_for_function("(id)=>document.activeElement===document.querySelector('#'+id+' .scheme-fullsize')", arg=anchor)
+            require(page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"), "Horizontal page overflow after viewer")
+        page.evaluate("scrollTo({top:0,behavior:'instant'})")
         require(page.locator(".constraint").count()==0, "Public audit commentary must be absent")
     if filename in {"personal-solutions.html", "modernization.html", "training.html"}:
         require(page.locator('.solutions-switcher-label[href="services.html"]').count() == 1,
@@ -1010,7 +1053,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "faq.html", "certificates.html", "connection-schemes.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
+                                elif filename in {"support.html", "faq.html", "certificates.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Support and editorial pages must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
