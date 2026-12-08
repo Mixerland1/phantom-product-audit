@@ -464,6 +464,10 @@ try:
                         assert page.locator("#contact h2").is_visible()
                         assert page.locator(".site-consultation").count()==0
                         assert page.locator("#types .document-index a").count()==9
+                        assert page.locator("#types .panel-title").count()==0
+                        assert hero.locator(".hero-subtitle").text_content().replace("\\xa0"," ")=="Соответствие нормативным и отраслевым требованиям"
+                        assert hero.locator(".lead").is_visible()
+                        assert page.locator("#types .document-index").evaluate("(el)=>getComputedStyle(el).gridTemplateColumns.split(' ').length")==1
                         assert page.locator('main a[href="rewards.html#diplomas"]').count()==1
                         assert page.locator('main a[href^="https://mdis.ru/upload/iblock/"][href$=".pdf"]').count()==14
                         transport=page.locator('#declarations a[href="https://mdis.ru/upload/iblock/f71/frml4uarwusvxblrgjqjw94yyd5xqppo.pdf"]')
