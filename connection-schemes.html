@@ -25,7 +25,7 @@ html[data-theme=dark]{--ink:#f4f7fb;--muted:#b5c0cf;--canvas:#101928;--paper:#18
 .scheme-number{display:inline-grid;place-items:center;min-width:52px;height:42px;padding:0 12px;border:1px solid var(--line);border-radius:8px;color:#234878;background:#edf4fb;font-size:23px;font-weight:750;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.03em;margin-bottom:16px}
 .scheme-card h2{font-size:clamp(24px,2.4vw,34px);line-height:1.2;overflow-wrap:anywhere}
 .scheme-card .intro{font-size:16px;line-height:1.65}
-.scheme-card .diagram{margin:0;padding:0;border:0;border-radius:0;min-width:0;box-shadow:none;background:transparent}
+.scheme-card .diagram,html[data-theme=dark] .scheme-card .diagram{margin:0;padding:0;border:0;border-radius:0;min-width:0;box-shadow:none;background:transparent}
 .scheme-card .scheme-image{width:min(calc(100% - 22px), max(160px, calc((100svh - 220px) * 4 / 3)));height:auto;margin:auto;aspect-ratio:4/3;object-fit:contain}
 .scheme-card .scheme-image-link{display:block;width:100%;margin:auto}
 .scheme-card .scheme-fullsize{display:inline-flex;gap:8px;align-items:center;min-height:44px;padding:7px 12px;border:1px solid #c5d5e5;border-radius:7px;text-decoration:none;background:#f2f7fc;color:#234878}
