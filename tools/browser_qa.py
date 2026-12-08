@@ -556,7 +556,7 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator(".scheme-number").all_text_contents() == ["01", "02", "03", "04"], "Scheme numbering is not separately styled")
         require(page.locator("#project-checklist").inner_text().strip() == "", "Unnecessary project checklist is still present")
         require(page.locator("main > section.site-consultation").count() == 1, "Shared consultation missing")
-        require(page.locator("#site-consultation-heading").inner_text().replace("\\xa0", " ").strip() == "Подберём конфигурацию под вашу задачу", "Wrong consultation heading")
+        require(" ".join(page.locator("#site-consultation-heading").inner_text().split()) == "Подберём конфигурацию под вашу задачу", "Wrong consultation heading")
         require(page.locator("#site-consultation-form").count() == 1, "Shared consultation form missing")
         require(page.get_by_text("Нужна схема для вашей АТС?", exact=True).count() == 0, "Old request still present")
         for anchor in expected:
