@@ -420,7 +420,7 @@ try:
                     assert hero.get_attribute("data-art")==kind
                     assert page.locator("nav.support-context-switcher").count()==1
                     if kind=="faq":
-                        assert hero.locator("h1").inner_text()=="Частые вопросы"
+                        assert hero.locator("h1").inner_text()=="Вопросы и ответы"
                     if kind=="certificates":
                         assert page.locator("#contact h2").is_visible()
                         assert page.locator(".site-consultation").count()==0
