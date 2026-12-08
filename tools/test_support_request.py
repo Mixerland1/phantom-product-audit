@@ -146,6 +146,22 @@ try:
                         }"""), "Question must not be hidden behind sticky navigation"
                     else:
                         assert page.locator("#"+href.split("#")[1]).count()==1
+                if width in (375,1440):
+                    page.goto(base+"faq.html")
+                    question=page.locator("#faq-special-technical-means")
+                    summary=question.locator("summary")
+                    summary.scroll_into_view_if_needed()
+                    assert summary.locator(".faq-toggle svg").count()==1
+                    assert summary.locator(".faq-toggle").evaluate("(e)=>getComputedStyle(e).borderRadius")=="0px"
+                    assert question.get_attribute("open") is None
+                    shots=ROOT/"qa-artifacts"
+                    shots.mkdir(exist_ok=True)
+                    page.locator("#general .faq-list").screenshot(path=str(shots/f"faq-closed-{width}-{theme}.png"))
+                    summary.click()
+                    assert question.locator(".faq-answer").is_visible()
+                    page.locator("#general .faq-list").screenshot(path=str(shots/f"faq-open-{width}-{theme}.png"))
+                    summary.click()
+                    assert question.get_attribute("open") is None
                 if width==1440 and theme=="light":
                     data=json.loads((ROOT/"assets/support/search-index.json").read_text(encoding="utf-8"))
                     assert len(data["items"])==103
@@ -163,7 +179,7 @@ try:
                         "faq-remote-management":("Да.","локальной сети"),
                         "faq-warranty":("12","после гарантии"),
                     }.items():
-                        answer=page.locator("#"+anchor+" .faq-answer").text_content().replace("\\xa0"," ").lower()
+                        answer=page.locator("#"+anchor+" .faq-answer").text_content().replace("\xa0"," ").lower()
                         assert all(term.lower() in answer for term in terms),(anchor,answer)
                     for item in [x for x in data["items"] if x["kind"]=="faq"]:
                         page.goto(base+item["href"])
