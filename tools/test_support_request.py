@@ -184,10 +184,11 @@ try:
                         "faq-storage-format":("стандартными мультимедийными",),
                         "faq-digital-pbx-models":("Avaya","NEC","Panasonic"),
                         "faq-archive-capacity":("5,8","13"),
-                        "faq-long-term-storage":("Да.","сменные"),
+                        "faq-long-term-storage":("да.","сменные hdd","cd-rw/dvd-rw","стримеры","modd"),
+                        "faq-operating-systems":("windows 2000/sp4","xp professional edition/sp3","windows server 2003","vista","windows 7, 8 и 10","2.3","до windows 7","4.10","до windows 10","2016","2019","5.x","astra linux"),
                         "faq-remote-management":("Да.","локальной сети"),
                         "faq-warranty":("12","регистраторы","компьютеры","послегарантийного"),
-                        "faq-custom-pbx-connection":("бесплатно","1–2 недели"),
+                        "faq-custom-pbx-connection":("бесплатной","1–2 недели","nitsuko","bosch"),
                         "faq-regional-delivery":("доставка бесплатная","невозможно","проезд","проживание"),
                         "faq-trial-operation":("без залога","доставка оборудования","подключение бесплатны"),
                     }.items():
