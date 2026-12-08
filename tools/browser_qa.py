@@ -828,8 +828,11 @@ def inspect_nav(page, filename: str, width: int):
         nav = page.locator("nav.support-context-switcher")
         require(nav.count() == 1, f"{filename} must have exactly one contextual navigation strip")
         require(nav.evaluate("(el) => el.previousElementSibling?.matches('.hero')"), "Navigation must follow hero")
-        hub = "support.html#generations" if is_documentation else "support.html"
+        hub = "support.html#generations" if is_documentation else filename
         require(nav.locator(f'a.solutions-switcher-label[href="{hub}"]').count() == 1, "Context hub link missing")
+        if not is_documentation:
+            labels = nav.locator(".solutions-switcher-neighbor, .solutions-switcher-label").all_text_contents()
+            require(len(set(labels)) == 3, f"Support navigation repeats labels: {labels}")
         require(nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == cycle[(pos-1)%len(cycle)], "Previous route mismatch")
         require(nav.locator(".solutions-switcher-neighbor--next").get_attribute("href") == cycle[(pos+1)%len(cycle)], "Next route mismatch")
         require(nav.evaluate("(el) => getComputedStyle(el).position") == "sticky", "Support navigation must be sticky")
