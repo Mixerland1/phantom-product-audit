@@ -1192,16 +1192,16 @@ def main():
                                     require(page.locator('[data-legacy]').count() == 0,
                                             "Historical duplicate attributes must not appear in the progress table")
                                     filter_counts = page.locator('.filter-count').all_text_contents()
-                                    require(filter_counts == ["55", "10", "1", "44"],
+                                    require(filter_counts == ["55", "10", "3", "42"],
                                             "Filters must count only the 55 relevant pages")
                                     metric_values = page.locator(".metrics .metric").all_text_contents()
                                     require(len(metric_values) == 4
                                             and "55" in metric_values[0] and "Страниц сайта" in metric_values[0]
                                             and "10" in metric_values[1] and "Готовы" in metric_values[1]
-                                            and "1" in metric_values[2] and "В работе" in metric_values[2]
+                                            and "3" in metric_values[2] and "В работе" in metric_values[2]
                                             and "45" in metric_values[3] and "Не готовы" in metric_values[3],
                                             "Migration dashboard must show all four current summary metrics")
-                                    require(page.locator(".metric--not-ready").get_attribute("title") == "1 страница в работе и 44 без статуса готовности",
+                                    require(page.locator(".metric--not-ready").get_attribute("title") == "3 страницы в работе и 42 без статуса готовности",
                                             "Not-ready total must explain that it includes active pages")
                                     ready_metric_color = page.locator(".metric--ready strong").evaluate("(el) => getComputedStyle(el).color")
                                     ready_check_color = page.locator(".check.ready").first.evaluate("(el) => getComputedStyle(el).color")
@@ -1319,23 +1319,23 @@ def main():
                                     require(page.locator("tr.page-row:visible").count() == 10,
                                             "Ready filter must show ten pages")
                                     page.locator('button[data-filter="pending"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 1,
-                                            "In-progress filter must include only page 06")
+                                    require(page.locator("tr.page-row:visible").count() == 3,
+                                            "In-progress filter must include pages 06, 41 and 43")
                                     work_rows = page.locator('tr.page-row[data-progress="true"]')
-                                    require(work_rows.count() == 1,
-                                            "Exactly one explicitly active page expected")
+                                    require(work_rows.count() == 3,
+                                            "Exactly three explicitly active pages expected")
                                     work_files = work_rows.locator('.page-file').all_text_contents()
-                                    require(set(work_files) == {"company.html"},
+                                    require(set(work_files) == {"company.html", "support-phantom-cross.html", "support-phantom-4.html"},
                                             "Work marker must be on page 06")
-                                    require(work_rows.locator('.work-status .work-dot').count() == 1,
+                                    require(work_rows.locator('.work-status .work-dot').count() == 3,
                                             "All in-progress pages need a yellow dot")
                                     require(work_rows.locator('.work-status').first.inner_text().strip() == "В работе",
                                             "In-progress badge must be self-explanatory")
                                     require(page.locator(".legend-work").count() == 1,
                                             "Yellow status must be explained in the legend")
                                     page.locator('button[data-filter="queued"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 44,
-                                            "Unassigned filter should show remaining 44 pages")
+                                    require(page.locator("tr.page-row:visible").count() == 42,
+                                            "Unassigned filter should show remaining 42 pages")
                                     require(page.locator('button[data-filter="archive"]').count() == 0,
                                             "Archive filter must not be present")
                                     page.locator('button[data-filter="all"]').click()
