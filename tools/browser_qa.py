@@ -460,6 +460,19 @@ def inspect_nav(page, filename: str, width: int):
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
                 require(actual == ["history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
             group.locator("summary").click()
+    product_cycle = ["phantom-micro.html","phantom-pc-2.html","phantom-pro-level-5.html","phantom-pro-level-6.html","phantom-ultra.html","phantom-boards.html","phantom-cross.html","phantom-active.html","phantom-monitoring.html","phantom-asr.html","stantsiya-zapisi.html","aviaton.html","pultex.html"]
+    if filename in product_cycle:
+        pos = product_cycle.index(filename)
+        prev_product, next_product = product_cycle[(pos-1)%len(product_cycle)], product_cycle[(pos+1)%len(product_cycle)]
+        product_nav = page.locator(".product-switcher")
+        if product_nav.count():
+            require(product_nav.locator(".product-carousel-control").count() == 2, "Product carousel controls missing")
+            for control, destination in zip(product_nav.locator(".product-carousel-control").all(), [prev_product, next_product]):
+                expected_name = {"phantom-micro.html":"Phantom MICRO","phantom-pc-2.html":"Phantom PC 2","phantom-pro-level-5.html":"Phantom Pro уровня 5","phantom-pro-level-6.html":"Phantom Pro уровня 6","phantom-ultra.html":"Phantom Ultra","phantom-boards.html":"Интерфейсные платы","phantom-cross.html":"Phantom Cross","phantom-active.html":"Phantom Active","phantom-monitoring.html":"Мониторинг Phantom","phantom-asr.html":"ASR – переговоры в тексте","stantsiya-zapisi.html":"Станция записи","aviaton.html":"Авиатон","pultex.html":"PultEx"}[destination]
+                require(control.get_attribute("aria-label").endswith(expected_name), "Product arrow order differs from menu")
+        else:
+            require(page.locator(f'.solutions-switcher-neighbor--previous[href="{prev_product}"]').count() == 1, "Previous product mismatch")
+            require(page.locator(f'.solutions-switcher-neighbor--next[href="{next_product}"]').count() == 1, "Next product mismatch")
     if filename == "pultex.html":
         require(page.locator('a[href^="https://pultex.pro/wp-content/uploads/"]').count() == 4,
                 "PultEx must link four specific manufacturer documents")
