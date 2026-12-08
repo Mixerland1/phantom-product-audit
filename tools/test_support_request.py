@@ -391,7 +391,10 @@ try:
                         assert page.locator("#types .document-index a").count()==9
                         assert page.locator('main a[href="rewards.html#diplomas"]').count()==1
                         assert page.locator('main a[href^="https://mdis.ru/upload/iblock/"][href$=".pdf"]').count()==14
-                        assert page.locator("#declarations").inner_text().find("МВД.03.001755")>=0
+                        transport=page.locator('#declarations a[href="https://mdis.ru/upload/iblock/f71/frml4uarwusvxblrgjqjw94yyd5xqppo.pdf"]')
+                        assert transport.count()==1 and transport.is_visible()
+                        assert "МВД.03.001755" in (transport.get_attribute("aria-label") or "")
+                        assert page.locator("main .hero-facts, main .doc-head, main .status, main .doc-meta, main .doc-kind").count()==0
                         assert page.locator("#declarations").inner_text().find("19.08.2028")==-1
                     page.wait_for_function("() => document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
                     assert hero.locator(".support-art-motion").evaluate("(e)=>getComputedStyle(e).backgroundImage.includes('support-"+kind+"-hero.webp')")
