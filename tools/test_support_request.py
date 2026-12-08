@@ -462,7 +462,9 @@ try:
                         assert " ".join(page.locator("#site-consultation-heading").text_content().split())=="Подберём конфигурацию под вашу задачу"
                     if kind=="certificates":
                         assert page.locator('main #contact, main .contact-actions, #types a[href="#contact"]').count()==0
-                        assert page.locator(".site-consultation").count()==0
+                        assert page.locator("main > section.site-consultation").count()==1
+                        assert page.locator("#site-consultation-form").count()==1
+                        assert " ".join(page.locator("#site-consultation-heading").text_content().split())=="Подберём конфигурацию под вашу задачу"
                         assert page.locator("#types .document-index a").count()==6
                         assert page.locator("#types .panel-title").count()==0
                         assert " ".join(hero.locator(".hero-subtitle").text_content().split())=="Соответствие нормативным и отраслевым требованиям"

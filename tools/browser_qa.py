@@ -1096,7 +1096,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "certificates.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
+                                elif filename in {"support.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Support and editorial pages must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
