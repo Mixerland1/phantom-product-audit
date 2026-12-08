@@ -178,6 +178,9 @@ try:
                         "faq-long-term-storage":("Да.","сменные"),
                         "faq-remote-management":("Да.","локальной сети"),
                         "faq-warranty":("12","после гарантии"),
+                        "faq-custom-pbx-connection":("бесплатно","1–2 недели"),
+                        "faq-regional-delivery":("доставка бесплатная","невозможно","проезд","проживание"),
+                        "faq-trial-operation":("без залога","доставка оборудования","подключение бесплатны"),
                     }.items():
                         answer=page.locator("#"+anchor+" .faq-answer").text_content().replace("\xa0"," ").lower()
                         assert all(term.lower() in answer for term in terms),(anchor,answer)
