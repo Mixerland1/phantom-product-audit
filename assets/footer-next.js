@@ -76,6 +76,7 @@
   ];
   const supportHub=/\/support\.html$/.test(pathname);
   const supportConsent=/\/support-consent\.html$/.test(pathname);
+  const documentationHub=/\/documentation\.html$/.test(pathname);
   const documentationIndex=documentationPages.findIndex(page=>pathname.endsWith('/'+page.path));
   const supportIndex=supportConsent?1:supportHub?0:supportPages.findIndex(page=>pathname.endsWith('/'+page.path));
   const supportPosition=()=>supportHub?(location.hash==='#contact'?1:0):supportIndex;
@@ -100,21 +101,21 @@
   const productIndex=productPages.findIndex(page=>pathname.endsWith('/'+page.path));
   const serviceIndex=source?-1:servicePages.findIndex(page=>pathname.endsWith('/'+page.path));
   const companyIndex=source?-1:companyPages.findIndex(page=>pathname.endsWith('/'+page.path));
-  const isDocumentation=documentationIndex!==-1;
+  const isDocumentation=documentationHub||documentationIndex!==-1;
   const isSupport=supportIndex!==-1;
   const isProduct=productIndex!==-1;
   const isSolution=solutionIndex!==-1;
   const isService=serviceIndex!==-1;
   const isCompany=companyIndex!==-1||isContacts;
   if(hero&&(isCompany||isDocumentation||isSupport||isProduct||isSolution||isService)&&!document.querySelector('.solutions-switcher')&&!document.querySelector('.product-switcher')){
-    const docsContext=()=>isDocumentation||(supportHub&&location.hash==='#generations');
+    const docsContext=()=>isDocumentation;
     const pagesFor=()=>isContacts?contactPages:isCompany?companyPages:docsContext()?documentationPages:isSupport?supportPages:isProduct?productPages:isSolution?solutionPages:servicePages;
     const indexFor=()=>isContacts?1:isCompany?companyIndex:docsContext()?documentationIndex:isSupport?supportPosition():isProduct?productIndex:isSolution?solutionIndex:serviceIndex;
-    const context=()=>isCompany?['Переход между разделами компании','Предыдущий раздел компании','Следующий раздел компании','О компании','company.html']:docsContext()?['Переход между страницами документации','Предыдущий документ','Следующий документ','Вся документация','support.html#generations']:isSupport?['Переход между разделами поддержки','Предыдущий раздел поддержки','Следующий раздел поддержки',supportPages[supportPosition()].name,supportPages[supportPosition()].path]:isProduct?['Переход между продуктами','Предыдущий продукт','Следующий продукт','Все продукты',source?homePath+'#products':'phantom-catalog.html']:isSolution?['Переход между решениями','Предыдущее решение','Следующее решение','Все решения','solutions.html']:['Переход между услугами','Предыдущая услуга','Следующая услуга','Все услуги','services.html'];
+    const context=()=>isCompany?['Переход между разделами компании','Предыдущий раздел компании','Следующий раздел компании','О компании','company.html']:docsContext()?['Переход между страницами документации','Предыдущий документ','Следующий документ','Вся документация','documentation.html']:isSupport?['Переход между разделами поддержки','Предыдущий раздел поддержки','Следующий раздел поддержки',supportPages[supportPosition()].name,supportPages[supportPosition()].path]:isProduct?['Переход между продуктами','Предыдущий продукт','Следующий продукт','Все продукты',source?homePath+'#products':'phantom-catalog.html']:isSolution?['Переход между решениями','Предыдущее решение','Следующее решение','Все решения','solutions.html']:['Переход между услугами','Предыдущая услуга','Следующая услуга','Все услуги','services.html'];
     const [navigationName,previousName,nextName,allLabel,allLink]=context();
     const pageAt=offset=>{
       const pages=pagesFor(),currentIndex=indexFor();
-      if(docsContext()&&supportHub)return offset<0?pages[pages.length-1]:pages[0];
+      if(documentationHub)return offset<0?pages[pages.length-1]:pages[0];
       if((isService||isSolution)&&currentIndex>0){
         const detailPages=pages.slice(1);
         return detailPages[(currentIndex-1+offset+detailPages.length)%detailPages.length];

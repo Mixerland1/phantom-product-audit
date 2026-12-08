@@ -12,7 +12,7 @@ function rankSearch(items,query){
  const same=(term,word)=>word===term||(/^\d+(?:\.\d+)*$/.test(term)?word.startsWith(term+"."):(term.length>=4&&word.startsWith(term)));
  return items.flatMap((item,i)=>{
    const title=tokens(item.title), product=tokens(item.product), detail=tokens(item.detail), meta=tokens(item.format);
-   const fields=[title,product,detail,meta];
+   const fields=[title,product,detail,meta,tokens(item.searchText)];
    if(!q.every(t=>fields.some(f=>f.some(w=>same(t,w)))))return [];
    let score=q.reduce((n,t)=>n+(title.includes(t)?12:title.some(w=>same(t,w))?8:product.includes(t)?6:product.some(w=>same(t,w))?4:detail.includes(t)?3:2),0);
    if(q.join(" ")===title.join(" "))score+=100;
@@ -44,7 +44,8 @@ const clear=document.getElementById("support-search-clear");
 const unavailable=document.getElementById("support-search-unavailable");
 if(!form||!input||!region||!heading||!status||!list||!clear||!unavailable)return;
 const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n;};
-const groups=[["product","Продукты"],["document","Документы и видео"],["faq","Частые вопросы"],["resource","Сертификаты и\u00a0схемы"]];
+const materials=document.querySelector("main[data-search-scope]")?.dataset.searchScope==="materials";
+const groups=materials?[["product","Документация по продуктам"],["document","Документы и видео"],["resource","Схемы подключения"]]:[["faq","Вопросы и ответы"],["page","Страницы сайта"],["product","Документация по продуктам"],["document","Документы и видео"],["resource","Сертификаты и схемы"]];
 const size=bytes=>new Intl.NumberFormat("ru-RU",{maximumFractionDigits:2}).format(bytes>=1000000?bytes/1000000:bytes/1000)+(bytes>=1000000?" МБ":" КБ");
 function render(items){
  list.replaceChildren();
@@ -63,16 +64,16 @@ function render(items){
        if(item.detail)li.append(el("p","support-result-meta",item.detail));
        const context=el("a","support-context-link","В разделе "+item.product);context.href=item.context;li.append(context);
      }else{
-       li.append(link);if(kind==="faq")li.append(el("p","support-result-meta","Открыть ответ"));if(kind==="resource")li.append(el("p","support-result-meta",item.detail));
+       li.append(link);if(kind==="faq")li.append(el("p","support-result-meta","Открыть ответ"));if((kind==="resource"||kind==="page")&&item.detail)li.append(el("p","support-result-meta",item.detail));
      }
      ul.append(li);
    }
    group.append(ul);list.append(group);
  }
  if(!items.length){
-   const p=el("p","support-result-meta","Попробуйте другое название или выберите продукт в каталоге.");
-   const a=el("a","support-context-link","Каталог документации");a.href="#generations";
-   const b=el("a","support-context-link","Обратиться в поддержку");b.href="#contact";
+   const p=el("p","support-result-meta",materials?"Попробуйте другое название или выберите продукт в каталоге.":"Попробуйте изменить запрос.");
+   const a=el("a","support-context-link","Каталог документации");a.href=materials?"#generations":"documentation.html";
+   const b=el("a","support-context-link","Обратиться в поддержку");b.href=materials?"support.html#contact":"#contact";
    const actions=el("div","support-inline");actions.append(a,b);list.append(p,actions);
  }
 }
@@ -81,16 +82,34 @@ fetch("assets/support/search-index.json?v=20261208-cert47-routes",{credentials:"
  .then(data=>{
    if(data.schema!==1||!Array.isArray(data.items)||data.items.length!==103||!data.items.every(valid))throw Error("Index validation");
    if(data.items.filter(x=>x.kind==="product").length!==6||data.items.filter(x=>x.kind==="document").length!==46||data.items.filter(x=>x.kind==="faq").length!==42||data.items.filter(x=>x.kind==="resource").length!==9||new Set(data.items.filter(x=>x.kind==="faq"||x.kind==="resource").map(x=>x.href)).size!==51)throw Error("Index inventory");
-   form.addEventListener("submit",event=>{
+   let sitePromise=null, generation=0;
+   const fetchIndex=async path=>{const r=await fetch(path,{credentials:"same-origin",redirect:"error"});if(!r.ok)throw Error("Site index response");return r.json()};
+   const siteItems=()=>sitePromise??=(fetchIndex("assets/support/site-search-index.json?v=20261208-docs-support-split").then(async manifest=>{
+     if(manifest.schema!==1||!Number.isInteger(manifest.parts)||manifest.parts<1||manifest.parts>100||!Number.isInteger(manifest.count)||manifest.count<1)throw Error("Site index manifest");
+     const parts=await Promise.all(Array.from({length:manifest.parts},(_,i)=>fetchIndex("assets/support/site-search-index-"+(i+1)+".json?v=20261208-docs-support-split")));
+     if(parts.some(p=>p.schema!==1||!Array.isArray(p.items)))throw Error("Site index shard");
+     const items=parts.flatMap(p=>p.items);
+     if(items.length!==manifest.count||new Set(items.map(x=>x.href)).size!==items.length||!items.every(x=>x.kind==="page"&&typeof x.title==="string"&&x.title.trim()&&typeof x.searchText==="string"&&/^[a-z0-9-]+\.html$/.test(x.href)&&!["migration-progress.html","attestation-fsk-ees.html"].includes(x.href)))throw Error("Site index validation");
+     return items;
+   }).catch(e=>{sitePromise=null;throw e}));
+   form.addEventListener("submit",async event=>{
      event.preventDefault();
-     if(!tokens(input.value).length){input.setCustomValidity("Введите название продукта или документа");input.reportValidity();return;}
+     if(!tokens(input.value).length){input.setCustomValidity("Введите поисковый запрос");input.reportValidity();return;}
      input.setCustomValidity("");
-     const items=rankSearch(data.items,input.value);
+     const current=++generation, query=input.value;
+     region.hidden=false;region.setAttribute("aria-busy","true");list.replaceChildren();status.textContent="Поиск…";
+     let corpus;
+     try{
+       corpus=materials?data.items.filter(x=>x.kind==="document"||x.kind==="product"||(x.kind==="resource"&&x.href.startsWith("connection-schemes.html#"))):[...data.items,...await siteItems()];
+     }catch(error){if(current!==generation)return;region.removeAttribute("aria-busy");status.textContent="Поиск временно недоступен. Попробуйте ещё раз.";return;}
+     if(current!==generation)return;
+     region.removeAttribute("aria-busy");
+     const items=rankSearch(corpus,query);
      render(items);status.textContent=items.length?"Найдено: "+items.length:"Ничего не найдено";
      region.hidden=false;heading.focus({preventScroll:true});region.scrollIntoView({block:"start",behavior:"instant"});
    });
    input.addEventListener("input",()=>input.setCustomValidity(""));
-   clear.addEventListener("click",()=>{form.reset();input.setCustomValidity("");region.hidden=true;list.replaceChildren();status.textContent="";input.focus();});
+   clear.addEventListener("click",()=>{generation++;region.removeAttribute("aria-busy");form.reset();input.setCustomValidity("");region.hidden=true;list.replaceChildren();status.textContent="";input.focus();});
    form.hidden=false;
  }).catch(()=>{unavailable.hidden=false;});
 })();
