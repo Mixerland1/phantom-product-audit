@@ -478,17 +478,18 @@
     },
     {
       "kind": "faq",
-      "title": "Какие виды сигналов можно записывать?",
-      "href": "faq.html#faq-signal-types"
+      "title": "Какие источники сигналов и типы линий записывает Phantom?",
+      "href": "faq.html#faq-signal-types",
+      "detail": "На каких типах линий работает система записи телефонных разговоров Phantom? Какие виды сигналов можно записывать?"
     },
     {
       "kind": "faq",
-      "title": "Может ли система записи влиять на работу линии?",
+      "title": "Влияет ли Phantom на работу систем связи?",
       "href": "faq.html#faq-line-impact"
     },
     {
       "kind": "faq",
-      "title": "Является ли Phantom специальным техническим средством?",
+      "title": "Является ли регистратор Phantom специальным техническим средством (СТС)?",
       "href": "faq.html#faq-special-technical-means"
     },
     {
@@ -498,7 +499,7 @@
     },
     {
       "kind": "faq",
-      "title": "Что учитывать при выборе системы записи?",
+      "title": "На что обратить внимание при выборе системы записи и поставщика?",
       "href": "faq.html#faq-selection-criteria"
     },
     {
@@ -508,7 +509,7 @@
     },
     {
       "kind": "faq",
-      "title": "На каких операционных системах работает Phantom?",
+      "title": "На какие операционные системы можно установить ПО Phantom?",
       "href": "faq.html#faq-operating-systems"
     },
     {
@@ -518,18 +519,25 @@
     },
     {
       "kind": "faq",
-      "title": "Как обновить установленную версию Phantom?",
-      "href": "faq.html#faq-update-version"
+      "title": "Как обновить версию программного обеспечения?",
+      "href": "faq.html#faq-update-version",
+      "detail": "Как обновить установленную версию Phantom? обновление ПО"
     },
     {
       "kind": "faq",
-      "title": "Можно ли менять настройки канала без остановки записи?",
+      "title": "Можно ли независимо менять настройки каналов без прерывания записи?",
       "href": "faq.html#faq-change-channel-settings"
     },
     {
       "kind": "faq",
-      "title": "С какими АТС совместим Phantom?",
-      "href": "faq.html#faq-pbx-compatibility"
+      "title": "С какими АТС совместима система записи Phantom?",
+      "href": "faq.html#faq-pbx-compatibility",
+      "detail": "С какими АТС совместим Phantom?"
+    },
+    {
+      "kind": "faq",
+      "title": "К цифровым абонентским линиям каких АТС подключается Phantom?",
+      "href": "faq.html#faq-digital-pbx-models"
     },
     {
       "kind": "faq",
@@ -538,7 +546,7 @@
     },
     {
       "kind": "faq",
-      "title": "Сколько каналов может записывать один регистратор?",
+      "title": "Каково максимальное количество каналов в одном регистраторе?",
       "href": "faq.html#faq-channel-capacity"
     },
     {
@@ -549,21 +557,23 @@
     {
       "kind": "faq",
       "title": "Сохраняется ли номер абонента вместе с записью?",
-      "href": "faq.html#faq-subscriber-number"
+      "href": "faq.html#faq-subscriber-number",
+      "detail": "Имеется ли в регистраторе АОН автоматический определитель номера"
     },
     {
       "kind": "faq",
-      "title": "Можно ли исключать отдельные линии или абонентов из записи?",
+      "title": "Можно ли исключить отдельных абонентов из записи?",
       "href": "faq.html#faq-exclude-lines"
     },
     {
       "kind": "faq",
-      "title": "Как организовать длительное хранение записей?",
-      "href": "faq.html#faq-long-term-storage"
+      "title": "Возможна ли архивация записей на сменный носитель?",
+      "href": "faq.html#faq-long-term-storage",
+      "detail": "Как организовать длительное хранение записей?"
     },
     {
       "kind": "faq",
-      "title": "В каком формате хранятся записи?",
+      "title": "В каком формате можно хранить и прослушивать записи?",
       "href": "faq.html#faq-storage-format"
     },
     {
@@ -578,13 +588,14 @@
     },
     {
       "kind": "faq",
-      "title": "Как сжатие (компрессия) влияет на качество аудиозаписи?",
+      "title": "Производится ли сжатие записей и как оно влияет на качество звука?",
       "href": "faq.html#faq-audio-compression"
     },
     {
       "kind": "faq",
-      "title": "Как рассчитать необходимый объём архива?",
-      "href": "faq.html#faq-archive-capacity"
+      "title": "Сколько места в архиве занимает час аудиозаписи?",
+      "href": "faq.html#faq-archive-capacity",
+      "detail": "Сколько места в архиве занимает одна фонограмма? Как рассчитать необходимый объём архива?"
     },
     {
       "kind": "faq",
@@ -598,7 +609,7 @@
     },
     {
       "kind": "faq",
-      "title": "Можно ли ограничивать доступ пользователей к архиву?",
+      "title": "Возможен ли многоуровневый доступ к управлению регистратором?",
       "href": "faq.html#faq-archive-access"
     },
     {
@@ -608,18 +619,26 @@
     },
     {
       "kind": "faq",
-      "title": "Можно ли работать с архивом по сети?",
-      "href": "faq.html#faq-network-archive"
+      "title": "Можно ли прослушивать записи с удалённого рабочего места?",
+      "href": "faq.html#faq-network-archive",
+      "detail": "Можно ли работать с архивом по сети?"
     },
     {
       "kind": "faq",
-      "title": "Есть ли журнал действий пользователей?",
-      "href": "faq.html#faq-user-audit-log"
+      "title": "Возможно ли управление регистратором с удалённого рабочего места?",
+      "href": "faq.html#faq-remote-management"
     },
     {
       "kind": "faq",
-      "title": "Можно ли видеть состояние системы и каналов?",
-      "href": "faq.html#faq-system-channel-status"
+      "title": "Можно ли контролировать действия операторов в системе?",
+      "href": "faq.html#faq-user-audit-log",
+      "detail": "Есть ли журнал действий пользователей?"
+    },
+    {
+      "kind": "faq",
+      "title": "Есть ли индикация текущего состояния каналов в реальном времени?",
+      "href": "faq.html#faq-system-channel-status",
+      "detail": "Можно ли видеть состояние системы и каналов?"
     },
     {
       "kind": "faq",
@@ -648,27 +667,28 @@
     },
     {
       "kind": "faq",
-      "title": "Сколько стоит Phantom?",
+      "title": "Сколько стоит программное обеспечение Phantom?",
       "href": "faq.html#faq-price"
     },
     {
       "kind": "faq",
-      "title": "Есть ли актуальный прайс-лист?",
-      "href": "faq.html#faq-price-list"
+      "title": "Сколько стоит регистратор и можно ли получить прайс-лист?",
+      "href": "faq.html#faq-price-list",
+      "detail": "Есть ли актуальный прайс-лист?"
     },
     {
       "kind": "faq",
-      "title": "Какие условия гарантии и обслуживания?",
+      "title": "Каковы условия гарантийного и послегарантийного обслуживания?",
       "href": "faq.html#faq-warranty"
     },
     {
       "kind": "faq",
-      "title": "Как рассчитывается стоимость поставки в регионы?",
+      "title": "Как изменится стоимость, если покупатель находится не в Москве?",
       "href": "faq.html#faq-regional-delivery"
     },
     {
       "kind": "faq",
-      "title": "Возможна ли пробная эксплуатация?",
+      "title": "На каких условиях проводится пробная эксплуатация Phantom?",
       "href": "faq.html#faq-trial-operation"
     },
     {

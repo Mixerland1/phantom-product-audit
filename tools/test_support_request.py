@@ -127,7 +127,7 @@ try:
                 assert page.locator('label[for="sr-error"]').text_content()=="Сообщение об\u00a0ошибке"
                 search=page.locator("#support-search-query")
                 search.wait_for(state="visible")
-                for query,href in (("Как обновить установленную версию Phantom","faq.html#faq-update-version"),("компрессия","faq.html#faq-audio-compression"),("сжатие","faq.html#faq-audio-compression"),("сертификат","certificates.html#minprom"),("схемы подключения","connection-schemes.html#ip-principle")):
+                for query,href in (("Как обновить версию программного обеспечения","faq.html#faq-update-version"),("Как обновить установленную версию Phantom","faq.html#faq-update-version"),("компрессия","faq.html#faq-audio-compression"),("сжатие","faq.html#faq-audio-compression"),("сертификат","certificates.html#minprom"),("схемы подключения","connection-schemes.html#ip-principle")):
                     page.goto(base+"support.html")
                     search.fill(query)
                     search.press("Enter")
@@ -148,14 +148,29 @@ try:
                         assert page.locator("#"+href.split("#")[1]).count()==1
                 if width==1440 and theme=="light":
                     data=json.loads((ROOT/"assets/support/search-index.json").read_text(encoding="utf-8"))
-                    assert len(data["items"])==101
+                    assert len(data["items"])==103
                     page.goto(base+"faq.html")
+                    assert page.locator(".faq-item").count()==42
+                    assert page.locator(".faq-status").count()==0
+                    assert page.locator(".faq-item summary .faq-toggle svg").count()==42
+                    assert page.locator(".faq-index-links span").all_text_contents()==["6","5","7","8","7","4","5"]
+                    for anchor,terms in {
+                        "faq-update-version":("тип интерфейсной платы","тип подключённых линий","номер установленной версии"),
+                        "faq-special-technical-means":("Нет.","регистрации телефонных и диспетчерских переговоров"),
+                        "faq-digital-pbx-models":("Avaya","NEC","Panasonic"),
+                        "faq-archive-capacity":("5,8","13"),
+                        "faq-long-term-storage":("Да.","сменные"),
+                        "faq-remote-management":("Да.","локальной сети"),
+                        "faq-warranty":("12","после гарантии"),
+                    }.items():
+                        answer=page.locator("#"+anchor+" .faq-answer").text_content().replace("\\xa0"," ").lower()
+                        assert all(term.lower() in answer for term in terms),(anchor,answer)
                     for item in [x for x in data["items"] if x["kind"]=="faq"]:
                         page.goto(base+item["href"])
                         target=page.locator("#"+item["href"].split("#")[1])
                         page.wait_for_function("id=>document.getElementById(id)?.open && document.activeElement===document.getElementById(id).querySelector(\'summary\')",arg=item["href"].split("#")[1])
                         assert target.locator(".faq-answer").is_visible(),item
-                    assert len({x["href"] for x in data["items"] if x["kind"]=="faq"})==40
+                    assert len({x["href"] for x in data["items"] if x["kind"]=="faq"})==42
                 page.goto(base+"support.html")
                 assert page.locator("#sr-product").get_attribute("required") is None
                 assert page.locator("#sr-os").get_attribute("required") is None

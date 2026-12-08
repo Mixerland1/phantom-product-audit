@@ -95,9 +95,12 @@ function build(sources,products,manifests,videos){
    if(!title||!id)fail("Missing FAQ title or category");
    const questionId=d[0].match(/^<details\b[^>]*\bid="(faq-[a-z0-9-]+)"/i)?.[1];
    if(!questionId)fail("Missing stable FAQ anchor: "+title);
-   items.push({kind:"faq",title,href:"faq.html#"+questionId});count++;
+   const item={kind:"faq",title,href:"faq.html#"+questionId};
+   const alias=d[0].match(/^<details\b[^>]*\bdata-search-alias="([^"]+)"/i)?.[1];
+   if(alias)item.detail=clean(alias);
+   items.push(item);count++;
  }
- if(count!==40||items.length!==92||new Set(items.filter(x=>x.kind==="faq").map(x=>x.title)).size!==40||new Set(items.filter(x=>x.kind==="faq").map(x=>x.href)).size!==40)fail("FAQ inventory mismatch");
+ if(count!==42||items.length!==94||new Set(items.filter(x=>x.kind==="faq").map(x=>x.title)).size!==42||new Set(items.filter(x=>x.kind==="faq").map(x=>x.href)).size!==42)fail("FAQ inventory mismatch");
  const resources=[
    ["support-certificate-grid","Сертификаты и лицензии",5],
    ["support-schemes-grid","Схемы подключения",4]
@@ -123,4 +126,4 @@ const output=JSON.stringify(build(sources,products,manifests,videos),null,2)+"\n
 const target=resolve(root,"assets/support/search-index.json");
 if(Buffer.byteLength(output)>102400)throw new Error("Index exceeds 100 KiB");
 if(process.argv.includes("--check")){if(readFileSync(target,"utf8")!==output)throw new Error("Search index is stale");}else writeFileSync(target,output);
-console.log("Support search index: 101 records (6 products, 46 documents, 40 FAQ, 9 resource categories)");
+console.log("Support search index: 103 records (6 products, 46 documents, 42 FAQ, 9 resource categories)");
