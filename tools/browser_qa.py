@@ -566,10 +566,16 @@ def inspect_nav(page, filename: str, width: int):
             preview.evaluate("e=>e.decode()")
             rect = preview.bounding_box()
             require(rect["height"] <= page.evaluate("innerHeight") - 100, f"Preview taller than useful viewport: {anchor}")
-            copy = card.locator(".scheme-copy").bounding_box()
+            copy = card.locator(".scheme-text").bounding_box()
             figure = card.locator(".diagram").bounding_box()
-            require((copy["x"] + copy["width"] <= figure["x"] + 1) if width >= 768 else (copy["y"] + copy["height"] <= figure["y"] + 1), f"Wrong responsive scheme composition: {anchor}")
             trigger = card.locator(".scheme-fullsize")
+            action = trigger.bounding_box()
+            require(card.locator(".scheme-copy .scheme-action .scheme-fullsize").count() == 1, f"Expand action must belong to text column: {anchor}")
+            require(card.locator(".diagram").evaluate("e=>{const s=getComputedStyle(e);return parseFloat(s.borderTopWidth)===0 && parseFloat(s.paddingTop)===0 && s.boxShadow==='none' && s.backgroundColor==='rgba(0, 0, 0, 0)'}"), f"Nested diagram frame still occupies space: {anchor}")
+            if width >= 768:
+                require(copy["x"] + copy["width"] <= figure["x"] + 1 and action["x"] + action["width"] <= figure["x"] + 1 and action["y"] >= copy["y"] + copy["height"] + 23, f"Expand action not below left-column description: {anchor}")
+            else:
+                require(copy["y"] + copy["height"] <= figure["y"] + 1 and action["y"] >= figure["y"] + figure["height"] - 1, f"Wrong mobile scheme/action order: {anchor}")
             require(trigger.inner_text().strip() == "Развернуть", "Wrong action label")
             trigger.click()
             viewer = page.locator("#scheme-viewer")
