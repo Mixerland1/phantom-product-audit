@@ -165,12 +165,17 @@ try:
                 assert page.locator("#resources").count()==0
                 nav=page.locator("nav.support-context-switcher")
                 assert nav.count()==1
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="faq.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support.html#contact"
+                page.goto(base+"support.html#generations")
+                assert nav.locator(".solutions-switcher-label").get_attribute("href")=="support.html#generations"
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="connection-schemes.html"
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support-phantom-cross.html"
+                page.goto(base+"support.html")
                 page.locator('.support-hero-actions a[href="#contact"]').click()
                 page.wait_for_url(base+"support.html#contact")
-                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support-stantsiya-zapisi.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
-                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support-stantsiya-zapisi.html"
+                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support.html"
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
                 nav.scroll_into_view_if_needed()
                 nav.locator(".solutions-switcher-control").last.click()

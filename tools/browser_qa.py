@@ -403,9 +403,11 @@ def inspect_nav(page, filename: str, width: int):
                 require(actual == ["support-phantom-cross.html", "support-phantom-active.html", "support-phantom-4.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "connection-schemes.html"], f"Documentation routes: {actual}")
             if label == "Поддержка":
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
-                require(actual == ["support.html#contact", "faq.html"], f"Support routes: {actual}")
-                require(group.locator('a[href="support.html"]').inner_text().strip().startswith("Техническая поддержка"),
-                        "Support hub label mismatch")
+                require(actual == ["faq.html", "support.html"], f"Support routes: {actual}")
+                require(group.locator(".site-menu-card").all_inner_texts() == ["Вопросы и ответы↗", "Техническая поддержка↗"] or
+                        [card.inner_text().replace("↗", "").strip() for card in group.locator(".site-menu-card").all()] == ["Вопросы и ответы", "Техническая поддержка"],
+                        "Support item labels mismatch")
+                require(group.locator(".site-menu-all, .site-mobile-all").count() == 0, "Support must not have a separate hub footer")
             if label == "Компания":
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
                 require(actual == ["history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
@@ -453,9 +455,11 @@ def inspect_nav(page, filename: str, width: int):
                 require(actual == ["support-phantom-cross.html", "support-phantom-active.html", "support-phantom-4.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "connection-schemes.html"], f"Documentation routes: {actual}")
             if label == "Поддержка":
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
-                require(actual == ["support.html#contact", "faq.html"], f"Support routes: {actual}")
-                require(group.locator('a[href="support.html"]').inner_text().strip().startswith("Техническая поддержка"),
-                        "Support hub label mismatch")
+                require(actual == ["faq.html", "support.html"], f"Support routes: {actual}")
+                require(group.locator(".site-menu-card").all_inner_texts() == ["Вопросы и ответы↗", "Техническая поддержка↗"] or
+                        [card.inner_text().replace("↗", "").strip() for card in group.locator(".site-menu-card").all()] == ["Вопросы и ответы", "Техническая поддержка"],
+                        "Support item labels mismatch")
+                require(group.locator(".site-menu-all, .site-mobile-all").count() == 0, "Support must not have a separate hub footer")
             if label == "Компания":
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
                 require(actual == ["history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
@@ -1149,7 +1153,7 @@ def main():
                                             "Section headings should not display ordinal numbers")
                                     require(page.locator(".group-row th[colspan='7']").count() == 11,
                                             "Eleven actual site categories must span seven table columns")
-                                    expected_groups = [["Основные разделы",["01","02","03","04","54","49"]],["Решения – по отраслям",["07","13","08","09","14","11","12","10","15"]],["Решения – по задачам",["17","18","19","20","21"]],["Продукты – каталог и оборудование",["16","24","27","28","29","30","25"]],["Продукты – программное обеспечение",["33","26","34","35"]],["Продукты – специализированные комплексы",["31","32","22"]],["Услуги",["36","37","38"]],["Документация",["43","42","41","40","44","45","23"]],["Поддержка",["05","39"]],["Компания",["06","52","46","53","50","51","47","48"]],["Юридические документы",["55","56"]]]
+                                    expected_groups = [["Основные разделы",["01","02","03","04","54","49"]],["Решения – по отраслям",["07","13","08","09","14","11","12","10","15"]],["Решения – по задачам",["17","18","19","20","21"]],["Продукты – каталог и оборудование",["16","24","27","28","29","30","25"]],["Продукты – программное обеспечение",["33","26","34","35"]],["Продукты – специализированные комплексы",["31","32","22"]],["Услуги",["36","37","38"]],["Документация",["43","42","41","40","44","45","23"]],["Поддержка",["39","05"]],["Компания",["06","52","46","53","50","51","47","48"]],["Юридические документы",["55","56"]]]
                                     actual_groups = page.locator("tbody[data-section]").evaluate_all("(els) => els.map(el => [el.dataset.section, [...el.querySelectorAll('.page-number')].map(n => n.textContent.trim())])")
                                     require(actual_groups == expected_groups, "Registry groups and their stable IDs must match the navigation classification")
                                     group_counts = page.locator("tbody[data-section]").evaluate_all("(els) => els.map(el => [Number(el.querySelector('.group-count').textContent), el.querySelectorAll('.page-row').length])")

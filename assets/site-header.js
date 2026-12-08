@@ -107,10 +107,10 @@
   const cards=list=>list.map(item=>`<a class="site-menu-card" href="${item.href}">${item.label}<b aria-hidden="true">↗</b></a>`).join('');
   const groupedCards=groups=>groups.map(g=>`<div class="site-menu-group"><div class="site-menu-group-title">${g.title}</div><div class="site-menu-group-links">${g.items.map(item=>`<a class="site-menu-card" href="${item.href}">${item.label}</a>`).join('')}</div></div>`).join('');
   const desktopMenu=(label,list,allHref,allLabel,edge=false,groups=null,single=false)=>{
-    return `<details class="site-menu${edge?' site-menu--edge':''}"><summary>${label}<i aria-hidden="true"></i></summary><section class="site-menu-panel${groups?' site-menu-panel--grouped site-menu-panel--'+groups.length:''}${single?' site-menu-panel--single':''}"><div class="site-menu-list${groups?' site-menu-list--grouped':''}">${groups?groupedCards(groups):cards(list)}</div><a class="site-menu-all" href="${allHref}">${allLabel}<b aria-hidden="true">→</b></a></section></details>`;
+    return `<details class="site-menu${edge?' site-menu--edge':''}"><summary>${label}<i aria-hidden="true"></i></summary><section class="site-menu-panel${groups?' site-menu-panel--grouped site-menu-panel--'+groups.length:''}${single?' site-menu-panel--single':''}"><div class="site-menu-list${groups?' site-menu-list--grouped':''}">${groups?groupedCards(groups):cards(list)}</div>${allHref?`<a class="site-menu-all" href="${allHref}">${allLabel}<b aria-hidden="true">→</b></a>`:''}</section></details>`;
   };
   const mobileMenu=(label,list,allHref,allLabel,groups=null)=>{
-    return `<details class="site-mobile-group"><summary>${label}<i aria-hidden="true"></i></summary><div${groups?' class="site-mobile-grouped"':''}>${groups?groupedCards(groups):cards(list)}<a class="site-mobile-all" href="${allHref}">${allLabel}</a></div></details>`;
+    return `<details class="site-mobile-group"><summary>${label}<i aria-hidden="true"></i></summary><div${groups?' class="site-mobile-grouped"':''}>${groups?groupedCards(groups):cards(list)}${allHref?`<a class="site-mobile-all" href="${allHref}">${allLabel}</a>`:''}</div></details>`;
   };
   const services=[
     {label:'Индивидуальная разработка',href:paths.personal},
@@ -152,11 +152,11 @@
     {label:'Схемы подключения',href:paths.schemes}
   ];
   const supportItems=[
-    {label:'Обращение в техническую поддержку',href:paths.support+'#contact'},
-    {label:'Частые вопросы',href:'faq.html'}
+    {label:'Вопросы и ответы',href:'faq.html'},
+    {label:'Техническая поддержка',href:paths.support}
   ];
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Документация',documentationItems,paths.support+'#generations','Вся документация',true)}${desktopMenu('Поддержка',supportItems,paths.support,'Техническая поддержка',true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Документация',documentationItems,paths.support+'#generations','Вся документация')}${mobileMenu('Поддержка',supportItems,paths.support,'Техническая поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
+  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Документация',documentationItems,paths.support+'#generations','Вся документация',true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Документация',documentationItems,paths.support+'#generations','Вся документация')}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';

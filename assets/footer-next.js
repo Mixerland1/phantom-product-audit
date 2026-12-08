@@ -72,7 +72,7 @@
   const supportPages=[
     {path:'support.html',name:'Техническая поддержка'},
     {path:'support.html#contact',name:'Обращение в поддержку'},
-    {path:'faq.html',name:'Частые вопросы'}
+    {path:'faq.html',name:'Вопросы и ответы'}
   ];
   const supportHub=/\/support\.html$/.test(pathname);
   const supportConsent=/\/support-consent\.html$/.test(pathname);
