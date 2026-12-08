@@ -116,6 +116,15 @@
     /* Shared switcher styling, with homepage-only sticky behavior below the common header. */
     .solutions-switcher.phantom-home-switcher{position:sticky;top:var(--site-header-height,64px);z-index:29}
     .phantom-home-switcher .solutions-switcher-control{text-decoration:none}
+    .home-faq-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;margin-top:24px}
+    .home-faq-grid a{grid-column:span 3;display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);text-decoration:none;font-size:14px;font-weight:700;line-height:1.35;box-sizing:border-box}
+    .home-faq-grid a:nth-child(n+5){grid-column:span 4}
+    .home-faq-grid a:hover{border-color:var(--red);color:var(--red)}
+    .home-faq-grid a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+    html[data-theme="dark"] .home-faq-grid a:hover{border-color:#ff7184;color:#ff7184}
+    html[data-theme="dark"] .home-faq-grid a:focus-visible{outline-color:#ff7184}
+    @media(max-width:900px){.home-faq-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.home-faq-grid a,.home-faq-grid a:nth-child(n+5){grid-column:span 3}.home-faq-grid a:last-child{grid-column:1/-1}}
+    @media(max-width:420px){.home-faq-grid{grid-template-columns:minmax(0,1fr);gap:8px}.home-faq-grid a,.home-faq-grid a:nth-child(n+5){grid-column:1/-1;min-height:48px}}
     .section{padding:94px 0}
     .section-white{background:var(--paper)}
     .section-soft{background:#f0f6fc}
@@ -528,6 +537,21 @@
           <a class="proof-link" href="certificates.html#declarations">Декларации соответствия&nbsp;ЕАЭС <span aria-hidden="true">↗</span></a>
           <a class="proof-link" href="certificates.html#software-register">Единый реестр российского программного обеспечения <span aria-hidden="true">↗</span></a>
         </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap">
+        <h2 id="faq-heading">Вопросы и ответы</h2>
+        <nav class="home-faq-grid" aria-labelledby="faq-heading">
+          <a href="faq.html#general">Общие вопросы</a>
+          <a href="faq.html#versions">Версии и&nbsp;установка</a>
+          <a href="faq.html#telephony">Подключение к&nbsp;АТС</a>
+          <a href="faq.html#archive">Хранение записей</a>
+          <a href="faq.html#security">Доступ и&nbsp;безопасность</a>
+          <a href="faq.html#updates">Обновление и&nbsp;поддержка</a>
+          <a href="faq.html#commercial">Коммерческие вопросы</a>
+        </nav>
       </div>
     </section>
 
