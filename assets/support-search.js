@@ -22,7 +22,7 @@ function rankSearch(items,query){
 }
 const pages=new Set(["support-phantom-cross.html","support-phantom-4.html","support-phantom-active.html","support-phantom-2.html","support-phantom-ultra.html","support-stantsiya-zapisi.html"]);
 const external=new Set(["https://mdis.ru/upload/iblock/c92/c92d52d725a8b52f6388e629b0c1d53e.mp4","https://mdis.ru/upload/iblock/698/698df4b84c9601a56bd472681149a94c.mp4"]);
-const resourceHrefs=new Set(["certificates.html#rosseti","certificates.html#minprom","certificates.html#software-registration","certificates.html#licenses","rewards.html#diplomas","connection-schemes.html#ip-principle","connection-schemes.html#tricom","connection-schemes.html#minicom","connection-schemes.html#protocols"]);
+const resourceHrefs=new Set(["certificates.html#rosseti","certificates.html#certificates","certificates.html#software-registration","certificates.html#licenses","certificates.html#diplomas","connection-schemes.html#ip-principle","connection-schemes.html#tricom","connection-schemes.html#minicom","connection-schemes.html#protocols"]);
 const validContext=value=>typeof value==="string"&&pages.has(value.split("#")[0])&&/^[a-z0-9-]+\.html(?:#[a-z0-9-]+)?$/.test(value);
 function valid(item){
  if(!item||typeof item.title!=="string"||!item.title.trim()||typeof item.href!=="string")return false;
@@ -76,7 +76,7 @@ function render(items){
    const actions=el("div","support-inline");actions.append(a,b);list.append(p,actions);
  }
 }
-fetch("assets/support/search-index.json?v=20261208-cert47-restore",{credentials:"same-origin",cache:"default",redirect:"error"})
+fetch("assets/support/search-index.json?v=20261208-cert47-routes",{credentials:"same-origin",cache:"default",redirect:"error"})
  .then(response=>{if(!response.ok)throw Error("Index response");return response.json();})
  .then(data=>{
    if(data.schema!==1||!Array.isArray(data.items)||data.items.length!==103||!data.items.every(valid))throw Error("Index validation");

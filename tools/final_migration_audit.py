@@ -21,6 +21,7 @@ REPORT=ROOT/"docs/PHANTOM_FINAL_MIGRATION_46.json"
 EXPECTED="""atom-energy.html stantsiya-zapisi.html industrial.html government.html financial.html commercial.html auto-dealers.html phantom-micro.html phantom-boards.html phantom-active.html ip-telephony.html phantom-catalog.html connection-schemes.html personal-solutions.html modernization.html training.html telephone-recording.html dispatcher-recording.html pultex.html phantom-cross.html phantom-monitoring.html phantom-asr.html support.html company.html news.html certificates.html clients.html partners.html history.html rewards.html requisites.html articles.html services.html reviews.html faq.html support-phantom-cross.html support-phantom-active.html support-phantom-4.html support-phantom-2.html support-phantom-ultra.html support-stantsiya-zapisi.html solutions.html privacy-policy.html cookie-policy.html contacts.html""".split()
 UNWANTED="""scheme-ip-traffic.html scheme-tricom-gip.html scheme-minicom.html scheme-mixed-protocols.html phantom-pc.html phantom-pro.html vacancies.html faq-general.html faq-install.html faq-functions.html faq-commercial.html""".split()
 LEGACY=re.compile(r"^0[6-9]_.*\.html$",re.I)
+REDIRECTS={"attestation-fsk-ees.html":"certificates.html#rosseti"}
 
 class Page(HTMLParser):
     def __init__(self):
@@ -66,7 +67,7 @@ def classify(url):
 def run():
     all_pages=sorted(ROOT.glob("*.html"))
     pages={x.name:parsed(x) for x in all_pages}
-    main_pages=[x for x in all_pages if not LEGACY.match(x.name)]
+    main_pages=[x for x in all_pages if not LEGACY.match(x.name) and x.name not in REDIRECTS]
     findings=[];old=[];externals=[];checked=0
     def finding(kind,file,value,severity="ERROR"):
         findings.append({"severity":severity,"kind":kind,"file":file,"value":value})
@@ -74,7 +75,14 @@ def run():
         p=pages[f.name];historic=bool(LEGACY.match(f.name))
         duplicate={k:v for k,v in Counter(p.ids).items() if v>1}
         if duplicate:finding("duplicate_ids",f.name,duplicate)
-        if not historic:
+        if f.name in REDIRECTS:
+            raw=f.read_text(encoding="utf-8-sig")
+            target=REDIRECTS[f.name]
+            if f'http-equiv="refresh" content="0;url={target}"' not in raw or f'href="{target}"' not in raw:
+                finding("redirect_target_missing",f.name,target)
+            if p.meta.get("robots","").replace(" ","").lower()!="noindex,nofollow":
+                finding("noindex_missing",f.name,p.meta.get("robots",""))
+        elif not historic:
             if p.h1!=1:finding("h1_count",f.name,p.h1)
             if p.meta.get("robots","").replace(" ","").lower()!="noindex,nofollow":
                 finding("noindex_missing",f.name,p.meta.get("robots",""))
@@ -150,6 +158,7 @@ def run():
         "source_prompt":"prompts/46_Финальная_интеграция_и_проверка_миграции.md",
         "root_html_files":len(all_pages),
         "canonical_root_html_files":len(main_pages),
+        "redirect_pages":REDIRECTS,
         "numbered_legacy_html":[f.name for f in all_pages if LEGACY.match(f.name)],
         "expected_pages":len(EXPECTED),
         "missing_expected":[f for f in EXPECTED if f not in pages],
