@@ -115,8 +115,6 @@ html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
 
 /* Support-only decorative network, separate from the content and shared hero rules. */
 .support-hub > .hero.support-hero{position:relative;isolation:isolate}
-html[data-theme="light"] main.support-hub > .hero.support-hero:not(.hero--energy):not(.hero--aviation){background:radial-gradient(ellipse at 86% 30%,#d1e6f8 0%,transparent 52%),linear-gradient(112deg,#fbfdff 2%,#f4f9ff 49%,#e0edf9 100%)}
-html[data-theme="dark"] main.support-hub > .hero.support-hero{background:radial-gradient(ellipse at 85% 30%,#254b6d 0%,transparent 55%),linear-gradient(112deg,#0d1b2b 4%,#14283d 50%,#1b3851 100%)}
 .support-hub .support-hero-motion{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;--network-track:#4d8dbb;--network-node:#4b98c9;--network-signal:#2c87ba;--network-accent:#d83c54;--network-plate:#78abd4;--network-glow:rgba(99,180,232,.23);mask-image:linear-gradient(90deg,transparent 5%,rgba(0,0,0,.10) 28%,rgba(0,0,0,.66) 52%,#000 82%)}
 html[data-theme="dark"] .support-hub .support-hero-motion{--network-track:#77b7e7;--network-node:#9edbff;--network-signal:#a7e4ff;--network-accent:#ff879b;--network-plate:#73b2df;--network-glow:rgba(63,143,214,.22)}
 .support-hub .support-hero-motion svg{position:absolute;inset:0;display:block;width:100%;height:100%}
@@ -146,7 +144,7 @@ html[data-theme="dark"] .support-hub .support-hero-motion{--network-track:#77b7e
 @media(max-width:600px){.support-hub .support-hero-motion{opacity:.54}.support-hub .support-motion-toggle{width:30px;height:30px;right:9px;bottom:4px}}
 @media(prefers-reduced-motion:reduce){.support-hub .support-motion-halo,.support-hub .support-motion-plate{animation:none!important}.support-hub .support-motion-pulse,.support-hub .support-motion-toggle{display:none!important}}
 
-</style><link rel="stylesheet" href="assets/support-hub-split.css?v=20261208-docs-support-split"></head><body><header class="header"></header><main class="support-hub" data-search-scope="site">
+</style><link rel="stylesheet" href="assets/support-hub-split.css?v=20261208-backdrop-fix"></head><body><header class="header"></header><main class="support-hub" data-search-scope="site">
   <section class="hero support-hero">
     <div class="support-hero-motion" aria-hidden="true">
       <div class="support-motion-halo"></div>
@@ -294,6 +292,15 @@ html[data-theme="dark"] .support-hub .support-hero-motion{--network-track:#77b7e
     </div>
   </section>
   
+  <section class="support-section" id="maintenance">
+    <div class="wrap">
+      <h2>Модернизация и&nbsp;обучение</h2>
+      <div class="support-faq-grid support-maintenance-grid">
+        <a class="support-faq-link" href="modernization.html"><strong>Комплексная модернизация</strong><span>Расширение установленной системы, замена интерфейсных плат при&nbsp;изменении типов линий связи, гарантийное и&nbsp;послегарантийное обслуживание. <span aria-hidden="true">→</span></span></a>
+        <a class="support-faq-link" href="training.html"><strong>Обучение</strong><span>Установка, настройка и&nbsp;эксплуатация Phantom. Лекции и&nbsp;практические занятия на&nbsp;площадке МДИС или&nbsp;у&nbsp;заказчика. <span aria-hidden="true">→</span></span></a>
+      </div>
+    </div>
+  </section>
   <section class="support-section white" id="certificates">
     <div class="wrap">
       <h2><a class="support-heading-link" href="certificates.html">Сертификаты и&nbsp;лицензии</a></h2>
@@ -307,8 +314,8 @@ html[data-theme="dark"] .support-hub .support-hero-motion{--network-track:#77b7e
     </div>
   </section>
   
-<div class="support-legacy-docs" hidden><span id="generations"></span><span id="other-docs"></span><span id="cross-docs"></span><span id="phantom-4"></span><span id="phantom-active"></span><span id="phantom-2"></span><span id="phantom-ultra"></span><span id="station-recording"></span><span id="schemes"></span></div><noscript><p class="wrap"><a href="documentation.html">Вся документация</a></p></noscript></main><footer class="footer" aria-label="Контакты компании"></footer><script src="assets/footer-next.js?v=20261208-docs-support-split"></script><script src="assets/site-header.js?v=20261208-docs-support-split"></script><script src="assets/support-search.js?v=20261208-docs-support-split" defer></script>
-<script>(function(){const ids=["generations","other-docs","cross-docs","phantom-4","phantom-active","phantom-2","phantom-ultra","station-recording","schemes"];function redirect(){const id=location.hash.slice(1);if(ids.includes(id))location.replace("documentation.html#"+id)}redirect();window.addEventListener("hashchange",redirect)})();</script>
+<div class="support-legacy-docs" hidden><span id="generations"></span><span id="other-docs"></span><span id="cross-docs"></span><span id="phantom-4"></span><span id="phantom-active"></span><span id="phantom-2"></span><span id="phantom-ultra"></span><span id="station-recording"></span><span id="schemes"></span></div><noscript><p class="wrap"><a href="support-phantom-cross.html#documentation-menu" data-open-site-menu="Документация">Документация</a></p></noscript></main><footer class="footer" aria-label="Контакты компании"></footer><script src="assets/footer-next.js?v=20261208-docs-direct"></script><script src="assets/site-header.js?v=20261208-docs-direct"></script><script src="assets/support-search.js?v=20261208-docs-direct" defer></script>
+<script>(function(){const routes={"generations":"support-phantom-cross.html#documentation-menu","other-docs":"support-phantom-cross.html#documentation-menu","cross-docs":"support-phantom-cross.html","phantom-4":"support-phantom-4.html","phantom-active":"support-phantom-active.html","phantom-2":"support-phantom-2.html","phantom-ultra":"support-phantom-ultra.html","station-recording":"support-stantsiya-zapisi.html","schemes":"connection-schemes.html"};function redirect(){const id=location.hash.slice(1);if(Object.prototype.hasOwnProperty.call(routes,id))location.replace(routes[id])}redirect();window.addEventListener("hashchange",redirect)})();</script>
 <script src="assets/support-request.js?v=20261206-support-fix1" defer></script>
 <script src="assets/support-hero-motion.js?v=20261206-1" defer></script>
 </body></html>

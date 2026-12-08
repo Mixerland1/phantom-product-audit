@@ -182,14 +182,13 @@ try:
                         assert abs(row[0]["left"]-geometry["left"])<2 and abs(row[-1]["right"]-geometry["right"])<2,geometry
                         assert max(a["height"] for a in row)-min(a["height"] for a in row)<2,geometry
                     assert page.locator("#related .category-chips a").evaluate_all("(els)=>els.map(e=>[e.getAttribute('href'),e.textContent])")==[["support-phantom-cross.html","Phantom Cross"],["support-phantom-active.html","Phantom Active"],["support-phantom-4.html","Phantom 4"],["support-phantom-2.html","Phantom 2"],["support-phantom-ultra.html","Phantom Ultra"],["support-stantsiya-zapisi.html","Станция записи"],["connection-schemes.html","Схемы подключения"]]
-                    for question,href,label in (("faq-version-documentation","documentation.html#generations","Документация"),("faq-operating-systems","documentation.html#generations","Документация по версиям"),("faq-export-audio","support-phantom-cross.html#user","Руководство пользователя Phantom Cross"),("faq-duplicate-server","phantom-cross.html#duplicate","Дублирование записей"),("faq-warranty","modernization.html#service","Гарантийное и послегарантийное обслуживание")):
+                    for question,href,label in (("faq-version-documentation","#related","Документация"),("faq-operating-systems","#related","Документация по версиям"),("faq-export-audio","support-phantom-cross.html#user","Руководство пользователя Phantom Cross"),("faq-duplicate-server","phantom-cross.html#duplicate","Дублирование записей"),("faq-warranty","modernization.html#service","Гарантийное и послегарантийное обслуживание")):
                         link=page.locator(f"#{question} .faq-more a[href='{href}']")
                         assert link.count()==1 and link.text_content().replace("\xa0"," ").strip().startswith(label),question
                     page.goto(base+"faq.html#faq-version-documentation")
                     page.locator("#faq-version-documentation .faq-more a").click()
-                    page.wait_for_url(base+"documentation.html#generations")
-                    assert page.locator("#generations").is_visible()
-                    assert page.locator(".solutions-switcher-label").text_content()=="Вся документация"
+                    page.wait_for_url(base+"faq.html#related")
+                    assert page.locator("#related").is_visible()
                     page.goto(base+"faq.html")
                     for anchor,terms in {
                         "faq-update-version":("тип интерфейсной платы","тип подключённых линий","номер установленной версии"),
@@ -225,37 +224,55 @@ try:
                 assert page.locator("#sr-os").get_attribute("required") is None
                 assert page.locator("#sr-product option").first.inner_text()=="Выберите"
                 assert page.locator("#sr-os option").first.inner_text()=="Выберите"
-                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","certificates"]
+                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","maintenance","certificates"]
                 assert page.locator("#resources").count()==0
                 nav=page.locator("nav.support-context-switcher")
                 assert nav.count()==1
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="faq.html"
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support.html#contact"
                 page.goto(base+"support.html#generations")
-                page.wait_for_url(base+"documentation.html#generations")
-                assert nav.locator(".solutions-switcher-label").get_attribute("href")=="documentation.html"
+                page.wait_for_url(base+"support-phantom-cross.html#documentation-menu")
+                assert nav.locator(".solutions-switcher-label").get_attribute("href")=="support-phantom-cross.html#documentation-menu"
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="connection-schemes.html"
-                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support-phantom-cross.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support-phantom-active.html"
                 page.goto(base+"support.html")
                 page.locator('.support-hero-actions a[href="#contact"]').click()
                 page.wait_for_url(base+"support.html#contact")
-                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
+                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'modernization.html'""")
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support.html"
-                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="modernization.html"
                 assert nav.locator(".solutions-switcher-label").text_content()=="Обращение в поддержку"
                 nav.scroll_into_view_if_needed()
                 nav.locator(".solutions-switcher-control").last.click()
+                page.wait_for_url(base+"modernization.html")
+                assert nav.locator(".solutions-switcher-label").text_content()=="Комплексная модернизация"
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support.html#contact"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="training.html"
+                nav.locator(".solutions-switcher-control").last.click()
+                page.wait_for_url(base+"training.html")
+                assert nav.locator(".solutions-switcher-label").text_content()=="Обучение"
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="modernization.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
+                nav.locator(".solutions-switcher-control").last.click()
                 page.wait_for_url(base+"faq.html")
-                assert page.locator("nav.support-context-switcher").count()==1
                 assert nav.locator(".solutions-switcher-label").text_content()=="Вопросы и ответы"
-                assert nav.locator(".solutions-switcher-neighbor--previous").text_content()=="Обращение в поддержку"
+                assert nav.locator(".solutions-switcher-neighbor--previous").text_content()=="Обучение"
                 assert nav.locator(".solutions-switcher-neighbor--next").text_content()=="Техническая поддержка"
                 assert nav.locator(".solutions-switcher-label").get_attribute("href")=="faq.html"
-                page.locator("nav.support-context-switcher .solutions-switcher-control").first.click()
-                page.wait_for_url(base+"support.html#contact")
-                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
-                page.goto(base+"documentation.html")
-                assert page.locator('#generations a[href="connection-schemes.html"]').count()==1
+                if width==1440 and theme=="light":
+                    assert not (ROOT/"services.html").exists()
+                    page.goto(base+"support.html")
+                    assert page.locator('#maintenance a[href="modernization.html"]').count()==1
+                    assert page.locator('#maintenance a[href="training.html"]').count()==1
+                    page.goto(base+"solutions.html")
+                    assert page.locator('main a[href="personal-solutions.html"]').count()>=1
+                assert not (ROOT/"documentation.html").exists()
+                for doc_page in ("support-phantom-cross.html","support-phantom-active.html","support-phantom-4.html","support-phantom-2.html","support-phantom-ultra.html","support-stantsiya-zapisi.html","connection-schemes.html"):
+                    page.goto(base+doc_page)
+                    assert page.locator(".documentation-menu a").count()==7
+                    assert page.locator(".documentation-menu a[aria-current='page']").get_attribute("href")==doc_page
+                    assert page.locator(".documentation-kicker").text_content()=="Документация"
+                page.goto(base+"support-phantom-cross.html")
                 assert page.locator(".support-product").count()==6
                 assert page.locator("#support-request-form").count()==0
                 assert page.locator("#support-search-query").get_attribute("placeholder")=="Поиск по материалам"
@@ -355,25 +372,17 @@ try:
                 page.locator("#sr-consent").uncheck()
                 form.scroll_into_view_if_needed()
                 page.screenshot(path=str(OUT/f"support-form-{width}-{theme}.png"),full_page=True)
-                # Verify four direct scheme routes, grid geometry and real anchor navigation.
-                scheme_links = ["connection-schemes.html#ip-principle","connection-schemes.html#tricom","connection-schemes.html#minicom","connection-schemes.html#protocols"]
-                page.goto(base+"documentation.html")
-                scheme_grid = page.locator("#schemes .support-schemes-grid")
+                # Verify all four scheme links directly on the schemes page.
+                scheme_links = ["#ip-principle","#tricom","#minicom","#protocols"]
+                page.goto(base+"connection-schemes.html")
+                scheme_grid = page.locator("#navigation .jump")
                 assert scheme_grid.locator("a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==scheme_links
-                boxes = [scheme_grid.locator("a").nth(i).bounding_box() for i in range(4)]
-                assert all(box and box["height"]>=44 and box["x"]>=0 and box["x"]+box["width"]<=width for box in boxes)
-                if width>900:
-                    assert max(box["y"] for box in boxes)-min(box["y"] for box in boxes)<1
-                else:
-                    assert abs(boxes[0]["y"]-boxes[1]["y"])<1 and abs(boxes[2]["y"]-boxes[3]["y"])<1 and boxes[2]["y"]>boxes[0]["y"]
                 for target in scheme_links:
-                    page.locator(f'#schemes a[href="{target}"]').click()
-                    page.wait_for_url(base+target)
-                    anchor = target.split("#")[1]
-                    section = page.locator(f'[id="{anchor}"]')
+                    scheme_grid.locator(f'a[href="{target}"]').click()
+                    page.wait_for_url(base+"connection-schemes.html"+target)
+                    section = page.locator(target)
                     assert section.count()==1 and section.is_visible()
                     assert section.locator("h2").is_visible()
-                    page.goto(base+"documentation.html")
                 page.goto(base+"support.html")
                 # Click all five visible categories and verify real anchor navigation.
                 for target in cert_links:
@@ -383,7 +392,7 @@ try:
                     assert page.locator(f'[id="{anchor}"]').count()==1
                     assert page.locator(f'[id="{anchor}"]').is_visible()
                     page.goto(base+"support.html")
-                for origin,selector,target in (("support.html","#faq h2 a","faq.html"),("support.html","#certificates h2 a","certificates.html"),("documentation.html",".support-schemes-link","connection-schemes.html"),("documentation.html","#schemes h2 a","connection-schemes.html")):
+                for origin,selector,target in (("support.html","#faq h2 a","faq.html"),("support.html","#certificates h2 a","certificates.html"),("support-phantom-cross.html",".support-schemes-link","connection-schemes.html")):
                     page.goto(base+origin)
                     page.locator(selector).click()
                     page.wait_for_url(base+target)
@@ -395,7 +404,7 @@ try:
                 assert "Согласие" in page.locator("h1").inner_text()
                 assert page.locator('main a[href="support.html#contact"]:not(.support-context-switcher a)').count()==1
                 assert page.locator('nav.support-context-switcher .solutions-switcher-label[href="support.html#contact"]').count()==1
-                assert page.locator('nav.support-context-switcher .solutions-switcher-neighbor--next[href="faq.html"]').count()==1
+                assert page.locator('nav.support-context-switcher .solutions-switcher-neighbor--next[href="modernization.html"]').count()==1
                 assert page.locator("form").count()==0
                 assert page.locator('meta[name="robots"]').get_attribute("content")=="noindex, nofollow"
                 assert not errors, errors
@@ -465,7 +474,7 @@ try:
                 page.emulate_media(reduced_motion="reduce")
                 page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
                 assert toggle.is_hidden() and pulse.is_hidden()
-                page.goto(base+"documentation.html")
+                page.goto(base+"support-phantom-cross.html")
                 assert hero.locator(".support-motion-track").count()==8
                 assert hero.locator(".support-motion-pulse").count()==8
                 assert hero.locator(".support-motion-plate").count()==0
@@ -475,8 +484,8 @@ try:
                 assert not errors,errors
                 ctx.close()
                 print(f"PASS support hero motion {width} {theme}",flush=True)
-        # Three approved backgrounds: 24 live-motion cases; verify actual loading and pause.
-        for filename,kind in (("faq.html","faq"),("certificates.html","certificates"),("connection-schemes.html","schemes")):
+        # Two remaining distinct artwork backgrounds: 16 live-motion cases.
+        for filename,kind in (("faq.html","faq"),("certificates.html","certificates")):
             for width,height in ((375,812),(768,900),(1024,768),(1440,900)):
                 for theme in ("light","dark"):
                     ctx=browser.new_context(viewport={"width":width,"height":height},reduced_motion="no-preference")

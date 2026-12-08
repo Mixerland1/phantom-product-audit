@@ -38,12 +38,6 @@
     {path:source?'11_Готовый_вариант_Авиатон.html':'aviaton.html',name:'Авиатон'},
     {path:'pultex.html',name:'PultEx'}
   ];
-  const servicePages=[
-    {path:'services.html',name:'Все услуги'},
-    {path:'personal-solutions.html',name:'Индивидуальная разработка'},
-    {path:'modernization.html',name:'Комплексная модернизация'},
-    {path:'training.html',name:'Обучение'}
-  ];
   // Company follows the dropdown; contacts retain their own contextual links.
   const companyPages=[
     {path:'company.html',name:'О компании'},
@@ -70,16 +64,17 @@
     {path:'connection-schemes.html',name:'Схемы подключения'}
   ];
   const supportPages=[
+    {path:'faq.html',name:'Вопросы и ответы'},
     {path:'support.html',name:'Техническая поддержка'},
     {path:'support.html#contact',name:'Обращение в поддержку'},
-    {path:'faq.html',name:'Вопросы и ответы'}
+    {path:'modernization.html',name:'Комплексная модернизация'},
+    {path:'training.html',name:'Обучение'}
   ];
   const supportHub=/\/support\.html$/.test(pathname);
   const supportConsent=/\/support-consent\.html$/.test(pathname);
-  const documentationHub=/\/documentation\.html$/.test(pathname);
   const documentationIndex=documentationPages.findIndex(page=>pathname.endsWith('/'+page.path));
-  const supportIndex=supportConsent?1:supportHub?0:supportPages.findIndex(page=>pathname.endsWith('/'+page.path));
-  const supportPosition=()=>supportHub?(location.hash==='#contact'?1:0):supportIndex;
+  const supportIndex=supportConsent?2:supportHub?1:supportPages.findIndex(page=>pathname.endsWith('/'+page.path));
+  const supportPosition=()=>supportHub?(location.hash==='#contact'?2:1):supportIndex;
   const isContacts=!source&&/\/contacts\.html$/.test(pathname);
   const solutionPages=[
     {path:'solutions.html',name:'Все решения'},
@@ -95,28 +90,26 @@
     {path:'dispatcher-recording.html',name:'Запись диспетчерских переговоров'},
     {path:'ip-telephony.html',name:'Запись IP\u2011телефонии'},
     {path:source?'05_Готовый_вариант_Селективная_запись.html':'selective-recording.html',name:'Селективная запись'},
-    {path:source?'02_Готовый_вариант_Интеграция_Фантом_и_1С_CRM.html':'index.html',name:'Интеграция с\u00a01С:CRM'}
+    {path:source?'02_Готовый_вариант_Интеграция_Фантом_и_1С_CRM.html':'index.html',name:'Интеграция с\u00a01С:CRM'},
+    {path:'personal-solutions.html',name:'Индивидуальная разработка'}
   ];
-  const solutionIndex=isCrmProduct?solutionPages.length-1:solutionPages.findIndex(page=>pathname.endsWith('/'+page.path));
+  const solutionIndex=isCrmProduct?solutionPages.length-2:solutionPages.findIndex(page=>pathname.endsWith('/'+page.path));
   const productIndex=productPages.findIndex(page=>pathname.endsWith('/'+page.path));
-  const serviceIndex=source?-1:servicePages.findIndex(page=>pathname.endsWith('/'+page.path));
   const companyIndex=source?-1:companyPages.findIndex(page=>pathname.endsWith('/'+page.path));
-  const isDocumentation=documentationHub||documentationIndex!==-1;
+  const isDocumentation=documentationIndex!==-1;
   const isSupport=supportIndex!==-1;
   const isProduct=productIndex!==-1;
   const isSolution=solutionIndex!==-1;
-  const isService=serviceIndex!==-1;
   const isCompany=companyIndex!==-1||isContacts;
-  if(hero&&(isCompany||isDocumentation||isSupport||isProduct||isSolution||isService)&&!document.querySelector('.solutions-switcher')&&!document.querySelector('.product-switcher')){
+  if(hero&&(isCompany||isDocumentation||isSupport||isProduct||isSolution)&&!document.querySelector('.solutions-switcher')&&!document.querySelector('.product-switcher')){
     const docsContext=()=>isDocumentation;
-    const pagesFor=()=>isContacts?contactPages:isCompany?companyPages:docsContext()?documentationPages:isSupport?supportPages:isProduct?productPages:isSolution?solutionPages:servicePages;
-    const indexFor=()=>isContacts?1:isCompany?companyIndex:docsContext()?documentationIndex:isSupport?supportPosition():isProduct?productIndex:isSolution?solutionIndex:serviceIndex;
-    const context=()=>isCompany?['Переход между разделами компании','Предыдущий раздел компании','Следующий раздел компании','О компании','company.html']:docsContext()?['Переход между страницами документации','Предыдущий документ','Следующий документ','Вся документация','documentation.html']:isSupport?['Переход между разделами поддержки','Предыдущий раздел поддержки','Следующий раздел поддержки',supportPages[supportPosition()].name,supportPages[supportPosition()].path]:isProduct?['Переход между продуктами','Предыдущий продукт','Следующий продукт','Все продукты',source?homePath+'#products':'phantom-catalog.html']:isSolution?['Переход между решениями','Предыдущее решение','Следующее решение','Все решения','solutions.html']:['Переход между услугами','Предыдущая услуга','Следующая услуга','Все услуги','services.html'];
+    const pagesFor=()=>isContacts?contactPages:isCompany?companyPages:docsContext()?documentationPages:isSupport?supportPages:isProduct?productPages:solutionPages;
+    const indexFor=()=>isContacts?1:isCompany?companyIndex:docsContext()?documentationIndex:isSupport?supportPosition():isProduct?productIndex:solutionIndex;
+    const context=()=>isCompany?['Переход между разделами компании','Предыдущий раздел компании','Следующий раздел компании','О компании','company.html']:docsContext()?['Переход между страницами документации','Предыдущий документ','Следующий документ','Документация','support-phantom-cross.html#documentation-menu']:isSupport?['Переход между разделами поддержки','Предыдущий раздел поддержки','Следующий раздел поддержки',supportPages[supportPosition()].name,supportPages[supportPosition()].path]:isProduct?['Переход между продуктами','Предыдущий продукт','Следующий продукт','Все продукты',source?homePath+'#products':'phantom-catalog.html']:['Переход между решениями','Предыдущее решение','Следующее решение','Все решения','solutions.html'];
     const [navigationName,previousName,nextName,allLabel,allLink]=context();
     const pageAt=offset=>{
       const pages=pagesFor(),currentIndex=indexFor();
-      if(documentationHub)return offset<0?pages[pages.length-1]:pages[0];
-      if((isService||isSolution)&&currentIndex>0){
+      if(isSolution&&currentIndex>0){
         const detailPages=pages.slice(1);
         return detailPages[(currentIndex-1+offset+detailPages.length)%detailPages.length];
       }
@@ -141,6 +134,7 @@
         switcher.setAttribute('aria-label',navLabel);
         const hub=switcher.querySelector('.solutions-switcher-label');
         hub.href=hubHref;hub.textContent=hubLabel;
+        if(isDocumentation){hub.dataset.openSiteMenu='Документация';hub.setAttribute('aria-label','Открыть меню документации');}
         for(const [offset,control,name,selector] of [[-1,previous,prevLabel,'.solutions-switcher-neighbor--previous'],[1,next,nextLabel,'.solutions-switcher-neighbor--next']]){
           const target=pageAt(offset);
           const link=switcher.querySelector(selector);
@@ -155,8 +149,7 @@
     hero.insertAdjacentElement('afterend',switcher);
   }
 
-  // News is a top-level destination, not part of the Company dropdown.
-  // Its local switcher points to actual news items on this hub, not to missing article pages.
+  // Editorial hubs share the Publications group; preserve archive navigation and cross-links.
   const isNewsHub=!source&&/\/news\.html$/.test(pathname);
   if(isNewsHub&&hero&&!document.querySelector('.solutions-switcher')){
     const switcher=document.createElement('nav');
@@ -167,11 +160,11 @@
       +'<div class="solutions-switcher-toolbar">'
       +'<button class="solutions-switcher-control" type="button" aria-label="Последняя новость: Phantom Cross 5.5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>'
       +'<a class="solutions-switcher-label" href="#updates">Все новости</a>'
-      +'<button class="solutions-switcher-control" type="button" aria-label="Первая новость: распознавание речи"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>'
-      +'</div><a class="solutions-switcher-neighbor solutions-switcher-neighbor--next" href="#news-asr">Распознавание речи</a></div></div>';
+      +'<button class="solutions-switcher-control" type="button" aria-label="Следующий раздел: Статьи"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>'
+      +'</div><a class="solutions-switcher-neighbor solutions-switcher-neighbor--next" href="articles.html">Статьи</a></div></div>';
     const controls=switcher.querySelectorAll('.solutions-switcher-control');
     controls[0].addEventListener('click',()=>{location.hash='news-cross'});
-    controls[1].addEventListener('click',()=>{location.hash='news-asr'});
+    controls[1].addEventListener('click',()=>{location.href='articles.html'});
     hero.insertAdjacentElement('afterend',switcher);
   }
 
@@ -180,9 +173,9 @@
   const extraContext=!source&&/\/(?:articles|reviews)\.html$/.test(pathname);
   if(extraContext&&hero&&!document.querySelector('.solutions-switcher')){
     const isArticles=/\/articles\.html$/.test(pathname);
-    const previous=isArticles?{href:'news.html',label:'Новости МДИС'}:{href:'clients.html',label:'Наши клиенты'};
+    const previous=isArticles?{href:'news.html',label:'Новости'}:{href:'clients.html',label:'Наши клиенты'};
     const next=isArticles?{href:'#archive',label:'Архив статей'}:{href:'#letters',label:'Письма клиентов'};
-    const hub=isArticles?{href:'news.html',label:'Новости и статьи'}:{href:'clients.html',label:'Все клиенты'};
+    const hub=isArticles?{href:'articles.html',label:'Все статьи'}:{href:'clients.html',label:'Все клиенты'};
     const switcher=document.createElement('nav');
     switcher.className='solutions-switcher';
     switcher.setAttribute('aria-label',isArticles?'Навигация по статьям':'Навигация по отзывам клиентов');

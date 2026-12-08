@@ -5,7 +5,7 @@ import { resolve } from "node:path";
 const root=fileURLToPath(new URL("../",import.meta.url));
 const clean=s=>s.replace(/<!--[\s\S]*?-->/g," ").replace(/<(?:script|style|svg|template)\b[^>]*>[\s\S]*?<\/(?:script|style|svg|template)>/gi," ").replace(/<[^>]*>/g," ").replace(/&(?:nbsp|#160|#x[aA]0);/g," ").replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&laquo;/g,"«").replace(/&raquo;/g,"»").replace(/&ndash;/g,"–").replace(/&mdash;/g,"—").replace(/&#(\d+);/g,(_,n)=>{try{return String.fromCodePoint(Number(n))}catch{return " "}}).replace(/&#x([a-f0-9]+);/gi,(_,n)=>{try{return String.fromCodePoint(parseInt(n,16))}catch{return " "}}).replace(/\s+/g," ").trim();
 const indexPage=(p,html)=>{const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]??html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1];const title=clean(html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1]??"");const detail=clean(html.match(/<meta\s+name=["']description["']\s+content=["']([^"']*)["']/i)?.[1]??"");if(!main||!title)throw Error("Missing main/title "+p);return {kind:"page",title:title.replace(/\s*[|–—]\s*МДИС\s*$/i,""),href:p,detail,searchText:clean(main)}};
-const isPublic=p=>/^[a-z0-9-]+\.html$/.test(p)&&!["migration-progress.html","attestation-fsk-ees.html"].includes(p);
+const isPublic=p=>/^[a-z0-9-]+\.html$/.test(p)&&!["migration-progress.html","attestation-fsk-ees.html","services.html","documentation.html"].includes(p);
 const names=readdirSync(root).filter(p=>p.endsWith(".html")).sort();
 for(let i=0;i<names.length;i+=12){
  const items=names.slice(i,i+12).filter(isPublic).map(p=>indexPage(p,readFileSync(resolve(root,p),"utf8")));

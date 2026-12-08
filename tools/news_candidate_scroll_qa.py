@@ -63,24 +63,26 @@ try:
                     assert page.locator(".news-hero-panels i").first.evaluate("(e)=>getComputedStyle(e).animationName") == "none"
                     assert page.locator(".news-hero-pulse").first.evaluate("(e)=>getComputedStyle(e).animationName") == "none"
                     nav = page.locator(".site-mobile-popover" if width <= 1080 else ".site-nav")
-                    order = nav.evaluate("""e => Array.from(e.children).slice(0,9).map(x => (x.matches('details') ? x.querySelector('summary') : x).textContent.trim())""")
-                    assert order == ["Решения", "Продукты", "Услуги", "Документация", "Поддержка", "Компания", "Новости", "Статьи", "Контакты"], order
+                    order = nav.evaluate("""e => Array.from(e.children).slice(0,7).map(x => (x.matches('details') ? x.querySelector('summary') : x).textContent.trim())""")
+                    assert order == ["Решения", "Продукты", "Документация", "Поддержка", "Компания", "Публикации", "Контакты"], order
                     assert nav.locator('a[href="news.html"]').get_attribute("aria-current") == "page"
                     assert nav.locator('a[href="articles.html"]').count() == 1
                     assert nav.locator('a[href="articles.html"]').get_attribute("aria-current") is None
+                    publications = nav.locator("details").filter(has=page.locator("summary", has_text="Публикации"))
+                    assert publications.count()==1
+                    assert publications.locator("summary").get_attribute("aria-current")=="page"
                     if width <= 1080:
                         page.locator(".site-mobile-menu > summary").click()
-                        assert nav.locator('a[href="articles.html"]').is_visible()
-                        page.keyboard.press("Escape")
-                        if page.locator(".site-mobile-menu").get_attribute("open") is not None:
-                            page.locator(".site-mobile-menu > summary").click()
-                    else:
-                        assert nav.locator('a[href="articles.html"]').is_visible()
+                    publications.locator("summary").click()
+                    assert publications.locator('a[href="articles.html"]').is_visible()
+                    publications.locator("summary").click()
+                    if width <= 1080:
+                        page.locator(".site-mobile-menu > summary").click()
                     page.emulate_media(reduced_motion="no-preference")
                     assert page.locator(".news-hero-pulse").first.evaluate("(e)=>getComputedStyle(e).animationName") == "news-hero-signal"
                     assert page.locator(".news-hero-panels i").first.evaluate("(e)=>getComputedStyle(e).animationName") == "news-hero-panel"
                     if width > 1080:
-                        colors = nav.evaluate("""e => Array.from(e.children).slice(0,9).map(x=>getComputedStyle(x.matches('details')?x.querySelector('summary'):x).color)""")
+                        colors = nav.evaluate("""e => Array.from(e.children).slice(0,7).map(x=>getComputedStyle(x.matches('details')?x.querySelector('summary'):x).color)""")
                         assert colors[0] != colors[-1], colors
                     page.emulate_media(reduced_motion="reduce")
                     assert page.locator("main details").count() == 0

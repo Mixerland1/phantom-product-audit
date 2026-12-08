@@ -37,7 +37,6 @@
     modernization:page('modernization.html','modernization.html','modernization.html'),
     training:page('training.html','training.html','training.html'),
     support:page('support.html','support.html','support.html'),
-    documentation:page('documentation.html','documentation.html','documentation.html'),
     company:page('company.html','company.html','company.html'),
     contacts:page('contacts.html','contacts.html','contacts.html'),
     clients:page('clients.html','clients.html','clients.html'),
@@ -48,7 +47,6 @@
     certificates:page('certificates.html','certificates.html','certificates.html'),
     requisites:page('requisites.html','requisites.html','requisites.html'),
     rewards:page('rewards.html','rewards.html','rewards.html'),
-    services:page('services.html','services.html','services.html'),
     solutions:page('solutions.html','solutions.html','solutions.html'),
     privacy:page('privacy-policy.html','privacy-policy.html','privacy-policy.html'),
     cookie:page('cookie-policy.html','cookie-policy.html','cookie-policy.html'),
@@ -78,7 +76,8 @@
       {label:'Запись диспетчерских переговоров',href:paths.dispatcher},
       {label:'Запись IP\u2011телефонии',href:paths.ipTelephony},
       {label:'Селективная запись',href:paths.selective},
-      {label:'Интеграция с\u00a01С:CRM',href:paths.crm}
+      {label:'Интеграция с\u00a01С:CRM',href:paths.crm},
+      {label:'Индивидуальная разработка',href:paths.personal}
     ]}
   ];
   const productGroups=[
@@ -113,11 +112,6 @@
   const mobileMenu=(label,list,allHref,allLabel,groups=null)=>{
     return `<details class="site-mobile-group"><summary>${label}<i aria-hidden="true"></i></summary><div${groups?' class="site-mobile-grouped"':''}>${groups?groupedCards(groups):cards(list)}${allHref?`<a class="site-mobile-all" href="${allHref}">${allLabel}</a>`:''}</div></details>`;
   };
-  const services=[
-    {label:'Индивидуальная разработка',href:paths.personal},
-    {label:'Комплексная модернизация',href:paths.modernization},
-    {label:'Обучение',href:paths.training}
-  ];
   const companyItems=[
     {label:'История МДИС',href:paths.history},
     {label:'Наши клиенты',href:paths.clients},
@@ -136,13 +130,12 @@
   const isNewsPage=/\/news\.html$/.test(pathname);
   const isNewsArticle=/\/news-[^/]+\.html$/.test(pathname);
   const isArticlesPage=/\/articles\.html$/.test(pathname);
-  // News, articles and contacts are direct top-level destinations.
-  const newsLink=`<a href="${paths.news}"${isNewsPage?' aria-current="page"':(isNewsArticle?' data-section-current="true"':'')}>Новости</a>`;
-  const articlesLink=`<a href="${paths.articles}"${isArticlesPage?' aria-current="page"':''}>Статьи</a>`;
+  // Publications combine editorial pages; Contacts remain direct.
+  const publicationItems=[{label:'Новости',href:paths.news},{label:'Статьи',href:paths.articles}];
   const contactLink=`<a href="${paths.contacts}"${isContactsPage?' aria-current="page"':''}>Контакты</a>`;
   const isSupportHub=/\/support\.html$/.test(pathname);
-  const isDocumentationChild=/\/(?:documentation|support-phantom-(?:cross|active|4|2|ultra)|support-stantsiya-zapisi|connection-schemes)\.html$/.test(pathname);
-  const isSupportChild=/\/(?:support-consent|faq)\.html$/.test(pathname);
+  const isDocumentationChild=/\/(?:support-phantom-(?:cross|active|4|2|ultra)|support-stantsiya-zapisi|connection-schemes)\.html$/.test(pathname);
+  const isSupportChild=/\/(?:support-consent|faq|modernization|training)\.html$/.test(pathname);
   const documentationItems=[
     {label:'Phantom Cross',href:'support-phantom-cross.html'},
     {label:'Phantom Active',href:'support-phantom-active.html'},
@@ -154,10 +147,12 @@
   ];
   const supportItems=[
     {label:'Вопросы и ответы',href:'faq.html'},
-    {label:'Техническая поддержка',href:paths.support}
+    {label:'Техническая поддержка',href:paths.support},
+    {label:'Комплексная модернизация',href:paths.modernization},
+    {label:'Обучение',href:paths.training}
   ];
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Документация',documentationItems,paths.documentation,'Вся документация',true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Документация',documentationItems,paths.documentation,'Вся документация')}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
+  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Документация',documentationItems,null,null,true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${desktopMenu('Публикации',publicationItems,null,null,true,null,true)}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Документация',documentationItems,null,null)}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${mobileMenu('Публикации',publicationItems,null,null)}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';
@@ -167,13 +162,19 @@
   const isCurrent=item=>{try{const url=new URL(item.href,location.href);return url.origin===location.origin&&decodeURIComponent(url.pathname).replace(/\/+$/,'')===currentPath}catch(error){return false}};
   const isSolutionsHub=/\/solutions\.html$/.test(currentPath);
   const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|requisites|partners|rewards|history|reviews|certificates)\.html$/.test(currentPath);
-  const isServicesHub=/\/services\.html$/.test(currentPath);
   const syncCurrentGroup=()=>{
-    const currentGroup=isCompanyLegalPage?5:isDocumentationChild?3:(isSupportHub||isSupportChild)?4:(isServicesHub||services.some(isCurrent))?2:(isSolutionsHub||solutions.some(isCurrent))?0:(products.some(isCurrent)||/\/(?:phantom-catalog|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1;
+    const currentGroup=isCompanyLegalPage?4:(isNewsPage||isNewsArticle||isArticlesPage)?5:isDocumentationChild?2:(isSupportHub||isSupportChild)?3:(isSolutionsHub||solutions.some(isCurrent))?0:(products.some(isCurrent)||/\/(?:phantom-catalog|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1;
     const desktopGroups=header.querySelectorAll('.site-menu');
     const mobileGroups=header.querySelectorAll('.site-mobile-group');
     desktopGroups.forEach((g,i)=>{g.classList.toggle('site-menu--current',i===currentGroup);const summary=g.querySelector('summary');if(i===currentGroup)summary.setAttribute('aria-current','page');else summary.removeAttribute('aria-current')});
-    mobileGroups.forEach((g,i)=>g.classList.toggle('site-mobile-group--current',i===currentGroup));
+    mobileGroups.forEach((g,i)=>{g.classList.toggle('site-mobile-group--current',i===currentGroup);const summary=g.querySelector('summary');if(i===currentGroup)summary.setAttribute('aria-current','page');else summary.removeAttribute('aria-current')});
+    for(const g of [desktopGroups[5],mobileGroups[5]]){
+      if(!g)continue;
+      for(const a of g.querySelectorAll('a.site-menu-card')){
+        if((isNewsPage||isArticlesPage)&&isCurrent({href:a.getAttribute('href')}))a.setAttribute('aria-current','page');
+        else a.removeAttribute('aria-current');
+      }
+    }
   };
   syncCurrentGroup();
   if(isSupportHub)window.addEventListener('hashchange',syncCurrentGroup);
@@ -197,7 +198,21 @@
     renderTheme();
   });
   renderTheme();
+  const openSiteGroup=label=>{
+    const narrow=window.matchMedia('(max-width:1080px)').matches;
+    const groups=[...header.querySelectorAll(narrow?'.site-mobile-group':'.site-menu')];
+    const group=groups.find(g=>g.querySelector('summary')?.textContent.trim()===label);
+    if(!group)return false;
+    groups.forEach(g=>{if(g!==group)g.removeAttribute('open')});
+    if(narrow)mobile?.setAttribute('open','');
+    group.setAttribute('open','');
+    group.querySelector('summary')?.focus({preventScroll:true});
+    return true;
+  };
+  if(location.hash==='#documentation-menu')openSiteGroup('Документация');
   document.addEventListener('click',event=>{
+    const opener=event.target.closest?.('[data-open-site-menu]');
+    if(opener&&!event.defaultPrevented&&event.button===0&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey&&openSiteGroup(opener.dataset.openSiteMenu)){event.preventDefault();return;}
     if(mobile&&!mobile.contains(event.target))mobile.removeAttribute('open');
     header.querySelectorAll('.site-menu[open]').forEach(menu=>{if(!menu.contains(event.target))menu.removeAttribute('open')});
   });

@@ -63,24 +63,104 @@ html[data-theme="dark"] .hero{background:linear-gradient(120deg,#17283d,#20334b 
 @media(max-width:900px){.hero-in,.request{grid-template-columns:1fr}.hero{padding:48px 0}.section{padding:55px 0}}
 @media(max-width:650px){.wrap{width:min(calc(100% - 32px),var(--max))}.docs-grid{grid-template-columns:1fr}.support-meta{padding:17px}.support-meta div{grid-template-columns:85px 1fr;gap:10px}.request{padding:22px}.doc-card{padding:20px}}
 </style>
+<link rel="stylesheet" href="assets/documentation-section.css?v=20261208-2">
+<link rel="stylesheet" href="assets/support-hub-split.css?v=20261208-backdrop-fix">
 </head>
 <body>
 <header class="header" aria-label="Навигация сайта"></header>
-<main id="top">
-<section class="hero">
-<div class="wrap hero-in">
-<div>
+<main id="top" data-search-scope="materials" class="support-hub">
+<section class="hero support-hero documentation-hero">
+<div class="support-hero-motion" aria-hidden="true">
+      <div class="support-motion-halo"></div>
+      <svg viewBox="0 0 1600 800" preserveAspectRatio="xMidYMid slice" focusable="false" aria-hidden="true">
+        
+        <g>
+          <path class="support-motion-track" d="M 530 -50 V 46 Q 530 70 554 70 H 725 L 807 152 H 960 L 1054 246 H 1640"/>
+          <path class="support-motion-pulse" pathLength="100" style="--pulse-duration:14s;--pulse-delay:-5s" d="M 530 -50 V 46 Q 530 70 554 70 H 725 L 807 152 H 960 L 1054 246 H 1640"/>
+          <path class="support-motion-track" d="M 665 -50 V 30 L 765 130 H 877 L 1027 280 H 1252 L 1380 152 H 1640"/>
+          <path class="support-motion-pulse" pathLength="100" style="--pulse-duration:19s;--pulse-delay:-12s" d="M 665 -50 V 30 L 765 130 H 877 L 1027 280 H 1252 L 1380 152 H 1640"/>
+          <path class="support-motion-track" d="M 810 -50 V 62 L 876 128 H 1040 L 1192 280 H 1370 L 1490 400 H 1640"/>
+          <path class="support-motion-pulse" pathLength="100" style="--pulse-duration:17s;--pulse-delay:-8s" d="M 810 -50 V 62 L 876 128 H 1040 L 1192 280 H 1370 L 1490 400 H 1640"/>
+          <path class="support-motion-track" d="M 460 840 L 664 636 H 856 L 1012 480 H 1172 L 1290 362 H 1640"/>
+          <path class="support-motion-pulse" pathLength="100" style="--pulse-duration:21s;--pulse-delay:-17s" d="M 460 840 L 664 636 H 856 L 1012 480 H 1172 L 1290 362 H 1640"/>
+          <path class="support-motion-track" d="M 610 840 V 725 L 735 600 H 950 L 1084 466 H 1210 L 1370 626 H 1640"/>
+          <path class="support-motion-pulse" pathLength="100" style="--pulse-duration:16s;--pulse-delay:-3s" d="M 610 840 V 725 L 735 600 H 950 L 1084 466 H 1210 L 1370 626 H 1640"/>
+          <path class="support-motion-track" d="M 910 840 V 700 L 1064 546 H 1198 L 1320 424 H 1498 L 1640 566"/>
+          <path class="support-motion-pulse accent" pathLength="100" style="--pulse-duration:23s;--pulse-delay:-10s" d="M 910 840 V 700 L 1064 546 H 1198 L 1320 424 H 1498 L 1640 566"/>
+          <path class="support-motion-track" d="M 1080 -50 V 56 L 1174 150 H 1320 L 1450 20 H 1640"/>
+          <path class="support-motion-pulse" pathLength="100" style="--pulse-duration:18s;--pulse-delay:-14s" d="M 1080 -50 V 56 L 1174 150 H 1320 L 1450 20 H 1640"/>
+          <path class="support-motion-track" d="M 1260 840 V 730 L 1364 626 H 1460 L 1640 446"/>
+          <path class="support-motion-pulse" pathLength="100" style="--pulse-duration:15s;--pulse-delay:-9s" d="M 1260 840 V 730 L 1364 626 H 1460 L 1640 446"/>
+        </g>
+        <g class="support-motion-nodes">
+          <circle cx="725" cy="70" r="3.5"/><circle class="ring" cx="725" cy="70" r="8"/>
+          <circle cx="807" cy="152" r="2.2"/>
+          <circle cx="1054" cy="246" r="2.2"/>
+          <circle cx="877" cy="130" r="2.2"/>
+          <circle cx="1252" cy="280" r="3.5"/><circle class="ring" cx="1252" cy="280" r="8"/>
+          <circle cx="1380" cy="152" r="2.2"/>
+          <circle cx="1040" cy="128" r="2.2"/>
+          <circle cx="1192" cy="280" r="2.2"/>
+          <circle cx="664" cy="636" r="3.5"/><circle class="ring" cx="664" cy="636" r="8"/>
+          <circle cx="856" cy="636" r="2.2"/>
+          <circle cx="1012" cy="480" r="2.2"/>
+          <circle cx="1172" cy="480" r="2.2"/>
+          <circle cx="735" cy="600" r="3.5"/><circle class="ring" cx="735" cy="600" r="8"/>
+          <circle cx="950" cy="600" r="2.2"/>
+          <circle cx="1084" cy="466" r="2.2"/>
+          <circle cx="1370" cy="626" r="2.2"/>
+          <circle cx="1064" cy="546" r="3.5"/><circle class="ring" cx="1064" cy="546" r="8"/>
+          <circle cx="1198" cy="546" r="2.2"/>
+          <circle cx="1320" cy="424" r="2.2"/>
+          <circle cx="1174" cy="150" r="2.2"/>
+          <circle cx="1320" cy="150" r="3.5"/><circle class="ring" cx="1320" cy="150" r="8"/>
+          <circle cx="1364" cy="626" r="2.2"/>
+        </g>
+      </svg>
+    </div>
+    <button class="support-motion-toggle" type="button" aria-label="Пауза анимации фона" aria-pressed="false" title="Приостановить анимацию фона" hidden>
+      <svg class="motion-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5v14M15 5v14"/></svg>
+      <svg class="motion-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 5 11 7-11 7z"/></svg>
+    </button>
+<div class="wrap documentation-layout">
+<nav class="documentation-menu" id="documentation-menu" aria-label="Разделы документации">
+        <div class="support-products" id="other-docs">
+          <a class="support-product" id="cross-docs" href="support-phantom-cross.html"><strong>Phantom Cross 5.5</strong><span>Astra Linux</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="phantom-active" href="support-phantom-active.html"><strong>Phantom Active</strong><span>Руководства и&nbsp;инструкции</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="phantom-4" href="support-phantom-4.html"><strong>Phantom 4.10</strong><span>Windows</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="phantom-2" href="support-phantom-2.html"><strong>Phantom 2.3</strong><span>Дистрибутивы и&nbsp;инструкции</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="phantom-ultra" href="support-phantom-ultra.html" aria-current="page"><strong>Phantom Ultra</strong><span>Руководство и&nbsp;инструкция</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="station-recording" href="support-stantsiya-zapisi.html"><strong>Станция записи</strong><span>ТУ и&nbsp;руководство</span><span class="support-arrow" aria-hidden="true">→</span></a>
+        </div>
+        <a class="support-schemes-link" href="connection-schemes.html">Схемы подключения <span aria-hidden="true">→</span></a>
+      </nav>
+<div class="documentation-copy">
+<p class="documentation-kicker">Документация</p>
 <h1>Phantom Ultra</h1>
-<p class="hero-subtitle">Документация и&nbsp;служебные материалы</p>
-<p class="lead">Технические документы для&nbsp;эксплуатации и&nbsp;настройки Phantom Ultra.</p>
-<div class="hero-actions"><a class="button" href="#documents">Открыть документы</a><a class="button button--ghost" href="phantom-ultra.html">О&nbsp;Phantom Ultra</a></div>
-</div>
-<aside class="support-meta" aria-label="Сведения о разделе"><dl>
-<div><dt>Раздел</dt><dd>Техническая поддержка</dd></div>
-<div><dt>Продукт</dt><dd>Phantom Ultra</dd></div>
-<div><dt>Материалы</dt><dd>Руководство и&nbsp;инструкция Location Manager</dd></div>
-</dl></aside>
-</div></section>
+<p class="hero-subtitle">Руководство по&nbsp;эксплуатации и&nbsp;инструкция Location Manager</p>
+<p class="documentation-facts">Документы для&nbsp;настройки и&nbsp;эксплуатации Phantom Ultra.</p>
+<div class="support-search-slot documentation-search"><form class="support-search-form" id="support-search-form" role="search" hidden>
+          <label class="support-visually-hidden" for="support-search-query">Поиск по материалам</label>
+          <div class="support-search-row">
+            <div class="support-search-field"><span class="support-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></span><input id="support-search-query" type="search" placeholder="Поиск по материалам" maxlength="120" required autocomplete="off"></div>
+            <button type="submit" class="support-button">Найти</button>
+          </div>
+        </form><p id="support-search-unavailable" class="support-search-unavailable" hidden>Поиск недоступен. Выберите раздел документации.</p></div>
+<div class="documentation-actions"><a class="support-button secondary" href="#documents">Открыть документы</a><div class="support-hero-actions"><a class="support-button" href="support.html#contact">Обратиться в&nbsp;поддержку</a></div>
+        <div class="support-hero-contacts">
+          <a href="mailto:support@mdis.ru">support@mdis.ru</a>
+          <a href="tel:+74957833379">+7 (495) 783-33-79</a>
+        </div></div>
+</div></div></section>
+<section class="support-section white" id="support-search-results" aria-labelledby="support-results-heading" hidden>
+    <div class="wrap">
+      <div class="support-results-head">
+        <div><h2 id="support-results-heading" tabindex="-1">Результаты поиска</h2><p id="support-results-status" role="status" aria-live="polite"></p></div>
+        <button type="button" class="support-button secondary" id="support-search-clear">Сбросить поиск</button>
+      </div>
+      <div id="support-results-list"></div>
+    </div>
+  </section>
 <section class="section white" id="documents">
 <div class="wrap">
 <h2>Документация</h2>
@@ -127,6 +207,8 @@ html[data-theme="dark"] .hero{background:linear-gradient(120deg,#17283d,#20334b 
 </div></div></section>
 </main>
 <footer class="footer" aria-label="Контакты компании"></footer>
-<script src="assets/footer-next.js?v=20261208-docs-support-split"></script>
-<script src="assets/site-header.js?v=20261208-docs-support-split"></script>
+<script src="assets/footer-next.js?v=20261208-docs-direct"></script>
+<script src="assets/site-header.js?v=20261208-docs-direct"></script>
+<script src="assets/support-search.js?v=20261208-docs-direct" defer></script>
+<script src="assets/support-hero-motion.js?v=20261206-1" defer></script>
 </body></html>

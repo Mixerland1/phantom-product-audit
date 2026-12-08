@@ -1,5 +1,6 @@
 /* Two hubs: one restrained corporate backdrop, existing animated track geometry. */
-main.support-hub > .hero.support-hero {
+html[data-theme=light] main.support-hub > .hero.support-hero {
+  --support-backdrop-revision: corporate-v1;
   background:
     linear-gradient(90deg,rgba(251,253,255,.98) 0%,rgba(241,248,255,.92) 36%,rgba(230,241,251,.35) 70%,rgba(210,228,244,.1) 100%),
     linear-gradient(132deg,transparent 0 44%,rgba(255,255,255,.72) 44.15% 47%,rgba(156,188,216,.36) 47.15% 59%,transparent 59.15%),
@@ -8,6 +9,7 @@ main.support-hub > .hero.support-hero {
     linear-gradient(125deg,#f6faff 0%,#dcebf7 58%,#8aacc9 100%);
 }
 html[data-theme=dark] main.support-hub > .hero.support-hero {
+  --support-backdrop-revision: corporate-v1;
   background:
     linear-gradient(90deg,rgba(16,28,44,.99) 0%,rgba(20,37,56,.96) 38%,rgba(21,46,68,.25) 100%),
     linear-gradient(132deg,transparent 0 44%,rgba(160,198,231,.12) 44.15% 47%,rgba(79,125,166,.18) 47.15% 59%,transparent 59.15%),
@@ -26,3 +28,6 @@ html[data-theme=dark] main.support-hub > .hero.support-hero {
 .support-hub .support-faq-panel .support-intro{margin-top:10px;font-size:14px}
 .support-hub .support-faq-panel .support-faq-link{min-height:88px}
 @media(max-width:360px){.support-hub .support-faq-panel .support-faq-grid{grid-template-columns:1fr}}
+
+.support-hub .support-maintenance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){.support-hub .support-maintenance-grid{grid-template-columns:1fr}}
