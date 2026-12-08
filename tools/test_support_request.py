@@ -172,12 +172,25 @@ try:
                     assert page.locator(".faq-index-links span").all_text_contents()==["6","5","7","8","7","4","5"]
                     for anchor,terms in {
                         "faq-update-version":("тип интерфейсной платы","тип подключённых линий","номер установленной версии"),
-                        "faq-special-technical-means":("Нет.","регистрации телефонных и диспетчерских переговоров"),
+                        "faq-special-technical-means":("Нет.","770","регистрации телефонных и диспетчерских переговоров"),
+                        "faq-line-impact":("сбой","не приводит"),
+                        "faq-pbx-compatibility":("со всеми существующими офисными атс",),
+                        "faq-channel-capacity":("один адаптер","12 цифровых"),
+                        "faq-archive-access":("паролю","замену носителей","закрыть доступ"),
+                        "faq-audio-compression":("128/256","64","2:1","10:1"),
+                        "faq-subscriber-number":("критерий поиска",),
+                        "faq-remote-management":("равнозначны",),
+                        "faq-network-archive":("равнозначны",),
+                        "faq-storage-format":("стандартными мультимедийными",),
                         "faq-digital-pbx-models":("Avaya","NEC","Panasonic"),
                         "faq-archive-capacity":("5,8","13"),
-                        "faq-long-term-storage":("Да.","сменные"),
+                        "faq-long-term-storage":("да.","сменные hdd","cd-rw/dvd-rw","стримеры","modd"),
+                        "faq-operating-systems":("windows 2000/sp4","xp professional edition/sp3","windows server 2003","vista","windows 7, 8 и 10","2.3","до windows 7","4.10","до windows 10","2016","2019","5.x","astra linux"),
                         "faq-remote-management":("Да.","локальной сети"),
-                        "faq-warranty":("12","после гарантии"),
+                        "faq-warranty":("12","регистраторы","компьютеры","послегарантийного"),
+                        "faq-custom-pbx-connection":("бесплатной","1–2 недели","nitsuko","bosch"),
+                        "faq-regional-delivery":("доставка бесплатная","невозможно","проезд","проживание"),
+                        "faq-trial-operation":("без залога","доставка оборудования","подключение бесплатны"),
                     }.items():
                         answer=page.locator("#"+anchor+" .faq-answer").text_content().replace("\xa0"," ").lower()
                         assert all(term.lower() in answer for term in terms),(anchor,answer)
