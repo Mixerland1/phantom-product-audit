@@ -1085,6 +1085,12 @@ def main():
                                     require(all(labels) and len(set(labels)) == 14, "PDF accessible names must be unique")
                                     require(page.locator('main a[href="rewards.html#diplomas"]').count() == 1, "Direct diploma route missing")
                                     require(page.locator("#types .document-index a").count() == 9, "Document index routes changed")
+                                    require(page.locator("main .hero-facts, main .doc-head, main .status, main .doc-meta, main .doc-kind").count() == 0, "Redundant certificate dates and metadata returned")
+                                    require(page.locator("main article.doc").count() == 15, "Expected 14 PDF cards and one registry card")
+                                    require(page.locator("main article.doc").evaluate_all("es=>es.every(e=>Array.from(e.children).map(c=>c.tagName).join(',')==='H3,P,A')"), "Certificate cards must contain only title, subtitle and document action")
+                                    require(page.locator("main article.doc a.doc-link").evaluate_all("es=>es.every(e=>e.getBoundingClientRect().height>=44)"), "Document action too small or hidden")
+                                    require(page.locator("#licenses").inner_text().count("07.11.2028") == 1, "Common license deadline duplicated")
+                                    require(page.locator("#archive .doc-link[href$='.pdf']").is_visible(), "Historical certificate must open directly without an accordion")
                                 if filename == "phantom-home.html":
                                     switcher = page.locator("a.solutions-switcher-label")
                                     require(switcher.count() == 1, "Solutions hub link is missing or duplicated")
