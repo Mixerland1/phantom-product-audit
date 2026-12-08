@@ -127,7 +127,7 @@ try:
                 assert page.locator('label[for="sr-error"]').text_content()=="Сообщение об\u00a0ошибке"
                 search=page.locator("#support-search-query")
                 search.wait_for(state="visible")
-                for query,href in (("Как обновить установленную версию Phantom","faq.html#faq-update-version"),("компрессия","faq.html#faq-audio-compression"),("сжатие","faq.html#faq-audio-compression"),("сертификат","certificates.html#minprom"),("схемы подключения","connection-schemes.html#ip-principle")):
+                for query,href in (("Как обновить версию программного обеспечения","faq.html#faq-update-version"),("Как обновить установленную версию Phantom","faq.html#faq-update-version"),("компрессия","faq.html#faq-audio-compression"),("сжатие","faq.html#faq-audio-compression"),("сертификат","certificates.html#minprom"),("схемы подключения","connection-schemes.html#ip-principle")):
                     page.goto(base+"support.html")
                     search.fill(query)
                     search.press("Enter")
@@ -146,16 +146,47 @@ try:
                         }"""), "Question must not be hidden behind sticky navigation"
                     else:
                         assert page.locator("#"+href.split("#")[1]).count()==1
+                if width in (375,1440):
+                    page.goto(base+"faq.html")
+                    question=page.locator("#faq-special-technical-means")
+                    summary=question.locator("summary")
+                    summary.scroll_into_view_if_needed()
+                    assert summary.locator(".faq-toggle svg").count()==1
+                    assert summary.locator(".faq-toggle").evaluate("(e)=>getComputedStyle(e).borderRadius")=="0px"
+                    assert question.get_attribute("open") is None
+                    shots=ROOT/"qa-artifacts"
+                    shots.mkdir(exist_ok=True)
+                    page.locator("#general .faq-list").screenshot(path=str(shots/f"faq-closed-{width}-{theme}.png"))
+                    summary.click()
+                    assert question.locator(".faq-answer").is_visible()
+                    page.locator("#general .faq-list").screenshot(path=str(shots/f"faq-open-{width}-{theme}.png"))
+                    summary.click()
+                    assert question.get_attribute("open") is None
                 if width==1440 and theme=="light":
                     data=json.loads((ROOT/"assets/support/search-index.json").read_text(encoding="utf-8"))
-                    assert len(data["items"])==101
+                    assert len(data["items"])==103
                     page.goto(base+"faq.html")
+                    assert page.locator(".faq-item").count()==42
+                    assert page.locator(".faq-status").count()==0
+                    assert page.locator(".faq-item summary .faq-toggle svg").count()==42
+                    assert page.locator(".faq-index-links span").all_text_contents()==["6","5","7","8","7","4","5"]
+                    for anchor,terms in {
+                        "faq-update-version":("тип интерфейсной платы","тип подключённых линий","номер установленной версии"),
+                        "faq-special-technical-means":("Нет.","регистрации телефонных и диспетчерских переговоров"),
+                        "faq-digital-pbx-models":("Avaya","NEC","Panasonic"),
+                        "faq-archive-capacity":("5,8","13"),
+                        "faq-long-term-storage":("Да.","сменные"),
+                        "faq-remote-management":("Да.","локальной сети"),
+                        "faq-warranty":("12","после гарантии"),
+                    }.items():
+                        answer=page.locator("#"+anchor+" .faq-answer").text_content().replace("\xa0"," ").lower()
+                        assert all(term.lower() in answer for term in terms),(anchor,answer)
                     for item in [x for x in data["items"] if x["kind"]=="faq"]:
                         page.goto(base+item["href"])
                         target=page.locator("#"+item["href"].split("#")[1])
                         page.wait_for_function("id=>document.getElementById(id)?.open && document.activeElement===document.getElementById(id).querySelector(\'summary\')",arg=item["href"].split("#")[1])
                         assert target.locator(".faq-answer").is_visible(),item
-                    assert len({x["href"] for x in data["items"] if x["kind"]=="faq"})==40
+                    assert len({x["href"] for x in data["items"] if x["kind"]=="faq"})==42
                 page.goto(base+"support.html")
                 assert page.locator("#sr-product").get_attribute("required") is None
                 assert page.locator("#sr-os").get_attribute("required") is None
@@ -165,12 +196,17 @@ try:
                 assert page.locator("#resources").count()==0
                 nav=page.locator("nav.support-context-switcher")
                 assert nav.count()==1
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="faq.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support.html#contact"
+                page.goto(base+"support.html#generations")
+                assert nav.locator(".solutions-switcher-label").get_attribute("href")=="support.html#generations"
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="connection-schemes.html"
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support-phantom-cross.html"
+                page.goto(base+"support.html")
                 page.locator('.support-hero-actions a[href="#contact"]').click()
                 page.wait_for_url(base+"support.html#contact")
-                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support-stantsiya-zapisi.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
-                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support-stantsiya-zapisi.html"
+                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support.html"
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
                 nav.scroll_into_view_if_needed()
                 nav.locator(".solutions-switcher-control").last.click()
@@ -384,7 +420,7 @@ try:
                     assert hero.get_attribute("data-art")==kind
                     assert page.locator("nav.support-context-switcher").count()==1
                     if kind=="faq":
-                        assert hero.locator("h1").inner_text()=="Частые вопросы"
+                        assert hero.locator("h1").inner_text()=="Вопросы и ответы"
                     if kind=="certificates":
                         assert page.locator("#contact h2").is_visible()
                         assert page.locator(".site-consultation").count()==0

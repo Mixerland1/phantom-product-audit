@@ -16,8 +16,16 @@
   if(carousel){
     const productSection=carousel.closest('section');
     const hero=document.querySelector('.hero');
-    const products=[...carousel.querySelectorAll('a')];
-    if(products.length<=1){
+    const productOrder=[["phantom-micro.html","Phantom MICRO"],["phantom-pc-2.html","Phantom PC 2","08_Phantom_PC_2.html"],["phantom-pro-level-5.html","Phantom Pro уровня 5","06_Phantom_Pro_уровень_5.html"],["phantom-pro-level-6.html","Phantom Pro уровня 6","07_Phantom_Pro_уровень_6.html"],["phantom-ultra.html","Phantom Ultra","09_Фантом_Ультра.html"],["phantom-boards.html","Интерфейсные платы"],["phantom-cross.html","Phantom Cross"],["phantom-active.html","Phantom Active"],["phantom-monitoring.html","Мониторинг Phantom"],["phantom-asr.html","ASR – переговоры в тексте"],["stantsiya-zapisi.html","Станция записи"],["aviaton.html","Авиатон","11_Готовый_вариант_Авиатон.html"],["pultex.html","PultEx"]];
+    const allProducts=[...carousel.querySelectorAll('a')];
+    const orderedProducts=productOrder.map(([path,label,sourcePath])=>{
+      const existing=allProducts.find(link=>[path,sourcePath].filter(Boolean).includes(link.getAttribute('href'))||link.dataset.previewHref===path);
+      const link=existing||document.createElement('a');
+      if(!existing){link.href=path;if(sourcePath)link.dataset.sourceHref=sourcePath;link.textContent=label}
+      link.dataset.menuName=label;
+      return link;
+    });
+    if(orderedProducts.length<=1){
       productSection?.remove();
     }else if(productSection&&hero){
       productSection.className='product-switcher';
@@ -26,11 +34,11 @@
       productSection.setAttribute('aria-label','Переход между продуктами Phantom');
       productSection.querySelector('.section-head')?.remove();
       hero.insertAdjacentElement('afterend',productSection);
-      let currentIndex=products.findIndex(product=>product.getAttribute('aria-current')==='page');
-      if(currentIndex<0)currentIndex=products.findIndex(product=>new URL(product.href,window.location.href).pathname===window.location.pathname);
+      let currentIndex=orderedProducts.findIndex(product=>product.getAttribute('aria-current')==='page');
+      if(currentIndex<0)currentIndex=orderedProducts.findIndex(product=>new URL(product.href,window.location.href).pathname===window.location.pathname);
       if(currentIndex<0)currentIndex=0;
-      const productName=product=>[product.querySelector('b')?.textContent.trim(),product.querySelector('small')?.textContent.trim()].filter(Boolean).join(', ')||product.textContent.replace(/\s+/g,' ').trim();
-      const productAt=offset=>products[(currentIndex+offset+products.length)%products.length];
+      const productName=product=>product.dataset.menuName||[product.querySelector('b')?.textContent.trim(),product.querySelector('small')?.textContent.trim()].filter(Boolean).join(', ')||product.textContent.replace(/\s+/g,' ').trim();
+      const productAt=offset=>orderedProducts[(currentIndex+offset+orderedProducts.length)%orderedProducts.length];
       const source=decodeURIComponent(location.pathname).includes('/макеты/');
       const previewPaths={
         '06_Phantom_Pro_уровень_5.html':'phantom-pro-level-5.html',
