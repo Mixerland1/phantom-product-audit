@@ -700,7 +700,7 @@
     {
       "kind": "resource",
       "title": "Сертификаты",
-      "href": "certificates.html#minprom",
+      "href": "certificates.html#certificates",
       "detail": "Сертификаты и лицензии"
     },
     {
@@ -718,7 +718,7 @@
     {
       "kind": "resource",
       "title": "Дипломы",
-      "href": "rewards.html#diplomas",
+      "href": "certificates.html#diplomas",
       "detail": "Сертификаты и лицензии"
     },
     {
