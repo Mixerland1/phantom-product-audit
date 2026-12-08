@@ -82,12 +82,18 @@
   ];
   const productGroups=[
     {title:'Оборудование',items:[
-      {label:'Регистраторы Phantom',href:paths.catalog+'#telephone-recording'},
+      {label:'Phantom MICRO',href:'phantom-micro.html'},
+      {label:'Phantom PC 2',href:paths.pc2},
+      {label:'Phantom Pro уровня 5',href:paths.pro5},
+      {label:'Phantom Pro уровня 6',href:paths.pro6},
+      {label:'Phantom Ultra',href:paths.ultra},
       {label:'Интерфейсные платы',href:'phantom-boards.html'}
     ]},
     {title:'Программное обеспечение',items:[
       {label:'Phantom Cross',href:paths.cross},
       {label:'Phantom Active',href:'phantom-active.html'},
+      {label:'Мониторинг Phantom',href:'phantom-monitoring.html'},
+      {label:'ASR – переговоры в тексте',href:'phantom-asr.html'},
       {label:'Granulex',href:'https://granulex.ru/'}
     ]},
     {title:'Специализированные комплексы',items:[
@@ -111,18 +117,14 @@
     {label:'Комплексная модернизация',href:paths.modernization},
     {label:'Обучение',href:paths.training}
   ];
-  // Support exposes five task categories and a single hub overview link.
-  // Migrate company pages individually; keep future pages on official URLs until completed.
   const companyItems=[
+    {label:'История МДИС',href:paths.history},
     {label:'Наши клиенты',href:paths.clients},
-    {label:'Сертификаты и лицензии',href:paths.certificates},
-    {label:'Реквизиты',href:paths.requisites},
-    {label:'Контакты',href:paths.contacts},
+    {label:'Отзывы клиентов',href:'reviews.html'},
     {label:'Партнёры',href:paths.partners},
     {label:'Награды',href:paths.rewards},
-    {label:'История',href:paths.history},
-    {label:'Политика конфиденциальности',href:paths.privacy},
-    {label:'Политика cookie',href:paths.cookie}
+    {label:'Сертификаты и лицензии',href:paths.certificates},
+    {label:'Реквизиты',href:paths.requisites}
   ];
   // Internal progress control: preview hosts only, never public mdis.ru.
   const showDevProgress=location.protocol==='file:'||['localhost','127.0.0.1','relay.mixerland.ru','review.212-113-106-157.sslip.io'].includes(location.hostname.toLowerCase());
@@ -133,21 +135,28 @@
   const isNewsPage=/\/news\.html$/.test(pathname);
   const isNewsArticle=/\/news-[^/]+\.html$/.test(pathname);
   const isArticlesPage=/\/articles\.html$/.test(pathname);
-  // Articles stay under the existing News menu, with no separate top-level tab.
+  // News, articles and contacts are direct top-level destinations.
   const newsLink=`<a href="${paths.news}"${isNewsPage?' aria-current="page"':(isNewsArticle?' data-section-current="true"':'')}>Новости</a>`;
   const articlesLink=`<a href="${paths.articles}"${isArticlesPage?' aria-current="page"':''}>Статьи</a>`;
   const contactLink=`<a href="${paths.contacts}"${isContactsPage?' aria-current="page"':''}>Контакты</a>`;
   const isSupportHub=/\/support\.html$/.test(pathname);
-  const isSupportChild=/\/(?:support-[a-z0-9-]+|faq|connection-schemes|certificates)\.html$/.test(pathname);
-  const supportItems=[
-    {label:'Документация по продуктам',href:paths.support+'#generations'},
-    {label:'Обращение в поддержку',href:paths.support+'#contact'},
-    {label:'Частые вопросы',href:'faq.html'},
-    {label:'Сертификаты и лицензии',href:paths.certificates},
+  const isDocumentationChild=/\/(?:support-phantom-(?:cross|active|4|2|ultra)|support-stantsiya-zapisi|connection-schemes)\.html$/.test(pathname);
+  const isSupportChild=/\/(?:support-consent|faq)\.html$/.test(pathname);
+  const documentationItems=[
+    {label:'Phantom Cross',href:'support-phantom-cross.html'},
+    {label:'Phantom Active',href:'support-phantom-active.html'},
+    {label:'Phantom 4',href:'support-phantom-4.html'},
+    {label:'Phantom 2',href:'support-phantom-2.html'},
+    {label:'Phantom Ultra',href:'support-phantom-ultra.html'},
+    {label:'Станция записи',href:'support-stantsiya-zapisi.html'},
     {label:'Схемы подключения',href:paths.schemes}
   ];
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Поддержка',supportItems,paths.support,'Техническая поддержка',true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Поддержка',supportItems,paths.support,'Техническая поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
+  const supportItems=[
+    {label:'Обращение в техническую поддержку',href:paths.support+'#contact'},
+    {label:'Частые вопросы',href:'faq.html'}
+  ];
+  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Документация',documentationItems,paths.support+'#generations','Вся документация',true)}${desktopMenu('Поддержка',supportItems,paths.support,'Техническая поддержка',true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Документация',documentationItems,paths.support+'#generations','Вся документация')}${mobileMenu('Поддержка',supportItems,paths.support,'Техническая поддержка')}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';
@@ -155,19 +164,18 @@
 
   const currentPath=decodeURIComponent(location.pathname).replace(/\/+$/,'');
   const isCurrent=item=>{try{const url=new URL(item.href,location.href);return url.origin===location.origin&&decodeURIComponent(url.pathname).replace(/\/+$/,'')===currentPath}catch(error){return false}};
-  // Technical subpages belong to the Phantom Cross product family, but not to extra dropdown cards.
-  const isTechnicalSubpage=/\/(?:phantom-monitoring|phantom-asr)\.html$/.test(currentPath);
   const isSolutionsHub=/\/solutions\.html$/.test(currentPath);
-  const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|requisites|partners|rewards|history|reviews)\.html$/.test(currentPath);
+  const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|requisites|partners|rewards|history|reviews|certificates)\.html$/.test(currentPath);
   const isServicesHub=/\/services\.html$/.test(currentPath);
-  const currentGroup=isCompanyLegalPage?4:((isSupportHub||isSupportChild)?3:(isTechnicalSubpage?1:((isServicesHub||services.some(isCurrent))?2:((isSolutionsHub||solutions.some(isCurrent))?0:((products.some(isCurrent)||/\/(?:phantom-(?:catalog|pro-level-[56]|pc-2|ultra|micro)|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1)))));
-  if(currentGroup>=0){
+  const syncCurrentGroup=()=>{
+    const currentGroup=isCompanyLegalPage?5:(isDocumentationChild||(isSupportHub&&location.hash==='#generations'))?3:(isSupportHub||isSupportChild)?4:(isServicesHub||services.some(isCurrent))?2:(isSolutionsHub||solutions.some(isCurrent))?0:(products.some(isCurrent)||/\/(?:phantom-catalog|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1;
     const desktopGroups=header.querySelectorAll('.site-menu');
     const mobileGroups=header.querySelectorAll('.site-mobile-group');
-    desktopGroups[currentGroup]?.classList.add('site-menu--current');
-    desktopGroups[currentGroup]?.querySelector('summary')?.setAttribute('aria-current','page');
-    mobileGroups[currentGroup]?.classList.add('site-mobile-group--current');
-  }
+    desktopGroups.forEach((g,i)=>{g.classList.toggle('site-menu--current',i===currentGroup);const summary=g.querySelector('summary');if(i===currentGroup)summary.setAttribute('aria-current','page');else summary.removeAttribute('aria-current')});
+    mobileGroups.forEach((g,i)=>g.classList.toggle('site-mobile-group--current',i===currentGroup));
+  };
+  syncCurrentGroup();
+  if(isSupportHub)window.addEventListener('hashchange',syncCurrentGroup);
 
   const mobile=header.querySelector('.site-mobile-menu');
   const themeToggle=header.querySelector('.site-theme-toggle');
@@ -242,7 +250,7 @@
     .site-header .site-menu-panel{position:absolute;top:calc(var(--site-header-height) - 4px);left:-16px;width:396px;padding:12px 14px 15px;border:1px solid var(--line);border-radius:12px;background:var(--paper);box-shadow:0 18px 42px #12203620}
     .site-header .site-menu-list{display:grid;grid-template-columns:1fr 1fr;gap:4px}
     .site-header .site-menu-panel--grouped{width:min(540px,calc(100vw - 32px));max-height:calc(100dvh - var(--site-header-height) - 12px);overflow-y:auto;overscroll-behavior:contain}
-    .site-header .site-menu-panel--3{width:min(580px,calc(100vw - 32px))}
+    .site-header .site-menu-panel--3{width:min(640px,calc(100vw - 32px))}
     .site-header .site-menu-list--grouped{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
     .site-header .site-menu-panel--3 .site-menu-list--grouped{grid-template-columns:repeat(3,minmax(0,1fr))}
     .site-header .site-menu-group{min-width:0}
@@ -270,7 +278,7 @@
     .site-header .site-dev-tag{padding:3px 5px;border:1px solid #ffffff88;border-radius:4px;font-size:9px;font-weight:900;letter-spacing:.07em}
     .site-header .site-dev-mobile-link{display:block;padding:12px;border-radius:8px;background:#db1839;color:#fff!important;font-size:13px;font-weight:800;text-decoration:none}
     .site-header .site-mobile-menu{display:none!important}
-    @media(min-width:1081px) and (max-width:1360px){.site-header .site-dev-label{max-width:65px;white-space:normal;line-height:1.05}.site-header .site-nav{gap:12px}}
+    @media(min-width:1081px) and (max-width:1360px){.site-header .site-dev-label{max-width:65px;white-space:normal;line-height:1.05}.site-header .site-nav{gap:10px}}
     @media(max-width:1080px){.site-header .site-dev-label{font-size:11px}.site-header .site-dev-progress{margin-left:auto}}
     @media(max-width:560px){.site-header .site-dev-progress{padding:5px 7px;gap:5px}.site-header .site-dev-tag{font-size:8px}.site-header .site-dev-label{max-width:65px;white-space:normal;font-size:10px;line-height:1.1}}
     @media(max-width:1080px){

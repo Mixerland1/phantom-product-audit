@@ -16,8 +16,11 @@
   if(carousel){
     const productSection=carousel.closest('section');
     const hero=document.querySelector('.hero');
-    const products=[...carousel.querySelectorAll('a')];
-    if(products.length<=1){
+    const equipmentOrder=['phantom-micro.html','phantom-pc-2.html','phantom-pro-level-5.html','phantom-pro-level-6.html','phantom-ultra.html','phantom-boards.html'];
+    const allProducts=[...carousel.querySelectorAll('a')];
+    const products=equipmentOrder.map(path=>allProducts.find(link=>link.getAttribute('href')===path||link.dataset.previewHref===path)).filter(Boolean);
+    const orderedProducts=products.length===equipmentOrder.length?products:allProducts;
+    if(orderedProducts.length<=1){
       productSection?.remove();
     }else if(productSection&&hero){
       productSection.className='product-switcher';
@@ -26,11 +29,11 @@
       productSection.setAttribute('aria-label','Переход между продуктами Phantom');
       productSection.querySelector('.section-head')?.remove();
       hero.insertAdjacentElement('afterend',productSection);
-      let currentIndex=products.findIndex(product=>product.getAttribute('aria-current')==='page');
-      if(currentIndex<0)currentIndex=products.findIndex(product=>new URL(product.href,window.location.href).pathname===window.location.pathname);
+      let currentIndex=orderedProducts.findIndex(product=>product.getAttribute('aria-current')==='page');
+      if(currentIndex<0)currentIndex=orderedProducts.findIndex(product=>new URL(product.href,window.location.href).pathname===window.location.pathname);
       if(currentIndex<0)currentIndex=0;
       const productName=product=>[product.querySelector('b')?.textContent.trim(),product.querySelector('small')?.textContent.trim()].filter(Boolean).join(', ')||product.textContent.replace(/\s+/g,' ').trim();
-      const productAt=offset=>products[(currentIndex+offset+products.length)%products.length];
+      const productAt=offset=>orderedProducts[(currentIndex+offset+orderedProducts.length)%orderedProducts.length];
       const source=decodeURIComponent(location.pathname).includes('/макеты/');
       const previewPaths={
         '06_Phantom_Pro_уровень_5.html':'phantom-pro-level-5.html',

@@ -371,13 +371,14 @@ def inspect_nav(page, filename: str, width: int):
                 "Desktop Contacts link is hidden")
         groups = page.locator(".site-nav details.site-menu")
         labels = [group.locator("summary").inner_text().strip() for group in groups.all()]
-        require(labels == ["Решения", "Продукты", "Услуги", "Поддержка", "Компания"],
+        require(labels == ["Решения", "Продукты", "Услуги", "Документация", "Поддержка", "Компания"],
                 f"Desktop menu labels: {labels}")
         for label, expected in [
             ("Решения", "solutions.html"),
             ("Продукты", "phantom-catalog.html"),
             ("Компания", "certificates.html"),
             ("Услуги", "services.html"),
+            ("Документация", "support.html#generations"),
             ("Поддержка", "support.html"),
         ]:
             idx = labels.index(label)
@@ -394,17 +395,20 @@ def inspect_nav(page, filename: str, width: int):
                                     "aviation-transport.html", "government.html", "financial.html", "auto-dealers.html",
                                     "telephone-recording.html", "dispatcher-recording.html", "ip-telephony.html",
                                     "selective-recording.html", "index.html"] if label == "Решения" else
-                                   ["phantom-catalog.html#telephone-recording", "phantom-boards.html", "phantom-cross.html",
-                                    "phantom-active.html", "https://granulex.ru/", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"])
+                                   ["phantom-micro.html", "phantom-pc-2.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html", "phantom-ultra.html", "phantom-boards.html", "phantom-cross.html",
+                                    "phantom-active.html", "phantom-monitoring.html", "phantom-asr.html", "https://granulex.ru/", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"])
                 require(actual == expected_routes, f"{label} routes: {actual}")
+            if label == "Документация":
+                actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
+                require(actual == ["support-phantom-cross.html", "support-phantom-active.html", "support-phantom-4.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "connection-schemes.html"], f"Documentation routes: {actual}")
             if label == "Поддержка":
-                require(group.locator('a[href="support.html#generations"],a[href="support.html#contact"],a[href="faq.html"],a[href="certificates.html"],a[href="connection-schemes.html"]').count() == 5,
-                        "Support category routes missing")
+                actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
+                require(actual == ["support.html#contact", "faq.html"], f"Support routes: {actual}")
                 require(group.locator('a[href="support.html"]').inner_text().strip().startswith("Техническая поддержка"),
                         "Support hub label mismatch")
             if label == "Компания":
-                require(group.locator('a[href="contacts.html"]').count() == 1,
-                        "Company desktop dropdown has no Contacts link")
+                actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
+                require(actual == ["history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
             box = group.locator(".site-menu-panel").bounding_box()
             if box:
                 require(box["x"] >= -3 and box["x"] + box["width"] <= width + 3,
@@ -420,13 +424,14 @@ def inspect_nav(page, filename: str, width: int):
                 "Mobile Contacts direct link is hidden")
         groups = mobile.locator("details.site-mobile-group")
         labels = [group.locator("summary").inner_text().strip() for group in groups.all()]
-        require(labels == ["Решения", "Продукты", "Услуги", "Поддержка", "Компания"],
+        require(labels == ["Решения", "Продукты", "Услуги", "Документация", "Поддержка", "Компания"],
                 f"Mobile menu labels: {labels}")
         for label, route in [
             ("Решения", "solutions.html"),
             ("Продукты", "phantom-catalog.html"),
             ("Компания", "certificates.html"),
             ("Услуги", "services.html"),
+            ("Документация", "support.html#generations"),
             ("Поддержка", "support.html"),
         ]:
             group = groups.nth(labels.index(label))
@@ -440,17 +445,20 @@ def inspect_nav(page, filename: str, width: int):
                                     "aviation-transport.html", "government.html", "financial.html", "auto-dealers.html",
                                     "telephone-recording.html", "dispatcher-recording.html", "ip-telephony.html",
                                     "selective-recording.html", "index.html"] if label == "Решения" else
-                                   ["phantom-catalog.html#telephone-recording", "phantom-boards.html", "phantom-cross.html",
-                                    "phantom-active.html", "https://granulex.ru/", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"])
+                                   ["phantom-micro.html", "phantom-pc-2.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html", "phantom-ultra.html", "phantom-boards.html", "phantom-cross.html",
+                                    "phantom-active.html", "phantom-monitoring.html", "phantom-asr.html", "https://granulex.ru/", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"])
                 require(actual == expected_routes, f"{label} routes: {actual}")
+            if label == "Документация":
+                actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
+                require(actual == ["support-phantom-cross.html", "support-phantom-active.html", "support-phantom-4.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "connection-schemes.html"], f"Documentation routes: {actual}")
             if label == "Поддержка":
-                require(group.locator('a[href="support.html#generations"],a[href="support.html#contact"],a[href="faq.html"],a[href="certificates.html"],a[href="connection-schemes.html"]').count() == 5,
-                        "Support category routes missing")
+                actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
+                require(actual == ["support.html#contact", "faq.html"], f"Support routes: {actual}")
                 require(group.locator('a[href="support.html"]').inner_text().strip().startswith("Техническая поддержка"),
                         "Support hub label mismatch")
             if label == "Компания":
-                require(group.locator('a[href="contacts.html"]').count() == 1,
-                        "Company mobile dropdown has no Contacts link")
+                actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
+                require(actual == ["history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
             group.locator("summary").click()
     if filename == "pultex.html":
         require(page.locator('a[href^="https://pultex.pro/wp-content/uploads/"]').count() == 4,
@@ -782,8 +790,8 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('a[href^="assets/awards/"][type="application/pdf"]').count() == 5,
                 "Five local award documents missing")
     if filename == "reviews.html":
-        require(page.locator('.solutions-switcher-label[href="clients.html"]').count() == 1,
-                "Reviews child navigation missing")
+        require(page.locator('.solutions-switcher-label[href="company.html"]').count() == 1,
+                "Reviews company navigation missing")
         require(page.locator('a[href^="assets/reviews/"]').count() == 6,
                 "Six local customer letter scans missing")
     if filename == "articles.html":
@@ -794,19 +802,19 @@ def inspect_nav(page, filename: str, width: int):
     if filename == "services.html":
         require(page.locator('a[href="personal-solutions.html"]').count() >= 1,
                 "Services hub missing personal solutions")
-    support_cycle = ["support.html#generations", "support-phantom-cross.html", "support-phantom-4.html",
-                     "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html",
-                     "support-stantsiya-zapisi.html", "support.html#contact", "faq.html",
-                     "certificates.html", "connection-schemes.html"]
-    support_page = "support.html#generations" if filename == "support.html" else filename
-    if support_page in support_cycle:
-        pos = support_cycle.index(support_page)
+    documentation_cycle = ["support-phantom-cross.html", "support-phantom-active.html", "support-phantom-4.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "connection-schemes.html"]
+    support_cycle = ["support.html", "support.html#contact", "faq.html"]
+    if filename in documentation_cycle or filename in support_cycle:
+        is_documentation = filename in documentation_cycle
+        cycle = documentation_cycle if is_documentation else support_cycle
+        pos = cycle.index(filename)
         nav = page.locator("nav.support-context-switcher")
-        require(nav.count() == 1, f"{filename} must have exactly one support navigation strip")
-        require(nav.evaluate("(el) => el.previousElementSibling?.matches('.hero')"), "Support navigation must follow hero")
-        require(nav.locator('a.solutions-switcher-label[href="support.html"]').count() == 1, "Support hub link missing")
-        require(nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == support_cycle[(pos-1)%len(support_cycle)], "Support previous route mismatch")
-        require(nav.locator(".solutions-switcher-neighbor--next").get_attribute("href") == support_cycle[(pos+1)%len(support_cycle)], "Support next route mismatch")
+        require(nav.count() == 1, f"{filename} must have exactly one contextual navigation strip")
+        require(nav.evaluate("(el) => el.previousElementSibling?.matches('.hero')"), "Navigation must follow hero")
+        hub = "support.html#generations" if is_documentation else "support.html"
+        require(nav.locator(f'a.solutions-switcher-label[href="{hub}"]').count() == 1, "Context hub link missing")
+        require(nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == cycle[(pos-1)%len(cycle)], "Previous route mismatch")
+        require(nav.locator(".solutions-switcher-neighbor--next").get_attribute("href") == cycle[(pos+1)%len(cycle)], "Next route mismatch")
         require(nav.evaluate("(el) => getComputedStyle(el).position") == "sticky", "Support navigation must be sticky")
         nav.evaluate("(el) => window.scrollTo({top: window.scrollY + el.getBoundingClientRect().top + 140, behavior: 'instant'})")
         page.wait_for_function("""() => {
@@ -815,7 +823,8 @@ def inspect_nav(page, filename: str, width: int):
             return Math.abs(nav.getBoundingClientRect().top - header.getBoundingClientRect().bottom) <= 3;
         }""")
         page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
-        require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == "Поддержка" if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == "Поддержка", "Support current-section highlight mismatch")
+        expected_section = "Документация" if is_documentation else "Поддержка"
+        require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == expected_section if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == expected_section, "Current-section highlight mismatch")
     if filename == "support.html":
         for anchor in ["general", "versions", "archive", "commercial"]:
             require(page.locator(f'a[href="faq.html#{anchor}"]').count() >= 1,
@@ -1125,9 +1134,9 @@ def main():
                                             "Registry must preserve all stable page identifiers 01 to 56")
                                     require(page.locator(".group-index").count() == 0,
                                             "Section headings should not display ordinal numbers")
-                                    require(page.locator(".group-row th[colspan='7']").count() == 10,
-                                            "Ten actual site categories must span seven table columns")
-                                    expected_groups = [["Основные разделы",["01","02","03","04","05","06"]],["Решения – по отраслям",["07","13","08","09","14","11","12","10","15"]],["Решения – по задачам",["17","18","19","20","21"]],["Продукты – каталог и оборудование",["16","24","27","28","29","30","25"]],["Продукты – программное обеспечение",["33","26","34","35"]],["Продукты – специализированные комплексы",["31","32","22"]],["Услуги",["36","37","38"]],["Поддержка и документация",["40","41","42","43","44","45","39","47","23"]],["Компания",["46","48","49","50","51","52","53"]],["Статьи и юридические документы",["54","55","56"]]]
+                                    require(page.locator(".group-row th[colspan='7']").count() == 11,
+                                            "Eleven actual site categories must span seven table columns")
+                                    expected_groups = [["Основные разделы",["01","02","03","04","54","49"]],["Решения – по отраслям",["07","13","08","09","14","11","12","10","15"]],["Решения – по задачам",["17","18","19","20","21"]],["Продукты – каталог и оборудование",["16","24","27","28","29","30","25"]],["Продукты – программное обеспечение",["33","26","34","35"]],["Продукты – специализированные комплексы",["31","32","22"]],["Услуги",["36","37","38"]],["Документация",["43","42","41","40","44","45","23"]],["Поддержка",["05","39"]],["Компания",["06","52","46","53","50","51","47","48"]],["Юридические документы",["55","56"]]]
                                     actual_groups = page.locator("tbody[data-section]").evaluate_all("(els) => els.map(el => [el.dataset.section, [...el.querySelectorAll('.page-number')].map(n => n.textContent.trim())])")
                                     require(actual_groups == expected_groups, "Registry groups and their stable IDs must match the navigation classification")
                                     group_counts = page.locator("tbody[data-section]").evaluate_all("(els) => els.map(el => [Number(el.querySelector('.group-count').textContent), el.querySelectorAll('.page-row').length])")
