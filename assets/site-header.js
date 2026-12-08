@@ -168,7 +168,14 @@
     const desktopGroups=header.querySelectorAll('.site-menu');
     const mobileGroups=header.querySelectorAll('.site-mobile-group');
     desktopGroups.forEach((g,i)=>{g.classList.toggle('site-menu--current',i===currentGroup);const summary=g.querySelector('summary');if(i===currentGroup)summary.setAttribute('aria-current','page');else summary.removeAttribute('aria-current')});
-    mobileGroups.forEach((g,i)=>g.classList.toggle('site-mobile-group--current',i===currentGroup));
+    mobileGroups.forEach((g,i)=>{g.classList.toggle('site-mobile-group--current',i===currentGroup);const summary=g.querySelector('summary');if(i===currentGroup)summary.setAttribute('aria-current','page');else summary.removeAttribute('aria-current')});
+    for(const g of [desktopGroups[5],mobileGroups[5]]){
+      if(!g)continue;
+      for(const a of g.querySelectorAll('a.site-menu-card')){
+        if((isNewsPage||isArticlesPage)&&isCurrent({href:a.getAttribute('href')}))a.setAttribute('aria-current','page');
+        else a.removeAttribute('aria-current');
+      }
+    }
   };
   syncCurrentGroup();
   if(isSupportHub)window.addEventListener('hashchange',syncCurrentGroup);

@@ -225,7 +225,7 @@ try:
                 assert page.locator("#sr-os").get_attribute("required") is None
                 assert page.locator("#sr-product option").first.inner_text()=="Выберите"
                 assert page.locator("#sr-os option").first.inner_text()=="Выберите"
-                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","certificates"]
+                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","maintenance","certificates"]
                 assert page.locator("#resources").count()==0
                 nav=page.locator("nav.support-context-switcher")
                 assert nav.count()==1
@@ -239,21 +239,31 @@ try:
                 page.goto(base+"support.html")
                 page.locator('.support-hero-actions a[href="#contact"]').click()
                 page.wait_for_url(base+"support.html#contact")
-                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
+                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'modernization.html'""")
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support.html"
-                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="modernization.html"
                 assert nav.locator(".solutions-switcher-label").text_content()=="Обращение в поддержку"
                 nav.scroll_into_view_if_needed()
                 nav.locator(".solutions-switcher-control").last.click()
+                page.wait_for_url(base+"modernization.html")
+                assert nav.locator(".solutions-switcher-label").text_content()=="Комплексная модернизация"
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support.html#contact"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="training.html"
+                nav.locator(".solutions-switcher-control").last.click()
+                page.wait_for_url(base+"training.html")
+                assert nav.locator(".solutions-switcher-label").text_content()=="Обучение"
+                assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="modernization.html"
+                assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
+                nav.locator(".solutions-switcher-control").last.click()
                 page.wait_for_url(base+"faq.html")
-                assert page.locator("nav.support-context-switcher").count()==1
                 assert nav.locator(".solutions-switcher-label").text_content()=="Вопросы и ответы"
-                assert nav.locator(".solutions-switcher-neighbor--previous").text_content()=="Обращение в поддержку"
+                assert nav.locator(".solutions-switcher-neighbor--previous").text_content()=="Обучение"
                 assert nav.locator(".solutions-switcher-neighbor--next").text_content()=="Техническая поддержка"
                 assert nav.locator(".solutions-switcher-label").get_attribute("href")=="faq.html"
-                page.locator("nav.support-context-switcher .solutions-switcher-control").first.click()
-                page.wait_for_url(base+"support.html#contact")
-                page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
+                if width==1440 and theme=="light":
+                    for fragment, destination in (("","support.html#maintenance"),("#personal","personal-solutions.html"),("#modern","modernization.html"),("#training","training.html"),("#contact","solutions.html#request")):
+                        page.goto(base+"services.html"+fragment)
+                        page.wait_for_url(base+destination)
                 page.goto(base+"documentation.html")
                 assert page.locator('#generations a[href="connection-schemes.html"]').count()==1
                 assert page.locator(".support-product").count()==6
@@ -395,7 +405,7 @@ try:
                 assert "Согласие" in page.locator("h1").inner_text()
                 assert page.locator('main a[href="support.html#contact"]:not(.support-context-switcher a)').count()==1
                 assert page.locator('nav.support-context-switcher .solutions-switcher-label[href="support.html#contact"]').count()==1
-                assert page.locator('nav.support-context-switcher .solutions-switcher-neighbor--next[href="faq.html"]').count()==1
+                assert page.locator('nav.support-context-switcher .solutions-switcher-neighbor--next[href="modernization.html"]').count()==1
                 assert page.locator("form").count()==0
                 assert page.locator('meta[name="robots"]').get_attribute("content")=="noindex, nofollow"
                 assert not errors, errors

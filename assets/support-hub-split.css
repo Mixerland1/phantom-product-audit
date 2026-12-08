@@ -26,3 +26,6 @@ html[data-theme=dark] main.support-hub > .hero.support-hero {
 .support-hub .support-faq-panel .support-intro{margin-top:10px;font-size:14px}
 .support-hub .support-faq-panel .support-faq-link{min-height:88px}
 @media(max-width:360px){.support-hub .support-faq-panel .support-faq-grid{grid-template-columns:1fr}}
+
+.support-hub .support-maintenance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){.support-hub .support-maintenance-grid{grid-template-columns:1fr}}
