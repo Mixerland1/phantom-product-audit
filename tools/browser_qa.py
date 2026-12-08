@@ -1342,8 +1342,8 @@ def main():
                                     require(page.locator(".legend-work").count() == 1,
                                             "Yellow status must be explained in the legend")
                                     page.locator('button[data-filter="queued"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 42,
-                                            "Unassigned filter should show remaining 42 pages")
+                                    require(page.locator("tr.page-row:visible").count() == 43,
+                                            "Unassigned filter should show remaining 43 pages")
                                     require(page.locator('button[data-filter="archive"]').count() == 0,
                                             "Archive filter must not be present")
                                     page.locator('button[data-filter="all"]').click()

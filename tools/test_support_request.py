@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "qa-artifacts"
 OUT.mkdir(exist_ok=True)
 subprocess.run(["node",str(ROOT/"tools/build_support_search_index.mjs"),"--check"],cwd=ROOT,check=True)
+subprocess.run(["node",str(ROOT/"tools/build_site_search_index.mjs"),"--check"],cwd=ROOT,check=True)
 # Preserve the original artwork and the verified lossless WebP derivative.
 original_map=ROOT/"assets/map2.0b139232.png"
 webp_map=ROOT/"assets/map2.0b139232.webp"
@@ -99,11 +100,12 @@ try:
                 button.wait_for()
                 assert button.is_enabled()
                 assert page.locator("html").get_attribute("data-theme")==theme
-                assert page.locator(".support-product").count()==6
+                assert page.locator(".support-product").count()==0
                 assert page.locator(".support-hero-motion").count()==1
                 assert page.locator(".support-motion-toggle").is_hidden()
                 assert page.locator(".support-hero").get_attribute("data-motion-active") is None
-                assert page.locator(".support-motion-pulse").first.is_hidden()
+                assert page.locator(".support-motion-pulse, .support-motion-plate, .support-motion-nodes").count()==0
+                assert page.locator(".support-motion-halo").evaluate("e=>getComputedStyle(e).animationName")=="none"
                 assert page.locator(".support-hero-contacts a").count()==2
                 assert page.locator(".site-consultation").count()==0
                 assert page.locator(".support-formats").count()==0
@@ -132,6 +134,7 @@ try:
                     search.fill(query)
                     search.press("Enter")
                     result=page.locator(f'#support-results-list a[href="{href}"]')
+                    result.wait_for(state="visible")
                     assert result.count()==1,(query,href)
                     result.click()
                     page.wait_for_url(base+href)
@@ -178,12 +181,12 @@ try:
                         assert abs(row[0]["left"]-geometry["left"])<2 and abs(row[-1]["right"]-geometry["right"])<2,geometry
                         assert max(a["height"] for a in row)-min(a["height"] for a in row)<2,geometry
                     assert page.locator("#related .category-chips a").evaluate_all("(els)=>els.map(e=>[e.getAttribute('href'),e.textContent])")==[["support-phantom-cross.html","Phantom Cross"],["support-phantom-active.html","Phantom Active"],["support-phantom-4.html","Phantom 4"],["support-phantom-2.html","Phantom 2"],["support-phantom-ultra.html","Phantom Ultra"],["support-stantsiya-zapisi.html","Станция записи"],["connection-schemes.html","Схемы подключения"]]
-                    for question,href,label in (("faq-version-documentation","support.html#generations","Документация"),("faq-operating-systems","support.html#generations","Документация по версиям"),("faq-export-audio","support-phantom-cross.html#user","Руководство пользователя Phantom Cross"),("faq-duplicate-server","phantom-cross.html#duplicate","Дублирование записей"),("faq-warranty","modernization.html#service","Гарантийное и послегарантийное обслуживание")):
+                    for question,href,label in (("faq-version-documentation","documentation.html#generations","Документация"),("faq-operating-systems","documentation.html#generations","Документация по версиям"),("faq-export-audio","support-phantom-cross.html#user","Руководство пользователя Phantom Cross"),("faq-duplicate-server","phantom-cross.html#duplicate","Дублирование записей"),("faq-warranty","modernization.html#service","Гарантийное и послегарантийное обслуживание")):
                         link=page.locator(f"#{question} .faq-more a[href='{href}']")
                         assert link.count()==1 and link.text_content().replace("\xa0"," ").strip().startswith(label),question
                     page.goto(base+"faq.html#faq-version-documentation")
                     page.locator("#faq-version-documentation .faq-more a").click()
-                    page.wait_for_url(base+"support.html#generations")
+                    page.wait_for_url(base+"documentation.html#generations")
                     assert page.locator("#generations").is_visible()
                     assert page.locator(".solutions-switcher-label").text_content()=="Вся документация"
                     page.goto(base+"faq.html")
@@ -221,14 +224,15 @@ try:
                 assert page.locator("#sr-os").get_attribute("required") is None
                 assert page.locator("#sr-product option").first.inner_text()=="Выберите"
                 assert page.locator("#sr-os option").first.inner_text()=="Выберите"
-                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","faq","certificates","schemes"]
+                assert page.locator("main > section:not([hidden]):not(.site-consultation)").evaluate_all("(els)=>els.map(e=>e.id)")==["","contact","certificates"]
                 assert page.locator("#resources").count()==0
                 nav=page.locator("nav.support-context-switcher")
                 assert nav.count()==1
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="faq.html"
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support.html#contact"
                 page.goto(base+"support.html#generations")
-                assert nav.locator(".solutions-switcher-label").get_attribute("href")=="support.html#generations"
+                page.wait_for_url(base+"documentation.html#generations")
+                assert nav.locator(".solutions-switcher-label").get_attribute("href")=="documentation.html"
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="connection-schemes.html"
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="support-phantom-cross.html"
                 page.goto(base+"support.html")
@@ -249,9 +253,26 @@ try:
                 page.locator("nav.support-context-switcher .solutions-switcher-control").first.click()
                 page.wait_for_url(base+"support.html#contact")
                 page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
-                page.goto(base+"support.html")
+                page.goto(base+"documentation.html")
                 assert page.locator('#generations a[href="connection-schemes.html"]').count()==1
-                for section, target in (("faq","faq.html"),("certificates","certificates.html"),("schemes","connection-schemes.html")):
+                assert page.locator(".support-product").count()==6
+                assert page.locator("#support-request-form").count()==0
+                assert page.locator("#support-search-query").get_attribute("placeholder")=="Поиск по материалам"
+                assert page.locator(".support-search-icon svg").count()==1
+                assert page.locator(".support-hero-actions a").get_attribute("href")=="support.html#contact"
+                assert page.locator(".support-hero-contacts a").count()==2
+                search.fill("5.5.2")
+                search.press("Enter")
+                page.locator("#support-results-list a[href^='assets/support/support-phantom-cross/']").first.wait_for(state="visible")
+                assert page.locator("#support-results-list a[href^='faq.html']").count()==0
+                assert page.locator("#support-results-list a[href^='assets/support/support-phantom-cross/']").count()==3
+                page.goto(base+"support.html")
+                assert page.locator("#support-search-query").get_attribute("placeholder")=="Поиск по сайту"
+                search.fill("Реквизиты")
+                search.press("Enter")
+                page.locator("#support-results-list a[href='requisites.html']").wait_for(state="visible")
+                page.goto(base+"support.html")
+                for section, target in (("faq","faq.html"),("certificates","certificates.html")):
                     link=page.locator(f'#{section} h2 a[href="{target}"]')
                     assert link.count()==1 and link.is_visible()
                     initial=link.evaluate("(e)=>getComputedStyle(e).color")
@@ -335,6 +356,7 @@ try:
                 page.screenshot(path=str(OUT/f"support-form-{width}-{theme}.png"),full_page=True)
                 # Verify four direct scheme routes, grid geometry and real anchor navigation.
                 scheme_links = ["connection-schemes.html#ip-principle","connection-schemes.html#tricom","connection-schemes.html#minicom","connection-schemes.html#protocols"]
+                page.goto(base+"documentation.html")
                 scheme_grid = page.locator("#schemes .support-schemes-grid")
                 assert scheme_grid.locator("a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==scheme_links
                 boxes = [scheme_grid.locator("a").nth(i).bounding_box() for i in range(4)]
@@ -350,7 +372,8 @@ try:
                     section = page.locator(f'[id="{anchor}"]')
                     assert section.count()==1 and section.is_visible()
                     assert section.locator("h2").is_visible()
-                    page.goto(base+"support.html")
+                    page.goto(base+"documentation.html")
+                page.goto(base+"support.html")
                 # Click all five visible categories and verify real anchor navigation.
                 for target in cert_links:
                     page.locator(f'#certificates a[href="{target}"]').click()
@@ -359,7 +382,8 @@ try:
                     assert page.locator(f'[id="{anchor}"]').count()==1
                     assert page.locator(f'[id="{anchor}"]').is_visible()
                     page.goto(base+"support.html")
-                for selector,target in (("#faq h2 a","faq.html"),("#certificates h2 a","certificates.html"),(".support-schemes-link","connection-schemes.html"),("#schemes h2 a","connection-schemes.html")):
+                for origin,selector,target in (("support.html","#faq h2 a","faq.html"),("support.html","#certificates h2 a","certificates.html"),("documentation.html",".support-schemes-link","connection-schemes.html"),("documentation.html","#schemes h2 a","connection-schemes.html")):
+                    page.goto(base+origin)
                     page.locator(selector).click()
                     page.wait_for_url(base+target)
                     assert page.locator("h1").count()==1
@@ -389,20 +413,22 @@ try:
                 page.goto(base+"support.html")
                 hero=page.locator(".support-hero")
                 toggle=hero.locator(".support-motion-toggle")
-                pulse=hero.locator(".support-motion-pulse").first
+                pulse=hero.locator(".support-motion-halo")
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
                 assert toggle.is_visible() and toggle.get_attribute("aria-pressed")=="false"
                 assert hero.locator(".support-motion-track").count()==8
-                assert hero.locator(".support-motion-pulse").count()==8
-                geometry=hero.locator(".support-hero-motion").evaluate("""el => {
-                    const tracks=[...el.querySelectorAll('.support-motion-track')];
-                    const pulses=[...el.querySelectorAll('.support-motion-pulse')];
-                    return tracks.every((track,i)=>track.getAttribute('d')===pulses[i].getAttribute('d') && Math.abs(track.getTotalLength()-pulses[i].getTotalLength())<.01);
-                }""")
-                assert geometry
+                assert hero.locator(".support-motion-pulse, .support-motion-plate, .support-motion-nodes").count()==0
+                geometry=hero.locator(".support-motion-track").evaluate_all("els=>els.map(e=>e.getAttribute('d'))")
+                assert len(set(geometry))==8
+                page.goto(base+"documentation.html")
+                assert hero.locator(".support-motion-track").evaluate_all("els=>els.map(e=>e.getAttribute('d'))")==geometry
+                assert hero.locator(".support-motion-plate, .support-motion-pulse, .support-motion-nodes").count()==0
+                page.screenshot(path=str(OUT/f"documentation-hero-{width}-{theme}.png"))
+                page.goto(base+"support.html")
+                page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
                 bounds=hero.bounding_box()
-                phase=pulse.evaluate("el=>getComputedStyle(el).strokeDashoffset")
-                page.wait_for_function("(old) => getComputedStyle(document.querySelector('.support-motion-pulse')).strokeDashoffset!==old",arg=phase)
+                phase=pulse.evaluate("el=>getComputedStyle(el).transform")
+                page.wait_for_function("(old) => getComputedStyle(document.querySelector('.support-motion-halo')).transform!==old",arg=phase)
                 # Compare the first hero position over a live animation interval.
                 later=hero.bounding_box()
                 assert all(abs(bounds[key]-later[key])<.5 for key in ("x","y","width","height"))
@@ -423,10 +449,10 @@ try:
                     await animation.ready;
                     await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
                     if(animation.pending || animation.playState!=='paused') throw new Error('Pause not committed');
-                    return {phase:getComputedStyle(el).strokeDashoffset,time:animation.currentTime};
+                    return {phase:getComputedStyle(el).transform,time:animation.currentTime};
                 }""")
                 page.wait_for_timeout(150)
-                assert pulse.evaluate("""el=>({phase:getComputedStyle(el).strokeDashoffset,time:el.getAnimations()[0].currentTime})""")==frozen
+                assert pulse.evaluate("""el=>({phase:getComputedStyle(el).transform,time:el.getAnimations()[0].currentTime})""")==frozen
                 toggle.click()
                 assert toggle.get_attribute("aria-pressed")=="false"
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
@@ -437,7 +463,7 @@ try:
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
                 page.emulate_media(reduced_motion="reduce")
                 page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                assert toggle.is_hidden() and pulse.is_hidden()
+                assert toggle.is_hidden() and pulse.evaluate("el=>getComputedStyle(el).animationName")=="none"
                 assert not errors,errors
                 ctx.close()
                 print(f"PASS support hero motion {width} {theme}",flush=True)
