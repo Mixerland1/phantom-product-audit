@@ -37,6 +37,7 @@
     modernization:page('modernization.html','modernization.html','modernization.html'),
     training:page('training.html','training.html','training.html'),
     support:page('support.html','support.html','support.html'),
+    documentation:page('documentation.html','documentation.html','documentation.html'),
     company:page('company.html','company.html','company.html'),
     contacts:page('contacts.html','contacts.html','contacts.html'),
     clients:page('clients.html','clients.html','clients.html'),
@@ -140,7 +141,7 @@
   const articlesLink=`<a href="${paths.articles}"${isArticlesPage?' aria-current="page"':''}>Статьи</a>`;
   const contactLink=`<a href="${paths.contacts}"${isContactsPage?' aria-current="page"':''}>Контакты</a>`;
   const isSupportHub=/\/support\.html$/.test(pathname);
-  const isDocumentationChild=/\/(?:support-phantom-(?:cross|active|4|2|ultra)|support-stantsiya-zapisi|connection-schemes)\.html$/.test(pathname);
+  const isDocumentationChild=/\/(?:documentation|support-phantom-(?:cross|active|4|2|ultra)|support-stantsiya-zapisi|connection-schemes)\.html$/.test(pathname);
   const isSupportChild=/\/(?:support-consent|faq)\.html$/.test(pathname);
   const documentationItems=[
     {label:'Phantom Cross',href:'support-phantom-cross.html'},
@@ -155,8 +156,8 @@
     {label:'Вопросы и ответы',href:'faq.html'},
     {label:'Техническая поддержка',href:paths.support}
   ];
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Документация',documentationItems,paths.support+'#generations','Вся документация',true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Документация',documentationItems,paths.support+'#generations','Вся документация')}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
+  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Услуги',services,paths.services,'Все услуги МДИС')}${desktopMenu('Документация',documentationItems,paths.documentation,'Вся документация',true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${newsLink}${articlesLink}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Услуги',services,paths.services,'Все услуги МДИС')}${mobileMenu('Документация',documentationItems,paths.documentation,'Вся документация')}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${newsLink}${articlesLink}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';
@@ -168,7 +169,7 @@
   const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|requisites|partners|rewards|history|reviews|certificates)\.html$/.test(currentPath);
   const isServicesHub=/\/services\.html$/.test(currentPath);
   const syncCurrentGroup=()=>{
-    const currentGroup=isCompanyLegalPage?5:(isDocumentationChild||(isSupportHub&&location.hash==='#generations'))?3:(isSupportHub||isSupportChild)?4:(isServicesHub||services.some(isCurrent))?2:(isSolutionsHub||solutions.some(isCurrent))?0:(products.some(isCurrent)||/\/(?:phantom-catalog|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1;
+    const currentGroup=isCompanyLegalPage?5:isDocumentationChild?3:(isSupportHub||isSupportChild)?4:(isServicesHub||services.some(isCurrent))?2:(isSolutionsHub||solutions.some(isCurrent))?0:(products.some(isCurrent)||/\/(?:phantom-catalog|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1;
     const desktopGroups=header.querySelectorAll('.site-menu');
     const mobileGroups=header.querySelectorAll('.site-mobile-group');
     desktopGroups.forEach((g,i)=>{g.classList.toggle('site-menu--current',i===currentGroup);const summary=g.querySelector('summary');if(i===currentGroup)summary.setAttribute('aria-current','page');else summary.removeAttribute('aria-current')});

@@ -1,0 +1,240 @@
+<!doctype html><html lang="ru" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Документация МЦКРС «Фантом» | МДИС</title><meta name="description" content="Руководства, инструкции и схемы подключения МЦКРС «Фантом»: Phantom Cross, Active, Ultra, Phantom 2 и 4, станция записи."><meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="assets/hero-rhythm.css?v=20261111-solution-bg-v9"><link rel="stylesheet" href="assets/footer-next.css?v=20261207-shared-a11y"><link rel="stylesheet" href="assets/footer-layout-v2.css?v=20261207-shared-a11y"><script>(function(){try{document.documentElement.dataset.theme=localStorage.getItem('mdis-theme')==='dark'?'dark':'light'}catch(e){}})()</script><style>
+:root{--ink:#1a3048;--muted:#526a80;--canvas:#f5f8fc;--paper:#fff;--line:#cbd9e6;--soft:#eaf2fa;--red:#e30f2d;--red-soft:#fff0f2;--blue:#dceafa;--max:1180px;--support-accent:#a91f39;--support-button:#c71533;--support-focus:#a91f39;--support-field-border:#71869b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--canvas);color:var(--ink);font:400 15px/1.65 Inter,Arial,sans-serif}a{color:inherit;overflow-wrap:anywhere}.wrap{width:min(calc(100% - 48px),var(--max));margin:auto}.header{min-height:var(--site-header-height,64px);background:var(--paper);border-bottom:1px solid var(--line)}
+html[data-theme=dark]{--ink:#eef4fa;--muted:#b6c8d9;--canvas:#101c2a;--paper:#1b2d40;--line:#455b72;--soft:#243a50;--red-soft:#321d2a;--support-accent:#ff9db2;--support-button:#c71533;--support-focus:#ff9db2;--support-field-border:#8ca1b5}
+.support-hub [hidden]{display:none!important}.support-hub :is(a,button,input,summary,[tabindex]):focus-visible{outline:3px solid var(--support-focus);outline-offset:3px}
+.support-hub :is(section[id],article[id],div[id],nav[id],a[id],h2[id],h3[id]){scroll-margin-top:calc(var(--site-header-height,64px) + 18px)}
+.support-hub > .hero{padding:42px 0;background:radial-gradient(ellipse at 88% 5%,#d9eafa 0,transparent 43%),linear-gradient(135deg,#fff 0%,#f6faff 64%,#edf5fc);border-bottom:1px solid var(--line)}
+html[data-theme=dark] .support-hub > .hero{background:radial-gradient(ellipse at 88% 5%,#254a69 0,transparent 44%),linear-gradient(128deg,#122134,#1d3249)}
+.support-hub .hero-in{display:grid;grid-template-columns:1fr 1.04fr;gap:clamp(24px,4vw,48px);align-items:center}
+.support-hub .hero-in > *{min-width:0}
+.support-hub .hero h1{margin:0;font-size:clamp(38px,4.35vw,57px);font-weight:750;letter-spacing:-.045em;line-height:1.06;overflow-wrap:normal}
+.support-hub .hero-subtitle{margin:0;font-weight:500;font-size:clamp(20px,2.1vw,27px);line-height:1.3}
+.support-hub .support-search-slot{position:relative;margin:26px 0 0}
+.support-hub .support-search-form{display:grid;gap:7px;margin:0}
+.support-hub .support-search-form[hidden]{display:grid!important;visibility:hidden}
+.support-hub .support-search-form label{font-size:14px;font-weight:700;color:var(--ink)}
+.support-hub .support-search-row{display:flex;align-items:stretch;gap:8px;min-width:0}
+.support-hub .support-search-row input{min-width:0;width:100%;flex:1;background:var(--paper);color:var(--ink);border:1px solid var(--support-field-border);border-radius:8px;padding:12px 14px;font:inherit;line-height:1.4;min-height:50px}
+.support-hub input::placeholder{color:var(--muted);opacity:1}
+.support-hub .support-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border:1px solid transparent;border-radius:8px;background:var(--support-button);color:#fff;font:700 15px/1.35 Inter,Arial,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.support-hub .support-button:hover{background:#a7112c}
+.support-hub .support-button.secondary{background:var(--paper);color:var(--ink);border-color:var(--line)}
+.support-hub .support-button.secondary:hover{background:var(--soft)}
+.support-hub .support-hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px}
+.support-hub .support-hero-contacts{display:flex;flex-wrap:wrap;gap:4px 18px;margin:9px 0 0;color:var(--muted);font-size:14px}
+.support-hub .support-hero-contacts a{display:inline-flex;align-items:center;min-height:36px;font-weight:650;color:var(--ink);text-underline-offset:3px}
+.support-hub .support-search-unavailable{position:absolute;inset:0;display:grid;align-content:center;font-size:14px;color:var(--muted);margin:0}
+.support-hub .hero-panel{min-width:0;background:rgba(255,255,255,.80);border:1px solid rgba(191,218,239,.86);border-radius:16px;box-shadow:0 22px 58px rgba(38,51,71,.10);padding:clamp(18px,2.6vw,28px)}
+html[data-theme=dark] .support-hub .hero-panel{background:rgba(11,24,41,.80);border-color:rgba(98,125,151,.56);box-shadow:0 24px 64px rgba(0,0,0,.28)}
+.support-hub .support-panel-head{margin-bottom:16px}
+.support-hub .support-panel-head h2{margin:0;font-size:clamp(22px,2vw,28px);font-weight:750;color:var(--ink);letter-spacing:-.025em;line-height:1.2}
+.support-hub .support-panel-head p{margin:5px 0 0;font-size:14px;color:var(--muted)}
+.support-hub .support-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.support-hub .support-product{display:grid;grid-template-columns:minmax(0,1fr) 18px;grid-template-rows:auto auto;column-gap:8px;align-content:center;min-width:0;min-height:92px;padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);text-decoration:none;transition:background .15s,border-color .15s}
+.support-hub .support-product strong{font-size:16px;line-height:1.25;font-weight:750;overflow-wrap:normal}
+.support-hub .support-product span{grid-row:2;grid-column:1;font-size:13px;line-height:1.35;color:var(--muted);margin-top:5px}
+.support-hub .support-product .support-arrow{grid-row:1 / 3;grid-column:2;align-self:center;justify-self:end;margin:0;color:var(--support-accent);font-size:20px;line-height:1}
+.support-hub .support-product:hover{background:var(--soft);border-color:var(--support-accent)}
+.support-hub .support-section{padding:52px 0}
+.support-hub .support-section.white{background:var(--paper)}
+.support-hub .support-section h2{margin:0;font-size:clamp(27px,3vw,38px);font-weight:750;line-height:1.23;letter-spacing:-.035em;color:var(--ink)}
+.support-hub .support-intro{max-width:900px;margin:10px 0 0;font-size:16px;line-height:1.65;color:var(--muted)}
+.support-hub .support-faq-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.support-hub .support-faq-link{display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0;min-height:118px;padding:18px;border:1px solid var(--line);border-radius:10px;background:var(--canvas);color:var(--ink);text-decoration:none}
+.support-hub .support-faq-link strong{font-size:17px;font-weight:700;line-height:1.3}
+.support-hub .support-faq-link span{font-size:14px;color:var(--muted);line-height:1.45}
+/* Align the title and description rows only in the FAQ cards, not the certificates grid. */
+.support-hub #faq .support-faq-link{display:grid;grid-template-rows:auto 1fr;align-content:start;justify-content:stretch;align-items:start}
+@supports(grid-template-rows:subgrid){
+  .support-hub #faq .support-faq-link{grid-row:span 2;grid-template-rows:subgrid}
+}
+.support-hub .support-faq-link:hover{border-color:var(--support-accent);background:var(--soft)}
+.support-hub .support-inline{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:14px}
+.support-hub .support-inline a,.support-hub .support-context-link{display:inline-flex;align-items:center;min-height:44px;color:var(--support-accent);font-weight:650;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.support-hub .support-inline a:hover,.support-hub .support-context-link:hover{text-decoration-thickness:2px}
+.support-hub .support-results-head{display:flex;justify-content:space-between;align-items:start;gap:12px;flex-wrap:wrap}
+.support-hub #support-results-heading:focus{outline:none}
+.support-hub #support-results-heading:focus-visible{outline:3px solid var(--support-focus)}
+.support-hub #support-results-status{margin:6px 0 0;color:var(--muted);font-size:15px}
+.support-hub .support-result-group{margin-top:24px}
+.support-hub .support-result-title{margin:0 0 7px;color:var(--ink);font-size:19px}
+.support-hub .support-result-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.support-hub .support-result-item{padding:12px 0;border-bottom:1px solid var(--line);min-width:0}
+.support-hub .support-result-link{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-size:16px;font-weight:700;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.support-hub .support-external-arrow{margin-left:7px;flex-shrink:0;color:var(--support-accent)}
+.support-hub .support-result-link:hover{color:var(--support-accent)}
+.support-hub .support-result-meta{margin:0 0 5px;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+.support-hub .support-result-item .support-context-link{font-size:13px;min-height:44px}
+@media(min-width:901px){main.support-hub > .hero{height:auto;min-height:var(--hero-stage-height,632px);overflow:visible}.support-hub .hero-in{padding-block:32px}}
+@media(max-width:900px){.support-hub .hero-in{grid-template-columns:1fr;gap:24px}.support-hub .support-faq-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.support-hub .support-contact-grid{grid-template-columns:1fr}.support-hub .support-resource-grid{gap:12px}.support-hub .hero-panel{max-width:none}}
+@media(max-width:600px){.wrap{width:min(calc(100% - 32px),var(--max))}.support-hub > .hero{padding:32px 0}.support-hub .hero-in{gap:20px}.support-hub .hero h1{font-size:clamp(34px,9vw,42px)}.support-hub .hero-subtitle{font-size:20px}.support-hub .support-search-slot{margin-top:17px}.support-hub .support-search-row input{font-size:16px;padding:10px}.support-hub .support-search-row .support-button{padding:10px 12px}.support-hub .support-hero-actions{margin-top:14px}.support-hub .support-hero-contacts{gap:0 12px}.support-hub .support-hero-contacts a{min-height:44px}.support-hub .hero-panel{padding:14px}.support-hub .support-panel-head{margin-bottom:12px}.support-hub .support-products{gap:8px}.support-hub .support-product{padding:10px;min-height:88px;grid-template-columns:minmax(0,1fr) 12px;column-gap:3px}.support-hub .support-product strong{font-size:14px}.support-hub .support-product span{font-size:12px}.support-hub .support-product .support-arrow{font-size:17px}.support-hub .support-section{padding:36px 0}.support-hub .support-faq-grid{gap:8px;margin-top:18px}.support-hub .support-faq-link{min-height:105px;padding:12px}.support-hub .support-faq-link strong{font-size:15px}.support-hub .support-faq-link span{font-size:13px}.support-hub .support-resource-grid,.support-hub .support-checklist{grid-template-columns:1fr}.support-hub .support-resource,.support-hub .support-contact-panel{padding:18px}.support-hub .support-contact-grid{margin-top:18px}.support-hub .support-inline{gap:0 14px}}
+@media(max-width:360px){.support-hub .support-product{min-height:84px;padding:8px}.support-hub .support-products{grid-template-columns:1fr}.support-hub .support-faq-grid{grid-template-columns:1fr}.support-hub .support-search-row{gap:5px}.support-hub .support-search-row .support-button{padding:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.support-hub *{transition:none!important}}
+
+.support-hub .support-request-form{max-width:980px;margin:24px auto 0;padding:clamp(18px,3vw,32px);border:1px solid var(--line);border-radius:14px;background:var(--canvas)}
+.support-hub .support-request-form fieldset{margin:0;padding:0;border:0;min-width:0}
+.support-hub .support-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.support-hub .support-field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.support-hub .support-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.support-hub .wide{grid-column:1/-1}
+.support-hub .support-field label{font-size:14px;font-weight:650;color:var(--ink)}
+.support-hub .support-field :is(input,select,textarea){width:100%;min-width:0;min-height:46px;padding:10px 12px;border:1px solid var(--support-field-border);border-radius:8px;background:var(--paper);color:var(--ink);font:inherit;line-height:1.45}
+.support-hub .support-field textarea{resize:vertical;min-height:90px}
+html[data-theme=dark] .support-hub .support-field select{color-scheme:dark}
+.support-hub .support-field :is(select,textarea):focus-visible{outline:3px solid var(--support-focus);outline-offset:3px}
+.support-hub .support-field-note{color:var(--muted);font-size:14px;margin:0 0 12px}
+.support-hub .support-technical{border:1px solid var(--line);border-radius:8px;padding:0 16px;margin:18px 0;background:var(--paper)}
+.support-hub .support-technical summary{min-height:48px;display:list-item;padding:12px 0;cursor:pointer;font-weight:650}
+.support-hub .support-technical[open] .support-field-grid{padding:10px 0 16px}
+.support-hub .support-consent{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:10px;margin:22px 0;color:var(--ink);font-size:14px}
+.support-hub .support-consent input{width:20px;height:20px;margin:3px 0;accent-color:var(--support-button);cursor:pointer}
+.support-hub .support-consent label{display:block;cursor:pointer}
+.support-hub .support-consent-links{margin-top:5px;font-size:13px;color:var(--support-accent)}
+.support-hub .support-consent-links a{display:inline-block;padding-block:5px;text-underline-offset:3px}
+.support-hub .support-submit{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.support-hub .support-submit .support-field-note{margin:0}
+.support-hub .support-certificate-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:24px}
+.support-hub .support-certificate-grid>a{grid-column:span 2}
+.support-hub .support-certificate-grid>a:nth-last-child(-n+2){grid-column:span 3}
+.support-hub .support-certificate-grid .support-faq-link{min-height:84px;gap:8px;justify-content:space-between}
+@media(max-width:600px){.support-hub .support-certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}.support-hub .support-certificate-grid>a,.support-hub .support-certificate-grid>a:nth-last-child(-n+2){grid-column:auto}.support-hub .support-certificate-grid>a:last-child{grid-column:1/-1}}
+@media(max-width:360px){.support-hub .support-certificate-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.support-hub .support-field-grid{grid-template-columns:1fr}.support-hub .support-field :is(input,textarea,select){font-size:16px}.support-hub .support-submit{align-items:flex-start;flex-direction:column}.support-hub .support-submit button{width:100%}}
+.support-hub .support-heading-link{color:inherit;text-decoration:none;transition:color .18s ease}
+.support-hub .support-heading-link:hover,.support-hub .support-heading-link:focus-visible{color:var(--support-accent)}
+.support-hub .support-schemes-link{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin-top:8px;color:var(--support-accent);font-weight:650;font-size:14px;text-decoration:none}
+.support-hub .support-schemes-link:hover{text-decoration:underline;text-underline-offset:3px}
+.support-hub .support-schemes-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.support-hub .support-schemes-grid a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;min-height:60px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font-weight:700;line-height:1.35;text-decoration:none}
+.support-hub .support-schemes-grid a span{flex-shrink:0;color:var(--support-accent)}
+.support-hub .support-schemes-grid a:hover,.support-hub .support-schemes-grid a:focus-visible{border-color:var(--support-accent);background:var(--soft);color:var(--support-accent)}
+@media(max-width:900px){.support-hub .support-schemes-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.support-hub .support-schemes-grid{gap:8px;margin-top:18px}.support-hub .support-schemes-grid a{padding:12px;min-height:54px;font-size:14px}}
+@media(max-width:360px){.support-hub .support-schemes-grid{grid-template-columns:1fr}}
+
+/* Support-only decorative network, separate from the content and shared hero rules. */
+.support-hub > .hero.support-hero{position:relative;isolation:isolate}
+html[data-theme="light"] main.support-hub > .hero.support-hero:not(.hero--energy):not(.hero--aviation){background:radial-gradient(ellipse at 86% 30%,#d1e6f8 0%,transparent 52%),linear-gradient(112deg,#fbfdff 2%,#f4f9ff 49%,#e0edf9 100%)}
+html[data-theme="dark"] main.support-hub > .hero.support-hero{background:radial-gradient(ellipse at 85% 30%,#254b6d 0%,transparent 55%),linear-gradient(112deg,#0d1b2b 4%,#14283d 50%,#1b3851 100%)}
+.support-hub .support-hero-motion{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;--network-track:#4d8dbb;--network-node:#4b98c9;--network-signal:#2c87ba;--network-accent:#d83c54;--network-plate:#78abd4;--network-glow:rgba(99,180,232,.23);mask-image:linear-gradient(90deg,transparent 5%,rgba(0,0,0,.10) 28%,rgba(0,0,0,.66) 52%,#000 82%)}
+html[data-theme="dark"] .support-hub .support-hero-motion{--network-track:#77b7e7;--network-node:#9edbff;--network-signal:#a7e4ff;--network-accent:#ff879b;--network-plate:#73b2df;--network-glow:rgba(63,143,214,.22)}
+.support-hub .support-hero-motion svg{position:absolute;inset:0;display:block;width:100%;height:100%}
+.support-hub .support-motion-halo{position:absolute;inset:-10%;background:radial-gradient(ellipse at 82% 45%,var(--network-glow),transparent 44%);animation:support-network-halo 24s ease-in-out infinite alternate}
+.support-hub .support-motion-track{fill:none;stroke:var(--network-track);stroke-width:1.15;opacity:.40;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.support-hub .support-motion-pulse{fill:none;stroke:var(--network-signal);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2.5 97.5;stroke-dashoffset:100;opacity:.72;vector-effect:non-scaling-stroke;animation:support-network-signal var(--pulse-duration,18s) linear infinite;animation-delay:var(--pulse-delay,0s)}
+.support-hub .support-motion-pulse.accent{stroke:var(--network-accent);stroke-width:1.5;opacity:.48;stroke-dasharray:1.8 98.2}
+.support-hub .support-motion-nodes{fill:var(--network-node);opacity:.56}
+.support-hub .support-motion-nodes .ring{fill:none;stroke:var(--network-node);stroke-width:1;opacity:.7;vector-effect:non-scaling-stroke}
+.support-hub .support-motion-plate{fill:var(--network-plate);fill-opacity:.09;stroke:var(--network-track);stroke-opacity:.34;stroke-width:1;vector-effect:non-scaling-stroke;animation:support-network-plate 22s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.support-hub .support-motion-plate--second{animation-duration:28s;animation-delay:-14s}
+.support-hub .support-motion-plate--third{animation-duration:25s;animation-delay:-5s}
+.support-hub .support-motion-halo,.support-hub .support-motion-pulse,.support-hub .support-motion-plate{animation-play-state:paused}
+.support-hub .support-hero[data-motion-active] :is(.support-motion-halo,.support-motion-pulse,.support-motion-plate){animation-play-state:running}
+.support-hub .support-hero:not([data-motion-ready]) .support-motion-pulse{visibility:hidden}
+.support-hub .support-hero .hero-in{position:relative;z-index:1}
+.support-hub .support-motion-toggle{position:absolute;z-index:2;right:max(12px,calc((100% - var(--max))/2));bottom:7px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--muted);cursor:pointer;opacity:.86}
+.support-hub .support-motion-toggle:hover,.support-hub .support-motion-toggle:focus-visible{opacity:1;color:var(--ink)}
+.support-hub .support-motion-toggle svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.support-hub .support-motion-toggle .motion-play{display:none}
+.support-hub .support-motion-toggle[aria-pressed="true"] .motion-play{display:block}
+.support-hub .support-motion-toggle[aria-pressed="true"] .motion-pause{display:none}
+@keyframes support-network-signal{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes support-network-halo{from{transform:translate3d(-2%,0,0) scale(.98)}to{transform:translate3d(3%,-2%,0) scale(1.05)}}
+@keyframes support-network-plate{from{transform:translate3d(-7px,5px,0)}to{transform:translate3d(9px,-7px,0)}}
+@media(max-width:900px){.support-hub .support-hero-motion{opacity:.72;mask-image:linear-gradient(90deg,rgba(0,0,0,.18),rgba(0,0,0,.72))}.support-hub .support-motion-plate{animation:none}}
+@media(max-width:600px){.support-hub .support-hero-motion{opacity:.54}.support-hub .support-motion-toggle{width:30px;height:30px;right:9px;bottom:4px}}
+@media(prefers-reduced-motion:reduce){.support-hub .support-motion-halo,.support-hub .support-motion-plate{animation:none!important}.support-hub .support-motion-pulse,.support-hub .support-motion-toggle{display:none!important}}
+
+</style><link rel="stylesheet" href="assets/support-hub-split.css?v=20261208-docs-support-split"></head><body><header class="header"></header><main class="support-hub documentation-hub" data-search-scope="materials">
+  <section class="hero support-hero">
+    <div class="support-hero-motion" aria-hidden="true">
+      <div class="support-motion-halo"></div>
+      <svg viewBox="0 0 1600 800" preserveAspectRatio="xMidYMid slice" focusable="false" aria-hidden="true">
+        
+        <g>
+          <path class="support-motion-track" d="M 530 -50 V 46 Q 530 70 554 70 H 725 L 807 152 H 960 L 1054 246 H 1640"/>
+
+          <path class="support-motion-track" d="M 665 -50 V 30 L 765 130 H 877 L 1027 280 H 1252 L 1380 152 H 1640"/>
+
+          <path class="support-motion-track" d="M 810 -50 V 62 L 876 128 H 1040 L 1192 280 H 1370 L 1490 400 H 1640"/>
+
+          <path class="support-motion-track" d="M 460 840 L 664 636 H 856 L 1012 480 H 1172 L 1290 362 H 1640"/>
+
+          <path class="support-motion-track" d="M 610 840 V 725 L 735 600 H 950 L 1084 466 H 1210 L 1370 626 H 1640"/>
+
+          <path class="support-motion-track" d="M 910 840 V 700 L 1064 546 H 1198 L 1320 424 H 1498 L 1640 566"/>
+
+          <path class="support-motion-track" d="M 1080 -50 V 56 L 1174 150 H 1320 L 1450 20 H 1640"/>
+
+          <path class="support-motion-track" d="M 1260 840 V 730 L 1364 626 H 1460 L 1640 446"/>
+
+        </g>
+        
+      </svg>
+    </div>
+    <button class="support-motion-toggle" type="button" aria-label="Пауза анимации фона" aria-pressed="false" title="Приостановить анимацию фона" hidden>
+      <svg class="motion-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5v14M15 5v14"/></svg>
+      <svg class="motion-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 5 11 7-11 7z"/></svg>
+    </button>
+    <div class="wrap hero-in">
+      <div class="support-hero-copy">
+        <h1>Документация</h1>
+        <p class="hero-subtitle">Руководства, инструкции и&nbsp;схемы подключения МЦКРС «Фантом»</p>
+        <div class="support-search-slot">
+        <form class="support-search-form" id="support-search-form" role="search" hidden>
+          <label class="support-visually-hidden" for="support-search-query">Поиск по материалам</label>
+          <div class="support-search-row">
+            <div class="support-search-field"><span class="support-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></span><input id="support-search-query" type="search" placeholder="Поиск по материалам" maxlength="120" required autocomplete="off"></div>
+            <button type="submit" class="support-button">Найти</button>
+          </div>
+        </form>
+        <p id="support-search-unavailable" class="support-search-unavailable" hidden>Поиск недоступен. Выберите документацию в&nbsp;каталоге.</p>
+        <noscript><p class="support-search-unavailable">Выберите документацию в&nbsp;каталоге.</p></noscript>
+        </div>
+        <div class="support-hero-actions"><a class="support-button" href="support.html#contact">Обратиться в&nbsp;поддержку</a></div>
+        <div class="support-hero-contacts">
+          <a href="mailto:support@mdis.ru">support@mdis.ru</a>
+          <a href="tel:+74957833379">+7 (495) 783-33-79</a>
+        </div>
+      </div>
+      <nav class="hero-panel" id="generations" aria-labelledby="support-catalog-title">
+        <div class="support-panel-head"><h2 id="support-catalog-title">Выберите свою систему</h2></div>
+        <div class="support-products" id="other-docs">
+          <a class="support-product" id="cross-docs" href="support-phantom-cross.html"><strong>Phantom Cross 5.5</strong><span>Astra Linux</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="phantom-active" href="support-phantom-active.html"><strong>Phantom Active</strong><span>Руководства и&nbsp;инструкции</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="phantom-4" href="support-phantom-4.html"><strong>Phantom 4.10</strong><span>Windows</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="phantom-2" href="support-phantom-2.html"><strong>Phantom 2.3</strong><span>Дистрибутивы и&nbsp;инструкции</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="phantom-ultra" href="support-phantom-ultra.html"><strong>Phantom Ultra</strong><span>Руководство и&nbsp;инструкция</span><span class="support-arrow" aria-hidden="true">→</span></a>
+          <a class="support-product" id="station-recording" href="support-stantsiya-zapisi.html"><strong>Станция записи</strong><span>ТУ и&nbsp;руководство</span><span class="support-arrow" aria-hidden="true">→</span></a>
+        </div>
+        <a class="support-schemes-link" href="connection-schemes.html">Схемы подключения <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </section>
+  <section class="support-section white" id="support-search-results" aria-labelledby="support-results-heading" hidden>
+    <div class="wrap">
+      <div class="support-results-head">
+        <div><h2 id="support-results-heading" tabindex="-1">Результаты поиска</h2><p id="support-results-status" role="status" aria-live="polite"></p></div>
+        <button type="button" class="support-button secondary" id="support-search-clear">Сбросить поиск</button>
+      </div>
+      <div id="support-results-list"></div>
+    </div>
+  </section>
+  
+  
+  
+  <section class="support-section" id="schemes">
+    <div class="wrap">
+      <h2><a class="support-heading-link" href="connection-schemes.html">Схемы подключения</a></h2>
+      <nav class="support-schemes-grid" aria-label="Схемы подключения">
+        <a href="connection-schemes.html#ip-principle">Общая IP‑схема <span aria-hidden="true">→</span></a>
+        <a href="connection-schemes.html#tricom">ТРИКОМ GIP <span aria-hidden="true">→</span></a>
+        <a href="connection-schemes.html#minicom">МиниКом DX500 <span aria-hidden="true">→</span></a>
+        <a href="connection-schemes.html#protocols">SIP / H.323 <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </section>
+</main><footer class="footer" aria-label="Контакты компании"></footer><script src="assets/footer-next.js?v=20261208-docs-support-split"></script><script src="assets/site-header.js?v=20261208-docs-support-split"></script><script src="assets/support-search.js?v=20261208-docs-support-split" defer></script>
+<script src="assets/support-hero-motion.js?v=20261206-1" defer></script>
+</body></html>
