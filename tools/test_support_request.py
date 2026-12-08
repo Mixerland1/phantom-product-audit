@@ -261,9 +261,12 @@ try:
                 assert nav.locator(".solutions-switcher-neighbor--next").text_content()=="Техническая поддержка"
                 assert nav.locator(".solutions-switcher-label").get_attribute("href")=="faq.html"
                 if width==1440 and theme=="light":
-                    for fragment, destination in (("","support.html#maintenance"),("#personal","personal-solutions.html"),("#modern","modernization.html"),("#training","training.html"),("#contact","solutions.html#request")):
-                        page.goto(base+"services.html"+fragment)
-                        page.wait_for_url(base+destination)
+                    assert not (ROOT/"services.html").exists()
+                    page.goto(base+"support.html")
+                    assert page.locator('#maintenance a[href="modernization.html"]').count()==1
+                    assert page.locator('#maintenance a[href="training.html"]').count()==1
+                    page.goto(base+"solutions.html")
+                    assert page.locator('main a[href="personal-solutions.html"]').count()>=1
                 page.goto(base+"documentation.html")
                 assert page.locator('#generations a[href="connection-schemes.html"]').count()==1
                 assert page.locator(".support-product").count()==6
