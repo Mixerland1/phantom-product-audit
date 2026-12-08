@@ -33,6 +33,7 @@ GEOMETRY = """() => {
  redBar:bar?{width:bar.width,height:bar.height,background:bar.backgroundColor}:null,
  images:[...document.images].map(e=>({src:e.getAttribute('src'),alt:e.getAttribute('alt'),loaded:e.complete&&e.naturalWidth>0,natural:[e.naturalWidth,e.naturalHeight],rect:rect(e)})),
  links:[...document.querySelectorAll('a[href]')].map(e=>({href:e.getAttribute('href'),text:(e.innerText||e.getAttribute('aria-label')||'').trim()})),
+ forms:document.querySelectorAll('main form').length,
  details:document.querySelectorAll('main article details').length,
  duplicateIds:[...document.querySelectorAll('[id]')].map(e=>e.id).filter((x,i,a)=>a.indexOf(x)!==i),
  visibleText:document.body.innerText};
@@ -121,8 +122,13 @@ def main():
     parser.add_argument("--out",required=True,type=Path)
     parser.add_argument("--axe-js",type=Path)
     parser.add_argument("--chromium-path")
-    parser.add_argument("--engines",default="chromium,firefox,webkit")
+    parser.add_argument("--profile",choices=("quick","full"),default="quick")
+    parser.add_argument("--engines",help="Optional explicit engines; defaults to Chromium for quick, all three for full")
     args=parser.parse_args()
+    if args.engines is None: args.engines="chromium" if args.profile=="quick" else "chromium,firefox,webkit"
+    engine_names=args.engines.split(",")
+    if not engine_names or len(set(engine_names))!=len(engine_names) or any(e not in ("chromium","firefox","webkit") for e in engine_names): parser.error("invalid engines")
+    widths=lambda engine: WIDTHS if args.profile=="full" and engine=="chromium" else [WIDTHS[0],WIDTHS[-1]]
     if args.request_file:
         request=json.loads(args.request_file.read_text(encoding="utf-8"))
         if request.get("schema")!=1: parser.error("unsupported audit request schema")
@@ -138,7 +144,7 @@ def main():
     server=ThreadingHTTPServer(("127.0.0.1",0),functools.partial(QuietHandler,directory=str(ROOT)))
     worker=threading.Thread(target=server.serve_forever,daemon=True);worker.start()
     base="http://127.0.0.1:"+str(server.server_port)
-    result={"schema":2,"checkout":actual,"page":args.page,"blob":git("rev-parse",actual+":"+args.page),"cases":[],"engine_errors":{},"scope":"local lab; external requests blocked; no real form submission"}
+    result={"schema":2,"checkout":actual,"page":args.page,"blob":git("rev-parse",actual+":"+args.page),"cases":[],"engine_errors":{},"profile":args.profile,"requested_engines":engine_names,"scope":"local lab; external requests blocked; no real form submission","omitted_by_profile":(["extended edge modes","other engines unless explicitly selected","additional widths","independent Lighthouse/benchmark not part of this runner"] if args.profile=="quick" else [])}
     result["inventory"]=static_inventory(ROOT,args.page)
     def restrict(route):
         u=urlsplit(route.request.url)
@@ -150,7 +156,7 @@ def main():
         (out/"report.json").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding="utf-8")
     try:
         with sync_playwright() as pw:
-            for engine in args.engines.split(","):
+            for engine in engine_names:
                 if engine not in ("chromium","firefox","webkit"): parser.error("invalid engine")
                 try:
                     kwargs={"executable_path":args.chromium_path} if engine=="chromium" and args.chromium_path else {}
@@ -158,7 +164,7 @@ def main():
                 except Exception as exc:
                     result["engine_errors"][engine]=str(exc)[:700];write();continue
                 try:
-                    for width,height in WIDTHS if engine=="chromium" else [WIDTHS[0],WIDTHS[-1]]:
+                    for width,height in widths(engine):
                         for theme in THEMES:
                             label=f"{engine}-{width}-{theme}"
                             case={"id":label,"engine":engine,"version":browser.version,"width":width,"height":height,"theme":theme,"errors":[],"external_blocked":[]}
@@ -218,16 +224,23 @@ def main():
                                 summary={"id":label,"version":case["version"],"checks":case.get("checks"),"interactions":case.get("interactions"),"axe":[(v["id"],len(v["nodes"])) for v in case.get("axe",{}).get("violations",[])],"axe_error":case.get("axe",{}).get("error") or case.get("axe",{}).get("status"),"geometry":{k:case.get("geometry",{}).get(k) for k in ("documentWidth","redBar","theme","details")},"performance":case.get("performance",{}).get("observed"),"errors":case["errors"][:8],"screenshots":case.get("screenshots",[]),"exception":case.get("exception")}
                                 print("AUDIT_CASE "+json.dumps(summary,ensure_ascii=False),flush=True)
                     if engine=="chromium":
-                        result["edge_modes"]=edge_modes(browser,base,args.page,restrict,out)
-                        result["form_probe"]=form_probe(browser,base,args.page,restrict)
+                        if args.profile=="full":
+                            result["edge_modes"]=edge_modes(browser,base,args.page,restrict,out)
+                        else:
+                            result["edge_modes_status"]="NOT_RUN (quick profile; escalate on reflow/zoom risk)"
+                        # Keep a canonical form check when the target actually contains the shared form.
+                        if args.profile=="full" or any(c.get("geometry",{}).get("forms") for c in result["cases"] if c.get("engine")=="chromium"):
+                            result["form_probe"]=form_probe(browser,base,args.page,restrict)
+                        else:
+                            result["form_probe"]={"status":"NOT_RUN","reason":"quick profile; no form detected; page-specific actions require scoped scenario"}
                         write()
-                        print("AUDIT_EXTRA "+json.dumps(extra_summary(result),ensure_ascii=False),flush=True)
+                        if args.profile=="full": print("AUDIT_EXTRA "+json.dumps(extra_summary(result),ensure_ascii=False),flush=True)
                 finally:
                     browser.close()
     finally:
         server.shutdown();server.server_close();write()
-    print("AUDIT_SUMMARY "+json.dumps({"checkout":actual,"page":args.page,"blob":result["blob"],"cases":len(result["cases"]),"engine_errors":result["engine_errors"],"complete":sum("checks" in c for c in result["cases"]),"report_sha256":hashlib.sha256((out/"report.json").read_bytes()).hexdigest()},ensure_ascii=False),flush=True)
-    if result["engine_errors"] or any("checks" not in c for c in result["cases"]) or ("chromium" in args.engines.split(",") and (len(result.get("edge_modes",[]))!=6 or any("error" in c for c in result.get("edge_modes",[])))):
+    print("AUDIT_SUMMARY "+json.dumps({"checkout":actual,"page":args.page,"blob":result["blob"],"profile":args.profile,"cases":len(result["cases"]),"engine_errors":result["engine_errors"],"complete":sum("checks" in c for c in result["cases"]),"report_sha256":hashlib.sha256((out/"report.json").read_bytes()).hexdigest()},ensure_ascii=False),flush=True)
+    if result["engine_errors"] or any("checks" not in c for c in result["cases"]) or (args.profile=="full" and "chromium" in engine_names and (len(result.get("edge_modes",[]))!=6 or any("error" in c for c in result.get("edge_modes",[])))):
         raise SystemExit(2)
 
 if __name__=="__main__":
