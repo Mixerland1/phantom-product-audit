@@ -170,6 +170,23 @@ try:
                     assert page.locator(".faq-status").count()==0
                     assert page.locator(".faq-item summary .faq-toggle svg").count()==42
                     assert page.locator(".faq-index-links span").all_text_contents()==["6","5","7","8","7","4","5"]
+                    assert page.locator(".faq-index > strong").count()==0
+                    assert page.locator("#related h2").text_content()=="Документация"
+                    geometry=page.locator("#related .category-chips").evaluate("""nav=>{const r=nav.getBoundingClientRect();const rows={};for(const a of nav.children){const b=a.getBoundingClientRect();(rows[Math.round(b.top)]??=[]).push({left:b.left,right:b.right,height:b.height});}return {left:r.left,right:r.right,rows:Object.values(rows)};}""")
+                    assert [len(row) for row in geometry["rows"]]==([4,3] if width>900 else [2,2,2,1] if width>420 else [1]*7),geometry
+                    for row in geometry["rows"]:
+                        assert abs(row[0]["left"]-geometry["left"])<2 and abs(row[-1]["right"]-geometry["right"])<2,geometry
+                        assert max(a["height"] for a in row)-min(a["height"] for a in row)<2,geometry
+                    assert page.locator("#related .category-chips a").evaluate_all("(els)=>els.map(e=>[e.getAttribute('href'),e.textContent])")==[["support-phantom-cross.html","Phantom Cross"],["support-phantom-active.html","Phantom Active"],["support-phantom-4.html","Phantom 4"],["support-phantom-2.html","Phantom 2"],["support-phantom-ultra.html","Phantom Ultra"],["support-stantsiya-zapisi.html","Станция записи"],["connection-schemes.html","Схемы подключения"]]
+                    for question,href,label in (("faq-version-documentation","support.html#generations","Документация"),("faq-operating-systems","support.html#generations","Документация по версиям"),("faq-export-audio","support-phantom-cross.html#user","Руководство пользователя Phantom Cross"),("faq-duplicate-server","phantom-cross.html#duplicate","Дублирование записей"),("faq-warranty","modernization.html#service","Гарантийное и послегарантийное обслуживание")):
+                        link=page.locator(f"#{question} .faq-more a[href='{href}']")
+                        assert link.count()==1 and link.text_content().replace("\xa0"," ").strip().startswith(label),question
+                    page.goto(base+"faq.html#faq-version-documentation")
+                    page.locator("#faq-version-documentation .faq-more a").click()
+                    page.wait_for_url(base+"support.html#generations")
+                    assert page.locator("#generations").is_visible()
+                    assert page.locator(".solutions-switcher-label").text_content()=="Вся документация"
+                    page.goto(base+"faq.html")
                     for anchor,terms in {
                         "faq-update-version":("тип интерфейсной платы","тип подключённых линий","номер установленной версии"),
                         "faq-special-technical-means":("Нет.","770","регистрации телефонных и диспетчерских переговоров"),
@@ -179,14 +196,13 @@ try:
                         "faq-archive-access":("паролю","замену носителей","закрыть доступ"),
                         "faq-audio-compression":("128/256","64","2:1","10:1"),
                         "faq-subscriber-number":("критерий поиска",),
-                        "faq-remote-management":("равнозначны",),
+                        "faq-remote-management":("равнозначны","подключённого к сети","системный администратор"),
                         "faq-network-archive":("равнозначны",),
                         "faq-storage-format":("стандартными мультимедийными",),
                         "faq-digital-pbx-models":("Avaya","NEC","Panasonic"),
                         "faq-archive-capacity":("5,8","13"),
                         "faq-long-term-storage":("да.","сменные hdd","cd-rw/dvd-rw","стримеры","modd"),
                         "faq-operating-systems":("windows 2000/sp4","xp professional edition/sp3","windows server 2003","vista","windows 7, 8 и 10","2.3","до windows 7","4.10","до windows 10","2016","2019","5.x","astra linux"),
-                        "faq-remote-management":("Да.","локальной сети"),
                         "faq-warranty":("12","регистраторы","компьютеры","послегарантийного"),
                         "faq-custom-pbx-connection":("бесплатной","1–2 недели","nitsuko","bosch"),
                         "faq-regional-delivery":("доставка бесплатная","невозможно","проезд","проживание"),
@@ -221,10 +237,15 @@ try:
                 page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support.html"
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
+                assert nav.locator(".solutions-switcher-label").text_content()=="Обращение в поддержку"
                 nav.scroll_into_view_if_needed()
                 nav.locator(".solutions-switcher-control").last.click()
                 page.wait_for_url(base+"faq.html")
                 assert page.locator("nav.support-context-switcher").count()==1
+                assert nav.locator(".solutions-switcher-label").text_content()=="Вопросы и ответы"
+                assert nav.locator(".solutions-switcher-neighbor--previous").text_content()=="Обращение в поддержку"
+                assert nav.locator(".solutions-switcher-neighbor--next").text_content()=="Техническая поддержка"
+                assert nav.locator(".solutions-switcher-label").get_attribute("href")=="faq.html"
                 page.locator("nav.support-context-switcher .solutions-switcher-control").first.click()
                 page.wait_for_url(base+"support.html#contact")
                 page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
@@ -348,7 +369,7 @@ try:
                 assert page.locator("h1").count()==1
                 assert "Согласие" in page.locator("h1").inner_text()
                 assert page.locator('main a[href="support.html#contact"]').count()==1
-                assert page.locator('nav.support-context-switcher .solutions-switcher-label[href="support.html"]').count()==1
+                assert page.locator('nav.support-context-switcher .solutions-switcher-label[href="support.html#contact"]').count()==1
                 assert page.locator('nav.support-context-switcher .solutions-switcher-neighbor--next[href="faq.html"]').count()==1
                 assert page.locator("form").count()==0
                 assert page.locator('meta[name="robots"]').get_attribute("content")=="noindex, nofollow"
