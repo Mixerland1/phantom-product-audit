@@ -127,7 +127,7 @@ try:
                 assert page.locator('label[for="sr-error"]').text_content()=="Сообщение об\u00a0ошибке"
                 search=page.locator("#support-search-query")
                 search.wait_for(state="visible")
-                for query,href in (("Как обновить версию программного обеспечения","faq.html#faq-update-version"),("Как обновить установленную версию Phantom","faq.html#faq-update-version"),("компрессия","faq.html#faq-audio-compression"),("сжатие","faq.html#faq-audio-compression"),("сертификат","certificates.html#minprom"),("схемы подключения","connection-schemes.html#ip-principle")):
+                for query,href in (("Как обновить версию программного обеспечения","faq.html#faq-update-version"),("Как обновить установленную версию Phantom","faq.html#faq-update-version"),("компрессия","faq.html#faq-audio-compression"),("сжатие","faq.html#faq-audio-compression"),("сертификат","certificates.html#certificates"),("схемы подключения","connection-schemes.html#ip-principle")):
                     page.goto(base+"support.html")
                     search.fill(query)
                     search.press("Enter")
@@ -259,7 +259,7 @@ try:
                     page.wait_for_timeout(250)
                     assert link.evaluate("(e)=>getComputedStyle(e).color")!=initial
                     page.mouse.move(1,1)
-                cert_links = ["certificates.html#rosseti","certificates.html#minprom","certificates.html#software-registration","certificates.html#licenses","rewards.html#diplomas"]
+                cert_links = ["certificates.html#rosseti","certificates.html#certificates","certificates.html#software-registration","certificates.html#licenses","certificates.html#diplomas"]
                 assert page.locator("#certificates .support-certificate-grid a").count()==5
                 assert page.locator("#certificates .support-certificate-grid a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")==cert_links
                 grid = page.locator(".support-certificate-grid")
@@ -459,17 +459,17 @@ try:
                         assert page.locator("#site-consultation-form").count()==1
                         assert page.locator("#request").count()==1
                         assert page.locator("#request .request-action").count()==0
-                        assert page.locator("#site-consultation-heading").text_content().replace("\\xa0"," ")=="Подберём конфигурацию под вашу задачу"
+                        assert " ".join(page.locator("#site-consultation-heading").text_content().split())=="Подберём конфигурацию под вашу задачу"
                     if kind=="certificates":
-                        assert page.locator("#contact h2").is_visible()
+                        assert page.locator('main #contact, main .contact-actions, #types a[href="#contact"]').count()==0
                         assert page.locator(".site-consultation").count()==0
-                        assert page.locator("#types .document-index a").count()==9
+                        assert page.locator("#types .document-index a").count()==6
                         assert page.locator("#types .panel-title").count()==0
-                        assert hero.locator(".hero-subtitle").text_content().replace("\\xa0"," ")=="Соответствие нормативным и отраслевым требованиям"
+                        assert " ".join(hero.locator(".hero-subtitle").text_content().split())=="Соответствие нормативным и отраслевым требованиям"
                         assert hero.locator(".lead").is_visible()
                         assert page.locator("#types .document-index").evaluate("(el)=>getComputedStyle(el).gridTemplateColumns.split(' ').length")==1
-                        assert page.locator('main a[href="rewards.html#diplomas"]').count()==1
-                        assert page.locator('main a[href^="https://mdis.ru/upload/iblock/"][href$=".pdf"]').count()==14
+                        assert page.locator("#diplomas article.doc").count()==5
+                        assert page.locator('main a[href^="https://mdis.ru/upload/iblock/"][href$=".pdf"]').count()==19
                         transport=page.locator('#declarations a[href="https://mdis.ru/upload/iblock/f71/frml4uarwusvxblrgjqjw94yyd5xqppo.pdf"]')
                         assert transport.count()==1 and transport.is_visible()
                         assert "МВД.03.001755" in (transport.get_attribute("aria-label") or "")
