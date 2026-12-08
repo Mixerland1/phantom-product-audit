@@ -675,8 +675,11 @@ def inspect_nav(page, filename: str, width: int):
             require(page.locator(f'a[href="{href}"]').count() >= 1,
                     f"Dispatcher-recording local route missing: {href}")
     if filename == "faq.html":
-        for anchor in ["general", "versions", "archive", "commercial"]:
+        for anchor in ["general", "versions", "telephony", "archive", "security", "updates", "commercial"]:
             require(page.locator(f"#{anchor}").count() == 1, f"FAQ anchor missing: {anchor}")
+        require(page.locator("main > section.site-consultation").count() == 1, "FAQ must use the shared engineer consultation")
+        require(page.locator("#request").count() == 1, "FAQ legacy request anchor lost")
+        require(page.locator("#request h2, #request .request-action").count() == 0, "Former FAQ request still present")
     if filename in {"company.html", "clients.html", "requisites.html", "partners.html", "rewards.html", "history.html"}:
         require(page.locator('.solutions-switcher-label[href="company.html"]').count() == 1,
                 "Company cycle link missing")
@@ -1093,7 +1096,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "faq.html", "certificates.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
+                                elif filename in {"support.html", "certificates.html", "news.html", "articles.html"} or filename.startswith(("support-", "news-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Support and editorial pages must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
@@ -1127,6 +1130,11 @@ def main():
                                             "All solutions link must open the local industry hub")
                                     require(page.locator("#industries").count() == 1,
                                             "Homepage industries section must remain available")
+                                    require(page.locator("#trust + #faq + #contact").count() == 1, "Home FAQ must follow attestation and precede consultation")
+                                    require(page.locator("#faq .home-faq-grid a").evaluate_all("els=>els.map(e=>[e.getAttribute('href'),e.textContent.replace(/\\s+/g,' ').trim()])") == [["faq.html#general","Общие вопросы"],["faq.html#versions","Версии и установка"],["faq.html#telephony","Подключение к АТС"],["faq.html#archive","Хранение записей"],["faq.html#security","Доступ и безопасность"],["faq.html#updates","Обновление и поддержка"],["faq.html#commercial","Коммерческие вопросы"]], "Home FAQ categories differ from FAQ page")
+                                    geometry = page.locator("#faq .home-faq-grid").evaluate("""nav=>{const r=nav.getBoundingClientRect();const rows={};for(const a of nav.children){const b=a.getBoundingClientRect();(rows[Math.round(b.top)]??=[]).push({left:b.left,right:b.right});}return {left:r.left,right:r.right,rows:Object.values(rows)};}""")
+                                    require([len(row) for row in geometry["rows"]] == ([4,3] if width>900 else [2,2,2,1] if width>420 else [1]*7), "Home FAQ grid row counts")
+                                    require(all(abs(row[0]["left"]-geometry["left"])<2 and abs(row[-1]["right"]-geometry["right"])<2 for row in geometry["rows"]), "Home FAQ rows must fill width")
                                 if filename == "support-stantsiya-zapisi.html":
                                     require(page.locator('main a[href="faq.html"]').count() >= 1,
                                             "Station support FAQ link is missing")

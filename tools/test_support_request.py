@@ -368,7 +368,7 @@ try:
                 page.goto(base+"support-consent.html")
                 assert page.locator("h1").count()==1
                 assert "Согласие" in page.locator("h1").inner_text()
-                assert page.locator('main a[href="support.html#contact"]').count()==1
+                assert page.locator('main a[href="support.html#contact"]:not(.support-context-switcher a)').count()==1
                 assert page.locator('nav.support-context-switcher .solutions-switcher-label[href="support.html#contact"]').count()==1
                 assert page.locator('nav.support-context-switcher .solutions-switcher-neighbor--next[href="faq.html"]').count()==1
                 assert page.locator("form").count()==0
@@ -455,6 +455,11 @@ try:
                     assert page.locator("nav.support-context-switcher").count()==1
                     if kind=="faq":
                         assert hero.locator("h1").inner_text()=="Вопросы и ответы"
+                        assert page.locator("main > section.site-consultation").count()==1
+                        assert page.locator("#site-consultation-form").count()==1
+                        assert page.locator("#request").count()==1
+                        assert page.locator("#request .request-action").count()==0
+                        assert page.locator("#site-consultation-heading").text_content().replace("\\xa0"," ")=="Подберём конфигурацию под вашу задачу"
                     if kind=="certificates":
                         assert page.locator("#contact h2").is_visible()
                         assert page.locator(".site-consultation").count()==0

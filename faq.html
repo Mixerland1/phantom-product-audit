@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="assets/hero-rhythm.css?v=20261111-solution-bg-v9">
 <link rel="stylesheet" href="assets/footer-next.css?v=20261207-shared-a11y">
+<link rel="stylesheet" href="assets/site-consultation.css?v=20261118-dark-fields-v1">
 <link rel="stylesheet" href="assets/footer-layout-v2.css?v=20261207-shared-a11y">
 <script>(function(){try{var t=localStorage.getItem("mdis-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;else if(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.dataset.theme="dark"}catch(e){}})();</script>
 <style>
@@ -44,24 +45,20 @@ a{color:inherit;overflow-wrap:anywhere}.wrap{width:min(calc(100% - 48px),var(--m
 .faq-item summary{display:flex;justify-content:space-between;align-items:center;gap:20px;cursor:pointer;min-height:60px;padding:18px 22px;font-size:16px;font-weight:650;line-height:1.45;list-style:none;transition:background .16s}.faq-item summary:hover{background:var(--soft)}.faq-item[open] summary{color:var(--red)}
 .faq-item summary{scroll-margin-block:calc(var(--site-header-height,64px) + var(--support-strip-height,60px) + 12px) 12px}
 .faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary:focus-visible,.category-chips a:focus-visible,.faq-more a:focus-visible,.hero-actions a:focus-visible,.faq-index-links a:focus-visible,.request-action a:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+.faq-item summary:focus-visible,.category-chips a:focus-visible,.faq-more a:focus-visible,.hero-actions a:focus-visible,.faq-index-links a:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
 .faq-toggle{flex:0 0 20px;display:grid;place-items:center;width:20px;height:20px;color:var(--muted)}.faq-toggle svg{display:block;width:18px;height:18px;transition:transform .18s ease;transform-origin:center}.faq-item[open] .faq-toggle svg{transform:rotate(180deg);color:var(--red)}@media(prefers-reduced-motion:reduce){.faq-toggle svg,.faq-item summary{transition:none}}
 .faq-answer{padding:0 22px 22px;border:0}
 .faq-answer p{max-width:900px;margin:0 0 12px;color:var(--ink)}
 .faq-more{display:flex;flex-wrap:wrap;gap:9px 15px;margin-top:16px}
 .faq-more a{font-size:13px;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;font-weight:650}
 .faq-more a:hover{color:var(--red)}
-.request{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:34px;align-items:center;margin-top:10px;padding:32px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
-.request p{max-width:680px;color:var(--muted)}
-.request-action{display:grid;gap:12px;justify-items:start}
-.request-action small{max-width:300px;color:var(--muted)}
 .footer{min-height:120px;background:#101c2c;color:#fff}
 html[data-theme=dark]{--ink:#f2f7ff;--muted:#b9c6d5;--paper:#1a293d;--canvas:#101b2b;--line:#3a4c62;--soft:#253750;--red-soft:#38212c}
 html[data-theme=dark] .hero{background:radial-gradient(ellipse at 85% 7%,#273e57 0,transparent 38%),linear-gradient(125deg,#142234,#1b2c42)}
 html[data-theme=dark] .faq-item[open] summary,html[data-theme=dark] .faq-item[open] .faq-toggle svg,html[data-theme=dark] .faq-index-links a:hover,html[data-theme=dark] .category-chips a:hover,html[data-theme=dark] .faq-more a:hover{color:#ff7184}
-html[data-theme=dark] .faq-item summary:focus-visible,html[data-theme=dark] .category-chips a:focus-visible,html[data-theme=dark] .faq-more a:focus-visible,html[data-theme=dark] .hero-actions a:focus-visible,html[data-theme=dark] .faq-index-links a:focus-visible,html[data-theme=dark] .request-action a:focus-visible{outline-color:#ff7184}
-@media(max-width:900px){.hero-in,.request{grid-template-columns:1fr}.hero{padding:50px 0}.section{padding:50px 0}.faq-index{max-width:580px}}
-@media(max-width:560px){.wrap{width:min(calc(100% - 32px),var(--max))}.faq-item summary{padding:17px 14px;font-size:15px}.faq-answer{padding:0 14px 17px}.faq-index{padding:16px}.request{padding:22px}.hero h1:after{width:44px}}
+html[data-theme=dark] .faq-item summary:focus-visible,html[data-theme=dark] .category-chips a:focus-visible,html[data-theme=dark] .faq-more a:focus-visible,html[data-theme=dark] .hero-actions a:focus-visible,html[data-theme=dark] .faq-index-links a:focus-visible{outline-color:#ff7184}
+@media(max-width:900px){.hero-in{grid-template-columns:1fr}.hero{padding:50px 0}.section{padding:50px 0}.faq-index{max-width:580px}}
+@media(max-width:560px){.wrap{width:min(calc(100% - 32px),var(--max))}.faq-item summary{padding:17px 14px;font-size:15px}.faq-answer{padding:0 14px 17px}.faq-index{padding:16px}.hero h1:after{width:44px}}
 .skip-nav{position:fixed;top:-110px;left:16px;z-index:100;padding:10px 16px;background:var(--paper);color:var(--ink);border:2px solid var(--red);border-radius:6px;text-decoration:none;font-weight:700}
 .skip-nav:focus-visible{top:10px;outline:3px solid var(--ink);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -120,10 +117,11 @@ html[data-theme=dark] .faq-item summary:focus-visible,html[data-theme=dark] .cat
 <details class="faq-item" id="faq-regional-delivery"><summary><span>Как изменится стоимость, если покупатель находится не&nbsp;в Москве?</span><span class="faq-toggle" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7.5 5 5 5-5"/></svg></span></summary><div class="faq-answer"><p>Стоимость регистратора Phantom не&nbsp;зависит от&nbsp;местонахождения покупателя. Доставка бесплатная. Если настроить оборудование удалённо невозможно, стоимость установки увеличится на&nbsp;сумму расходов на&nbsp;проезд и&nbsp;проживание технического специалиста.</p><div class="faq-more"><a href="mailto:sales@mdis.ru">Отдел продаж <span aria-hidden="true">→</span></a></div></div></details>
 <details class="faq-item" id="faq-trial-operation"><summary><span>На&nbsp;каких условиях проводится пробная эксплуатация Phantom?</span><span class="faq-toggle" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7.5 5 5 5-5"/></svg></span></summary><div class="faq-answer"><p>МДИС предоставляет систему записи телефонных переговоров на&nbsp;пробную эксплуатацию без&nbsp;залога. Доставка оборудования и&nbsp;его подключение бесплатны.</p><div class="faq-more"><a href="mailto:sales@mdis.ru">Отдел продаж <span aria-hidden="true">→</span></a></div></div></details></div></div></section>
 <section class="section white" id="related"><div class="wrap"><h2>Документация</h2><nav class="category-chips" aria-label="Документация"><a href="support-phantom-cross.html">Phantom Cross</a><a href="support-phantom-active.html">Phantom Active</a><a href="support-phantom-4.html">Phantom 4</a><a href="support-phantom-2.html">Phantom 2</a><a href="support-phantom-ultra.html">Phantom Ultra</a><a href="support-stantsiya-zapisi.html">Станция записи</a><a href="connection-schemes.html">Схемы подключения</a></nav></div></section>
-<section class="section" id="request"><div class="wrap"><div class="request"><div><h2>Не&nbsp;нашли ответ?</h2><p>Укажите версию Phantom, операционную систему, тип линий и&nbsp;кратко опишите вопрос.</p></div><div class="request-action"><a class="button" href="mailto:support@mdis.ru?subject=%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D0%9C%D0%A6%D0%9A%D0%A0%D0%A1%20%C2%AB%D0%A4%D0%B0%D0%BD%D1%82%D0%BE%D0%BC%C2%BB&amp;body=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F%20Phantom%3A%0A%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%3A%0A%D0%A2%D0%B8%D0%BF%20%D0%BB%D0%B8%D0%BD%D0%B8%D0%B9%3A%0A%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%90%D0%A2%D0%A1%3A%0A%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%3A">Написать в&nbsp;поддержку</a><small>Кнопка откроет почтовое приложение с&nbsp;заполненным черновиком письма.</small></div></div></div></section>
+<div id="request" aria-hidden="true"></div>
 </main><footer class="footer" aria-label="Контакты компании"></footer>
 <script src="assets/footer-next.js?v=20261208-support-context-v3"></script>
 <script src="assets/site-header.js?v=20261208-navigation-v2"></script>
 <script src="assets/support-section-hero.js?v=20261206-4" defer></script>
 <script src="assets/faq-deep-link.js?v=20261207-faq39-1" defer></script>
+<script src="assets/site-consultation.js?v=20261117-unified-v1"></script>
 </body></html>
