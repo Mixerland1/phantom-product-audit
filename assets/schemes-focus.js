@@ -25,8 +25,8 @@
  "use strict";
  const dialog=document.querySelector("#scheme-viewer");
  if(!dialog||typeof dialog.showModal!=="function")return;
- const stage=dialog.querySelector(".scheme-viewer-stage"),image=dialog.querySelector(".scheme-viewer-image"),title=dialog.querySelector("#scheme-viewer-title"),scale=dialog.querySelector(".scheme-viewer-scale"),out=dialog.querySelector('[data-viewer="out"]'),inc=dialog.querySelector('[data-viewer="in"]'),close=dialog.querySelector('[data-viewer="close"]');
- let opener=null,previewWidth=0,width=0,fit=0,scrollYBefore=0,scrollXBefore=0;
+ const stage=dialog.querySelector(".scheme-viewer-stage"),canvas=dialog.querySelector(".scheme-viewer-canvas"),title=dialog.querySelector("#scheme-viewer-title"),scale=dialog.querySelector(".scheme-viewer-scale"),out=dialog.querySelector('[data-viewer="out"]'),inc=dialog.querySelector('[data-viewer="in"]'),close=dialog.querySelector('[data-viewer="close"]');
+ let image=null,opener=null,previewWidth=0,width=0,fit=0,scrollYBefore=0,scrollXBefore=0;
  const ratio=1448/1086,nativeWidth=1448;
  const measure=()=>Math.max(1,Math.floor(Math.min(stage.clientWidth-24,(stage.clientHeight-24)*ratio)));
  const maximum=()=>Math.max(nativeWidth*3,fit*3);
@@ -49,7 +49,7 @@
    previewWidth=preview.getBoundingClientRect().width;
    scrollYBefore=window.scrollY;scrollXBefore=window.scrollX;
    title.textContent=figure.closest("section").querySelector("h2").textContent;
-   image.src=link.href;image.alt=preview.alt;
+   image=document.createElement("img");image.className="scheme-viewer-image";image.width=1448;image.height=1086;image.alt=preview.alt;image.src=link.href;canvas.replaceChildren(image);
    dialog.showModal();document.documentElement.classList.add("scheme-viewer-open");
    fit=measure();resize(Math.max(fit,Math.ceil(previewWidth*1.15)),false);
    close.focus({preventScroll:true});
@@ -67,7 +67,7 @@
    if(action==="out")resize(width/1.35);
    if(action==="fit"){fit=measure();resize(fit,false);}
  });
- image.addEventListener("click",()=>resize(width*1.35));
+ canvas.addEventListener("click",event=>{if(event.target===image)resize(width*1.35);});
  dialog.addEventListener("keydown",event=>{
    if(event.key==="+"||event.key==="="){event.preventDefault();resize(width*1.35);}
    if(event.key==="-"){event.preventDefault();resize(width/1.35);}
@@ -76,7 +76,7 @@
  window.addEventListener("resize",()=>{if(dialog.open){const oldFit=fit;fit=measure();resize(Math.max(fit,width*fit/Math.max(1,oldFit)));}});
  dialog.addEventListener("close",()=>{
    document.documentElement.classList.remove("scheme-viewer-open");
-   image.removeAttribute("src");
+   canvas.replaceChildren();image=null;
    if(opener){opener.focus({preventScroll:true});window.scrollTo({left:scrollXBefore,top:scrollYBefore,behavior:"instant"});}
    opener=null;
  });
