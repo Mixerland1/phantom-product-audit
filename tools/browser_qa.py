@@ -573,7 +573,12 @@ def inspect_nav(page, filename: str, width: int):
             require(card.locator(".scheme-copy .scheme-action .scheme-fullsize").count() == 1, f"Expand action must belong to text column: {anchor}")
             require(card.locator(".diagram").evaluate("e=>{const s=getComputedStyle(e);return parseFloat(s.borderTopWidth)===0 && parseFloat(s.paddingTop)===0 && s.boxShadow==='none' && s.backgroundColor==='rgba(0, 0, 0, 0)'}"), f"Nested diagram frame still occupies space: {anchor}")
             if width >= 768:
-                require(copy["x"] + copy["width"] <= figure["x"] + 1 and action["x"] + action["width"] <= figure["x"] + 1 and action["y"] >= copy["y"] + copy["height"] + 23, f"Expand action not below left-column description: {anchor}")
+                gap = rect["x"] - (action["x"] + action["width"])
+                bottom_delta = (rect["y"] + rect["height"]) - (action["y"] + action["height"])
+                require(copy["x"] + copy["width"] <= figure["x"] + 1 and abs(gap - 16) <= 1 and abs(bottom_delta) <= 1, f"Expand action not aligned to lower-left image corner: {anchor}, gap={gap}, bottom_delta={bottom_delta}")
+                require(action["y"] >= copy["y"] + copy["height"] + 8, f"Expand action overlaps description: {anchor}")
+                if rect["height"] >= copy["height"] + 108:
+                    require(abs((copy["y"] + copy["height"]/2) - (rect["y"] + rect["height"]/2)) <= 2, f"Description not independently centered: {anchor}")
             else:
                 require(copy["y"] + copy["height"] <= figure["y"] + 1 and action["y"] >= figure["y"] + figure["height"] - 1, f"Wrong mobile scheme/action order: {anchor}")
             require(trigger.inner_text().strip() == "Развернуть", "Wrong action label")
