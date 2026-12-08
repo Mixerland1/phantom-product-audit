@@ -368,7 +368,7 @@ try:
                 page.goto(base+"support-consent.html")
                 assert page.locator("h1").count()==1
                 assert "Согласие" in page.locator("h1").inner_text()
-                assert page.locator('main a[href="support.html#contact"]').count()==1
+                assert page.locator('main a[href="support.html#contact"]:not(.support-context-switcher a)').count()==1
                 assert page.locator('nav.support-context-switcher .solutions-switcher-label[href="support.html#contact"]').count()==1
                 assert page.locator('nav.support-context-switcher .solutions-switcher-neighbor--next[href="faq.html"]').count()==1
                 assert page.locator("form").count()==0
