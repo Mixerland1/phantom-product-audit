@@ -830,6 +830,7 @@ def inspect_nav(page, filename: str, width: int):
         require(nav.locator(f'a.solutions-switcher-label[href="{hub}"]').count() == 1, "Context hub link missing")
         if is_documentation:
             require(page.locator(".hero .documentation-kicker").inner_text().strip() == "Документация", "Shared section heading missing")
+            require(page.locator(".documentation-menu h2").count() == 0 and page.locator(".documentation-menu").get_attribute("aria-label") == "Разделы документации", "Sidebar must omit redundant visual heading but retain accessible name")
             require(page.locator(".documentation-menu a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))") == documentation_cycle, "All seven documentation links must be present in the hero")
             require(page.locator(".documentation-menu a[aria-current='page']").get_attribute("href") == filename, "Current documentation page must be highlighted")
             require(nav.locator(".solutions-switcher-label").get_attribute("data-open-site-menu") == "Документация", "Sticky strip must open documentation menu")
