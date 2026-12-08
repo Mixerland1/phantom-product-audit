@@ -843,6 +843,13 @@ def inspect_nav(page, filename: str, width: int):
         expected_section = "Документация" if is_documentation else "Поддержка"
         require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == expected_section if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == expected_section, "Current-section highlight mismatch")
     if filename in {"support.html", "documentation.html"}:
+        require(page.locator("main > .hero.support-hero").evaluate("""el => {
+            const s = getComputedStyle(el);
+            const gradients = [...s.backgroundImage.matchAll(/(?:linear|radial)-gradient\(/g)].length;
+            return s.getPropertyValue('--support-backdrop-revision').trim() === 'corporate-v1'
+                && gradients === (document.documentElement.dataset.theme === 'dark' ? 4 : 5)
+                && s.backgroundImage.includes('132deg') && s.backgroundImage.includes('153deg');
+        }"""), "Corporate background must actually win the CSS cascade in both themes")
         require(page.locator(".support-search-icon svg").count() == 1, "Search magnifier missing")
         require(page.locator(".support-motion-plate").count() == 0, "Removed prisms remain")
         require(page.locator(".support-motion-track").count() == 8 and page.locator(".support-motion-pulse").count() == 8, "Original animated tracks must remain")
