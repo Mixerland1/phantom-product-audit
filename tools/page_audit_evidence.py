@@ -33,6 +33,7 @@ GEOMETRY = """() => {
  redBar:bar?{width:bar.width,height:bar.height,background:bar.backgroundColor}:null,
  images:[...document.images].map(e=>({src:e.getAttribute('src'),alt:e.getAttribute('alt'),loaded:e.complete&&e.naturalWidth>0,natural:[e.naturalWidth,e.naturalHeight],rect:rect(e)})),
  links:[...document.querySelectorAll('a[href]')].map(e=>({href:e.getAttribute('href'),text:(e.innerText||e.getAttribute('aria-label')||'').trim()})),
+ forms:document.querySelectorAll('main form').length,
  details:document.querySelectorAll('main article details').length,
  duplicateIds:[...document.querySelectorAll('[id]')].map(e=>e.id).filter((x,i,a)=>a.indexOf(x)!==i),
  visibleText:document.body.innerText};
