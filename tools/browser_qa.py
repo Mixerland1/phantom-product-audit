@@ -1119,9 +1119,11 @@ def main():
                                     require(page.locator("#types .document-index a").evaluate_all("els=>els.map(e=>e.getAttribute('href'))") == ["#rosseti","#certificates","#software-registration","#licenses","#diplomas","#software-register"], "Document index must preserve original five groups and registry")
                                     require(page.locator("main .hero-facts, main .doc-head, main .status, main .doc-meta, main .doc-kind").count() == 0, "Redundant certificate dates and metadata returned")
                                     require(page.locator("main article.doc").count() == 20, "Expected 19 original PDF cards and one registry card")
-                                    require(page.locator("main article.doc").evaluate_all("es=>es.every(e=>Array.from(e.children).map(c=>c.tagName).join(',')==='H3,P,A')"), "Certificate cards must contain only title, subtitle and document action")
+                                    require(page.locator("main article.doc").evaluate_all("es=>es.every(e=>['H3,P,A','H3,A'].includes(Array.from(e.children).map(c=>c.tagName).join(',')))"), "Certificate cards must contain title, optional source subtitle and document action")
                                     require(page.locator("main article.doc a.doc-link").evaluate_all("es=>es.every(e=>e.getBoundingClientRect().height>=44)"), "Document action too small or hidden")
                                     require(page.locator("#licenses").inner_text().count("07.11.2028") == 1, "Common license deadline duplicated")
+                                    require("Следующая проверка" not in page.locator("#rosseti").inner_text(), "Do not reinterpret source validity deadline")
+                                    require("Соответствие МЦКРС «Фантом» техническим требованиям ПАО «Россети» до 05.09.2029" in " ".join(page.locator("#rosseti article.doc").first.inner_text().split()), "Source validity wording changed")
                                     require(page.locator("#archive .doc-link[href$='.pdf']").is_visible(), "Historical certificate must open directly without an accordion")
                                 if filename == "phantom-home.html":
                                     switcher = page.locator("a.solutions-switcher-label")
