@@ -178,7 +178,7 @@ try:
                     page.locator("#faq-version-documentation .faq-more a").click()
                     page.wait_for_url(base+"support.html#generations")
                     assert page.locator("#generations").is_visible()
-                    assert page.locator(".solutions-switcher-label").inner_text()=="Вся документация"
+                    assert page.locator(".solutions-switcher-label").text_content()=="Вся документация"
                     page.goto(base+"faq.html")
                     for anchor,terms in {
                         "faq-update-version":("тип интерфейсной платы","тип подключённых линий","номер установленной версии"),
@@ -230,14 +230,14 @@ try:
                 page.wait_for_function("""() => document.querySelector('.support-context-switcher .solutions-switcher-neighbor--previous')?.getAttribute('href') === 'support.html' && document.querySelector('.support-context-switcher .solutions-switcher-neighbor--next')?.getAttribute('href') === 'faq.html'""")
                 assert nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="support.html"
                 assert nav.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="faq.html"
-                assert nav.locator(".solutions-switcher-label").inner_text()=="Обращение в поддержку"
+                assert nav.locator(".solutions-switcher-label").text_content()=="Обращение в поддержку"
                 nav.scroll_into_view_if_needed()
                 nav.locator(".solutions-switcher-control").last.click()
                 page.wait_for_url(base+"faq.html")
                 assert page.locator("nav.support-context-switcher").count()==1
-                assert nav.locator(".solutions-switcher-label").inner_text()=="Вопросы и ответы"
-                assert nav.locator(".solutions-switcher-neighbor--previous").inner_text()=="Обращение в поддержку"
-                assert nav.locator(".solutions-switcher-neighbor--next").inner_text()=="Техническая поддержка"
+                assert nav.locator(".solutions-switcher-label").text_content()=="Вопросы и ответы"
+                assert nav.locator(".solutions-switcher-neighbor--previous").text_content()=="Обращение в поддержку"
+                assert nav.locator(".solutions-switcher-neighbor--next").text_content()=="Техническая поддержка"
                 assert nav.locator(".solutions-switcher-label").get_attribute("href")=="faq.html"
                 page.locator("nav.support-context-switcher .solutions-switcher-control").first.click()
                 page.wait_for_url(base+"support.html#contact")
