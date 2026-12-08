@@ -172,6 +172,11 @@ try:
                     assert page.locator(".faq-index-links span").all_text_contents()==["6","5","7","8","7","4","5"]
                     assert page.locator(".faq-index > strong").count()==0
                     assert page.locator("#related h2").text_content()=="Документация"
+                    geometry=page.locator("#related .category-chips").evaluate("""nav=>{const r=nav.getBoundingClientRect();const rows={};for(const a of nav.children){const b=a.getBoundingClientRect();(rows[Math.round(b.top)]??=[]).push({left:b.left,right:b.right,height:b.height});}return {left:r.left,right:r.right,rows:Object.values(rows)};}""")
+                    assert [len(row) for row in geometry["rows"]]==([4,3] if width>900 else [2,2,2,1] if width>420 else [1]*7),geometry
+                    for row in geometry["rows"]:
+                        assert abs(row[0]["left"]-geometry["left"])<2 and abs(row[-1]["right"]-geometry["right"])<2,geometry
+                        assert max(a["height"] for a in row)-min(a["height"] for a in row)<2,geometry
                     assert page.locator("#related .category-chips a").evaluate_all("(els)=>els.map(e=>[e.getAttribute('href'),e.textContent])")==[["support-phantom-cross.html","Phantom Cross"],["support-phantom-active.html","Phantom Active"],["support-phantom-4.html","Phantom 4"],["support-phantom-2.html","Phantom 2"],["support-phantom-ultra.html","Phantom Ultra"],["support-stantsiya-zapisi.html","Станция записи"],["connection-schemes.html","Схемы подключения"]]
                     for question,href,label in (("faq-version-documentation","support.html#generations","Документация"),("faq-operating-systems","support.html#generations","Документация по версиям"),("faq-export-audio","support-phantom-cross.html#user","Руководство пользователя Phantom Cross"),("faq-duplicate-server","phantom-cross.html#duplicate","Дублирование записей"),("faq-warranty","modernization.html#service","Гарантийное и послегарантийное обслуживание")):
                         link=page.locator(f"#{question} .faq-more a[href='{href}']")
