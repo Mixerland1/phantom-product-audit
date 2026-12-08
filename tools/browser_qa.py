@@ -1122,6 +1122,8 @@ def main():
                                     require(page.locator("main article.doc").evaluate_all("es=>es.every(e=>Array.from(e.children).map(c=>c.tagName).join(',')==='H3,P,A')"), "Certificate cards must contain only title, subtitle and document action")
                                     require(page.locator("main article.doc a.doc-link").evaluate_all("es=>es.every(e=>e.getBoundingClientRect().height>=44)"), "Document action too small or hidden")
                                     require(page.locator("#licenses").inner_text().count("07.11.2028") == 1, "Common license deadline duplicated")
+                                    require("Следующая проверка" not in page.locator("#rosseti").inner_text(), "Do not reinterpret source validity deadline")
+                                    require("Соответствие МЦКРС «Фантом» техническим требованиям ПАО «Россети» до 05.09.2029" in " ".join(page.locator("#rosseti article.doc").first.inner_text().split()), "Source validity wording changed")
                                     require(page.locator("#archive .doc-link[href$='.pdf']").is_visible(), "Historical certificate must open directly without an accordion")
                                 if filename == "phantom-home.html":
                                     switcher = page.locator("a.solutions-switcher-label")
