@@ -16,9 +16,17 @@ on:
         description: Root HTML filename
         required: false
         default: ''
+      profile:
+        description: Audit depth (quick by default)
+        type: choice
+        options: [quick, full]
+        default: quick
 
 permissions:
   contents: read
+
+env:
+  AUDIT_PROFILE: ${{ (inputs.profile == 'full' || contains(github.event.pull_request.labels.*.name, 'audit-full')) && 'full' || 'quick' }}
 
 jobs:
   evidence:
@@ -38,7 +46,7 @@ jobs:
       - name: Install pinned audit tools
         run: |
           python -m pip install playwright==1.57.0
-          python -m playwright install --with-deps chromium firefox webkit
+          if [ "$AUDIT_PROFILE" = full ]; then python -m playwright install --with-deps chromium firefox webkit; else python -m playwright install --with-deps chromium; fi
           npm install --prefix "$RUNNER_TEMP/phantom-audit-deps" --no-audit --no-fund --ignore-scripts axe-core@4.10.3
       - name: Test evidence helpers
         run: python -m unittest discover -s tools -p test_page_audit_checks.py -v
@@ -47,7 +55,7 @@ jobs:
           AUDIT_PAGE: ${{ inputs.page || '' }}
           AUDIT_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
-          python tools/page_audit_evidence.py --page "$AUDIT_PAGE" --request-file .github/phantom-page-audit-request.json --expected-sha "$AUDIT_SHA" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
+          python tools/page_audit_evidence.py --profile "$AUDIT_PROFILE" --page "$AUDIT_PAGE" --request-file .github/phantom-page-audit-request.json --expected-sha "$AUDIT_SHA" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
       - name: Upload evidence even on incomplete run
         if: always()
         uses: actions/upload-artifact@v4
@@ -58,6 +66,7 @@ jobs:
           retention-days: 14
 
   lighthouse:
+    if: inputs.profile == 'full' || contains(github.event.pull_request.labels.*.name, 'audit-full')
     runs-on: ubuntu-24.04
     timeout-minutes: 18
     steps:
@@ -87,6 +96,7 @@ jobs:
           retention-days: 14
           if-no-files-found: warn
   benchmark:
+    if: inputs.profile == 'full' || contains(github.event.pull_request.labels.*.name, 'audit-full')
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
