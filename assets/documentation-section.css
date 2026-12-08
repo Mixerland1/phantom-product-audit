@@ -1,0 +1,42 @@
+/* Shared section heading and local material search, without a separate documentation hub. */
+main[data-search-scope="materials"]{--support-field-border:var(--line,#c9d2df);--support-button:#c51634;--support-accent:#a7112c;--support-focus:#22567f}
+html[data-theme=dark] main[data-search-scope="materials"]{--support-accent:#ff879b;--support-focus:#a7d8ff}
+main[data-search-scope="materials"] .documentation-kicker{margin:0 0 12px;color:var(--support-accent);font-size:12px;font-weight:750;letter-spacing:.11em;text-transform:uppercase;line-height:1.35}
+@media(min-width:901px){main[data-search-scope="materials"] > .hero{height:auto;min-height:var(--hero-stage-height,632px);padding-block:24px!important}}
+main[data-search-scope="materials"] .support-search-slot{position:relative;margin:26px 0 0}
+main[data-search-scope="materials"] .support-search-form{display:grid;gap:7px;margin:0}
+main[data-search-scope="materials"] .support-search-form[hidden]{display:grid!important;visibility:hidden}
+main[data-search-scope="materials"] .support-search-form label{font-size:14px;font-weight:700;color:var(--ink)}
+main[data-search-scope="materials"] .support-search-row{display:flex;align-items:stretch;gap:8px;min-width:0}
+main[data-search-scope="materials"] .support-search-row input{min-width:0;width:100%;flex:1;background:var(--paper);color:var(--ink);border:1px solid var(--support-field-border);border-radius:8px;padding:12px 14px;font:inherit;line-height:1.4;min-height:50px}
+main[data-search-scope="materials"] .support-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border:1px solid transparent;border-radius:8px;background:var(--support-button);color:#fff;font:700 15px/1.35 Inter,Arial,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+main[data-search-scope="materials"] .support-button:hover{background:#a7112c}
+main[data-search-scope="materials"] .support-button.secondary{background:var(--paper);color:var(--ink);border-color:var(--line)}
+main[data-search-scope="materials"] .support-button.secondary:hover{background:var(--soft)}
+main[data-search-scope="materials"] .support-search-unavailable{position:absolute;inset:0;display:grid;align-content:center;font-size:14px;color:var(--muted);margin:0}
+main[data-search-scope="materials"] .support-inline{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:14px}
+main[data-search-scope="materials"] .support-inline a,main[data-search-scope="materials"] .support-context-link{display:inline-flex;align-items:center;min-height:44px;color:var(--support-accent);font-weight:650;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+main[data-search-scope="materials"] .support-inline a:hover,main[data-search-scope="materials"] .support-context-link:hover{text-decoration-thickness:2px}
+main[data-search-scope="materials"] .support-results-head{display:flex;justify-content:space-between;align-items:start;gap:12px;flex-wrap:wrap}
+main[data-search-scope="materials"] #support-results-heading:focus{outline:none}
+main[data-search-scope="materials"] #support-results-heading:focus-visible{outline:3px solid var(--support-focus)}
+main[data-search-scope="materials"] #support-results-status{margin:6px 0 0;color:var(--muted);font-size:15px}
+main[data-search-scope="materials"] .support-result-group{margin-top:24px}
+main[data-search-scope="materials"] .support-result-title{margin:0 0 7px;color:var(--ink);font-size:19px}
+main[data-search-scope="materials"] .support-result-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+main[data-search-scope="materials"] .support-result-item{padding:12px 0;border-bottom:1px solid var(--line);min-width:0}
+main[data-search-scope="materials"] .support-result-link{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-size:16px;font-weight:700;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+main[data-search-scope="materials"] .support-result-link:hover{color:var(--support-accent)}
+main[data-search-scope="materials"] .support-result-meta{margin:0 0 5px;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+main[data-search-scope="materials"] .support-result-item .support-context-link{font-size:13px;min-height:44px}
+main[data-search-scope="materials"] .support-search-slot{max-width:620px;margin-top:18px}
+main[data-search-scope="materials"] .support-search-field{position:relative;display:flex;flex:1;min-width:0}
+main[data-search-scope="materials"] .support-search-field input{padding-left:42px}
+main[data-search-scope="materials"] .support-search-icon{position:absolute;left:13px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--muted)}
+main[data-search-scope="materials"] .support-search-icon svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+main[data-search-scope="materials"] .support-visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+main[data-search-scope="materials"] #support-search-results{padding:36px 0;background:var(--paper);scroll-margin-top:calc(var(--site-header-height,64px) + var(--support-strip-height,60px) + 18px)}
+main[data-search-scope="materials"] #support-search-results[hidden],main[data-search-scope="materials"] .support-search-unavailable[hidden]{display:none!important}
+main[data-search-scope="materials"] #support-results-heading{margin:0}
+main[data-search-scope="materials"] :is(.support-button,.support-search-row input,.support-result-link,.support-context-link):focus-visible{outline:2px solid var(--support-focus);outline-offset:3px}
+@media(max-width:600px){main[data-search-scope="materials"] .support-search-row input{font-size:16px;padding-right:8px}main[data-search-scope="materials"] .support-button{padding-inline:12px}}

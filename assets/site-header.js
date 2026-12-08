@@ -37,7 +37,6 @@
     modernization:page('modernization.html','modernization.html','modernization.html'),
     training:page('training.html','training.html','training.html'),
     support:page('support.html','support.html','support.html'),
-    documentation:page('documentation.html','documentation.html','documentation.html'),
     company:page('company.html','company.html','company.html'),
     contacts:page('contacts.html','contacts.html','contacts.html'),
     clients:page('clients.html','clients.html','clients.html'),
@@ -135,7 +134,7 @@
   const publicationItems=[{label:'Новости',href:paths.news},{label:'Статьи',href:paths.articles}];
   const contactLink=`<a href="${paths.contacts}"${isContactsPage?' aria-current="page"':''}>Контакты</a>`;
   const isSupportHub=/\/support\.html$/.test(pathname);
-  const isDocumentationChild=/\/(?:documentation|support-phantom-(?:cross|active|4|2|ultra)|support-stantsiya-zapisi|connection-schemes)\.html$/.test(pathname);
+  const isDocumentationChild=/\/(?:support-phantom-(?:cross|active|4|2|ultra)|support-stantsiya-zapisi|connection-schemes)\.html$/.test(pathname);
   const isSupportChild=/\/(?:support-consent|faq|modernization|training)\.html$/.test(pathname);
   const documentationItems=[
     {label:'Phantom Cross',href:'support-phantom-cross.html'},
@@ -152,8 +151,8 @@
     {label:'Комплексная модернизация',href:paths.modernization},
     {label:'Обучение',href:paths.training}
   ];
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Документация',documentationItems,paths.documentation,'Вся документация',true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${desktopMenu('Публикации',publicationItems,null,null,true,null,true)}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Документация',documentationItems,paths.documentation,'Вся документация')}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${mobileMenu('Публикации',publicationItems,null,null)}${contactLink}`;
+  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Документация',documentationItems,null,null,true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${desktopMenu('Публикации',publicationItems,null,null,true,null,true)}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Документация',documentationItems,null,null)}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${mobileMenu('Публикации',publicationItems,null,null)}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';
@@ -199,7 +198,21 @@
     renderTheme();
   });
   renderTheme();
+  const openSiteGroup=label=>{
+    const narrow=window.matchMedia('(max-width:1080px)').matches;
+    const groups=[...header.querySelectorAll(narrow?'.site-mobile-group':'.site-menu')];
+    const group=groups.find(g=>g.querySelector('summary')?.textContent.trim()===label);
+    if(!group)return false;
+    groups.forEach(g=>{if(g!==group)g.removeAttribute('open')});
+    if(narrow)mobile?.setAttribute('open','');
+    group.setAttribute('open','');
+    group.querySelector('summary')?.focus({preventScroll:true});
+    return true;
+  };
+  if(location.hash==='#documentation-menu')openSiteGroup('Документация');
   document.addEventListener('click',event=>{
+    const opener=event.target.closest?.('[data-open-site-menu]');
+    if(opener&&!event.defaultPrevented&&event.button===0&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey&&openSiteGroup(opener.dataset.openSiteMenu)){event.preventDefault();return;}
     if(mobile&&!mobile.contains(event.target))mobile.removeAttribute('open');
     header.querySelectorAll('.site-menu[open]').forEach(menu=>{if(!menu.contains(event.target))menu.removeAttribute('open')});
   });

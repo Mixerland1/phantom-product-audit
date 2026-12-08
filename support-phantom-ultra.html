@@ -63,24 +63,40 @@ html[data-theme="dark"] .hero{background:linear-gradient(120deg,#17283d,#20334b 
 @media(max-width:900px){.hero-in,.request{grid-template-columns:1fr}.hero{padding:48px 0}.section{padding:55px 0}}
 @media(max-width:650px){.wrap{width:min(calc(100% - 32px),var(--max))}.docs-grid{grid-template-columns:1fr}.support-meta{padding:17px}.support-meta div{grid-template-columns:85px 1fr;gap:10px}.request{padding:22px}.doc-card{padding:20px}}
 </style>
+<link rel="stylesheet" href="assets/documentation-section.css?v=20261208-1">
 </head>
 <body>
 <header class="header" aria-label="Навигация сайта"></header>
-<main id="top">
+<main id="top" data-search-scope="materials">
 <section class="hero">
 <div class="wrap hero-in">
 <div>
-<h1>Phantom Ultra</h1>
+<p class="documentation-kicker">Документация</p><h1>Phantom Ultra</h1>
 <p class="hero-subtitle">Документация и&nbsp;служебные материалы</p>
-<p class="lead">Технические документы для&nbsp;эксплуатации и&nbsp;настройки Phantom Ultra.</p>
+<p class="lead">Технические документы для&nbsp;эксплуатации и&nbsp;настройки Phantom Ultra.</p><div class="support-search-slot documentation-search"><form class="support-search-form" id="support-search-form" role="search" hidden>
+          <label class="support-visually-hidden" for="support-search-query">Поиск по материалам</label>
+          <div class="support-search-row">
+            <div class="support-search-field"><span class="support-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></span><input id="support-search-query" type="search" placeholder="Поиск по материалам" maxlength="120" required autocomplete="off"></div>
+            <button type="submit" class="support-button">Найти</button>
+          </div>
+        </form><p id="support-search-unavailable" class="support-search-unavailable" hidden>Поиск недоступен. <a href="support-phantom-cross.html#documentation-menu" data-open-site-menu="Документация">Выбрать документацию</a>.</p></div>
 <div class="hero-actions"><a class="button" href="#documents">Открыть документы</a><a class="button button--ghost" href="phantom-ultra.html">О&nbsp;Phantom Ultra</a></div>
 </div>
 <aside class="support-meta" aria-label="Сведения о разделе"><dl>
-<div><dt>Раздел</dt><dd>Техническая поддержка</dd></div>
+<div><dt>Раздел</dt><dd>Документация</dd></div>
 <div><dt>Продукт</dt><dd>Phantom Ultra</dd></div>
 <div><dt>Материалы</dt><dd>Руководство и&nbsp;инструкция Location Manager</dd></div>
 </dl></aside>
 </div></section>
+<section class="support-section white" id="support-search-results" aria-labelledby="support-results-heading" hidden>
+    <div class="wrap">
+      <div class="support-results-head">
+        <div><h2 id="support-results-heading" tabindex="-1">Результаты поиска</h2><p id="support-results-status" role="status" aria-live="polite"></p></div>
+        <button type="button" class="support-button secondary" id="support-search-clear">Сбросить поиск</button>
+      </div>
+      <div id="support-results-list"></div>
+    </div>
+  </section>
 <section class="section white" id="documents">
 <div class="wrap">
 <h2>Документация</h2>
@@ -127,6 +143,7 @@ html[data-theme="dark"] .hero{background:linear-gradient(120deg,#17283d,#20334b 
 </div></div></section>
 </main>
 <footer class="footer" aria-label="Контакты компании"></footer>
-<script src="assets/footer-next.js?v=20261208-docs-support-split"></script>
-<script src="assets/site-header.js?v=20261208-docs-support-split"></script>
+<script src="assets/footer-next.js?v=20261208-docs-direct"></script>
+<script src="assets/site-header.js?v=20261208-docs-direct"></script>
+<script src="assets/support-search.js?v=20261208-docs-direct" defer></script>
 </body></html>
