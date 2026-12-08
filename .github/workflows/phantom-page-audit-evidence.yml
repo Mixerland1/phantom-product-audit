@@ -1,6 +1,7 @@
 name: Phantom targeted page audit evidence
 on:
   pull_request:
+    types: [opened, synchronize, reopened, labeled]
     branches: [main]
     paths:
       - 'tools/page_audit_evidence.py'
