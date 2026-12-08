@@ -44,11 +44,11 @@
    else{stage.scrollLeft=0;stage.scrollTop=0;}
  }
  function open(link){
-   const figure=link.closest("figure"),preview=figure.querySelector(".scheme-image");
-   opener=figure.querySelector(".scheme-fullsize");
+   const card=link.closest(".scheme-card"),preview=card.querySelector(".scheme-image");
+   opener=card.querySelector(".scheme-fullsize");
    previewWidth=preview.getBoundingClientRect().width;
    scrollYBefore=window.scrollY;scrollXBefore=window.scrollX;
-   title.textContent=figure.closest("section").querySelector("h2").textContent;
+   title.textContent=card.closest("section").querySelector("h2").textContent;
    image=document.createElement("img");image.className="scheme-viewer-image";image.width=1448;image.height=1086;image.alt=preview.alt;image.src=link.href;canvas.replaceChildren(image);
    dialog.showModal();document.documentElement.classList.add("scheme-viewer-open");
    fit=measure();resize(Math.max(fit,Math.ceil(previewWidth*1.15)),false);
