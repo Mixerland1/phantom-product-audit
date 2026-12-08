@@ -18,10 +18,10 @@ from urllib.parse import unquote, urlsplit
 
 ROOT=Path(__file__).resolve().parents[1]
 REPORT=ROOT/"docs/PHANTOM_FINAL_MIGRATION_46.json"
-EXPECTED="""atom-energy.html stantsiya-zapisi.html industrial.html government.html financial.html commercial.html auto-dealers.html phantom-micro.html phantom-boards.html phantom-active.html ip-telephony.html phantom-catalog.html connection-schemes.html personal-solutions.html modernization.html training.html telephone-recording.html dispatcher-recording.html pultex.html phantom-cross.html phantom-monitoring.html phantom-asr.html support.html documentation.html company.html news.html certificates.html clients.html partners.html history.html rewards.html requisites.html articles.html services.html reviews.html faq.html support-phantom-cross.html support-phantom-active.html support-phantom-4.html support-phantom-2.html support-phantom-ultra.html support-stantsiya-zapisi.html solutions.html privacy-policy.html cookie-policy.html contacts.html""".split()
+EXPECTED="""atom-energy.html stantsiya-zapisi.html industrial.html government.html financial.html commercial.html auto-dealers.html phantom-micro.html phantom-boards.html phantom-active.html ip-telephony.html phantom-catalog.html connection-schemes.html personal-solutions.html modernization.html training.html telephone-recording.html dispatcher-recording.html pultex.html phantom-cross.html phantom-monitoring.html phantom-asr.html support.html documentation.html company.html news.html certificates.html clients.html partners.html history.html rewards.html requisites.html articles.html reviews.html faq.html support-phantom-cross.html support-phantom-active.html support-phantom-4.html support-phantom-2.html support-phantom-ultra.html support-stantsiya-zapisi.html solutions.html privacy-policy.html cookie-policy.html contacts.html""".split()
 UNWANTED="""scheme-ip-traffic.html scheme-tricom-gip.html scheme-minicom.html scheme-mixed-protocols.html phantom-pc.html phantom-pro.html vacancies.html faq-general.html faq-install.html faq-functions.html faq-commercial.html""".split()
 LEGACY=re.compile(r"^0[6-9]_.*\.html$",re.I)
-REDIRECTS={"attestation-fsk-ees.html":"certificates.html#rosseti"}
+REDIRECTS={"attestation-fsk-ees.html":"certificates.html#rosseti", "services.html":"support.html#maintenance"}
 
 class Page(HTMLParser):
     def __init__(self):
@@ -135,8 +135,8 @@ def run():
         if not re.search(r'class="solutions-switcher-label" href="solutions.html"',raw):
             finding("all_solutions_link","phantom-home.html","Not linked to local solutions hub")
     for file,links in {
-        "assets/site-header.js":["solutions.html","phantom-catalog.html","support.html","company.html","services.html","news.html","privacy-policy.html","cookie-policy.html"],
-        "assets/footer-next.js":["solutions.html","phantom-catalog.html","support.html","company.html","services.html","news.html","privacy-policy.html","cookie-policy.html"],
+        "assets/site-header.js":["solutions.html","phantom-catalog.html","support.html","company.html","personal-solutions.html","modernization.html","training.html","news.html","articles.html","privacy-policy.html","cookie-policy.html"],
+        "assets/footer-next.js":["solutions.html","phantom-catalog.html","support.html","company.html","personal-solutions.html","modernization.html","training.html","news.html","articles.html","privacy-policy.html","cookie-policy.html"],
     }.items():
         contents=(ROOT/file).read_text(encoding="utf-8")
         for link in links:

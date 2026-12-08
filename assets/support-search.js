@@ -89,7 +89,7 @@ fetch("assets/support/search-index.json?v=20261208-cert47-routes",{credentials:"
      const parts=await Promise.all(Array.from({length:manifest.parts},(_,i)=>fetchIndex("assets/support/site-search-index-"+(i+1)+".json?v=20261208-docs-support-split")));
      if(parts.some(p=>p.schema!==1||!Array.isArray(p.items)))throw Error("Site index shard");
      const items=parts.flatMap(p=>p.items);
-     if(items.length!==manifest.count||new Set(items.map(x=>x.href)).size!==items.length||!items.every(x=>x.kind==="page"&&typeof x.title==="string"&&x.title.trim()&&typeof x.searchText==="string"&&/^[a-z0-9-]+\.html$/.test(x.href)&&!["migration-progress.html","attestation-fsk-ees.html"].includes(x.href)))throw Error("Site index validation");
+     if(items.length!==manifest.count||new Set(items.map(x=>x.href)).size!==items.length||!items.every(x=>x.kind==="page"&&typeof x.title==="string"&&x.title.trim()&&typeof x.searchText==="string"&&/^[a-z0-9-]+\.html$/.test(x.href)&&!["migration-progress.html","attestation-fsk-ees.html","services.html"].includes(x.href)))throw Error("Site index validation");
      return items;
    }).catch(e=>{sitePromise=null;throw e}));
    form.addEventListener("submit",async event=>{
