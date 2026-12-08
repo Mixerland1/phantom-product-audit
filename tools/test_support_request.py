@@ -104,8 +104,9 @@ try:
                 assert page.locator(".support-hero-motion").count()==1
                 assert page.locator(".support-motion-toggle").is_hidden()
                 assert page.locator(".support-hero").get_attribute("data-motion-active") is None
-                assert page.locator(".support-motion-pulse, .support-motion-plate, .support-motion-nodes").count()==0
-                assert page.locator(".support-motion-halo").evaluate("e=>getComputedStyle(e).animationName")=="none"
+                assert page.locator(".support-motion-pulse").count()==8
+                assert page.locator(".support-motion-pulse").first.is_hidden()
+                assert page.locator(".support-motion-plate").count()==0
                 assert page.locator(".support-hero-contacts a").count()==2
                 assert page.locator(".site-consultation").count()==0
                 assert page.locator(".support-formats").count()==0
@@ -413,22 +414,22 @@ try:
                 page.goto(base+"support.html")
                 hero=page.locator(".support-hero")
                 toggle=hero.locator(".support-motion-toggle")
-                pulse=hero.locator(".support-motion-halo")
+                pulse=hero.locator(".support-motion-pulse").first
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
                 assert toggle.is_visible() and toggle.get_attribute("aria-pressed")=="false"
                 assert hero.locator(".support-motion-track").count()==8
-                assert hero.locator(".support-motion-pulse, .support-motion-plate, .support-motion-nodes").count()==0
-                geometry=hero.locator(".support-motion-track").evaluate_all("els=>els.map(e=>e.getAttribute('d'))")
-                assert len(set(geometry))==8
-                page.goto(base+"documentation.html")
-                assert hero.locator(".support-motion-track").evaluate_all("els=>els.map(e=>e.getAttribute('d'))")==geometry
-                assert hero.locator(".support-motion-plate, .support-motion-pulse, .support-motion-nodes").count()==0
-                page.screenshot(path=str(OUT/f"documentation-hero-{width}-{theme}.png"))
-                page.goto(base+"support.html")
-                page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
+                assert hero.locator(".support-motion-pulse").count()==8
+                assert hero.locator(".support-motion-plate").count()==0
+                assert hero.locator(".support-motion-nodes").count()==1
+                geometry=hero.locator(".support-hero-motion").evaluate("""el => {
+                    const tracks=[...el.querySelectorAll('.support-motion-track')];
+                    const pulses=[...el.querySelectorAll('.support-motion-pulse')];
+                    return tracks.every((track,i)=>track.getAttribute('d')===pulses[i].getAttribute('d') && Math.abs(track.getTotalLength()-pulses[i].getTotalLength())<.01);
+                }""")
+                assert geometry
                 bounds=hero.bounding_box()
-                phase=pulse.evaluate("el=>getComputedStyle(el).transform")
-                page.wait_for_function("(old) => getComputedStyle(document.querySelector('.support-motion-halo')).transform!==old",arg=phase)
+                phase=pulse.evaluate("el=>getComputedStyle(el).strokeDashoffset")
+                page.wait_for_function("(old) => getComputedStyle(document.querySelector('.support-motion-pulse')).strokeDashoffset!==old",arg=phase)
                 # Compare the first hero position over a live animation interval.
                 later=hero.bounding_box()
                 assert all(abs(bounds[key]-later[key])<.5 for key in ("x","y","width","height"))
@@ -449,10 +450,10 @@ try:
                     await animation.ready;
                     await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
                     if(animation.pending || animation.playState!=='paused') throw new Error('Pause not committed');
-                    return {phase:getComputedStyle(el).transform,time:animation.currentTime};
+                    return {phase:getComputedStyle(el).strokeDashoffset,time:animation.currentTime};
                 }""")
                 page.wait_for_timeout(150)
-                assert pulse.evaluate("""el=>({phase:getComputedStyle(el).transform,time:el.getAnimations()[0].currentTime})""")==frozen
+                assert pulse.evaluate("""el=>({phase:getComputedStyle(el).strokeDashoffset,time:el.getAnimations()[0].currentTime})""")==frozen
                 toggle.click()
                 assert toggle.get_attribute("aria-pressed")=="false"
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
@@ -463,7 +464,14 @@ try:
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
                 page.emulate_media(reduced_motion="reduce")
                 page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                assert toggle.is_hidden() and pulse.evaluate("el=>getComputedStyle(el).animationName")=="none"
+                assert toggle.is_hidden() and pulse.is_hidden()
+                page.goto(base+"documentation.html")
+                assert hero.locator(".support-motion-track").count()==8
+                assert hero.locator(".support-motion-pulse").count()==8
+                assert hero.locator(".support-motion-plate").count()==0
+                page.emulate_media(reduced_motion="no-preference")
+                page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
+                page.screenshot(path=str(OUT/f"documentation-hero-{width}-{theme}.png"))
                 assert not errors,errors
                 ctx.close()
                 print(f"PASS support hero motion {width} {theme}",flush=True)

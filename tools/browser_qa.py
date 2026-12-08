@@ -852,7 +852,8 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == expected_section if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == expected_section, "Current-section highlight mismatch")
     if filename in {"support.html", "documentation.html"}:
         require(page.locator(".support-search-icon svg").count() == 1, "Search magnifier missing")
-        require(page.locator(".support-motion-plate, .support-motion-pulse, .support-motion-nodes").count() == 0, "Removed hero decorations remain")
+        require(page.locator(".support-motion-plate").count() == 0, "Removed prisms remain")
+        require(page.locator(".support-motion-track").count() == 8 and page.locator(".support-motion-pulse").count() == 8, "Original animated tracks must remain")
         require(page.locator("#support-search-query").get_attribute("placeholder") == ("Поиск по материалам" if filename == "documentation.html" else "Поиск по сайту"), "Search scope placeholder mismatch")
         require(page.locator("#support-request-form").count() == (1 if filename == "support.html" else 0), "Support form must remain only on support")
         require(page.locator(".support-product").count() == (6 if filename == "documentation.html" else 0), "Product documentation catalog must remain only on documentation")

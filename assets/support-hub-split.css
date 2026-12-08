@@ -1,4 +1,4 @@
-/* Two hubs: one restrained corporate backdrop, existing static track geometry. */
+/* Two hubs: one restrained corporate backdrop, existing animated track geometry. */
 main.support-hub > .hero.support-hero {
   background:
     linear-gradient(90deg,rgba(251,253,255,.98) 0%,rgba(241,248,255,.92) 36%,rgba(230,241,251,.35) 70%,rgba(210,228,244,.1) 100%),
