@@ -551,6 +551,15 @@ def inspect_nav(page, filename: str, width: int):
                      "phantom-ultra.html"]:
             require(page.locator(f'.product-image[href="{href}"]').count() == 1,
                     f"Catalog model card missing route {href}")
+        require(page.locator("#comparison table tbody tr").count() == 5, "Catalog comparison must preserve five original models")
+        require(page.locator("#boards .small-card").count() == 3, "Catalog must list three board families")
+        require(page.locator("#platform .small-card").count() == 4, "Catalog must list four Phantom software products")
+        require(page.locator("#dispatcher-recording .small-card").count() == 3, "Catalog must list three specialized products")
+        expected_catalog = ["", "telephone-recording", "comparison", "boards", "platform", "dispatcher-recording", "site-consultation"]
+        require(page.locator("main > section:not([hidden])").evaluate_all("(els) => els.map(el => el.id)") == expected_catalog, "Catalog should contain only product groups and consultation")
+        require(page.locator(".catalog-jump a").count() == 5, "Catalog section links missing")
+        for href in ["phantom-cross.html", "phantom-active.html", "phantom-monitoring.html", "phantom-asr.html", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"]:
+            require(page.locator(f'main .small-card a[href="{href}"]').count() == 1, f"Catalog route missing: {href}")
     if filename == "support-phantom-cross.html":
         require(page.locator("main .doc-card a.doc-open").count() == 3, "Cross manual count changed")
         require(page.locator("#user .doc-date").inner_text().replace("\xa0", " ").endswith("28.07.2026"), "Cross user guide edition missing")
