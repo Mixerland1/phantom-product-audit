@@ -112,6 +112,7 @@
     return `<details class="site-mobile-group"><summary>${label}<i aria-hidden="true"></i></summary><div${groups?' class="site-mobile-grouped"':''}>${groups?groupedCards(groups):cards(list)}${allHref?`<a class="site-mobile-all" href="${allHref}">${allLabel}</a>`:''}</div></details>`;
   };
   const companyItems=[
+    {label:'О компании',href:paths.company},
     {label:'История МДИС',href:paths.history},
     {label:'Наши клиенты',href:paths.clients},
     {label:'Отзывы клиентов',href:'reviews.html'},
@@ -150,8 +151,8 @@
     {label:'Комплексная модернизация',href:paths.modernization},
     {label:'Обучение',href:paths.training}
   ];
-  const desktopNav=`${desktopMenu('Решения',solutions,null,null,false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Документация',documentationItems,null,null,true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${desktopMenu('Публикации',publicationItems,null,null,true,null,true)}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,null,null,solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Документация',documentationItems,null,null)}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${mobileMenu('Публикации',publicationItems,null,null)}${contactLink}`;
+  const desktopNav=`${desktopMenu('Решения',solutions,null,null,false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Документация',documentationItems,null,null,true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,null,null,true)}${desktopMenu('Публикации',publicationItems,null,null,true,null,true)}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,null,null,solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Документация',documentationItems,null,null)}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,null,null)}${mobileMenu('Публикации',publicationItems,null,null)}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';

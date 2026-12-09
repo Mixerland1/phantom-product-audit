@@ -416,7 +416,8 @@ def inspect_nav(page, filename: str, width: int):
                 require(actual == ["news.html", "articles.html"], f"Publication routes: {actual}")
             if label == "Компания":
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
-                require(actual == ["history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
+                require(actual == ["company.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
+                require(group.locator(".site-menu-all, .site-mobile-all").count() == 0, "Company must have no separate menu footer")
             box = group.locator(".site-menu-panel").bounding_box()
             if box:
                 require(box["x"] >= -3 and box["x"] + box["width"] <= width + 3,
@@ -473,7 +474,8 @@ def inspect_nav(page, filename: str, width: int):
                 require(actual == ["news.html", "articles.html"], f"Publication routes: {actual}")
             if label == "Компания":
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
-                require(actual == ["history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
+                require(actual == ["company.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
+                require(group.locator(".site-menu-all, .site-mobile-all").count() == 0, "Company must have no separate menu footer")
             group.locator("summary").click()
     solution_cycle = ["atom-energy.html","electroenergetika.html","industrial.html","commercial.html","aviation-transport.html","government.html","financial.html","auto-dealers.html","telephone-recording.html","dispatcher-recording.html","ip-telephony.html","selective-recording.html","index.html","personal-solutions.html"]
     if filename in solution_cycle or filename == "phantom-home.html":
@@ -717,9 +719,15 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("main > section.site-consultation").count() == 1, "FAQ must use the shared engineer consultation")
         require(page.locator("#request").count() == 1, "FAQ legacy request anchor lost")
         require(page.locator("#request h2, #request .request-action").count() == 0, "Former FAQ request still present")
-    if filename in {"company.html", "clients.html", "requisites.html", "partners.html", "rewards.html", "history.html"}:
-        require(page.locator('.solutions-switcher-label[href="company.html"]').count() == 1,
-                "Company cycle link missing")
+    company_cycle = ["company.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"]
+    company_labels = ["О компании", "История МДИС", "Наши клиенты", "Отзывы клиентов", "Партнёры", "Награды", "Сертификаты и лицензии", "Реквизиты"]
+    if filename in company_cycle:
+        pos = company_cycle.index(filename)
+        strip = page.locator("nav.solutions-switcher")
+        center = strip.locator(".solutions-switcher-label")
+        require(center.count() == 1 and center.get_attribute("href") == filename and center.inner_text().strip() == company_labels[pos], "Company strip current page mismatch")
+        require(strip.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == company_cycle[(pos-1)%len(company_cycle)], "Company previous item mismatch")
+        require(strip.locator(".solutions-switcher-neighbor--next").get_attribute("href") == company_cycle[(pos+1)%len(company_cycle)], "Company next item mismatch")
     if filename == "news.html":
         require(page.locator('a[href="articles.html"]').count() >= 1, "News lack articles link")
         require(page.locator('.solutions-switcher-label[href="#updates"]').count() == 1,
@@ -870,8 +878,6 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('a[href^="assets/awards/"][type="application/pdf"]').count() == 5,
                 "Five local award documents missing")
     if filename == "reviews.html":
-        require(page.locator('.solutions-switcher-label[href="company.html"]').count() == 1,
-                "Reviews company navigation missing")
         require(page.locator('a[href^="assets/reviews/"]').count() == 6,
                 "Six local customer letter scans missing")
     if filename == "articles.html":
