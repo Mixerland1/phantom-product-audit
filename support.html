@@ -131,18 +131,18 @@ html[data-theme="dark"] .support-hub .support-hero-motion{--network-track:#77b7e
 .support-hub .support-hero[data-motion-active] :is(.support-motion-halo,.support-motion-pulse,.support-motion-plate){animation-play-state:running}
 .support-hub .support-hero:not([data-motion-ready]) .support-motion-pulse{visibility:hidden}
 .support-hub .support-hero .hero-in{position:relative;z-index:1}
-.support-hub .support-motion-toggle{position:absolute;z-index:2;right:max(12px,calc((100% - var(--max))/2));bottom:7px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--muted);cursor:pointer;opacity:.86}
-.support-hub .support-motion-toggle:hover,.support-hub .support-motion-toggle:focus-visible{opacity:1;color:var(--ink)}
-.support-hub .support-motion-toggle svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.support-hub .support-motion-toggle .motion-play{display:none}
-.support-hub .support-motion-toggle[aria-pressed="true"] .motion-play{display:block}
-.support-hub .support-motion-toggle[aria-pressed="true"] .motion-pause{display:none}
+
+
+
+
+
+
 @keyframes support-network-signal{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
 @keyframes support-network-halo{from{transform:translate3d(-2%,0,0) scale(.98)}to{transform:translate3d(3%,-2%,0) scale(1.05)}}
 @keyframes support-network-plate{from{transform:translate3d(-7px,5px,0)}to{transform:translate3d(9px,-7px,0)}}
 @media(max-width:900px){.support-hub .support-hero-motion{opacity:.72;mask-image:linear-gradient(90deg,rgba(0,0,0,.18),rgba(0,0,0,.72))}.support-hub .support-motion-plate{animation:none}}
-@media(max-width:600px){.support-hub .support-hero-motion{opacity:.54}.support-hub .support-motion-toggle{width:30px;height:30px;right:9px;bottom:4px}}
-@media(prefers-reduced-motion:reduce){.support-hub .support-motion-halo,.support-hub .support-motion-plate{animation:none!important}.support-hub .support-motion-pulse,.support-hub .support-motion-toggle{display:none!important}}
+@media(max-width:600px){.support-hub .support-hero-motion{opacity:.54}}
+@media(prefers-reduced-motion:reduce){.support-hub .support-motion-halo,.support-hub .support-motion-plate{animation:none!important}.support-hub .support-motion-pulse{display:none!important}}
 
 </style><link rel="stylesheet" href="assets/support-hub-split.css?v=20261209-node-ripples"><link rel="stylesheet" href="assets/document-file-cards.css?v=20261209-brochure-versions">
 </head><body><header class="header"></header><main class="support-hub" data-search-scope="site">
@@ -195,10 +195,7 @@ html[data-theme="dark"] .support-hub .support-hero-motion{--network-track:#77b7e
         </g>
       </svg>
     </div>
-    <button class="support-motion-toggle" type="button" aria-label="Пауза анимации фона" aria-pressed="false" title="Приостановить анимацию фона" hidden>
-      <svg class="motion-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5v14M15 5v14"/></svg>
-      <svg class="motion-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 5 11 7-11 7z"/></svg>
-    </button>
+    
     <div class="wrap hero-in">
       <div class="support-hero-copy">
         <h1>Техническая поддержка</h1>
@@ -319,5 +316,5 @@ html[data-theme="dark"] .support-hub .support-hero-motion{--network-track:#77b7e
 <script src="assets/support-search.js?v=20261209-brochure-versions" defer></script>
 <script>(function(){const routes={"generations":"support-phantom-cross.html#documentation-menu","other-docs":"support-phantom-cross.html#documentation-menu","cross-docs":"support-phantom-cross.html","phantom-4":"support-phantom-4.html","phantom-active":"support-phantom-active.html","phantom-2":"support-phantom-2.html","phantom-ultra":"support-phantom-ultra.html","station-recording":"support-stantsiya-zapisi.html","schemes":"connection-schemes.html"};function redirect(){const id=location.hash.slice(1);if(Object.prototype.hasOwnProperty.call(routes,id))location.replace(routes[id])}redirect();window.addEventListener("hashchange",redirect)})();</script>
 <script src="assets/support-request.js?v=20261206-support-fix1" defer></script>
-<script src="assets/support-hero-motion.js?v=20261209-optional-control" defer></script>
+<script src="assets/support-hero-motion.js?v=20261209-no-motion-control" defer></script>
 </body></html>

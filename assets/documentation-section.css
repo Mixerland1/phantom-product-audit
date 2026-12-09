@@ -58,18 +58,18 @@ html[data-theme="dark"] .support-hub .support-hero-motion{--network-track:#77b7e
 .support-hub .support-hero[data-motion-active] :is(.support-motion-halo,.support-motion-pulse,.support-motion-plate){animation-play-state:running}
 .support-hub .support-hero:not([data-motion-ready]) .support-motion-pulse{visibility:hidden}
 .support-hub .support-hero .hero-in{position:relative;z-index:1}
-.support-hub .support-motion-toggle{position:absolute;z-index:2;right:max(12px,calc((100% - var(--max))/2));bottom:7px;display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--muted);cursor:pointer;opacity:.86}
-.support-hub .support-motion-toggle:hover,.support-hub .support-motion-toggle:focus-visible{opacity:1;color:var(--ink)}
-.support-hub .support-motion-toggle svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.support-hub .support-motion-toggle .motion-play{display:none}
-.support-hub .support-motion-toggle[aria-pressed="true"] .motion-play{display:block}
-.support-hub .support-motion-toggle[aria-pressed="true"] .motion-pause{display:none}
+
+
+
+
+
+
 @keyframes support-network-signal{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
 @keyframes support-network-halo{from{transform:translate3d(-2%,0,0) scale(.98)}to{transform:translate3d(3%,-2%,0) scale(1.05)}}
 @keyframes support-network-plate{from{transform:translate3d(-7px,5px,0)}to{transform:translate3d(9px,-7px,0)}}
 @media(max-width:900px){.support-hub .support-hero-motion{opacity:.72;mask-image:linear-gradient(90deg,rgba(0,0,0,.18),rgba(0,0,0,.72))}.support-hub .support-motion-plate{animation:none}}
-@media(max-width:600px){.support-hub .support-hero-motion{opacity:.54}.support-hub .support-motion-toggle{width:30px;height:30px;right:9px;bottom:4px}}
-@media(prefers-reduced-motion:reduce){.support-hub .support-motion-halo,.support-hub .support-motion-plate{animation:none!important}.support-hub .support-motion-pulse,.support-hub .support-motion-toggle{display:none!important}}
+@media(max-width:600px){.support-hub .support-hero-motion{opacity:.54}}
+@media(prefers-reduced-motion:reduce){.support-hub .support-motion-halo,.support-hub .support-motion-plate{animation:none!important}.support-hub .support-motion-pulse{display:none!important}}
 
 
 .support-hub .support-hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px}
