@@ -273,6 +273,34 @@ try:
                     assert page.locator(".support-motion-toggle").count()==0
                     assert page.locator(".documentation-menu a[aria-current='page']").get_attribute("href")==doc_page
                     assert page.locator(".documentation-kicker").text_content()=="Документация"
+                # Both original video links must open the same clean modal, also from search.
+                # External media is deliberately blocked by guard; this is UI QA, not playback QA.
+                for video_page in ("support-phantom-4.html","support-phantom-2.html"):
+                    page.goto(base+video_page)
+                    video_link=page.locator("main a[data-document-video]")
+                    assert video_link.count()==1
+                    video_href=video_link.get_attribute("href")
+                    video_link.click()
+                    dialog=page.locator("dialog.document-video-dialog")
+                    assert dialog.is_visible()
+                    assert dialog.locator("a").count()==0
+                    player=dialog.locator("video")
+                    assert player.get_attribute("src")==video_href
+                    assert player.evaluate("e=>e.controls && !e.autoplay")
+                    page.keyboard.press("Escape")
+                    dialog.wait_for(state="hidden")
+                    page.wait_for_function("() => !document.querySelector('.document-video-player')?.hasAttribute('src')")
+                    page.locator("#support-search-query").fill("Видеоинструкция")
+                    page.locator("#support-search-query").press("Enter")
+                    result=page.locator(f'#support-results-list a[href="{video_href}"]')
+                    result.wait_for(state="visible")
+                    result.click()
+                    assert dialog.is_visible()
+                    assert dialog.locator("a").count()==0
+                    assert player.get_attribute("src")==video_href
+                    dialog.locator(".document-video-close").click()
+                    dialog.wait_for(state="hidden")
+                    page.wait_for_function("() => !document.querySelector('.document-video-player')?.hasAttribute('src')")
                 page.goto(base+"support-phantom-cross.html")
                 assert page.locator(".support-product").count()==6
                 assert page.locator("#support-request-form").count()==0

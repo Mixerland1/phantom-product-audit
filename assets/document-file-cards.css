@@ -47,6 +47,6 @@ html.document-video-open{overflow:hidden}
 .document-video-close:hover{background:#36536e}
 .document-video-dialog :is(a,button):focus-visible{outline:2px solid #ff9daf;outline-offset:3px}
 .document-video-player{display:block;width:100%;aspect-ratio:16/9;max-height:calc(100dvh - 180px);background:#080d13;border-radius:7px}
-.document-video-fallback{margin:12px 0 0;font-size:13px;color:#dceaf7}
-.document-video-fallback a{color:inherit;text-underline-offset:3px}
+.document-video-error{margin:12px 0 0;font-size:13px;color:#dceaf7}
+.document-video-error[hidden]{display:none}
 @media(max-width:550px){.document-video-dialog{padding:12px;width:calc(100% - 24px);max-width:calc(100% - 24px)}}
