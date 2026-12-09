@@ -840,6 +840,18 @@ def inspect_nav(page, filename: str, width: int):
                 require(page.locator(f"#{old_id}").count() == 1, f"Legacy documentation anchor missing: {old_id}")
                 require(page.locator(f"section#{old_id}").count() == 0, f"Redundant documentation block returned: {old_id}")
             require(page.locator("main .hero h1").count() == 1, "Documentation page heading missing")
+            if filename == "support-phantom-active.html":
+                brochures = page.locator("#brochures .document-brochure-grid")
+                require(brochures.locator("article.document-file-card--group").count() == 3, "Three brochure families required")
+                require(brochures.locator(".document-edition-row").count() == 6, "All six brochure editions required")
+                require(brochures.locator(".document-edition-label").all_text_contents() == ["Версия 1", "Версия 2"] * 3, "Use neutral version labels, not years")
+                require(brochures.locator(".document-edition-link").evaluate_all("(els)=>els.every(e=>e.textContent.trim()==='Открыть ↗' && e.hasAttribute('data-search-original-title'))"), "Brochure links must have concise action labels and source aliases")
+                require(brochures.locator(".document-edition-row").evaluate_all("(els)=>els.every(e=>{const s=getComputedStyle(e);return parseFloat(s.borderLeftWidth)===0&&parseFloat(s.borderRightWidth)===0&&parseFloat(s.borderBottomWidth)===0&&parseFloat(s.borderRadius)===0})"), "Nested brochure frames must be absent")
+                if width > 900:
+                    boxes = brochures.locator("article").evaluate_all("(els)=>els.map(e=>({x:e.getBoundingClientRect().x,y:e.getBoundingClientRect().y,bottom:e.getBoundingClientRect().bottom,width:e.getBoundingClientRect().width}))")
+                    require(len(boxes)==3 and boxes[0]["x"]<boxes[1]["x"]<boxes[2]["x"] and all(abs(b["y"]-boxes[0]["y"])<=1 and abs(b["bottom"]-boxes[0]["bottom"])<=1 and abs(b["width"]-boxes[0]["width"])<=1 for b in boxes), "Brochure cards must share an aligned desktop row")
+                else:
+                    require(brochures.locator("article").evaluate_all("(els)=>els.every((e,i)=>i===0||e.getBoundingClientRect().top>=els[i-1].getBoundingClientRect().bottom)"), "Brochure cards must stack on narrow viewports")
             if filename == "support-phantom-4.html":
                 pair = page.locator(".document-section-pair")
                 require(pair.locator("section").evaluate_all("(els)=>els.map(e=>e.id)") == ["maintenance","voip"], "Single-document sections must share a row")
