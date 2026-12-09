@@ -1217,16 +1217,16 @@ def main():
                                     require(page.locator('[data-legacy]').count() == 0,
                                             "Historical duplicate attributes must not appear in the progress table")
                                     filter_counts = page.locator('.filter-count').all_text_contents()
-                                    require(filter_counts == ["54", "10", "2", "42"],
+                                    require(filter_counts == ["54", "15", "1", "38"],
                                             "Filters must count only the 54 relevant pages")
                                     metric_values = page.locator(".metrics .metric").all_text_contents()
                                     require(len(metric_values) == 4
                                             and "54" in metric_values[0] and "Страниц сайта" in metric_values[0]
-                                            and "10" in metric_values[1] and "Готовы" in metric_values[1]
-                                            and "2" in metric_values[2] and "В работе" in metric_values[2]
-                                            and "44" in metric_values[3] and "Не готовы" in metric_values[3],
+                                            and "15" in metric_values[1] and "Готовы" in metric_values[1]
+                                            and "1" in metric_values[2] and "В работе" in metric_values[2]
+                                            and "39" in metric_values[3] and "Не готовы" in metric_values[3],
                                             "Migration dashboard must show all four current summary metrics")
-                                    require(page.locator(".metric--not-ready").get_attribute("title") == "2 страницы в работе и 42 без статуса готовности",
+                                    require(page.locator(".metric--not-ready").get_attribute("title") == "1 страница в работе и 38 без статуса готовности",
                                             "Not-ready total must explain that it includes active pages")
                                     ready_metric_color = page.locator(".metric--ready strong").evaluate("(el) => getComputedStyle(el).color")
                                     ready_check_color = page.locator(".check.ready").first.evaluate("(el) => getComputedStyle(el).color")
@@ -1252,14 +1252,14 @@ def main():
                                     require(header_titles == ["№", "Страница", "Старый сайт", "Новый сайт", "Код", "Перенесена", "Статус"],
                                             "Migration comparison table must have seven clear column names")
                                     ready_rows = page.locator('tr.page-row[data-ready="true"]')
-                                    require(ready_rows.count() == 10,
-                                            "Only ten agreed pages must be ready")
+                                    require(ready_rows.count() == 15,
+                                            "Only fifteen agreed pages must be ready")
                                     ready_files = ready_rows.locator(".page-file").all_text_contents()
-                                    require(set(ready_files) == {"phantom-home.html", "solutions.html", "contacts.html", "electroenergetika.html", "news.html", "support.html", "faq.html", "connection-schemes.html", "certificates.html", "support-phantom-4.html"},
-                                            "Ready flags must match the ten owner-approved pages")
-                                    require(ready_rows.locator(".check.ready").count() == 10,
+                                    require(set(ready_files) == {"phantom-home.html", "solutions.html", "contacts.html", "electroenergetika.html", "news.html", "support.html", "faq.html", "connection-schemes.html", "certificates.html", "support-phantom-4.html", "support-phantom-cross.html", "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html"},
+                                            "Ready flags must match the fifteen owner-approved pages")
+                                    require(ready_rows.locator(".check.ready").count() == 15,
                                             "Each ready page must have a visible checkmark")
-                                    require(ready_rows.locator(".ready-status").count() == 10,
+                                    require(ready_rows.locator(".ready-status").count() == 15,
                                             "Each finished page needs a textual ready status")
                                     require(all(text.strip() == "✓Готово" for text in ready_rows.locator(".ready-status").all_text_contents()),
                                             "Ready statuses must display a green check followed by the word Готово")
@@ -1341,26 +1341,26 @@ def main():
                                             "Registry text search must support row numbers")
                                     page.locator("#page-search").fill("")
                                     page.locator('button[data-filter="ready"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 10,
-                                            "Ready filter must show ten pages")
+                                    require(page.locator("tr.page-row:visible").count() == 15,
+                                            "Ready filter must show fifteen pages")
                                     page.locator('button[data-filter="pending"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 2,
-                                            "In-progress filter must include pages 06 and 43")
+                                    require(page.locator("tr.page-row:visible").count() == 1,
+                                            "In-progress filter must include only page 06")
                                     work_rows = page.locator('tr.page-row[data-progress="true"]')
-                                    require(work_rows.count() == 2,
-                                            "Exactly two explicitly active pages expected")
+                                    require(work_rows.count() == 1,
+                                            "Exactly one explicitly active page expected")
                                     work_files = work_rows.locator('.page-file').all_text_contents()
-                                    require(set(work_files) == {"company.html", "support-phantom-cross.html"},
+                                    require(set(work_files) == {"company.html"},
                                             "Work marker must be on page 06")
-                                    require(work_rows.locator('.work-status .work-dot').count() == 2,
+                                    require(work_rows.locator('.work-status .work-dot').count() == 1,
                                             "All in-progress pages need a yellow dot")
                                     require(work_rows.locator('.work-status').first.inner_text().strip() == "В работе",
                                             "In-progress badge must be self-explanatory")
                                     require(page.locator(".legend-work").count() == 1,
                                             "Yellow status must be explained in the legend")
                                     page.locator('button[data-filter="queued"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 42,
-                                            "Unassigned filter should show remaining 42 pages")
+                                    require(page.locator("tr.page-row:visible").count() == 38,
+                                            "Unassigned filter should show remaining 38 pages")
                                     require(page.locator('button[data-filter="archive"]').count() == 0,
                                             "Archive filter must not be present")
                                     page.locator('button[data-filter="all"]').click()
