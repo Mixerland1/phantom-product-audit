@@ -61,7 +61,7 @@ function render(items){
        const arrow=el("span","support-external-arrow"," ↗");arrow.setAttribute("aria-hidden","true");link.append(arrow);
        const meta=[item.product,item.format,item.bytes?size(item.bytes):"Оригинал на mdis.ru"].filter(Boolean).join(" · ");
        li.append(link,el("p","support-result-meta",meta));
-       if(item.detail)li.append(el("p","support-result-meta",item.detail));
+       // Document details are search aliases, not additional visible metadata.
        const context=el("a","support-context-link","В разделе "+item.product);context.href=item.context;li.append(context);
      }else{
        li.append(link);if(kind==="faq")li.append(el("p","support-result-meta","Открыть ответ"));if((kind==="resource"||kind==="page")&&item.detail)li.append(el("p","support-result-meta",item.detail));
@@ -84,9 +84,9 @@ fetch("assets/support/search-index.json?v=20261208-cert47-routes",{credentials:"
    if(data.items.filter(x=>x.kind==="product").length!==6||data.items.filter(x=>x.kind==="document").length!==46||data.items.filter(x=>x.kind==="faq").length!==42||data.items.filter(x=>x.kind==="resource").length!==9||new Set(data.items.filter(x=>x.kind==="faq"||x.kind==="resource").map(x=>x.href)).size!==51)throw Error("Index inventory");
    let sitePromise=null, generation=0;
    const fetchIndex=async path=>{const r=await fetch(path,{credentials:"same-origin",redirect:"error"});if(!r.ok)throw Error("Site index response");return r.json()};
-   const siteItems=()=>sitePromise??=(fetchIndex("assets/support/site-search-index.json?v=20261208-docs-direct").then(async manifest=>{
+   const siteItems=()=>sitePromise??=(fetchIndex("assets/support/site-search-index.json?v=20261209-doc-card-clean").then(async manifest=>{
      if(manifest.schema!==1||!Number.isInteger(manifest.parts)||manifest.parts<1||manifest.parts>100||!Number.isInteger(manifest.count)||manifest.count<1)throw Error("Site index manifest");
-     const parts=await Promise.all(Array.from({length:manifest.parts},(_,i)=>fetchIndex("assets/support/site-search-index-"+(i+1)+".json?v=20261208-docs-direct")));
+     const parts=await Promise.all(Array.from({length:manifest.parts},(_,i)=>fetchIndex("assets/support/site-search-index-"+(i+1)+".json?v=20261209-doc-card-clean")));
      if(parts.some(p=>p.schema!==1||!Array.isArray(p.items)))throw Error("Site index shard");
      const items=parts.flatMap(p=>p.items);
      if(items.length!==manifest.count||new Set(items.map(x=>x.href)).size!==items.length||!items.every(x=>x.kind==="page"&&typeof x.title==="string"&&x.title.trim()&&typeof x.searchText==="string"&&/^[a-z0-9-]+\.html$/.test(x.href)&&!["migration-progress.html","attestation-fsk-ees.html","services.html","documentation.html"].includes(x.href)))throw Error("Site index validation");
