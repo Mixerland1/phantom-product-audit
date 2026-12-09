@@ -858,6 +858,10 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#documents h2").evaluate("el=>el.getBoundingClientRect().width <= 1 && el.getBoundingClientRect().height <= 1"), "Semantic heading must be visually hidden")
         require(page.locator("#documents").inner_text().count("Учётные карточки") == 0, "Do not repeat the hero phrase in document catalog")
         require(page.locator("main > .hero #documents .document-file-card").count() == 2, "Both requisites cards must be inside the hero")
+        surfaces = page.locator("#documents .document-file-card").evaluate_all(
+            "(els)=>els.map(e=>{const s=getComputedStyle(e);return {alpha:Number(s.backgroundColor.split(',').pop().replace(')','').trim()),opacity:Number(s.opacity)}})")
+        require(all(abs(s["alpha"] - 0.8) <= 0.01 and s["opacity"] == 1 for s in surfaces),
+                f"Only the requisites card background should be translucent: {surfaces}")
         hero = page.locator("main > .hero").evaluate("el=>({height:el.getBoundingClientRect().height,minHeight:parseFloat(getComputedStyle(el).minHeight)})")
         if width > 900:
             require(abs(hero["height"] - 632) <= 1, f"Requisites must preserve desktop hero rhythm: {hero}")
