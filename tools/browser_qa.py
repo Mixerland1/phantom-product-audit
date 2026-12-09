@@ -840,6 +840,20 @@ def inspect_nav(page, filename: str, width: int):
                 require(page.locator(f"#{old_id}").count() == 1, f"Legacy documentation anchor missing: {old_id}")
                 require(page.locator(f"section#{old_id}").count() == 0, f"Redundant documentation block returned: {old_id}")
             require(page.locator("main .hero h1").count() == 1, "Documentation page heading missing")
+            if filename == "support-phantom-4.html":
+                pair = page.locator(".document-section-pair")
+                require(pair.locator("section").evaluate_all("(els)=>els.map(e=>e.id)") == ["maintenance","voip"], "Single-document sections must share a row")
+                require(pair.locator(".eyebrow").count() == 0, "Redundant paired section labels remain")
+                require(pair.locator("article.document-file-card").count() == 2, "Paired document inventory changed")
+                if width > 700:
+                    for selector in ("h2","article.document-file-card","h3",".document-file-content > p",".document-file-footer"):
+                        boxes = pair.locator(selector).evaluate_all("(els)=>els.map(e=>({x:e.getBoundingClientRect().x,y:e.getBoundingClientRect().y,bottom:e.getBoundingClientRect().bottom}))")
+                        require(len(boxes)==2 and abs(boxes[0]["y"]-boxes[1]["y"])<=1, f"Paired rows must align: {selector}: {boxes}")
+                    cards = pair.locator("article.document-file-card").evaluate_all("(els)=>els.map(e=>({x:e.getBoundingClientRect().x,y:e.getBoundingClientRect().y,bottom:e.getBoundingClientRect().bottom}))")
+                    require(cards[1]["x"]>cards[0]["x"] and abs(cards[0]["bottom"]-cards[1]["bottom"])<=1, "Paired cards must be symmetric")
+                else:
+                    cards = pair.locator("article.document-file-card").evaluate_all("(els)=>els.map(e=>({x:e.getBoundingClientRect().x,y:e.getBoundingClientRect().y,bottom:e.getBoundingClientRect().bottom}))")
+                    require(abs(cards[0]["x"]-cards[1]["x"])<=1 and cards[1]["y"]>cards[0]["bottom"], "Paired sections must stack on mobile")
             require(page.locator(".support-motion-toggle").count() == 0, "Documentation animation toggle must be absent")
             require(page.locator('main section:not(.hero) :is(.related-inline,.related-links) a, main section:not(.hero) a.text-link[href="ip-telephony.html"], main section:not(.hero) a.text-link[href="connection-schemes.html"]').count() == 0, "Redundant related document links returned")
             require(page.locator(".documentation-menu h2").count() == 0 and page.locator(".documentation-menu").get_attribute("aria-label") == "Разделы документации", "Sidebar must omit redundant visual heading but retain accessible name")
