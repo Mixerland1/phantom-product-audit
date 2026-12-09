@@ -57,8 +57,14 @@ function render(items){
      const li=el("li","support-result-item"),link=el("a","support-result-link",item.title);
      link.href=item.href;
      if(kind==="document"){
-       link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",item.title+" (в новой вкладке)");
-       const arrow=el("span","support-external-arrow"," ↗");arrow.setAttribute("aria-hidden","true");link.append(arrow);
+       if(item.format==="MP4"){
+         link.dataset.documentVideo="";link.dataset.videoTitle=item.title;link.setAttribute("aria-haspopup","dialog");link.setAttribute("aria-label","Смотреть "+item.title);
+       }else if(item.format==="PDF"){
+         link.target="_blank";link.rel="noopener noreferrer";link.setAttribute("aria-label",item.title+" (в новой вкладке)");
+       }else{
+         link.download="";link.setAttribute("aria-label","Скачать "+item.title);
+       }
+       const arrow=el("span","support-external-arrow",item.format==="MP4"?" ▷":item.format==="PDF"?" ↗":" ↓");arrow.setAttribute("aria-hidden","true");link.append(arrow);
        const meta=[item.product,item.format,item.bytes?size(item.bytes):"Оригинал на mdis.ru"].filter(Boolean).join(" · ");
        li.append(link,el("p","support-result-meta",meta));
        // Document details are search aliases, not additional visible metadata.
