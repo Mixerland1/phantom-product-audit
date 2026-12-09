@@ -13,11 +13,11 @@
 <script>(function(){try{var value=localStorage.getItem('mdis-theme');if(value==='dark'||value==='light')document.documentElement.dataset.theme=value;else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(error){}})();</script>
 <link rel="stylesheet" href="assets/documentation-section.css?v=20261209-clean-hero">
 <link rel="stylesheet" href="assets/support-hub-split.css?v=20261209-node-ripples">
-<link rel="stylesheet" href="assets/document-file-cards.css?v=20261209-aligned-groups">
+<link rel="stylesheet" href="assets/document-file-cards.css?v=20261209-doc-reference">
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261118-dark-fields-v1">
 </head>
 <body><a href="#main" class="skip">К&nbsp;содержанию</a><header class="header"></header>
-<main id="main" tabindex="-1" data-search-scope="materials" class="support-hub">
+<main id="main" tabindex="-1" data-search-scope="materials" class="support-hub" data-documentation-template="phantom4">
 <section class="hero support-hero documentation-hero">
 <div class="support-hero-motion" aria-hidden="true">
       <div class="support-motion-halo"></div>
@@ -84,7 +84,7 @@
 <p class="documentation-kicker">Документация</p>
 <h1>Станция записи</h1>
 <p class="hero-subtitle">Технические условия и&nbsp;руководство по&nbsp;эксплуатации</p>
-<p class="documentation-facts">МБВА.467660.004ТУ · МБВА.467660.004 РЭ</p>
+
 <div class="support-search-slot documentation-search"><form class="support-search-form" id="support-search-form" role="search" hidden>
           <label class="support-visually-hidden" for="support-search-query">Поиск по материалам</label>
           <div class="support-search-row">
@@ -107,8 +107,8 @@
       <div id="support-results-list"></div>
     </div>
   </section>
-<section class="section white" id="documents"><div class="wrap"><div class="section-head"><h2>Документация</h2><p class="intro">Технические условия задают требования к&nbsp;изделию. Руководство по&nbsp;эксплуатации описывает порядок использования и&nbsp;обслуживания Станции записи.</p></div>
-<div class="notice"><p>Станция записи – специализированное исполнение МЦКРС «Фантом». Перед&nbsp;использованием документа проверьте обозначение изделия, редакцию документа и&nbsp;соответствие установленной конфигурации.</p></div>
+<section class="section white document-standard-group" id="documents"><div class="wrap"><div class="section-head"><h2>Документация</h2></div>
+
 <div class="document-grid"><article class="document-card document-file-card document-file-card--single"><svg class="document-file-icon document-file-icon--pdf" viewBox="0 0 64 80" width="64" height="80" role="img" aria-label="PDF"><path class="document-file-paper" d="M8 3H39L56 20V72Q56 77 51 77H13Q8 77 8 72Z" stroke="currentColor" stroke-width="1.5"/><path d="M39 3V20H56" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18 29H44M18 36H40M18 43H35" stroke="currentColor" stroke-width="2" opacity=".58" stroke-linecap="round"/><rect x="3" y="51" width="58" height="18" rx="3" fill="currentColor"/><text x="32" y="64" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">PDF</text></svg><div class="document-file-content"><h3>Технические условия</h3><p class="doc-sub">МБВА.467660.004ТУ</p><div class="document-file-footer"><span class="document-file-size">2,3&nbsp;МБ</span><a class="document-file-action" href="assets/support/support-stantsiya-zapisi/121a28e02cca2793939aeb056afc52d2.pdf" target="_blank" rel="noopener noreferrer" aria-label="Открыть Технические условия в новой вкладке">Открыть <span aria-hidden="true">↗</span></a></div></div></article>
 <article class="document-card document-file-card document-file-card--single"><svg class="document-file-icon document-file-icon--pdf" viewBox="0 0 64 80" width="64" height="80" role="img" aria-label="PDF"><path class="document-file-paper" d="M8 3H39L56 20V72Q56 77 51 77H13Q8 77 8 72Z" stroke="currentColor" stroke-width="1.5"/><path d="M39 3V20H56" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18 29H44M18 36H40M18 43H35" stroke="currentColor" stroke-width="2" opacity=".58" stroke-linecap="round"/><rect x="3" y="51" width="58" height="18" rx="3" fill="currentColor"/><text x="32" y="64" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">PDF</text></svg><div class="document-file-content"><h3>Руководство по&nbsp;эксплуатации</h3><p class="doc-sub">МБВА.467660.004 РЭ</p><div class="document-file-footer"><span class="document-file-size">2,6&nbsp;МБ</span><a class="document-file-action" href="assets/support/support-stantsiya-zapisi/f8a736248c9b0f7792bc2cf144021f2c.pdf" target="_blank" rel="noopener noreferrer" aria-label="Открыть Руководство по эксплуатации в новой вкладке">Открыть <span aria-hidden="true">↗</span></a></div></div></article></div>
 
@@ -120,7 +120,7 @@
 <script src="assets/footer-next.js?v=20261208-docs-direct"></script>
 <script src="assets/site-header.js?v=20261208-docs-direct"></script>
 <script src="assets/document-video.js?v=20261209-clean-player" defer></script>
-<script src="assets/support-search.js?v=20261209-aligned-groups" defer></script>
+<script src="assets/support-search.js?v=20261209-doc-reference-final" defer></script>
 <script src="assets/support-hero-motion.js?v=20261209-optional-control" defer></script>
 <script src="assets/site-consultation.js?v=20261117-unified-v1"></script>
 </body></html>
