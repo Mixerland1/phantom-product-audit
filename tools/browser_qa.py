@@ -840,12 +840,17 @@ def inspect_nav(page, filename: str, width: int):
                 require(page.locator(f"#{old_id}").count() == 1, f"Legacy documentation anchor missing: {old_id}")
                 require(page.locator(f"section#{old_id}").count() == 0, f"Redundant documentation block returned: {old_id}")
             require(page.locator("main .hero h1").count() == 1, "Documentation page heading missing")
+            require(page.locator(".support-motion-toggle").count() == 0, "Documentation animation toggle must be absent")
+            require(page.locator('main section:not(.hero) :is(.related-inline,.related-links) a, main section:not(.hero) a.text-link[href="ip-telephony.html"], main section:not(.hero) a.text-link[href="connection-schemes.html"]').count() == 0, "Redundant related document links returned")
             require(page.locator(".documentation-menu h2").count() == 0 and page.locator(".documentation-menu").get_attribute("aria-label") == "Разделы документации", "Sidebar must omit redundant visual heading but retain accessible name")
             require(page.locator(".documentation-menu a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))") == documentation_cycle, "All seven documentation links must be present in the hero")
             require(page.locator(".documentation-menu a[aria-current='page']").get_attribute("href") == filename, "Current documentation page must be highlighted")
             require(nav.locator(".solutions-switcher-label").get_attribute("data-open-site-menu") == "Документация", "Sticky strip must open documentation menu")
             if width > 900:
                 require(page.locator(".documentation-menu").bounding_box()["x"] < page.locator(".documentation-copy").bounding_box()["x"], "Documentation menu must be on the left")
+                page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
+                require(nav.evaluate("(el) => el.getBoundingClientRect().bottom <= innerHeight + 1"), "Documentation navigation strip must fit in the initial desktop viewport")
+                require(page.locator(".documentation-hero").evaluate("(el) => parseFloat(getComputedStyle(el).minHeight) <= 460"), "Documentation hero must not retain the 632px minimum")
         if not is_documentation:
             labels = nav.locator(".solutions-switcher-neighbor, .solutions-switcher-label").all_text_contents()
             require(len(set(labels)) == 3, f"Support navigation repeats labels: {labels}")
