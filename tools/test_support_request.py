@@ -270,6 +270,7 @@ try:
                 for doc_page in ("support-phantom-cross.html","support-phantom-active.html","support-phantom-4.html","support-phantom-2.html","support-phantom-ultra.html","support-stantsiya-zapisi.html","connection-schemes.html"):
                     page.goto(base+doc_page)
                     assert page.locator(".documentation-menu a").count()==7
+                    assert page.locator(".support-motion-toggle").count()==0
                     assert page.locator(".documentation-menu a[aria-current='page']").get_attribute("href")==doc_page
                     assert page.locator(".documentation-kicker").text_content()=="Документация"
                 page.goto(base+"support-phantom-cross.html")
@@ -489,6 +490,8 @@ try:
                 assert rings.evaluate_all("els=>els.every(e=>getComputedStyle(e).animationName==='none')")
                 assert hero.locator(".support-node-ripple[data-generated]").first.is_hidden()
                 page.goto(base+"support-phantom-cross.html")
+                assert hero.locator(".support-motion-toggle").count()==0
+                assert hero.get_attribute("data-motion-active") is None
                 assert hero.locator(".support-motion-track").count()==8
                 assert hero.locator(".support-motion-pulse").count()==8
                 assert hero.locator(".support-motion-plate").count()==0
