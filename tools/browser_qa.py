@@ -844,6 +844,7 @@ def inspect_nav(page, filename: str, width: int):
                 brochures = page.locator("#brochures .document-brochure-grid")
                 require(brochures.locator("article.document-file-card--group").count() == 3, "Three brochure families required")
                 require(brochures.locator(".document-edition-row").count() == 6, "All six brochure editions required")
+                require(brochures.locator(".document-edition-label").all_text_contents() == ["Версия 1", "Версия 2"] * 3, "Use neutral version labels, not years")
                 require(brochures.locator(".document-edition-link").evaluate_all("(els)=>els.every(e=>e.textContent.trim()==='Открыть ↗' && e.hasAttribute('data-search-original-title'))"), "Brochure links must have concise action labels and source aliases")
                 require(brochures.locator(".document-edition-row").evaluate_all("(els)=>els.every(e=>{const s=getComputedStyle(e);return parseFloat(s.borderLeftWidth)===0&&parseFloat(s.borderRightWidth)===0&&parseFloat(s.borderBottomWidth)===0&&parseFloat(s.borderRadius)===0})"), "Nested brochure frames must be absent")
                 if width > 900:

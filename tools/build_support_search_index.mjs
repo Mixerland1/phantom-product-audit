@@ -79,8 +79,10 @@ function build(sources,products,manifests,videos){
          const before=a[0].slice(0,link.index);
          const year=clean(link[0].match(/\bdata-search-edition="([^"]+)"/i)?.[1]??[...before.matchAll(/<span>(Материал\s+[^<]+)<\/span>/g)].at(-1)?.[1]??"");
          if(!year)fail("Missing brochure edition "+href);
-         title=heading+" – "+year.toLowerCase();
+         const displayVersion=clean(link[0].match(/\bdata-display-version="([^"]+)"/i)?.[1]??"");
+         title=heading+" – "+(displayVersion||year).toLowerCase();
          detail=clean(link[0].match(/\bdata-search-original-title="([^"]+)"/i)?.[1]??link[2]).replace(/\s*↗$/,"");
+         if(displayVersion)detail=[year,detail].filter(Boolean).join(" · ");
        }
        const item={kind:"document",title,product,href,context,format:ext};
        if(d)item.bytes=d.bytes;
