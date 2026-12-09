@@ -854,6 +854,23 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("main .document-file-card--single").count() == 2, "Requisites must use the Phantom 4 document card layout")
         require(page.locator("main .doc-meta, main .doc-card p, main .note, #which h2, #request h2").count() == 0, "No repeated document descriptions or procedural blocks")
         require(page.locator("main .hero-subtitle").inner_text().replace("\u00a0", " ").strip() == "Учётные карточки предприятий МДИС для оформления договоров, счетов и закупочной документации", "Requisites hero must describe the documents directly")
+        require(page.locator("#documents .section-head").count() == 0, "No repeated visible section heading after requisites hero")
+        require(page.locator("#documents h2").evaluate("el=>el.getBoundingClientRect().width <= 1 && el.getBoundingClientRect().height <= 1"), "Semantic heading must be visually hidden")
+        require(page.locator("#documents").inner_text().count("Учётные карточки") == 0, "Do not repeat the hero phrase in document catalog")
+        require(page.locator("main > .hero #documents .document-file-card").count() == 2, "Both requisites cards must be inside the hero")
+        surfaces = page.locator("#documents .document-file-card").evaluate_all(
+            "(els)=>els.map(e=>{const s=getComputedStyle(e);return {alpha:Number(s.backgroundColor.split(',').pop().replace(')','').trim()),opacity:Number(s.opacity)}})")
+        require(all(abs(s["alpha"] - 0.8) <= 0.01 and s["opacity"] == 1 for s in surfaces),
+                f"Only the requisites card background should be translucent: {surfaces}")
+        hero = page.locator("main > .hero").evaluate("el=>({height:el.getBoundingClientRect().height,minHeight:parseFloat(getComputedStyle(el).minHeight)})")
+        if width > 900:
+            require(abs(hero["height"] - 632) <= 1, f"Requisites must preserve desktop hero rhythm: {hero}")
+        else:
+            require(hero["minHeight"] == 0, f"Requisites mobile hero must fit its content: {hero}")
+        cards = page.locator("#documents .document-file-card").evaluate_all(
+            "(els)=>els.map(e=>({top:e.getBoundingClientRect().top+scrollY,bottom:e.getBoundingClientRect().bottom+scrollY}))")
+        require(len(cards) == 2 and max(c["bottom"] for c in cards) <= page.evaluate("innerHeight") + 1,
+                f"Both requisites downloads must fit on the initial viewport: {cards}")
         if width > 700:
             titles = page.locator("#documents .document-file-content h3").evaluate_all(
                 "(els)=>els.map(e=>({y:e.getBoundingClientRect().y,height:e.getBoundingClientRect().height,line:parseFloat(getComputedStyle(e).lineHeight)}))")
