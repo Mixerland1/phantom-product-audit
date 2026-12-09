@@ -43,7 +43,7 @@
     },
     {
       "kind": "document",
-      "title": "Установка Phantom 4.10",
+      "title": "Видеоинструкция по установке Phantom 4.10",
       "product": "Phantom 4.10",
       "href": "https://mdis.ru/upload/iblock/c92/c92d52d725a8b52f6388e629b0c1d53e.mp4",
       "context": "support-phantom-4.html#documents",
@@ -318,7 +318,7 @@
     },
     {
       "kind": "document",
-      "title": "Руководство по инсталляции Phantom 2.x — PDF",
+      "title": "Руководство по инсталляции Phantom 2.x",
       "product": "Phantom 2.3",
       "href": "assets/support/support-phantom-2/6bb4491d34f9300933eda945df297d27.pdf",
       "context": "support-phantom-2.html#manuals",
@@ -327,7 +327,7 @@
     },
     {
       "kind": "document",
-      "title": "Руководство по инсталляции Phantom 2.x — DOCX",
+      "title": "Руководство по инсталляции Phantom 2.x",
       "product": "Phantom 2.3",
       "href": "assets/support/support-phantom-2/0399aef01f1451bb2228cfbdfb3a51f8.docx",
       "context": "support-phantom-2.html#manuals",
@@ -354,7 +354,7 @@
     },
     {
       "kind": "document",
-      "title": "Установка аналоговой платы и программы «Фантом» 2.3",
+      "title": "Видеоинструкция по установке аналоговой платы и программы «Фантом» 2.3",
       "product": "Phantom 2.3",
       "href": "https://mdis.ru/upload/iblock/698/698df4b84c9601a56bd472681149a94c.mp4",
       "context": "support-phantom-2.html#manuals",
@@ -389,7 +389,7 @@
     },
     {
       "kind": "document",
-      "title": "Настройка пороговых уровней аналоговых линий — PDF",
+      "title": "Настройка пороговых уровней аналоговых линий",
       "product": "Phantom 2.3",
       "href": "assets/support/support-phantom-2/eeac0b2b89cb1fc53eece5a2159352d0.pdf",
       "context": "support-phantom-2.html#thresholds",
@@ -398,7 +398,7 @@
     },
     {
       "kind": "document",
-      "title": "Настройка пороговых уровней аналоговых линий — DOC",
+      "title": "Настройка пороговых уровней аналоговых линий",
       "product": "Phantom 2.3",
       "href": "assets/support/support-phantom-2/384e4a645e8111407ae8f06cd31bbbd9.doc",
       "context": "support-phantom-2.html#thresholds",
@@ -407,7 +407,7 @@
     },
     {
       "kind": "document",
-      "title": "PH_DB25 connection 220_230_240_520_620 — PDF",
+      "title": "PH_DB25 connection 220_230_240_520_620",
       "product": "Phantom 2.3",
       "href": "assets/support/support-phantom-2/8e6ab4ec6eca1c58000a71dab27d983d.pdf",
       "context": "support-phantom-2.html#pinout",
@@ -416,7 +416,7 @@
     },
     {
       "kind": "document",
-      "title": "PH_DB25 connection 220_230_240_520_620 — DOC",
+      "title": "PH_DB25 connection 220_230_240_520_620",
       "product": "Phantom 2.3",
       "href": "assets/support/support-phantom-2/b7f07fa1b71e344ce390b5c6615c9f38.doc",
       "context": "support-phantom-2.html#pinout",

@@ -566,7 +566,8 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("main .doc-card .doc-date, main .doc-card .doc-version").count() == 0, "Redundant manual metadata returned")
         require("28.07.2026" in (page.locator("#user").get_attribute("data-search-details") or ""), "Verified edition search alias missing")
         require(page.locator("#guide a").count() == 3, "Cross role index missing")
-        require(page.locator("#request a[href^='mailto:support@mdis.ru']").count() == 1, "Cross support request missing")
+        require(page.locator("#request").count() == 1 and page.locator("#request a, #request h2").count() == 0, "Cross legacy request anchor or unified layout changed")
+        require(page.locator('.support-hero-actions a[href="support.html#contact"]').count() == 1, "Cross support request route missing")
     if filename == "connection-schemes.html":
         expected = ["ip-principle", "tricom", "minicom", "protocols"]
         for anchor in expected:
@@ -830,6 +831,14 @@ def inspect_nav(page, filename: str, width: int):
         hub = "support-phantom-cross.html#documentation-menu" if is_documentation else filename
         require(nav.locator(f'a.solutions-switcher-label[href="{hub}"]').count() == 1, "Context hub link missing")
         if is_documentation:
+            require(page.locator("main > section.site-consultation").count() == 1, "Unified documentation consultation missing")
+            require(page.locator("main > section.site-consultation").is_visible(), "Documentation consultation hidden")
+            require(page.locator("#site-consultation-form").count() == 1, "Documentation consultation form missing or duplicated")
+            require(page.locator("main").evaluate("(el) => el.lastElementChild?.matches('section.site-consultation')"), "Consultation must be the final documentation block")
+            removed_sections = {"support-phantom-cross.html":["versions","request"],"support-phantom-4.html":["versions","upgrade","navigation","request"],"support-phantom-active.html":["contact"],"support-phantom-2.html":["next-steps","request"],"support-phantom-ultra.html":["related","request"],"support-stantsiya-zapisi.html":["related","request"]}
+            for old_id in removed_sections.get(filename, []):
+                require(page.locator(f"#{old_id}").count() == 1, f"Legacy documentation anchor missing: {old_id}")
+                require(page.locator(f"section#{old_id}").count() == 0, f"Redundant documentation block returned: {old_id}")
             require(page.locator("main .hero h1").count() == 1, "Documentation page heading missing")
             require(page.locator(".documentation-menu h2").count() == 0 and page.locator(".documentation-menu").get_attribute("aria-label") == "Разделы документации", "Sidebar must omit redundant visual heading but retain accessible name")
             require(page.locator(".documentation-menu a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))") == documentation_cycle, "All seven documentation links must be present in the hero")
@@ -1089,7 +1098,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "news.html", "articles.html", "connection-schemes.html"} or filename.startswith(("support-", "news-")):
+                                elif filename in {"support.html", "support-consent.html", "news.html", "articles.html"} or filename.startswith("news-"):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Support and editorial pages must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
