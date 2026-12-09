@@ -83,16 +83,16 @@ function render(items){
    const actions=el("div","support-inline");actions.append(a,b);list.append(p,actions);
  }
 }
-fetch("assets/support/search-index.json?v=20261209-aligned-groups",{credentials:"same-origin",cache:"default",redirect:"error"})
+fetch("assets/support/search-index.json?v=20261209-doc-reference",{credentials:"same-origin",cache:"default",redirect:"error"})
  .then(response=>{if(!response.ok)throw Error("Index response");return response.json();})
  .then(data=>{
    if(data.schema!==1||!Array.isArray(data.items)||data.items.length!==103||!data.items.every(valid))throw Error("Index validation");
    if(data.items.filter(x=>x.kind==="product").length!==6||data.items.filter(x=>x.kind==="document").length!==46||data.items.filter(x=>x.kind==="faq").length!==42||data.items.filter(x=>x.kind==="resource").length!==9||new Set(data.items.filter(x=>x.kind==="faq"||x.kind==="resource").map(x=>x.href)).size!==51)throw Error("Index inventory");
    let sitePromise=null, generation=0;
    const fetchIndex=async path=>{const r=await fetch(path,{credentials:"same-origin",redirect:"error"});if(!r.ok)throw Error("Site index response");return r.json()};
-   const siteItems=()=>sitePromise??=(fetchIndex("assets/support/site-search-index.json?v=20261209-aligned-groups").then(async manifest=>{
+   const siteItems=()=>sitePromise??=(fetchIndex("assets/support/site-search-index.json?v=20261209-doc-reference").then(async manifest=>{
      if(manifest.schema!==1||!Number.isInteger(manifest.parts)||manifest.parts<1||manifest.parts>100||!Number.isInteger(manifest.count)||manifest.count<1)throw Error("Site index manifest");
-     const parts=await Promise.all(Array.from({length:manifest.parts},(_,i)=>fetchIndex("assets/support/site-search-index-"+(i+1)+".json?v=20261209-aligned-groups")));
+     const parts=await Promise.all(Array.from({length:manifest.parts},(_,i)=>fetchIndex("assets/support/site-search-index-"+(i+1)+".json?v=20261209-doc-reference")));
      if(parts.some(p=>p.schema!==1||!Array.isArray(p.items)))throw Error("Site index shard");
      const items=parts.flatMap(p=>p.items);
      if(items.length!==manifest.count||new Set(items.map(x=>x.href)).size!==items.length||!items.every(x=>x.kind==="page"&&typeof x.title==="string"&&x.title.trim()&&typeof x.searchText==="string"&&/^[a-z0-9-]+\.html$/.test(x.href)&&!["migration-progress.html","attestation-fsk-ees.html","services.html","documentation.html"].includes(x.href)))throw Error("Site index validation");

@@ -565,7 +565,7 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("main .doc-card a.doc-open").count() == 3, "Cross manual count changed")
         require(page.locator("main .doc-card .doc-date, main .doc-card .doc-version").count() == 0, "Redundant manual metadata returned")
         require("28.07.2026" in (page.locator("#user").get_attribute("data-search-details") or ""), "Verified edition search alias missing")
-        require(page.locator("#guide a").count() == 3, "Cross role index missing")
+        require(page.locator("#guide").count() == 1 and page.locator("#guide a").count() == 0, "Cross redundant jump buttons returned")
         require(page.locator("#request").count() == 1 and page.locator("#request a, #request h2").count() == 0, "Cross legacy request anchor or unified layout changed")
         require(page.locator('.support-hero-actions a[href="support.html#contact"]').count() == 1, "Cross support request route missing")
     if filename == "connection-schemes.html":

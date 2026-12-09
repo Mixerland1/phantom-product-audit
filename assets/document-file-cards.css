@@ -76,3 +76,11 @@ main[data-search-scope="materials"] :is(.doc-grid,.documents-grid,.docs,.docs-gr
  main[data-search-scope="materials"] .document-section-pair{grid-template-columns:minmax(0,1fr);row-gap:32px}
  main[data-search-scope="materials"] .document-pair-group>.section-head{padding-bottom:18px}
 }
+
+/* Other product documentation follows the owner-approved Phantom 4 rhythm. */
+main[data-documentation-template="phantom4"] .document-standard-group{padding:73px 0;scroll-margin-top:calc(var(--site-header-height,64px) + var(--support-strip-height,60px) + 18px)}
+main[data-documentation-template="phantom4"] .document-standard-group h2{margin:0;max-width:950px;font-size:clamp(28px,3.25vw,40px);font-weight:750;line-height:1.22;letter-spacing:-.035em}
+main[data-documentation-template="phantom4"] .document-standard-group :is(.doc-grid,.documents-grid,.docs,.docs-grid,.document-grid):has(>.document-file-card){margin-top:29px;max-width:none}
+@media(min-width:701px){main[data-documentation-template="phantom4"] .document-standard-group :is(.doc-grid,.documents-grid,.docs,.docs-grid,.document-grid):has(>.document-file-card)>.document-file-card:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:900px){main[data-documentation-template="phantom4"] .document-standard-group{padding:59px 0}}
+@media(max-width:600px){main[data-documentation-template="phantom4"] .document-standard-group{padding:45px 0}}
