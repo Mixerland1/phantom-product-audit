@@ -1,0 +1,26 @@
+name: Company map source probe
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/company-map-source-probe.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Recover original map integration from official source
+        run: |
+          python - <<'PY'
+          import urllib.request, re, html
+          req=urllib.request.Request('https://mdis.ru/about/',headers={'User-Agent':'Mozilla/5.0'})
+          with urllib.request.urlopen(req,timeout=25) as f:
+              source=f.read().decode('utf-8','replace')
+          print('SOURCE_BYTES',len(source))
+          for m in re.finditer(r'<(?:script|iframe|div)\b[^>]*(?:yandex|constructor|geography|map)[^>]*>',source,re.I):
+              tag=html.unescape(m.group(0))
+              print('MAP_TAG',tag[:2000])
+          for m in re.finditer(r'(?:constructor:[a-f0-9]{16,}|(?:https?:)?//[^"\s<>]*(?:api-maps\.yandex|yandex\.(?:ru|com)/map-widget)[^"\s<>]*)',source,re.I):
+              print('MAP_SOURCE',html.unescape(m.group(0))[:2000])
+          PY
