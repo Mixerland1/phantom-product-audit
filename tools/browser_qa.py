@@ -686,8 +686,13 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('.solutions-switcher-neighbor--next[href="atom-energy.html"]').count() == 1, "Personal solutions must wrap to first industry")
         require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == "Решения" if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == "Решения", "Personal solutions must belong to Solutions")
     if filename == "modernization.html":
+        require("Архивная версия ПО для ОС до Windows 7." in " ".join(page.locator("#software").inner_text().split()), "Confirmed Phantom 2.3 lifecycle wording must be precise")
+        require("архивн" not in page.locator("#situations").inner_text().lower(), "No generalized archival labels for modernization")
         require(page.locator('a[href="history.html#modernization"]').count() >= 1, "Modernization case should link to local history")
     if filename == "training.html":
+        require(page.locator("#programs .training-card").count() == 4, "Four original training programs must remain")
+        require("архивн" not in page.locator("#programs").inner_text().lower(), "No archival labels for training programs")
+        require(page.locator("#programs .training-note").count() == 0, "Unsupported training availability disclaimer must not return")
         require(page.locator('a[href="connection-schemes.html"]').count() >= 1, "Training page lacks connection schemes")
         if width == 375:
             page.locator(".solutions-switcher-control").last.click()
@@ -738,26 +743,27 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('a[href="history.html"]').count() >= 1,
                 "Clients missing local company history")
     if filename == "company.html":
-        require("ведущий разработчик и производитель современных систем" in " ".join(page.locator("main .company-hero-copy").inner_text().split()), "Company source positioning lost")
-        require("Возможность построения распределённой сети географически удалённых объектов" in " ".join(page.locator(".company-benefits").inner_text().split()), "Source network capability lost")
-        require("две составляющие" in page.locator(".company-mission-foundation").inner_text(), "Mission foundation lost")
+        require("ведущий российский разработчик и производитель современных систем" in " ".join(page.locator("main .company-hero-copy").inner_text().split()), "Company source positioning lost")
+        require("Объединение удалённых объектов в единую систему" in " ".join(page.locator(".company-benefits").inner_text().split()), "Source network capability lost")
+        require("понимании задач заказчика" in page.locator(".company-mission-foundation").inner_text(), "Mission foundation lost")
         require(page.locator('#mission a[href="certificates.html#rosseti"]').inner_text() == "аттестовано", "Contextual attestation link missing")
         require(page.locator('#mission a[href="news-rosseti-recommendation.html"]').inner_text() == "рекомендовано", "Contextual recommendation link missing")
         geography = page.locator("#company-geography-map")
         geography.scroll_into_view_if_needed()
         page.wait_for_function("() => document.querySelector('#company-geography-map')?.dataset.markerCount === '23'")
         original = json.loads((ROOT / "docs/page-audits/company/GEOGRAPHY_SOURCE_2026-12-09.json").read_text(encoding="utf-8"))
-        actual = geography.locator(".company-map-pins img").evaluate_all("es=>es.map(e=>[Number(e.dataset.latitude), Number(e.dataset.longitude)])")
+        actual = geography.locator(".company-map-pins .company-map-pin").evaluate_all("es=>es.map(e=>[Number(e.dataset.latitude), Number(e.dataset.longitude)])")
         require(actual == [[p["lat"],p["lon"]] for p in original["points"]], "Geographic markers differ from the original site")
         require(hashlib.sha256((ROOT / original["originalIcon"]["path"]).read_bytes()).hexdigest() == original["originalIcon"]["sha256"], "Original map icon changed")
-        require(geography.locator(".company-map-tiles img").count() > 0, "Visible map tile requests missing")
-        require(geography.locator('a[href="https://www.openstreetmap.org/copyright"]').count()==1, "Map attribution missing")
+        require(geography.get_attribute("data-map-language") == "ru" and geography.get_attribute("data-basemap") == "natural-earth", "Russian local overview map missing")
+        require(geography.locator("canvas.company-map-canvas").evaluate("el=>el.width>0&&el.height>0"), "Local map canvas not rendered")
+        require(geography.locator('a[href="https://www.naturalearthdata.com/"]').count()==1, "Map attribution missing")
         initial = float(geography.get_attribute("data-zoom"))
         geography.locator('[data-map-zoom="in"]').click()
         require(float(geography.get_attribute("data-zoom")) > initial, "Geography map zoom did not change")
         geography.locator('[data-map-zoom="fit"]').click()
         require(abs(float(geography.get_attribute("data-zoom")) - initial) < .001, "Map full extent was not restored")
-        require(geography.locator(".company-map-pins img").evaluate_all("es=>es.every(e=>{const r=e.getBoundingClientRect(),p=e.closest('#company-geography-map').getBoundingClientRect();return r.left>=p.left-1&&r.right<=p.right+1&&r.top>=p.top-1&&r.bottom<=p.bottom+1})"), "Original geographic markers do not fit the map")
+        require(geography.locator(".company-map-pins .company-map-pin").evaluate_all("es=>es.every(e=>{const r=e.getBoundingClientRect(),p=e.closest('#company-geography-map').getBoundingClientRect();return r.left>=p.left-1&&r.right<=p.right+1&&r.top>=p.top-1&&r.bottom<=p.bottom+1})"), "Original geographic markers do not fit the map")
         page.evaluate("window.scrollTo({top:0,behavior:'instant'})")
         for href in ["clients.html", "partners.html", "history.html"]:
             require(page.locator(f'a[href="{href}"]').count() >= 1,
@@ -868,6 +874,10 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('a[href^="assets/reviews/"]').count() == 6,
                 "Six local customer letter scans missing")
     if filename == "articles.html":
+        require(page.locator("main .archive-card").count() == 17, "All 17 article titles must remain")
+        article_copy = page.locator("main").text_content().lower()
+        require(not re.search(r"архивн[а-яё]*|архив\s+(?:статей|публикаций|материалов)|(?:статья|материал)\s+в\s+архиве", article_copy), "Unsupported archival article labels must not return")
+        require("архив" not in page.locator('meta[name="description"]').get_attribute("content").lower(), "Article SEO must be neutral")
         require(page.locator('.solutions-switcher-label[href="articles.html"]').count() == 1,
                 "Articles publication navigation missing")
         require(page.locator('.solutions-switcher-neighbor--previous[href="news.html"]').count() == 1, "Articles must lead back to News")
