@@ -671,6 +671,10 @@ def inspect_nav(page, filename: str, width: int):
             require(page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"), "Horizontal page overflow after viewer")
         page.evaluate("scrollTo({top:0,behavior:'instant'})")
         require(page.locator(".constraint").count()==0, "Public audit commentary must be absent")
+    if filename == "support-phantom-2.html":
+        require(" ".join(page.locator("main .hero-subtitle").inner_text().split()) == "Дистрибутивы и инструкции", "Phantom 2 materials must have a neutral source-based heading")
+        require(page.title() == "Phantom 2 — документация и дистрибутивы | МДИС", "Phantom 2 metadata must not classify documentation as archival")
+        require("архивн" not in page.locator('meta[name="description"]').get_attribute("content").lower(), "Unsupported archival label in Phantom 2 description")
     if filename == "personal-solutions.html":
         require(page.locator('.solutions-switcher-label[data-open-site-menu="Решения"]').count() == 1, "Solutions menu trigger missing")
         require(page.locator('.solutions-switcher-neighbor--previous[href="index.html"]').count() == 1, "Personal solutions predecessor must be CRM")
