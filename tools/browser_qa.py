@@ -488,6 +488,11 @@ def inspect_nav(page, filename: str, width: int):
         menu = page.locator(".site-nav .site-menu").first if width > 1080 else page.locator(".site-mobile-group").first
         require(menu.get_attribute("open") is not None and menu.locator('a[href="personal-solutions.html"]').is_visible() and page.url == before, "Solutions strip must actually open the existing menu")
         page.keyboard.press("Escape")
+        require(menu.get_attribute("open") is None, "Escape must close Solutions menu")
+        require(menu.locator("summary").evaluate("el=>document.activeElement===el"), "Escape must restore keyboard focus")
+        # This interaction deliberately leaves keyboard focus on the summary.
+        # Isolate subsequent pointer-only underline checks from :focus-visible.
+        page.evaluate("document.activeElement?.blur()")
         if width <= 1080:
             page.locator(".site-mobile-menu").evaluate("el=>el.removeAttribute('open')")
     product_cycle = ["phantom-micro.html","phantom-pc-2.html","phantom-pro-level-5.html","phantom-pro-level-6.html","phantom-ultra.html","phantom-boards.html","phantom-cross.html","phantom-active.html","phantom-monitoring.html","phantom-asr.html","stantsiya-zapisi.html","aviaton.html","pultex.html"]
