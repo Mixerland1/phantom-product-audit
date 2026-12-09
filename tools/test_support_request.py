@@ -102,7 +102,7 @@ try:
                 assert page.locator("html").get_attribute("data-theme")==theme
                 assert page.locator(".support-product").count()==0
                 assert page.locator(".support-hero-motion").count()==1
-                assert page.locator(".support-motion-toggle").is_hidden()
+                assert page.locator(".support-motion-toggle").count()==0
                 assert page.locator(".support-hero").get_attribute("data-motion-active") is None
                 assert page.locator(".support-motion-pulse").count()==8
                 assert page.locator(".support-motion-pulse").first.is_hidden()
@@ -264,8 +264,13 @@ try:
                     page.goto(base+"support.html")
                     assert page.locator('#maintenance a[href="modernization.html"]').count()==1
                     assert page.locator('#maintenance a[href="training.html"]').count()==1
-                    page.goto(base+"solutions.html")
-                    assert page.locator('main a[href="personal-solutions.html"]').count()>=1
+                    assert not (ROOT/"solutions.html").exists()
+                    page.goto(base+"phantom-home.html")
+                    page.locator(".solutions-switcher-label[data-open-site-menu='Решения']").click()
+                    menu=page.locator(".site-nav .site-menu").first
+                    assert menu.get_attribute("open") is not None
+                    assert menu.locator('a[href="personal-solutions.html"]').is_visible()
+                    assert menu.locator(".site-menu-all").count()==0
                 assert not (ROOT/"documentation.html").exists()
                 for doc_page in ("support-phantom-cross.html","support-phantom-active.html","support-phantom-4.html","support-phantom-2.html","support-phantom-ultra.html","support-stantsiya-zapisi.html","connection-schemes.html"):
                     page.goto(base+doc_page)
@@ -439,7 +444,7 @@ try:
                 assert not errors, errors
                 ctx.close()
                 print(f"PASS support request {width} {theme}",flush=True)
-        # Separate real-motion contexts: all themes/widths, actual progress, pause/resume,
+        # Separate real-motion contexts: all themes/widths, actual progress, automatic suspension,
         # exact shared track geometry, stationary layout, off-screen pause, reduced-motion change.
         for width,height in ((375,812),(768,900),(1024,768),(1440,900)):
             for theme in ("light","dark"):
@@ -454,7 +459,7 @@ try:
                 toggle=hero.locator(".support-motion-toggle")
                 pulse=hero.locator(".support-motion-pulse").first
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                assert toggle.is_visible() and toggle.get_attribute("aria-pressed")=="false"
+                assert toggle.count()==0
                 assert hero.locator(".support-motion-track").count()==8
                 assert hero.locator(".support-motion-pulse").count()==8
                 assert hero.locator(".support-motion-plate").count()==0
@@ -485,10 +490,9 @@ try:
                 assert page.evaluate("document.documentElement.scrollWidth")<=width
                 assert hero.locator(".support-hero-motion").evaluate("el=>getComputedStyle(el).pointerEvents")=="none"
                 page.screenshot(path=str(OUT/f"support-hero-motion-{width}-{theme}.png"))
-                # The pause control is a real keyboard-accessible button.
-                toggle.focus()
-                toggle.press("Enter")
-                assert toggle.get_attribute("aria-pressed")=="true"
+                # Automatic off-screen suspension must freeze real animation time.
+                page.evaluate("window.scrollTo({top:document.body.scrollHeight,behavior:'instant'})")
+                page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
                 assert pulse.evaluate("el=>getComputedStyle(el).animationPlayState")=="paused"
                 assert rings.evaluate_all("els=>els.every(e=>getComputedStyle(e).animationPlayState==='paused')")
                 # A CSS pause can be pending until the next rendering update.
@@ -504,17 +508,11 @@ try:
                 }""")
                 page.wait_for_timeout(150)
                 assert pulse.evaluate("""el=>({phase:getComputedStyle(el).strokeDashoffset,time:el.getAnimations()[0].currentTime})""")==frozen
-                toggle.click()
-                assert toggle.get_attribute("aria-pressed")=="false"
-                page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                page.evaluate("window.scrollTo({top:document.body.scrollHeight,behavior:'instant'})")
-                page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                assert pulse.evaluate("el=>getComputedStyle(el).animationPlayState")=="paused"
                 page.evaluate("window.scrollTo({top:0,behavior:'instant'})")
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
                 page.emulate_media(reduced_motion="reduce")
                 page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                assert toggle.is_hidden() and pulse.is_hidden()
+                assert toggle.count()==0 and pulse.is_hidden()
                 assert rings.evaluate_all("els=>els.every(e=>getComputedStyle(e).animationName==='none')")
                 assert hero.locator(".support-node-ripple[data-generated]").first.is_hidden()
                 page.goto(base+"support-phantom-cross.html")
@@ -629,21 +627,17 @@ try:
                         }""")
                     assert page.evaluate("document.documentElement.scrollWidth")<=width
                     page.screenshot(path=str(OUT/f"support-{kind}-hero-{width}-{theme}.png"))
-                    toggle=hero.locator(".support-art-toggle")
-                    toggle.focus()
-                    toggle.press("Enter")
-                    assert toggle.get_attribute("aria-pressed")=="true"
+                    assert hero.locator(".support-art-toggle").count()==0
+                    page.evaluate("window.scrollTo({top:document.body.scrollHeight,behavior:'instant'})")
+                    page.wait_for_function("() => !document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
                     page.wait_for_function("s=>[...document.querySelectorAll(s)].every(e=>e.getAnimations().length===1&&e.getAnimations()[0].playState==='paused'&&!e.getAnimations()[0].pending)",arg=selector)
                     times=objects.evaluate_all("es=>es.map(e=>e.getAnimations()[0].currentTime)")
                     page.wait_for_timeout(120)
                     assert times==objects.evaluate_all("es=>es.map(e=>e.getAnimations()[0].currentTime)")
-                    toggle.click()
+                    page.evaluate("window.scrollTo({top:0,behavior:'instant'})")
                     page.wait_for_function("() => document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
-                    page.evaluate("window.scrollTo({top:document.body.scrollHeight,behavior:'instant'})")
-                    page.wait_for_function("() => !document.querySelector('.support-art-hero').hasAttribute('data-art-active')")
-                    page.wait_for_function("s=>[...document.querySelectorAll(s)].every(e=>e.getAnimations().length===1&&e.getAnimations()[0].playState==='paused'&&!e.getAnimations()[0].pending)",arg=selector)
                     page.emulate_media(reduced_motion="reduce")
-                    assert toggle.is_hidden() and hero.locator(".support-art-motion svg").is_hidden()
+                    assert hero.locator(".support-art-toggle").count()==0 and hero.locator(".support-art-motion svg").is_hidden()
                     ctx.close()
                     print(f"PASS support artwork {filename} {width} {theme}",flush=True)
         ctx=browser.new_context(java_script_enabled=False)

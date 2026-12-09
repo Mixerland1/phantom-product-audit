@@ -159,10 +159,9 @@
 
   const currentPath=decodeURIComponent(location.pathname).replace(/\/+$/,'');
   const isCurrent=item=>{try{const url=new URL(item.href,location.href);return url.origin===location.origin&&decodeURIComponent(url.pathname).replace(/\/+$/,'')===currentPath}catch(error){return false}};
-  const isSolutionsHub=/\/solutions\.html$/.test(currentPath);
   const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|requisites|partners|rewards|history|reviews|certificates)\.html$/.test(currentPath);
   const syncCurrentGroup=()=>{
-    const currentGroup=isCompanyLegalPage?4:(isNewsPage||isNewsArticle||isArticlesPage)?5:isDocumentationChild?2:(isSupportHub||isSupportChild)?3:(isSolutionsHub||solutions.some(isCurrent))?0:(products.some(isCurrent)||/\/(?:phantom-catalog|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1;
+    const currentGroup=isCompanyLegalPage?4:(isNewsPage||isNewsArticle||isArticlesPage)?5:isDocumentationChild?2:(isSupportHub||isSupportChild)?3:solutions.some(isCurrent)?0:(products.some(isCurrent)||/\/(?:phantom-catalog|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1;
     const desktopGroups=header.querySelectorAll('.site-menu');
     const mobileGroups=header.querySelectorAll('.site-mobile-group');
     desktopGroups.forEach((g,i)=>{g.classList.toggle('site-menu--current',i===currentGroup);const summary=g.querySelector('summary');if(i===currentGroup)summary.setAttribute('aria-current','page');else summary.removeAttribute('aria-current')});

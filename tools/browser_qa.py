@@ -39,7 +39,6 @@ PAGES = [
     "support-phantom-ultra.html",
     "support-stantsiya-zapisi.html",
     "phantom-home.html",
-    "solutions.html",
     "phantom-catalog.html",
     "privacy-policy.html",
     "cookie-policy.html",
@@ -348,6 +347,12 @@ def inspect_office_map(page, width: int):
 def inspect_nav(page, filename: str, width: int):
     """Exercise real shared header disclosures and their local routes."""
     require(page.locator(".site-header").count() == 1, "Shared header missing")
+    require(page.locator('.support-motion-toggle, .support-art-toggle, button[aria-label*="анимации фона"], button[title*="анимацию фона"]').count() == 0, "Background animation controls are forbidden")
+    require(page.locator('a[href="solutions.html"], a[href^="solutions.html#"]').count() == 0, "Retired solutions hub link")
+    if filename in {"company.html","history.html","clients.html","reviews.html","partners.html","rewards.html","certificates.html","requisites.html"}:
+        art = page.locator('main > .support-art-hero[data-art="certificates"] > .support-art-motion')
+        require(art.count() == 1 and art.evaluate("el=>getComputedStyle(el).backgroundImage.includes('support-certificates-hero.webp')"), "Corporate background must use certificate artwork")
+        require(art.locator(".support-art-node").count() == 115, "Corporate background must share all certificate nodes")
     if filename != "migration-progress.html":
         require(page.locator(".footer").count() >= 1, "Footer missing")
     require(page.locator('.site-call-link').count() == 0,
@@ -372,7 +377,7 @@ def inspect_nav(page, filename: str, width: int):
         require(labels == ["Решения", "Продукты", "Документация", "Поддержка", "Компания", "Публикации"],
                 f"Desktop menu labels: {labels}")
         for label, expected in [
-            ("Решения", "solutions.html"),
+            ("Решения", "atom-energy.html"),
             ("Продукты", "phantom-catalog.html"),
             ("Компания", "certificates.html"),
             ("Публикации", "news.html"),
@@ -394,6 +399,8 @@ def inspect_nav(page, filename: str, width: int):
                                    ["phantom-micro.html", "phantom-pc-2.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html", "phantom-ultra.html", "phantom-boards.html", "phantom-cross.html",
                                     "phantom-active.html", "phantom-monitoring.html", "phantom-asr.html", "https://granulex.ru/", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"])
                 require(actual == expected_routes, f"{label} routes: {actual}")
+            if label == "Решения":
+                require(group.locator(".site-menu-all, .site-mobile-all").count() == 0, "Solutions must have no intermediary hub")
             if label == "Документация":
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
                 require(actual == ["support-phantom-cross.html", "support-phantom-active.html", "support-phantom-4.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "connection-schemes.html"], f"Documentation routes: {actual}")
@@ -428,7 +435,7 @@ def inspect_nav(page, filename: str, width: int):
         require(labels == ["Решения", "Продукты", "Документация", "Поддержка", "Компания", "Публикации"],
                 f"Mobile menu labels: {labels}")
         for label, route in [
-            ("Решения", "solutions.html"),
+            ("Решения", "atom-energy.html"),
             ("Продукты", "phantom-catalog.html"),
             ("Компания", "certificates.html"),
             ("Публикации", "news.html"),
@@ -449,6 +456,8 @@ def inspect_nav(page, filename: str, width: int):
                                    ["phantom-micro.html", "phantom-pc-2.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html", "phantom-ultra.html", "phantom-boards.html", "phantom-cross.html",
                                     "phantom-active.html", "phantom-monitoring.html", "phantom-asr.html", "https://granulex.ru/", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"])
                 require(actual == expected_routes, f"{label} routes: {actual}")
+            if label == "Решения":
+                require(group.locator(".site-menu-all, .site-mobile-all").count() == 0, "Solutions must have no intermediary hub")
             if label == "Документация":
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
                 require(actual == ["support-phantom-cross.html", "support-phantom-active.html", "support-phantom-4.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "connection-schemes.html"], f"Documentation routes: {actual}")
@@ -466,6 +475,21 @@ def inspect_nav(page, filename: str, width: int):
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
                 require(actual == ["history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
             group.locator("summary").click()
+    solution_cycle = ["atom-energy.html","electroenergetika.html","industrial.html","commercial.html","aviation-transport.html","government.html","financial.html","auto-dealers.html","telephone-recording.html","dispatcher-recording.html","ip-telephony.html","selective-recording.html","index.html","personal-solutions.html"]
+    if filename in solution_cycle or filename == "phantom-home.html":
+        switcher = page.locator("nav.solutions-switcher .solutions-switcher-label")
+        require(switcher.count() == 1 and switcher.get_attribute("data-open-site-menu") == "Решения", "Solutions strip must open menu")
+        if filename in solution_cycle:
+            pos = solution_cycle.index(filename)
+            require(page.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == solution_cycle[(pos-1)%len(solution_cycle)], "Solutions predecessor mismatch")
+            require(page.locator(".solutions-switcher-neighbor--next").get_attribute("href") == solution_cycle[(pos+1)%len(solution_cycle)], "Solutions successor mismatch")
+        before = page.url
+        switcher.click()
+        menu = page.locator(".site-nav .site-menu").first if width > 1080 else page.locator(".site-mobile-group").first
+        require(menu.get_attribute("open") is not None and menu.locator('a[href="personal-solutions.html"]').is_visible() and page.url == before, "Solutions strip must actually open the existing menu")
+        page.keyboard.press("Escape")
+        if width <= 1080:
+            page.locator(".site-mobile-menu").evaluate("el=>el.removeAttribute('open')")
     product_cycle = ["phantom-micro.html","phantom-pc-2.html","phantom-pro-level-5.html","phantom-pro-level-6.html","phantom-ultra.html","phantom-boards.html","phantom-cross.html","phantom-active.html","phantom-monitoring.html","phantom-asr.html","stantsiya-zapisi.html","aviaton.html","pultex.html"]
     if filename in product_cycle:
         pos = product_cycle.index(filename)
@@ -648,7 +672,7 @@ def inspect_nav(page, filename: str, width: int):
         page.evaluate("scrollTo({top:0,behavior:'instant'})")
         require(page.locator(".constraint").count()==0, "Public audit commentary must be absent")
     if filename == "personal-solutions.html":
-        require(page.locator('.solutions-switcher-label[href="solutions.html"]').count() == 1, "Solutions hub link missing")
+        require(page.locator('.solutions-switcher-label[data-open-site-menu="Решения"]').count() == 1, "Solutions menu trigger missing")
         require(page.locator('.solutions-switcher-neighbor--previous[href="index.html"]').count() == 1, "Personal solutions predecessor must be CRM")
         require(page.locator('.solutions-switcher-neighbor--next[href="atom-energy.html"]').count() == 1, "Personal solutions must wrap to first industry")
         require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == "Решения" if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == "Решения", "Personal solutions must belong to Solutions")
@@ -1082,32 +1106,6 @@ def main():
                                 if filename != "migration-progress.html":
                                     inspect_mobile_footer_logos(page, width)
                                 inspect_active_underline_hover(page, filename, width)
-                                if filename == "solutions.html":
-                                    hub_nav = page.locator('nav.solutions-switcher[aria-label="Переход между решениями"]')
-                                    require(hub_nav.count() == 1,
-                                            "Solutions hub must have one navigation strip immediately after hero")
-                                    require(hub_nav.locator('a.solutions-switcher-label[href="solutions.html"]').count() == 1,
-                                            "Solutions hub navigation center must link to solutions.html")
-                                    require(hub_nav.locator('a.solutions-switcher-neighbor--previous[href="personal-solutions.html"]').count() == 1,
-                                            "Solutions hub previous neighbour must be CRM integration")
-                                    require(hub_nav.locator('a.solutions-switcher-neighbor--next[href="atom-energy.html"]').count() == 1,
-                                            "Solutions hub next neighbour must be Atomic Energy")
-                                    require(hub_nav.evaluate("(el) => el.previousElementSibling?.matches('section.hero')"),
-                                            "Solutions hub navigation must follow the first-screen hero")
-                                    hero_bg = page.locator('main > .hero').evaluate(
-                                        "(el) => getComputedStyle(el).backgroundImage")
-                                    require("solutions-hero-waves-20261117-v3.webp" in hero_bg,
-                                            f"Solutions background overridden by shared CSS: {hero_bg}")
-                                    image_ok = page.evaluate("""async () => {
-                                        const bg = getComputedStyle(document.querySelector('main > .hero')).backgroundImage;
-                                        const url = bg.match(/url\\(["']?([^"')]+)["']?\\)/)?.[1];
-                                        if (!url) return false;
-                                        const img = new Image();
-                                        img.src = url;
-                                        try { await img.decode(); return img.naturalWidth >= 1200; }
-                                        catch { return false; }
-                                    }""")
-                                    require(image_ok, "Solutions hero background asset is missing or cannot be decoded")
                                 if filename in ("news.html", "contacts.html"):
                                     expected_asset = ("news-hero-original-20261117.webp"
                                                       if filename == "news.html"
@@ -1169,8 +1167,8 @@ def main():
                                 if filename == "phantom-home.html":
                                     switcher = page.locator("a.solutions-switcher-label")
                                     require(switcher.count() == 1, "Solutions hub link is missing or duplicated")
-                                    require(switcher.get_attribute("href") == "solutions.html",
-                                            "All solutions link must open the local industry hub")
+                                    require(switcher.get_attribute("href") == "phantom-home.html#industries" and switcher.get_attribute("data-open-site-menu") == "Решения",
+                                            "Solutions link must open the menu with a homepage fallback")
                                     require(page.locator("#industries").count() == 1,
                                             "Homepage industries section must remain available")
                                     require(page.locator("#trust + #faq + #contact").count() == 1, "Home FAQ must follow attestation and precede consultation")
@@ -1199,15 +1197,15 @@ def main():
                                             "Cookie policy must link locally to privacy policy")
                                 if filename == "migration-progress.html":
                                     rows = page.locator("tr.page-row")
-                                    require(rows.count() == 54, "Migration registry must list exactly 54 actual site pages")
+                                    require(rows.count() == 53, "Migration registry must list exactly 53 actual site pages")
                                     page_numbers = page.locator("tr.page-row .page-number").all_text_contents()
-                                    require(sorted(page_numbers) == [f"{i:02d}" for i in range(1, 58) if i not in (3, 15, 57)],
-                                            "Registry must preserve stable identifiers except retired pages 03, 15 and 57")
+                                    require(sorted(page_numbers) == [f"{i:02d}" for i in range(1, 58) if i not in (2, 3, 15, 57)],
+                                            "Registry must preserve stable identifiers except retired pages 02, 03, 15 and 57")
                                     require(page.locator(".group-index").count() == 0,
                                             "Section headings should not display ordinal numbers")
                                     require(page.locator(".group-row th[colspan='7']").count() == 11,
                                             "Eleven actual site categories must span seven table columns")
-                                    expected_groups = [["Основные разделы",["01","02","49"]],["Решения – по отраслям",["07","13","08","09","14","11","12","10"]],["Решения – по задачам",["17","18","19","20","21","36"]],["Продукты – каталог и оборудование",["16","24","27","28","29","30","25"]],["Продукты – программное обеспечение",["33","26","34","35"]],["Продукты – специализированные комплексы",["31","32","22"]],["Документация",["43","42","41","40","44","45","23"]],["Поддержка",["39","05","37","38"]],["Компания",["06","52","46","53","50","51","47","48"]],["Публикации",["04","54"]],["Юридические документы",["55","56"]]]
+                                    expected_groups = [["Основные разделы",["01","49"]],["Решения – по отраслям",["07","13","08","09","14","11","12","10"]],["Решения – по задачам",["17","18","19","20","21","36"]],["Продукты – каталог и оборудование",["16","24","27","28","29","30","25"]],["Продукты – программное обеспечение",["33","26","34","35"]],["Продукты – специализированные комплексы",["31","32","22"]],["Документация",["43","42","41","40","44","45","23"]],["Поддержка",["39","05","37","38"]],["Компания",["06","52","46","53","50","51","47","48"]],["Публикации",["04","54"]],["Юридические документы",["55","56"]]]
                                     actual_groups = page.locator("tbody[data-section]").evaluate_all("(els) => els.map(el => [el.dataset.section, [...el.querySelectorAll('.page-number')].map(n => n.textContent.trim())])")
                                     require(actual_groups == expected_groups, "Registry groups and their stable IDs must match the navigation classification")
                                     group_counts = page.locator("tbody[data-section]").evaluate_all("(els) => els.map(el => [Number(el.querySelector('.group-count').textContent), el.querySelectorAll('.page-row').length])")
@@ -1217,12 +1215,12 @@ def main():
                                     require(page.locator('[data-legacy]').count() == 0,
                                             "Historical duplicate attributes must not appear in the progress table")
                                     filter_counts = page.locator('.filter-count').all_text_contents()
-                                    require(filter_counts == ["54", "15", "1", "38"],
-                                            "Filters must count only the 54 relevant pages")
+                                    require(filter_counts == ["53", "14", "1", "38"],
+                                            "Filters must count only the 53 relevant pages")
                                     metric_values = page.locator(".metrics .metric").all_text_contents()
                                     require(len(metric_values) == 4
-                                            and "54" in metric_values[0] and "Страниц сайта" in metric_values[0]
-                                            and "15" in metric_values[1] and "Готовы" in metric_values[1]
+                                            and "53" in metric_values[0] and "Страниц сайта" in metric_values[0]
+                                            and "14" in metric_values[1] and "Готовы" in metric_values[1]
                                             and "1" in metric_values[2] and "В работе" in metric_values[2]
                                             and "39" in metric_values[3] and "Не готовы" in metric_values[3],
                                             "Migration dashboard must show all four current summary metrics")
@@ -1252,14 +1250,14 @@ def main():
                                     require(header_titles == ["№", "Страница", "Старый сайт", "Новый сайт", "Код", "Перенесена", "Статус"],
                                             "Migration comparison table must have seven clear column names")
                                     ready_rows = page.locator('tr.page-row[data-ready="true"]')
-                                    require(ready_rows.count() == 15,
-                                            "Only fifteen agreed pages must be ready")
+                                    require(ready_rows.count() == 14,
+                                            "Only fourteen agreed pages must be ready")
                                     ready_files = ready_rows.locator(".page-file").all_text_contents()
-                                    require(set(ready_files) == {"phantom-home.html", "solutions.html", "contacts.html", "electroenergetika.html", "news.html", "support.html", "faq.html", "connection-schemes.html", "certificates.html", "support-phantom-4.html", "support-phantom-cross.html", "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html"},
-                                            "Ready flags must match the fifteen owner-approved pages")
-                                    require(ready_rows.locator(".check.ready").count() == 15,
+                                    require(set(ready_files) == {"phantom-home.html", "contacts.html", "electroenergetika.html", "news.html", "support.html", "faq.html", "connection-schemes.html", "certificates.html", "support-phantom-4.html", "support-phantom-cross.html", "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html"},
+                                            "Ready flags must match the fourteen owner-approved pages")
+                                    require(ready_rows.locator(".check.ready").count() == 14,
                                             "Each ready page must have a visible checkmark")
-                                    require(ready_rows.locator(".ready-status").count() == 15,
+                                    require(ready_rows.locator(".ready-status").count() == 14,
                                             "Each finished page needs a textual ready status")
                                     require(all(text.strip() == "✓Готово" for text in ready_rows.locator(".ready-status").all_text_contents()),
                                             "Ready statuses must display a green check followed by the word Готово")
@@ -1299,12 +1297,12 @@ def main():
                                         require(status_cell.evaluate("(el) => getComputedStyle(el).borderLeftWidth") in ("0px", "0"),
                                                 "Mobile cards must not have a separating vertical border")
 
-                                    require(page.locator('a.link.old.row-action').count() == 54,
-                                            "All 54 site pages must have an old-site action")
-                                    require(page.locator('a.link.stage.row-action').count() == 54,
+                                    require(page.locator('a.link.old.row-action').count() == 53,
+                                            "All 53 site pages must have an old-site action")
+                                    require(page.locator('a.link.stage.row-action').count() == 53,
                                             "Every canonical row must have a new-site action")
-                                    require(page.locator('a.link.github.row-action').count() == 54,
-                                            "All 54 site pages must have a code action")
+                                    require(page.locator('a.link.github.row-action').count() == 53,
+                                            "All 53 site pages must have a code action")
                                     require(page.locator('a.link.old').first.inner_text().startswith("Открыть"),
                                             "Old-site links must use an action label")
                                     require(page.locator('a.link.stage').first.inner_text().startswith("Открыть"),
@@ -1315,8 +1313,8 @@ def main():
                                             "Old-site action must explain its destination accessibly")
                                     require("новую версию" in page.locator('a.link.stage').first.get_attribute("aria-label"),
                                             "New-site action must explain its destination accessibly")
-                                    require(page.locator('a.link.stage[href^="https://relay.mixerland.ru:8443/mdis-preview/"]').count() == 54,
-                                            "All 54 canonical rows must keep their AEZA URLs")
+                                    require(page.locator('a.link.stage[href^="https://relay.mixerland.ru:8443/mdis-preview/"]').count() == 53,
+                                            "All 53 canonical rows must keep their AEZA URLs")
                                     require(page.get_by_role("heading", name="Как сравнить страницы").count() == 1,
                                             "Registry must explain how to compare the pages")
                                     require(page.locator(".guide-steps li").count() == 3,
@@ -1336,13 +1334,13 @@ def main():
                                     page.locator("#page-search").fill("контакты")
                                     require(page.locator("tr.page-row:visible").count() == 1,
                                             "Registry text search does not isolate Contacts")
-                                    page.locator("#page-search").fill("02")
-                                    require(page.locator('tr.page-row').filter(has=page.locator('.page-number', has_text="02")).first.is_visible(),
+                                    page.locator("#page-search").fill("06")
+                                    require(page.locator('tr.page-row').filter(has=page.locator('.page-number', has_text="06")).first.is_visible(),
                                             "Registry text search must support row numbers")
                                     page.locator("#page-search").fill("")
                                     page.locator('button[data-filter="ready"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 15,
-                                            "Ready filter must show fifteen pages")
+                                    require(page.locator("tr.page-row:visible").count() == 14,
+                                            "Ready filter must show fourteen pages")
                                     page.locator('button[data-filter="pending"]').click()
                                     require(page.locator("tr.page-row:visible").count() == 1,
                                             "In-progress filter must include only page 06")
@@ -1364,8 +1362,8 @@ def main():
                                     require(page.locator('button[data-filter="archive"]').count() == 0,
                                             "Archive filter must not be present")
                                     page.locator('button[data-filter="all"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 54,
-                                            "All filter must show only the 54 relevant pages")
+                                    require(page.locator("tr.page-row:visible").count() == 53,
+                                            "All filter must show only the 53 relevant pages")
                                 if filename == "company.html":
                                     inspect_theme_persistence(page, base, theme)
                                 RESULTS.append({"page": filename, "width": width, "theme": theme, "ok": True})
