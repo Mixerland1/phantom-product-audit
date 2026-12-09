@@ -851,6 +851,9 @@ def inspect_nav(page, filename: str, width: int):
             require(page.url.endswith("/contacts.html"),
                     "Contacts next company arrow did not return correctly")
     if filename == "requisites.html":
+        require(page.locator("main .document-file-card--single").count() == 2, "Requisites must use the Phantom 4 document card layout")
+        require(page.locator("main .doc-meta, main .doc-card p, main .note, #which h2, #request h2").count() == 0, "No repeated document descriptions or procedural blocks")
+        require(page.locator("main .hero-subtitle").inner_text().replace("\u00a0", " ").strip() == "Учётные карточки предприятий МДИС для оформления договоров, счетов и закупочной документации", "Requisites hero must describe the documents directly")
         downloads = [
             ("assets/requisites/mdis-ooo-mdis.pdf", "Реквизиты_ООО_МДИС.pdf",
              "04372497b5ba585312f6c5fbd8433dad80c2e5494131d92cdc09c16e09d0e7c0"),
