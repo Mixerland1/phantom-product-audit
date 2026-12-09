@@ -14,13 +14,30 @@ jobs:
         run: |
           python - <<'PY'
           import urllib.request, re, html
-          req=urllib.request.Request('https://mdis.ru/about/',headers={'User-Agent':'Mozilla/5.0'})
-          with urllib.request.urlopen(req,timeout=25) as f:
-              source=f.read().decode('utf-8','replace')
-          print('SOURCE_BYTES',len(source))
-          for m in re.finditer(r'<(?:script|iframe|div)\b[^>]*(?:yandex|constructor|geography|map)[^>]*>',source,re.I):
-              tag=html.unescape(m.group(0))
-              print('MAP_TAG',tag[:2000])
-          for m in re.finditer(r'(?:constructor:[a-f0-9]{16,}|(?:https?:)?//[^"\s<>]*(?:api-maps\.yandex|yandex\.(?:ru|com)/map-widget)[^"\s<>]*)',source,re.I):
-              print('MAP_SOURCE',html.unescape(m.group(0))[:2000])
+          from urllib.parse import urljoin, urlsplit
+          base='https://mdis.ru/about/'
+          def fetch(url):
+              req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'})
+              with urllib.request.urlopen(req,timeout=20) as f:
+                  return f.read().decode('utf-8','replace')
+          source=fetch(base)
+          for m in re.finditer(r'<script\b([^>]*)>(.*?)</script\s*>',source,re.I|re.S):
+              attrs,body=m.groups()
+              if re.search(r'about_map|ymaps|Placemark|geography',body,re.I):
+                  print('INLINE_MAP_START')
+                  print(body[:30000])
+                  print('INLINE_MAP_END')
+              src=re.search(r'src=["\']([^"\']+)["\']',attrs,re.I)
+              if not src: continue
+              url=urljoin(base,html.unescape(src.group(1)))
+              if urlsplit(url).netloc not in ('mdis.ru','www.mdis.ru'): continue
+              try: js=fetch(url)
+              except Exception as e:
+                  print('SCRIPT_ERROR',url,str(e))
+                  continue
+              if not re.search(r'about_map|ymaps\.Placemark|ymaps\.Map',js): continue
+              print('MAP_SCRIPT',url)
+              for hit in re.finditer(r'about_map|ymaps\.Placemark|ymaps\.Map',js):
+                  print('MAP_CONTEXT',js[max(0,hit.start()-700):hit.start()+16000])
+                  if hit.start()>1000000: break
           PY
