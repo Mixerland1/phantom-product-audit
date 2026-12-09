@@ -31,3 +31,12 @@ html[data-theme=dark] main.support-hub > .hero.support-hero {
 
 .support-hub .support-maintenance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:600px){.support-hub .support-maintenance-grid{grid-template-columns:1fr}}
+
+/* Quiet asynchronous waves at the original SVG junctions. No change to track geometry. */
+.support-hub .support-motion-nodes .support-node-ripple{transform-box:fill-box;transform-origin:center;animation:support-node-ripple var(--ripple-period,7s) ease-out var(--ripple-phase,0s) infinite;animation-play-state:paused}
+.support-hub .support-hero[data-motion-ready] .support-node-ripple{visibility:visible}
+.support-hub .support-hero[data-motion-active] .support-node-ripple{animation-play-state:running}
+.support-hub .support-hero:not([data-motion-ready]) .support-node-ripple[data-generated]{visibility:hidden}
+.support-hub .support-hero:not([data-motion-ready]) .support-node-ripple{animation:none}
+@keyframes support-node-ripple{0%{transform:scale(.55);opacity:0}4%{transform:scale(.75);opacity:1}32%{transform:scale(3.2);opacity:0}100%{transform:scale(3.2);opacity:0}}
+@media(prefers-reduced-motion:reduce){.support-hub .support-motion-nodes .support-node-ripple{animation:none!important}.support-hub .support-node-ripple[data-generated]{visibility:hidden!important}}

@@ -430,6 +430,17 @@ try:
                 assert hero.locator(".support-motion-pulse").count()==8
                 assert hero.locator(".support-motion-plate").count()==0
                 assert hero.locator(".support-motion-nodes").count()==1
+                rings=hero.locator(".support-node-ripple")
+                assert rings.count()==hero.locator(".support-motion-nodes circle:not(.ring)").count()==22
+                assert rings.evaluate_all("""els=>{
+                    const group=els[0].parentElement;
+                    const dots=[...group.querySelectorAll('circle:not(.ring)')];
+                    return new Set(els.map(e=>getComputedStyle(e).animationDuration)).size>1
+                        && new Set(els.map(e=>getComputedStyle(e).animationDelay)).size>1
+                        && els.every(e=>dots.some(d=>d.getAttribute('cx')===e.getAttribute('cx')&&d.getAttribute('cy')===e.getAttribute('cy')))
+                        && els.every(e=>getComputedStyle(e).animationPlayState==='running');
+                }""")
+                assert rings.first.evaluate("""el=>el.getAnimations()[0].effect.getKeyframes().some(k=>k.transform==='scale(3.2)'&&Number(k.opacity)===0)""")
                 geometry=hero.locator(".support-hero-motion").evaluate("""el => {
                     const tracks=[...el.querySelectorAll('.support-motion-track')];
                     const pulses=[...el.querySelectorAll('.support-motion-pulse')];
@@ -450,6 +461,7 @@ try:
                 toggle.press("Enter")
                 assert toggle.get_attribute("aria-pressed")=="true"
                 assert pulse.evaluate("el=>getComputedStyle(el).animationPlayState")=="paused"
+                assert rings.evaluate_all("els=>els.every(e=>getComputedStyle(e).animationPlayState==='paused')")
                 # A CSS pause can be pending until the next rendering update.
                 # Wait for the animation's ready promise, not just computed CSS;
                 # then require the actual animation clock AND rendered phase to stay fixed.
@@ -474,12 +486,16 @@ try:
                 page.emulate_media(reduced_motion="reduce")
                 page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
                 assert toggle.is_hidden() and pulse.is_hidden()
+                assert rings.evaluate_all("els=>els.every(e=>getComputedStyle(e).animationName==='none')")
+                assert hero.locator(".support-node-ripple[data-generated]").first.is_hidden()
                 page.goto(base+"support-phantom-cross.html")
                 assert hero.locator(".support-motion-track").count()==8
                 assert hero.locator(".support-motion-pulse").count()==8
                 assert hero.locator(".support-motion-plate").count()==0
                 page.emulate_media(reduced_motion="no-preference")
                 page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
+                assert hero.locator(".support-node-ripple").count()==22
+                assert hero.locator(".support-node-ripple").first.evaluate("e=>getComputedStyle(e).animationPlayState")== "running"
                 page.screenshot(path=str(OUT/f"documentation-hero-{width}-{theme}.png"))
                 assert not errors,errors
                 ctx.close()
