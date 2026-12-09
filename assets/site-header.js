@@ -47,7 +47,6 @@
     certificates:page('certificates.html','certificates.html','certificates.html'),
     requisites:page('requisites.html','requisites.html','requisites.html'),
     rewards:page('rewards.html','rewards.html','rewards.html'),
-    solutions:page('solutions.html','solutions.html','solutions.html'),
     privacy:page('privacy-policy.html','privacy-policy.html','privacy-policy.html'),
     cookie:page('cookie-policy.html','cookie-policy.html','cookie-policy.html'),
     ipTelephony:page('ip-telephony.html','ip-telephony.html','ip-telephony.html'),
@@ -151,8 +150,8 @@
     {label:'Комплексная модернизация',href:paths.modernization},
     {label:'Обучение',href:paths.training}
   ];
-  const desktopNav=`${desktopMenu('Решения',solutions,paths.solutions,'Все решения',false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Документация',documentationItems,null,null,true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${desktopMenu('Публикации',publicationItems,null,null,true,null,true)}${contactLink}`;
-  const mobileNav=`${mobileMenu('Решения',solutions,paths.solutions,'Все решения',solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Документация',documentationItems,null,null)}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${mobileMenu('Публикации',publicationItems,null,null)}${contactLink}`;
+  const desktopNav=`${desktopMenu('Решения',solutions,null,null,false,solutionGroups)}${desktopMenu('Продукты',products,paths.catalog,'Каталог продуктов',false,productGroups)}${desktopMenu('Документация',documentationItems,null,null,true)}${desktopMenu('Поддержка',supportItems,null,null,true,null,true)}${desktopMenu('Компания',companyItems,paths.company,'О компании',true)}${desktopMenu('Публикации',publicationItems,null,null,true,null,true)}${contactLink}`;
+  const mobileNav=`${mobileMenu('Решения',solutions,null,null,solutionGroups)}${mobileMenu('Продукты',products,paths.catalog,'Каталог продуктов',productGroups)}${mobileMenu('Документация',documentationItems,null,null)}${mobileMenu('Поддержка',supportItems,null,null)}${mobileMenu('Компания',companyItems,paths.company,'О компании')}${mobileMenu('Публикации',publicationItems,null,null)}${contactLink}`;
 
   header.className='header site-header';
   const brandLogoPath=document.documentElement.dataset.theme==='dark'?'assets/logos/phantom.svg':'assets/logos/phantom-black.svg';
@@ -160,10 +159,9 @@
 
   const currentPath=decodeURIComponent(location.pathname).replace(/\/+$/,'');
   const isCurrent=item=>{try{const url=new URL(item.href,location.href);return url.origin===location.origin&&decodeURIComponent(url.pathname).replace(/\/+$/,'')===currentPath}catch(error){return false}};
-  const isSolutionsHub=/\/solutions\.html$/.test(currentPath);
   const isCompanyLegalPage=/\/(?:privacy-policy|cookie-policy|company|clients|requisites|partners|rewards|history|reviews|certificates)\.html$/.test(currentPath);
   const syncCurrentGroup=()=>{
-    const currentGroup=isCompanyLegalPage?4:(isNewsPage||isNewsArticle||isArticlesPage)?5:isDocumentationChild?2:(isSupportHub||isSupportChild)?3:(isSolutionsHub||solutions.some(isCurrent))?0:(products.some(isCurrent)||/\/(?:phantom-catalog|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1;
+    const currentGroup=isCompanyLegalPage?4:(isNewsPage||isNewsArticle||isArticlesPage)?5:isDocumentationChild?2:(isSupportHub||isSupportChild)?3:solutions.some(isCurrent)?0:(products.some(isCurrent)||/\/(?:phantom-catalog|0[6-9]_[^/]+)\.html$/.test(currentPath))?1:-1;
     const desktopGroups=header.querySelectorAll('.site-menu');
     const mobileGroups=header.querySelectorAll('.site-mobile-group');
     desktopGroups.forEach((g,i)=>{g.classList.toggle('site-menu--current',i===currentGroup);const summary=g.querySelector('summary');if(i===currentGroup)summary.setAttribute('aria-current','page');else summary.removeAttribute('aria-current')});

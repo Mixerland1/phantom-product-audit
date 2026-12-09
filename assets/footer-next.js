@@ -77,7 +77,6 @@
   const supportPosition=()=>supportHub?(location.hash==='#contact'?2:1):supportIndex;
   const isContacts=!source&&/\/contacts\.html$/.test(pathname);
   const solutionPages=[
-    {path:'solutions.html',name:'Все решения'},
     {path:'atom-energy.html',name:'Атомная энергетика'},
     {path:source?'03_Готовый_вариант_Электроэнергетика.html':'electroenergetika.html',name:'Электроэнергетика'},
     {path:'industrial.html',name:'Промышленные предприятия'},
@@ -105,20 +104,17 @@
     const docsContext=()=>isDocumentation;
     const pagesFor=()=>isContacts?contactPages:isCompany?companyPages:docsContext()?documentationPages:isSupport?supportPages:isProduct?productPages:solutionPages;
     const indexFor=()=>isContacts?1:isCompany?companyIndex:docsContext()?documentationIndex:isSupport?supportPosition():isProduct?productIndex:solutionIndex;
-    const context=()=>isCompany?['Переход между разделами компании','Предыдущий раздел компании','Следующий раздел компании','О компании','company.html']:docsContext()?['Переход между страницами документации','Предыдущий документ','Следующий документ','Документация','support-phantom-cross.html#documentation-menu']:isSupport?['Переход между разделами поддержки','Предыдущий раздел поддержки','Следующий раздел поддержки',supportPages[supportPosition()].name,supportPages[supportPosition()].path]:isProduct?['Переход между продуктами','Предыдущий продукт','Следующий продукт','Все продукты',source?homePath+'#products':'phantom-catalog.html']:['Переход между решениями','Предыдущее решение','Следующее решение','Все решения','solutions.html'];
+    const context=()=>isCompany?['Переход между разделами компании','Предыдущий раздел компании','Следующий раздел компании','О компании','company.html']:docsContext()?['Переход между страницами документации','Предыдущий документ','Следующий документ','Документация','support-phantom-cross.html#documentation-menu']:isSupport?['Переход между разделами поддержки','Предыдущий раздел поддержки','Следующий раздел поддержки',supportPages[supportPosition()].name,supportPages[supportPosition()].path]:isProduct?['Переход между продуктами','Предыдущий продукт','Следующий продукт','Все продукты',source?homePath+'#products':'phantom-catalog.html']:['Переход между решениями','Предыдущее решение','Следующее решение','Решения',homePath+'#industries'];
     const [navigationName,previousName,nextName,allLabel,allLink]=context();
     const pageAt=offset=>{
       const pages=pagesFor(),currentIndex=indexFor();
-      if(isSolution&&currentIndex>0){
-        const detailPages=pages.slice(1);
-        return detailPages[(currentIndex-1+offset+detailPages.length)%detailPages.length];
-      }
       return pages[(currentIndex+offset+pages.length)%pages.length];
     };
     const switcher=document.createElement('nav');
     switcher.className='solutions-switcher';
     switcher.setAttribute('aria-label',navigationName);
     switcher.innerHTML=`<div class="wrap"><div class="solutions-switcher-layout"><a class="solutions-switcher-neighbor solutions-switcher-neighbor--previous" href="${pageAt(-1).path}">${pageAt(-1).name}</a><div class="solutions-switcher-toolbar"><button class="solutions-switcher-control" type="button" aria-label="${previousName}" title="${previousName}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><a class="solutions-switcher-label" href="${allLink}">${allLabel}</a><button class="solutions-switcher-control" type="button" aria-label="${nextName}" title="${nextName}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div><a class="solutions-switcher-neighbor solutions-switcher-neighbor--next" href="${pageAt(1).path}">${pageAt(1).name}</a></div></div>`;
+    if(isSolution){const hub=switcher.querySelector('.solutions-switcher-label');hub.dataset.openSiteMenu='Решения';hub.setAttribute('aria-label','Открыть меню решений');}
     const [previous,next]=switcher.querySelectorAll('.solutions-switcher-control');
     previous.setAttribute('aria-label',`${previousName}: ${pageAt(-1).name}`);
     previous.title=`${previousName}: ${pageAt(-1).name}`;
