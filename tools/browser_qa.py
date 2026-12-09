@@ -745,7 +745,8 @@ def inspect_nav(page, filename: str, width: int):
     if filename == "company.html":
         require("ведущий российский разработчик и производитель современных систем" in " ".join(page.locator("main .company-hero-copy").inner_text().split()), "Company source positioning lost")
         require("Объединение удалённых объектов в единую систему" in " ".join(page.locator(".company-benefits").inner_text().split()), "Source network capability lost")
-        require("понимании задач заказчика" in page.locator(".company-mission-foundation").inner_text(), "Mission foundation lost")
+        require(" ".join(page.locator(".company-mission-foundation").inner_text().split()) == "Современные технологии и понимание задач заказчика – основа нашей работы", "Approved mission tagline changed")
+        require(page.locator("#mission h3").last.inner_text() == "Возможности систем «Фантом»", "Approved capability heading changed")
         require(page.locator('#mission a[href="certificates.html#rosseti"]').inner_text() == "аттестовано", "Contextual attestation link missing")
         require(page.locator('#mission a[href="news-rosseti-recommendation.html"]').inner_text() == "рекомендовано", "Contextual recommendation link missing")
         geography = page.locator("#company-geography-map")
