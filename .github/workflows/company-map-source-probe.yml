@@ -13,31 +13,17 @@ jobs:
       - name: Recover original map integration from official source
         run: |
           python - <<'PY'
-          import urllib.request, re, html
-          from urllib.parse import urljoin, urlsplit
-          base='https://mdis.ru/about/'
+          import urllib.request, re, base64, hashlib
+          base='https://mdis.ru'
           def fetch(url):
               req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'})
               with urllib.request.urlopen(req,timeout=20) as f:
-                  return f.read().decode('utf-8','replace')
-          source=fetch(base)
-          for m in re.finditer(r'<script\b([^>]*)>(.*?)</script\s*>',source,re.I|re.S):
-              attrs,body=m.groups()
-              if re.search(r'about_map|ymaps|Placemark|geography',body,re.I):
-                  print('INLINE_MAP_START')
-                  print(body[:30000])
-                  print('INLINE_MAP_END')
-              src=re.search(r'src=["\']([^"\']+)["\']',attrs,re.I)
-              if not src: continue
-              url=urljoin(base,html.unescape(src.group(1)))
-              if urlsplit(url).netloc not in ('mdis.ru','www.mdis.ru'): continue
-              try: js=fetch(url)
-              except Exception as e:
-                  print('SCRIPT_ERROR',url,str(e))
-                  continue
-              if not re.search(r'about_map|ymaps\.Placemark|ymaps\.Map',js): continue
-              print('MAP_SCRIPT',url)
-              for hit in re.finditer(r'about_map|ymaps\.Placemark|ymaps\.Map',js):
-                  print('MAP_CONTEXT',js[max(0,hit.start()-700):hit.start()+16000])
-                  if hit.start()>1000000: break
+                  return f.read()
+          source=fetch(base+'/about/').decode('utf-8','replace')
+          paths=sorted(set(re.findall(r'iconImageHref:\s*["\'](/upload/uf/[^"\']+\.svg)["\']',source)))
+          print('ORIGINAL_ICONS',len(paths))
+          for path in paths:
+              data=fetch(base+path)
+              if len(data)>100000 or b'<svg' not in data: raise ValueError(path)
+              print('ICON_DATA',path,hashlib.sha256(data).hexdigest(),base64.b64encode(data).decode('ascii'))
           PY
