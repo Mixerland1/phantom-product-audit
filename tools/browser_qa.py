@@ -563,7 +563,8 @@ def inspect_nav(page, filename: str, width: int):
             require(page.locator(f'main .small-card a[href="{href}"]').count() == 1, f"Catalog route missing: {href}")
     if filename == "support-phantom-cross.html":
         require(page.locator("main .doc-card a.doc-open").count() == 3, "Cross manual count changed")
-        require(page.locator("#user .doc-date").inner_text().replace("\xa0", " ").endswith("28.07.2026"), "Cross user guide edition missing")
+        require(page.locator("main .doc-card .doc-date, main .doc-card .doc-version").count() == 0, "Redundant manual metadata returned")
+        require("28.07.2026" in (page.locator("#user").get_attribute("data-search-details") or ""), "Verified edition search alias missing")
         require(page.locator("#guide a").count() == 3, "Cross role index missing")
         require(page.locator("#request a[href^='mailto:support@mdis.ru']").count() == 1, "Cross support request missing")
     if filename == "connection-schemes.html":
@@ -829,7 +830,7 @@ def inspect_nav(page, filename: str, width: int):
         hub = "support-phantom-cross.html#documentation-menu" if is_documentation else filename
         require(nav.locator(f'a.solutions-switcher-label[href="{hub}"]').count() == 1, "Context hub link missing")
         if is_documentation:
-            require(page.locator(".hero .documentation-kicker").inner_text().strip() == "Документация", "Shared section heading missing")
+            require(page.locator("main .hero h1").count() == 1, "Documentation page heading missing")
             require(page.locator(".documentation-menu h2").count() == 0 and page.locator(".documentation-menu").get_attribute("aria-label") == "Разделы документации", "Sidebar must omit redundant visual heading but retain accessible name")
             require(page.locator(".documentation-menu a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))") == documentation_cycle, "All seven documentation links must be present in the hero")
             require(page.locator(".documentation-menu a[aria-current='page']").get_attribute("href") == filename, "Current documentation page must be highlighted")

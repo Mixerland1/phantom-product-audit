@@ -61,7 +61,10 @@ function build(sources,products,manifests,videos){
      const ownId=a[0].match(/^<article\b[^>]*\bid="([^"]+)"/i)?.[1];
      const section=ownId??nearest(html,a.index,"section");
      const context=page+(section?"#"+section:"");
-     const fields=[...a[0].matchAll(/<(?:p|span|div)\b[^>]*class="(?:doc-version|doc-date|doc-detail|document-attrs|original-title|filename)"[^>]*>([\s\S]*?)<\/(?:p|span|div)>/gi)].map(x=>clean(x[1])).filter(Boolean);
+     let fields=[...a[0].matchAll(/<(?:p|span|div)\b[^>]*class="(?:doc-version|doc-date|doc-detail|document-attrs|original-title|filename)"[^>]*>([\s\S]*?)<\/(?:p|span|div)>/gi)].map(x=>clean(x[1])).filter(Boolean);
+     // Previously verified metadata remains searchable, not a visible card requirement.
+     const retainedDetails=a[0].match(/^<article\b[^>]*\bdata-search-details="([^"]*)"/i)?.[1];
+     if(retainedDetails!==undefined)fields=retainedDetails?[clean(retainedDetails)]:[];
      // Preserve the original document label for search without duplicating visible card headings.
      const originalLabel=a[0].match(/^<article\b[^>]*\bdata-search-original-title="([^"]+)"/i)?.[1];
      if(originalLabel)fields.push(clean(originalLabel));
