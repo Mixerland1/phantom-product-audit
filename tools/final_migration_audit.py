@@ -137,8 +137,8 @@ def run():
     if (ROOT/"solutions.html").exists():
         finding("retired_hub","solutions.html","Retired intermediary page must be absent")
     # Owner rule: decorative background motion has no user-facing play/pause control.
-    forbidden_motion=re.compile(r"support-(?:motion|art)-toggle|phantom-support-motion-paused|(?:animation|motion|ripple|pulse|hero)[-_](?:pause|play|toggle|control)(?![-\w])|(?:pause|play|toggle)[-_](?:animation|motion|ripple|pulse|hero)(?![-\w])|(?:Пауза|Приостановить|Возобновить|Остановить|Запустить)\\s+анимаци",re.I)
-    retired_route=re.compile(r"(?<![\\w-])solutions\\.html(?:[#?\\\"'\\s]|$)")
+    forbidden_motion=re.compile(r"support-(?:motion|art)-toggle|phantom-support-motion-paused|(?:animation|motion|ripple|pulse|hero)[-_](?:pause|play|toggle|control)(?![-\w])|(?:pause|play|toggle)[-_](?:animation|motion|ripple|pulse|hero)(?![-\w])|(?:Пауза|Приостановить|Возобновить|Остановить|Запустить)\s+анимаци",re.I)
+    retired_route=re.compile(r"(?<![\w-])solutions\.html(?:[#?\"'\s]|$)")
     public_sources=list(ROOT.glob("*.html"))+list((ROOT/"assets").rglob("*.js"))+list((ROOT/"assets").rglob("*.css"))
     for source in public_sources:
         content=source.read_text(encoding="utf-8-sig")
