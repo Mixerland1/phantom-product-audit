@@ -84,3 +84,19 @@ main[data-documentation-template="phantom4"] .document-standard-group :is(.doc-g
 @media(min-width:701px){main[data-documentation-template="phantom4"] .document-standard-group :is(.doc-grid,.documents-grid,.docs,.docs-grid,.document-grid):has(>.document-file-card)>.document-file-card:last-child:nth-child(odd){grid-column:1/-1}}
 @media(max-width:900px){main[data-documentation-template="phantom4"] .document-standard-group{padding:59px 0}}
 @media(max-width:600px){main[data-documentation-template="phantom4"] .document-standard-group{padding:45px 0}}
+
+/* Brochure editions: one outer card, no nested panels. */
+main[data-search-scope="materials"] #brochures .document-brochure-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+main[data-documentation-template="phantom4"] #brochures .document-brochure-grid>.document-file-card:last-child:nth-child(odd){grid-column:auto}
+main[data-search-scope="materials"] #brochures article.document-file-card--group{grid-template-rows:auto 1fr auto;column-gap:12px;row-gap:8px;align-items:start}
+main[data-search-scope="materials"] #brochures .document-file-card--group>.document-file-icon{grid-column:1;grid-row:1/3}
+main[data-search-scope="materials"] #brochures .document-file-card--group>.document-file-content{display:contents}
+main[data-search-scope="materials"] #brochures .document-file-card--group .document-file-content>h3{grid-column:2;grid-row:1;min-height:2.64em}
+main[data-search-scope="materials"] #brochures .document-file-card--group .document-file-content>p{grid-column:2;grid-row:2}
+main[data-search-scope="materials"] #brochures .document-file-editions{grid-column:1/-1;grid-row:3;display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:6px 0 0}
+main[data-search-scope="materials"] #brochures .document-file-editions>.document-edition-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:0;border:0;border-top:1px solid var(--line);border-radius:0;background:none;min-width:0}
+main[data-search-scope="materials"] #brochures .document-edition-year{color:var(--ink);font-weight:650;font-size:14px;white-space:nowrap}
+main[data-search-scope="materials"] #brochures .document-edition-row .document-file-size{font-size:13px;white-space:nowrap}
+main[data-search-scope="materials"] #brochures .document-edition-row .document-edition-link{display:inline-flex;align-items:center;justify-content:flex-end;gap:4px;padding:0;margin:0;min-height:44px;white-space:nowrap}
+main[data-search-scope="materials"] #brochures .document-edition-link span{display:inline;color:inherit;font-size:inherit}
+@media(max-width:900px){main[data-search-scope="materials"] #brochures .document-brochure-grid{grid-template-columns:minmax(0,1fr)}main[data-search-scope="materials"] #brochures .document-file-card--group .document-file-content>h3{min-height:0}}

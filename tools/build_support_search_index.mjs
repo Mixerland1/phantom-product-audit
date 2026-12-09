@@ -77,10 +77,10 @@ function build(sources,products,manifests,videos){
        let title=heading,detail=fields.join(" · ");
        if(links.length>1){
          const before=a[0].slice(0,link.index);
-         const year=clean([...before.matchAll(/<span>(Материал\s+[^<]+)<\/span>/g)].at(-1)?.[1]??"");
+         const year=clean(link[0].match(/\bdata-search-edition="([^"]+)"/i)?.[1]??[...before.matchAll(/<span>(Материал\s+[^<]+)<\/span>/g)].at(-1)?.[1]??"");
          if(!year)fail("Missing brochure edition "+href);
          title=heading+" – "+year.toLowerCase();
-         detail=clean(link[2]).replace(/\s*↗$/,"");
+         detail=clean(link[0].match(/\bdata-search-original-title="([^"]+)"/i)?.[1]??link[2]).replace(/\s*↗$/,"");
        }
        const item={kind:"document",title,product,href,context,format:ext};
        if(d)item.bytes=d.bytes;
