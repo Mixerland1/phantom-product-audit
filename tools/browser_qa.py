@@ -686,8 +686,13 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('.solutions-switcher-neighbor--next[href="atom-energy.html"]').count() == 1, "Personal solutions must wrap to first industry")
         require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == "Решения" if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == "Решения", "Personal solutions must belong to Solutions")
     if filename == "modernization.html":
+        require("Архивная версия ПО для ОС до Windows 7." in " ".join(page.locator("#software").inner_text().split()), "Confirmed Phantom 2.3 lifecycle wording must be precise")
+        require("архивн" not in page.locator("#situations").inner_text().lower(), "No generalized archival labels for modernization")
         require(page.locator('a[href="history.html#modernization"]').count() >= 1, "Modernization case should link to local history")
     if filename == "training.html":
+        require(page.locator("#programs .training-card").count() == 4, "Four original training programs must remain")
+        require("архивн" not in page.locator("#programs").inner_text().lower(), "No archival labels for training programs")
+        require(page.locator("#programs .training-note").count() == 0, "Unsupported training availability disclaimer must not return")
         require(page.locator('a[href="connection-schemes.html"]').count() >= 1, "Training page lacks connection schemes")
         if width == 375:
             page.locator(".solutions-switcher-control").last.click()
@@ -868,6 +873,10 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('a[href^="assets/reviews/"]').count() == 6,
                 "Six local customer letter scans missing")
     if filename == "articles.html":
+        require(page.locator("main .archive-card").count() == 17, "All 17 article titles must remain")
+        article_copy = page.locator("main").text_content().lower()
+        require(not re.search(r"архивн[а-яё]*|архив\s+(?:статей|публикаций|материалов)|(?:статья|материал)\s+в\s+архиве", article_copy), "Unsupported archival article labels must not return")
+        require("архив" not in page.locator('meta[name="description"]').get_attribute("content").lower(), "Article SEO must be neutral")
         require(page.locator('.solutions-switcher-label[href="articles.html"]').count() == 1,
                 "Articles publication navigation missing")
         require(page.locator('.solutions-switcher-neighbor--previous[href="news.html"]').count() == 1, "Articles must lead back to News")
