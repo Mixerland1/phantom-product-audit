@@ -1,0 +1,144 @@
+{
+  "source": "https://mdis.ru/about/",
+  "verified": "2026-12-09",
+  "originalCenter": [
+    50.2382263,
+    72.3049275
+  ],
+  "originalZoom": 3,
+  "originalIcon": {
+    "path": "assets/company-geography-pin.svg",
+    "sha256": "d726311468f4ed6e715be74952a0f43049bba3c6ef5b585541e09dfdadb852cc",
+    "size": [
+      40,
+      60
+    ],
+    "offset": [
+      -20,
+      -30
+    ],
+    "sourcePaths": [
+      "/upload/uf/32d/32d823411fcaff0309691499271882c5.svg",
+      "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg",
+      "/upload/uf/b6c/b6cd1e0cf42906c1a5278a1320f6a535.svg",
+      "/upload/uf/c2d/c2d422599b8bf4378801c37b93944e96.svg"
+    ]
+  },
+  "points": [
+    {
+      "lat": 55.7494733,
+      "lon": 37.3523255,
+      "icon": "/upload/uf/b6c/b6cd1e0cf42906c1a5278a1320f6a535.svg"
+    },
+    {
+      "lat": 44.4858889,
+      "lon": 39.167737,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 59.9342802,
+      "lon": 30.3350986,
+      "icon": "/upload/uf/c2d/c2d422599b8bf4378801c37b93944e96.svg"
+    },
+    {
+      "lat": 51.5563789,
+      "lon": 45.9798167,
+      "icon": "/upload/uf/c2d/c2d422599b8bf4378801c37b93944e96.svg"
+    },
+    {
+      "lat": 46.9641127,
+      "lon": 142.7347556,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 56.0152834,
+      "lon": 92.8932476,
+      "icon": "/upload/uf/c2d/c2d422599b8bf4378801c37b93944e96.svg"
+    },
+    {
+      "lat": 55.8304307,
+      "lon": 49.0660806,
+      "icon": "/upload/uf/32d/32d823411fcaff0309691499271882c5.svg"
+    },
+    {
+      "lat": 40.065216,
+      "lon": 43.919732,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 53.6960092,
+      "lon": 25.7356085,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 8.1689788,
+      "lon": 77.710136,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 22.251977,
+      "lon": 114.1482833,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 28.8297793,
+      "lon": 50.8837795,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 45.0392674,
+      "lon": 38.987221,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 56.8389261,
+      "lon": 60.6057025,
+      "icon": "/upload/uf/b6c/b6cd1e0cf42906c1a5278a1320f6a535.svg"
+    },
+    {
+      "lat": 56.0152834,
+      "lon": 92.8932476,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 52.2869741,
+      "lon": 104.3050183,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 48.5027313,
+      "lon": 135.0662599,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 55.1644419,
+      "lon": 61.4368431,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 62.0354523,
+      "lon": 129.6754745,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 61.0090919,
+      "lon": 69.0374596,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 54.9884804,
+      "lon": 73.3242362,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 56.8389261,
+      "lon": 60.6057025,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    },
+    {
+      "lat": 52.0515032,
+      "lon": 113.4711906,
+      "icon": "/upload/uf/4cf/4cf0aead5988110162af0a4a9f29771e.svg"
+    }
+  ]
+}
