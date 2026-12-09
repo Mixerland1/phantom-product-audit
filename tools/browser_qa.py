@@ -913,15 +913,21 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('a[href^="assets/reviews/"]').count() == 6,
                 "Six local customer letter scans missing")
     if filename == "articles.html":
-        require(page.locator("main .archive-card").count() == 17, "All 17 article titles must remain")
-        article_copy = page.locator("main").text_content().lower()
+        cards = page.locator("#updates .news-grid > article.news-card")
+        require(cards.count() == 17, "All 17 original articles must be listed")
+        require(page.locator("main .topic-grid, main .archive-grid, main details, main .hero-panel").count() == 0,
+                "No duplicate editorial sections or hidden articles")
+        require(page.locator("main > .hero.hero--news").count() == 1, "Articles must share the News hero")
+        require(page.locator("main > .hero + .solutions-switcher").evaluate("el=>getComputedStyle(el).display==='none'"),
+                "Article feed must use the same visible navigation as News")
+        article_copy = page.locator("main").inner_text().lower()
         require(not re.search(r"архивн[а-яё]*|архив\s+(?:статей|публикаций|материалов)|(?:статья|материал)\s+в\s+архиве", article_copy), "Unsupported archival article labels must not return")
         require("архив" not in page.locator('meta[name="description"]').get_attribute("content").lower(), "Article SEO must be neutral")
-        require(page.locator('.solutions-switcher-label[href="articles.html"]').count() == 1,
-                "Articles publication navigation missing")
-        require(page.locator('.solutions-switcher-neighbor--previous[href="news.html"]').count() == 1, "Articles must lead back to News")
-        require(page.locator('a[href="news.html"]').count() >= 1,
-                "Articles lack news backlink")
+        require(page.locator('.site-nav .site-menu--current a[href="articles.html"][aria-current="page"]').count() == 1, "Articles active publication menu missing")
+        require(page.locator('a[href="news.html"]').count() >= 1, "Articles lack news backlink")
+        links = cards.locator("h3 a").evaluate_all("(els)=>els.map(e=>e.getAttribute('href'))")
+        require(len(set(links)) == 17 and all(h.startswith("https://mdis.ru/news/") for h in links), "All articles must link to their individual verified sources")
+        require(cards.locator(".news-media").count() == 17, "Each article must reserve one 16:9 media area")
     documentation_cycle = ["support-phantom-cross.html", "support-phantom-active.html", "support-phantom-4.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "connection-schemes.html"]
     support_cycle = ["faq.html", "support.html", "support.html#contact", "modernization.html", "training.html"]
     if filename in documentation_cycle or filename in support_cycle:
@@ -1185,9 +1191,9 @@ def main():
                                 if filename != "migration-progress.html":
                                     inspect_mobile_footer_logos(page, width)
                                 inspect_active_underline_hover(page, filename, width)
-                                if filename in ("news.html", "contacts.html"):
+                                if filename in ("news.html", "articles.html", "contacts.html"):
                                     expected_asset = ("news-hero-original-20261117.webp"
-                                                      if filename == "news.html"
+                                                      if filename in ("news.html", "articles.html")
                                                       else "contacts-hero-original-20261117.webp")
                                     hero_bg = page.locator("main > .hero").evaluate(
                                         "(el) => getComputedStyle(el).backgroundImage")
@@ -1294,7 +1300,7 @@ def main():
                                     require(page.locator('[data-legacy]').count() == 0,
                                             "Historical duplicate attributes must not appear in the progress table")
                                     filter_counts = page.locator('.filter-count').all_text_contents()
-                                    require(filter_counts == ["53", "15", "0", "38"],
+                                    require(filter_counts == ["53", "16", "0", "37"],
                                             "Filters must count only the 53 relevant pages")
                                     metric_values = page.locator(".metrics .metric").all_text_contents()
                                     require(len(metric_values) == 4
@@ -1303,7 +1309,7 @@ def main():
                                             and "0" in metric_values[2] and "В работе" in metric_values[2]
                                             and "38" in metric_values[3] and "Не готовы" in metric_values[3],
                                             "Migration dashboard must show all four current summary metrics")
-                                    require(page.locator(".metric--not-ready").get_attribute("title") == "0 страниц в работе и 38 без статуса готовности",
+                                    require(page.locator(".metric--not-ready").get_attribute("title") == "0 страниц в работе и 37 без статуса готовности",
                                             "Not-ready total must explain that it includes active pages")
                                     ready_metric_color = page.locator(".metric--ready strong").evaluate("(el) => getComputedStyle(el).color")
                                     ready_check_color = page.locator(".check.ready").first.evaluate("(el) => getComputedStyle(el).color")
@@ -1332,14 +1338,14 @@ def main():
                                     require(header_titles == ["№", "Страница", "Старый сайт", "Новый сайт", "Код", "Перенесена", "Статус"],
                                             "Migration comparison table must have seven clear column names")
                                     ready_rows = page.locator('tr.page-row[data-ready="true"]')
-                                    require(ready_rows.count() == 15,
-                                            "Only fifteen agreed pages must be ready")
+                                    require(ready_rows.count() == 16,
+                                            "Only sixteen agreed pages must be ready")
                                     ready_files = ready_rows.locator(".page-file").all_text_contents()
-                                    require(set(ready_files) == {"company.html", "phantom-home.html", "contacts.html", "electroenergetika.html", "news.html", "support.html", "faq.html", "connection-schemes.html", "certificates.html", "support-phantom-4.html", "support-phantom-cross.html", "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html"},
-                                            "Ready flags must match the fifteen owner-approved pages")
-                                    require(ready_rows.locator(".check.ready").count() == 15,
+                                    require(set(ready_files) == {"company.html", "phantom-home.html", "contacts.html", "electroenergetika.html", "news.html", "support.html", "faq.html", "connection-schemes.html", "certificates.html", "support-phantom-4.html", "support-phantom-cross.html", "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "requisites.html"},
+                                            "Ready flags must match the sixteen owner-approved pages")
+                                    require(ready_rows.locator(".check.ready").count() == 16,
                                             "Each ready page must have a visible checkmark")
-                                    require(ready_rows.locator(".ready-status").count() == 15,
+                                    require(ready_rows.locator(".ready-status").count() == 16,
                                             "Each finished page needs a textual ready status")
                                     require(all(text.strip() == "✓Готово" for text in ready_rows.locator(".ready-status").all_text_contents()),
                                             "Ready statuses must display a green check followed by the word Готово")
@@ -1434,8 +1440,8 @@ def main():
                                     require(page.locator(".legend-work").count() == 1,
                                             "Yellow status must be explained in the legend")
                                     page.locator('button[data-filter="queued"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 38,
-                                            "Unassigned filter should show remaining 38 pages")
+                                    require(page.locator("tr.page-row:visible").count() == 37,
+                                            "Unassigned filter should show remaining 37 pages")
                                     require(page.locator('button[data-filter="archive"]').count() == 0,
                                             "Archive filter must not be present")
                                     page.locator('button[data-filter="all"]').click()
