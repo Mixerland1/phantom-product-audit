@@ -846,6 +846,9 @@ def inspect_nav(page, filename: str, width: int):
             require(nav.locator(".solutions-switcher-label").get_attribute("data-open-site-menu") == "Документация", "Sticky strip must open documentation menu")
             if width > 900:
                 require(page.locator(".documentation-menu").bounding_box()["x"] < page.locator(".documentation-copy").bounding_box()["x"], "Documentation menu must be on the left")
+                page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
+                require(nav.evaluate("(el) => el.getBoundingClientRect().bottom <= innerHeight + 1"), "Documentation navigation strip must fit in the initial desktop viewport")
+                require(page.locator(".documentation-hero").evaluate("(el) => parseFloat(getComputedStyle(el).minHeight) <= 460"), "Documentation hero must not retain the 632px minimum")
         if not is_documentation:
             labels = nav.locator(".solutions-switcher-neighbor, .solutions-switcher-label").all_text_contents()
             require(len(set(labels)) == 3, f"Support navigation repeats labels: {labels}")
