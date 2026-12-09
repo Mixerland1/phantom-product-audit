@@ -47,6 +47,32 @@ html.document-video-open{overflow:hidden}
 .document-video-close:hover{background:#36536e}
 .document-video-dialog :is(a,button):focus-visible{outline:2px solid #ff9daf;outline-offset:3px}
 .document-video-player{display:block;width:100%;aspect-ratio:16/9;max-height:calc(100dvh - 180px);background:#080d13;border-radius:7px}
-.document-video-fallback{margin:12px 0 0;font-size:13px;color:#dceaf7}
-.document-video-fallback a{color:inherit;text-underline-offset:3px}
+.document-video-error{margin:12px 0 0;font-size:13px;color:#dceaf7}
+.document-video-error[hidden]{display:none}
 @media(max-width:550px){.document-video-dialog{padding:12px;width:calc(100% - 24px);max-width:calc(100% - 24px)}}
+
+/* Adjacent single-document sections share a row, not two half-empty bands. */
+main[data-search-scope="materials"] .document-section-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:17px;row-gap:8px;align-items:stretch}
+main[data-search-scope="materials"] .document-pair-group{min-width:0;display:grid;grid-template-rows:auto 1fr;gap:0;scroll-margin-top:calc(var(--site-header-height,64px) + var(--support-strip-height,60px) + 18px)}
+main[data-search-scope="materials"] .document-pair-group>.section-head{padding-bottom:24px}
+main[data-search-scope="materials"] .document-pair-group>.doc-grid{grid-template-columns:minmax(0,1fr);margin:0;align-items:stretch}
+/* An isolated one-file section has no second column to reserve. */
+main[data-search-scope="materials"] :is(.doc-grid,.documents-grid,.docs,.docs-grid,.document-grid):has(>.document-file-card:only-child){grid-template-columns:minmax(0,1fr)}
+@media(min-width:701px){
+ @supports(grid-template-rows:subgrid){
+  main[data-search-scope="materials"] .document-section-pair{grid-template-rows:repeat(4,auto)}
+  main[data-search-scope="materials"] .document-pair-group{grid-row:span 4;grid-template-rows:subgrid;row-gap:8px}
+  main[data-search-scope="materials"] .document-pair-group>.section-head{grid-row:span 1;padding-bottom:16px}
+  main[data-search-scope="materials"] .document-pair-group>.doc-grid{grid-row:span 3;grid-template-rows:subgrid;row-gap:8px}
+  main[data-search-scope="materials"] .document-pair-group article.document-file-card{grid-row:span 3;grid-template-rows:subgrid;row-gap:8px;align-items:stretch}
+  main[data-search-scope="materials"] .document-pair-group .document-file-icon{grid-column:1;grid-row:span 3;align-self:start}
+  main[data-search-scope="materials"] .document-pair-group .document-file-content{display:grid;grid-column:2;grid-row:span 3;grid-template-rows:subgrid;row-gap:8px}
+  main[data-search-scope="materials"] .document-pair-group article.document-file-card .document-file-content h3{grid-row:1;min-height:0;align-self:start}
+  main[data-search-scope="materials"] .document-pair-group .document-file-content>p{grid-row:2;align-self:start}
+  main[data-search-scope="materials"] .document-pair-group .document-file-footer{grid-row:3;margin-top:0;align-self:end}
+ }
+}
+@media(max-width:700px){
+ main[data-search-scope="materials"] .document-section-pair{grid-template-columns:minmax(0,1fr);row-gap:32px}
+ main[data-search-scope="materials"] .document-pair-group>.section-head{padding-bottom:18px}
+}
