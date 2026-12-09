@@ -3,7 +3,7 @@
   "use strict";
   const hero=document.querySelector(".support-hub > .support-hero");
   const button=hero?.querySelector(".support-motion-toggle");
-  if(!hero||!button)return;
+  if(!hero)return;
   // Reuse the six original rings; give the remaining junctions a wave as well.
   // Random period and negative phase keep the scene asynchronous from the first frame.
   const nodes=hero.querySelector(".support-motion-nodes");
@@ -31,15 +31,18 @@
   const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
   const storageKey="phantom-support-motion-paused";
   let paused=false, visible=typeof IntersectionObserver!=="function";
-  try{paused=sessionStorage.getItem(storageKey)==="true";}catch(error){}
+  // The support hub retains its explicit control; documentation has no button.
+  if(button){try{paused=sessionStorage.getItem(storageKey)==="true";}catch(error){}}
   const sync=()=>{
     hero.toggleAttribute("data-motion-active",visible&&!document.hidden&&!paused&&!reduced.matches);
     hero.toggleAttribute("data-motion-ready",!reduced.matches);
-    button.hidden=reduced.matches;
-    button.setAttribute("aria-pressed",String(paused));
-    button.title=paused?"Возобновить анимацию фона":"Приостановить анимацию фона";
+    if(button){
+      button.hidden=reduced.matches;
+      button.setAttribute("aria-pressed",String(paused));
+      button.title=paused?"Возобновить анимацию фона":"Приостановить анимацию фона";
+    }
   };
-  button.addEventListener("click",()=>{
+  button?.addEventListener("click",()=>{
     paused=!paused;
     try{sessionStorage.setItem(storageKey,String(paused));}catch(error){}
     sync();

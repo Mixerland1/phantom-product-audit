@@ -21,7 +21,7 @@ html[data-theme=dark]{--ink:#f4f7fb;--muted:#b5c0cf;--canvas:#101928;--paper:#18
 .meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:20px}.meta div+div{margin:0;padding:0 0 0 16px;border-top:0;border-left:1px solid var(--line)}.guide-index{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.guide-index a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-weight:650;text-decoration:none}.guide-index a:hover,.guide-index a:focus-visible{color:#b92744;text-decoration:underline}.docs{margin-top:20px}.doc-version,.eyebrow{color:#b92744}.doc-open:hover,.doc-open:focus-visible,.pill-link:hover,.pill-link:focus-visible{color:#b92744}.button{background:#c71533}.button.alt{background:var(--paper)}html[data-theme=dark] :is(.doc-version,.eyebrow){color:#ff9bad}html[data-theme=dark] :is(.doc-open,.pill-link,.guide-index a):is(:hover,:focus-visible){color:#ff9bad}#versions{padding-bottom:30px}#request{padding-top:30px}main :is(a,button){scroll-margin-block:calc(var(--site-header-height,64px) + 72px) 12px}.doc-card,#guide{scroll-margin-top:calc(var(--site-header-height,64px) + 72px)}@media(max-width:1100px){.hero-grid{gap:20px}.meta{max-width:100%;width:100%}}@media(max-width:560px){.meta{gap:12px;padding:14px}.meta div+div{padding-left:12px}.meta dd{font-size:17px}.hero-actions{margin-top:18px}.guide-index a{font-size:13px;padding:8px 10px}.doc-card{padding:21px}}
 </style>
 <script>(function(){try{var v=localStorage.getItem('mdis-theme');if(v==='light'||v==='dark')document.documentElement.dataset.theme=v;else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}})();</script>
-<link rel="stylesheet" href="assets/documentation-section.css?v=20261209-compact-hero">
+<link rel="stylesheet" href="assets/documentation-section.css?v=20261209-clean-hero">
 <link rel="stylesheet" href="assets/support-hub-split.css?v=20261209-node-ripples">
 <link rel="stylesheet" href="assets/document-file-cards.css?v=20261209-unified-files">
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261118-dark-fields-v1">
@@ -79,10 +79,7 @@ html[data-theme=dark]{--ink:#f4f7fb;--muted:#b5c0cf;--canvas:#101928;--paper:#18
         </g>
       </svg>
     </div>
-    <button class="support-motion-toggle" type="button" aria-label="Пауза анимации фона" aria-pressed="false" title="Приостановить анимацию фона" hidden>
-      <svg class="motion-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5v14M15 5v14"/></svg>
-      <svg class="motion-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 5 11 7-11 7z"/></svg>
-    </button>
+    
 <div class="wrap documentation-layout">
 <nav class="documentation-menu" id="documentation-menu" aria-label="Разделы документации">
         <div class="support-products" id="other-docs">
@@ -135,8 +132,8 @@ html[data-theme=dark]{--ink:#f4f7fb;--muted:#b5c0cf;--canvas:#101928;--paper:#18
 <script src="assets/site-header.js?v=20261208-docs-direct"></script>
 <script src="assets/cross-focus.js?v=20261207-cross43-1" defer></script>
 <script src="assets/document-video.js?v=20261209-inline-video" defer></script>
-<script src="assets/support-search.js?v=20261209-doc-consultation" defer></script>
-<script src="assets/support-hero-motion.js?v=20261209-node-ripples" defer></script>
+<script src="assets/support-search.js?v=20261209-doc-clean-links" defer></script>
+<script src="assets/support-hero-motion.js?v=20261209-optional-control" defer></script>
 <script src="assets/site-consultation.js?v=20261117-unified-v1"></script>
 </body>
 </html>
