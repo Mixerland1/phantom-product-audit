@@ -857,6 +857,12 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#documents .section-head").count() == 0, "No repeated visible section heading after requisites hero")
         require(page.locator("#documents h2").evaluate("el=>el.getBoundingClientRect().width <= 1 && el.getBoundingClientRect().height <= 1"), "Semantic heading must be visually hidden")
         require(page.locator("#documents").inner_text().count("Учётные карточки") == 0, "Do not repeat the hero phrase in document catalog")
+        hero = page.locator("main > .hero").evaluate("el=>({height:el.getBoundingClientRect().height,minHeight:parseFloat(getComputedStyle(el).minHeight)})")
+        require(hero["minHeight"] == 0 and hero["height"] <= 360, f"Requisites hero must be compact: {hero}")
+        cards = page.locator("#documents .document-file-card").evaluate_all(
+            "(els)=>els.map(e=>({top:e.getBoundingClientRect().top+scrollY,bottom:e.getBoundingClientRect().bottom+scrollY}))")
+        require(len(cards) == 2 and max(c["bottom"] for c in cards) <= page.evaluate("innerHeight") + 1,
+                f"Both requisites downloads must fit on the initial viewport: {cards}")
         if width > 700:
             titles = page.locator("#documents .document-file-content h3").evaluate_all(
                 "(els)=>els.map(e=>({y:e.getBoundingClientRect().y,height:e.getBoundingClientRect().height,line:parseFloat(getComputedStyle(e).lineHeight)}))")
