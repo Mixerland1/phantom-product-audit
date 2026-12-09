@@ -69,6 +69,18 @@ html[data-theme] main > .hero.hero--news {background-position:center center,cent
 html[data-theme=dark] .news-hero-signals .news-hero-pulse{stroke:#bcecff;filter:drop-shadow(0 0 2px #63baff)}
 </style>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261118-dark-fields-v1">
+<style>
+/* Align the date, heading and excerpt tracks across each two-card row. */
+@media(min-width:901px){
+  #updates .news-card h3{min-height:3.81em}
+  @supports(grid-template-rows:subgrid){
+    #updates .news-card{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}
+    #updates .news-card > .news-media{grid-row:1}
+    #updates .news-card__body{display:grid;grid-row:2 / span 3;grid-template-rows:subgrid;row-gap:0}
+    #updates .news-card h3{min-height:0}
+  }
+}
+</style>
 </head>
 <body>
 <header class="header"><div class="wrap header-in"><a class="brand" href="phantom-home.html">Фантом</a></div></header>
