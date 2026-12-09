@@ -851,6 +851,21 @@ def inspect_nav(page, filename: str, width: int):
             require(page.url.endswith("/contacts.html"),
                     "Contacts next company arrow did not return correctly")
     if filename == "requisites.html":
+        require(page.locator("main .document-file-card--single").count() == 2, "Requisites must use the Phantom 4 document card layout")
+        require(page.locator("main .doc-meta, main .doc-card p, main .note, #which h2, #request h2").count() == 0, "No repeated document descriptions or procedural blocks")
+        require(page.locator("main .hero-subtitle").inner_text().replace("\u00a0", " ").strip() == "Учётные карточки предприятий МДИС для оформления договоров, счетов и закупочной документации", "Requisites hero must describe the documents directly")
+        if width > 700:
+            titles = page.locator("#documents .document-file-content h3").evaluate_all(
+                "(els)=>els.map(e=>({y:e.getBoundingClientRect().y,height:e.getBoundingClientRect().height,line:parseFloat(getComputedStyle(e).lineHeight)}))")
+            require(len(titles) == 2 and abs(titles[0]["y"]-titles[1]["y"]) <= 1
+                    and all(t["height"] >= 2*t["line"]-1 for t in titles),
+                    f"Requisites headings must reserve two lines: {titles}")
+            for selector in (".document-file-footer", ".document-file-size", ".document-file-action"):
+                boxes = page.locator("#documents " + selector).evaluate_all(
+                    "(els)=>els.map(e=>({y:e.getBoundingClientRect().y,bottom:e.getBoundingClientRect().bottom}))")
+                require(len(boxes) == 2 and abs(boxes[0]["y"]-boxes[1]["y"]) <= 1
+                        and abs(boxes[0]["bottom"]-boxes[1]["bottom"]) <= 1,
+                        f"Requisites paired rows must align: {selector}: {boxes}")
         downloads = [
             ("assets/requisites/mdis-ooo-mdis.pdf", "Реквизиты_ООО_МДИС.pdf",
              "04372497b5ba585312f6c5fbd8433dad80c2e5494131d92cdc09c16e09d0e7c0"),
