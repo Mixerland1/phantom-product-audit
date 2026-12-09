@@ -1305,9 +1305,9 @@ def main():
                                     metric_values = page.locator(".metrics .metric").all_text_contents()
                                     require(len(metric_values) == 4
                                             and "53" in metric_values[0] and "Страниц сайта" in metric_values[0]
-                                            and "15" in metric_values[1] and "Готовы" in metric_values[1]
+                                            and "16" in metric_values[1] and "Готовы" in metric_values[1]
                                             and "0" in metric_values[2] and "В работе" in metric_values[2]
-                                            and "38" in metric_values[3] and "Не готовы" in metric_values[3],
+                                            and "37" in metric_values[3] and "Не готовы" in metric_values[3],
                                             "Migration dashboard must show all four current summary metrics")
                                     require(page.locator(".metric--not-ready").get_attribute("title") == "0 страниц в работе и 37 без статуса готовности",
                                             "Not-ready total must explain that it includes active pages")
@@ -1427,8 +1427,8 @@ def main():
                                             "Registry text search must support row numbers")
                                     page.locator("#page-search").fill("")
                                     page.locator('button[data-filter="ready"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 15,
-                                            "Ready filter must show fifteen pages")
+                                    require(page.locator("tr.page-row:visible").count() == 16,
+                                            "Ready filter must show sixteen pages")
                                     page.locator('button[data-filter="pending"]').click()
                                     require(page.locator("tr.page-row:visible").count() == 0,
                                             "No active pages after owner acceptance of page 06")
