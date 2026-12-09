@@ -854,6 +854,9 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("main .document-file-card--single").count() == 2, "Requisites must use the Phantom 4 document card layout")
         require(page.locator("main .doc-meta, main .doc-card p, main .note, #which h2, #request h2").count() == 0, "No repeated document descriptions or procedural blocks")
         require(page.locator("main .hero-subtitle").inner_text().replace("\u00a0", " ").strip() == "Учётные карточки предприятий МДИС для оформления договоров, счетов и закупочной документации", "Requisites hero must describe the documents directly")
+        require(page.locator("#documents .section-head").count() == 0, "No repeated visible section heading after requisites hero")
+        require(page.locator("#documents h2").evaluate("el=>el.getBoundingClientRect().width <= 1 && el.getBoundingClientRect().height <= 1"), "Semantic heading must be visually hidden")
+        require(page.locator("#documents").inner_text().count("Учётные карточки") == 0, "Do not repeat the hero phrase in document catalog")
         if width > 700:
             titles = page.locator("#documents .document-file-content h3").evaluate_all(
                 "(els)=>els.map(e=>({y:e.getBoundingClientRect().y,height:e.getBoundingClientRect().height,line:parseFloat(getComputedStyle(e).lineHeight)}))")
