@@ -960,8 +960,8 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator(".publication-figure img").get_attribute("src") == f"assets/articles/{i+1}.webp", "Wrong article illustration")
         require(page.locator(".publication-figure img").evaluate("async e=>{await e.decode();return e.naturalWidth>0}"), "Article image failed to decode")
         require(page.locator(".news-publication-switcher .solutions-switcher-label").get_attribute("href") == "articles.html#" + filename.removeprefix("news-").removesuffix(".html"), "Article must return to its own card")
-        require(page.locator(".news-publication-switcher .solutions-switcher-neighbor--previous").get_attribute("href") == (expected[i-1] if i else "articles.html"), "Previous article route mismatch")
-        require(page.locator(".news-publication-switcher .solutions-switcher-neighbor--next").get_attribute("href") == (expected[i+1] if i<16 else "articles.html"), "Next article route mismatch")
+        require(page.locator(".news-publication-switcher .solutions-switcher-neighbor--previous").get_attribute("href") == (expected[i-1] if i else expected[-1]), "Previous article route mismatch")
+        require(page.locator(".news-publication-switcher .solutions-switcher-neighbor--next").get_attribute("href") == (expected[i+1] if i<16 else expected[0]), "Next article route mismatch")
         require(page.locator("main").evaluate("el=>el.lastElementChild.matches('section.site-consultation')"), "Consultation must be the final block")
     documentation_cycle = ["support-phantom-cross.html", "support-phantom-active.html", "support-phantom-4.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "connection-schemes.html"]
     support_cycle = ["faq.html", "support.html", "support.html#contact", "modernization.html", "training.html"]
