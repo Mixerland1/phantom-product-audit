@@ -1,0 +1,232 @@
+{
+  "source_run": 48490289171,
+  "source_artifact": 16373553750,
+  "source_pages": 17,
+  "articles": [
+    {
+      "number": 1,
+      "local": "news-article-sales-70.html",
+      "source_sha256": "56ca400956c6bda0c4faa87aa3f6e24ffd74f80b96f25994b30dce153b6a4391",
+      "original_chars": 2839,
+      "retained_chars": 2764,
+      "retained_tokens": 479,
+      "removed_exact": [
+        "Хотите заказать систему записи переговоров?",
+        "Звоните нам +7 (495) 78-333-79"
+      ],
+      "body_links": [],
+      "content_sha256": "71f44e54510a9364343eea86c329c47ac0e5108abaab9bd21a14c595d9cedcd9"
+    },
+    {
+      "number": 2,
+      "local": "news-article-marketing.html",
+      "source_sha256": "98346ea844208e62646be160ff8d41bea7aba2aac7a0589fcdcd59dafd895923",
+      "original_chars": 2880,
+      "retained_chars": 2805,
+      "retained_tokens": 428,
+      "removed_exact": [
+        "Заказывайте систему записи переговоров «Фантом» по тел. +7 (495) 78-333-79"
+      ],
+      "body_links": [],
+      "content_sha256": "6da9581e19fde33ccb726bb70fe753d07a2fcbecbea604d6d52d184a5e7b5c1d"
+    },
+    {
+      "number": 3,
+      "local": "news-article-hotel-business.html",
+      "source_sha256": "b93b768546d5a95deb29724f10a947c297888795bede80f7d7bd386eb3c01f43",
+      "original_chars": 3084,
+      "retained_chars": 3084,
+      "retained_tokens": 522,
+      "removed_exact": [],
+      "body_links": [],
+      "content_sha256": "eb07a9816e7c38d3be50f726e8f2f19de85715156faa531904a34880640220a7"
+    },
+    {
+      "number": 4,
+      "local": "news-article-customer-disputes.html",
+      "source_sha256": "043ad89a3a8540e4c4229e8935a4a5ad1f01afe53120c68cded21a70a491d1dd",
+      "original_chars": 3085,
+      "retained_chars": 2964,
+      "retained_tokens": 501,
+      "removed_exact": [
+        "Заказывайте систему записи переговоров «Фантом» и решайте спорные ситуации уже сейчас",
+        "Звоните по тел. +7 (495) 78-333-79"
+      ],
+      "body_links": [],
+      "content_sha256": "8284b7d571a164501ec2ba520874a312631373c43d2bc1f072e45b4a40793f13"
+    },
+    {
+      "number": 5,
+      "local": "news-article-corporate-security.html",
+      "source_sha256": "008bfad86664b87df82884fd5ac2538c8d8393487c83e9039d26a46d264113ca",
+      "original_chars": 3286,
+      "retained_chars": 3251,
+      "retained_tokens": 551,
+      "removed_exact": [
+        "Звоните по тел. +7 (495) 78-333-79"
+      ],
+      "body_links": [
+        "mailto:sales@mdis.ru",
+        "mailto:support@mdis.ru"
+      ],
+      "content_sha256": "3a12be664fa104099325c574c6f5def162de1cd7d8835a3423aaad4c895c9c12"
+    },
+    {
+      "number": 6,
+      "local": "news-article-crm.html",
+      "source_sha256": "8c258df49277c0864d0bab32b503ffcc8eca6fa2fcc0800bfbdf61fc2dee8f6f",
+      "original_chars": 2755,
+      "retained_chars": 2680,
+      "retained_tokens": 455,
+      "removed_exact": [
+        "Заказывайте систему записи переговоров «Фантом»",
+        "по тел. +7 (495) 78-333-79"
+      ],
+      "body_links": [],
+      "content_sha256": "4c8cf2ef435d3e3266f970bd5849d46b9b83ea495f304a3942095a9e0a456c48"
+    },
+    {
+      "number": 7,
+      "local": "news-article-ip-telephony.html",
+      "source_sha256": "51d93b7e135557ac65e56cfdc0aedd8753509aaf18e0f56a0d1db23a72d9f90e",
+      "original_chars": 2700,
+      "retained_chars": 2622,
+      "retained_tokens": 422,
+      "removed_exact": [
+        "Хотите заказать систему записи IP-телефонии?",
+        "Звоните нам: +7 (495) 78-333- 79"
+      ],
+      "body_links": [],
+      "content_sha256": "85934fbadc15ac2805447d2666a6fc1d9c45f30fce65cbd2c8a7a5ada17b5699"
+    },
+    {
+      "number": 8,
+      "local": "news-article-employee-errors.html",
+      "source_sha256": "dcebe2807ddd01ce431cef2bcff8cb33e4f46e1e8ff6ff4648699ed322a77ece",
+      "original_chars": 2937,
+      "retained_chars": 2862,
+      "retained_tokens": 488,
+      "removed_exact": [
+        "Заказывайте систему записи переговоров «Фантом» по тел. +7 (495) 78-333-79"
+      ],
+      "body_links": [],
+      "content_sha256": "70fdf9a96fe166b5eb4a5875c66bdd0ba4e51148f441e1c1613a6dd5cbdb946d"
+    },
+    {
+      "number": 9,
+      "local": "news-article-energy.html",
+      "source_sha256": "83735afc00d3265c8ac23b1c5c6ceab744c6d0219f6602ab6556b13e6146657a",
+      "original_chars": 2760,
+      "retained_chars": 2680,
+      "retained_tokens": 442,
+      "removed_exact": [
+        "Заказывайте систему записи переговоров «Фантом» Звоните нам +7 (495) 78-333- 79"
+      ],
+      "body_links": [],
+      "content_sha256": "875232903e894eba0f239232b98c8d4975f6fb8f9b3343048b850b9091a054a1"
+    },
+    {
+      "number": 10,
+      "local": "news-article-dispatcher.html",
+      "source_sha256": "ab70e63760e5e127172683de3144d99076d3bb6d4a537538fcdc497f8cb2a488",
+      "original_chars": 3140,
+      "retained_chars": 3051,
+      "retained_tokens": 449,
+      "removed_exact": [
+        "Заказывайте систему записи диспетчерских переговоров «Фантом»",
+        "по тел. +7 (495) 78-333-79"
+      ],
+      "body_links": [],
+      "content_sha256": "bda7a04ae4412085af668f8ef979c98d86bab55d5784171e87c934feda1472aa"
+    },
+    {
+      "number": 11,
+      "local": "news-article-more-customers.html",
+      "source_sha256": "844ead022cc2a049fd636b89bc5bce50d9068023cae3bc7a9f8d2a9c666650c2",
+      "original_chars": 2511,
+      "retained_chars": 2492,
+      "retained_tokens": 409,
+      "removed_exact": [
+        "+7 (495) 78-333-79"
+      ],
+      "body_links": [],
+      "content_sha256": "8b3784c944c91c6f7f4a1e51f305109fef878c850ae7eeba85c26c95cf48015e"
+    },
+    {
+      "number": 12,
+      "local": "news-article-remote-workers.html",
+      "source_sha256": "da6c4a79c643e351ab20c76825cc693ac0b7f8a87f624c97f3a055db705ffbb5",
+      "original_chars": 1648,
+      "retained_chars": 1558,
+      "retained_tokens": 233,
+      "removed_exact": [
+        "Применение системы \"Фантом\" для работы с удалённо работающими сотрудниками и фрилансерами"
+      ],
+      "body_links": [],
+      "content_sha256": "280a601abc0ee00e21b7af4c0314c00d50303fd2c4b61b477775e88346de4308"
+    },
+    {
+      "number": 13,
+      "local": "news-article-staff-management.html",
+      "source_sha256": "398c6bff7710792731e03bb44ead7bb32442afc30c82d4afe5d3a230eb08c89a",
+      "original_chars": 4474,
+      "retained_chars": 4424,
+      "retained_tokens": 662,
+      "removed_exact": [
+        "Система записи \"Фантом\" для управления персоналом"
+      ],
+      "body_links": [],
+      "content_sha256": "f5f01965eac858748da7ed0361af046114a9674455e6c054b1d02a1c11efc463"
+    },
+    {
+      "number": 14,
+      "local": "news-article-service-quality.html",
+      "source_sha256": "48020fe67b353716103a055ca0cbec7014b71b9c53c9ba865176d6a2bf9c5368",
+      "original_chars": 2636,
+      "retained_chars": 2549,
+      "retained_tokens": 346,
+      "removed_exact": [
+        "Применение системы записи телефонных переговоров \"Фантом\" для повышения уровня сервиса"
+      ],
+      "body_links": [],
+      "content_sha256": "c9fd21623210c72788fea8480e5d68fe1415238032c6bc82a4893ffa3b6c7207"
+    },
+    {
+      "number": 15,
+      "local": "news-article-sales-department.html",
+      "source_sha256": "dc4210b3867b624888a247c3df0277f560d6c0e869f1a1cfc12ccb9582d753dc",
+      "original_chars": 2208,
+      "retained_chars": 2143,
+      "retained_tokens": 296,
+      "removed_exact": [
+        "Применение системы записи телефонных переговоров в отделе продаж"
+      ],
+      "body_links": [],
+      "content_sha256": "f99f318e8c0fbfc89f3fbe19572bb5c372d6455423631f06270b104720f4af05"
+    },
+    {
+      "number": 16,
+      "local": "news-article-sales-efficiency.html",
+      "source_sha256": "0e253f39524b43a32151b9e1f460a110c334210372467f0880cfefa34ef12a0c",
+      "original_chars": 2273,
+      "retained_chars": 2212,
+      "retained_tokens": 329,
+      "removed_exact": [
+        "Эффективность использования системы \"Фантом\" в отделе продаж"
+      ],
+      "body_links": [],
+      "content_sha256": "ca5f847f10391e2c0e5002d1f6507c560d7082c5b4fe311aff3c82bbb4e7b127"
+    },
+    {
+      "number": 17,
+      "local": "news-article-training.html",
+      "source_sha256": "15d5193bdba0b12137b4dcdd6314e9e58a8cd5436e23c955a40812dc8e2d194c",
+      "original_chars": 476,
+      "retained_chars": 476,
+      "retained_tokens": 75,
+      "removed_exact": [],
+      "body_links": [],
+      "content_sha256": "ae9a3914188bfad55c8d27a99b34114152d4271e20e4d4839ba5ab21d6ef1429"
+    }
+  ]
+}
