@@ -725,12 +725,12 @@
         const x=p.x-p.w/2,y=p.y-p.h,r=Math.max(1,p.w*.07);
         ctx.save();ctx.globalAlpha=p.alpha*.94;
         const fill=ctx.createLinearGradient(x,y,x+p.w,y+p.h*.28);
-        fill.addColorStop(0,'rgba(235,247,255,.98)');fill.addColorStop(.20,'rgba(183,216,240,.92)');fill.addColorStop(.72,'rgba(145,188,222,.91)');fill.addColorStop(1,'rgba(111,160,201,.95)');
-        rounded(x,y,p.w,p.h,r);ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle='rgba(65,118,166,.78)';ctx.lineWidth=clamp(p.w*.012,.6,2.1);ctx.stroke();
+        fill.addColorStop(0,'rgba(236,247,255,.97)');fill.addColorStop(.20,'rgba(190,219,239,.88)');fill.addColorStop(.72,'rgba(167,204,233,.85)');fill.addColorStop(1,'rgba(143,185,218,.9)');
+        rounded(x,y,p.w,p.h,r);ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle='rgba(54,100,143,.72)';ctx.lineWidth=clamp(p.w*.009,.45,1.7);ctx.stroke();
         if(p.w>15){
           ctx.save();rounded(x,y,p.w,p.h,r);ctx.clip();
           const sheen=ctx.createLinearGradient(x,y,x+p.w,y);
-          sheen.addColorStop(0,'rgba(255,255,255,.60)');sheen.addColorStop(.07,'rgba(255,255,255,.26)');sheen.addColorStop(.20,'rgba(255,255,255,.06)');sheen.addColorStop(.80,'rgba(255,255,255,0)');sheen.addColorStop(1,'rgba(48,100,150,.22)');
+          sheen.addColorStop(0,'rgba(255,255,255,.34)');sheen.addColorStop(.13,'rgba(255,255,255,.12)');sheen.addColorStop(.72,'rgba(255,255,255,0)');sheen.addColorStop(1,'rgba(255,255,255,.17)');
           ctx.fillStyle=sheen;ctx.fillRect(x,y,p.w,p.h);
           if(p.w>34){
             const rows=10,cols=5;ctx.lineWidth=.55;ctx.strokeStyle='rgba(245,252,255,.17)';ctx.fillStyle='rgba(250,254,255,.43)';
