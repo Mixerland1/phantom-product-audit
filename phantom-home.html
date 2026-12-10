@@ -111,7 +111,9 @@
     @keyframes phantom-server-ripple{0%{transform:translate(-50%,-50%) scale(.08);opacity:0}15%{opacity:.85}55%{opacity:.65}85%{opacity:.16}100%{transform:translate(-50%,-50%) scale(1);opacity:0}}
     .hero:not([data-motion-active]) .hero-visual-ripples i{animation-play-state:paused}
     @media(prefers-reduced-motion:reduce){.hero-visual-ripples i{animation:none;opacity:0}.hero-visual-ripples i:nth-child(2){transform:translate(-50%,-50%) scale(.40);opacity:.65}.hero-visual-ripples i:nth-child(3){transform:translate(-50%,-50%) scale(.60);opacity:.55}}
-    .hero-hardware{width:96%;height:320px;object-fit:contain;position:relative;filter:drop-shadow(0 24px 25px rgba(13,37,58,.23))}
+    .hero-hardware{width:96%;height:320px;object-fit:contain;position:relative;filter:drop-shadow(0 24px 25px rgba(13,37,58,.23));transform-origin:50% 50%;animation:phantom-server-breathe 28s ease-in-out infinite;animation-play-state:paused}
+    .hero[data-motion-active] .hero-hardware{animation-play-state:running}
+    @keyframes phantom-server-breathe{0%,100%{transform:translateX(0) scale(1)}25%{transform:translateX(-.55%) scale(1.012)}50%{transform:translateX(0) scale(1.018)}75%{transform:translateX(.55%) scale(1.012)}}
     .hero-visual-label{position:absolute;top:23px;left:26px;display:flex;align-items:center;gap:8px;color:#57758e;font-size:11px;font-weight:750;letter-spacing:.04em;text-transform:uppercase}
     .status-dot{width:7px;height:7px;border-radius:50%;background:#e30f2d;box-shadow:0 0 0 4px rgba(227,15,45,.1)}
     .hardware-caption{position:absolute;bottom:23px;left:25px;right:25px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:15px;border-top:1px solid #cfe0ef;color:#536c83;font-size:12px}
