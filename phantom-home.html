@@ -755,7 +755,7 @@
         if(w!==width||h!==height){width=w;height=h;canvas.width=w;canvas.height=h;}
         ratio=Math.max(width/W,height/H);return true;
       }
-      // Blend the two depth orders at crossings to avoid sudden foreground swaps.
+      // Keep depth swaps imperceptibly short; never prolong the equal-height overlap.
       const panelsAt=phase=>Array.from({length:count},(_,i)=>panel((i+phase)/count));
       const depthOrder=phase=>panelsAt(phase).map((p,i)=>({i,h:p.h})).sort((a,b)=>a.h-b.h).map(p=>p.i);
       const crossings=[];
@@ -778,7 +778,7 @@
       crossings.sort((a,b)=>a.phase-b.phase);
       crossings.forEach((e,i)=>{
         const before=i?crossings[i-1].phase:0,after=i+1<crossings.length?crossings[i+1].phase:1;
-        e.radius=Math.min(.22,(e.phase-before)*.49,(after-e.phase)*.49,e.phase,1-e.phase);
+        e.radius=Math.min(75*count/cycle,(e.phase-before)*.49,(after-e.phase)*.49,e.phase,1-e.phase);
         e.before=depthOrder(e.phase-e.radius);e.after=depthOrder(e.phase+e.radius);
       });
       function render(target,list,order){
@@ -805,7 +805,7 @@
         frame=0;
         if(reduced.matches||document.hidden||!hero.hasAttribute('data-motion-active')){last=0;return;}
         if(!last||now-last>=33){
-          elapsed=(elapsed+(last?Math.min(now-last,100):0))%cycle;
+          elapsed=(elapsed+(last?Math.max(0,now-last):0))%cycle;
           last=now;
           paint();
         }
