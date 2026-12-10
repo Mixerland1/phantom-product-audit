@@ -103,11 +103,11 @@
       box-shadow:0 22px 58px rgba(38,51,71,.10);isolation:isolate}
     /* Slow concentric ripples behind the server; clipped to its presentation card. */
     .hero-visual-ripples{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:-1}
-    .hero-visual-ripples i{position:absolute;left:50%;top:50%;width:180%;aspect-ratio:1;border:1px solid rgba(110,171,218,.34);border-radius:50%;transform:translate(-50%,-50%) scale(.08);opacity:0;animation:phantom-server-ripple 24s linear infinite}
+    .hero-visual-ripples i{position:absolute;left:50%;top:50%;width:180%;aspect-ratio:1;border:1px solid rgba(77,139,188,.43);border-radius:50%;transform:translate(-50%,-50%) scale(.08);opacity:0;animation:phantom-server-ripple 24s linear infinite}
     .hero-visual-ripples i:nth-child(2){animation-delay:-6s}
     .hero-visual-ripples i:nth-child(3){animation-delay:-12s}
     .hero-visual-ripples i:nth-child(4){animation-delay:-18s}
-    html[data-theme="dark"] .hero-visual-ripples i{border-color:rgba(132,187,229,.30)}
+    html[data-theme="dark"] .hero-visual-ripples i{border-color:rgba(145,195,235,.41)}
     @keyframes phantom-server-ripple{0%{transform:translate(-50%,-50%) scale(.08);opacity:0}15%{opacity:.85}55%{opacity:.65}85%{opacity:.16}100%{transform:translate(-50%,-50%) scale(1);opacity:0}}
     .hero:not([data-motion-active]) .hero-visual-ripples i{animation-play-state:paused}
     @media(prefers-reduced-motion:reduce){.hero-visual-ripples i{animation:none;opacity:0}.hero-visual-ripples i:nth-child(2){transform:translate(-50%,-50%) scale(.40);opacity:.65}.hero-visual-ripples i:nth-child(3){transform:translate(-50%,-50%) scale(.60);opacity:.55}}
@@ -739,7 +739,7 @@
         const x=p.x-p.w/2,y=p.y-p.h,r=Math.max(1,p.w*.07);
         ctx.save();ctx.globalAlpha=p.alpha*.94;
         const fill=ctx.createLinearGradient(x,y,x+p.w,y+p.h*.28);
-        fill.addColorStop(0,'rgba(236,247,255,.97)');fill.addColorStop(.20,'rgba(190,219,239,.88)');fill.addColorStop(.72,'rgba(167,204,233,.85)');fill.addColorStop(1,'rgba(143,185,218,.9)');
+        fill.addColorStop(0,'rgba(236,247,255,.85)');fill.addColorStop(.20,'rgba(190,219,239,.76)');fill.addColorStop(.72,'rgba(167,204,233,.73)');fill.addColorStop(1,'rgba(143,185,218,.78)');
         rounded(x,y,p.w,p.h,r);ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle='rgba(54,100,143,.72)';ctx.lineWidth=clamp(p.w*.009,.45,1.7);ctx.stroke();
         if(p.w>15){
           ctx.save();rounded(x,y,p.w,p.h,r);ctx.clip();
