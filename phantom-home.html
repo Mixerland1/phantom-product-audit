@@ -677,11 +677,14 @@
       const blendCanvas=document.createElement('canvas');
       const blendCtx=blendCanvas.getContext('2d');
       const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-      const W=1774,H=887,cycle=312000,count=31;
+      const W=1774,H=887,cycle=416000,count=41;
       // Perspective samples: x centre, floor contact, height, width.
-      // A continuous stream grows towards the foreground at the right, then recedes.
+      // The stream enters from beyond the left edge, grows towards the foreground at the right, then recedes.
       const samples=[
-        [410,540,10,6],[470,544,62,27],[505,546,82,35],
+        [-160,522,42,19],[-90,524,45,20],[-20,526,48,21],
+        [50,528,50,22],[120,530,52,23],[190,532,54,24],
+        [260,535,56,25],[330,538,58,26],
+        [410,540,60,26],[470,544,62,27],[505,546,82,35],
         [542,550,108,43],[584,555,130,47],[626,563,149,54],
         [673,575,183,65],[726,586,216,72],[787,600,258,88],
         [860,615,313,104],[945,635,363,119],[1040,655,415,144],
@@ -698,7 +701,7 @@
         const a=samples[Math.max(0,i-1)],b=samples[i],c=samples[i+1],d=samples[Math.min(samples.length-1,i+2)];
         // Continuous velocity across knots rather than discrete keyframe steps.
         const v=b.map((n,k)=>.5*((2*n)+(-a[k]+c[k])*t+(2*a[k]-5*n+4*c[k]-d[k])*t*t+(-a[k]+3*n-3*c[k]+d[k])*t*t*t));
-        return {x:v[0]-120,y:v[1]-40,h:Math.max(1,v[2]),w:Math.max(1,v[3]),alpha:smooth(p/.085)*smooth((1-p)/.10)};
+        return {x:v[0]-120,y:v[1]-40,h:Math.max(1,v[2]),w:Math.max(1,v[3]),alpha:smooth(p/.064)*smooth((1-p)/.075)};
       }
       function rounded(x,y,w,h,r){
         r=Math.min(r,w/2,h/2);
