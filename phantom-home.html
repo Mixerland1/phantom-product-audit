@@ -677,18 +677,20 @@
       const blendCanvas=document.createElement('canvas');
       const blendCtx=blendCanvas.getContext('2d');
       const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-      const W=1774,H=887,cycle=416000,count=41;
+      const W=1774,H=887,cycle=676000,count=67;
       // Perspective samples: x centre, floor contact, height, width.
       // The stream enters from beyond the left edge, grows towards the foreground at the right, then recedes.
       const samples=[
-        [-160,522,42,19],[-90,524,45,20],[-20,526,48,21],
-        [50,528,50,22],[120,530,52,23],[190,532,54,24],
-        [260,535,56,25],[330,538,58,26],
-        [410,540,60,26],[470,544,62,27],[505,546,82,35],
+        // Closely spaced distant panels overlap even at the left viewport edge.
+        ...Array.from({length:28},(_,i)=>{
+          const t=i/27;
+          return [-160+570*t,522+18*t,24+36*t,23+7*t];
+        }),
+        [440,542,69,34],[470,544,78,37],[505,546,91,41],
         [542,550,108,43],[584,555,130,47],[626,563,149,54],
         [673,575,183,65],[726,586,216,72],[787,600,258,88],
         [860,615,313,104],[945,635,363,119],[1040,655,415,144],
-        [1150,687,492.5,174],[1260,735,547.5,195],[1360,755,675,216],
+        [1150,687,497,174],[1260,735,600,195],[1360,755,675,216],
         [1434,737,537.5,199],[1502,645,401.5,156],[1555,573,307.5,110],
         [1606,531,243.5,80],[1647,498,190.5,58],[1682,473,145,44],
         [1711,452,106,32],[1736,438,78,24],[1762,426,47,15],
@@ -701,7 +703,7 @@
         const a=samples[Math.max(0,i-1)],b=samples[i],c=samples[i+1],d=samples[Math.min(samples.length-1,i+2)];
         // Continuous velocity across knots rather than discrete keyframe steps.
         const v=b.map((n,k)=>.5*((2*n)+(-a[k]+c[k])*t+(2*a[k]-5*n+4*c[k]-d[k])*t*t+(-a[k]+3*n-3*c[k]+d[k])*t*t*t));
-        return {x:v[0]-120,y:v[1]-40,h:Math.max(1,v[2]),w:Math.max(1,v[3]),alpha:smooth(p/.064)*smooth((1-p)/.075)};
+        return {x:v[0]-120,y:v[1]-40,h:Math.max(1,v[2]),w:Math.max(1,v[3]),alpha:smooth(p/(26624/cycle))*smooth((1-p)/(31200/cycle))};
       }
       function rounded(x,y,w,h,r){
         r=Math.min(r,w/2,h/2);
