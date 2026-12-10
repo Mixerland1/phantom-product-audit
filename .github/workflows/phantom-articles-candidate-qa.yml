@@ -1,0 +1,55 @@
+name: Phantom articles candidate QA
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'articles.html'
+      - 'news-article-*.html'
+      - 'assets/articles/**'
+      - 'assets/support/site-search-index*.json'
+      - 'tools/articles_candidate_qa.py'
+      - 'tools/capture_article_sources.py'
+      - '.github/workflows/phantom-articles-candidate-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  article-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: node tools/build_site_search_index.mjs --check
+      - run: python tools/articles_candidate_qa.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: article-browser-report
+          path: qa-artifacts/articles/
+          if-no-files-found: warn
+  article-originals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/capture_article_sources.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: article-source-snapshots
+          path: qa-artifacts/article-sources/
+          if-no-files-found: warn
