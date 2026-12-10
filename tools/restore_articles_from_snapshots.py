@@ -80,7 +80,7 @@ def extract(raw, n):
     actual=tokens(result.get_text(' ',strip=True))
     if expected!=actual: raise ValueError(f'{n}: text changed in layout conversion: {len(expected)} vs {len(actual)}')
     if [a.get('href') for a in result.find_all('a')]!=links: raise ValueError(f'{n}: source link lost')
-    body=''.join(str(x) for x in result.children).strip()
+    body=re.sub(r'[ \t]+\r?\n','\n',''.join(str(x) for x in result.children)).replace('\r\n','\n').strip()
     return body, {'number':n,'local':f'news-article-{NAMES[n-1]}.html','source_sha256':sha(raw),'original_chars':len(initial),'retained_chars':len(norm(result.get_text(' ',strip=True))),'retained_tokens':len(actual),'removed_exact':removed,'body_links':links,'content_sha256':sha(body.encode())}
 
 def main():
