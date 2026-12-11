@@ -2,10 +2,10 @@
 (() => {
   const dialog=document.querySelector('.client-viewer');
   if(!dialog||typeof dialog.showModal!=='function')return;
-  const title=dialog.querySelector('h2'),frame=dialog.querySelector('.client-viewer-frame'),image=frame.querySelector('img'),counter=dialog.querySelector('.client-viewer-counter'),prev=dialog.querySelector('.client-viewer-prev'),next=dialog.querySelector('.client-viewer-next'),close=dialog.querySelector('.client-viewer-close'),zoom=dialog.querySelector('.client-viewer-zoom'),original=dialog.querySelector('.client-viewer-original'),error=dialog.querySelector('.client-viewer-error');
-  let links=[],pos=0,trigger=null,oldOverflow='';
+  const title=dialog.querySelector('h2'),frame=dialog.querySelector('.client-viewer-frame'),counter=dialog.querySelector('.client-viewer-counter'),prev=dialog.querySelector('.client-viewer-prev'),next=dialog.querySelector('.client-viewer-next'),close=dialog.querySelector('.client-viewer-close'),zoom=dialog.querySelector('.client-viewer-zoom'),original=dialog.querySelector('.client-viewer-original'),error=dialog.querySelector('.client-viewer-error');
+  let links=[],pos=0,trigger=null,oldOverflow='',image=null;
   function resetZoom(){frame.classList.remove('is-zoomed');zoom.setAttribute('aria-pressed','false');zoom.textContent='Увеличить';frame.scrollTo(0,0);}
-  function render(){resetZoom();error.hidden=true;image.src=links[pos];image.alt=title.textContent+' — документ '+(pos+1);original.href=links[pos];counter.textContent=(pos+1)+' / '+links.length;const focused=document.activeElement;const first=pos===0,last=pos===links.length-1; if(focused===next&&last){prev.disabled=false;prev.focus({preventScroll:true});}else if(focused===prev&&first){next.disabled=false;next.focus({preventScroll:true});}prev.disabled=first;next.disabled=last;}
+  function render(){resetZoom();error.hidden=true;if(!image){image=document.createElement('img');image.addEventListener('error',()=>{error.hidden=false;});image.addEventListener('load',()=>{error.hidden=true;});}image.alt=title.textContent+' — документ '+(pos+1);image.src=links[pos];if(!image.isConnected)frame.append(image);original.href=links[pos];counter.textContent=(pos+1)+' / '+links.length;const focused=document.activeElement;const first=pos===0,last=pos===links.length-1; if(focused===next&&last){prev.disabled=false;prev.focus({preventScroll:true});}else if(focused===prev&&first){next.disabled=false;next.focus({preventScroll:true});}prev.disabled=first;next.disabled=last;}
   function change(delta){const n=pos+delta;if(n>=0&&n<links.length){pos=n;render();}}
   for(const detail of document.querySelectorAll('.client-materials')){
     const summary=detail.querySelector('summary');
@@ -18,8 +18,7 @@
   }
   prev.addEventListener('click',()=>change(-1));next.addEventListener('click',()=>change(1));close.addEventListener('click',()=>dialog.close());
   zoom.addEventListener('click',()=>{if(frame.classList.contains('is-zoomed'))resetZoom();else{frame.classList.add('is-zoomed');zoom.setAttribute('aria-pressed','true');zoom.textContent='По размеру экрана';}});
-  image.addEventListener('error',()=>{error.hidden=false;});image.addEventListener('load',()=>{error.hidden=true;});
   dialog.addEventListener('keydown',e=>{if(frame.classList.contains('is-zoomed'))return;if(e.key==='ArrowLeft'){e.preventDefault();change(-1);}else if(e.key==='ArrowRight'){e.preventDefault();change(1);}});
   dialog.addEventListener('click',e=>{if(e.target===dialog){const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close();}});
-  dialog.addEventListener('close',()=>{document.body.style.overflow=oldOverflow;image.removeAttribute('src');resetZoom();if(trigger)trigger.focus();trigger=null;});
+  dialog.addEventListener('close',()=>{document.body.style.overflow=oldOverflow;if(image){image.remove();image=null;}original.removeAttribute('href');resetZoom();if(trigger)trigger.focus();trigger=null;});
 })();

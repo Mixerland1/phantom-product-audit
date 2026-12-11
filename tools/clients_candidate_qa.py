@@ -30,6 +30,8 @@ try:
             assert page.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="requisites.html"
             assert page.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="reviews.html"
             viewer=page.locator(".client-viewer")
+            assert viewer.locator("img").count()==0, "Closed viewer must not contain a source-less image"
+            assert page.evaluate("""() => [...document.images].filter(i => i.complete && i.naturalWidth === 0 && new URL(i.src).origin === location.origin).length === 0"""), "Global broken-image probe must pass"
             for c in cards:
                 card=page.locator(f'#client-{c["number"]:02d}');logo=card.locator("img")
                 logo.scroll_into_view_if_needed();logo.evaluate("el=>el.decode()")
@@ -59,6 +61,7 @@ try:
                     viewer.locator(".client-viewer-zoom").click()
                     viewer.screenshot(path=str(OUT/f"viewer-{width}-{theme}.png"))
                 page.keyboard.press("Escape");assert not viewer.is_visible();assert trigger.evaluate("el=>el===document.activeElement")
+                assert viewer.locator("img").count()==0, "Closed viewer must release document image"
             page.evaluate("window.scrollTo(0,0)")
             page.screenshot(path=str(OUT/f"clients-{width}-{theme}.png"),full_page=True)
             print(f"CLIENTS_PASS {width} {theme} 31 logos, 42 documents, viewer and navigation",flush=True);page.close()
