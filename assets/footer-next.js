@@ -42,12 +42,12 @@
   const companyPages=[
     {path:'company.html',name:'О компании'},
     {path:'history.html',name:'История МДИС'},
+    {path:'certificates.html',name:'Сертификаты и лицензии'},
+    {path:'requisites.html',name:'Реквизиты'},
     {path:'clients.html',name:'Наши клиенты'},
     {path:'reviews.html',name:'Отзывы клиентов'},
     {path:'partners.html',name:'Партнёры'},
-    {path:'rewards.html',name:'Награды'},
-    {path:'certificates.html',name:'Сертификаты и лицензии'},
-    {path:'requisites.html',name:'Реквизиты'}
+    {path:'rewards.html',name:'Награды'}
   ];
   const contactPages=[
     {path:'requisites.html',name:'Реквизиты'},

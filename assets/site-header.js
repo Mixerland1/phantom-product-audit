@@ -106,7 +106,7 @@
   const cards=list=>list.map(item=>`<a class="site-menu-card" href="${item.href}">${item.label}<b aria-hidden="true">↗</b></a>`).join('');
   const groupedCards=groups=>groups.map(g=>`<div class="site-menu-group"><div class="site-menu-group-title">${g.title}</div><div class="site-menu-group-links">${g.items.map(item=>`<a class="site-menu-card" href="${item.href}">${item.label}</a>`).join('')}</div></div>`).join('');
   const desktopMenu=(label,list,allHref,allLabel,edge=false,groups=null,single=false)=>{
-    return `<details class="site-menu${edge?' site-menu--edge':''}"><summary>${label}<i aria-hidden="true"></i></summary><section class="site-menu-panel${groups?' site-menu-panel--grouped site-menu-panel--'+groups.length:''}${single?' site-menu-panel--single':''}"><div class="site-menu-list${groups?' site-menu-list--grouped':''}">${groups?groupedCards(groups):cards(list)}</div>${allHref?`<a class="site-menu-all" href="${allHref}">${allLabel}<b aria-hidden="true">→</b></a>`:''}</section></details>`;
+    return `<details class="site-menu${edge?' site-menu--edge':''}"><summary>${label}<i aria-hidden="true"></i></summary><section class="site-menu-panel${label==='Компания'?' site-menu-panel--company':''}${groups?' site-menu-panel--grouped site-menu-panel--'+groups.length:''}${single?' site-menu-panel--single':''}"><div class="site-menu-list${groups?' site-menu-list--grouped':''}">${groups?groupedCards(groups):cards(list)}</div>${allHref?`<a class="site-menu-all" href="${allHref}">${allLabel}<b aria-hidden="true">→</b></a>`:''}</section></details>`;
   };
   const mobileMenu=(label,list,allHref,allLabel,groups=null)=>{
     return `<details class="site-mobile-group"><summary>${label}<i aria-hidden="true"></i></summary><div${groups?' class="site-mobile-grouped"':''}>${groups?groupedCards(groups):cards(list)}${allHref?`<a class="site-mobile-all" href="${allHref}">${allLabel}</a>`:''}</div></details>`;
@@ -114,12 +114,12 @@
   const companyItems=[
     {label:'О компании',href:paths.company},
     {label:'История МДИС',href:paths.history},
+    {label:'Сертификаты и лицензии',href:paths.certificates},
+    {label:'Реквизиты',href:paths.requisites},
     {label:'Наши клиенты',href:paths.clients},
     {label:'Отзывы клиентов',href:'reviews.html'},
     {label:'Партнёры',href:paths.partners},
-    {label:'Награды',href:paths.rewards},
-    {label:'Сертификаты и лицензии',href:paths.certificates},
-    {label:'Реквизиты',href:paths.requisites}
+    {label:'Награды',href:paths.rewards}
   ];
   // Internal progress control: preview hosts only, never public mdis.ru.
   const showDevProgress=location.protocol==='file:'||['localhost','127.0.0.1','relay.mixerland.ru','review.212-113-106-157.sslip.io'].includes(location.hostname.toLowerCase());
@@ -264,6 +264,7 @@
     .site-header .site-menu--edge .site-menu-panel{left:auto;right:-16px}
     .site-header .site-menu-panel{position:absolute;top:calc(var(--site-header-height) - 4px);left:-16px;width:396px;padding:12px 14px 15px;border:1px solid var(--line);border-radius:12px;background:var(--paper);box-shadow:0 18px 42px #12203620}
     .site-header .site-menu-list{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+    .site-header .site-menu-panel--company .site-menu-list{grid-auto-flow:column;grid-template-rows:repeat(4,auto)}
     .site-header .site-menu-panel--grouped{width:min(540px,calc(100vw - 32px));max-height:calc(100dvh - var(--site-header-height) - 12px);overflow-y:auto;overscroll-behavior:contain}
     .site-header .site-menu-panel--3{width:min(640px,calc(100vw - 32px))}
     .site-header .site-menu-list--grouped{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
