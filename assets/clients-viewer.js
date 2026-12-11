@@ -16,9 +16,13 @@
       oldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';dialog.showModal();render();close.focus();
     });
   }
-  prev.addEventListener('click',()=>change(-1));next.addEventListener('click',()=>change(1));close.addEventListener('click',()=>dialog.close());
+  prev.addEventListener('click',()=>change(-1));next.addEventListener('click',()=>change(1));close.addEventListener('click',closeViewer);
   zoom.addEventListener('click',()=>{if(frame.classList.contains('is-zoomed'))resetZoom();else{frame.classList.add('is-zoomed');zoom.setAttribute('aria-pressed','true');zoom.textContent='По размеру экрана';}});
   dialog.addEventListener('keydown',e=>{if(frame.classList.contains('is-zoomed'))return;if(e.key==='ArrowLeft'){e.preventDefault();change(-1);}else if(e.key==='ArrowRight'){e.preventDefault();change(1);}});
-  dialog.addEventListener('click',e=>{if(e.target===dialog){const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close();}});
-  dialog.addEventListener('close',()=>{document.body.style.overflow=oldOverflow;if(image){image.remove();image=null;}original.removeAttribute('href');resetZoom();if(trigger)trigger.focus();trigger=null;});
+  dialog.addEventListener('click',e=>{if(e.target===dialog){const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)closeViewer();}});
+  function cleanup(){if(!trigger)return;const returnFocus=trigger;trigger=null;document.body.style.overflow=oldOverflow;if(image){image.remove();image=null;}original.removeAttribute('href');resetZoom();links=[];pos=0;returnFocus.focus({preventScroll:true});}
+  function closeViewer(){if(!dialog.open)return;dialog.close();cleanup();}
+  // Native close events are queued. Never clean up a newly reopened dialog.
+  dialog.addEventListener('close',()=>{if(!dialog.open)cleanup();});
+  dialog.addEventListener('cancel',e=>{e.preventDefault();closeViewer();});
 })();

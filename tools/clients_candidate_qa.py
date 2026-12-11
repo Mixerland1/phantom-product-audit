@@ -62,6 +62,17 @@ try:
                     viewer.screenshot(path=str(OUT/f"viewer-{width}-{theme}.png"))
                 page.keyboard.press("Escape");assert not viewer.is_visible();assert trigger.evaluate("el=>el===document.activeElement")
                 assert viewer.locator("img").count()==0, "Closed viewer must release document image"
+                assert viewer.locator(".client-viewer-original").get_attribute("href") is None
+                if c["number"]==2:
+                    trigger.click();assert viewer.is_visible()
+                    viewer.locator("img").evaluate("el=>el.decode()")
+                    assert viewer.locator("img").get_attribute("src")==c["documents"][0]["path"]
+                    viewer.locator(".client-viewer-close").click()
+                    assert not viewer.is_visible() and viewer.locator("img").count()==0
+                    assert trigger.evaluate("el=>el===document.activeElement")
+                    trigger.click();assert viewer.is_visible()
+                    page.keyboard.press("Escape")
+                    assert not viewer.is_visible() and viewer.locator("img").count()==0
             page.evaluate("window.scrollTo(0,0)")
             page.screenshot(path=str(OUT/f"clients-{width}-{theme}.png"),full_page=True)
             print(f"CLIENTS_PASS {width} {theme} 31 logos, 42 documents, viewer and navigation",flush=True);page.close()
@@ -70,5 +81,5 @@ try:
         page.locator(".client-materials summary").first.click()
         assert page.locator(".client-document-links a:visible").count()==1
         page.close();browser.close()
-    print("CLIENTS_QA PASS 124 logos, 168 document views, 116 dialog opens and native fallback",flush=True)
+    print("CLIENTS_QA PASS 124 logos, 168 document views, 116 standard dialog opens, 8 immediate reopens and native fallback",flush=True)
 finally:server.shutdown()
