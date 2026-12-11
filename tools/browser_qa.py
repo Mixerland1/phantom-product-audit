@@ -770,7 +770,8 @@ def inspect_nav(page, filename: str, width: int):
         for year, fragments in {"1995":["7 человек","первой"],"2001":["INTERPOLITEX","10–13 ноября","G3 Ultra"],"2003":["Ph-300","экстренных ситуациях","Технологии Безопасности 2003"],"2004":["70 центрах","ЦУП","Северо-Кавказской","ИСО 9000-2001"],"2012":["HiPath Trading","OpenScape Xpert","HiPath 4000"],"2013":["сейсмостойкость","DXDP","Internal Names","СМС-уведомления"],"2021":["67 объектах","MS SQL","МЭС Востока","аттестационная комиссия"],"2022":["Advanced","OpenScape 4000","27 декабря 2021","28 декабря 2021","МАГАТЭ"],"2025":["модулем мониторинга"],"2026":["10838442","5.5.0","ASR"]}.items():
             copy = " ".join(page.locator("#year-" + year).inner_text().split()).lower()
             require(all(fragment.lower() in copy for fragment in fragments), f"Source history details lost: {year}")
-        require(page.locator("main > section.site-consultation").count() == 1, "History must have exactly one shared consultation")
+        require(page.locator(".site-consultation, #site-consultation-form, script[src*='site-consultation.js'], link[href*='site-consultation.css']").count() == 0, "History must not load or display engineer consultation")
+        require(page.locator("main").evaluate("el=>el.lastElementChild.id") == "current", "History must end with chronology")
         require(page.locator(".hero-graphic, .hero-facts, .timeline-tag, .compatibility-panel").count() == 0, "Duplicate or editorial history blocks remain")
         for anchor in ["foundation","networks","active","modernization","current"]:
             require(page.locator(f".epoch-links a[href='#{anchor}']").count() == 1 and page.locator("#" + anchor).count() == 1, "History period navigation missing: " + anchor)
@@ -1258,9 +1259,9 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "support-consent.html", "news.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
+                                elif filename in {"support.html", "support-consent.html", "news.html", "history.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
-                                            "Support and editorial pages must not inject a commercial engineer consultation")
+                                            "Pages excluded by context must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
                                             "Contextually inappropriate consultation script must not be loaded")
                                 elif filename != "migration-progress.html":

@@ -65,6 +65,9 @@ try:
             page.goto(url,wait_until="load")
             page.wait_for_function("document.querySelectorAll('.history-player').length===15")
             assert page.locator(".history-audio audio").count()==15
+            assert page.locator(".site-consultation, #site-consultation-form, script[src*='site-consultation.js'], link[href*='site-consultation.css']").count()==0
+            assert page.locator("main").evaluate("el=>el.lastElementChild.id")== "current"
+            assert page.locator("nav.solutions-switcher .solutions-switcher-label").get_attribute("href")=="history.html"
             assert page.locator("html").get_attribute("data-theme")==theme
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2")
             assert page.evaluate("[...document.querySelectorAll('.history-audio audio')].every(a=>a.paused)")
