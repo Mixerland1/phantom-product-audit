@@ -1,0 +1,38 @@
+name: Phantom clients regression
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'clients.html'
+      - 'assets/clients/**'
+      - 'assets/clients-viewer.js'
+      - 'tools/clients_candidate_qa.py'
+      - 'docs/page-audits/clients/source-manifest.json'
+      - '.github/workflows/phantom-clients-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  clients:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/build_site_search_index.mjs --check
+      - run: python -m pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python tools/clients_candidate_qa.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: clients-qa
+          path: qa-artifacts/clients-qa/
+          if-no-files-found: warn
