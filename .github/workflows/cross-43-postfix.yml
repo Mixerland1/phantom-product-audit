@@ -1,0 +1,228 @@
+name: Cross №43 independent post-fix audit (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/cross-43-postfix.yml'
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 14239559e736c3f3c26961e57e24efbc171e1307
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+          npm install --prefix "$RUNNER_TEMP/phantom-audit-deps" --no-audit --no-fund --ignore-scripts axe-core@4.10.3
+      - run: python tools/page_audit_evidence.py --page support-phantom-cross.html --expected-sha "14239559e736c3f3c26961e57e24efbc171e1307" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cross-43-postfix-evidence
+          path: qa-page-evidence/
+          retention-days: 14
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 14239559e736c3f3c26961e57e24efbc171e1307
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --prefix "$RUNNER_TEMP/phantom-lighthouse" --ignore-scripts --no-audit --no-fund lighthouse@13.6.0
+      - run: python tools/page_audit_lighthouse.py --page support-phantom-cross.html --request-file .github/phantom-page-audit-request.json --expected-sha "14239559e736c3f3c26961e57e24efbc171e1307" --out qa-lighthouse --lighthouse "$RUNNER_TEMP/phantom-lighthouse/node_modules/.bin/lighthouse"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cross-43-postfix-lighthouse
+          path: qa-lighthouse/
+          retention-days: 14
+  interactions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 14239559e736c3f3c26961e57e24efbc171e1307
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+          from functools import partial
+          from threading import Thread
+          from urllib.parse import urlsplit,parse_qs
+          import json,subprocess,hashlib
+          from playwright.sync_api import sync_playwright
+          ROOT=Path.cwd()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="14239559e736c3f3c26961e57e24efbc171e1307"
+          OUT=ROOT/"qa-cross-specific";OUT.mkdir(exist_ok=True)
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*a):pass
+          server=ThreadingHTTPServer(("127.0.0.1",0),partial(Quiet,directory=str(ROOT)))
+          Thread(target=server.serve_forever,daemon=True).start()
+          base=f"http://127.0.0.1:{server.server_port}/"
+          name="support-phantom-cross.html"
+          docs={x["path"]:x for x in json.loads((ROOT/"assets/support/pdf-manifest.json").read_text()) if x["page"]==name}
+          cases=[]
+          def save():(OUT/"report.json").write_text(json.dumps({"checkout":"14239559e736c3f3c26961e57e24efbc171e1307","cases":cases},ensure_ascii=False,indent=2))
+          def frames(p):p.evaluate("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(r))))")
+          def state(p):
+              return p.evaluate("""()=>{let e=document.activeElement;window.__auditIds??=new WeakMap;window.__auditNext??=0;if(!window.__auditIds.has(e))window.__auditIds.set(e,++window.__auditNext);let r=e.getBoundingClientRect(),h=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return {node:window.__auditIds.get(e),tag:e.tagName,text:e.textContent.trim().slice(0,100),href:e.getAttribute('href'),top:r.top,bottom:r.bottom,width:r.width,height:r.height,focusVisible:e.matches(':focus-visible'),centerHit:!!h&&(h===e||e.contains(h)),viewport:innerHeight,offscreen:r.bottom<=0||r.top>=innerHeight}}""")
+          try:
+              with sync_playwright() as pw:
+                  for engine in ("chromium","firefox","webkit"):
+                      browser=getattr(pw,engine).launch()
+                      for width in (375,1440):
+                          for theme in ("light","dark"):
+                              case={"engine":engine,"version":browser.version,"width":width,"theme":theme,"events":[],"keyboard":[],"pageerrors":[]};cases.append(case)
+                              ctx=browser.new_context(viewport={"width":width,"height":812 if width==375 else 900},color_scheme=theme,reduced_motion="reduce",accept_downloads=True)
+                              ctx.add_init_script(f"localStorage.setItem('mdis-theme','{theme}')")
+                              ctx.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base) and r.request.method=="GET" else r.abort())
+                              page=ctx.new_page();page.on("pageerror",lambda e:case["pageerrors"].append(str(e)))
+                              def record(label,fn):
+                                  try:case["events"].append({"name":label,"ok":True,"evidence":fn()})
+                                  except Exception as e:case["events"].append({"name":label,"ok":False,"error":str(e)[:1000]})
+                                  save()
+                              def target(id):
+                                  return page.evaluate("""id=>{let e=document.getElementById(id);let r=e.querySelector('h2,h3')?.getBoundingClientRect()||e.getBoundingClientRect();return {top:r.top,bottom:r.bottom,viewport:innerHeight,navBottom:document.querySelector('.support-context-switcher').getBoundingClientRect().bottom}}""",id)
+                              def anchor(id):
+                                  page.goto(base+name,wait_until="load")
+                                  a=page.locator(f'main a[href="#{id}"]').first
+                                  a.click();page.wait_for_url(base+name+"#"+id)
+                                  frames(page);page.wait_for_timeout(300)
+                                  g=target(id)
+                                  assert g["top"]>=g["navBottom"]-2 and g["top"]<g["viewport"],g
+                                  return {"target":g,"heading_visible":True}
+                              for id in ("documents","install","user","admin"):record("anchor:"+id,lambda id=id:anchor(id))
+                              def pdf(id):
+                                  page.goto(base+name,wait_until="load")
+                                  a=page.locator("#"+id+" a.doc-open")
+                                  href=a.get_attribute("href");row=docs[href]
+                                  assert a.get_attribute("target")=="_blank" and "noopener" in a.get_attribute("rel").split()
+                                  # Independent exact full HTTP bytes (not substituted HTML).
+                                  r=ctx.request.get(base+href,timeout=30000)
+                                  b=r.body()
+                                  assert r.status==200 and "application/pdf" in r.headers.get("content-type","")
+                                  assert len(b)==row["bytes"] and hashlib.sha256(b).hexdigest()==row["sha256"]
+                                  # Capture native browser behavior, which may be popup or download depending on engine.
+                                  opened=[];downloads=[];requests=[]
+                                  def onpage(p):
+                                      opened.append(p);p.on("download",lambda d:downloads.append(d))
+                                  def ondownload(d):downloads.append(d)
+                                  def onrequest(q):
+                                      if q.url==base+href:requests.append(q.method)
+                                  ctx.on("page",onpage);page.on("download",ondownload);ctx.on("request",onrequest)
+                                  try:
+                                      a.click()
+                                      for _ in range(50):
+                                          page.wait_for_timeout(100)
+                                          if downloads or any(p.url==base+href for p in opened):break
+                                      observed=[p.url for p in opened if not p.is_closed()]
+                                      got_download=[]
+                                      for d in downloads:
+                                          try:
+                                              path=d.path();got_download.append({"url":d.url,"sha256":hashlib.sha256(path.read_bytes()).hexdigest()})
+                                          except Exception as e:got_download.append({"url":d.url,"error":str(e)})
+                                      assert base+href in observed or any(x.get("sha256")==row["sha256"] for x in got_download),"native PDF opening not observed"
+                                      return {"href":href,"http_bytes_verified":len(b),"popup_urls":observed,"downloads":got_download,"requested":requests,"native_outcome":True}
+                                  finally:
+                                      ctx.remove_listener("page",onpage);page.remove_listener("download",ondownload);ctx.remove_listener("request",onrequest)
+                                      for p in opened:
+                                          if not p.is_closed():p.close()
+                              for id in ("install","user","admin"):record("pdf:"+id,lambda id=id:pdf(id))
+                              def search():
+                                  page.goto(base+"support.html",wait_until="load")
+                                  q=page.locator("#support-search-query");q.fill("Phantom Cross 5.5");q.press("Enter")
+                                  page.wait_for_selector("#support-results-list a")
+                                  rows=page.locator("#support-results-list a").evaluate_all("es=>es.map(e=>({href:e.getAttribute('href'),text:e.textContent.trim()}))")
+                                  expected={name,*docs.keys(),*[name+"#"+id for id in ("install","user","admin")]}
+                                  assert set(x["href"] for x in rows)==expected,rows
+                                  assert "28.07.2026" in page.locator("#support-results-list").inner_text()
+                                  user=page.locator('#support-results-list a[href="'+name+'#user"]')
+                                  user.click();page.wait_for_url(base+name+"#user")
+                                  assert "28.07.2026" in page.locator("#user .doc-date").inner_text()
+                                  return rows
+                              record("search_results",search)
+                              def dates():
+                                  page.goto(base+name,wait_until="load")
+                                  expected={"install":"05.08.2026","user":"28.07.2026","admin":"28.07.2026"}
+                                  actual={id:page.locator("#"+id+" .doc-date").inner_text() for id in expected}
+                                  assert all(actual[id].endswith(v) for id,v in expected.items()),actual
+                                  assert page.locator(".doc-card").count()==3
+                                  assert page.locator("#guide a").count()==3
+                                  assert "Указанные размеры" not in page.locator("main").inner_text()
+                                  assert "Тип раздела" not in page.locator("main").inner_text()
+                                  return actual
+                              record("dates",dates)
+                              def deep(id):
+                                  page.goto(base+name+"#"+id,wait_until="load");frames(page);page.wait_for_timeout(300)
+                                  g=target(id)
+                                  assert g["top"]>=g["navBottom"]-2 and g["top"]<g["viewport"],g
+                                  return g
+                              for id in ("guide","versions","request"):record("deep:"+id,lambda id=id:deep(id))
+                              def request():
+                                  page.goto(base+name,wait_until="load")
+                                  a=page.locator('#request a[href^="mailto:support@mdis.ru"]')
+                                  assert a.count()==1 and a.is_visible()
+                                  page.evaluate("""()=>{document.querySelector('#request a[href^="mailto:support@mdis.ru"]').addEventListener('click',e=>{e.preventDefault();window.__mail=e.currentTarget.getAttribute('href')},{once:true})}""")
+                                  a.click();u=urlsplit(page.evaluate("window.__mail"));q=parse_qs(u.query)
+                                  assert u.path=="support@mdis.ru" and "Phantom Cross" in q["subject"][0] and "Версия Astra Linux" in q["body"][0]
+                                  return {"recipient":u.path,"subject":q["subject"][0],"intercepted":True}
+                              record("request",request)
+                              def map_decode():
+                                  i=page.locator(".footer-map>img")
+                                  i.scroll_into_view_if_needed()
+                                  page.wait_for_function("()=>{let i=document.querySelector('.footer-map>img');return i?.complete&&i.naturalWidth===2980&&i.naturalHeight===1440}",timeout=12000)
+                                  assert i.evaluate("async e=>{await e.decode();return true}")
+                                  return True
+                              record("map",map_decode)
+                              page.goto(base+name,wait_until="load")
+                              seen=set()
+                              for k in range(150):
+                                  page.keyboard.press("Tab");frames(page);g=state(page)
+                                  if g["tag"]=="BODY":
+                                      if seen:break
+                                      continue
+                                  if g["node"] in seen:break
+                                  seen.add(g["node"]);row={"initial":g}
+                                  if g["offscreen"] or not g["centerHit"] or g["bottom"]>g["viewport"]+1:
+                                      page.wait_for_timeout(500);row["settled"]=state(page)
+                                  end=row.get("settled",g)
+                                  row["ok"]=end["focusVisible"] and end["centerHit"] and not end["offscreen"] and end["bottom"]<=end["viewport"]+1
+                                  if not row["ok"]:page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-key-{k}.png"))
+                                  case["keyboard"].append(row)
+                              ctx.close();save()
+                              print("CROSS_CASE",engine,width,theme,len(case["events"]),sum(x["ok"] for x in case["events"]),len(case["keyboard"]),sum(x["ok"] for x in case["keyboard"]),flush=True)
+                      browser.close()
+          finally:server.shutdown()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cross-43-postfix-specific
+          path: qa-cross-specific/
+          retention-days: 14
