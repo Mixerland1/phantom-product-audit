@@ -433,8 +433,10 @@ def inspect_nav(page, filename: str, width: int):
                 require(actual == ["news.html", "articles.html"], f"Publication routes: {actual}")
             if label == "Компания":
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
-                require(actual == ["company.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
+                require(actual == ["company.html", "history.html", "certificates.html", "requisites.html", "clients.html", "reviews.html", "partners.html", "rewards.html"], f"Company routes: {actual}")
                 require(group.locator(".site-menu-all, .site-mobile-all").count() == 0, "Company must have no separate menu footer")
+                rects = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el=>{const r=el.getBoundingClientRect();return {x:r.x,y:r.y};})")
+                require(all(abs(rects[i]["x"]-rects[0]["x"])<2 for i in range(4)) and all(abs(rects[i]["x"]-rects[4]["x"])<2 for i in range(4,8)) and rects[4]["x"]>rects[0]["x"] and all(rects[i]["y"]<rects[i+1]["y"] for i in (0,1,2,4,5,6)), "Company desktop must have two columns of four, filled top to bottom")
             box = group.locator(".site-menu-panel").bounding_box()
             if box:
                 require(box["x"] >= -3 and box["x"] + box["width"] <= width + 3,
@@ -491,7 +493,7 @@ def inspect_nav(page, filename: str, width: int):
                 require(actual == ["news.html", "articles.html"], f"Publication routes: {actual}")
             if label == "Компания":
                 actual = group.locator(".site-menu-card").evaluate_all("(els) => els.map(el => el.getAttribute('href'))")
-                require(actual == ["company.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"], f"Company routes: {actual}")
+                require(actual == ["company.html", "history.html", "certificates.html", "requisites.html", "clients.html", "reviews.html", "partners.html", "rewards.html"], f"Company routes: {actual}")
                 require(group.locator(".site-menu-all, .site-mobile-all").count() == 0, "Company must have no separate menu footer")
             group.locator("summary").click()
     solution_cycle = ["atom-energy.html","electroenergetika.html","industrial.html","commercial.html","aviation-transport.html","government.html","financial.html","auto-dealers.html","telephone-recording.html","dispatcher-recording.html","ip-telephony.html","selective-recording.html","index.html","personal-solutions.html"]
@@ -736,8 +738,8 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("main > section.site-consultation").count() == 1, "FAQ must use the shared engineer consultation")
         require(page.locator("#request").count() == 1, "FAQ legacy request anchor lost")
         require(page.locator("#request h2, #request .request-action").count() == 0, "Former FAQ request still present")
-    company_cycle = ["company.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "certificates.html", "requisites.html"]
-    company_labels = ["О компании", "История МДИС", "Наши клиенты", "Отзывы клиентов", "Партнёры", "Награды", "Сертификаты и лицензии", "Реквизиты"]
+    company_cycle = ["company.html", "history.html", "certificates.html", "requisites.html", "clients.html", "reviews.html", "partners.html", "rewards.html"]
+    company_labels = ["О компании", "История МДИС", "Сертификаты и лицензии", "Реквизиты", "Наши клиенты", "Отзывы клиентов", "Партнёры", "Награды"]
     if filename in company_cycle:
         pos = company_cycle.index(filename)
         strip = page.locator("nav.solutions-switcher")
@@ -1337,7 +1339,7 @@ def main():
                                             "Section headings should not display ordinal numbers")
                                     require(page.locator(".group-row th[colspan='7']").count() == 11,
                                             "Eleven actual site categories must span seven table columns")
-                                    expected_groups = [["Основные разделы",["01","49"]],["Решения – по отраслям",["07","13","08","09","14","11","12","10"]],["Решения – по задачам",["17","18","19","20","21","36"]],["Продукты – каталог и оборудование",["16","24","27","28","29","30","25"]],["Продукты – программное обеспечение",["33","26","34","35"]],["Продукты – специализированные комплексы",["31","32","22"]],["Документация",["43","42","41","40","44","45","23"]],["Поддержка",["39","05","37","38"]],["Компания",["06","52","46","53","50","51","47","48"]],["Публикации",["04","54"]],["Юридические документы",["55","56"]]]
+                                    expected_groups = [["Основные разделы",["01","49"]],["Решения – по отраслям",["07","13","08","09","14","11","12","10"]],["Решения – по задачам",["17","18","19","20","21","36"]],["Продукты – каталог и оборудование",["16","24","27","28","29","30","25"]],["Продукты – программное обеспечение",["33","26","34","35"]],["Продукты – специализированные комплексы",["31","32","22"]],["Документация",["43","42","41","40","44","45","23"]],["Поддержка",["39","05","37","38"]],["Компания",["06","52","47","48","46","53","50","51"]],["Публикации",["04","54"]],["Юридические документы",["55","56"]]]
                                     actual_groups = page.locator("tbody[data-section]").evaluate_all("(els) => els.map(el => [el.dataset.section, [...el.querySelectorAll('.page-number')].map(n => n.textContent.trim())])")
                                     require(actual_groups == expected_groups, "Registry groups and their stable IDs must match the navigation classification")
                                     group_counts = page.locator("tbody[data-section]").evaluate_all("(els) => els.map(el => [Number(el.querySelector('.group-count').textContent), el.querySelectorAll('.page-row').length])")
