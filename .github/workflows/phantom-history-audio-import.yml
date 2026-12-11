@@ -1,0 +1,42 @@
+name: Phantom history audio asset import (PR 250 only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'tools/import_history_audio.py'
+      - '.github/workflows/phantom-history-audio-import.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.event.pull_request.number == 250 && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'audit/history-52-audio-20261211'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: python tools/import_history_audio.py
+      - run: python -m pip install playwright && python -m playwright install --with-deps chromium
+      - run: python tools/history_audio_qa.py
+      - name: Commit only validated original audio assets
+        run: |
+          git add -- assets/history-audio/
+          git diff --cached --name-only | python -c "import sys,re; p=sys.stdin.read().splitlines(); assert len(p)==16 and all(re.fullmatch(r'assets/history-audio/(?:[0-9]{4}\\.mp3|manifest\\.json)',x) for x in p)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import verified original history audio and decoded waveform peaks"
+          git push origin HEAD:refs/heads/audit/history-52-audio-20261211
+          echo "HISTORY_ASSET_COMMIT $(git rev-parse HEAD)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: history-audio-originals-and-qa
+          path: |
+            assets/history-audio/
+            qa-artifacts/history-audio/
+          if-no-files-found: warn
