@@ -6,157 +6,300 @@
       "number": 1,
       "original": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
       "display": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 2,
       "original": "assets/clients/02/logo/d1bd7022bddda28f2bcb.jpg",
-      "display": "assets/clients/02/logo/d1bd7022bddda28f2bcb.jpg",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/02/logo/display.webp",
+      "status": "edge-connected-paper-cleanup-and-crop",
+      "sha256": "de2ebd70829a8c2af377ac668782d42cc6ac82c86348b1edc595b3296c262b1f",
+      "crop": [
+        13,
+        0,
+        167,
+        104
+      ],
+      "size": [
+        154,
+        104
+      ]
     },
     {
       "number": 3,
       "original": "assets/clients/03/logo/42219c91dfc2c5c1576b.jpg",
-      "display": "assets/clients/03/logo/42219c91dfc2c5c1576b.jpg",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/03/logo/display.webp",
+      "status": "white-margin-crop",
+      "sha256": "7002706ad74c758091b260862398184546c9d393b67abc166189e5f885cb2ea2",
+      "crop": [
+        0,
+        5,
+        187,
+        147
+      ],
+      "size": [
+        187,
+        142
+      ]
     },
     {
       "number": 4,
       "original": "assets/clients/04/logo/110c399b2eef0718168f.jpg",
       "display": "assets/clients/04/logo/110c399b2eef0718168f.jpg",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 5,
       "original": "assets/clients/05/logo/b0859a2879e0f7a0e92b.jpg",
-      "display": "assets/clients/05/logo/b0859a2879e0f7a0e92b.jpg",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/05/logo/display.webp",
+      "status": "white-margin-crop",
+      "sha256": "48523b304bb8b83ef2f10f25d8c7a3dd45488842aa58880764ef3c83460ae819",
+      "crop": [
+        11,
+        5,
+        139,
+        115
+      ],
+      "size": [
+        128,
+        110
+      ]
     },
     {
       "number": 6,
       "original": "assets/clients/06/logo/5b3c963462fead987fc2.jpg",
-      "display": "assets/clients/06/logo/5b3c963462fead987fc2.jpg",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/06/logo/display.webp",
+      "status": "edge-connected-paper-cleanup-and-crop",
+      "sha256": "84f8ecbf5346346888c6023da3e62cc9301d51055ce94a7e72d783934eece3da",
+      "crop": [
+        8,
+        6,
+        149,
+        90
+      ],
+      "size": [
+        141,
+        84
+      ]
     },
     {
       "number": 7,
       "original": "assets/clients/07/logo/e54f1263054d298f0d74.jpg",
-      "display": "assets/clients/07/logo/e54f1263054d298f0d74.jpg",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/07/logo/display.webp",
+      "status": "edge-connected-paper-cleanup-and-crop",
+      "sha256": "e583fd4fbdf708a6c79273172327f5722a188ef9839302b13f0cba4bc70e0018",
+      "crop": [
+        0,
+        4,
+        287,
+        125
+      ],
+      "size": [
+        287,
+        121
+      ]
     },
     {
       "number": 8,
       "original": "assets/clients/08/logo/86316289f94b17896f1c.jpg",
-      "display": "assets/clients/08/logo/86316289f94b17896f1c.jpg",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/08/logo/display.webp",
+      "status": "edge-connected-paper-cleanup-and-crop",
+      "sha256": "7e30215c910f99d97ccda87e523a5e60fa909ed83791ef08f13a2a6a9b5703b1",
+      "crop": [
+        5,
+        3,
+        227,
+        44
+      ],
+      "size": [
+        222,
+        41
+      ]
     },
     {
       "number": 9,
       "original": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
       "display": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 10,
       "original": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
       "display": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 11,
       "original": "assets/clients/11/logo/56c9053e45e915d103c7.png",
       "display": "assets/clients/11/logo/56c9053e45e915d103c7.png",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 12,
       "original": "assets/clients/12/logo/7019727deb70f0fe1a2c.png",
       "display": "assets/clients/12/logo/7019727deb70f0fe1a2c.png",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 13,
       "original": "assets/clients/13/logo/87c099a3e7cf5e32c2e6.jpg",
       "display": "assets/clients/13/logo/87c099a3e7cf5e32c2e6.jpg",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 14,
       "original": "assets/clients/14/logo/17cbff6ab25a4a5b251f.png",
-      "display": "assets/clients/14/logo/17cbff6ab25a4a5b251f.png",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/14/logo/display.webp",
+      "status": "transparent-margin-crop",
+      "sha256": "b8a450c2a7b1a8f6ad184ed045466719aa5d13e281c6d8cec200a5d8befc5553",
+      "crop": [
+        28,
+        28,
+        250,
+        66
+      ],
+      "size": [
+        222,
+        38
+      ]
     },
     {
       "number": 15,
       "original": "assets/clients/15/logo/2bdd85aed04549cf2170.jpg",
-      "display": "assets/clients/15/logo/2bdd85aed04549cf2170.jpg",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/15/logo/display.webp",
+      "status": "white-margin-crop",
+      "sha256": "7bba5599ab90ef45b0b884947e6d96718abd73b09cb60006fe02053975636fb6",
+      "crop": [
+        8,
+        8,
+        199,
+        52
+      ],
+      "size": [
+        191,
+        44
+      ]
     },
     {
       "number": 16,
       "original": "assets/clients/16/logo/c93631396113125bb7a1.jpeg",
-      "display": "assets/clients/16/logo/c93631396113125bb7a1.jpeg",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/16/logo/display.webp",
+      "status": "white-margin-crop",
+      "sha256": "599c72d2398adfbc3c7cf87ead14ed9682f15ae3297503ab4f61cd58cb0b093c",
+      "crop": [
+        0,
+        61,
+        159,
+        97
+      ],
+      "size": [
+        159,
+        36
+      ]
     },
     {
       "number": 17,
       "original": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
       "display": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 18,
       "original": "assets/clients/18/logo/9775dcbe97dc90e80b81.jpg",
-      "display": "assets/clients/18/logo/9775dcbe97dc90e80b81.jpg",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/18/logo/display.webp",
+      "status": "white-margin-crop",
+      "sha256": "210734ee2a5107a5b23ecf14bbe6de8ec3be20d6cb8055aaada03a1ce37b731f",
+      "crop": [
+        0,
+        7,
+        200,
+        37
+      ],
+      "size": [
+        200,
+        30
+      ]
     },
     {
       "number": 19,
       "original": "assets/clients/19/logo/921ddc99ca94506ae57c.png",
       "display": "assets/clients/19/logo/921ddc99ca94506ae57c.png",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 20,
       "original": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
-      "display": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/20/logo/display.webp",
+      "status": "transparent-margin-crop",
+      "sha256": "bb2bca38d9dbe53ba46728ad9367b1fbc2612604135f670760cd5aa3a3de1c7a",
+      "crop": [
+        6,
+        8,
+        148,
+        70
+      ],
+      "size": [
+        142,
+        62
+      ]
     },
     {
       "number": 21,
       "original": "assets/clients/21/logo/e5aa67b1f6dafecf313f.png",
-      "display": "assets/clients/21/logo/e5aa67b1f6dafecf313f.png",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/21/logo/display.webp",
+      "status": "transparent-margin-crop",
+      "sha256": "1d393acfba1d81647f93e4f9f7f48108ec6ecf52b58507c474e7f06b0a4951c4",
+      "crop": [
+        0,
+        5,
+        150,
+        49
+      ],
+      "size": [
+        150,
+        44
+      ]
     },
     {
       "number": 22,
       "original": "assets/clients/22/logo/cdd45ee7f4c53c05e035.png",
       "display": "assets/clients/22/logo/cdd45ee7f4c53c05e035.png",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 23,
       "original": "assets/clients/23/logo/ff93694e5840fcad737f.png",
       "display": "assets/clients/23/logo/ff93694e5840fcad737f.png",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 24,
       "original": "assets/clients/24/logo/db03066275fdc47231e2.gif",
-      "display": "assets/clients/24/logo/db03066275fdc47231e2.gif",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/24/logo/display.webp",
+      "status": "edge-connected-paper-cleanup-and-crop",
+      "sha256": "dc60d7d9bde7de8656405736164fcec30ac67acb7ddfad1c49a3ee92e9dd7f6a",
+      "crop": [
+        0,
+        0,
+        200,
+        55
+      ],
+      "size": [
+        200,
+        55
+      ]
     },
     {
       "number": 25,
       "original": "assets/clients/25/logo/8bbbcc3ed8f472bb9b5b.png",
       "display": "assets/clients/25/logo/8bbbcc3ed8f472bb9b5b.png",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 26,
       "original": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
       "display": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 27,
@@ -169,26 +312,37 @@
     {
       "number": 28,
       "original": "assets/clients/28/logo/9695b2c8a2ed0d82de91.jpg",
-      "display": "assets/clients/28/logo/9695b2c8a2ed0d82de91.jpg",
-      "status": "original-awaiting-cleanup"
+      "display": "assets/clients/28/logo/display.webp",
+      "status": "edge-connected-paper-cleanup-and-crop",
+      "sha256": "0cd907991134dfb48ecbd42005f14d23cbe25970344427d82f32c1212d63b443",
+      "crop": [
+        3,
+        0,
+        148,
+        56
+      ],
+      "size": [
+        145,
+        56
+      ]
     },
     {
       "number": 29,
       "original": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
       "display": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 30,
       "original": "assets/clients/30/logo/6ec02192d2d7febaaf30.jpg",
       "display": "assets/clients/30/logo/6ec02192d2d7febaaf30.jpg",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     },
     {
       "number": 31,
       "original": "assets/clients/31/logo/6aece8cfe539ea65d793.jpg",
       "display": "assets/clients/31/logo/6aece8cfe539ea65d793.jpg",
-      "status": "original-awaiting-cleanup"
+      "status": "original-visually-reviewed"
     }
   ]
 }
