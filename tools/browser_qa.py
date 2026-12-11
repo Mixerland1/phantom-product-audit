@@ -742,7 +742,9 @@ def inspect_nav(page, filename: str, width: int):
         pos = company_cycle.index(filename)
         strip = page.locator("nav.solutions-switcher")
         center = strip.locator(".solutions-switcher-label")
-        require(center.count() == 1 and center.get_attribute("href") == filename and center.inner_text().strip() == company_labels[pos], "Company strip current page mismatch")
+        require(center.count() == 1 and center.get_attribute("href") == filename and center.text_content().strip() == company_labels[pos], "Company strip current page mismatch")
+        require(center.evaluate("(el) => getComputedStyle(el).textTransform") == "uppercase"
+                and center.inner_text().strip() == company_labels[pos].upper(), "Company strip rendered label mismatch")
         require(strip.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == company_cycle[(pos-1)%len(company_cycle)], "Company previous item mismatch")
         require(strip.locator(".solutions-switcher-neighbor--next").get_attribute("href") == company_cycle[(pos+1)%len(company_cycle)], "Company next item mismatch")
     if filename == "news.html":
@@ -763,6 +765,15 @@ def inspect_nav(page, filename: str, width: int):
                 "Obsolete duplicate history navigation remains")
         require(page.locator('a[href="news.html#news-cross"]').count() >= 1,
                 "History missing local Cross release")
+        years = ["1995","1997","1999","2001","2002","2003","2004","2005","2006","2009","2012","2013","2014","2015","2017","2021","2022","2025","2026"]
+        require(page.locator(".timeline-year time").all_text_contents() == years, "History must preserve all original years in order and dated news")
+        for year, fragments in {"1995":["7 человек","первой"],"2001":["INTERPOLITEX","10–13 ноября","G3 Ultra"],"2003":["Ph-300","экстренных ситуациях","Технологии Безопасности 2003"],"2004":["70 центрах","ЦУП","Северо-Кавказской","ИСО 9000-2001"],"2012":["HiPath Trading","OpenScape Xpert","HiPath 4000"],"2013":["сейсмостойкость","DXDP","Internal Names","СМС-уведомления"],"2021":["67 объектах","MS SQL","МЭС Востока","аттестационная комиссия"],"2022":["Advanced","OpenScape 4000","27 декабря 2021","28 декабря 2021","МАГАТЭ"],"2025":["модулем мониторинга"],"2026":["10838442","5.5.0","ASR"]}.items():
+            copy = " ".join(page.locator("#year-" + year).inner_text().split()).lower()
+            require(all(fragment.lower() in copy for fragment in fragments), f"Source history details lost: {year}")
+        require(page.locator("main > section.site-consultation").count() == 1, "History must have exactly one shared consultation")
+        require(page.locator(".hero-graphic, .hero-facts, .timeline-tag, .compatibility-panel").count() == 0, "Duplicate or editorial history blocks remain")
+        for anchor in ["foundation","networks","active","modernization","current"]:
+            require(page.locator(f".epoch-links a[href='#{anchor}']").count() == 1 and page.locator("#" + anchor).count() == 1, "History period navigation missing: " + anchor)
     if filename == "clients.html":
         require(page.locator('a[href="reviews.html"]').count() >= 1, "Clients lack reviews link")
         require(page.locator('a[href="history.html"]').count() >= 1,
@@ -1335,16 +1346,16 @@ def main():
                                     require(page.locator('[data-legacy]').count() == 0,
                                             "Historical duplicate attributes must not appear in the progress table")
                                     filter_counts = page.locator('.filter-count').all_text_contents()
-                                    require(filter_counts == ["53", "17", "0", "36"],
+                                    require(filter_counts == ["53", "17", "1", "35"],
                                             "Filters must count only the 53 relevant pages")
                                     metric_values = page.locator(".metrics .metric").all_text_contents()
                                     require(len(metric_values) == 4
                                             and "53" in metric_values[0] and "Страниц сайта" in metric_values[0]
                                             and "17" in metric_values[1] and "Готовы" in metric_values[1]
-                                            and "0" in metric_values[2] and "В работе" in metric_values[2]
+                                            and "1" in metric_values[2] and "В работе" in metric_values[2]
                                             and "36" in metric_values[3] and "Не готовы" in metric_values[3],
                                             "Migration dashboard must show all four current summary metrics")
-                                    require(page.locator(".metric--not-ready").get_attribute("title") == "0 страниц в работе и 36 без статуса готовности",
+                                    require(page.locator(".metric--not-ready").get_attribute("title") == "1 страница в работе и 35 без статуса готовности",
                                             "Not-ready total must explain that it includes active pages")
                                     ready_metric_color = page.locator(".metric--ready strong").evaluate("(el) => getComputedStyle(el).color")
                                     ready_check_color = page.locator(".check.ready").first.evaluate("(el) => getComputedStyle(el).color")
@@ -1465,18 +1476,18 @@ def main():
                                     require(page.locator("tr.page-row:visible").count() == 17,
                                             "Ready filter must show seventeen pages")
                                     page.locator('button[data-filter="pending"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 0,
-                                            "No active pages after owner acceptance of page 06")
+                                    require(page.locator("tr.page-row:visible").count() == 1,
+                                            "Exactly one active page must be visible")
                                     work_rows = page.locator('tr.page-row[data-progress="true"]')
-                                    require(work_rows.count() == 0,
-                                            "No explicitly active page expected")
-                                    require(page.locator('.work-status').count() == 0,
-                                            "No stale work badges after acceptance")
+                                    require(work_rows.count() == 1 and work_rows.locator(".page-number").inner_text() == "52",
+                                            "Only history may be in progress")
+                                    require(page.locator('.work-status').count() == 1 and work_rows.locator(".work-status").inner_text().strip() == "В работе",
+                                            "Exactly one active work badge required")
                                     require(page.locator(".legend-work").count() == 1,
                                             "Yellow status must be explained in the legend")
                                     page.locator('button[data-filter="queued"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 36,
-                                            "Unassigned filter should show remaining 36 pages")
+                                    require(page.locator("tr.page-row:visible").count() == 35,
+                                            "Unassigned filter should show remaining 35 pages")
                                     require(page.locator('button[data-filter="archive"]').count() == 0,
                                             "Archive filter must not be present")
                                     page.locator('button[data-filter="all"]').click()
