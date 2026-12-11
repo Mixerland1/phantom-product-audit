@@ -778,9 +778,11 @@ def inspect_nav(page, filename: str, width: int):
         for anchor in ["foundation","networks","active","modernization","current"]:
             require(page.locator(f".epoch-links a[href='#{anchor}']").count() == 1 and page.locator("#" + anchor).count() == 1, "History period navigation missing: " + anchor)
     if filename == "clients.html":
-        require(page.locator('a[href="reviews.html"]').count() >= 1, "Clients lack reviews link")
-        require(page.locator('a[href="history.html"]').count() >= 1,
-                "Clients missing local company history")
+        require(page.locator(".client-card").count() == 31, "All original client cards must be present")
+        require(page.locator(".client-materials").count() == 29, "29 clients have original documents")
+        require(page.locator(".client-document-links a").count() == 42, "All 42 original document images must be accessible")
+        require(page.locator(".site-consultation, .notice, .fineprint, .request").count() == 0, "Inappropriate CTA or editorial copy remains")
+        require(page.locator("nav.solutions-switcher .solutions-switcher-neighbor--next").get_attribute("href") == "reviews.html", "Clients must lead to reviews in agreed sequence")
     if filename == "company.html":
         require("ведущий российский разработчик и производитель современных систем" in " ".join(page.locator("main .company-hero-copy").inner_text().split()), "Company source positioning lost")
         require("Объединение удалённых объектов в единую систему" in " ".join(page.locator(".company-benefits").inner_text().split()), "Source network capability lost")
@@ -1261,7 +1263,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "support-consent.html", "news.html", "history.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
+                                elif filename in {"support.html", "support-consent.html", "news.html", "history.html", "clients.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Pages excluded by context must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
