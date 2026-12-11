@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "verifiedOn": "2026-12-11",
+  "sourceManifest": "docs/page-audits/clients/source-manifest.json",
+  "cards": [
+    {
+      "number": 1,
+      "title": "АО \"Хабаровский аэропорт\"",
+      "website": "https://khvaero.ru/airport/",
+      "evidence": "https://khvaero.ru/airport/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Owner-provided URL; official page policy explicitly names АО Хабаровский аэропорт."
+    },
+    {
+      "number": 2,
+      "title": "ООО Айтуби",
+      "website": "https://it2bsns.ru/o-kompanii/",
+      "evidence": "https://it2bsns.ru/o-kompanii/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Letter logo i2b and email info@it2bsns.ru; exact integrator ООО Айтуби."
+    },
+    {
+      "number": 3,
+      "title": "Саяно-Шушенская ГЭС",
+      "website": "https://visit.rushydro.ru/excursions/ssh/",
+      "evidence": "https://visit.rushydro.ru/excursions/ssh/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official РусГидро page specifically for Саяно-Шушенская ГЭС; operator logo matches letter."
+    },
+    {
+      "number": 4,
+      "title": "Международный аэропорт Тюмень (Рощино)",
+      "website": "https://tjmport.ru/",
+      "evidence": "https://tjmport.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official site explicitly named аэропорт Тюмень (Рощино)."
+    },
+    {
+      "number": 5,
+      "title": "ООО СвязьКом",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Ижевск, ИНН 1840025644; rejected same-name Krasnoyarsk svyazcom.ru and cable seller svkom.com."
+    },
+    {
+      "number": 6,
+      "title": "ООО «ТТЦ Энергосервис»",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Exact legal entity ИНН 7728769595 found; official domain needs confirmation."
+    },
+    {
+      "number": 7,
+      "title": "ООО Техно Форвард",
+      "website": "https://www.technoforward.ru/contact-us",
+      "evidence": "https://www.technoforward.ru/contact-us",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Original letter technoforward.ru; exact NEC distributor and ООО Техно Форвард."
+    },
+    {
+      "number": 8,
+      "title": "ООО Комьюнит сервис",
+      "website": "https://kommunit.ru/",
+      "evidence": "https://kommunit.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Original letter has kommunit.ru and phone +7 495 909 94 48; same commercial contact, current footer names ООО Комьюнит rather than ООО Комьюнит Сервис; link to commercial brand, not claim of legal continuity."
+    },
+    {
+      "number": 9,
+      "title": "ФСК Центр",
+      "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official parent group report explicitly describes МЭС Центра; historical ФСК branch logo, not separate regional distributor."
+    },
+    {
+      "number": 10,
+      "title": "МЭС Сибири",
+      "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official parent group report explicitly describes МЭС Сибири; historical branch, not Россети Сибирь distributor."
+    },
+    {
+      "number": 11,
+      "title": "Россети",
+      "website": "https://www.rosseti.ru/company/",
+      "evidence": "https://www.rosseti.ru/company/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official corporate profile."
+    },
+    {
+      "number": 12,
+      "title": "Информтехника",
+      "website": "https://new.minicom.ru/",
+      "evidence": "https://new.minicom.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Original Информтехника logo and telecom group identity; official group site."
+    },
+    {
+      "number": 13,
+      "title": "ССТ",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "ССТ ambiguous; match exact identity from 2018 letter before linking."
+    },
+    {
+      "number": 14,
+      "title": "Сбербанк КИБ",
+      "website": "https://sberbank-cib.ru/",
+      "evidence": "https://sberbank-cib.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Regulatory website identifies АО Сбербанк КИБ."
+    },
+    {
+      "number": 15,
+      "title": "Авиньон",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Авиньон Renault Москва; do not confuse with Авилон."
+    },
+    {
+      "number": 16,
+      "title": "Артекс",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Original letter Jaguar/Land Rover Артекс; search result Ростов Артекс Авто is not confirmed as same entity."
+    },
+    {
+      "number": 17,
+      "title": "ОАО ФСК ЕЭС",
+      "website": "https://www.rosseti.ru/company/",
+      "evidence": "https://www.rosseti.ru/company/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official history and reorganisation from FSK EES; preserve historic name/logo."
+    },
+    {
+      "number": 18,
+      "title": "Тройка диалог",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Historical Тройка Диалог; assess current legal successor and precise profile page before linking."
+    },
+    {
+      "number": 19,
+      "title": "Московская Служба Спасения",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Historical Московская Служба Спасения; do not substitute unrelated emergency service."
+    },
+    {
+      "number": 20,
+      "title": "СК ЭргоЖизнь",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Historical ERGO Жизнь; current legal successor requires verification."
+    },
+    {
+      "number": 21,
+      "title": "ООО АНГЕЛ-НСА",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Historical Ангел-НСА; do not confuse with other Ангел businesses."
+    },
+    {
+      "number": 22,
+      "title": "Автоцентр Овод",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Historical Oвод Nissan/Renault; current official domain not verified."
+    },
+    {
+      "number": 23,
+      "title": "ООО Нестле ВотерКулерс Сервис",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Historical Нестле ВотерКулерс Сервис; do not substitute Nestlé group without proof."
+    },
+    {
+      "number": 24,
+      "title": "Интеком",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Original letter Интеком, Санкт-Петербург; exact company/domain needs verification."
+    },
+    {
+      "number": 25,
+      "title": "ГК У-сервис",
+      "website": "https://www.uservice.ru/about/info/",
+      "evidence": "https://www.uservice.ru/about/info/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official information explicitly identifies ООО У Сервис+; original letter identifies same brand."
+    },
+    {
+      "number": 26,
+      "title": "Газпром-Сыктывкар",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Letter identifies ОАО Газпром газораспределение Сыктывкар, not Газпром трансгаз or межрегионгаз; verify exact successor."
+    },
+    {
+      "number": 27,
+      "title": "Аэрофлот-Норд",
+      "website": "https://flysmartavia.com/about",
+      "evidence": "https://flysmartavia.com/news/20140204/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official corporate history confirms Аэрофлот-Норд → Нордавиа; official Smartavia about page. Preserve original historical name and logo."
+    },
+    {
+      "number": 28,
+      "title": "Автомир",
+      "website": "https://avtomir.ru/",
+      "evidence": "https://avtomir.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official dealer group Автомир; original logo/letter brand match."
+    },
+    {
+      "number": 29,
+      "title": "AIG",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Original Russian ЗАО АИГ страховая и перестраховочная компания; global AIG not assumed current local successor."
+    },
+    {
+      "number": 30,
+      "title": "1-С ВИКТОРИЯ",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Original ООО 1С:Франчайзи ВИКТОРИЯ; exact official domain needs confirmation."
+    },
+    {
+      "number": 31,
+      "title": "Компания «Телесвязь»",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Historical Компания Телесвязь; exact entity/site needs confirmation."
+    }
+  ]
+}

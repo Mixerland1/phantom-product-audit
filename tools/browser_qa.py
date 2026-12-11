@@ -562,7 +562,7 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator(".demo").count() == 0,
                 "Financial page still shows a draft notice")
     if filename == "auto-dealers.html":
-        for href in ["clients.html#sector-6", "phantom-asr.html"]:
+        for href in ["clients.html#client-28", "phantom-asr.html"]:
             require(page.locator(f'a[href="{href}"]').count() >= 1,
                     f"Autodealers page missing local route {href}")
         require(page.locator(".demo").count() == 0,
@@ -779,8 +779,8 @@ def inspect_nav(page, filename: str, width: int):
             require(page.locator(f".epoch-links a[href='#{anchor}']").count() == 1 and page.locator("#" + anchor).count() == 1, "History period navigation missing: " + anchor)
     if filename == "clients.html":
         require(page.locator(".client-card").count() == 31, "All original client cards must be present")
-        require(page.locator(".client-materials").count() == 29, "29 clients have original documents")
-        require(page.locator(".client-document-links a").count() == 42, "All 42 original document images must be accessible")
+        require(page.locator(".client-materials, .client-viewer, .client-document-links").count() == 0, "Client catalogue must not contain review galleries")
+        require(page.locator(".client-card .client-tile > .client-logo + h2").count() == 31, "All client captions must be below logo cards")
         require(page.locator(".site-consultation, .notice, .fineprint, .request").count() == 0, "Inappropriate CTA or editorial copy remains")
         require(page.locator("nav.solutions-switcher .solutions-switcher-neighbor--next").get_attribute("href") == "reviews.html", "Clients must lead to reviews in agreed sequence")
     if filename == "company.html":
@@ -945,6 +945,8 @@ def inspect_nav(page, filename: str, width: int):
     if filename == "reviews.html":
         require(page.locator('a[href^="assets/reviews/"]').count() == 6,
                 "Six local customer letter scans missing")
+        require(page.locator('.client-document-links a[href^="assets/clients/"]').count() == 42, "All 42 original client letters must be in Reviews")
+        require(page.locator(".client-viewer").count() == 1, "Reviews must use the tested document viewer")
     if filename == "articles.html":
         cards = page.locator("#updates .news-grid > article.news-card")
         require(cards.count() == 17, "All 17 original articles must be listed")
@@ -1263,7 +1265,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "support-consent.html", "news.html", "history.html", "clients.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
+                                elif filename in {"support.html", "support-consent.html", "news.html", "history.html", "clients.html", "reviews.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Pages excluded by context must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,

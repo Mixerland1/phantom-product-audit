@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "source": "Original MDIS client logos; do not delete any source assets",
+  "cards": [
+    {
+      "number": 1,
+      "original": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
+      "display": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 2,
+      "original": "assets/clients/02/logo/d1bd7022bddda28f2bcb.jpg",
+      "display": "assets/clients/02/logo/d1bd7022bddda28f2bcb.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 3,
+      "original": "assets/clients/03/logo/42219c91dfc2c5c1576b.jpg",
+      "display": "assets/clients/03/logo/42219c91dfc2c5c1576b.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 4,
+      "original": "assets/clients/04/logo/110c399b2eef0718168f.jpg",
+      "display": "assets/clients/04/logo/110c399b2eef0718168f.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 5,
+      "original": "assets/clients/05/logo/b0859a2879e0f7a0e92b.jpg",
+      "display": "assets/clients/05/logo/b0859a2879e0f7a0e92b.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 6,
+      "original": "assets/clients/06/logo/5b3c963462fead987fc2.jpg",
+      "display": "assets/clients/06/logo/5b3c963462fead987fc2.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 7,
+      "original": "assets/clients/07/logo/e54f1263054d298f0d74.jpg",
+      "display": "assets/clients/07/logo/e54f1263054d298f0d74.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 8,
+      "original": "assets/clients/08/logo/86316289f94b17896f1c.jpg",
+      "display": "assets/clients/08/logo/86316289f94b17896f1c.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 9,
+      "original": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
+      "display": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 10,
+      "original": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
+      "display": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 11,
+      "original": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+      "display": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 12,
+      "original": "assets/clients/12/logo/7019727deb70f0fe1a2c.png",
+      "display": "assets/clients/12/logo/7019727deb70f0fe1a2c.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 13,
+      "original": "assets/clients/13/logo/87c099a3e7cf5e32c2e6.jpg",
+      "display": "assets/clients/13/logo/87c099a3e7cf5e32c2e6.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 14,
+      "original": "assets/clients/14/logo/17cbff6ab25a4a5b251f.png",
+      "display": "assets/clients/14/logo/17cbff6ab25a4a5b251f.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 15,
+      "original": "assets/clients/15/logo/2bdd85aed04549cf2170.jpg",
+      "display": "assets/clients/15/logo/2bdd85aed04549cf2170.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 16,
+      "original": "assets/clients/16/logo/c93631396113125bb7a1.jpeg",
+      "display": "assets/clients/16/logo/c93631396113125bb7a1.jpeg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 17,
+      "original": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
+      "display": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 18,
+      "original": "assets/clients/18/logo/9775dcbe97dc90e80b81.jpg",
+      "display": "assets/clients/18/logo/9775dcbe97dc90e80b81.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 19,
+      "original": "assets/clients/19/logo/921ddc99ca94506ae57c.png",
+      "display": "assets/clients/19/logo/921ddc99ca94506ae57c.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 20,
+      "original": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
+      "display": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 21,
+      "original": "assets/clients/21/logo/e5aa67b1f6dafecf313f.png",
+      "display": "assets/clients/21/logo/e5aa67b1f6dafecf313f.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 22,
+      "original": "assets/clients/22/logo/cdd45ee7f4c53c05e035.png",
+      "display": "assets/clients/22/logo/cdd45ee7f4c53c05e035.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 23,
+      "original": "assets/clients/23/logo/ff93694e5840fcad737f.png",
+      "display": "assets/clients/23/logo/ff93694e5840fcad737f.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 24,
+      "original": "assets/clients/24/logo/db03066275fdc47231e2.gif",
+      "display": "assets/clients/24/logo/db03066275fdc47231e2.gif",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 25,
+      "original": "assets/clients/25/logo/8bbbcc3ed8f472bb9b5b.png",
+      "display": "assets/clients/25/logo/8bbbcc3ed8f472bb9b5b.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 26,
+      "original": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
+      "display": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 27,
+      "original": "assets/clients/27/logo/66ae9de5f08c0e630a55.png",
+      "display": "assets/clients/27/logo/aeroflot-nord-owner.webp",
+      "status": "owner-reference-replacement",
+      "reference": "Owner-provided image(3).webp, resized 260x56 WebP; historical wordmark corroborated by original letter.",
+      "sha256": "dc5b75a1f32d42a6066046a67ac7b2bbe1f8723160ec56192ea365de4ef4521a"
+    },
+    {
+      "number": 28,
+      "original": "assets/clients/28/logo/9695b2c8a2ed0d82de91.jpg",
+      "display": "assets/clients/28/logo/9695b2c8a2ed0d82de91.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 29,
+      "original": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
+      "display": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 30,
+      "original": "assets/clients/30/logo/6ec02192d2d7febaaf30.jpg",
+      "display": "assets/clients/30/logo/6ec02192d2d7febaaf30.jpg",
+      "status": "original-awaiting-cleanup"
+    },
+    {
+      "number": 31,
+      "original": "assets/clients/31/logo/6aece8cfe539ea65d793.jpg",
+      "display": "assets/clients/31/logo/6aece8cfe539ea65d793.jpg",
+      "status": "original-awaiting-cleanup"
+    }
+  ]
+}

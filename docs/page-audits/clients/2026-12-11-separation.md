@@ -1,0 +1,8 @@
+# Разделение №46 и №53 — решение владельца, 11.12.2026
+
+Base 898093e6725cd7d9a6845941ada7d70b87e91bcc. №46 не принята. Старый клиентский индекс: 31 исходный клиент, 42 изображения отзывов, 2 пустые детальные страницы. Старый отдельный раздел отзывов https://mdis.ru/about/clients/otzyvy-klientov.php: шесть изображений. В main 6 локальных оригиналов assets/reviews. Все 73 оригинальных клиентских актива неизменны. Git blob comparison: none of six reviews byte-identical to any of 42 client documents. Semantic duplicate check (same letters rescanned) still required before acceptance; preserve both source collections meanwhile.
+
+## Candidate 1
+Compact catalogue: 6/4/2, white logo tile, label below, one external anchor enclosing both when confirmed; no letters in catalogue. Historical Аэрофлот-Норд owner-supplied logo rendered as WebP 260×56, source original photograph retained. All 31 original logos reviewed in contact sheet; only this replacement delivered at this stage, remaining source cleanup/replacement candidates still need individual assessment. Website inventory: 15 confirmed brand/official routes, 16 unconfirmed (nonclickable until matched); evidence and identity reasoning in website-audit.json. No generic parent link unless corporate history/profile confirms affiliation. No new customer claims.
+
+Reviews: transfer 42 images in 29 original client groups and preserve 6 existing original letters with IDs and dates. Tested viewer retained. No CTA. Search indexes and crosspage expectations adjusted. No claim 48 unique documents until visual duplicate audit. Final browser and logo checks pending. Keep draft until owner preview permission. Registry unchanged.

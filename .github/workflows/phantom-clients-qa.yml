@@ -1,9 +1,12 @@
-name: Phantom clients regression
+name: Phantom clients and reviews regression
 on:
   pull_request:
     branches: [main]
     paths:
       - 'clients.html'
+      - 'reviews.html'
+      - 'docs/page-audits/clients/website-audit.json'
+      - 'docs/page-audits/clients/logo-audit.json'
       - 'assets/clients/**'
       - 'assets/clients-viewer.js'
       - 'tools/clients_candidate_qa.py'
