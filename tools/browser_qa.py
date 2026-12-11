@@ -1335,16 +1335,16 @@ def main():
                                     require(page.locator('[data-legacy]').count() == 0,
                                             "Historical duplicate attributes must not appear in the progress table")
                                     filter_counts = page.locator('.filter-count').all_text_contents()
-                                    require(filter_counts == ["53", "16", "0", "37"],
+                                    require(filter_counts == ["53", "17", "0", "36"],
                                             "Filters must count only the 53 relevant pages")
                                     metric_values = page.locator(".metrics .metric").all_text_contents()
                                     require(len(metric_values) == 4
                                             and "53" in metric_values[0] and "Страниц сайта" in metric_values[0]
-                                            and "16" in metric_values[1] and "Готовы" in metric_values[1]
+                                            and "17" in metric_values[1] and "Готовы" in metric_values[1]
                                             and "0" in metric_values[2] and "В работе" in metric_values[2]
-                                            and "37" in metric_values[3] and "Не готовы" in metric_values[3],
+                                            and "36" in metric_values[3] and "Не готовы" in metric_values[3],
                                             "Migration dashboard must show all four current summary metrics")
-                                    require(page.locator(".metric--not-ready").get_attribute("title") == "0 страниц в работе и 37 без статуса готовности",
+                                    require(page.locator(".metric--not-ready").get_attribute("title") == "0 страниц в работе и 36 без статуса готовности",
                                             "Not-ready total must explain that it includes active pages")
                                     ready_metric_color = page.locator(".metric--ready strong").evaluate("(el) => getComputedStyle(el).color")
                                     ready_check_color = page.locator(".check.ready").first.evaluate("(el) => getComputedStyle(el).color")
@@ -1373,14 +1373,14 @@ def main():
                                     require(header_titles == ["№", "Страница", "Старый сайт", "Новый сайт", "Код", "Перенесена", "Статус"],
                                             "Migration comparison table must have seven clear column names")
                                     ready_rows = page.locator('tr.page-row[data-ready="true"]')
-                                    require(ready_rows.count() == 16,
-                                            "Only sixteen agreed pages must be ready")
+                                    require(ready_rows.count() == 17,
+                                            "Only seventeen agreed pages must be ready")
                                     ready_files = ready_rows.locator(".page-file").all_text_contents()
-                                    require(set(ready_files) == {"company.html", "phantom-home.html", "contacts.html", "electroenergetika.html", "news.html", "support.html", "faq.html", "connection-schemes.html", "certificates.html", "support-phantom-4.html", "support-phantom-cross.html", "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "requisites.html"},
-                                            "Ready flags must match the sixteen owner-approved pages")
-                                    require(ready_rows.locator(".check.ready").count() == 16,
+                                    require(set(ready_files) == {"company.html", "phantom-home.html", "contacts.html", "electroenergetika.html", "news.html", "support.html", "faq.html", "connection-schemes.html", "certificates.html", "support-phantom-4.html", "support-phantom-cross.html", "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "requisites.html", "articles.html"},
+                                            "Ready flags must match the seventeen owner-approved pages")
+                                    require(ready_rows.locator(".check.ready").count() == 17,
                                             "Each ready page must have a visible checkmark")
-                                    require(ready_rows.locator(".ready-status").count() == 16,
+                                    require(ready_rows.locator(".ready-status").count() == 17,
                                             "Each finished page needs a textual ready status")
                                     require(all(text.strip() == "✓Готово" for text in ready_rows.locator(".ready-status").all_text_contents()),
                                             "Ready statuses must display a green check followed by the word Готово")
@@ -1462,8 +1462,8 @@ def main():
                                             "Registry text search must support row numbers")
                                     page.locator("#page-search").fill("")
                                     page.locator('button[data-filter="ready"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 16,
-                                            "Ready filter must show sixteen pages")
+                                    require(page.locator("tr.page-row:visible").count() == 17,
+                                            "Ready filter must show seventeen pages")
                                     page.locator('button[data-filter="pending"]').click()
                                     require(page.locator("tr.page-row:visible").count() == 0,
                                             "No active pages after owner acceptance of page 06")
@@ -1475,8 +1475,8 @@ def main():
                                     require(page.locator(".legend-work").count() == 1,
                                             "Yellow status must be explained in the legend")
                                     page.locator('button[data-filter="queued"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 37,
-                                            "Unassigned filter should show remaining 37 pages")
+                                    require(page.locator("tr.page-row:visible").count() == 36,
+                                            "Unassigned filter should show remaining 36 pages")
                                     require(page.locator('button[data-filter="archive"]').count() == 0,
                                             "Archive filter must not be present")
                                     page.locator('button[data-filter="all"]').click()
