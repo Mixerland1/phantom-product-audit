@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Real browser playback of all 15 local originals and responsive player controls."""
-import hashlib, json, threading, functools
+import hashlib, json, threading, functools, re, os
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -14,7 +14,45 @@ for t in tracks:
     assert len(b)==t["bytes"] and hashlib.sha256(b).hexdigest()==t["sha256"]
     assert len(t["peaks"])==256 and max(t["peaks"])==1 and len(set(t["peaks"]))>8
 class Handler(SimpleHTTPRequestHandler):
+    # Match production static media delivery: Chromium needs byte ranges for
+    # reliable seeking before an entire MP3 has been downloaded.
     def log_message(self,*args):pass
+    def send_head(self):
+        path=Path(self.translate_path(self.path))
+        if path.suffix.lower()!=".mp3" or not path.is_file():
+            return super().send_head()
+        length=path.stat().st_size
+        start,end=0,length-1
+        requested=self.headers.get("Range")
+        if requested:
+            match=re.fullmatch(r"bytes=(\d*)-(\d*)",requested)
+            if not match or not any(match.groups()):
+                self.send_error(416);return None
+            first,last=match.groups()
+            if first:
+                start=int(first);end=min(int(last),length-1) if last else length-1
+            else:
+                start=max(0,length-int(last))
+            if start>end or start>=length:
+                self.send_response(416);self.send_header("Content-Range",f"bytes */{length}");self.end_headers();return None
+        self.send_response(206 if requested else 200)
+        self.send_header("Content-Type","audio/mpeg")
+        self.send_header("Accept-Ranges","bytes")
+        self.send_header("Content-Length",str(end-start+1))
+        if requested:self.send_header("Content-Range",f"bytes {start}-{end}/{length}")
+        self.end_headers()
+        f=path.open("rb");f.seek(start);self.media_remaining=end-start+1
+        return f
+    def copyfile(self,source,outputfile):
+        remaining=getattr(self,"media_remaining",None)
+        if remaining is None:return super().copyfile(source,outputfile)
+        try:
+            while remaining:
+                chunk=source.read(min(65536,remaining))
+                if not chunk:break
+                outputfile.write(chunk);remaining-=len(chunk)
+        except (BrokenPipeError,ConnectionResetError):pass
+        finally:del self.media_remaining
 server=ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Handler,directory=str(ROOT)))
 threading.Thread(target=server.serve_forever,daemon=True).start()
 url=f"http://127.0.0.1:{server.server_port}/history.html"
@@ -27,6 +65,7 @@ try:
             page.goto(url,wait_until="load")
             page.wait_for_function("document.querySelectorAll('.history-player').length===15")
             assert page.locator(".history-audio audio").count()==15
+            assert page.locator("html").get_attribute("data-theme")==theme
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+2")
             assert page.evaluate("[...document.querySelectorAll('.history-audio audio')].every(a=>a.paused)")
             for t in tracks:
@@ -39,6 +78,7 @@ try:
                 assert page.evaluate("[...document.querySelectorAll('.history-audio audio')].filter(a=>!a.paused).length===1")
                 button.click(); assert audio.evaluate("a=>a.paused")
                 root.locator("input").focus(); root.locator("input").press("End")
+                print("HISTORY_SEEK_PROBE",width,theme,y,audio.evaluate("a=>({time:a.currentTime,duration:a.duration,seekable:[...Array(a.seekable.length)].map((_,i)=>[a.seekable.start(i),a.seekable.end(i)]),readyState:a.readyState})"),flush=True)
                 page.wait_for_function(f"(()=>{{const a=document.querySelector('[data-year=\"{y}\"] audio');return a.currentTime>=a.duration-0.3}})()",timeout=5000)
                 root.locator("input").press("Home")
                 page.wait_for_function(f"document.querySelector('[data-year=\"{y}\"] audio').currentTime<0.3")
