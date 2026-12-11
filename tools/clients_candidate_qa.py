@@ -47,8 +47,12 @@ try:
                     if i+1<len(c["documents"]):viewer.locator(".client-viewer-next").click()
                     else:assert viewer.locator(".client-viewer-next").is_disabled()
                 if len(c["documents"])>1:
+                    assert viewer.evaluate("el=>el.contains(document.activeElement)"), "Focus must remain in viewer at gallery boundary"
                     page.keyboard.press("ArrowLeft")
-                    assert viewer.locator(".client-viewer-counter").inner_text()==f'{len(c["documents"])-1} / {len(c["documents"])}'
+                    assert viewer.locator(".client-viewer-counter").inner_text()==f'{len(c["documents"])-1} / {len(c["documents"])}', "Left arrow must navigate from last document"
+                    page.keyboard.press("ArrowRight")
+                    assert viewer.locator(".client-viewer-counter").inner_text()==f'{len(c["documents"])} / {len(c["documents"])}', "Right arrow must return to last document"
+                    assert viewer.evaluate("el=>el.contains(document.activeElement)")
                 if c["number"]==11:
                     viewer.locator(".client-viewer-zoom").click()
                     assert viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')&&el.scrollHeight>el.clientHeight")
