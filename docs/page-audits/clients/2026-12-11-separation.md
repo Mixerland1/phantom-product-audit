@@ -85,3 +85,7 @@ Three reviewed assets imported from artifact 16628929123 (11,20,29); 25 cards; s
 Final source run 49010249393: PDF pinned, exact crops visually reviewed (09/10); SVG safety rejection for 20, use exact Wikimedia-rendered 3840×538 PNG from supplied page, visually matched. Gated import pending. 25 public, 6 archive, no unresolved membership.
 
 Run 49011205447 failed before writing any assets: actual PNG dimensions differ from nominal 3840×538. Verified owner reference image(6).webp hash, actual 1280×180, computed 48×8 red-ink silhouette, and locally rendered both exact 1020×348 branch crops from pinned PDF (227 vector drawings, zero embedded images). Revised gate preserves PNG safety, bounded resolution and aspect, plus contour match to owner reference; records actual bytes and dimensions. No auto-approval of alternate logos. Targeted baseline regression 49011205393 PASS, general browser QA 49011205443 cancelled.
+
+
+## Итоговые логотипы владельца
+Подключены точные блоки МЭС Центра и МЭС Сибири (брендбук 2025, стр. 7), красный РГС Жизнь (PNG из указанного SVG, исходный SVG не прошёл safety gate). ГАРДИЯ оставлена векторной по подтверждённому референсу. 25 карточек, 25 ссылок, 6 archive, 0 hold. Исторические файлы неизменны. Контрольные суммы в logo-audit.json. Проверки перед коммитом обязательны.

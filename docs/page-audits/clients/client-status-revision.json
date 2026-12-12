@@ -151,7 +151,7 @@
       "originalName": "ФСК Центр",
       "status": "keep",
       "currentName": "Россети – МЭС Центра",
-      "reason": "Действующий филиал ПАО «Россети» – МЭС Центра (историческая карточка ФСК Центр). Сохраняется отдельным заказчиком по решению владельца. Не путать с ПАО «Россети Центр». Филиал подтверждён официальным перечнем географии и закупкой 2026 года. Временно используется знак группы, требуется сверка фирменного блока филиала. Обновлён общий знак головной компании из официального брендбука; отдельная подпись филиала сохранена. ПАО «Россети Сибирь» (бывшая МРСК Сибири) — отдельная дочерняя компания, не филиал МЭС Сибири. Два присланных владельцем знака «Россети Сибирь» не использовать для №10. Официальный брендбук 2025, стр. 7, содержит оба точных фирменных блока МЭС Центра и МЭС Сибири; получение и визуальная проверка оригинала ещё не завершены.",
+      "reason": "Действующий филиал ПАО «Россети» – МЭС Центра (историческая карточка ФСК Центр). Сохраняется отдельным заказчиком по решению владельца. Не путать с ПАО «Россети Центр». Филиал подтверждён официальным перечнем географии и закупкой 2026 года. Временно используется знак группы, требуется сверка фирменного блока филиала. Обновлён общий знак головной компании из официального брендбука; отдельная подпись филиала сохранена. ПАО «Россети Сибирь» (бывшая МРСК Сибири) — отдельная дочерняя компания, не филиал МЭС Сибири. Два присланных владельцем знака «Россети Сибирь» не использовать для №10. Официальный брендбук 2025, стр. 7, содержит оба точных фирменных блока МЭС Центра и МЭС Сибири; получение и визуальная проверка оригинала ещё не завершены. Official 2025 brandbook p.7, vector-rendered exact branch-specific lockup; visual crop approved.",
       "evidence": [
         "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
         "https://www.rosseti.ru/company/",
@@ -168,11 +168,17 @@
       "lastStatusCheck": "2026-12-12",
       "clientScope": "branch",
       "logoEvidence": {
-        "path": "assets/clients/11/logo/current-brand.png",
-        "source": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
-        "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
-        "artifact": 16628929123,
-        "scope": "parent-mark-only"
+        "path": "assets/clients/09/logo/owner-final-brand.png",
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+        "sha256": "ae3d9b5e0ff2bee7251ce240c2da07272c55704699496c87ccd8d0c4d9b5e383",
+        "sourcePdfSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+        "clip": [
+          309,
+          104,
+          394,
+          133
+        ],
+        "renderScale": 12
       }
     },
     {
@@ -180,7 +186,7 @@
       "originalName": "МЭС Сибири",
       "status": "keep",
       "currentName": "Россети – МЭС Сибири",
-      "reason": "Действующий филиал ПАО «Россети» – МЭС Сибири; отдельная исходная карточка и письмо МДИС. Не путать с ПАО «Россети Сибирь». Временно используется знак группы, требуется сверка фирменного блока филиала. Обновлён общий знак головной компании из официального брендбука; отдельная подпись филиала сохранена. ПАО «Россети Сибирь» (бывшая МРСК Сибири) — отдельная дочерняя компания, не филиал МЭС Сибири. Два присланных владельцем знака «Россети Сибирь» не использовать для №10. Официальный брендбук 2025, стр. 7, содержит оба точных фирменных блока МЭС Центра и МЭС Сибири; получение и визуальная проверка оригинала ещё не завершены.",
+      "reason": "Действующий филиал ПАО «Россети» – МЭС Сибири; отдельная исходная карточка и письмо МДИС. Не путать с ПАО «Россети Сибирь». Временно используется знак группы, требуется сверка фирменного блока филиала. Обновлён общий знак головной компании из официального брендбука; отдельная подпись филиала сохранена. ПАО «Россети Сибирь» (бывшая МРСК Сибири) — отдельная дочерняя компания, не филиал МЭС Сибири. Два присланных владельцем знака «Россети Сибирь» не использовать для №10. Официальный брендбук 2025, стр. 7, содержит оба точных фирменных блока МЭС Центра и МЭС Сибири; получение и визуальная проверка оригинала ещё не завершены. Official 2025 brandbook p.7, vector-rendered exact branch-specific lockup; visual crop approved.",
       "evidence": [
         "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
         "https://www.rosseti.ru/career/training-and-development/corporate-training-centers/",
@@ -196,11 +202,17 @@
       "lastStatusCheck": "2026-12-12",
       "clientScope": "branch",
       "logoEvidence": {
-        "path": "assets/clients/11/logo/current-brand.png",
-        "source": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
-        "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
-        "artifact": 16628929123,
-        "scope": "parent-mark-only"
+        "path": "assets/clients/10/logo/owner-final-brand.png",
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+        "sha256": "d047da66dcbd623abd35c9cf9bf3bfe0adecd176e05e2110d1cc1426a33662ee",
+        "sourcePdfSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+        "clip": [
+          58,
+          423,
+          143,
+          452
+        ],
+        "renderScale": 12
       }
     },
     {
@@ -407,7 +419,7 @@
       "originalName": "СК ЭргоЖизнь",
       "status": "current-brand-verified",
       "currentName": "Росгосстрах Жизнь",
-      "reason": "Same INN 7743504307 and license 3879; current active insurer. Need verified current logo before restoring public card; owner confirmed URL. Логотип визуально проверен 12.12.2026; прежний сохранён. Exact gray/red registered mark from 2021 insurer disclosure, rendered from vector outlines; corroborated by broker. Current association variant red, low density. Live insurer site color not independently confirmed. Owner approved red wordmark; retrieve corresponding original SVG from supplied Wikipedia page, source stated company site Aug 2018; current use approved by owner. Existing gray-red PNG retained until exact replacement.",
+      "reason": "Same INN 7743504307 and license 3879; current active insurer. Need verified current logo before restoring public card; owner confirmed URL. Логотип визуально проверен 12.12.2026; прежний сохранён. Exact gray/red registered mark from 2021 insurer disclosure, rendered from vector outlines; corroborated by broker. Current association variant red, low density. Live insurer site color not independently confirmed. Owner approved red wordmark; retrieve corresponding original SVG from supplied Wikipedia page, source stated company site Aug 2018; current use approved by owner. Existing gray-red PNG retained until exact replacement. Owner-approved red RGS Life wordmark; Wikimedia PNG rendering of the supplied 2018 SVG, actual dimensions and owner-reference silhouette verified. Original SVG rejected by safety gate; no active SVG published.",
       "evidence": [
         "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514",
         "https://cbr.ru/finorg/foinfo/rbr/?inn=007743504307",
@@ -422,10 +434,10 @@
       "originalLogo": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
       "lastStatusCheck": "2026-12-12",
       "logoEvidence": {
-        "path": "assets/clients/20/logo/current-brand.png",
-        "source": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
-        "sha256": "eb9c54ca6df58c76e45bc0b090092377f8c8472208af5392a8e62df199d7b79b",
-        "artifact": 16628929123
+        "path": "assets/clients/20/logo/owner-final-brand.png",
+        "source": "https://thumb.wikimedia.org/wikipedia/ru/thumb/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg/3840px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg.png",
+        "sha256": "8a32c10602760922a7c79ff0f6fde401de69cb7af79a7c44626b4bbb1c08382e",
+        "sourceFilePage": "https://ru.wikipedia.org/wiki/Файл:Логотип_СК_РГС-Жизнь.svg"
       },
       "ownerLogoReference": {
         "date": "2026-12-12",
@@ -823,6 +835,42 @@
         }
       ],
       "note": "Owner finalized exclusions 16/22, manually confirmed 08/30/31 websites, approved red RGS Life and confirmed Gardia logo reference. 25 public, 6 archive, 0 hold."
+    },
+    {
+      "date": "2026-12-12",
+      "note": "Final owner logo corrections; no catalogue membership change",
+      "changes": [
+        {
+          "number": 9,
+          "asset": "assets/clients/09/logo/owner-final-brand.png",
+          "sha256": "ae3d9b5e0ff2bee7251ce240c2da07272c55704699496c87ccd8d0c4d9b5e383",
+          "size": [
+            1020,
+            348
+          ],
+          "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+        },
+        {
+          "number": 10,
+          "asset": "assets/clients/10/logo/owner-final-brand.png",
+          "sha256": "d047da66dcbd623abd35c9cf9bf3bfe0adecd176e05e2110d1cc1426a33662ee",
+          "size": [
+            1020,
+            348
+          ],
+          "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+        },
+        {
+          "number": 20,
+          "asset": "assets/clients/20/logo/owner-final-brand.png",
+          "sha256": "8a32c10602760922a7c79ff0f6fde401de69cb7af79a7c44626b4bbb1c08382e",
+          "size": [
+            3840,
+            540
+          ],
+          "source": "https://thumb.wikimedia.org/wikipedia/ru/thumb/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg/3840px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg.png"
+        }
+      ]
     }
   ]
 }

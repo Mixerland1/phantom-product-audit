@@ -661,6 +661,46 @@
       "maxMaskMismatches": 24,
       "algorithm": "Opaque red pixels r>1.6*g and r>1.6*b; crop ink bounds; BOX 48x8; threshold 128; compare Hamming distance.",
       "note": "Run 49011205447 stopped at exact PNG size assertion: nominal Wikimedia thumbnail size differs from actual response. Keep source fixed, require safe PNG, bounded resolution, owner reference aspect and pixel silhouette; record actual size/hash. No changes were committed."
-    }
+    },
+    "rgslActualResponse": {
+      "size": [
+        3840,
+        540
+      ],
+      "sha256": "8a32c10602760922a7c79ff0f6fde401de69cb7af79a7c44626b4bbb1c08382e",
+      "maskMismatches": 0
+    },
+    "importedAssets": [
+      {
+        "number": 9,
+        "asset": "assets/clients/09/logo/owner-final-brand.png",
+        "sha256": "ae3d9b5e0ff2bee7251ce240c2da07272c55704699496c87ccd8d0c4d9b5e383",
+        "size": [
+          1020,
+          348
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+      },
+      {
+        "number": 10,
+        "asset": "assets/clients/10/logo/owner-final-brand.png",
+        "sha256": "d047da66dcbd623abd35c9cf9bf3bfe0adecd176e05e2110d1cc1426a33662ee",
+        "size": [
+          1020,
+          348
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+      },
+      {
+        "number": 20,
+        "asset": "assets/clients/20/logo/owner-final-brand.png",
+        "sha256": "8a32c10602760922a7c79ff0f6fde401de69cb7af79a7c44626b4bbb1c08382e",
+        "size": [
+          3840,
+          540
+        ],
+        "source": "https://thumb.wikimedia.org/wikipedia/ru/thumb/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg/3840px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg.png"
+      }
+    ]
   }
 }
