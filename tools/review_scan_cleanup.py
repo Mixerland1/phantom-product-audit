@@ -29,7 +29,7 @@ crop={
  'review-client-12':(10,0,0,5),
  'review-client-14':(3,0,0,15),
  'review-client-18':(0,0,46,6),
- 'review-client-27':(0,0,0,23),
+ 'review-client-27':(0,0,0,46),
 }
 # global paper normalization, or local uneven illumination compensation;
 # gamma below is a mild midtone darkening without a hard black/white threshold.
@@ -70,6 +70,11 @@ def correct(im,mode,gamma):
         # Preserve dark pixels and strong colors; adjust illumination smoothly.
         gain=np.clip(251/np.maximum(smooth,1),0.98,1.20)
         a=a*gain
+    if mode=='local':
+        # Neutralize residual pale color cast only on bright, low-chroma paper.
+        lo=a.min(axis=2); hi=a.max(axis=2)
+        weight=np.clip((lo-200)/32,0,1)*np.clip((45-(hi-lo))/25,0,1)
+        a=a+(hi[...,None]-a)*weight[...,None]*0.92
     if gamma!=1:
         a=255*np.power(np.clip(a/255,0,1),gamma)
     return Image.fromarray(np.rint(np.clip(a,0,255)).astype(np.uint8))
@@ -87,7 +92,7 @@ for c in cards:
         l,t,r,b=margins; assert l+r<w*.12 and t+b<h*.12
         processed=correct(im.crop((l,t,w-r,h-b)),mode,gamma)
         display=f'assets/reviews/clean/{id}.webp'
-        processed.save(root/display,format='WEBP',lossless=True,method=6)
+        processed.save(root/display,format='WEBP',lossless=True,method=4)
         assert np.array_equal(np.asarray(processed),np.asarray(Image.open(root/display).convert('RGB')))
         pairs.append((id,im,processed))
     # Replace only the thumbnail source, never the original anchor.
