@@ -489,6 +489,9 @@
         "note": "Actual Cyrillic boxed navy/orange vector from exact insurer broker; corroborated by Latin mark on Finuslugi. Official site TLS error persists; no bypass."
       }
     ],
-    "reviewed": "Seven relevant previews visually inspected; PDF objects inspected (Rosseti 98 drawing objects, no raster; RGSL 60 drawing objects, two small images elsewhere). Gardia path/rect SVG. Branch-specific lockups not obtained, use parent mark with separate captions."
+    "reviewed": "Seven relevant previews visually inspected; PDF objects inspected (Rosseti 98 drawing objects, no raster; RGSL 60 drawing objects, two small images elsewhere). Gardia path/rect SVG. Branch-specific lockups not obtained, use parent mark with separate captions.",
+    "importedCommit": "24c31c42488e5b5912f12943819665a36aff74df",
+    "importRun": 49005939269,
+    "qaArtifact": 16629409827
   }
 }
