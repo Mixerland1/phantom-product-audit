@@ -1,0 +1,636 @@
+{
+  "schema": 1,
+  "verifiedOn": "2026-12-12",
+  "sourceManifest": "docs/page-audits/clients/source-manifest.json",
+  "cards": [
+    {
+      "number": 1,
+      "title": "АО \"Хабаровский аэропорт\"",
+      "website": "https://khvaero.ru/airport/",
+      "evidence": "https://khvaero.ru/airport/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Owner-provided URL; official page policy explicitly names АО Хабаровский аэропорт.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://khvaero.ru/airport/",
+        "http": 200,
+        "pageTitle": "Аэропорт",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 2,
+      "title": "ООО Айтуби",
+      "website": "https://it2bsns.ru/o-kompanii/",
+      "evidence": "https://it2bsns.ru/o-kompanii/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Letter logo i2b and email info@it2bsns.ru; exact integrator ООО Айтуби.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://it2bsns.ru/o-kompanii/",
+        "http": 200,
+        "pageTitle": "О компании i2b - Айтуби - ИТ и ИБ услуги для бизнеса",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 3,
+      "title": "Саяно-Шушенская ГЭС",
+      "website": "https://visit.rushydro.ru/excursions/ssh/",
+      "evidence": "https://visit.rushydro.ru/excursions/ssh/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official РусГидро page specifically for Саяно-Шушенская ГЭС; operator logo matches letter.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://visit.rushydro.ru/excursions/ssh/",
+        "http": 200,
+        "pageTitle": "Саяно-Шушенская ГЭС",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 4,
+      "title": "Международный аэропорт Тюмень (Рощино)",
+      "website": "https://tjmport.ru/",
+      "evidence": "https://tjmport.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official site explicitly named аэропорт Тюмень (Рощино).",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "manual-review",
+        "final": "https://tjmport.ru/",
+        "http": 200,
+        "pageTitle": "",
+        "error": null
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 5,
+      "title": "ООО СвязьКом",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Ижевск, ИНН 1840025644; 2025 registry confirms identity but no official domain verified. Rejected unrelated Krasnoyarsk svyazcom.ru and svkom.com.",
+      "candidateWebsite": null,
+      "additionalEvidence": [
+        "https://e-ecolog.ru/buh/2025/1840025644"
+      ],
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "archive",
+      "public": false
+    },
+    {
+      "number": 6,
+      "title": "ООО «ТТЦ Энергосервис»",
+      "website": "http://ttc-es.com/",
+      "evidence": "https://icatalog.expocentr.ru/ru/exhibitions/671e48b2-bf7a-11eb-80cc-a0d3c1fab97f/exhibitors/92152",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Letter footer INN 7728769595 OGRN 1117746279892; active 17.09.2026; official domain in Expocentr exhibitor catalogue but direct access unconfirmed. Адрес http://ttc-es.com/ предоставлен владельцем 12.12.2026; домен подтверждён каталогом Экспоцентра и корпоративным email INFO@TTC-ES.COM в реквизитах. Доступность из среды аудита не подтверждена (HTTPS не открывается); не выдавать предоставление URL за ручную проверку доступности. По указанию владельца используем ровно предоставленный HTTP URL как индивидуальное исключение, без обхода TLS и без передачи данных.",
+      "candidateWebsite": "https://www.ttc-es.com/",
+      "additionalEvidence": [
+        "https://check.tochka.com/company/1117746279892/",
+        "https://icatalog.expocentr.ru/ru/exhibitions/671e48b2-bf7a-11eb-80cc-a0d3c1fab97f/exhibitors/92152",
+        "https://xfirm.ru/company/7728769595"
+      ],
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "keep",
+      "public": true,
+      "ownerProvidedUrl": {
+        "date": "2026-12-12",
+        "url": "http://ttc-es.com/",
+        "availability": "not-independently-verified",
+        "httpException": true
+      }
+    },
+    {
+      "number": 7,
+      "title": "ООО Техно Форвард",
+      "website": "https://www.technoforward.ru/contact-us",
+      "evidence": "https://www.technoforward.ru/contact-us",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Original letter technoforward.ru; exact NEC distributor and ООО Техно Форвард.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://www.technoforward.ru/contact-us",
+        "http": 200,
+        "pageTitle": "Дистрибьютор NEC в России | SL2100 | SV9100 | SV9300 | Технофорвард",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 8,
+      "title": "ООО Комьюнит сервис",
+      "website": "https://kommunit.ru/",
+      "evidence": "https://kommunit.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Original letter has kommunit.ru and phone +7 495 909 94 48; same commercial contact, current footer names ООО Комьюнит rather than ООО Комьюнит Сервис; link to commercial brand, not claim of legal continuity. Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию.",
+      "networkCheck": {
+        "run": 49006907335,
+        "date": "2026-12-12",
+        "status": "unreachable-from-runner",
+        "error": "timeout"
+      },
+      "catalogueStatus": "keep",
+      "public": true,
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию."
+      }
+    },
+    {
+      "number": 9,
+      "title": "ФСК Центр",
+      "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official parent group report explicitly describes МЭС Центра; historical ФСК branch logo, not separate regional distributor. Владелец требует отдельную карточку исходного клиента; ссылка на официальную страницу группы/преемника, не отдельное юридическое лицо.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "http": 200,
+        "pageTitle": "Территории присутствия Группы компаний «Россети» – О Компании – Годовой отчет ПАО «Россети» за 2023 г.",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 10,
+      "title": "МЭС Сибири",
+      "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official parent group report explicitly describes МЭС Сибири; historical branch, not Россети Сибирь distributor. Владелец требует отдельную карточку исходного клиента; ссылка на официальную страницу группы/преемника, не отдельное юридическое лицо.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "http": 200,
+        "pageTitle": "Территории присутствия Группы компаний «Россети» – О Компании – Годовой отчет ПАО «Россети» за 2023 г.",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 11,
+      "title": "Россети",
+      "website": "https://www.rosseti.ru/company/",
+      "evidence": "https://www.rosseti.ru/company/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official corporate profile.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "manual-review",
+        "final": "https://www.rosseti.ru/company/",
+        "http": 200,
+        "pageTitle": "Проверка безопасности",
+        "error": null
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
+      },
+      "catalogueStatus": "current-brand-verified",
+      "public": true
+    },
+    {
+      "number": 12,
+      "title": "Информтехника",
+      "website": "https://new.minicom.ru/",
+      "evidence": "https://new.minicom.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Original Информтехника logo and telecom group identity; official group site.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://new.minicom.ru/",
+        "http": 200,
+        "pageTitle": "ГК Информтехника",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 13,
+      "title": "ССТ",
+      "website": "https://www.cctcom.ru/",
+      "evidence": "https://www.cctcom.ru/rekvizity/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Exact letter 05.09.2018 footer info@cctcom.ru, telephone 495 926-12-40; official same domain/phone and INN 7708502667.",
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 14,
+      "title": "Сбербанк КИБ",
+      "website": "https://sbercib.ru/",
+      "evidence": "https://sbercib.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Replaced previous unconfirmed sberbank-cib.ru with the accessible official SberCIB corporate brand project. CBR lists www.sbrf-cib.ru for the legal entity, but that direct site could not be opened by web verification. Link to official brand, not a claim that the project site is the legal entity's disclosure site.",
+      "additionalEvidence": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1027739007768"
+      ],
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://sbercib.ru/",
+        "http": 200,
+        "pageTitle": "SberCIB — продукты и аналитика для бизнеса от Сбербанка",
+        "error": null
+      },
+      "catalogueStatus": "current-brand-verified",
+      "public": true
+    },
+    {
+      "number": 15,
+      "title": "Авиньон",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Авиньон Renault Москва; do not confuse with Авилон.",
+      "catalogueStatus": "archive",
+      "public": false
+    },
+    {
+      "number": 16,
+      "title": "Артекс",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Архив: АО «ТК «Артекс», ИНН 7704039832, ОГРН 1027739128119, домен arteks.ru из письма. Судебное дело А40-72000/2018 подтверждает банкротство и конкурсное производство в ноябре 2020 г. Владелец 12.12.2026 сообщил дату статуса 19.11.2020; судебные акты указывают 25/27.11.2020, поэтому точную дату начала процедуры не унифицируем. РБК: убыток 195 846 000 руб. за 2023 г. Реестры расходятся относительно окончательной ликвидации. Действующая дилерская деятельность не подтверждена; исключить из каталога, не утверждать окончательную ликвидацию.  Решение владельца 12.12.2026: исключить из публичного каталога по причине отсутствия подтверждённой явной открытой коммерческой деятельности. Исторический заказчик и документы сохраняются в отзывах. Не утверждать ликвидацию. Возврат только при новом доказательстве открытой деятельности и согласовании владельца.",
+      "catalogueStatus": "archive",
+      "public": false,
+      "additionalEvidence": [
+        "https://base.garant.ru/69394845/",
+        "https://check.tochka.com/company/1027739128119/",
+        "https://www.moedelo.org/kontragenty/ogrn/1027739128119",
+        "https://companies.rbc.ru/id/1027739128119-ao-torgovaya-kompaniya-arteks/",
+        "https://sudact.ru/arbitral/doc/k5rDQogONJNR/"
+      ],
+      "checkedOn": "2026-12-12",
+      "ownerDecision": {
+        "date": "2026-12-12",
+        "status": "archive",
+        "reason": "Отсутствие подтверждённой явной открытой коммерческой деятельности"
+      }
+    },
+    {
+      "number": 17,
+      "title": "ОАО ФСК ЕЭС",
+      "website": "https://www.rosseti.ru/company/",
+      "evidence": "https://www.rosseti.ru/company/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official history and reorganisation from FSK EES; preserve historic name/logo. Владелец требует отдельную карточку исходного клиента; ссылка на официальную страницу группы/преемника, не отдельное юридическое лицо.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "manual-review",
+        "final": "https://www.rosseti.ru/company/",
+        "http": 200,
+        "pageTitle": "Проверка безопасности",
+        "error": null
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 18,
+      "title": "Тройка диалог",
+      "website": "https://sbercib.ru/",
+      "evidence": "https://www.garant.ru/products/ipo/prime/doc/70177116/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Government order explanation confirms investment company Troika Dialog renamed ZAO Sberbank CIB; official Sber press confirms acquisition; accessible SberCIB brand site. Historical client name/logo preserved. Владелец требует отдельную карточку исходного клиента; ссылка на официальную страницу группы/преемника, не отдельное юридическое лицо.",
+      "additionalEvidence": [
+        "https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=11010561-1-1&regionID=43",
+        "https://sbercib.ru/"
+      ],
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://sbercib.ru/",
+        "http": 200,
+        "pageTitle": "SberCIB — продукты и аналитика для бизнеса от Сбербанка",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 19,
+      "title": "Московская Служба Спасения",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Historical Московская Служба Спасения; do not substitute unrelated emergency service.",
+      "catalogueStatus": "archive",
+      "public": false
+    },
+    {
+      "number": 20,
+      "title": "СК ЭргоЖизнь",
+      "website": "https://rgsl.ru/",
+      "evidence": "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514",
+      "status": "confirmed-brand-or-entity",
+      "reason": "CBR decisions under INN 7743504307 confirm same license 3879 for ERGO Life and Rosgosstrakh Life. Official website confirmed by owner manual browser check on 2026-12-12; prior automated failure retained as diagnostic, not a blocking criterion.",
+      "additionalEvidence": [
+        "https://cbr.ru/finorg/foinfo/rbr/?inn=007743504307",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514"
+      ],
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "unreachable-from-runner",
+        "final": null,
+        "http": null,
+        "pageTitle": null,
+        "error": "Remote end closed connection without response"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
+      },
+      "catalogueStatus": "current-brand-verified",
+      "public": true
+    },
+    {
+      "number": 21,
+      "title": "ООО АНГЕЛ-НСА",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Historical Ангел-НСА; do not confuse with other Ангел businesses.",
+      "catalogueStatus": "archive",
+      "public": false
+    },
+    {
+      "number": 22,
+      "title": "Автоцентр Овод",
+      "website": null,
+      "evidence": null,
+      "status": "unconfirmed",
+      "reason": "Письмо: Москва, 3-я Мытищинская, 16; исторический ООО Автоцентр-Овод подтверждён московским перечнем (стр. 8). Исторический справочник связывает адрес с www.ovod.ru, auto@ovod.ru и телефоном 495 787-53-53. 12.12.2026 ovod.ru и ovod-pro.ru недоступны при веб-проверке; ovod-nissan.ru перенаправляет на сторонний сайт казино (не публиковать, не открывать вручную ради проверки). Квазар сообщает об открытии своего центра на месте прежнего Nissan Овод в конце 2023 г.; это не доказательство правопреемства и относится к прежней площадке Nissan, не обязательно к адресу письма Renault. Владелец предоставил поисковую выдачу Яндекса, а не подтверждённый официальный сайт. Действующий исходный бизнес не установлен; исключить, письмо сохранить. Не утверждать ликвидацию и не добавлять Квазар без подтверждения МДИС. Решение владельца 12.12.2026: исключить из публичного каталога по причине отсутствия подтверждённой явной открытой коммерческой деятельности. Исторический заказчик и документы сохраняются в отзывах. Не утверждать ликвидацию. Возврат только при новом доказательстве открытой деятельности и согласовании владельца.",
+      "candidateWebsite": null,
+      "additionalEvidence": [
+        "https://base.garant.ru/389997/04bc073d2d67a7b47720f2e69756834f/",
+        "https://kvazar-nissan.ru/about/about-us/",
+        "https://asktel.ru/moskva/avtosalony_avtocentr/page11/",
+        "https://publishernews.ru/PressRelease/PressReleaseShow.asp?id=131651",
+        "https://ovod.ru/",
+        "https://ovod-pro.ru/",
+        "https://ovod-nissan.ru/"
+      ],
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "archive",
+      "public": false,
+      "ownerDecision": {
+        "date": "2026-12-12",
+        "status": "archive",
+        "reason": "Отсутствие подтверждённой явной открытой коммерческой деятельности"
+      }
+    },
+    {
+      "number": 23,
+      "title": "ООО Нестле ВотерКулерс Сервис",
+      "website": "https://neelasprings.ru/",
+      "evidence": "https://e-ecolog.ru/crc/50.22.04.000.%D0%9C.000108.11.25",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Document original Nestlé WaterCoolers Service; public sanitary registry explicitly confirms former name; same INN 7718151150, active. Current site and new brand found; verify logo.",
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "current-brand-verified",
+      "public": true
+    },
+    {
+      "number": 24,
+      "title": "Интеком",
+      "website": "https://intecom.info/",
+      "evidence": "https://gisp.gov.ru/company-catalog/company/11532",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Original letter domain and Saint Petersburg identity match; run 48994672404 returned HTTP 200 with actual telecommunications manufacturer homepage, matching domain, phone region and business profile.",
+      "additionalEvidence": [
+        "https://gisp.gov.ru/company-catalog/company/11532",
+        "https://xn----8sbbgmckh0cdnhocihne.xn--p1ai/article/dlya_bezuprechnoi_promishlennoi_svyazi?erid=2SDnjd8qRKZ"
+      ],
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://intecom.info/",
+        "http": 200,
+        "pageTitle": "Главная",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 25,
+      "title": "ГК У-сервис",
+      "website": "https://www.uservice.ru/about/info/",
+      "evidence": "https://www.uservice.ru/about/info/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official information explicitly identifies ООО У Сервис+; original letter identifies same brand.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://www.uservice.ru/about/info/",
+        "http": 200,
+        "pageTitle": "Обязательная информация для потребителей | «У Сервис+»",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 26,
+      "title": "Газпром-Сыктывкар",
+      "website": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/",
+      "evidence": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/about/requisites/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official operating site and requisites explicitly identify AO Gazprom gazoraspredelenie Syktyvkar, INN 1101300468, OGRN 1021100517822, matching original letter entity.",
+      "additionalEvidence": [
+        "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/"
+      ],
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/",
+        "http": 200,
+        "pageTitle": "АО \"Газпром газораспределение Сыктывкар\"",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 27,
+      "title": "Аэрофлот-Норд",
+      "website": "https://flysmartavia.com/about",
+      "evidence": "https://flysmartavia.com/news/20140204/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official corporate history confirms Аэрофлот-Норд → Нордавиа; official Smartavia about page. Preserve original historical name and logo.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://flysmartavia.com/about",
+        "http": 200,
+        "pageTitle": "О компании — Smartavia",
+        "error": null
+      },
+      "catalogueStatus": "current-brand-verified",
+      "public": true
+    },
+    {
+      "number": 28,
+      "title": "Автомир",
+      "website": "https://avtomir.ru/",
+      "evidence": "https://avtomir.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official dealer group Автомир; original logo/letter brand match.",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://avtomir.ru/",
+        "http": 200,
+        "pageTitle": "Автомир — официальный дилер автомобилей в Москве, продажа, гарантия, скидки, специальные предложения на новые автомобили",
+        "error": null
+      },
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 29,
+      "title": "AIG",
+      "website": "https://gardiask.ru/",
+      "evidence": "https://www.cbr.ru/finorg/foinfo/?ogrn=1047796329250",
+      "status": "confirmed-brand-or-entity",
+      "reason": "CBR confirms same license 3947 for AIG and GARDIA and official site gardiask.ru. Corporate history describes AIG in Russia and rename to GARDIA. Official website confirmed by owner manual browser check on 2026-12-12; prior automated failure retained as diagnostic, not a blocking criterion.",
+      "additionalEvidence": [
+        "https://www.cbr.ru/finorg/foinfo/rbr/?inn=007710541631",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1047796329250",
+        "https://gardiask.ru/about-us/istoriya-kompanii/"
+      ],
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48995677034,
+        "date": "2026-12-12",
+        "status": "unreachable-from-runner",
+        "final": null,
+        "http": null,
+        "pageTitle": null,
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
+      },
+      "catalogueStatus": "current-brand-verified",
+      "public": true
+    },
+    {
+      "number": 30,
+      "title": "1-С ВИКТОРИЯ",
+      "website": "https://www.1c-victory.ru/",
+      "evidence": "https://consulting.1c.ru/partners/105606.html",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Exact company name in official 1C partner directory and direct site; official 1C ERP partner record https://1c.ru/rus/partners/PartnersRatings/ERP/erp-rate-info.jsp?id=54903 lists this domain. Direct current web retrieval on 12 December showed actual company homepage. Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию.",
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 49006907335,
+        "date": "2026-12-12",
+        "status": "unreachable-from-runner",
+        "error": "timeout"
+      },
+      "catalogueStatus": "keep",
+      "public": true,
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию."
+      }
+    },
+    {
+      "number": 31,
+      "title": "Компания «Телесвязь»",
+      "website": "https://teleswyz.ru/",
+      "evidence": "https://teleswyz.ru/about/profile/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Original letter 25.01.2008 domain teleswyz.ru and email public@teleswyz.ru; current TК company same domain/email and official history of Siemens partnership and later rebranding. Brand continuity established; not assertion of identical legal entity or current MDIS contract. Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию.",
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "keep",
+      "public": true,
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию."
+      },
+      "networkCheck": {
+        "run": 49006907335,
+        "date": "2026-12-12",
+        "status": "unreachable-from-runner",
+        "error": "SSL certificate verification failed"
+      }
+    }
+  ],
+  "lastNetworkRun": {
+    "run": 48995677034,
+    "date": "2026-12-12",
+    "previousPublished": 19,
+    "httpOk": 14,
+    "manualReview": 3,
+    "unreachable": 4,
+    "noUrl": 10,
+    "note": "Owner separately confirmed five cards (four distinct domains). Intermittent timeout for Kommunit and 1C Victoria does not invalidate previous verified identity and content."
+  }
+}

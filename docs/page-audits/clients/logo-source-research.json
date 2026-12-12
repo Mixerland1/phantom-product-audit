@@ -1,0 +1,709 @@
+{
+  "schema": 1,
+  "policy": "Candidate retrieval only; do not promote before identity, visual and resolution review",
+  "candidates": [
+    {
+      "number": 29,
+      "kind": "svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AIG_wordmark.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:AIG_wordmark.svg",
+      "note": "Historical wordmark, sourced from 2007 company PDF. Verify navy field and white serif letters against MDIS.",
+      "disposition": "Accepted historical vector; byte-identical source committed."
+    },
+    {
+      "number": 14,
+      "kind": "svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sberbank_CIB_logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sberbank_CIB_logo.svg",
+      "note": "Company source 2022. May be newer identity; compare to original English historical mark before using.",
+      "disposition": "Rejected modern SBER CIB identity rather than original historical SBERBANK CIB."
+    },
+    {
+      "number": 23,
+      "kind": "svg",
+      "url": "https://cdn.worldvectorlogo.com/logos/nestle-waters.svg",
+      "source": "https://worldvectorlogo.com/logo/nestle-waters",
+      "note": "2017 archived vector. Match old oval mark; compare before use.",
+      "disposition": "Deferred: similar oval mark but flat color fills differ from source gradient version."
+    },
+    {
+      "number": 11,
+      "kind": "pdf",
+      "url": "https://www.rossetivolga.ru/files/Brand-Book_2017.pdf",
+      "source": "https://www.rossetivolga.ru/files/Brand-Book_2017.pdf",
+      "note": "Official 2017 brand book, page 3 shows legacy circle and radial lines, not current square logo. Render page for visual crop approval.",
+      "disposition": "Brand book download exceeded 12 MiB limit or redirected away from HTTPS; Commons 2013 candidate is only 225×66 (same dimensions as MDIS source), not an upgrade."
+    },
+    {
+      "number": 2,
+      "kind": "site",
+      "url": "https://it2bsns.ru/o-kompanii/",
+      "source": "https://it2bsns.ru/o-kompanii/",
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "Rejected three unrelated inline icons, orange logo raster 84×58 is smaller than current 154×104; white 111×77 variant unsuitable."
+    },
+    {
+      "number": 4,
+      "kind": "site",
+      "url": "https://tjmport.ru/",
+      "source": "https://tjmport.ru/",
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "No logo candidate discovered from site DOM."
+    },
+    {
+      "number": 7,
+      "kind": "site",
+      "url": "https://www.technoforward.ru/contact-us",
+      "source": "https://www.technoforward.ru/contact-us",
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "Official combined TechnoForward/NEC banner: crop removes original historic distributor tagline and does not materially improve resolution at actual dimensions; retain current."
+    },
+    {
+      "number": 8,
+      "kind": "site",
+      "url": "https://kommunit.ru/",
+      "source": "https://kommunit.ru/",
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "Only unrelated menu icon retrieved."
+    },
+    {
+      "number": 12,
+      "kind": "site",
+      "url": "https://new.minicom.ru/",
+      "source": "https://new.minicom.ru/",
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "Rejected current 35-year anniversary version; not original logo."
+    },
+    {
+      "number": 25,
+      "kind": "site",
+      "url": "https://www.uservice.ru/about/info/",
+      "source": "https://www.uservice.ru/about/info/",
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "No logo candidate discovered from site DOM."
+    },
+    {
+      "number": 28,
+      "kind": "site",
+      "url": "https://avtomir.ru/",
+      "source": "https://avtomir.ru/",
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "Retrieved five automotive manufacturer marks, not Avtomir group logo. Current published alternatives differ from the historical blue globe badge."
+    }
+  ],
+  "lastRun": {
+    "run": 48991592560,
+    "artifact": 16624032589,
+    "targets": 11,
+    "retrieved": 16,
+    "targetsWithCandidates": 8,
+    "reviewed": "All 16 compared visually in source-comparison.jpg",
+    "promoted": [
+      29
+    ]
+  },
+  "additionalReview": {
+    "date": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://www.mrsk-1.ru/common/upload/docs/policy_2705.pdf",
+        "disposition": "Cover visually inspected: gradient 2014 mark rather than flat MDIS mark; not substituted."
+      },
+      {
+        "url": "https://www.itweek.ru/upload/iblock/ce7/sokolovsky.pdf",
+        "disposition": "Cover inspected: 2011 rebranded multicolor Troika mark rather than historical green symbol; rejected."
+      },
+      {
+        "url": "https://www.dp.ru/api/v1.0/Issues/pdf/2007/03/22/48_2370_e52dfa33-950f-44e6-8623-0fecfd0cc6b0.pdf",
+        "disposition": "Historical advertisement candidate; PDF could not be opened, not used."
+      }
+    ],
+    "method": "Additional comparisons against original client letter headers; no higher-resolution same-version replacement established in this pass."
+  },
+  "currentBrandCandidates": [
+    {
+      "number": 11,
+      "id": "rosseti-main",
+      "kind": "site",
+      "url": "https://www.rosseti.ru/",
+      "source": "https://www.rosseti.ru/",
+      "note": "Parent group current identity, not a subsidiary mark; may return security challenge.",
+      "phase": "current-brand",
+      "disposition": "No candidates."
+    },
+    {
+      "number": 11,
+      "id": "rosseti-report",
+      "kind": "site",
+      "url": "https://ar23.rosseti.ru/ru/",
+      "source": "https://ar23.rosseti.ru/ru/",
+      "note": "Official post-consolidation 2023 report. Inspect standalone parent mark; reject white-on-transparent versions for white tile.",
+      "phase": "current-brand",
+      "disposition": "SVG size undefined."
+    },
+    {
+      "number": 14,
+      "id": "sbercib-main",
+      "kind": "site",
+      "url": "https://sbercib.ru/",
+      "source": "https://sbercib.ru/",
+      "note": "Current SberCIB brand; compare official header and 2022 vector.",
+      "phase": "current-brand",
+      "disposition": "Approved exact header SVG inline-1; other SVGs are UI icons."
+    },
+    {
+      "number": 14,
+      "id": "sbercib-vector",
+      "kind": "svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sberbank_CIB_logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sberbank_CIB_logo.svg",
+      "note": "Previously rejected only because historical identity was required. Now modern identity is intended; compare against current official website.",
+      "phase": "current-brand",
+      "disposition": "Not selected; official header mark preferred over older green vector."
+    },
+    {
+      "number": 20,
+      "id": "rgsl-main",
+      "kind": "site",
+      "url": "https://rgsl.ru/",
+      "source": "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514",
+      "note": "Exact life insurer, not PАО СК Росгосстрах; official endpoint may be inaccessible.",
+      "phase": "current-brand",
+      "disposition": "Connection closed."
+    },
+    {
+      "number": 20,
+      "id": "rgsl-association",
+      "kind": "image",
+      "url": "https://aszh.ru/wp-content/uploads/1721e8f2a8f289be478a1b93f527ea8c-300x188.png",
+      "source": "https://aszh.ru/member-association/full-members/",
+      "note": "Association of life insurers member listing; visible red wordmark, transparent padding; check actual ink dimensions; fallback only.",
+      "phase": "current-brand",
+      "disposition": "Deferred: small ink bounds; red variant differs from broker."
+    },
+    {
+      "number": 20,
+      "id": "rgsl-broker",
+      "kind": "svg",
+      "url": "https://infullbroker.ru/upload/banks_295_b8e4acad-f157-4133-af16-195e8eeb08f5.svg",
+      "source": "https://www.infullbroker.ru/companies/rosgosstrakh-zhizn/documents/",
+      "note": "Secondary exact insurer logo vector; compare against association and official source.",
+      "phase": "current-brand",
+      "disposition": "Deferred: embedded raster, gray/red variant differs from association."
+    },
+    {
+      "number": 23,
+      "id": "neela-main",
+      "kind": "site",
+      "url": "https://neelasprings.ru/",
+      "source": "https://neelasprings.ru/",
+      "note": "Current official delivery brand; inspect SVG and header images.",
+      "phase": "current-brand",
+      "disposition": "Approved image-1, full-resolution official PNG; other assets unrelated."
+    },
+    {
+      "number": 23,
+      "id": "neela-history",
+      "kind": "site",
+      "url": "https://neelasprings.ru/istoriya_kompanii",
+      "source": "https://www.depotwpf.ru/portfolio/neela_springs_water/",
+      "note": "Current official history, brand-design agency provides independent visual reference for 2022 localization.",
+      "phase": "current-brand",
+      "disposition": "Same PNG confirmed; duplicates not imported."
+    },
+    {
+      "number": 27,
+      "id": "smartavia-official",
+      "kind": "svg",
+      "url": "https://cdn.flysmartavia.com/smart-data/public/site/content/images/info/about/sa-logo.svg",
+      "source": "https://flysmartavia.com/about/logo/",
+      "note": "Exact official downloadable logo for light background, not white variant.",
+      "phase": "current-brand",
+      "disposition": "Approved exact downloadable SVG."
+    },
+    {
+      "number": 29,
+      "id": "gardia-main",
+      "kind": "site",
+      "url": "https://gardiask.ru/about-us/istoriya-kompanii/",
+      "source": "https://gardiask.ru/about-us/istoriya-kompanii/",
+      "note": "Official history and current logo; former AIG confirmed by CBR and NSSO.",
+      "phase": "current-brand",
+      "disposition": "TLS verification failed."
+    },
+    {
+      "number": 29,
+      "id": "gardia-broker",
+      "kind": "svg",
+      "url": "https://infullbroker.ru/upload/47805639-bde3-4b2f-a1ee-be1cb7818fdf.svg",
+      "source": "https://www.infullbroker.ru/companies/gardiya/",
+      "note": "Secondary vector, exact OGRN 1047796329250; compare against official brand.",
+      "phase": "current-brand",
+      "disposition": "404."
+    }
+  ],
+  "currentBrandPolicy": "Separate from historical candidates. No auto-promotion. Retrieve actual bytes, review visible marks and native density, check safe SVG and preserve historical sources; only then update catalogue and register.",
+  "currentBrandReview": {
+    "date": "2026-12-12",
+    "run": 49001671521,
+    "artifact": 16627983602,
+    "targets": 12,
+    "retrieved": 32,
+    "selected": [
+      {
+        "number": 14,
+        "file": "14/sbercib-main/14-inline-1.svg",
+        "sha256": "de0d449d8acaf5fbbe70e6254492c9829f8733f5a7314a7c999f30f619a1b6d2",
+        "size": [
+          139,
+          26
+        ],
+        "source": "https://sbercib.ru/",
+        "ext": "svg",
+        "note": "Official dark neutral header mark on white; genuine vector. Exact bytes, no redraw. Original SVG intrinsic 139×26."
+      },
+      {
+        "number": 23,
+        "file": "23/neela-main/23-image-1.png",
+        "sha256": "1fdb20247dda6fe7179c0acacef7e36512ab6d4e1341c71f6a25a3922ac7c152",
+        "size": [
+          2606,
+          1247
+        ],
+        "source": "https://static.tildacdn.com/tild3134-3465-4731-b935-373561393438/Neelasprings_main_lo.png",
+        "ext": "png",
+        "note": "Official site PNG with blue/orange kingfisher and NEELA SPRINGS lettering. Exact bytes."
+      },
+      {
+        "number": 27,
+        "file": "27/smartavia-official/27-source.svg",
+        "sha256": "93ac90ed1cf50729b6a242bdf5d70566931385e70627ecfde3a9c0f43d801617",
+        "size": [
+          408,
+          167
+        ],
+        "source": "https://cdn.flysmartavia.com/smart-data/public/site/content/images/info/about/sa-logo.svg",
+        "ext": "svg",
+        "note": "Official downloadable light-background logo, gradient wordmark and geometric bird. Exact bytes."
+      }
+    ],
+    "reviewed": "Actual preview pixels inspected locally. RGSL association mark red, effective ink 226×18; broker SVG embeds a raster in grey/red, not genuine vector. Do not select until current variant is confirmed. Rosseti annual report extraction undefined SVG size; official page no candidates. Gardia TLS error and broker direct 404. Keep TLS validation.",
+    "importedCommit": "a9ee25132f12cd11a9b3e8825c7e5b99f6e73ad0"
+  },
+  "followupCurrentSources": [
+    {
+      "number": 11,
+      "url": "https://www.rosseti-sz.ru/about/symbolics/",
+      "note": "Official 2023 group brandbook includes parent mark. Use only parent mark, not regional subsidiary."
+    },
+    {
+      "number": 11,
+      "url": "https://logo-teka.com/rosseti/",
+      "note": "Secondary vector candidate; compare parent branding with official group document."
+    },
+    {
+      "number": 29,
+      "url": "https://www.infullbroker.ru/companies/gardiya/",
+      "note": "Retrieve actual current logo via page DOM, not guessed path."
+    },
+    {
+      "number": 29,
+      "url": "https://finuslugi.ru/kompanija/chartis",
+      "note": "Current logo on financial marketplace; compare to company source."
+    },
+    {
+      "number": 29,
+      "url": "https://www.insur-info.ru/orgsandcomps/8147/",
+      "note": "Sector publication identifies license 3947 and current brand."
+    },
+    {
+      "number": 20,
+      "url": "https://aszh.ru/member-association/full-members/",
+      "note": "Look for full-size member asset, verify current color."
+    }
+  ],
+  "secondRoundCandidates": [
+    {
+      "number": 11,
+      "id": "rosseti-brandbook-2023",
+      "kind": "pdf-crop",
+      "url": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+      "source": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+      "note": "Official brandbook p.5: first Russian parent group mark, visually checked against rendered page. Crop only mark, no regional caption.",
+      "phase": "current-brand-round2",
+      "page": 4,
+      "clip": [
+        0.275,
+        0.175,
+        0.725,
+        0.278
+      ],
+      "maxBytes": 50331648
+    },
+    {
+      "number": 11,
+      "id": "rosseti-dezigma",
+      "kind": "site",
+      "url": "https://dezigma.com/logos/rosseti/",
+      "source": "https://dezigma.com/logos/rosseti/",
+      "note": "Secondary 2026 source; reject square icon inconsistent with circular 2023 official brandbook unless more recent official parent identity is established.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 20,
+      "id": "rgsl-disclosure",
+      "kind": "pdf-crop",
+      "url": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
+      "source": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
+      "note": "Exact insurer disclosure, p.1 header gray/red registered trademark 436178. Compare with current association and broker; document is from 2021 so not alone proof of current usage.",
+      "phase": "current-brand-round2",
+      "page": 0,
+      "clip": [
+        0.052,
+        0.032,
+        0.395,
+        0.06
+      ],
+      "maxBytes": 20971520
+    },
+    {
+      "number": 20,
+      "id": "rgsl-association-full",
+      "kind": "site",
+      "url": "https://aszh.ru/member-association/full-members/",
+      "source": "https://aszh.ru/member-association/full-members/",
+      "note": "Find actual original-size logo URL in association member listing.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 20,
+      "id": "rgsl-association-original",
+      "kind": "image",
+      "url": "https://aszh.ru/wp-content/uploads/1721e8f2a8f289be478a1b93f527ea8c.png",
+      "source": "https://aszh.ru/wp-content/uploads/1721e8f2a8f289be478a1b93f527ea8c.png",
+      "note": "Full-size variant of previously retrieved member mark; verify against current page.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 29,
+      "id": "gardia-official-document",
+      "kind": "pdf-crop",
+      "url": "https://gardiask.ru/files/359/pravila_strahovaniya1.pdf",
+      "source": "https://gardiask.ru/files/359/pravila_strahovaniya1.pdf",
+      "note": "Official 2023 rules, p.1 top-left GARDIA boxed mark. Screenshot unavailable; crop is preliminary, inspect page and pixels before use.",
+      "phase": "current-brand-round2",
+      "page": 0,
+      "clip": [
+        0.02,
+        0.02,
+        0.36,
+        0.14
+      ],
+      "maxBytes": 25165824
+    },
+    {
+      "number": 29,
+      "id": "gardia-insur-info",
+      "kind": "site",
+      "url": "https://www.insur-info.ru/orgsandcomps/8147/",
+      "source": "https://www.insur-info.ru/orgsandcomps/8147/",
+      "note": "Sector directory for exact insurer; compare boxed navy wordmark with orange square to official document.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 29,
+      "id": "gardia-insur-info-register",
+      "kind": "site",
+      "url": "https://www.insur-info.ru/orgsandcomps/8147/register/?section=r03",
+      "source": "https://www.insur-info.ru/orgsandcomps/8147/register/?section=r03",
+      "note": "Sector directory licensing page; same registration 3947.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 29,
+      "id": "gardia-finuslugi",
+      "kind": "site",
+      "url": "https://finuslugi.ru/kompanija/chartis",
+      "source": "https://finuslugi.ru/kompanija/chartis",
+      "note": "Check exact insurer name and image.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 29,
+      "id": "gardia-broker-page",
+      "kind": "site",
+      "url": "https://www.infullbroker.ru/companies/gardiya/",
+      "source": "https://www.infullbroker.ru/companies/gardiya/",
+      "note": "Discover actual asset from page instead of failed guessed direct SVG.",
+      "phase": "current-brand-round2"
+    }
+  ],
+  "activeResearchPhase": "finalLogoCandidates",
+  "secondRoundReview": {
+    "date": "2026-12-12",
+    "run": 49005022810,
+    "artifact": 16628929123,
+    "targets": 10,
+    "retrieved": 58,
+    "selected": [
+      {
+        "number": 11,
+        "file": "11/rosseti-brandbook-2023/11-document-crop.png",
+        "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
+        "size": [
+          1340,
+          435
+        ],
+        "source": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+        "ext": "png",
+        "sourcePdf": "11/rosseti-brandbook-2023/source.pdf",
+        "sourcePdfSha256": "6058e8db641e19b873a1de1eb8957e9947c3c2f16aeb11779e83eb90c838bf89",
+        "page": 5,
+        "note": "Exact reviewed crop rendered from vector outlines in official group brandbook, page 5; no raster on page. Parent group mark, not a subsidiary lockup."
+      },
+      {
+        "number": 20,
+        "file": "20/rgsl-disclosure/20-document-crop.png",
+        "sha256": "eb9c54ca6df58c76e45bc0b090092377f8c8472208af5392a8e62df199d7b79b",
+        "size": [
+          1022,
+          119
+        ],
+        "source": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
+        "ext": "png",
+        "sourcePdf": "20/rgsl-disclosure/source.pdf",
+        "sourcePdfSha256": "9c467012a44d022e3a767b592b5ea9654e76ade074d57052a4c10f9fa73e5cfa",
+        "page": 1,
+        "note": "Exact gray/red registered mark from 2021 insurer disclosure, rendered from vector outlines; corroborated by broker. Current association variant red, low density. Live insurer site color not independently confirmed."
+      },
+      {
+        "number": 29,
+        "file": "29/gardia-broker-page/29-image-2.svg",
+        "sha256": "17f07ed34da4a2edfd05a247ca824ee08c9cd3d8eb1ab7218e5d010cde21999f",
+        "size": [
+          734,
+          215
+        ],
+        "source": "https://infullbroker.ru/upload/banks_291_80f93672-d63a-4acc-a1cb-f05868d6afa9.svg",
+        "ext": "svg",
+        "note": "Actual Cyrillic boxed navy/orange vector from exact insurer broker; corroborated by Latin mark on Finuslugi. Official site TLS error persists; no bypass."
+      }
+    ],
+    "reviewed": "Seven relevant previews visually inspected; PDF objects inspected (Rosseti 98 drawing objects, no raster; RGSL 60 drawing objects, two small images elsewhere). Gardia path/rect SVG. Branch-specific lockups not obtained, use parent mark with separate captions.",
+    "importedCommit": "24c31c42488e5b5912f12943819665a36aff74df",
+    "importRun": 49005939269,
+    "qaArtifact": 16629409827
+  },
+  "branchBrandReferences": {
+    "date": "2026-12-12",
+    "ownerProvided": [
+      {
+        "name": "image(3).webp",
+        "size": [
+          760,
+          399
+        ],
+        "sha256": "c9f4bc8f7d0df3262ec424b9437638cdfd1d42c329cd9a966f0a210349f2af5e",
+        "decision": "Correct МЭС Центра reference; prefer official high-quality vector document."
+      },
+      {
+        "name": "image(4).webp",
+        "size": [
+          512,
+          512
+        ],
+        "sha256": "cd6c8acd8eaabb705ca146abd10a90b1cced59d238aab6687d349bb80f109bad",
+        "decision": "Rejected for МЭС Сибири: different entity Россети Сибирь."
+      },
+      {
+        "name": "image(5).webp",
+        "size": [
+          1075,
+          1080
+        ],
+        "sha256": "d2e916f679ef507103fd7e94c9c5be463f80ec26dd2aae0d355f9a4516b490a3",
+        "decision": "Rejected for same identity mismatch."
+      }
+    ],
+    "evidence": [
+      "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+      "https://www.rossetivolga.ru/ru/o_kompanii/press_tsentr/novosti_elektroenergetiki/?id=2205",
+      "https://www.rosseti.ru/career/training-and-development/information-about-the-educational-organization/ptc-mes-siberia/"
+    ],
+    "note": "Reference files inspected and hashes recorded; no claim that they have been uploaded to GitHub."
+  },
+  "branchCandidates": [
+    {
+      "number": 9,
+      "id": "rosseti-branch-brandbook-2025",
+      "kind": "pdf-page",
+      "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+      "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+      "page": 6,
+      "maxBytes": 67108864,
+      "phase": "branch-lockups",
+      "note": "Official page lists exact lockups for 09 and 10; capture full page and text boxes to identify exact crop bounds, do not auto-promote. Source screenshot unavailable via web; direct retrieval from local environment DNS failed."
+    }
+  ],
+  "insurerOwnerReferences": {
+    "date": "2026-12-12",
+    "references": [
+      {
+        "number": 20,
+        "name": "image(6).webp",
+        "size": [
+          1280,
+          180
+        ],
+        "sha256": "9af3f2ce266cf658896e9241b8f033b11a9a747a858fb574772eaef5436bcce8",
+        "decision": "Owner approved red wordmark; retrieve corresponding original SVG from supplied Wikipedia page, source stated company site Aug 2018; current use approved by owner. Existing gray-red PNG retained until exact replacement."
+      },
+      {
+        "number": 29,
+        "name": "image(7).webp",
+        "size": [
+          591,
+          591
+        ],
+        "sha256": "f475c38e7f994e148ebb5aa303eff3af8a579ae037ae7b8e743e4f767e7d1c9f",
+        "decision": "Owner reference visually confirms existing Cyrillic navy rectangular border, orange square; retain vector from broker rather than square padded raster."
+      }
+    ],
+    "wikipedia": {
+      "page": "https://ru.wikipedia.org/wiki/Файл:Логотип_СК_РГС-Жизнь.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/ru/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg",
+      "sourceDate": "2018-08-30",
+      "source": "company site as stated by file page",
+      "status": "actual SVG retrieval pending; no claim of byte verification"
+    }
+  },
+  "finalLogoCandidates": [
+    {
+      "number": 9,
+      "id": "rosseti-branch-brandbook-2025",
+      "kind": "pdf-page",
+      "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+      "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+      "page": 6,
+      "maxBytes": 67108864,
+      "phase": "branch-lockups",
+      "note": "Official page lists exact lockups for 09 and 10; capture full page and text boxes to identify exact crop bounds, do not auto-promote. Source screenshot unavailable via web; direct retrieval from local environment DNS failed."
+    },
+    {
+      "number": 20,
+      "id": "rgsl-owner-wiki-svg",
+      "kind": "svg",
+      "url": "https://upload.wikimedia.org/wikipedia/ru/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg",
+      "source": "https://ru.wikipedia.org/wiki/Файл:Логотип_СК_РГС-Жизнь.svg",
+      "note": "Owner-approved red RGS Life logo; source company site per Wikipedia description, August 2018. Retrieve exact bytes and visually compare against supplied 1280×180 reference before promotion.",
+      "phase": "owner-final-logo"
+    }
+  ],
+  "finalOwnerLogoReview": {
+    "date": "2026-12-12",
+    "run": 49010249393,
+    "artifact": 16632097757,
+    "pdfSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+    "page": 7,
+    "drawings": 227,
+    "embeddedImages": 0,
+    "branchCrops": [
+      {
+        "number": 9,
+        "clip": [
+          309,
+          104,
+          394,
+          133
+        ],
+        "scale": 12,
+        "size": [
+          1020,
+          348
+        ]
+      },
+      {
+        "number": 10,
+        "clip": [
+          58,
+          423,
+          143,
+          452
+        ],
+        "scale": 12,
+        "size": [
+          1020,
+          348
+        ]
+      }
+    ],
+    "review": "Both precise official lockups visually inspected after rendering PDF vector paths. RGS original SVG rejected by safe extractor; exact 3840px Wikimedia-rendered PNG from same file page visually verified against owner red mark. Do not publish unsafe SVG.",
+    "rgslThumbnail": "https://thumb.wikimedia.org/wikipedia/ru/thumb/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg/3840px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg.png",
+    "rgslThumbnailSize": [
+      3840,
+      538
+    ],
+    "rgslValidation": {
+      "ownerReferenceSha256": "9af3f2ce266cf658896e9241b8f033b11a9a747a858fb574772eaef5436bcce8",
+      "ownerReferenceSize": [
+        1280,
+        180
+      ],
+      "maskGrid": [
+        48,
+        8
+      ],
+      "maskFingerprint": "111100111011110000110000010100010111001000101000111100111011111000010010100100110100101000101000100100100011000000010010100100110000101000101000100100100011000000001111000101010011001111101110111100100011000000011110100100010001101000101001111100100011000000010010100110010000101000101001100000100011111000010010100100010000101000101001100000100011110000100000010100010111001000101110",
+      "minWidth": 960,
+      "maxWidth": 4096,
+      "aspectMin": 7.02,
+      "aspectMax": 7.22,
+      "maxMaskMismatches": 24,
+      "algorithm": "Opaque red pixels r>1.6*g and r>1.6*b; crop ink bounds; BOX 48x8; threshold 128; compare Hamming distance.",
+      "note": "Run 49011205447 stopped at exact PNG size assertion: nominal Wikimedia thumbnail size differs from actual response. Keep source fixed, require safe PNG, bounded resolution, owner reference aspect and pixel silhouette; record actual size/hash. No changes were committed."
+    },
+    "rgslActualResponse": {
+      "size": [
+        3840,
+        540
+      ],
+      "sha256": "8a32c10602760922a7c79ff0f6fde401de69cb7af79a7c44626b4bbb1c08382e",
+      "maskMismatches": 0
+    },
+    "importedAssets": [
+      {
+        "number": 9,
+        "asset": "assets/clients/09/logo/owner-final-brand.png",
+        "sha256": "ae3d9b5e0ff2bee7251ce240c2da07272c55704699496c87ccd8d0c4d9b5e383",
+        "size": [
+          1020,
+          348
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+      },
+      {
+        "number": 10,
+        "asset": "assets/clients/10/logo/owner-final-brand.png",
+        "sha256": "d047da66dcbd623abd35c9cf9bf3bfe0adecd176e05e2110d1cc1426a33662ee",
+        "size": [
+          1020,
+          348
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+      },
+      {
+        "number": 20,
+        "asset": "assets/clients/20/logo/owner-final-brand.png",
+        "sha256": "8a32c10602760922a7c79ff0f6fde401de69cb7af79a7c44626b4bbb1c08382e",
+        "size": [
+          3840,
+          540
+        ],
+        "source": "https://thumb.wikimedia.org/wikipedia/ru/thumb/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg/3840px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg.png"
+      }
+    ],
+    "importedCommit": "95dd9ec86e04485b6430210181f4dd6824947dfe",
+    "importRun": 49015036834,
+    "qaArtifact": 16633489369
+  }
+}

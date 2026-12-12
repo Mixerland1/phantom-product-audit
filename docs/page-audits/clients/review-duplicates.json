@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "sourceArtifact": 16566778434,
+  "originalFiles": 48,
+  "displayedDocuments": 42,
+  "aliases": [
+    {
+      "display": "assets/reviews/mes-volga-2024.png",
+      "duplicate": "assets/clients/11/detail-assets/6458f38e9577116ef990.png",
+      "sourceSha256": "6458f38e9577116ef990a6c4a36caca225a985c8043c1c5ed20370a5a1a978aa",
+      "meanPixelDistance": 0.474,
+      "verification": "Visually matched same letter, header, body and signature in artifact 16566778434; source files retained."
+    },
+    {
+      "display": "assets/reviews/mes-northwest-2024.png",
+      "duplicate": "assets/clients/11/detail-assets/d3747db6a04e923c6301.png",
+      "sourceSha256": "d3747db6a04e923c630188bed2488a25471589fe19f643035934d6a1a45c9bca",
+      "meanPixelDistance": 0.404,
+      "verification": "Visually matched same letter, header, body and signature in artifact 16566778434; source files retained."
+    },
+    {
+      "display": "assets/reviews/mes-siberia-2024.png",
+      "duplicate": "assets/clients/11/detail-assets/035503e7af995519fc3a.png",
+      "sourceSha256": "035503e7af995519fc3ad63ab0ac86cf68664a5925110cdec9a5fddf734a6f0a",
+      "meanPixelDistance": 0.278,
+      "verification": "Visually matched same letter, header, body and signature in artifact 16566778434; source files retained."
+    },
+    {
+      "display": "assets/reviews/mes-ural-2024.png",
+      "duplicate": "assets/clients/11/detail-assets/e84616d5bf7d38ccc3fe.png",
+      "sourceSha256": "e84616d5bf7d38ccc3fed4e2dc0a5fd15febf63767681d1b3fc7d6cca712d918",
+      "meanPixelDistance": 0.44,
+      "verification": "Visually matched same letter, header, body and signature in artifact 16566778434; source files retained."
+    },
+    {
+      "display": "assets/reviews/mes-centre-2024.png",
+      "duplicate": "assets/clients/11/detail-assets/d0190cdb2af5b3ae27e2.png",
+      "sourceSha256": "d0190cdb2af5b3ae27e2348b946d9ccff850c1b903242427ce10251086188238",
+      "meanPixelDistance": 0.234,
+      "verification": "Visually matched same letter, header, body and signature in artifact 16566778434; source files retained."
+    },
+    {
+      "display": "assets/reviews/mes-south-2024.png",
+      "duplicate": "assets/clients/11/detail-assets/595047ba003c6a678c14.png",
+      "sourceSha256": "595047ba003c6a678c1430b2e0ce78e03f06baac1b73edb1fc117fa7168fb337",
+      "meanPixelDistance": 1.029,
+      "verification": "Visually matched same letter, header, body and signature in artifact 16566778434; source files retained."
+    }
+  ]
+}

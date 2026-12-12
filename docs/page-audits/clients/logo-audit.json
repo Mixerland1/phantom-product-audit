@@ -1,0 +1,887 @@
+{
+  "schema": 1,
+  "source": "Original MDIS client logos; do not delete any source assets",
+  "cards": [
+    {
+      "number": 1,
+      "original": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
+      "display": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
+      "status": "original-visually-reviewed"
+    },
+    {
+      "number": 2,
+      "original": "assets/clients/02/logo/d1bd7022bddda28f2bcb.jpg",
+      "display": "assets/clients/02/logo/display.webp",
+      "status": "edge-connected-paper-cleanup-and-crop",
+      "sha256": "de2ebd70829a8c2af377ac668782d42cc6ac82c86348b1edc595b3296c262b1f",
+      "crop": [
+        13,
+        0,
+        167,
+        104
+      ],
+      "size": [
+        154,
+        104
+      ]
+    },
+    {
+      "number": 3,
+      "original": "assets/clients/03/logo/42219c91dfc2c5c1576b.jpg",
+      "display": "assets/clients/03/logo/display.webp",
+      "status": "white-margin-crop",
+      "sha256": "7002706ad74c758091b260862398184546c9d393b67abc166189e5f885cb2ea2",
+      "crop": [
+        0,
+        5,
+        187,
+        147
+      ],
+      "size": [
+        187,
+        142
+      ]
+    },
+    {
+      "number": 4,
+      "original": "assets/clients/04/logo/110c399b2eef0718168f.jpg",
+      "display": "assets/clients/04/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "6ad8b4b2e674ed84dd369d4bb9490be6297c1d8886a60e0d2fe514173cb4ca50",
+      "size": [
+        432,
+        174
+      ],
+      "restorationSource": "assets/clients/04/logo/110c399b2eef0718168f.jpg",
+      "restorationSourceSha256": "110c399b2eef0718168f6ce14e2f90e8093d4beef75f62c2152cdd7baada9b4b",
+      "restorationSourceSize": [
+        216,
+        87
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 70,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 5,
+      "original": "assets/clients/05/logo/b0859a2879e0f7a0e92b.jpg",
+      "display": "assets/clients/05/logo/display.webp",
+      "status": "white-margin-crop",
+      "sha256": "48523b304bb8b83ef2f10f25d8c7a3dd45488842aa58880764ef3c83460ae819",
+      "crop": [
+        11,
+        5,
+        139,
+        115
+      ],
+      "size": [
+        128,
+        110
+      ]
+    },
+    {
+      "number": 6,
+      "original": "assets/clients/06/logo/5b3c963462fead987fc2.jpg",
+      "display": "assets/clients/06/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "4a16f1d184c947d11ca6dfa90e71747a518f7b651f0f6b9230d99d9d1d5efb5e",
+      "crop": [
+        8,
+        6,
+        149,
+        90
+      ],
+      "size": [
+        282,
+        168
+      ],
+      "restorationSource": "assets/clients/06/logo/display.webp",
+      "restorationSourceSha256": "84f8ecbf5346346888c6023da3e62cc9301d51055ce94a7e72d783934eece3da",
+      "restorationSourceSize": [
+        141,
+        84
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 75,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 7,
+      "original": "assets/clients/07/logo/e54f1263054d298f0d74.jpg",
+      "display": "assets/clients/07/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "e5e590f4466158994cb001a6f120e3b590f2e8a2c784edf2803c2b03185514af",
+      "crop": [
+        0,
+        4,
+        287,
+        125
+      ],
+      "size": [
+        574,
+        242
+      ],
+      "restorationSource": "assets/clients/07/logo/display.webp",
+      "restorationSourceSha256": "e583fd4fbdf708a6c79273172327f5722a188ef9839302b13f0cba4bc70e0018",
+      "restorationSourceSize": [
+        287,
+        121
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 65,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 8,
+      "original": "assets/clients/08/logo/86316289f94b17896f1c.jpg",
+      "display": "assets/clients/08/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "4ed0993f724f040f254e082951b4ad71d276e81fc465a7d3867f8b4e64123ee7",
+      "crop": [
+        5,
+        3,
+        227,
+        44
+      ],
+      "size": [
+        444,
+        82
+      ],
+      "restorationSource": "assets/clients/08/logo/display.webp",
+      "restorationSourceSha256": "7e30215c910f99d97ccda87e523a5e60fa909ed83791ef08f13a2a6a9b5703b1",
+      "restorationSourceSize": [
+        222,
+        41
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 70,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 9,
+      "original": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
+      "display": "assets/clients/09/logo/owner-final-brand.png",
+      "previousDisplay": "assets/clients/11/logo/current-brand.png",
+      "sha256": "ae3d9b5e0ff2bee7251ce240c2da07272c55704699496c87ccd8d0c4d9b5e383",
+      "size": [
+        1020,
+        348
+      ],
+      "status": "owner-final-source-verified",
+      "sourceUrl": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+      "note": "Official 2025 brandbook p.7, vector-rendered exact branch-specific lockup; visual crop approved.",
+      "sourcePdfSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+      "clip": [
+        309,
+        104,
+        394,
+        133
+      ],
+      "renderScale": 12,
+      "previousAudit": {
+        "number": 9,
+        "original": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
+        "display": "assets/clients/11/logo/current-brand.png",
+        "previousDisplay": "assets/clients/11/logo/display-restored.webp",
+        "status": "verified-parent-mark-for-separate-branch",
+        "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
+        "size": [
+          1340,
+          435
+        ],
+        "sourceUrl": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+        "sourceArtifact": 16628929123,
+        "note": "Official parent mark; separate branch caption, not branch-specific lockup.",
+        "previousAudit": {
+          "number": 9,
+          "original": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
+          "display": "assets/clients/11/logo/display-restored.webp",
+          "status": "interim-current-parent-mark-for-branch",
+          "previousDisplay": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
+          "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+          "size": [
+            450,
+            132
+          ],
+          "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+          "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
+          "restorationSourceSize": [
+            225,
+            66
+          ],
+          "note": "Временный общий знак Россетей, филиал различается подписью; официальный фирменный блок филиала ещё проверяется. Исходный логотип сохранён."
+        }
+      }
+    },
+    {
+      "number": 10,
+      "original": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
+      "display": "assets/clients/10/logo/owner-final-brand.png",
+      "previousDisplay": "assets/clients/11/logo/current-brand.png",
+      "sha256": "d047da66dcbd623abd35c9cf9bf3bfe0adecd176e05e2110d1cc1426a33662ee",
+      "size": [
+        1020,
+        348
+      ],
+      "status": "owner-final-source-verified",
+      "sourceUrl": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+      "note": "Official 2025 brandbook p.7, vector-rendered exact branch-specific lockup; visual crop approved.",
+      "sourcePdfSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+      "clip": [
+        58,
+        423,
+        143,
+        452
+      ],
+      "renderScale": 12,
+      "previousAudit": {
+        "number": 10,
+        "original": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
+        "display": "assets/clients/11/logo/current-brand.png",
+        "previousDisplay": "assets/clients/11/logo/display-restored.webp",
+        "status": "verified-parent-mark-for-separate-branch",
+        "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
+        "size": [
+          1340,
+          435
+        ],
+        "sourceUrl": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+        "sourceArtifact": 16628929123,
+        "note": "Official parent mark; separate branch caption, not branch-specific lockup.",
+        "previousAudit": {
+          "number": 10,
+          "original": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
+          "display": "assets/clients/11/logo/display-restored.webp",
+          "status": "interim-current-parent-mark-for-branch",
+          "previousDisplay": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
+          "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+          "size": [
+            450,
+            132
+          ],
+          "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+          "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
+          "restorationSourceSize": [
+            225,
+            66
+          ],
+          "note": "Временный общий знак Россетей, филиал различается подписью; официальный фирменный блок филиала ещё проверяется. Исходный логотип сохранён."
+        }
+      }
+    },
+    {
+      "number": 11,
+      "original": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+      "display": "assets/clients/11/logo/current-brand.png",
+      "previousDisplay": "assets/clients/11/logo/display-restored.webp",
+      "status": "current-brand-source-verified",
+      "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
+      "size": [
+        1340,
+        435
+      ],
+      "sourceUrl": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+      "sourceArtifact": 16628929123,
+      "note": "Exact reviewed crop rendered from vector outlines in official group brandbook, page 5; no raster on page. Parent group mark, not a subsidiary lockup.",
+      "previousAudit": {
+        "number": 11,
+        "original": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+        "display": "assets/clients/11/logo/display-restored.webp",
+        "status": "conservative-raster-display-restoration",
+        "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+        "size": [
+          450,
+          132
+        ],
+        "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+        "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
+        "restorationSourceSize": [
+          225,
+          66
+        ],
+        "restorationMethod": {
+          "scale": 2,
+          "resampling": "Lanczos",
+          "unsharpRadius": 1.25,
+          "percent": 65,
+          "threshold": 3
+        },
+        "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      }
+    },
+    {
+      "number": 12,
+      "original": "assets/clients/12/logo/7019727deb70f0fe1a2c.png",
+      "display": "assets/clients/12/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "e6c232925c0bc5756c1caf9ab698ce40c833c0c2b6d475f124b747961c278b48",
+      "size": [
+        490,
+        108
+      ],
+      "restorationSource": "assets/clients/12/logo/7019727deb70f0fe1a2c.png",
+      "restorationSourceSha256": "7019727deb70f0fe1a2cc406142eb4d01a811b8a9611562bcc039731cecaab97",
+      "restorationSourceSize": [
+        245,
+        54
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 55,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 13,
+      "original": "assets/clients/13/logo/87c099a3e7cf5e32c2e6.jpg",
+      "display": "assets/clients/13/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "ebef64672af1b73935be715b63790f8cc3e35b41b4a56c6ec1b98e9251388dad",
+      "size": [
+        342,
+        154
+      ],
+      "restorationSource": "assets/clients/13/logo/87c099a3e7cf5e32c2e6.jpg",
+      "restorationSourceSha256": "87c099a3e7cf5e32c2e6100c45323c56217ee074271462d9cb0e25b6376c08fa",
+      "restorationSourceSize": [
+        171,
+        77
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 55,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 14,
+      "original": "assets/clients/14/logo/17cbff6ab25a4a5b251f.png",
+      "display": "assets/clients/14/logo/current-brand.svg",
+      "previousDisplay": "assets/clients/14/logo/display-restored.webp",
+      "status": "current-brand-source-verified",
+      "sha256": "de0d449d8acaf5fbbe70e6254492c9829f8733f5a7314a7c999f30f619a1b6d2",
+      "size": [
+        139,
+        26
+      ],
+      "sourceUrl": "https://sbercib.ru/",
+      "sourceArtifact": 16627983602,
+      "note": "Official dark neutral header mark on white; genuine vector. Exact bytes, no redraw. Original SVG intrinsic 139×26.",
+      "previousAudit": {
+        "number": 14,
+        "original": "assets/clients/14/logo/17cbff6ab25a4a5b251f.png",
+        "display": "assets/clients/14/logo/display-restored.webp",
+        "status": "conservative-raster-display-restoration",
+        "sha256": "8fb3c73929851f18d024a72beb484eba7b2b55bd37d321a9c14e6b2f1694584c",
+        "crop": [
+          28,
+          28,
+          250,
+          66
+        ],
+        "size": [
+          444,
+          76
+        ],
+        "restorationSource": "assets/clients/14/logo/display.webp",
+        "restorationSourceSha256": "b8a450c2a7b1a8f6ad184ed045466719aa5d13e281c6d8cec200a5d8befc5553",
+        "restorationSourceSize": [
+          222,
+          38
+        ],
+        "restorationMethod": {
+          "scale": 2,
+          "resampling": "Lanczos",
+          "unsharpRadius": 1.25,
+          "percent": 65,
+          "threshold": 3
+        },
+        "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      }
+    },
+    {
+      "number": 15,
+      "original": "assets/clients/15/logo/2bdd85aed04549cf2170.jpg",
+      "display": "assets/clients/15/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "f16143dc23dafefd35580b9ea7e1407ec2761ee915b51bd4cb50c6822400cc80",
+      "crop": [
+        8,
+        8,
+        199,
+        52
+      ],
+      "size": [
+        382,
+        88
+      ],
+      "restorationSource": "assets/clients/15/logo/display.webp",
+      "restorationSourceSha256": "7bba5599ab90ef45b0b884947e6d96718abd73b09cb60006fe02053975636fb6",
+      "restorationSourceSize": [
+        191,
+        44
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 55,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 16,
+      "original": "assets/clients/16/logo/c93631396113125bb7a1.jpeg",
+      "display": "assets/clients/16/logo/display.webp",
+      "status": "white-margin-crop",
+      "sha256": "599c72d2398adfbc3c7cf87ead14ed9682f15ae3297503ab4f61cd58cb0b093c",
+      "crop": [
+        0,
+        61,
+        159,
+        97
+      ],
+      "size": [
+        159,
+        36
+      ]
+    },
+    {
+      "number": 17,
+      "original": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
+      "display": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
+      "status": "original-visually-reviewed",
+      "note": " Исторический знак отдельного исходного клиента намеренно сохранён; актуальное название указано в подписи."
+    },
+    {
+      "number": 18,
+      "original": "assets/clients/18/logo/9775dcbe97dc90e80b81.jpg",
+      "display": "assets/clients/18/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "c23eba7092a4dc2d890dc00c7678e21a4ffc2adebda08f4b5c37a9870252ff0b",
+      "crop": [
+        0,
+        7,
+        200,
+        37
+      ],
+      "size": [
+        400,
+        60
+      ],
+      "restorationSource": "assets/clients/18/logo/display.webp",
+      "restorationSourceSha256": "210734ee2a5107a5b23ecf14bbe6de8ec3be20d6cb8055aaada03a1ce37b731f",
+      "restorationSourceSize": [
+        200,
+        30
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 80,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately. Исторический знак отдельного исходного клиента намеренно сохранён; актуальное название указано в подписи."
+    },
+    {
+      "number": 19,
+      "original": "assets/clients/19/logo/921ddc99ca94506ae57c.png",
+      "display": "assets/clients/19/logo/921ddc99ca94506ae57c.png",
+      "status": "original-visually-reviewed"
+    },
+    {
+      "number": 20,
+      "original": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
+      "display": "assets/clients/20/logo/owner-final-brand.png",
+      "previousDisplay": "assets/clients/20/logo/current-brand.png",
+      "sha256": "8a32c10602760922a7c79ff0f6fde401de69cb7af79a7c44626b4bbb1c08382e",
+      "size": [
+        3840,
+        540
+      ],
+      "status": "owner-final-source-verified",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/ru/thumb/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg/3840px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg.png",
+      "note": "Owner-approved red RGS Life wordmark; Wikimedia PNG rendering of the supplied 2018 SVG, actual dimensions and owner-reference silhouette verified. Original SVG rejected by safety gate; no active SVG published.",
+      "sourceFilePage": "https://ru.wikipedia.org/wiki/Файл:Логотип_СК_РГС-Жизнь.svg",
+      "previousAudit": {
+        "number": 20,
+        "original": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
+        "display": "assets/clients/20/logo/current-brand.png",
+        "previousDisplay": "assets/clients/20/logo/display-restored.webp",
+        "status": "current-brand-source-verified",
+        "sha256": "eb9c54ca6df58c76e45bc0b090092377f8c8472208af5392a8e62df199d7b79b",
+        "size": [
+          1022,
+          119
+        ],
+        "sourceUrl": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
+        "sourceArtifact": 16628929123,
+        "note": "Exact gray/red registered mark from 2021 insurer disclosure, rendered from vector outlines; corroborated by broker. Current association variant red, low density. Live insurer site color not independently confirmed.",
+        "previousAudit": {
+          "number": 20,
+          "original": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
+          "display": "assets/clients/20/logo/display-restored.webp",
+          "status": "conservative-raster-display-restoration",
+          "sha256": "584bd3e9b61a59ed129817a4e7c1b7a2f1acf35900b14911c44e125cd7fe1d21",
+          "crop": [
+            6,
+            8,
+            148,
+            70
+          ],
+          "size": [
+            284,
+            124
+          ],
+          "restorationSource": "assets/clients/20/logo/display.webp",
+          "restorationSourceSha256": "bb2bca38d9dbe53ba46728ad9367b1fbc2612604135f670760cd5aa3a3de1c7a",
+          "restorationSourceSize": [
+            142,
+            62
+          ],
+          "restorationMethod": {
+            "scale": 2,
+            "resampling": "Lanczos",
+            "unsharpRadius": 1.25,
+            "percent": 60,
+            "threshold": 3
+          },
+          "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+        },
+        "ownerLogoReference": {
+          "date": "2026-12-12",
+          "number": 20,
+          "name": "image(6).webp",
+          "size": [
+            1280,
+            180
+          ],
+          "sha256": "9af3f2ce266cf658896e9241b8f033b11a9a747a858fb574772eaef5436bcce8",
+          "decision": "Owner approved red wordmark; retrieve corresponding original SVG from supplied Wikipedia page, source stated company site Aug 2018; current use approved by owner. Existing gray-red PNG retained until exact replacement."
+        }
+      }
+    },
+    {
+      "number": 21,
+      "original": "assets/clients/21/logo/e5aa67b1f6dafecf313f.png",
+      "display": "assets/clients/21/logo/display.webp",
+      "status": "transparent-margin-crop",
+      "sha256": "1d393acfba1d81647f93e4f9f7f48108ec6ecf52b58507c474e7f06b0a4951c4",
+      "crop": [
+        0,
+        5,
+        150,
+        49
+      ],
+      "size": [
+        150,
+        44
+      ]
+    },
+    {
+      "number": 22,
+      "original": "assets/clients/22/logo/cdd45ee7f4c53c05e035.png",
+      "display": "assets/clients/22/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "b9d0bfee6ae251d9dc899e1ae60a767c5536828c69d8bec546f58c514dc5a2a3",
+      "size": [
+        366,
+        152
+      ],
+      "restorationSource": "assets/clients/22/logo/cdd45ee7f4c53c05e035.png",
+      "restorationSourceSha256": "cdd45ee7f4c53c05e03582a34ca26efa533170fedb8ceab1bc48a3b58f9f50c2",
+      "restorationSourceSize": [
+        183,
+        76
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 65,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 23,
+      "original": "assets/clients/23/logo/ff93694e5840fcad737f.png",
+      "display": "assets/clients/23/logo/current-brand.png",
+      "previousDisplay": "assets/clients/23/logo/display-restored.webp",
+      "status": "current-brand-source-verified",
+      "sha256": "1fdb20247dda6fe7179c0acacef7e36512ab6d4e1341c71f6a25a3922ac7c152",
+      "size": [
+        2606,
+        1247
+      ],
+      "sourceUrl": "https://static.tildacdn.com/tild3134-3465-4731-b935-373561393438/Neelasprings_main_lo.png",
+      "sourceArtifact": 16627983602,
+      "note": "Official site PNG with blue/orange kingfisher and NEELA SPRINGS lettering. Exact bytes.",
+      "previousAudit": {
+        "number": 23,
+        "original": "assets/clients/23/logo/ff93694e5840fcad737f.png",
+        "display": "assets/clients/23/logo/display-restored.webp",
+        "status": "conservative-raster-display-restoration",
+        "sha256": "cc8629fa73e843443a79777a4a24e70e7cf246762a503287751833a662fe9318",
+        "size": [
+          300,
+          204
+        ],
+        "restorationSource": "assets/clients/23/logo/ff93694e5840fcad737f.png",
+        "restorationSourceSha256": "ff93694e5840fcad737fda36448186e299c769b3a68c2234dce9654817ab8db8",
+        "restorationSourceSize": [
+          150,
+          102
+        ],
+        "restorationMethod": {
+          "scale": 2,
+          "resampling": "Lanczos",
+          "unsharpRadius": 1.25,
+          "percent": 55,
+          "threshold": 3
+        },
+        "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      }
+    },
+    {
+      "number": 24,
+      "original": "assets/clients/24/logo/db03066275fdc47231e2.gif",
+      "display": "assets/clients/24/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "44716f2b149bcea438f4e5ce22cff2686f366bbaa6fb7708c9806d66eb71311e",
+      "crop": [
+        0,
+        0,
+        200,
+        55
+      ],
+      "size": [
+        400,
+        110
+      ],
+      "restorationSource": "assets/clients/24/logo/display.webp",
+      "restorationSourceSha256": "dc60d7d9bde7de8656405736164fcec30ac67acb7ddfad1c49a3ee92e9dd7f6a",
+      "restorationSourceSize": [
+        200,
+        55
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 65,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 25,
+      "original": "assets/clients/25/logo/8bbbcc3ed8f472bb9b5b.png",
+      "display": "assets/clients/25/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "8c60cc8948a8ffa1e6220e8ce8da1662663fb5ff5bac3f16322658e4cd181969",
+      "size": [
+        300,
+        136
+      ],
+      "restorationSource": "assets/clients/25/logo/8bbbcc3ed8f472bb9b5b.png",
+      "restorationSourceSha256": "8bbbcc3ed8f472bb9b5b3d899915041080bbedbd6d6688cc1a7aaef2005a9003",
+      "restorationSourceSize": [
+        150,
+        68
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 70,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 26,
+      "original": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
+      "display": "assets/clients/26/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "3e3604ccb7f4f511222866f23f226738ffa0803de6ba13cfdd86265cd4526445",
+      "size": [
+        270,
+        160
+      ],
+      "restorationSource": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
+      "restorationSourceSha256": "ed3df38d98fb5d7b2f73615a3220703a162e4093a9f2d878821743a69488f813",
+      "restorationSourceSize": [
+        135,
+        80
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 65,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 27,
+      "original": "assets/clients/27/logo/66ae9de5f08c0e630a55.png",
+      "display": "assets/clients/27/logo/current-brand.svg",
+      "previousDisplay": "assets/clients/27/logo/aeroflot-nord-owner-full.webp",
+      "status": "current-brand-source-verified",
+      "sha256": "93ac90ed1cf50729b6a242bdf5d70566931385e70627ecfde3a9c0f43d801617",
+      "size": [
+        408,
+        167
+      ],
+      "sourceUrl": "https://cdn.flysmartavia.com/smart-data/public/site/content/images/info/about/sa-logo.svg",
+      "sourceArtifact": 16627983602,
+      "note": "Official downloadable light-background logo, gradient wordmark and geometric bird. Exact bytes.",
+      "previousAudit": {
+        "number": 27,
+        "original": "assets/clients/27/logo/66ae9de5f08c0e630a55.png",
+        "display": "assets/clients/27/logo/aeroflot-nord-owner-full.webp",
+        "status": "owner-reference-original-resolution",
+        "reference": "Owner-provided image(3).webp, original 350×76 bytes preserved; historical wordmark corroborated by original letter.",
+        "sha256": "afa76d62cbb571a6f844e1ef4452ad6a6d5063f29f8a93d00c3fbc7effd0582a",
+        "size": [
+          350,
+          76
+        ],
+        "previousDisplay": "assets/clients/27/logo/aeroflot-nord-owner.webp"
+      }
+    },
+    {
+      "number": 28,
+      "original": "assets/clients/28/logo/9695b2c8a2ed0d82de91.jpg",
+      "display": "assets/clients/28/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "a6c5563bda8324afe96957f7d1e53d84b45001ae2db800fb63d7665c7640f4e6",
+      "crop": [
+        3,
+        0,
+        148,
+        56
+      ],
+      "size": [
+        290,
+        112
+      ],
+      "restorationSource": "assets/clients/28/logo/display.webp",
+      "restorationSourceSha256": "0cd907991134dfb48ecbd42005f14d23cbe25970344427d82f32c1212d63b443",
+      "restorationSourceSize": [
+        145,
+        56
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 70,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 29,
+      "original": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
+      "display": "assets/clients/29/logo/current-brand.svg",
+      "previousDisplay": "assets/clients/29/logo/aig-historical.svg",
+      "status": "current-brand-source-verified",
+      "sha256": "17f07ed34da4a2edfd05a247ca824ee08c9cd3d8eb1ab7218e5d010cde21999f",
+      "size": [
+        734,
+        215
+      ],
+      "sourceUrl": "https://infullbroker.ru/upload/banks_291_80f93672-d63a-4acc-a1cb-f05868d6afa9.svg",
+      "sourceArtifact": 16628929123,
+      "note": "Actual Cyrillic boxed navy/orange vector from exact insurer broker; corroborated by Latin mark on Finuslugi. Official site TLS error persists; no bypass.",
+      "previousAudit": {
+        "number": 29,
+        "original": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
+        "display": "assets/clients/29/logo/aig-historical.svg",
+        "status": "historical-vector-source-verified",
+        "sha256": "69bea245248331a03607f529dd739ea55d78d829e2228d8640ec2787f5bbd416",
+        "size": [
+          800,
+          395
+        ],
+        "reference": "https://commons.wikimedia.org/wiki/File:AIG_wordmark.svg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AIG_wordmark.svg",
+        "sourceArtifact": 16624032589,
+        "note": "Reviewed against MDIS historical blue field and white serif letters; source variant has slightly different blue fill. Original retained. Git blob matches downloaded SVG exactly."
+      },
+      "ownerLogoReference": {
+        "date": "2026-12-12",
+        "number": 29,
+        "name": "image(7).webp",
+        "size": [
+          591,
+          591
+        ],
+        "sha256": "f475c38e7f994e148ebb5aa303eff3af8a579ae037ae7b8e743e4f767e7d1c9f",
+        "decision": "Owner reference visually confirms existing Cyrillic navy rectangular border, orange square; retain vector from broker rather than square padded raster."
+      }
+    },
+    {
+      "number": 30,
+      "original": "assets/clients/30/logo/6ec02192d2d7febaaf30.jpg",
+      "display": "assets/clients/30/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "beba816bdea6ada2b4b056b479d42c927b458d2d20f57b55d4bd5defe95835a7",
+      "size": [
+        300,
+        222
+      ],
+      "restorationSource": "assets/clients/30/logo/6ec02192d2d7febaaf30.jpg",
+      "restorationSourceSha256": "6ec02192d2d7febaaf30a4b6019285922729ab3578c786545097a017b79b4b4b",
+      "restorationSourceSize": [
+        150,
+        111
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 55,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+    },
+    {
+      "number": 31,
+      "original": "assets/clients/31/logo/6aece8cfe539ea65d793.jpg",
+      "display": "assets/clients/31/logo/6aece8cfe539ea65d793.jpg",
+      "status": "original-visually-reviewed"
+    }
+  ]
+}
