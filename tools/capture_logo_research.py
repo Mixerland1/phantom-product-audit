@@ -38,6 +38,32 @@ def process(c):
     n=c["number"];folder=OUT/f"{n:02d}"/c.get("id","historical");folder.mkdir(parents=True,exist_ok=True)
     out={"number":n,"id":c.get("id","historical"),"phase":c.get("phase","historical"),"source":c["source"],"note":c["note"],"candidates":[]}
     try:
+        if c["kind"]=="positive-raster":
+            src=ROOT/logos[n-1]["original"]
+            im=Image.open(src).convert("RGB")
+            blue_pixels=[(r,g,b) for r,g,b in im.getdata() if b>r+35 and b>g+15]
+            assert len(blue_pixels)>im.width*im.height*0.25
+            from collections import Counter
+            bucket=Counter(tuple((v//8)*8 for v in pix) for pix in blue_pixels).most_common(1)[0][0]
+            colors=[pix for pix in blue_pixels if tuple((v//8)*8 for v in pix)==bucket]
+            blue=tuple(round(sum(p[i] for p in colors)/len(colors)) for i in range(3))
+            delta=tuple(255-v for v in blue);den=sum(v*v for v in delta)
+            # Original blue->white foreground coverage; map it onto white->same blue.
+            # Only crop if blue rectangle covers nearly the entire original.
+            mask=Image.new("L",im.size)
+            mask.putdata([255 if b>r+35 and b>g+15 else 0 for r,g,b in im.getdata()])
+            box=mask.getbbox();assert box and (box[2]-box[0])>=im.width*0.9 and (box[3]-box[1])>=im.height*0.9
+            positive=Image.new("RGB",im.size)
+            def swap(p):
+                t=max(0,min(1,sum((p[i]-blue[i])*delta[i] for i in range(3))/den))
+                if t<0.035:t=0
+                if t>0.965:t=1
+                return tuple(round(255-t*d) for d in delta)
+            positive.putdata([swap(p) for p in im.getdata()])
+            positive=positive.crop(box)
+            asset=folder/f"{n:02d}-positive.png";positive.save(asset)
+            out["candidates"].append({"file":str(asset.relative_to(OUT)),"preview":str(asset.relative_to(OUT)),"url":str(src.relative_to(ROOT)),"sha256":hashlib.sha256(asset.read_bytes()).hexdigest(),"size":list(positive.size),"sourceSha256":hashlib.sha256(src.read_bytes()).hexdigest(),"sourceSize":list(im.size),"blue":list(blue),"crop":list(box),"note":"Positive color mapping from original pixels, no native resolution gain."})
+            print("LOGO_SOURCE "+json.dumps(out,ensure_ascii=False),flush=True);return out
         raw,final=fetch(c["url"],c.get("maxBytes",12*1024*1024 if c["kind"] in {"pdf","pdf-crop","pdf-page"} else 3*1024*1024))
         if c["kind"] in {"svg","image"}:
             out["candidates"].append(save_candidate(n,"source",final,raw,folder))

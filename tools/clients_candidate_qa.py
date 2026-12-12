@@ -51,7 +51,10 @@ try:
             assert page.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="requisites.html"
             assert page.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="reviews.html"
             row_count=page.locator(".client-card").evaluate_all("els=>els.filter(e=>Math.abs(e.getBoundingClientRect().top-els[0].getBoundingClientRect().top)<2).length")
-            assert row_count==(6 if width>1080 else 4 if width>650 else 2),row_count
+            assert row_count==(5 if width>1080 else 4 if width>650 else 2),row_count
+            if len(public)==25 and width>650:
+                rows=page.locator(".client-card").evaluate_all("""els=>{const rows=[];for(const e of els){const y=e.getBoundingClientRect().top;let r=rows.find(r=>Math.abs(r.y-y)<2);if(!r){r={y,n:0};rows.push(r)}r.n++}return rows.map(r=>r.n)}""")
+                assert rows==([5]*5 if width>1080 else [4]*5+[3,2]),rows
             for c,s,l in zip(cards,sites,logos):
                 if c["number"] not in public_set:continue
                 card=page.locator(f'#client-{c["number"]:02d}');logo=card.locator("img")

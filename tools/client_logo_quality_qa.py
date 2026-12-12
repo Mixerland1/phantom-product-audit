@@ -51,7 +51,7 @@ try:
         tile.hover()
         page.wait_for_function("()=>document.querySelector('#client-01 img').getAnimations().length===1")
         timing=img.evaluate("e=>{const a=e.getAnimations()[0];return {duration:a.effect.getTiming().duration,iterations:a.effect.getTiming().iterations,keyframes:a.effect.getKeyframes().map(k=>k.transform)}}")
-        assert timing=={"duration":840,"iterations":1,"keyframes":["rotateY(0deg)","rotateY(360deg)"]},timing
+        assert timing=={"duration":1680,"iterations":1,"keyframes":["rotateY(0deg)","rotateY(360deg)"]},timing
         page.mouse.move(0,0)
         assert img.evaluate("e=>e.getAnimations().length")==1, "Mouse leave must not cancel"
         tile.hover()
@@ -61,7 +61,7 @@ try:
         page.wait_for_function("()=>document.querySelector('#client-01 img').getAnimations().length===0")
         assert img.evaluate("e=>getComputedStyle(e).transform")== "none"
         # Holding pointer must not restart. Explicit new mouse entry must restart.
-        page.wait_for_timeout(900)
+        page.wait_for_timeout(1740)
         assert img.evaluate("e=>e.getAnimations().length")==0
         page.mouse.move(0,0);tile.hover()
         page.wait_for_function("()=>document.querySelector('#client-01 img').getAnimations().length===1")

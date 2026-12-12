@@ -12,7 +12,7 @@
       if(event.pointerType !== 'mouse' || !allowed() || active.has(logo)) return;
       const animation = logo.animate(
         [{transform:'rotateY(0deg)'},{transform:'rotateY(360deg)'}],
-        {duration:840,easing:'cubic-bezier(.36,.03,.24,1)',iterations:1,fill:'none'}
+        {duration:1680,easing:'cubic-bezier(.36,.03,.24,1)',iterations:1,fill:'none'}
       );
       active.set(logo,animation);
       const release=()=>{if(active.get(logo)===animation)active.delete(logo);};
