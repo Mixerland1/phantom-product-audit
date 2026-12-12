@@ -7,6 +7,7 @@ on:
       - 'reviews.html'
       - 'docs/page-audits/clients/website-audit.json'
       - 'docs/page-audits/clients/logo-audit.json'
+      - 'docs/page-audits/clients/review-duplicates.json'
       - 'assets/clients/**'
       - 'assets/clients-viewer.js'
       - 'assets/clients-logo-motion.js'

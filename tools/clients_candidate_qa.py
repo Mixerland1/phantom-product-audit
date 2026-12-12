@@ -11,6 +11,11 @@ sites=json.loads((base/"website-audit.json").read_text())["cards"]
 logos=json.loads((base/"logo-audit.json").read_text())["cards"]
 assert len(cards)==len(sites)==len(logos)==31
 assert sum(len(c["documents"]) for c in cards)==42
+aliases=json.loads((base/"review-duplicates.json").read_text())["aliases"]
+assert len(aliases)==6
+for pair in aliases:
+    assert (ROOT/pair["display"]).is_file()
+    assert hashlib.sha256((ROOT/pair["duplicate"]).read_bytes()).hexdigest()==pair["sourceSha256"]
 for c in cards:
     for asset in [c["logo"],*c["documents"]]:
         data=(ROOT/asset["path"]).read_bytes();assert len(data)==asset["bytes"] and hashlib.sha256(data).hexdigest()==asset["sha256"]
@@ -51,13 +56,14 @@ try:
             page.screenshot(path=str(OUT/f"clients-{width}-{theme}.png"),full_page=True)
             page.goto(url+"/reviews.html",wait_until="load")
             assert page.locator(".client-materials").count()==35
-            assert page.locator(".client-document-links a").count()==48
+            assert page.locator(".client-document-links a").count()==42
             assert page.locator(".site-consultation").count()==0
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             viewer=page.locator(".client-viewer")
             assert viewer.locator("img").count()==0
             assert page.evaluate("""() => [...document.images].filter(i => i.complete && i.naturalWidth === 0 && new URL(i.src).origin === location.origin).length === 0""")
-            expected={d["path"] for c in cards for d in c["documents"]}
+            expected={d["path"] for c in cards for d in c["documents"]}-{p["duplicate"] for p in aliases}
+            assert set(page.locator('.client-document-links a[href^="assets/reviews/"]').evaluate_all("es=>es.map(e=>e.getAttribute('href'))"))=={p["display"] for p in aliases}
             actual=set(page.locator('.client-document-links a[href^="assets/clients/"]').evaluate_all("es=>es.map(e=>e.getAttribute('href'))"))
             assert expected==actual
             for card in page.locator(".review-card").all():
@@ -92,11 +98,11 @@ try:
                     assert not viewer.is_visible() and viewer.locator("img").count()==0
             page.evaluate("window.scrollTo(0,0)")
             page.screenshot(path=str(OUT/f"reviews-{width}-{theme}.png"),full_page=True)
-            print(f"COMPANY_CATALOG_PASS {width} {theme} 31 logos and 48 source image views",flush=True);page.close()
+            print(f"COMPANY_CATALOG_PASS {width} {theme} 31 logos and 42 distinct document views",flush=True);page.close()
         page=browser.new_page(java_script_enabled=False);page.goto(url+"/reviews.html")
         assert page.locator(".client-materials").count()==35
         page.locator(".client-materials summary").first.click()
         assert page.locator(".client-document-links a:visible").count()==1
         page.close();browser.close()
-    print("COMPANY_CATALOG_QA PASS 6 modes, 186 logo decodes, 288 source image views, native fallback",flush=True)
+    print("COMPANY_CATALOG_QA PASS 6 modes, 186 logo decodes, 252 distinct document views, native fallback",flush=True)
 finally:server.shutdown()

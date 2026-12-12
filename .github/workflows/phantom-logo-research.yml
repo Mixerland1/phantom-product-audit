@@ -1,0 +1,30 @@
+name: Phantom authentic logo source research
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'tools/capture_logo_research.py'
+      - 'docs/page-audits/clients/logo-source-research.json'
+      - '.github/workflows/phantom-logo-research.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pillow beautifulsoup4 cairosvg pymupdf
+      - run: python tools/capture_logo_research.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: authentic-logo-candidates
+          path: qa-artifacts/logo-source-research/
+          if-no-files-found: warn
