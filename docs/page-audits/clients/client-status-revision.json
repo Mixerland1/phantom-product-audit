@@ -8,26 +8,43 @@
       "originalName": "АО \"Хабаровский аэропорт\"",
       "status": "keep",
       "currentName": "АО «Хабаровский аэропорт»",
-      "reason": "Official current airport and 04.12.2026 tax financial resource.",
+      "reason": "Official current airport and 04.12.2026 tax financial resource. Official Russian yellow sunrise mark; native resolution 1200×830; transparent margin only cropped to 712×412, exact RGBA pixels retained. Full original preserved separately.",
       "evidence": [
         "https://bo.nalog.gov.ru/organizations-card/1392523",
-        "https://khvaero.ru/airport/"
+        "https://khvaero.ru/airport/",
+        "https://khv.aero/airport/mass-media/logo/logotipy/"
       ],
       "public": true,
       "sourceDocuments": [],
       "sourcePage": "https://mdis.ru/about/clients/ao-khabarovskiy-aeroport/",
       "originalLogo": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "logoEvidence": {
+        "path": "assets/clients/01/logo/refined-brand.png",
+        "source": "https://khv.aero/upload/iblock/2fe/2fe972318aad750f4caf4a12aad40d0d.png",
+        "sha256": "f5e3c2d60fb99e64830034bb94e6dc741d3ff149b40e4a9c5f653cea68b61c26",
+        "sourceSha256": "bb2d06b298e66e9a64cb2f6bba728a4261c2132264b87a3f551b01e827dc9e7b",
+        "artifact": 16635838818,
+        "sourceAsset": "assets/clients/01/logo/refinement-source.png",
+        "crop": [
+          275,
+          209,
+          987,
+          621
+        ],
+        "cropPixelSha256": "e14952c4948599796601fb364e549caefad2de402a4a5dcbb0e430d87367bd71"
+      }
     },
     {
       "number": 2,
       "originalName": "ООО Айтуби",
       "status": "keep",
       "currentName": "ООО «Айтуби»",
-      "reason": "INN 7729663658; active as of 28.09.2026; original letter seal and official domain.",
+      "reason": "INN 7729663658; active as of 28.09.2026; original letter seal and official domain. Exact orange gradient vector of i2b from official partner profile (same company name, domain and contacts). Path/rect/gradient only, internal fragment reference; viewBox 400×280. No image redraw or raster enlargement.",
       "evidence": [
         "https://check.tochka.com/company/1107746742938/",
-        "https://it2bsns.ru/o-kompanii/"
+        "https://it2bsns.ru/o-kompanii/",
+        "https://www.rutoken.ru/partners/business/it2bsns.html"
       ],
       "public": true,
       "sourceDocuments": [
@@ -35,7 +52,14 @@
       ],
       "sourcePage": "https://mdis.ru/about/clients/ooo-aytubi/",
       "originalLogo": "assets/clients/02/logo/d1bd7022bddda28f2bcb.jpg",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "logoEvidence": {
+        "path": "assets/clients/02/logo/refined-brand.svg",
+        "source": "https://www.rutoken.ru/resource/partners/it2bsns.svg",
+        "sha256": "89faeb02f64a37cee759f8e0670f69fb45945febdafbf397eb4c95b5b0e108bc",
+        "sourceSha256": "89faeb02f64a37cee759f8e0670f69fb45945febdafbf397eb4c95b5b0e108bc",
+        "artifact": 16635838818
+      }
     },
     {
       "number": 3,
@@ -563,9 +587,10 @@
       "originalName": "Газпром-Сыктывкар",
       "status": "keep",
       "currentName": "Газпром газораспределение Сыктывкар",
-      "reason": "Exact operating entity INN 1101300468, current requisites; updated label.",
+      "reason": "Exact operating entity INN 1101300468, current requisites; updated label. Official positive blue-on-white lockup of the exact Syktyvkar company. Blue sign and lettering with authentic small inverted subline; no artificial inversion. Native 448×257, better than old 135×80.",
       "evidence": [
-        "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/about/requisites/"
+        "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/about/requisites/",
+        "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/"
       ],
       "public": true,
       "sourceDocuments": [
@@ -573,7 +598,14 @@
       ],
       "sourcePage": "https://mdis.ru/about/clients/gazprom-syktyvkar/",
       "originalLogo": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "logoEvidence": {
+        "path": "assets/clients/26/logo/refined-brand.jpg",
+        "source": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/bitrix/templates/komigaz/images/gaz-logo.jpg",
+        "sha256": "75825ba4ae79c11e9e37d2dc0776bd10d0974a4061e64cebdb3e3e0207960dad",
+        "sourceSha256": "75825ba4ae79c11e9e37d2dc0776bd10d0974a4061e64cebdb3e3e0207960dad",
+        "artifact": 16635838818
+      }
     },
     {
       "number": 27,
@@ -869,6 +901,39 @@
             540
           ],
           "source": "https://thumb.wikimedia.org/wikipedia/ru/thumb/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg/3840px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "note": "Owner visual refinement: improved original logos 01/02/26, no catalogue membership change",
+      "changes": [
+        {
+          "number": 1,
+          "asset": "assets/clients/01/logo/refined-brand.png",
+          "sha256": "f5e3c2d60fb99e64830034bb94e6dc741d3ff149b40e4a9c5f653cea68b61c26",
+          "size": [
+            712,
+            412
+          ]
+        },
+        {
+          "number": 2,
+          "asset": "assets/clients/02/logo/refined-brand.svg",
+          "sha256": "89faeb02f64a37cee759f8e0670f69fb45945febdafbf397eb4c95b5b0e108bc",
+          "size": [
+            400,
+            280
+          ]
+        },
+        {
+          "number": 26,
+          "asset": "assets/clients/26/logo/refined-brand.jpg",
+          "sha256": "75825ba4ae79c11e9e37d2dc0776bd10d0974a4061e64cebdb3e3e0207960dad",
+          "size": [
+            448,
+            257
+          ]
         }
       ]
     }

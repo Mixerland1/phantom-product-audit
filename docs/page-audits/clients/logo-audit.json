@@ -5,25 +5,75 @@
     {
       "number": 1,
       "original": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
-      "display": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/01/logo/refined-brand.png",
+      "previousDisplay": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
+      "sha256": "f5e3c2d60fb99e64830034bb94e6dc741d3ff149b40e4a9c5f653cea68b61c26",
+      "size": [
+        712,
+        412
+      ],
+      "status": "authentic-higher-quality-source-verified",
+      "sourceUrl": "https://khv.aero/upload/iblock/2fe/2fe972318aad750f4caf4a12aad40d0d.png",
+      "sourcePage": "https://khv.aero/airport/mass-media/logo/logotipy/",
+      "sourceSha256": "bb2d06b298e66e9a64cb2f6bba728a4261c2132264b87a3f551b01e827dc9e7b",
+      "sourceSize": [
+        1200,
+        830
+      ],
+      "sourceArtifact": 16635838818,
+      "note": "Official Russian yellow sunrise mark; native resolution 1200×830; transparent margin only cropped to 712×412, exact RGBA pixels retained. Full original preserved separately.",
+      "sourceAsset": "assets/clients/01/logo/refinement-source.png",
+      "crop": [
+        275,
+        209,
+        987,
+        621
+      ],
+      "cropPixelSha256": "e14952c4948599796601fb364e549caefad2de402a4a5dcbb0e430d87367bd71",
+      "previousAudit": {
+        "number": 1,
+        "original": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
+        "display": "assets/clients/01/logo/9422fb4aaa68e8404b54.jpg",
+        "status": "original-visually-reviewed"
+      }
     },
     {
       "number": 2,
       "original": "assets/clients/02/logo/d1bd7022bddda28f2bcb.jpg",
-      "display": "assets/clients/02/logo/display.webp",
-      "status": "edge-connected-paper-cleanup-and-crop",
-      "sha256": "de2ebd70829a8c2af377ac668782d42cc6ac82c86348b1edc595b3296c262b1f",
-      "crop": [
-        13,
-        0,
-        167,
-        104
-      ],
+      "display": "assets/clients/02/logo/refined-brand.svg",
+      "previousDisplay": "assets/clients/02/logo/display.webp",
+      "sha256": "89faeb02f64a37cee759f8e0670f69fb45945febdafbf397eb4c95b5b0e108bc",
       "size": [
-        154,
-        104
-      ]
+        400,
+        280
+      ],
+      "status": "authentic-higher-quality-source-verified",
+      "sourceUrl": "https://www.rutoken.ru/resource/partners/it2bsns.svg",
+      "sourcePage": "https://www.rutoken.ru/partners/business/it2bsns.html",
+      "sourceSha256": "89faeb02f64a37cee759f8e0670f69fb45945febdafbf397eb4c95b5b0e108bc",
+      "sourceSize": [
+        400,
+        280
+      ],
+      "sourceArtifact": 16635838818,
+      "note": "Exact orange gradient vector of i2b from official partner profile (same company name, domain and contacts). Path/rect/gradient only, internal fragment reference; viewBox 400×280. No image redraw or raster enlargement.",
+      "previousAudit": {
+        "number": 2,
+        "original": "assets/clients/02/logo/d1bd7022bddda28f2bcb.jpg",
+        "display": "assets/clients/02/logo/display.webp",
+        "status": "edge-connected-paper-cleanup-and-crop",
+        "sha256": "de2ebd70829a8c2af377ac668782d42cc6ac82c86348b1edc595b3296c262b1f",
+        "crop": [
+          13,
+          0,
+          167,
+          104
+        ],
+        "size": [
+          154,
+          104
+        ]
+      }
     },
     {
       "number": 3,
@@ -730,27 +780,48 @@
     {
       "number": 26,
       "original": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
-      "display": "assets/clients/26/logo/display-restored.webp",
-      "status": "conservative-raster-display-restoration",
-      "sha256": "3e3604ccb7f4f511222866f23f226738ffa0803de6ba13cfdd86265cd4526445",
+      "display": "assets/clients/26/logo/refined-brand.jpg",
+      "previousDisplay": "assets/clients/26/logo/display-restored.webp",
+      "sha256": "75825ba4ae79c11e9e37d2dc0776bd10d0974a4061e64cebdb3e3e0207960dad",
       "size": [
-        270,
-        160
+        448,
+        257
       ],
-      "restorationSource": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
-      "restorationSourceSha256": "ed3df38d98fb5d7b2f73615a3220703a162e4093a9f2d878821743a69488f813",
-      "restorationSourceSize": [
-        135,
-        80
+      "status": "authentic-higher-quality-source-verified",
+      "sourceUrl": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/bitrix/templates/komigaz/images/gaz-logo.jpg",
+      "sourcePage": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/",
+      "sourceSha256": "75825ba4ae79c11e9e37d2dc0776bd10d0974a4061e64cebdb3e3e0207960dad",
+      "sourceSize": [
+        448,
+        257
       ],
-      "restorationMethod": {
-        "scale": 2,
-        "resampling": "Lanczos",
-        "unsharpRadius": 1.25,
-        "percent": 65,
-        "threshold": 3
-      },
-      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      "sourceArtifact": 16635838818,
+      "note": "Official positive blue-on-white lockup of the exact Syktyvkar company. Blue sign and lettering with authentic small inverted subline; no artificial inversion. Native 448×257, better than old 135×80.",
+      "previousAudit": {
+        "number": 26,
+        "original": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
+        "display": "assets/clients/26/logo/display-restored.webp",
+        "status": "conservative-raster-display-restoration",
+        "sha256": "3e3604ccb7f4f511222866f23f226738ffa0803de6ba13cfdd86265cd4526445",
+        "size": [
+          270,
+          160
+        ],
+        "restorationSource": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
+        "restorationSourceSha256": "ed3df38d98fb5d7b2f73615a3220703a162e4093a9f2d878821743a69488f813",
+        "restorationSourceSize": [
+          135,
+          80
+        ],
+        "restorationMethod": {
+          "scale": 2,
+          "resampling": "Lanczos",
+          "unsharpRadius": 1.25,
+          "percent": 65,
+          "threshold": 3
+        },
+        "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      }
     },
     {
       "number": 27,
