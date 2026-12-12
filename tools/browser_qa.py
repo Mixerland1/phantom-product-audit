@@ -947,8 +947,10 @@ def inspect_nav(page, filename: str, width: int):
     if filename == "reviews.html":
         require(page.locator('a[href^="assets/reviews/"]').count() == 6,
                 "Six local customer letter scans missing")
-        require(page.locator('.client-document-links a[href^="assets/clients/"]').count() == 36, "36 additional original client letters must be in Reviews after verified duplicate removal")
+        require(page.locator('.review-letter[href^="assets/clients/"]').count() == 36, "36 additional original client letters must be in Reviews after verified duplicate removal")
         require(page.locator(".client-viewer").count() == 1, "Reviews must use the tested document viewer")
+        require(page.locator(".review-letter img").count() == 42, "All 42 original letters must be shown directly")
+        require(page.locator("main .client-materials, main .review-thumb").count() == 0, "Obsolete collapsed letter galleries")
     if filename == "articles.html":
         cards = page.locator("#updates .news-grid > article.news-card")
         require(cards.count() == 17, "All 17 original articles must be listed")
