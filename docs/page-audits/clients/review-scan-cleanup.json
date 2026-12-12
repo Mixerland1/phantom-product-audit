@@ -211,7 +211,7 @@
       "original": "assets/clients/02/detail-assets/a194f3bc115632970707.png",
       "original_sha256": "a194f3bc1156329707072188cbdb9931ca9a6d04f7c7f4c6a17135b29ddadd21",
       "display": "assets/reviews/clean/review-client-02.webp",
-      "display_sha256": "fd47dc238f2f87c04efd15820a8d1aa8276d8681fc58e4909aa4961e2f1f3a40",
+      "display_sha256": "c6148b5e10a85fd9c5af2b151cd524c522fb1ca03b605e1f3324ead37a848341",
       "source_size": [
         635,
         900
@@ -347,7 +347,7 @@
       "original": "assets/clients/07/detail-assets/a60179e6987aabc62f3d.png",
       "original_sha256": "a60179e6987aabc62f3d16244a684f63e14d91b2241460bf45521aa97849f083",
       "display": "assets/reviews/clean/review-client-07.webp",
-      "display_sha256": "d91a3f56b5d74c3cf84d1cc69fadc7c96111c07dbc577a4089235727c2c37da4",
+      "display_sha256": "fc617ae7a846b485f7e822c8c22904c6ece1e0c497a4c6a2780185c5bbe7e84f",
       "source_size": [
         723,
         1024
@@ -619,7 +619,7 @@
       "original": "assets/clients/11/detail-assets/7e631bb04e6365f8f7fb.png",
       "original_sha256": "7e631bb04e6365f8f7fbaad8c957e1e25c149c053fe2480850459ea8187a0041",
       "display": "assets/reviews/clean/review-client-11-document-5.webp",
-      "display_sha256": "43265401d12450f4126de762c98c4ce9fc14e7496b6a74d78cfc9713ee505cb7",
+      "display_sha256": "77bc3b6588e22170cedb9d6eacd668acf0aec25a3557711b782b6e6b83cf881f",
       "source_size": [
         849,
         1200
@@ -653,7 +653,7 @@
       "original": "assets/clients/11/detail-assets/ecc90fed2fb4b60912dc.png",
       "original_sha256": "ecc90fed2fb4b60912dce8eefc2fbdba0573d90e8e77f45bb6752d2abe3842b5",
       "display": "assets/reviews/clean/review-client-11-document-6.webp",
-      "display_sha256": "45759c025bda1f43cc966539b3cf510ddb91df6a1270d54d28abf55cdd4cb532",
+      "display_sha256": "f12d6c994b16a0a35253c1778eabba4cea126f6704d86b740c40924ff6417c05",
       "source_size": [
         849,
         1200
@@ -687,7 +687,7 @@
       "original": "assets/clients/12/detail-assets/8bd48a4ad7cb9e123250.png",
       "original_sha256": "8bd48a4ad7cb9e1232502c2468820901b9e84f9846b2f0ea257f8e4543fbab43",
       "display": "assets/reviews/clean/review-client-12.webp",
-      "display_sha256": "4b42228692f56272e3b1a8d7b775a4072b14e3387f6fc7cf74e244b5efd84b91",
+      "display_sha256": "15d06ede0311c17f7da75038132b359fda6362befa0bb9f8a6f46f6b13c0460e",
       "source_size": [
         594,
         840
@@ -789,7 +789,7 @@
       "original": "assets/clients/14/detail-assets/66a67fa3ebdf4f861085.png",
       "original_sha256": "66a67fa3ebdf4f8610853d9b09114eda76aded8a8871957052242b2597da8d9d",
       "display": "assets/reviews/clean/review-client-14.webp",
-      "display_sha256": "a2c6694875d7cfda16ee97c780aa9683d3eb13947e1930a7ed932257ab9953de",
+      "display_sha256": "c1f28d4c76e5bed17e51630794bdb123c15f350ccca936f444d49e621fe5edd9",
       "source_size": [
         988,
         1400
@@ -810,9 +810,9 @@
         252.0
       ],
       "paper_rgb_after": [
-        249.0,
-        249.0,
-        250.0
+        251.0,
+        251.0,
+        251.0
       ],
       "tone": "local",
       "gamma": 1.04,
@@ -891,7 +891,7 @@
       "original": "assets/clients/17/detail-assets/3f84811bf8ca60d36f30.png",
       "original_sha256": "3f84811bf8ca60d36f308386cdd4a7315ff9cc97b54939d1f1fa0d413bdc3cbe",
       "display": "assets/reviews/clean/review-client-17.webp",
-      "display_sha256": "9638271e7923806e54890b1df06d93315745c96ceb00c3e847ea5e4dfff29cef",
+      "display_sha256": "e8d5659db30378cf2cafbcd3f5539303cd9826f95f939977b0685cf51ce861a6",
       "source_size": [
         1004,
         1400
@@ -959,7 +959,7 @@
       "original": "assets/clients/18/detail-assets/7aeb03907b56b75c6469.jpg",
       "original_sha256": "7aeb03907b56b75c64695b681152f42e90b234d3554620371c80ce07b6f12810",
       "display": "assets/reviews/clean/review-client-18.webp",
-      "display_sha256": "45d03b2174d5966ce54ea6277552217622483f2630d4be9cdb218721a3622913",
+      "display_sha256": "d7707c58a569e77f2f3672f74989e4b688b3d53d76960c789b2f2572400f9963",
       "source_size": [
         566,
         800
@@ -1095,7 +1095,7 @@
       "original": "assets/clients/22/detail-assets/956a3377cfdd5e162943.jpg",
       "original_sha256": "956a3377cfdd5e162943caa30be7a5acdb12d46db83058db2488e8df0cc7fbcb",
       "display": "assets/reviews/clean/review-client-22.webp",
-      "display_sha256": "6f6a2a27067bba0e5b609856b7a2d1fc98da8b9fafab25e821abf97115ed3afe",
+      "display_sha256": "7168e70e6be28e951499b3c50e7bacfbc5c9c08e9047dab004a491081d908fa6",
       "source_size": [
         566,
         800
@@ -1265,20 +1265,20 @@
       "original": "assets/clients/27/detail-assets/695013fbd06e4751c3d8.jpg",
       "original_sha256": "695013fbd06e4751c3d86e9fd7e294a3698c673a446e8f5511ff254550bd5d2f",
       "display": "assets/reviews/clean/review-client-27.webp",
-      "display_sha256": "95399f15453e4e4ee6d0e950cdc629761995420744e0e337ae78060216c1621a",
+      "display_sha256": "227b70976cc54f69f5b3f342e38da921d6c2b82f30e6acf92065d721a94651c3",
       "source_size": [
         566,
         800
       ],
       "display_size": [
         566,
-        777
+        754
       ],
       "crop_ltrb": [
         0,
         0,
         0,
-        23
+        46
       ],
       "paper_rgb_before": [
         255.0,
@@ -1401,7 +1401,7 @@
       "original": "assets/clients/31/detail-assets/ed23673c7f3baa4788cb.jpg",
       "original_sha256": "ed23673c7f3baa4788cb11952de1c9a98b69e0079e8ad91187b412f86951286f",
       "display": "assets/reviews/clean/review-client-31.webp",
-      "display_sha256": "7943a6d4588d67c4568e18d1177e59281ea3aaec016884b64bae6fcb9da771ba",
+      "display_sha256": "eea3e25e6d3e8c355c9a0f11f8c3fb6110ed6264bcf92d4d900ce7ca87d85104",
       "source_size": [
         566,
         800
