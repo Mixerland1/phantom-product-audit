@@ -129,7 +129,7 @@
       "source": "https://www.rosseti.ru/",
       "note": "Parent group current identity, not a subsidiary mark; may return security challenge.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "No candidates."
     },
     {
       "number": 11,
@@ -139,7 +139,7 @@
       "source": "https://ar23.rosseti.ru/ru/",
       "note": "Official post-consolidation 2023 report. Inspect standalone parent mark; reject white-on-transparent versions for white tile.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "SVG size undefined."
     },
     {
       "number": 14,
@@ -149,7 +149,7 @@
       "source": "https://sbercib.ru/",
       "note": "Current SberCIB brand; compare official header and 2022 vector.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "Approved exact header SVG inline-1; other SVGs are UI icons."
     },
     {
       "number": 14,
@@ -159,7 +159,7 @@
       "source": "https://commons.wikimedia.org/wiki/File:Sberbank_CIB_logo.svg",
       "note": "Previously rejected only because historical identity was required. Now modern identity is intended; compare against current official website.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "Not selected; official header mark preferred over older green vector."
     },
     {
       "number": 20,
@@ -169,7 +169,7 @@
       "source": "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514",
       "note": "Exact life insurer, not PАО СК Росгосстрах; official endpoint may be inaccessible.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "Connection closed."
     },
     {
       "number": 20,
@@ -179,7 +179,7 @@
       "source": "https://aszh.ru/member-association/full-members/",
       "note": "Association of life insurers member listing; visible red wordmark, transparent padding; check actual ink dimensions; fallback only.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "Deferred: small ink bounds; red variant differs from broker."
     },
     {
       "number": 20,
@@ -189,7 +189,7 @@
       "source": "https://www.infullbroker.ru/companies/rosgosstrakh-zhizn/documents/",
       "note": "Secondary exact insurer logo vector; compare against association and official source.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "Deferred: embedded raster, gray/red variant differs from association."
     },
     {
       "number": 23,
@@ -199,7 +199,7 @@
       "source": "https://neelasprings.ru/",
       "note": "Current official delivery brand; inspect SVG and header images.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "Approved image-1, full-resolution official PNG; other assets unrelated."
     },
     {
       "number": 23,
@@ -209,7 +209,7 @@
       "source": "https://www.depotwpf.ru/portfolio/neela_springs_water/",
       "note": "Current official history, brand-design agency provides independent visual reference for 2022 localization.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "Same PNG confirmed; duplicates not imported."
     },
     {
       "number": 27,
@@ -219,7 +219,7 @@
       "source": "https://flysmartavia.com/about/logo/",
       "note": "Exact official downloadable logo for light background, not white variant.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "Approved exact downloadable SVG."
     },
     {
       "number": 29,
@@ -229,7 +229,7 @@
       "source": "https://gardiask.ru/about-us/istoriya-kompanii/",
       "note": "Official history and current logo; former AIG confirmed by CBR and NSSO.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "TLS verification failed."
     },
     {
       "number": 29,
@@ -239,8 +239,86 @@
       "source": "https://www.infullbroker.ru/companies/gardiya/",
       "note": "Secondary vector, exact OGRN 1047796329250; compare against official brand.",
       "phase": "current-brand",
-      "disposition": "Pending byte retrieval and visual approval"
+      "disposition": "404."
     }
   ],
-  "currentBrandPolicy": "Separate from historical candidates. No auto-promotion. Retrieve actual bytes, review visible marks and native density, check safe SVG and preserve historical sources; only then update catalogue and register."
+  "currentBrandPolicy": "Separate from historical candidates. No auto-promotion. Retrieve actual bytes, review visible marks and native density, check safe SVG and preserve historical sources; only then update catalogue and register.",
+  "currentBrandReview": {
+    "date": "2026-12-12",
+    "run": 49001671521,
+    "artifact": 16627983602,
+    "targets": 12,
+    "retrieved": 32,
+    "selected": [
+      {
+        "number": 14,
+        "file": "14/sbercib-main/14-inline-1.svg",
+        "sha256": "de0d449d8acaf5fbbe70e6254492c9829f8733f5a7314a7c999f30f619a1b6d2",
+        "size": [
+          139,
+          26
+        ],
+        "source": "https://sbercib.ru/",
+        "ext": "svg",
+        "note": "Official dark neutral header mark on white; genuine vector. Exact bytes, no redraw. Original SVG intrinsic 139×26."
+      },
+      {
+        "number": 23,
+        "file": "23/neela-main/23-image-1.png",
+        "sha256": "1fdb20247dda6fe7179c0acacef7e36512ab6d4e1341c71f6a25a3922ac7c152",
+        "size": [
+          2606,
+          1247
+        ],
+        "source": "https://static.tildacdn.com/tild3134-3465-4731-b935-373561393438/Neelasprings_main_lo.png",
+        "ext": "png",
+        "note": "Official site PNG with blue/orange kingfisher and NEELA SPRINGS lettering. Exact bytes."
+      },
+      {
+        "number": 27,
+        "file": "27/smartavia-official/27-source.svg",
+        "sha256": "93ac90ed1cf50729b6a242bdf5d70566931385e70627ecfde3a9c0f43d801617",
+        "size": [
+          408,
+          167
+        ],
+        "source": "https://cdn.flysmartavia.com/smart-data/public/site/content/images/info/about/sa-logo.svg",
+        "ext": "svg",
+        "note": "Official downloadable light-background logo, gradient wordmark and geometric bird. Exact bytes."
+      }
+    ],
+    "reviewed": "Actual preview pixels inspected locally. RGSL association mark red, effective ink 226×18; broker SVG embeds a raster in grey/red, not genuine vector. Do not select until current variant is confirmed. Rosseti annual report extraction undefined SVG size; official page no candidates. Gardia TLS error and broker direct 404. Keep TLS validation."
+  },
+  "followupCurrentSources": [
+    {
+      "number": 11,
+      "url": "https://www.rosseti-sz.ru/about/symbolics/",
+      "note": "Official 2023 group brandbook includes parent mark. Use only parent mark, not regional subsidiary."
+    },
+    {
+      "number": 11,
+      "url": "https://logo-teka.com/rosseti/",
+      "note": "Secondary vector candidate; compare parent branding with official group document."
+    },
+    {
+      "number": 29,
+      "url": "https://www.infullbroker.ru/companies/gardiya/",
+      "note": "Retrieve actual current logo via page DOM, not guessed path."
+    },
+    {
+      "number": 29,
+      "url": "https://finuslugi.ru/kompanija/chartis",
+      "note": "Current logo on financial marketplace; compare to company source."
+    },
+    {
+      "number": 29,
+      "url": "https://www.insur-info.ru/orgsandcomps/8147/",
+      "note": "Sector publication identifies license 3947 and current brand."
+    },
+    {
+      "number": 20,
+      "url": "https://aszh.ru/member-association/full-members/",
+      "note": "Look for full-size member asset, verify current color."
+    }
+  ]
 }
