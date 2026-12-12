@@ -304,10 +304,15 @@
     {
       "number": 27,
       "original": "assets/clients/27/logo/66ae9de5f08c0e630a55.png",
-      "display": "assets/clients/27/logo/aeroflot-nord-owner.webp",
-      "status": "owner-reference-replacement",
-      "reference": "Owner-provided image(3).webp, resized 260x56 WebP; historical wordmark corroborated by original letter.",
-      "sha256": "dc5b75a1f32d42a6066046a67ac7b2bbe1f8723160ec56192ea365de4ef4521a"
+      "display": "assets/clients/27/logo/aeroflot-nord-owner-full.webp",
+      "status": "owner-reference-original-resolution",
+      "reference": "Owner-provided image(3).webp, original 350×76 bytes preserved; historical wordmark corroborated by original letter.",
+      "sha256": "afa76d62cbb571a6f844e1ef4452ad6a6d5063f29f8a93d00c3fbc7effd0582a",
+      "size": [
+        350,
+        76
+      ],
+      "previousDisplay": "assets/clients/27/logo/aeroflot-nord-owner.webp"
     },
     {
       "number": 28,
