@@ -212,7 +212,7 @@
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
       },
-      "catalogueStatus": "keep",
+      "catalogueStatus": "current-brand-verified",
       "public": true
     },
     {
@@ -380,8 +380,8 @@
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
       },
-      "catalogueStatus": "rebrand",
-      "public": false
+      "catalogueStatus": "current-brand-verified",
+      "public": true
     },
     {
       "number": 21,
@@ -556,8 +556,8 @@
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
       },
-      "catalogueStatus": "rebrand",
-      "public": false
+      "catalogueStatus": "current-brand-verified",
+      "public": true
     },
     {
       "number": 30,

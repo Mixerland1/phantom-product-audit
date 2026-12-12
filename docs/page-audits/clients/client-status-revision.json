@@ -144,7 +144,7 @@
       "originalName": "ФСК Центр",
       "status": "keep",
       "currentName": "Россети – МЭС Центра",
-      "reason": "Действующий филиал ПАО «Россети» – МЭС Центра (историческая карточка ФСК Центр). Сохраняется отдельным заказчиком по решению владельца. Не путать с ПАО «Россети Центр». Филиал подтверждён официальным перечнем географии и закупкой 2026 года. Временно используется знак группы, требуется сверка фирменного блока филиала.",
+      "reason": "Действующий филиал ПАО «Россети» – МЭС Центра (историческая карточка ФСК Центр). Сохраняется отдельным заказчиком по решению владельца. Не путать с ПАО «Россети Центр». Филиал подтверждён официальным перечнем географии и закупкой 2026 года. Временно используется знак группы, требуется сверка фирменного блока филиала. Обновлён общий знак головной компании из официального брендбука; отдельная подпись филиала сохранена.",
       "evidence": [
         "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
         "https://www.rosseti.ru/company/",
@@ -158,14 +158,21 @@
       "sourcePage": "https://mdis.ru/about/clients/fsk-tsentr/",
       "originalLogo": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
       "lastStatusCheck": "2026-12-12",
-      "clientScope": "branch"
+      "clientScope": "branch",
+      "logoEvidence": {
+        "path": "assets/clients/11/logo/current-brand.png",
+        "source": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+        "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
+        "artifact": 16628929123,
+        "scope": "parent-mark-only"
+      }
     },
     {
       "number": 10,
       "originalName": "МЭС Сибири",
       "status": "keep",
       "currentName": "Россети – МЭС Сибири",
-      "reason": "Действующий филиал ПАО «Россети» – МЭС Сибири; отдельная исходная карточка и письмо МДИС. Не путать с ПАО «Россети Сибирь». Временно используется знак группы, требуется сверка фирменного блока филиала.",
+      "reason": "Действующий филиал ПАО «Россети» – МЭС Сибири; отдельная исходная карточка и письмо МДИС. Не путать с ПАО «Россети Сибирь». Временно используется знак группы, требуется сверка фирменного блока филиала. Обновлён общий знак головной компании из официального брендбука; отдельная подпись филиала сохранена.",
       "evidence": [
         "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
         "https://www.rosseti.ru/career/training-and-development/corporate-training-centers/",
@@ -178,14 +185,21 @@
       "sourcePage": "https://mdis.ru/about/clients/mes-sibiri/",
       "originalLogo": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
       "lastStatusCheck": "2026-12-12",
-      "clientScope": "branch"
+      "clientScope": "branch",
+      "logoEvidence": {
+        "path": "assets/clients/11/logo/current-brand.png",
+        "source": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+        "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
+        "artifact": 16628929123,
+        "scope": "parent-mark-only"
+      }
     },
     {
       "number": 11,
       "originalName": "Россети",
-      "status": "keep",
+      "status": "current-brand-verified",
       "currentName": "Россети",
-      "reason": "Current unified group, official 2023 reorganisation. Current logo refresh still required.",
+      "reason": "Current unified group, official 2023 reorganisation. Current logo refresh still required. Логотип визуально проверен 12.12.2026; прежний сохранён. Exact reviewed crop rendered from vector outlines in official group brandbook, page 5; no raster on page. Parent group mark, not a subsidiary lockup.",
       "evidence": [
         "https://www.rosseti.ru/company/",
         "https://ar23.rosseti.ru/ru/about-company/history-rosseti-group-companies"
@@ -207,7 +221,13 @@
       ],
       "sourcePage": "https://mdis.ru/about/clients/rosseti/",
       "originalLogo": "assets/clients/11/logo/56c9053e45e915d103c7.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "logoEvidence": {
+        "path": "assets/clients/11/logo/current-brand.png",
+        "source": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+        "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
+        "artifact": 16628929123
+      }
     },
     {
       "number": 12,
@@ -371,21 +391,27 @@
     {
       "number": 20,
       "originalName": "СК ЭргоЖизнь",
-      "status": "rebrand",
+      "status": "current-brand-verified",
       "currentName": "Росгосстрах Жизнь",
-      "reason": "Same INN 7743504307 and license 3879; current active insurer. Need verified current logo before restoring public card; owner confirmed URL.",
+      "reason": "Same INN 7743504307 and license 3879; current active insurer. Need verified current logo before restoring public card; owner confirmed URL. Логотип визуально проверен 12.12.2026; прежний сохранён. Exact gray/red registered mark from 2021 insurer disclosure, rendered from vector outlines; corroborated by broker. Current association variant red, low density. Live insurer site color not independently confirmed.",
       "evidence": [
         "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514",
         "https://cbr.ru/finorg/foinfo/rbr/?inn=007743504307",
         "https://rgsl.ru/"
       ],
-      "public": false,
+      "public": true,
       "sourceDocuments": [
         "assets/clients/20/detail-assets/796b50cb13979d964470.jpg"
       ],
       "sourcePage": "https://mdis.ru/about/clients/sk-ergozhizn/",
       "originalLogo": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "logoEvidence": {
+        "path": "assets/clients/20/logo/current-brand.png",
+        "source": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
+        "sha256": "eb9c54ca6df58c76e45bc0b090092377f8c8472208af5392a8e62df199d7b79b",
+        "artifact": 16628929123
+      }
     },
     {
       "number": 21,
@@ -550,21 +576,27 @@
     {
       "number": 29,
       "originalName": "AIG",
-      "status": "rebrand",
+      "status": "current-brand-verified",
       "currentName": "ГАРДИЯ",
-      "reason": "Original AIG letter OGRN 1047796329250; current CBR license 3947 and INN 7710541631; current logo required; owner confirmed site.",
+      "reason": "Original AIG letter OGRN 1047796329250; current CBR license 3947 and INN 7710541631; current logo required; owner confirmed site. Логотип визуально проверен 12.12.2026; прежний сохранён. Actual Cyrillic boxed navy/orange vector from exact insurer broker; corroborated by Latin mark on Finuslugi. Official site TLS error persists; no bypass.",
       "evidence": [
         "https://www.cbr.ru/finorg/foinfo/?ogrn=1047796329250",
         "https://www.cbr.ru/finorg/foinfo/rbr/?inn=007710541631",
         "https://gardiask.ru/"
       ],
-      "public": false,
+      "public": true,
       "sourceDocuments": [
         "assets/clients/29/detail-assets/ba43551c750f0d7914a5.jpg"
       ],
       "sourcePage": "https://mdis.ru/about/clients/aeg/",
       "originalLogo": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "logoEvidence": {
+        "path": "assets/clients/29/logo/current-brand.svg",
+        "source": "https://infullbroker.ru/upload/banks_291_80f93672-d63a-4acc-a1cb-f05868d6afa9.svg",
+        "sha256": "17f07ed34da4a2edfd05a247ca824ee08c9cd3d8eb1ab7218e5d010cde21999f",
+        "artifact": 16628929123
+      }
     },
     {
       "number": 30,
@@ -685,6 +717,34 @@
         }
       ],
       "note": "Владелец отменил объединение исходных клиентов по группе/юрлицу. Вернули 4 отдельные записи; 23 карточки в draft, целевые 25."
+    },
+    {
+      "date": "2026-12-12",
+      "baseline": "023565aecc436d6b971ca33fdd347c250d0c2b70",
+      "changes": [
+        {
+          "number": 11,
+          "from": "keep",
+          "to": "current-brand-verified",
+          "logo": "assets/clients/11/logo/current-brand.png",
+          "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3"
+        },
+        {
+          "number": 20,
+          "from": "rebrand",
+          "to": "current-brand-verified",
+          "logo": "assets/clients/20/logo/current-brand.png",
+          "sha256": "eb9c54ca6df58c76e45bc0b090092377f8c8472208af5392a8e62df199d7b79b"
+        },
+        {
+          "number": 29,
+          "from": "rebrand",
+          "to": "current-brand-verified",
+          "logo": "assets/clients/29/logo/current-brand.svg",
+          "sha256": "17f07ed34da4a2edfd05a247ca824ee08c9cd3d8eb1ab7218e5d010cde21999f"
+        }
+      ],
+      "note": "Three visually reviewed current brand assets, exact original bytes."
     }
   ]
 }

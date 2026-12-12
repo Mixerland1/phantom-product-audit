@@ -180,65 +180,110 @@
     {
       "number": 9,
       "original": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
-      "display": "assets/clients/11/logo/display-restored.webp",
-      "status": "interim-current-parent-mark-for-branch",
-      "previousDisplay": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
-      "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+      "display": "assets/clients/11/logo/current-brand.png",
+      "previousDisplay": "assets/clients/11/logo/display-restored.webp",
+      "status": "verified-parent-mark-for-separate-branch",
+      "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
       "size": [
-        450,
-        132
+        1340,
+        435
       ],
-      "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
-      "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
-      "restorationSourceSize": [
-        225,
-        66
-      ],
-      "note": "Временный общий знак Россетей, филиал различается подписью; официальный фирменный блок филиала ещё проверяется. Исходный логотип сохранён."
+      "sourceUrl": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+      "sourceArtifact": 16628929123,
+      "note": "Official parent mark; separate branch caption, not branch-specific lockup.",
+      "previousAudit": {
+        "number": 9,
+        "original": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
+        "display": "assets/clients/11/logo/display-restored.webp",
+        "status": "interim-current-parent-mark-for-branch",
+        "previousDisplay": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
+        "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+        "size": [
+          450,
+          132
+        ],
+        "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+        "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
+        "restorationSourceSize": [
+          225,
+          66
+        ],
+        "note": "Временный общий знак Россетей, филиал различается подписью; официальный фирменный блок филиала ещё проверяется. Исходный логотип сохранён."
+      }
     },
     {
       "number": 10,
       "original": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
-      "display": "assets/clients/11/logo/display-restored.webp",
-      "status": "interim-current-parent-mark-for-branch",
-      "previousDisplay": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
-      "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+      "display": "assets/clients/11/logo/current-brand.png",
+      "previousDisplay": "assets/clients/11/logo/display-restored.webp",
+      "status": "verified-parent-mark-for-separate-branch",
+      "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
       "size": [
-        450,
-        132
+        1340,
+        435
       ],
-      "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
-      "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
-      "restorationSourceSize": [
-        225,
-        66
-      ],
-      "note": "Временный общий знак Россетей, филиал различается подписью; официальный фирменный блок филиала ещё проверяется. Исходный логотип сохранён."
+      "sourceUrl": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+      "sourceArtifact": 16628929123,
+      "note": "Official parent mark; separate branch caption, not branch-specific lockup.",
+      "previousAudit": {
+        "number": 10,
+        "original": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
+        "display": "assets/clients/11/logo/display-restored.webp",
+        "status": "interim-current-parent-mark-for-branch",
+        "previousDisplay": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
+        "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+        "size": [
+          450,
+          132
+        ],
+        "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+        "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
+        "restorationSourceSize": [
+          225,
+          66
+        ],
+        "note": "Временный общий знак Россетей, филиал различается подписью; официальный фирменный блок филиала ещё проверяется. Исходный логотип сохранён."
+      }
     },
     {
       "number": 11,
       "original": "assets/clients/11/logo/56c9053e45e915d103c7.png",
-      "display": "assets/clients/11/logo/display-restored.webp",
-      "status": "conservative-raster-display-restoration",
-      "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+      "display": "assets/clients/11/logo/current-brand.png",
+      "previousDisplay": "assets/clients/11/logo/display-restored.webp",
+      "status": "current-brand-source-verified",
+      "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
       "size": [
-        450,
-        132
+        1340,
+        435
       ],
-      "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
-      "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
-      "restorationSourceSize": [
-        225,
-        66
-      ],
-      "restorationMethod": {
-        "scale": 2,
-        "resampling": "Lanczos",
-        "unsharpRadius": 1.25,
-        "percent": 65,
-        "threshold": 3
-      },
-      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      "sourceUrl": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+      "sourceArtifact": 16628929123,
+      "note": "Exact reviewed crop rendered from vector outlines in official group brandbook, page 5; no raster on page. Parent group mark, not a subsidiary lockup.",
+      "previousAudit": {
+        "number": 11,
+        "original": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+        "display": "assets/clients/11/logo/display-restored.webp",
+        "status": "conservative-raster-display-restoration",
+        "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+        "size": [
+          450,
+          132
+        ],
+        "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+        "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
+        "restorationSourceSize": [
+          225,
+          66
+        ],
+        "restorationMethod": {
+          "scale": 2,
+          "resampling": "Lanczos",
+          "unsharpRadius": 1.25,
+          "percent": 65,
+          "threshold": 3
+        },
+        "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      }
     },
     {
       "number": 12,
@@ -431,33 +476,48 @@
     {
       "number": 20,
       "original": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
-      "display": "assets/clients/20/logo/display-restored.webp",
-      "status": "conservative-raster-display-restoration",
-      "sha256": "584bd3e9b61a59ed129817a4e7c1b7a2f1acf35900b14911c44e125cd7fe1d21",
-      "crop": [
-        6,
-        8,
-        148,
-        70
-      ],
+      "display": "assets/clients/20/logo/current-brand.png",
+      "previousDisplay": "assets/clients/20/logo/display-restored.webp",
+      "status": "current-brand-source-verified",
+      "sha256": "eb9c54ca6df58c76e45bc0b090092377f8c8472208af5392a8e62df199d7b79b",
       "size": [
-        284,
-        124
+        1022,
+        119
       ],
-      "restorationSource": "assets/clients/20/logo/display.webp",
-      "restorationSourceSha256": "bb2bca38d9dbe53ba46728ad9367b1fbc2612604135f670760cd5aa3a3de1c7a",
-      "restorationSourceSize": [
-        142,
-        62
-      ],
-      "restorationMethod": {
-        "scale": 2,
-        "resampling": "Lanczos",
-        "unsharpRadius": 1.25,
-        "percent": 60,
-        "threshold": 3
-      },
-      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      "sourceUrl": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
+      "sourceArtifact": 16628929123,
+      "note": "Exact gray/red registered mark from 2021 insurer disclosure, rendered from vector outlines; corroborated by broker. Current association variant red, low density. Live insurer site color not independently confirmed.",
+      "previousAudit": {
+        "number": 20,
+        "original": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
+        "display": "assets/clients/20/logo/display-restored.webp",
+        "status": "conservative-raster-display-restoration",
+        "sha256": "584bd3e9b61a59ed129817a4e7c1b7a2f1acf35900b14911c44e125cd7fe1d21",
+        "crop": [
+          6,
+          8,
+          148,
+          70
+        ],
+        "size": [
+          284,
+          124
+        ],
+        "restorationSource": "assets/clients/20/logo/display.webp",
+        "restorationSourceSha256": "bb2bca38d9dbe53ba46728ad9367b1fbc2612604135f670760cd5aa3a3de1c7a",
+        "restorationSourceSize": [
+          142,
+          62
+        ],
+        "restorationMethod": {
+          "scale": 2,
+          "resampling": "Lanczos",
+          "unsharpRadius": 1.25,
+          "percent": 60,
+          "threshold": 3
+        },
+        "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      }
     },
     {
       "number": 21,
@@ -684,17 +744,32 @@
     {
       "number": 29,
       "original": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
-      "display": "assets/clients/29/logo/aig-historical.svg",
-      "status": "historical-vector-source-verified",
-      "sha256": "69bea245248331a03607f529dd739ea55d78d829e2228d8640ec2787f5bbd416",
+      "display": "assets/clients/29/logo/current-brand.svg",
+      "previousDisplay": "assets/clients/29/logo/aig-historical.svg",
+      "status": "current-brand-source-verified",
+      "sha256": "17f07ed34da4a2edfd05a247ca824ee08c9cd3d8eb1ab7218e5d010cde21999f",
       "size": [
-        800,
-        395
+        734,
+        215
       ],
-      "reference": "https://commons.wikimedia.org/wiki/File:AIG_wordmark.svg",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AIG_wordmark.svg",
-      "sourceArtifact": 16624032589,
-      "note": "Reviewed against MDIS historical blue field and white serif letters; source variant has slightly different blue fill. Original retained. Git blob matches downloaded SVG exactly."
+      "sourceUrl": "https://infullbroker.ru/upload/banks_291_80f93672-d63a-4acc-a1cb-f05868d6afa9.svg",
+      "sourceArtifact": 16628929123,
+      "note": "Actual Cyrillic boxed navy/orange vector from exact insurer broker; corroborated by Latin mark on Finuslugi. Official site TLS error persists; no bypass.",
+      "previousAudit": {
+        "number": 29,
+        "original": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
+        "display": "assets/clients/29/logo/aig-historical.svg",
+        "status": "historical-vector-source-verified",
+        "sha256": "69bea245248331a03607f529dd739ea55d78d829e2228d8640ec2787f5bbd416",
+        "size": [
+          800,
+          395
+        ],
+        "reference": "https://commons.wikimedia.org/wiki/File:AIG_wordmark.svg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AIG_wordmark.svg",
+        "sourceArtifact": 16624032589,
+        "note": "Reviewed against MDIS historical blue field and white serif letters; source variant has slightly different blue fill. Original retained. Git blob matches downloaded SVG exactly."
+      }
     },
     {
       "number": 30,
