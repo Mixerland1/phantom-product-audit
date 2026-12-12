@@ -517,6 +517,17 @@
           "threshold": 3
         },
         "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      },
+      "ownerLogoReference": {
+        "date": "2026-12-12",
+        "number": 20,
+        "name": "image(6).webp",
+        "size": [
+          1280,
+          180
+        ],
+        "sha256": "9af3f2ce266cf658896e9241b8f033b11a9a747a858fb574772eaef5436bcce8",
+        "decision": "Owner approved red wordmark; retrieve corresponding original SVG from supplied Wikipedia page, source stated company site Aug 2018; current use approved by owner. Existing gray-red PNG retained until exact replacement."
       }
     },
     {
@@ -769,6 +780,17 @@
         "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AIG_wordmark.svg",
         "sourceArtifact": 16624032589,
         "note": "Reviewed against MDIS historical blue field and white serif letters; source variant has slightly different blue fill. Original retained. Git blob matches downloaded SVG exactly."
+      },
+      "ownerLogoReference": {
+        "date": "2026-12-12",
+        "number": 29,
+        "name": "image(7).webp",
+        "size": [
+          591,
+          591
+        ],
+        "sha256": "f475c38e7f994e148ebb5aa303eff3af8a579ae037ae7b8e743e4f767e7d1c9f",
+        "decision": "Owner reference visually confirms existing Cyrillic navy rectangular border, orange square; retain vector from broker rather than square padded raster."
       }
     },
     {

@@ -133,7 +133,7 @@
       "originalName": "ООО Комьюнит сервис",
       "status": "keep",
       "currentName": "ООО «Комьюнит Сервис»",
-      "reason": "Letter INN 7715408023, domain kommunit.ru; exact entity active.",
+      "reason": "Letter INN 7715408023, domain kommunit.ru; exact entity active. Владелец подтвердил доступность сайта 12.12.2026.",
       "evidence": [
         "https://www.rusprofile.ru/id/7856519",
         "https://kommunit.ru/"
@@ -321,7 +321,7 @@
       "originalName": "Артекс",
       "status": "archive",
       "currentName": "Артекс",
-      "reason": "Архив: АО «ТК «Артекс», ИНН 7704039832, ОГРН 1027739128119, домен arteks.ru из письма. Судебное дело А40-72000/2018 подтверждает банкротство и конкурсное производство в ноябре 2020 г. Владелец 12.12.2026 сообщил дату статуса 19.11.2020; судебные акты указывают 25/27.11.2020, поэтому точную дату начала процедуры не унифицируем. РБК: убыток 195 846 000 руб. за 2023 г. Реестры расходятся относительно окончательной ликвидации. Действующая дилерская деятельность не подтверждена; исключить из каталога, не утверждать окончательную ликвидацию. Возврат только при новом подтверждении деятельности и идентичности.",
+      "reason": "Архив: АО «ТК «Артекс», ИНН 7704039832, ОГРН 1027739128119, домен arteks.ru из письма. Судебное дело А40-72000/2018 подтверждает банкротство и конкурсное производство в ноябре 2020 г. Владелец 12.12.2026 сообщил дату статуса 19.11.2020; судебные акты указывают 25/27.11.2020, поэтому точную дату начала процедуры не унифицируем. РБК: убыток 195 846 000 руб. за 2023 г. Реестры расходятся относительно окончательной ликвидации. Действующая дилерская деятельность не подтверждена; исключить из каталога, не утверждать окончательную ликвидацию.  Решение владельца 12.12.2026: исключить из публичного каталога по причине отсутствия подтверждённой явной открытой коммерческой деятельности. Исторический заказчик и документы сохраняются в отзывах. Не утверждать ликвидацию. Возврат только при новом доказательстве открытой деятельности и согласовании владельца.",
       "evidence": [
         "https://base.garant.ru/69394845/",
         "https://check.tochka.com/company/1027739128119/",
@@ -335,7 +335,12 @@
       ],
       "sourcePage": "https://mdis.ru/about/clients/arteks/",
       "originalLogo": "assets/clients/16/logo/c93631396113125bb7a1.jpeg",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "ownerDecision": {
+        "date": "2026-12-12",
+        "status": "archive",
+        "reason": "Отсутствие подтверждённой явной открытой коммерческой деятельности"
+      }
     },
     {
       "number": 17,
@@ -402,11 +407,12 @@
       "originalName": "СК ЭргоЖизнь",
       "status": "current-brand-verified",
       "currentName": "Росгосстрах Жизнь",
-      "reason": "Same INN 7743504307 and license 3879; current active insurer. Need verified current logo before restoring public card; owner confirmed URL. Логотип визуально проверен 12.12.2026; прежний сохранён. Exact gray/red registered mark from 2021 insurer disclosure, rendered from vector outlines; corroborated by broker. Current association variant red, low density. Live insurer site color not independently confirmed.",
+      "reason": "Same INN 7743504307 and license 3879; current active insurer. Need verified current logo before restoring public card; owner confirmed URL. Логотип визуально проверен 12.12.2026; прежний сохранён. Exact gray/red registered mark from 2021 insurer disclosure, rendered from vector outlines; corroborated by broker. Current association variant red, low density. Live insurer site color not independently confirmed. Owner approved red wordmark; retrieve corresponding original SVG from supplied Wikipedia page, source stated company site Aug 2018; current use approved by owner. Existing gray-red PNG retained until exact replacement.",
       "evidence": [
         "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514",
         "https://cbr.ru/finorg/foinfo/rbr/?inn=007743504307",
-        "https://rgsl.ru/"
+        "https://rgsl.ru/",
+        "https://ru.wikipedia.org/wiki/Файл:Логотип_СК_РГС-Жизнь.svg"
       ],
       "public": true,
       "sourceDocuments": [
@@ -420,6 +426,17 @@
         "source": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
         "sha256": "eb9c54ca6df58c76e45bc0b090092377f8c8472208af5392a8e62df199d7b79b",
         "artifact": 16628929123
+      },
+      "ownerLogoReference": {
+        "date": "2026-12-12",
+        "number": 20,
+        "name": "image(6).webp",
+        "size": [
+          1280,
+          180
+        ],
+        "sha256": "9af3f2ce266cf658896e9241b8f033b11a9a747a858fb574772eaef5436bcce8",
+        "decision": "Owner approved red wordmark; retrieve corresponding original SVG from supplied Wikipedia page, source stated company site Aug 2018; current use approved by owner. Existing gray-red PNG retained until exact replacement."
       }
     },
     {
@@ -442,9 +459,9 @@
     {
       "number": 22,
       "originalName": "Автоцентр Овод",
-      "status": "hold",
+      "status": "archive",
       "currentName": "Автоцентр Овод",
-      "reason": "Письмо: Москва, 3-я Мытищинская, 16; исторический ООО Автоцентр-Овод подтверждён московским перечнем (стр. 8). Исторический справочник связывает адрес с www.ovod.ru, auto@ovod.ru и телефоном 495 787-53-53. 12.12.2026 ovod.ru и ovod-pro.ru недоступны при веб-проверке; ovod-nissan.ru перенаправляет на сторонний сайт казино (не публиковать, не открывать вручную ради проверки). Квазар сообщает об открытии своего центра на месте прежнего Nissan Овод в конце 2023 г.; это не доказательство правопреемства и относится к прежней площадке Nissan, не обязательно к адресу письма Renault. Владелец предоставил поисковую выдачу Яндекса, а не подтверждённый официальный сайт. Действующий исходный бизнес не установлен; временно исключить, письмо сохранить. Не утверждать ликвидацию и не добавлять Квазар без подтверждения МДИС.",
+      "reason": "Письмо: Москва, 3-я Мытищинская, 16; исторический ООО Автоцентр-Овод подтверждён московским перечнем (стр. 8). Исторический справочник связывает адрес с www.ovod.ru, auto@ovod.ru и телефоном 495 787-53-53. 12.12.2026 ovod.ru и ovod-pro.ru недоступны при веб-проверке; ovod-nissan.ru перенаправляет на сторонний сайт казино (не публиковать, не открывать вручную ради проверки). Квазар сообщает об открытии своего центра на месте прежнего Nissan Овод в конце 2023 г.; это не доказательство правопреемства и относится к прежней площадке Nissan, не обязательно к адресу письма Renault. Владелец предоставил поисковую выдачу Яндекса, а не подтверждённый официальный сайт. Действующий исходный бизнес не установлен; исключить, письмо сохранить. Не утверждать ликвидацию и не добавлять Квазар без подтверждения МДИС. Решение владельца 12.12.2026: исключить из публичного каталога по причине отсутствия подтверждённой явной открытой коммерческой деятельности. Исторический заказчик и документы сохраняются в отзывах. Не утверждать ликвидацию. Возврат только при новом доказательстве открытой деятельности и согласовании владельца.",
       "evidence": [
         "https://base.garant.ru/389997/04bc073d2d67a7b47720f2e69756834f/",
         "https://kvazar-nissan.ru/about/about-us/",
@@ -460,7 +477,12 @@
       ],
       "sourcePage": "https://mdis.ru/about/clients/avtotsentr-ovod/",
       "originalLogo": "assets/clients/22/logo/cdd45ee7f4c53c05e035.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "ownerDecision": {
+        "date": "2026-12-12",
+        "status": "archive",
+        "reason": "Отсутствие подтверждённой явной открытой коммерческой деятельности"
+      }
     },
     {
       "number": 23,
@@ -587,7 +609,7 @@
       "originalName": "AIG",
       "status": "current-brand-verified",
       "currentName": "ГАРДИЯ",
-      "reason": "Original AIG letter OGRN 1047796329250; current CBR license 3947 and INN 7710541631; current logo required; owner confirmed site. Логотип визуально проверен 12.12.2026; прежний сохранён. Actual Cyrillic boxed navy/orange vector from exact insurer broker; corroborated by Latin mark on Finuslugi. Official site TLS error persists; no bypass.",
+      "reason": "Original AIG letter OGRN 1047796329250; current CBR license 3947 and INN 7710541631; current logo required; owner confirmed site. Логотип визуально проверен 12.12.2026; прежний сохранён. Actual Cyrillic boxed navy/orange vector from exact insurer broker; corroborated by Latin mark on Finuslugi. Official site TLS error persists; no bypass. Owner reference visually confirms existing Cyrillic navy rectangular border, orange square; retain vector from broker rather than square padded raster.",
       "evidence": [
         "https://www.cbr.ru/finorg/foinfo/?ogrn=1047796329250",
         "https://www.cbr.ru/finorg/foinfo/rbr/?inn=007710541631",
@@ -605,6 +627,17 @@
         "source": "https://infullbroker.ru/upload/banks_291_80f93672-d63a-4acc-a1cb-f05868d6afa9.svg",
         "sha256": "17f07ed34da4a2edfd05a247ca824ee08c9cd3d8eb1ab7218e5d010cde21999f",
         "artifact": 16628929123
+      },
+      "ownerLogoReference": {
+        "date": "2026-12-12",
+        "number": 29,
+        "name": "image(7).webp",
+        "size": [
+          591,
+          591
+        ],
+        "sha256": "f475c38e7f994e148ebb5aa303eff3af8a579ae037ae7b8e743e4f767e7d1c9f",
+        "decision": "Owner reference visually confirms existing Cyrillic navy rectangular border, orange square; retain vector from broker rather than square padded raster."
       }
     },
     {
@@ -612,7 +645,7 @@
       "originalName": "1-С ВИКТОРИЯ",
       "status": "keep",
       "currentName": "1С:Франчайзи Виктория",
-      "reason": "Current official 1C partner listing dated 13.10.2026; updated label.",
+      "reason": "Current official 1C partner listing dated 13.10.2026; updated label. Владелец подтвердил доступность сайта 12.12.2026.",
       "evidence": [
         "https://v8.1c.ru/partner/54903/",
         "https://www.1c-victory.ru/"
@@ -630,7 +663,7 @@
       "originalName": "Компания «Телесвязь»",
       "status": "keep",
       "currentName": "ТелеСвязь",
-      "reason": "Original letter 25.01.2008 domain teleswyz.ru and email public@teleswyz.ru; current TК company same domain/email and official history of Siemens partnership and later rebranding. Brand continuity established; not assertion of identical legal entity or current MDIS contract.",
+      "reason": "Original letter 25.01.2008 domain teleswyz.ru and email public@teleswyz.ru; current TК company same domain/email and official history of Siemens partnership and later rebranding. Brand continuity established; not assertion of identical legal entity or current MDIS contract. Владелец подтвердил доступность сайта 12.12.2026.",
       "evidence": [
         "https://teleswyz.ru/about/profile/",
         "https://teleswyz.ru/about/history/"
@@ -759,6 +792,37 @@
       "date": "2026-12-12",
       "baseline": "3b70ff4cc3491f188f6325bbe54eed27cffdd5ff",
       "note": "Владелец предоставил URL №06 и три референса филиалов. Добавлен подтверждённый по принадлежности URL; обнаружены точные блоки №09/10 в брендбуке 2025. Замена графики отложена до получения оригинала."
+    },
+    {
+      "date": "2026-12-12",
+      "baseline": "f4465ab81880ceea7895a13a8462abdab7aa0bd1",
+      "changes": [
+        {
+          "number": 16,
+          "from": "archive",
+          "to": "archive",
+          "previousReason": "Архив: АО «ТК «Артекс», ИНН 7704039832, ОГРН 1027739128119, домен arteks.ru из письма. Судебное дело А40-72000/2018 подтверждает банкротство и конкурсное производство в ноябре 2020 г. Владелец 12.12.2026 сообщил дату статуса 19.11.2020; судебные акты указывают 25/27.11.2020, поэтому точную дату начала процедуры не унифицируем. РБК: убыток 195 846 000 руб. за 2023 г. Реестры расходятся относительно окончательной ликвидации. Действующая дилерская деятельность не подтверждена; исключить из каталога, не утверждать окончательную ликвидацию. Возврат только при новом подтверждении деятельности и идентичности."
+        },
+        {
+          "number": 22,
+          "from": "hold",
+          "to": "archive",
+          "previousReason": "Письмо: Москва, 3-я Мытищинская, 16; исторический ООО Автоцентр-Овод подтверждён московским перечнем (стр. 8). Исторический справочник связывает адрес с www.ovod.ru, auto@ovod.ru и телефоном 495 787-53-53. 12.12.2026 ovod.ru и ovod-pro.ru недоступны при веб-проверке; ovod-nissan.ru перенаправляет на сторонний сайт казино (не публиковать, не открывать вручную ради проверки). Квазар сообщает об открытии своего центра на месте прежнего Nissan Овод в конце 2023 г.; это не доказательство правопреемства и относится к прежней площадке Nissan, не обязательно к адресу письма Renault. Владелец предоставил поисковую выдачу Яндекса, а не подтверждённый официальный сайт. Действующий исходный бизнес не установлен; временно исключить, письмо сохранить. Не утверждать ликвидацию и не добавлять Квазар без подтверждения МДИС."
+        },
+        {
+          "number": 8,
+          "ownerManualCheck": "opens"
+        },
+        {
+          "number": 30,
+          "ownerManualCheck": "opens"
+        },
+        {
+          "number": 31,
+          "ownerManualCheck": "opens"
+        }
+      ],
+      "note": "Owner finalized exclusions 16/22, manually confirmed 08/30/31 websites, approved red RGS Life and confirmed Gardia logo reference. 25 public, 6 archive, 0 hold."
     }
   ]
 }

@@ -147,18 +147,20 @@
       "website": "https://kommunit.ru/",
       "evidence": "https://kommunit.ru/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Original letter has kommunit.ru and phone +7 495 909 94 48; same commercial contact, current footer names ООО Комьюнит rather than ООО Комьюнит Сервис; link to commercial brand, not claim of legal continuity.",
+      "reason": "Original letter has kommunit.ru and phone +7 495 909 94 48; same commercial contact, current footer names ООО Комьюнит rather than ООО Комьюнит Сервис; link to commercial brand, not claim of legal continuity. Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию.",
       "networkCheck": {
-        "run": 48995677034,
+        "run": 49006907335,
         "date": "2026-12-12",
         "status": "unreachable-from-runner",
-        "final": null,
-        "http": null,
-        "pageTitle": null,
-        "error": "<urlopen error timed out>"
+        "error": "timeout"
       },
       "catalogueStatus": "keep",
-      "public": true
+      "public": true,
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию."
+      }
     },
     {
       "number": 9,
@@ -291,7 +293,7 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Архив: АО «ТК «Артекс», ИНН 7704039832, ОГРН 1027739128119, домен arteks.ru из письма. Судебное дело А40-72000/2018 подтверждает банкротство и конкурсное производство в ноябре 2020 г. Владелец 12.12.2026 сообщил дату статуса 19.11.2020; судебные акты указывают 25/27.11.2020, поэтому точную дату начала процедуры не унифицируем. РБК: убыток 195 846 000 руб. за 2023 г. Реестры расходятся относительно окончательной ликвидации. Действующая дилерская деятельность не подтверждена; исключить из каталога, не утверждать окончательную ликвидацию. Возврат только при новом подтверждении деятельности и идентичности.",
+      "reason": "Архив: АО «ТК «Артекс», ИНН 7704039832, ОГРН 1027739128119, домен arteks.ru из письма. Судебное дело А40-72000/2018 подтверждает банкротство и конкурсное производство в ноябре 2020 г. Владелец 12.12.2026 сообщил дату статуса 19.11.2020; судебные акты указывают 25/27.11.2020, поэтому точную дату начала процедуры не унифицируем. РБК: убыток 195 846 000 руб. за 2023 г. Реестры расходятся относительно окончательной ликвидации. Действующая дилерская деятельность не подтверждена; исключить из каталога, не утверждать окончательную ликвидацию.  Решение владельца 12.12.2026: исключить из публичного каталога по причине отсутствия подтверждённой явной открытой коммерческой деятельности. Исторический заказчик и документы сохраняются в отзывах. Не утверждать ликвидацию. Возврат только при новом доказательстве открытой деятельности и согласовании владельца.",
       "catalogueStatus": "archive",
       "public": false,
       "additionalEvidence": [
@@ -301,7 +303,12 @@
         "https://companies.rbc.ru/id/1027739128119-ao-torgovaya-kompaniya-arteks/",
         "https://sudact.ru/arbitral/doc/k5rDQogONJNR/"
       ],
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-12",
+      "ownerDecision": {
+        "date": "2026-12-12",
+        "status": "archive",
+        "reason": "Отсутствие подтверждённой явной открытой коммерческой деятельности"
+      }
     },
     {
       "number": 17,
@@ -406,7 +413,7 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Письмо: Москва, 3-я Мытищинская, 16; исторический ООО Автоцентр-Овод подтверждён московским перечнем (стр. 8). Исторический справочник связывает адрес с www.ovod.ru, auto@ovod.ru и телефоном 495 787-53-53. 12.12.2026 ovod.ru и ovod-pro.ru недоступны при веб-проверке; ovod-nissan.ru перенаправляет на сторонний сайт казино (не публиковать, не открывать вручную ради проверки). Квазар сообщает об открытии своего центра на месте прежнего Nissan Овод в конце 2023 г.; это не доказательство правопреемства и относится к прежней площадке Nissan, не обязательно к адресу письма Renault. Владелец предоставил поисковую выдачу Яндекса, а не подтверждённый официальный сайт. Действующий исходный бизнес не установлен; временно исключить, письмо сохранить. Не утверждать ликвидацию и не добавлять Квазар без подтверждения МДИС.",
+      "reason": "Письмо: Москва, 3-я Мытищинская, 16; исторический ООО Автоцентр-Овод подтверждён московским перечнем (стр. 8). Исторический справочник связывает адрес с www.ovod.ru, auto@ovod.ru и телефоном 495 787-53-53. 12.12.2026 ovod.ru и ovod-pro.ru недоступны при веб-проверке; ovod-nissan.ru перенаправляет на сторонний сайт казино (не публиковать, не открывать вручную ради проверки). Квазар сообщает об открытии своего центра на месте прежнего Nissan Овод в конце 2023 г.; это не доказательство правопреемства и относится к прежней площадке Nissan, не обязательно к адресу письма Renault. Владелец предоставил поисковую выдачу Яндекса, а не подтверждённый официальный сайт. Действующий исходный бизнес не установлен; исключить, письмо сохранить. Не утверждать ликвидацию и не добавлять Квазар без подтверждения МДИС. Решение владельца 12.12.2026: исключить из публичного каталога по причине отсутствия подтверждённой явной открытой коммерческой деятельности. Исторический заказчик и документы сохраняются в отзывах. Не утверждать ликвидацию. Возврат только при новом доказательстве открытой деятельности и согласовании владельца.",
       "candidateWebsite": null,
       "additionalEvidence": [
         "https://base.garant.ru/389997/04bc073d2d67a7b47720f2e69756834f/",
@@ -418,8 +425,13 @@
         "https://ovod-nissan.ru/"
       ],
       "checkedOn": "2026-12-12",
-      "catalogueStatus": "hold",
-      "public": false
+      "catalogueStatus": "archive",
+      "public": false,
+      "ownerDecision": {
+        "date": "2026-12-12",
+        "status": "archive",
+        "reason": "Отсутствие подтверждённой явной открытой коммерческой деятельности"
+      }
     },
     {
       "number": 23,
@@ -572,19 +584,21 @@
       "website": "https://www.1c-victory.ru/",
       "evidence": "https://consulting.1c.ru/partners/105606.html",
       "status": "confirmed-brand-or-entity",
-      "reason": "Exact company name in official 1C partner directory and direct site; official 1C ERP partner record https://1c.ru/rus/partners/PartnersRatings/ERP/erp-rate-info.jsp?id=54903 lists this domain. Direct current web retrieval on 12 December showed actual company homepage.",
+      "reason": "Exact company name in official 1C partner directory and direct site; official 1C ERP partner record https://1c.ru/rus/partners/PartnersRatings/ERP/erp-rate-info.jsp?id=54903 lists this domain. Direct current web retrieval on 12 December showed actual company homepage. Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию.",
       "checkedOn": "2026-12-12",
       "networkCheck": {
-        "run": 48995677034,
+        "run": 49006907335,
         "date": "2026-12-12",
         "status": "unreachable-from-runner",
-        "final": null,
-        "http": null,
-        "pageTitle": null,
-        "error": "<urlopen error timed out>"
+        "error": "timeout"
       },
       "catalogueStatus": "keep",
-      "public": true
+      "public": true,
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию."
+      }
     },
     {
       "number": 31,
@@ -592,10 +606,21 @@
       "website": "https://teleswyz.ru/",
       "evidence": "https://teleswyz.ru/about/profile/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Original letter 25.01.2008 domain teleswyz.ru and email public@teleswyz.ru; current TК company same domain/email and official history of Siemens partnership and later rebranding. Brand continuity established; not assertion of identical legal entity or current MDIS contract.",
+      "reason": "Original letter 25.01.2008 domain teleswyz.ru and email public@teleswyz.ru; current TК company same domain/email and official history of Siemens partnership and later rebranding. Brand continuity established; not assertion of identical legal entity or current MDIS contract. Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию.",
       "checkedOn": "2026-12-12",
       "catalogueStatus": "keep",
-      "public": true
+      "public": true,
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию."
+      },
+      "networkCheck": {
+        "run": 49006907335,
+        "date": "2026-12-12",
+        "status": "unreachable-from-runner",
+        "error": "SSL certificate verification failed"
+      }
     }
   ],
   "lastNetworkRun": {

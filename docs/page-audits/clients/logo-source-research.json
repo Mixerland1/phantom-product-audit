@@ -438,7 +438,7 @@
       "phase": "current-brand-round2"
     }
   ],
-  "activeResearchPhase": "branchCandidates",
+  "activeResearchPhase": "finalLogoCandidates",
   "secondRoundReview": {
     "date": "2026-12-12",
     "run": 49005022810,
@@ -543,6 +543,60 @@
       "maxBytes": 67108864,
       "phase": "branch-lockups",
       "note": "Official page lists exact lockups for 09 and 10; capture full page and text boxes to identify exact crop bounds, do not auto-promote. Source screenshot unavailable via web; direct retrieval from local environment DNS failed."
+    }
+  ],
+  "insurerOwnerReferences": {
+    "date": "2026-12-12",
+    "references": [
+      {
+        "number": 20,
+        "name": "image(6).webp",
+        "size": [
+          1280,
+          180
+        ],
+        "sha256": "9af3f2ce266cf658896e9241b8f033b11a9a747a858fb574772eaef5436bcce8",
+        "decision": "Owner approved red wordmark; retrieve corresponding original SVG from supplied Wikipedia page, source stated company site Aug 2018; current use approved by owner. Existing gray-red PNG retained until exact replacement."
+      },
+      {
+        "number": 29,
+        "name": "image(7).webp",
+        "size": [
+          591,
+          591
+        ],
+        "sha256": "f475c38e7f994e148ebb5aa303eff3af8a579ae037ae7b8e743e4f767e7d1c9f",
+        "decision": "Owner reference visually confirms existing Cyrillic navy rectangular border, orange square; retain vector from broker rather than square padded raster."
+      }
+    ],
+    "wikipedia": {
+      "page": "https://ru.wikipedia.org/wiki/Файл:Логотип_СК_РГС-Жизнь.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/ru/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg",
+      "sourceDate": "2018-08-30",
+      "source": "company site as stated by file page",
+      "status": "actual SVG retrieval pending; no claim of byte verification"
+    }
+  },
+  "finalLogoCandidates": [
+    {
+      "number": 9,
+      "id": "rosseti-branch-brandbook-2025",
+      "kind": "pdf-page",
+      "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+      "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+      "page": 6,
+      "maxBytes": 67108864,
+      "phase": "branch-lockups",
+      "note": "Official page lists exact lockups for 09 and 10; capture full page and text boxes to identify exact crop bounds, do not auto-promote. Source screenshot unavailable via web; direct retrieval from local environment DNS failed."
+    },
+    {
+      "number": 20,
+      "id": "rgsl-owner-wiki-svg",
+      "kind": "svg",
+      "url": "https://upload.wikimedia.org/wikipedia/ru/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg",
+      "source": "https://ru.wikipedia.org/wiki/Файл:Логотип_СК_РГС-Жизнь.svg",
+      "note": "Owner-approved red RGS Life logo; source company site per Wikipedia description, August 2018. Retrieve exact bytes and visually compare against supplied 1280×180 reference before promotion.",
+      "phase": "owner-final-logo"
     }
   ]
 }
