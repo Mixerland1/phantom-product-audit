@@ -45,8 +45,27 @@
     {
       "number": 4,
       "original": "assets/clients/04/logo/110c399b2eef0718168f.jpg",
-      "display": "assets/clients/04/logo/110c399b2eef0718168f.jpg",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/04/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "6ad8b4b2e674ed84dd369d4bb9490be6297c1d8886a60e0d2fe514173cb4ca50",
+      "size": [
+        432,
+        174
+      ],
+      "restorationSource": "assets/clients/04/logo/110c399b2eef0718168f.jpg",
+      "restorationSourceSha256": "110c399b2eef0718168f6ce14e2f90e8093d4beef75f62c2152cdd7baada9b4b",
+      "restorationSourceSize": [
+        216,
+        87
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 70,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 5,
@@ -68,9 +87,9 @@
     {
       "number": 6,
       "original": "assets/clients/06/logo/5b3c963462fead987fc2.jpg",
-      "display": "assets/clients/06/logo/display.webp",
-      "status": "edge-connected-paper-cleanup-and-crop",
-      "sha256": "84f8ecbf5346346888c6023da3e62cc9301d51055ce94a7e72d783934eece3da",
+      "display": "assets/clients/06/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "4a16f1d184c947d11ca6dfa90e71747a518f7b651f0f6b9230d99d9d1d5efb5e",
       "crop": [
         8,
         6,
@@ -78,16 +97,30 @@
         90
       ],
       "size": [
+        282,
+        168
+      ],
+      "restorationSource": "assets/clients/06/logo/display.webp",
+      "restorationSourceSha256": "84f8ecbf5346346888c6023da3e62cc9301d51055ce94a7e72d783934eece3da",
+      "restorationSourceSize": [
         141,
         84
-      ]
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 75,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 7,
       "original": "assets/clients/07/logo/e54f1263054d298f0d74.jpg",
-      "display": "assets/clients/07/logo/display.webp",
-      "status": "edge-connected-paper-cleanup-and-crop",
-      "sha256": "e583fd4fbdf708a6c79273172327f5722a188ef9839302b13f0cba4bc70e0018",
+      "display": "assets/clients/07/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "e5e590f4466158994cb001a6f120e3b590f2e8a2c784edf2803c2b03185514af",
       "crop": [
         0,
         4,
@@ -95,16 +128,30 @@
         125
       ],
       "size": [
+        574,
+        242
+      ],
+      "restorationSource": "assets/clients/07/logo/display.webp",
+      "restorationSourceSha256": "e583fd4fbdf708a6c79273172327f5722a188ef9839302b13f0cba4bc70e0018",
+      "restorationSourceSize": [
         287,
         121
-      ]
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 65,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 8,
       "original": "assets/clients/08/logo/86316289f94b17896f1c.jpg",
-      "display": "assets/clients/08/logo/display.webp",
-      "status": "edge-connected-paper-cleanup-and-crop",
-      "sha256": "7e30215c910f99d97ccda87e523a5e60fa909ed83791ef08f13a2a6a9b5703b1",
+      "display": "assets/clients/08/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "4ed0993f724f040f254e082951b4ad71d276e81fc465a7d3867f8b4e64123ee7",
       "crop": [
         5,
         3,
@@ -112,9 +159,23 @@
         44
       ],
       "size": [
+        444,
+        82
+      ],
+      "restorationSource": "assets/clients/08/logo/display.webp",
+      "restorationSourceSha256": "7e30215c910f99d97ccda87e523a5e60fa909ed83791ef08f13a2a6a9b5703b1",
+      "restorationSourceSize": [
         222,
         41
-      ]
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 70,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 9,
@@ -131,27 +192,84 @@
     {
       "number": 11,
       "original": "assets/clients/11/logo/56c9053e45e915d103c7.png",
-      "display": "assets/clients/11/logo/56c9053e45e915d103c7.png",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/11/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+      "size": [
+        450,
+        132
+      ],
+      "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+      "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
+      "restorationSourceSize": [
+        225,
+        66
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 65,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 12,
       "original": "assets/clients/12/logo/7019727deb70f0fe1a2c.png",
-      "display": "assets/clients/12/logo/7019727deb70f0fe1a2c.png",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/12/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "e6c232925c0bc5756c1caf9ab698ce40c833c0c2b6d475f124b747961c278b48",
+      "size": [
+        490,
+        108
+      ],
+      "restorationSource": "assets/clients/12/logo/7019727deb70f0fe1a2c.png",
+      "restorationSourceSha256": "7019727deb70f0fe1a2cc406142eb4d01a811b8a9611562bcc039731cecaab97",
+      "restorationSourceSize": [
+        245,
+        54
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 55,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 13,
       "original": "assets/clients/13/logo/87c099a3e7cf5e32c2e6.jpg",
-      "display": "assets/clients/13/logo/87c099a3e7cf5e32c2e6.jpg",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/13/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "ebef64672af1b73935be715b63790f8cc3e35b41b4a56c6ec1b98e9251388dad",
+      "size": [
+        342,
+        154
+      ],
+      "restorationSource": "assets/clients/13/logo/87c099a3e7cf5e32c2e6.jpg",
+      "restorationSourceSha256": "87c099a3e7cf5e32c2e6100c45323c56217ee074271462d9cb0e25b6376c08fa",
+      "restorationSourceSize": [
+        171,
+        77
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 55,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 14,
       "original": "assets/clients/14/logo/17cbff6ab25a4a5b251f.png",
-      "display": "assets/clients/14/logo/display.webp",
-      "status": "transparent-margin-crop",
-      "sha256": "b8a450c2a7b1a8f6ad184ed045466719aa5d13e281c6d8cec200a5d8befc5553",
+      "display": "assets/clients/14/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "8fb3c73929851f18d024a72beb484eba7b2b55bd37d321a9c14e6b2f1694584c",
       "crop": [
         28,
         28,
@@ -159,16 +277,30 @@
         66
       ],
       "size": [
+        444,
+        76
+      ],
+      "restorationSource": "assets/clients/14/logo/display.webp",
+      "restorationSourceSha256": "b8a450c2a7b1a8f6ad184ed045466719aa5d13e281c6d8cec200a5d8befc5553",
+      "restorationSourceSize": [
         222,
         38
-      ]
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 65,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 15,
       "original": "assets/clients/15/logo/2bdd85aed04549cf2170.jpg",
-      "display": "assets/clients/15/logo/display.webp",
-      "status": "white-margin-crop",
-      "sha256": "7bba5599ab90ef45b0b884947e6d96718abd73b09cb60006fe02053975636fb6",
+      "display": "assets/clients/15/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "f16143dc23dafefd35580b9ea7e1407ec2761ee915b51bd4cb50c6822400cc80",
       "crop": [
         8,
         8,
@@ -176,9 +308,23 @@
         52
       ],
       "size": [
+        382,
+        88
+      ],
+      "restorationSource": "assets/clients/15/logo/display.webp",
+      "restorationSourceSha256": "7bba5599ab90ef45b0b884947e6d96718abd73b09cb60006fe02053975636fb6",
+      "restorationSourceSize": [
         191,
         44
-      ]
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 55,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 16,
@@ -206,9 +352,9 @@
     {
       "number": 18,
       "original": "assets/clients/18/logo/9775dcbe97dc90e80b81.jpg",
-      "display": "assets/clients/18/logo/display.webp",
-      "status": "white-margin-crop",
-      "sha256": "210734ee2a5107a5b23ecf14bbe6de8ec3be20d6cb8055aaada03a1ce37b731f",
+      "display": "assets/clients/18/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "c23eba7092a4dc2d890dc00c7678e21a4ffc2adebda08f4b5c37a9870252ff0b",
       "crop": [
         0,
         7,
@@ -216,9 +362,23 @@
         37
       ],
       "size": [
+        400,
+        60
+      ],
+      "restorationSource": "assets/clients/18/logo/display.webp",
+      "restorationSourceSha256": "210734ee2a5107a5b23ecf14bbe6de8ec3be20d6cb8055aaada03a1ce37b731f",
+      "restorationSourceSize": [
         200,
         30
-      ]
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 80,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 19,
@@ -229,9 +389,9 @@
     {
       "number": 20,
       "original": "assets/clients/20/logo/37d7d41d0f4b20d20d52.png",
-      "display": "assets/clients/20/logo/display.webp",
-      "status": "transparent-margin-crop",
-      "sha256": "bb2bca38d9dbe53ba46728ad9367b1fbc2612604135f670760cd5aa3a3de1c7a",
+      "display": "assets/clients/20/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "584bd3e9b61a59ed129817a4e7c1b7a2f1acf35900b14911c44e125cd7fe1d21",
       "crop": [
         6,
         8,
@@ -239,9 +399,23 @@
         70
       ],
       "size": [
+        284,
+        124
+      ],
+      "restorationSource": "assets/clients/20/logo/display.webp",
+      "restorationSourceSha256": "bb2bca38d9dbe53ba46728ad9367b1fbc2612604135f670760cd5aa3a3de1c7a",
+      "restorationSourceSize": [
         142,
         62
-      ]
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 60,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 21,
@@ -263,21 +437,59 @@
     {
       "number": 22,
       "original": "assets/clients/22/logo/cdd45ee7f4c53c05e035.png",
-      "display": "assets/clients/22/logo/cdd45ee7f4c53c05e035.png",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/22/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "b9d0bfee6ae251d9dc899e1ae60a767c5536828c69d8bec546f58c514dc5a2a3",
+      "size": [
+        366,
+        152
+      ],
+      "restorationSource": "assets/clients/22/logo/cdd45ee7f4c53c05e035.png",
+      "restorationSourceSha256": "cdd45ee7f4c53c05e03582a34ca26efa533170fedb8ceab1bc48a3b58f9f50c2",
+      "restorationSourceSize": [
+        183,
+        76
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 65,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 23,
       "original": "assets/clients/23/logo/ff93694e5840fcad737f.png",
-      "display": "assets/clients/23/logo/ff93694e5840fcad737f.png",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/23/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "cc8629fa73e843443a79777a4a24e70e7cf246762a503287751833a662fe9318",
+      "size": [
+        300,
+        204
+      ],
+      "restorationSource": "assets/clients/23/logo/ff93694e5840fcad737f.png",
+      "restorationSourceSha256": "ff93694e5840fcad737fda36448186e299c769b3a68c2234dce9654817ab8db8",
+      "restorationSourceSize": [
+        150,
+        102
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 55,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 24,
       "original": "assets/clients/24/logo/db03066275fdc47231e2.gif",
-      "display": "assets/clients/24/logo/display.webp",
-      "status": "edge-connected-paper-cleanup-and-crop",
-      "sha256": "dc60d7d9bde7de8656405736164fcec30ac67acb7ddfad1c49a3ee92e9dd7f6a",
+      "display": "assets/clients/24/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "44716f2b149bcea438f4e5ce22cff2686f366bbaa6fb7708c9806d66eb71311e",
       "crop": [
         0,
         0,
@@ -285,21 +497,73 @@
         55
       ],
       "size": [
+        400,
+        110
+      ],
+      "restorationSource": "assets/clients/24/logo/display.webp",
+      "restorationSourceSha256": "dc60d7d9bde7de8656405736164fcec30ac67acb7ddfad1c49a3ee92e9dd7f6a",
+      "restorationSourceSize": [
         200,
         55
-      ]
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 65,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 25,
       "original": "assets/clients/25/logo/8bbbcc3ed8f472bb9b5b.png",
-      "display": "assets/clients/25/logo/8bbbcc3ed8f472bb9b5b.png",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/25/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "8c60cc8948a8ffa1e6220e8ce8da1662663fb5ff5bac3f16322658e4cd181969",
+      "size": [
+        300,
+        136
+      ],
+      "restorationSource": "assets/clients/25/logo/8bbbcc3ed8f472bb9b5b.png",
+      "restorationSourceSha256": "8bbbcc3ed8f472bb9b5b3d899915041080bbedbd6d6688cc1a7aaef2005a9003",
+      "restorationSourceSize": [
+        150,
+        68
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 70,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 26,
       "original": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
-      "display": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/26/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "3e3604ccb7f4f511222866f23f226738ffa0803de6ba13cfdd86265cd4526445",
+      "size": [
+        270,
+        160
+      ],
+      "restorationSource": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
+      "restorationSourceSha256": "ed3df38d98fb5d7b2f73615a3220703a162e4093a9f2d878821743a69488f813",
+      "restorationSourceSize": [
+        135,
+        80
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 65,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 27,
@@ -317,9 +581,9 @@
     {
       "number": 28,
       "original": "assets/clients/28/logo/9695b2c8a2ed0d82de91.jpg",
-      "display": "assets/clients/28/logo/display.webp",
-      "status": "edge-connected-paper-cleanup-and-crop",
-      "sha256": "0cd907991134dfb48ecbd42005f14d23cbe25970344427d82f32c1212d63b443",
+      "display": "assets/clients/28/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "a6c5563bda8324afe96957f7d1e53d84b45001ae2db800fb63d7665c7640f4e6",
       "crop": [
         3,
         0,
@@ -327,9 +591,23 @@
         56
       ],
       "size": [
+        290,
+        112
+      ],
+      "restorationSource": "assets/clients/28/logo/display.webp",
+      "restorationSourceSha256": "0cd907991134dfb48ecbd42005f14d23cbe25970344427d82f32c1212d63b443",
+      "restorationSourceSize": [
         145,
         56
-      ]
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 70,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 29,
@@ -349,8 +627,27 @@
     {
       "number": 30,
       "original": "assets/clients/30/logo/6ec02192d2d7febaaf30.jpg",
-      "display": "assets/clients/30/logo/6ec02192d2d7febaaf30.jpg",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/30/logo/display-restored.webp",
+      "status": "conservative-raster-display-restoration",
+      "sha256": "beba816bdea6ada2b4b056b479d42c927b458d2d20f57b55d4bd5defe95835a7",
+      "size": [
+        300,
+        222
+      ],
+      "restorationSource": "assets/clients/30/logo/6ec02192d2d7febaaf30.jpg",
+      "restorationSourceSha256": "6ec02192d2d7febaaf30a4b6019285922729ab3578c786545097a017b79b4b4b",
+      "restorationSourceSize": [
+        150,
+        111
+      ],
+      "restorationMethod": {
+        "scale": 2,
+        "resampling": "Lanczos",
+        "unsharpRadius": 1.25,
+        "percent": 55,
+        "threshold": 3
+      },
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
     },
     {
       "number": 31,
