@@ -10,7 +10,7 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"qa-artifacts/logo-source-research";OUT.mkdir(parents=True,exist_ok=True)
 BASE=ROOT/"docs/page-audits/clients"
 SOURCE_MANIFEST=json.loads((BASE/"logo-source-research.json").read_text())
-SOURCES=SOURCE_MANIFEST.get("currentBrandCandidates") or SOURCE_MANIFEST["candidates"]
+SOURCES=SOURCE_MANIFEST.get(SOURCE_MANIFEST.get("activeResearchPhase","currentBrandCandidates")) or SOURCE_MANIFEST["candidates"]
 logos=json.loads((BASE/"logo-audit.json").read_text())["cards"]
 def fetch(url,limit):
     req=urllib.request.Request(url,headers={"User-Agent":"MDIS-migration-asset-review/1.0"})
@@ -38,9 +38,17 @@ def process(c):
     n=c["number"];folder=OUT/f"{n:02d}"/c.get("id","historical");folder.mkdir(parents=True,exist_ok=True)
     out={"number":n,"id":c.get("id","historical"),"phase":c.get("phase","historical"),"source":c["source"],"note":c["note"],"candidates":[]}
     try:
-        raw,final=fetch(c["url"],12*1024*1024 if c["kind"]=="pdf" else 3*1024*1024)
+        raw,final=fetch(c["url"],c.get("maxBytes",12*1024*1024 if c["kind"] in {"pdf","pdf-crop"} else 3*1024*1024))
         if c["kind"] in {"svg","image"}:
             out["candidates"].append(save_candidate(n,"source",final,raw,folder))
+        elif c["kind"]=="pdf-crop":
+            doc=fitz.open(stream=raw,filetype="pdf");page=doc[c["page"]]
+            rect=page.rect;clip=fitz.Rect(*[v*d for v,d in zip(c["clip"],[rect.width,rect.height,rect.width,rect.height])])
+            page.get_pixmap(matrix=fitz.Matrix(1.5,1.5),alpha=False).save(str(folder/"full-page.png"))
+            pix=page.get_pixmap(matrix=fitz.Matrix(5,5),clip=clip,alpha=False)
+            asset=folder/f"{n:02d}-document-crop.png";pix.save(str(asset))
+            (folder/"source.pdf").write_bytes(raw)
+            out["candidates"].append({"file":str(asset.relative_to(OUT)),"preview":str(asset.relative_to(OUT)),"url":final,"sha256":hashlib.sha256(asset.read_bytes()).hexdigest(),"size":[pix.width,pix.height],"bytes":asset.stat().st_size,"sourcePdfSha256":hashlib.sha256(raw).hexdigest(),"page":c["page"]+1,"clip":list(clip),"renderScale":5,"fullPage":str((folder/"full-page.png").relative_to(OUT)),"note":"Document crop candidate, not native raster master; inspect actual paths/images and page before promotion."})
         elif c["kind"]=="pdf":
             doc=fitz.open(stream=raw,filetype="pdf");page=doc[2]
             p=folder/"brandbook-page-3.png";page.get_pixmap(matrix=fitz.Matrix(2.5,2.5),alpha=False).save(str(p))
@@ -51,7 +59,7 @@ def process(c):
             hits=[]
             for img in soup.select("img[src], img[data-src], source[srcset]"):
                 attrs=" ".join(str(img.get(k,"")) for k in ("src","data-src","srcset","class","alt","id"))
-                if not re.search(r"logo|логотип|brand",attrs,re.I):continue
+                if not re.search(r"logo|логотип|brand|gardia|gardi|гардия|росгосстрах|rosseti|россети|1721e8f2",attrs,re.I):continue
                 src=img.get("data-src") or img.get("src") or img.get("srcset","").split(",")[0].split(" ")[0]
                 u=urllib.parse.urljoin(final,src)
                 if urllib.parse.urlsplit(u).scheme=="https" and u not in hits:hits.append(u)
@@ -61,7 +69,7 @@ def process(c):
                     if b"xmlns=" not in rawsvg:rawsvg=rawsvg.replace(b"<svg",b'<svg xmlns="http://www.w3.org/2000/svg"',1)
                     out["candidates"].append(save_candidate(n,f"inline-{len(out['candidates'])+1}",final,rawsvg,folder))
                 except Exception as e:out.setdefault("assetErrors",[]).append({"url":final,"error":str(e)})
-            for pos,u in enumerate(hits[:5]):
+            for pos,u in enumerate(hits[:12]):
                 try:
                     data,f=fetch(u,2*1024*1024)
                     out["candidates"].append(save_candidate(n,f"image-{pos+1}",f,data,folder))

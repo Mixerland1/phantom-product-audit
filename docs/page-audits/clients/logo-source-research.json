@@ -287,7 +287,8 @@
         "note": "Official downloadable light-background logo, gradient wordmark and geometric bird. Exact bytes."
       }
     ],
-    "reviewed": "Actual preview pixels inspected locally. RGSL association mark red, effective ink 226×18; broker SVG embeds a raster in grey/red, not genuine vector. Do not select until current variant is confirmed. Rosseti annual report extraction undefined SVG size; official page no candidates. Gardia TLS error and broker direct 404. Keep TLS validation."
+    "reviewed": "Actual preview pixels inspected locally. RGSL association mark red, effective ink 226×18; broker SVG embeds a raster in grey/red, not genuine vector. Do not select until current variant is confirmed. Rosseti annual report extraction undefined SVG size; official page no candidates. Gardia TLS error and broker direct 404. Keep TLS validation.",
+    "importedCommit": "a9ee25132f12cd11a9b3e8825c7e5b99f6e73ad0"
   },
   "followupCurrentSources": [
     {
@@ -320,5 +321,122 @@
       "url": "https://aszh.ru/member-association/full-members/",
       "note": "Look for full-size member asset, verify current color."
     }
-  ]
+  ],
+  "secondRoundCandidates": [
+    {
+      "number": 11,
+      "id": "rosseti-brandbook-2023",
+      "kind": "pdf-crop",
+      "url": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+      "source": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+      "note": "Official brandbook p.5: first Russian parent group mark, visually checked against rendered page. Crop only mark, no regional caption.",
+      "phase": "current-brand-round2",
+      "page": 4,
+      "clip": [
+        0.275,
+        0.175,
+        0.725,
+        0.278
+      ],
+      "maxBytes": 50331648
+    },
+    {
+      "number": 11,
+      "id": "rosseti-dezigma",
+      "kind": "site",
+      "url": "https://dezigma.com/logos/rosseti/",
+      "source": "https://dezigma.com/logos/rosseti/",
+      "note": "Secondary 2026 source; reject square icon inconsistent with circular 2023 official brandbook unless more recent official parent identity is established.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 20,
+      "id": "rgsl-disclosure",
+      "kind": "pdf-crop",
+      "url": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
+      "source": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
+      "note": "Exact insurer disclosure, p.1 header gray/red registered trademark 436178. Compare with current association and broker; document is from 2021 so not alone proof of current usage.",
+      "phase": "current-brand-round2",
+      "page": 0,
+      "clip": [
+        0.052,
+        0.032,
+        0.395,
+        0.06
+      ],
+      "maxBytes": 20971520
+    },
+    {
+      "number": 20,
+      "id": "rgsl-association-full",
+      "kind": "site",
+      "url": "https://aszh.ru/member-association/full-members/",
+      "source": "https://aszh.ru/member-association/full-members/",
+      "note": "Find actual original-size logo URL in association member listing.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 20,
+      "id": "rgsl-association-original",
+      "kind": "image",
+      "url": "https://aszh.ru/wp-content/uploads/1721e8f2a8f289be478a1b93f527ea8c.png",
+      "source": "https://aszh.ru/wp-content/uploads/1721e8f2a8f289be478a1b93f527ea8c.png",
+      "note": "Full-size variant of previously retrieved member mark; verify against current page.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 29,
+      "id": "gardia-official-document",
+      "kind": "pdf-crop",
+      "url": "https://gardiask.ru/files/359/pravila_strahovaniya1.pdf",
+      "source": "https://gardiask.ru/files/359/pravila_strahovaniya1.pdf",
+      "note": "Official 2023 rules, p.1 top-left GARDIA boxed mark. Screenshot unavailable; crop is preliminary, inspect page and pixels before use.",
+      "phase": "current-brand-round2",
+      "page": 0,
+      "clip": [
+        0.02,
+        0.02,
+        0.36,
+        0.14
+      ],
+      "maxBytes": 25165824
+    },
+    {
+      "number": 29,
+      "id": "gardia-insur-info",
+      "kind": "site",
+      "url": "https://www.insur-info.ru/orgsandcomps/8147/",
+      "source": "https://www.insur-info.ru/orgsandcomps/8147/",
+      "note": "Sector directory for exact insurer; compare boxed navy wordmark with orange square to official document.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 29,
+      "id": "gardia-insur-info-register",
+      "kind": "site",
+      "url": "https://www.insur-info.ru/orgsandcomps/8147/register/?section=r03",
+      "source": "https://www.insur-info.ru/orgsandcomps/8147/register/?section=r03",
+      "note": "Sector directory licensing page; same registration 3947.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 29,
+      "id": "gardia-finuslugi",
+      "kind": "site",
+      "url": "https://finuslugi.ru/kompanija/chartis",
+      "source": "https://finuslugi.ru/kompanija/chartis",
+      "note": "Check exact insurer name and image.",
+      "phase": "current-brand-round2"
+    },
+    {
+      "number": 29,
+      "id": "gardia-broker-page",
+      "kind": "site",
+      "url": "https://www.infullbroker.ru/companies/gardiya/",
+      "source": "https://www.infullbroker.ru/companies/gardiya/",
+      "note": "Discover actual asset from page instead of failed guessed direct SVG.",
+      "phase": "current-brand-round2"
+    }
+  ],
+  "activeResearchPhase": "secondRoundCandidates"
 }
