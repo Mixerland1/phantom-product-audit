@@ -598,5 +598,50 @@
       "note": "Owner-approved red RGS Life logo; source company site per Wikipedia description, August 2018. Retrieve exact bytes and visually compare against supplied 1280×180 reference before promotion.",
       "phase": "owner-final-logo"
     }
-  ]
+  ],
+  "finalOwnerLogoReview": {
+    "date": "2026-12-12",
+    "run": 49010249393,
+    "artifact": 16632097757,
+    "pdfSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+    "page": 7,
+    "drawings": 227,
+    "embeddedImages": 0,
+    "branchCrops": [
+      {
+        "number": 9,
+        "clip": [
+          309,
+          104,
+          394,
+          133
+        ],
+        "scale": 12,
+        "size": [
+          1020,
+          348
+        ]
+      },
+      {
+        "number": 10,
+        "clip": [
+          58,
+          423,
+          143,
+          452
+        ],
+        "scale": 12,
+        "size": [
+          1020,
+          348
+        ]
+      }
+    ],
+    "review": "Both precise official lockups visually inspected after rendering PDF vector paths. RGS original SVG rejected by safe extractor; exact 3840px Wikimedia-rendered PNG from same file page visually verified against owner red mark. Do not publish unsafe SVG.",
+    "rgslThumbnail": "https://thumb.wikimedia.org/wikipedia/ru/thumb/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg/3840px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg.png",
+    "rgslThumbnailSize": [
+      3840,
+      538
+    ]
+  }
 }
