@@ -25,7 +25,7 @@ def check(card):
         desc=soup.find("meta",attrs={"name":"description"})
         excerpt=re.sub(r"\s+"," ",soup.get_text(" ",strip=True))[:900]
         result.update(status="http-ok" if status==200 and urllib.parse.urlsplit(final).scheme=="https" else "manual-review",http=status,final=final,contentType=ct,pageTitle=title,headings=headings,description=desc.get("content","") if desc else "",excerpt=excerpt)
-        if re.search(r"домен (продается|продаётся)|domain (for sale|expired)|parking|captcha|access denied|проверка браузера|доступ ограничен|just a moment",title+" "+excerpt,re.I):
+        if not excerpt.strip() or re.search(r"домен (продается|продаётся)|domain (for sale|expired)|parking|captcha|access denied|проверка браузера|проверка безопасности|проверки безопасности|доступ ограничен|just a moment",title+" "+excerpt,re.I):
             result["status"]="manual-review"
     except Exception as e:
         result.update(status="unreachable-from-runner",error=str(e))

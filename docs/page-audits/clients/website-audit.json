@@ -9,7 +9,16 @@
       "website": "https://khvaero.ru/airport/",
       "evidence": "https://khvaero.ru/airport/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Owner-provided URL; official page policy explicitly names АО Хабаровский аэропорт."
+      "reason": "Owner-provided URL; official page policy explicitly names АО Хабаровский аэропорт.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://khvaero.ru/airport/",
+        "http": 200,
+        "pageTitle": "Аэропорт",
+        "error": null
+      }
     },
     {
       "number": 2,
@@ -17,7 +26,16 @@
       "website": "https://it2bsns.ru/o-kompanii/",
       "evidence": "https://it2bsns.ru/o-kompanii/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Letter logo i2b and email info@it2bsns.ru; exact integrator ООО Айтуби."
+      "reason": "Letter logo i2b and email info@it2bsns.ru; exact integrator ООО Айтуби.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://it2bsns.ru/o-kompanii/",
+        "http": 200,
+        "pageTitle": "О компании i2b - Айтуби - ИТ и ИБ услуги для бизнеса",
+        "error": null
+      }
     },
     {
       "number": 3,
@@ -25,7 +43,16 @@
       "website": "https://visit.rushydro.ru/excursions/ssh/",
       "evidence": "https://visit.rushydro.ru/excursions/ssh/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official РусГидро page specifically for Саяно-Шушенская ГЭС; operator logo matches letter."
+      "reason": "Official РусГидро page specifically for Саяно-Шушенская ГЭС; operator logo matches letter.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://visit.rushydro.ru/excursions/ssh/",
+        "http": 200,
+        "pageTitle": "Саяно-Шушенская ГЭС",
+        "error": null
+      }
     },
     {
       "number": 4,
@@ -33,7 +60,17 @@
       "website": "https://tjmport.ru/",
       "evidence": "https://tjmport.ru/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official site explicitly named аэропорт Тюмень (Рощино)."
+      "reason": "Official site explicitly named аэропорт Тюмень (Рощино).",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "manual-review",
+        "final": "https://tjmport.ru/",
+        "http": 200,
+        "pageTitle": "",
+        "error": null,
+        "note": "Runner returned empty text; independent web retrieval on 12 December displayed complete official airport site with today's flight information."
+      }
     },
     {
       "number": 5,
@@ -67,7 +104,16 @@
       "website": "https://www.technoforward.ru/contact-us",
       "evidence": "https://www.technoforward.ru/contact-us",
       "status": "confirmed-brand-or-entity",
-      "reason": "Original letter technoforward.ru; exact NEC distributor and ООО Техно Форвард."
+      "reason": "Original letter technoforward.ru; exact NEC distributor and ООО Техно Форвард.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://www.technoforward.ru/contact-us",
+        "http": 200,
+        "pageTitle": "Дистрибьютор NEC в России | SL2100 | SV9100 | SV9300 | Технофорвард",
+        "error": null
+      }
     },
     {
       "number": 8,
@@ -75,7 +121,16 @@
       "website": "https://kommunit.ru/",
       "evidence": "https://kommunit.ru/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Original letter has kommunit.ru and phone +7 495 909 94 48; same commercial contact, current footer names ООО Комьюнит rather than ООО Комьюнит Сервис; link to commercial brand, not claim of legal continuity."
+      "reason": "Original letter has kommunit.ru and phone +7 495 909 94 48; same commercial contact, current footer names ООО Комьюнит rather than ООО Комьюнит Сервис; link to commercial brand, not claim of legal continuity.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://kommunit.ru/",
+        "http": 200,
+        "pageTitle": "Комьюнит | Инженерные IT-решения — Проектирование, поставка, монтаж и обслуживание инженерных ИТ-решений по всей России.",
+        "error": null
+      }
     },
     {
       "number": 9,
@@ -83,7 +138,16 @@
       "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
       "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official parent group report explicitly describes МЭС Центра; historical ФСК branch logo, not separate regional distributor."
+      "reason": "Official parent group report explicitly describes МЭС Центра; historical ФСК branch logo, not separate regional distributor.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "http": 200,
+        "pageTitle": "Территории присутствия Группы компаний «Россети» – О Компании – Годовой отчет ПАО «Россети» за 2023 г.",
+        "error": null
+      }
     },
     {
       "number": 10,
@@ -91,7 +155,16 @@
       "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
       "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official parent group report explicitly describes МЭС Сибири; historical branch, not Россети Сибирь distributor."
+      "reason": "Official parent group report explicitly describes МЭС Сибири; historical branch, not Россети Сибирь distributor.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "http": 200,
+        "pageTitle": "Территории присутствия Группы компаний «Россети» – О Компании – Годовой отчет ПАО «Россети» за 2023 г.",
+        "error": null
+      }
     },
     {
       "number": 11,
@@ -99,7 +172,17 @@
       "website": "https://www.rosseti.ru/company/",
       "evidence": "https://www.rosseti.ru/company/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official corporate profile."
+      "reason": "Official corporate profile.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "manual-review",
+        "final": "https://www.rosseti.ru/company/",
+        "http": 200,
+        "pageTitle": "Проверка безопасности",
+        "error": null,
+        "note": "Runner returned JavaScript security check; official company profile confirmed by indexed source, no bypass attempted."
+      }
     },
     {
       "number": 12,
@@ -107,7 +190,16 @@
       "website": "https://new.minicom.ru/",
       "evidence": "https://new.minicom.ru/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Original Информтехника logo and telecom group identity; official group site."
+      "reason": "Original Информтехника logo and telecom group identity; official group site.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://new.minicom.ru/",
+        "http": 200,
+        "pageTitle": "ГК Информтехника",
+        "error": null
+      }
     },
     {
       "number": 13,
@@ -127,7 +219,16 @@
       "additionalEvidence": [
         "https://www.cbr.ru/finorg/foinfo/?ogrn=1027739007768"
       ],
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://sbercib.ru/",
+        "http": 200,
+        "pageTitle": "SberCIB — продукты и аналитика для бизнеса от Сбербанка",
+        "error": null
+      }
     },
     {
       "number": 15,
@@ -151,7 +252,17 @@
       "website": "https://www.rosseti.ru/company/",
       "evidence": "https://www.rosseti.ru/company/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official history and reorganisation from FSK EES; preserve historic name/logo."
+      "reason": "Official history and reorganisation from FSK EES; preserve historic name/logo.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "manual-review",
+        "final": "https://www.rosseti.ru/company/",
+        "http": 200,
+        "pageTitle": "Проверка безопасности",
+        "error": null,
+        "note": "Runner returned JavaScript security check; official company profile confirmed by indexed source, no bypass attempted."
+      }
     },
     {
       "number": 18,
@@ -164,7 +275,16 @@
         "https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=11010561-1-1&regionID=43",
         "https://sbercib.ru/"
       ],
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://sbercib.ru/",
+        "http": 200,
+        "pageTitle": "SberCIB — продукты и аналитика для бизнеса от Сбербанка",
+        "error": null
+      }
     },
     {
       "number": 19,
@@ -186,7 +306,16 @@
         "https://cbr.ru/finorg/foinfo/rbr/?inn=007743504307",
         "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514"
       ],
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "unreachable-from-runner",
+        "final": null,
+        "http": null,
+        "pageTitle": null,
+        "error": "Remote end closed connection without response"
+      }
     },
     {
       "number": 21,
@@ -220,16 +349,24 @@
     {
       "number": 24,
       "title": "Интеком",
-      "website": null,
-      "evidence": null,
-      "status": "unconfirmed",
-      "reason": "Original letter dated 10.04.2009 includes info@intecom.info and Saint Petersburg address. Government GISP identifies current ООО Интеком, INN 7813344258; industry source lists intecom.info. Direct HTTPS page could not be opened; leave unlinked pending reachability check.",
-      "candidateWebsite": "https://intecom.info/",
+      "website": "https://intecom.info/",
+      "evidence": "https://gisp.gov.ru/company-catalog/company/11532",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Original letter domain and Saint Petersburg identity match; run 48994672404 returned HTTP 200 with actual telecommunications manufacturer homepage, matching domain, phone region and business profile.",
       "additionalEvidence": [
         "https://gisp.gov.ru/company-catalog/company/11532",
         "https://xn----8sbbgmckh0cdnhocihne.xn--p1ai/article/dlya_bezuprechnoi_promishlennoi_svyazi?erid=2SDnjd8qRKZ"
       ],
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://intecom.info/",
+        "http": 200,
+        "pageTitle": "Главная",
+        "error": null
+      }
     },
     {
       "number": 25,
@@ -237,7 +374,16 @@
       "website": "https://www.uservice.ru/about/info/",
       "evidence": "https://www.uservice.ru/about/info/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official information explicitly identifies ООО У Сервис+; original letter identifies same brand."
+      "reason": "Official information explicitly identifies ООО У Сервис+; original letter identifies same brand.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://www.uservice.ru/about/info/",
+        "http": 200,
+        "pageTitle": "Обязательная информация для потребителей | «У Сервис+»",
+        "error": null
+      }
     },
     {
       "number": 26,
@@ -249,7 +395,16 @@
       "additionalEvidence": [
         "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/"
       ],
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/",
+        "http": 200,
+        "pageTitle": "АО \"Газпром газораспределение Сыктывкар\"",
+        "error": null
+      }
     },
     {
       "number": 27,
@@ -257,7 +412,16 @@
       "website": "https://flysmartavia.com/about",
       "evidence": "https://flysmartavia.com/news/20140204/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official corporate history confirms Аэрофлот-Норд → Нордавиа; official Smartavia about page. Preserve original historical name and logo."
+      "reason": "Official corporate history confirms Аэрофлот-Норд → Нордавиа; official Smartavia about page. Preserve original historical name and logo.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://flysmartavia.com/about",
+        "http": 200,
+        "pageTitle": "О компании — Smartavia",
+        "error": null
+      }
     },
     {
       "number": 28,
@@ -265,7 +429,16 @@
       "website": "https://avtomir.ru/",
       "evidence": "https://avtomir.ru/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official dealer group Автомир; original logo/letter brand match."
+      "reason": "Official dealer group Автомир; original logo/letter brand match.",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "http-ok",
+        "final": "https://avtomir.ru/",
+        "http": 200,
+        "pageTitle": "Автомир — официальный дилер автомобилей в Москве, продажа, гарантия, скидки, специальные предложения на новые автомобили",
+        "error": null
+      }
     },
     {
       "number": 29,
@@ -280,15 +453,31 @@
         "https://www.cbr.ru/finorg/foinfo/?ogrn=1047796329250",
         "https://gardiask.ru/about-us/istoriya-kompanii/"
       ],
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "run": 48994672404,
+        "date": "2026-12-12",
+        "status": "unreachable-from-runner",
+        "final": null,
+        "http": null,
+        "pageTitle": null,
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      }
     },
     {
       "number": 30,
       "title": "1-С ВИКТОРИЯ",
-      "website": null,
-      "evidence": null,
-      "status": "unconfirmed",
-      "reason": "Original ООО 1С:Франчайзи ВИКТОРИЯ; exact official domain needs confirmation."
+      "website": "https://www.1c-victory.ru/",
+      "evidence": "https://consulting.1c.ru/partners/105606.html",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Exact company name in official 1C partner directory and direct site; official 1C ERP partner record https://1c.ru/rus/partners/PartnersRatings/ERP/erp-rate-info.jsp?id=54903 lists this domain. Direct current web retrieval on 12 December showed actual company homepage.",
+      "checkedOn": "2026-12-12",
+      "networkCheck": {
+        "date": "2026-12-12",
+        "status": "direct-web-content-confirmed",
+        "final": "https://www.1c-victory.ru/",
+        "note": "CI recheck pending"
+      }
     },
     {
       "number": 31,
@@ -298,5 +487,17 @@
       "status": "unconfirmed",
       "reason": "Historical Компания Телесвязь; exact entity/site needs confirmation."
     }
-  ]
+  ],
+  "lastNetworkRun": {
+    "run": 48994672404,
+    "artifact": 16624739588,
+    "date": "2026-12-12",
+    "previousPublished": 17,
+    "http200": 18,
+    "contentConfirmedByRunner": 15,
+    "manualReview": 3,
+    "unreachable": 2,
+    "noUrl": 11,
+    "note": "HTTP 200 includes unpublished candidate 24; three HTTP responses do not confirm page content. 4 confirmed independently; 11 and 17 security challenge; 20 and 29 remain unlinked. New links 24 and 30 bring total to 19."
+  }
 }
