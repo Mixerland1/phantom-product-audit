@@ -159,7 +159,7 @@
       "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
       "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official parent group report explicitly describes МЭС Центра; historical ФСК branch logo, not separate regional distributor.",
+      "reason": "Official parent group report explicitly describes МЭС Центра; historical ФСК branch logo, not separate regional distributor. Владелец требует отдельную карточку исходного клиента; ссылка на официальную страницу группы/преемника, не отдельное юридическое лицо.",
       "networkCheck": {
         "run": 48995677034,
         "date": "2026-12-12",
@@ -169,8 +169,8 @@
         "pageTitle": "Территории присутствия Группы компаний «Россети» – О Компании – Годовой отчет ПАО «Россети» за 2023 г.",
         "error": null
       },
-      "catalogueStatus": "merge",
-      "public": false
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 10,
@@ -178,7 +178,7 @@
       "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
       "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official parent group report explicitly describes МЭС Сибири; historical branch, not Россети Сибирь distributor.",
+      "reason": "Official parent group report explicitly describes МЭС Сибири; historical branch, not Россети Сибирь distributor. Владелец требует отдельную карточку исходного клиента; ссылка на официальную страницу группы/преемника, не отдельное юридическое лицо.",
       "networkCheck": {
         "run": 48995677034,
         "date": "2026-12-12",
@@ -188,8 +188,8 @@
         "pageTitle": "Территории присутствия Группы компаний «Россети» – О Компании – Годовой отчет ПАО «Россети» за 2023 г.",
         "error": null
       },
-      "catalogueStatus": "merge",
-      "public": false
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 11,
@@ -302,7 +302,7 @@
       "website": "https://www.rosseti.ru/company/",
       "evidence": "https://www.rosseti.ru/company/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Official history and reorganisation from FSK EES; preserve historic name/logo.",
+      "reason": "Official history and reorganisation from FSK EES; preserve historic name/logo. Владелец требует отдельную карточку исходного клиента; ссылка на официальную страницу группы/преемника, не отдельное юридическое лицо.",
       "networkCheck": {
         "run": 48995677034,
         "date": "2026-12-12",
@@ -317,8 +317,8 @@
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
       },
-      "catalogueStatus": "merge",
-      "public": false
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 18,
@@ -326,7 +326,7 @@
       "website": "https://sbercib.ru/",
       "evidence": "https://www.garant.ru/products/ipo/prime/doc/70177116/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Government order explanation confirms investment company Troika Dialog renamed ZAO Sberbank CIB; official Sber press confirms acquisition; accessible SberCIB brand site. Historical client name/logo preserved.",
+      "reason": "Government order explanation confirms investment company Troika Dialog renamed ZAO Sberbank CIB; official Sber press confirms acquisition; accessible SberCIB brand site. Historical client name/logo preserved. Владелец требует отдельную карточку исходного клиента; ссылка на официальную страницу группы/преемника, не отдельное юридическое лицо.",
       "additionalEvidence": [
         "https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=11010561-1-1&regionID=43",
         "https://sbercib.ru/"
@@ -341,8 +341,8 @@
         "pageTitle": "SberCIB — продукты и аналитика для бизнеса от Сбербанка",
         "error": null
       },
-      "catalogueStatus": "merge",
-      "public": false
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 19,

@@ -180,14 +180,40 @@
     {
       "number": 9,
       "original": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
-      "display": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/11/logo/display-restored.webp",
+      "status": "interim-current-parent-mark-for-branch",
+      "previousDisplay": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
+      "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+      "size": [
+        450,
+        132
+      ],
+      "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+      "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
+      "restorationSourceSize": [
+        225,
+        66
+      ],
+      "note": "Временный общий знак Россетей, филиал различается подписью; официальный фирменный блок филиала ещё проверяется. Исходный логотип сохранён."
     },
     {
       "number": 10,
       "original": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
-      "display": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/11/logo/display-restored.webp",
+      "status": "interim-current-parent-mark-for-branch",
+      "previousDisplay": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
+      "sha256": "aa016241e9cdb06f036f3710e4e9037655644da3557fc80a5df88059792849d0",
+      "size": [
+        450,
+        132
+      ],
+      "restorationSource": "assets/clients/11/logo/56c9053e45e915d103c7.png",
+      "restorationSourceSha256": "56c9053e45e915d103c799da1b2e06745926fe215f8083ae8c16848baceb6d19",
+      "restorationSourceSize": [
+        225,
+        66
+      ],
+      "note": "Временный общий знак Россетей, филиал различается подписью; официальный фирменный блок филиала ещё проверяется. Исходный логотип сохранён."
     },
     {
       "number": 11,
@@ -362,7 +388,8 @@
       "number": 17,
       "original": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
       "display": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
-      "status": "original-visually-reviewed"
+      "status": "original-visually-reviewed",
+      "note": " Исторический знак отдельного исходного клиента намеренно сохранён; актуальное название указано в подписи."
     },
     {
       "number": 18,
@@ -393,7 +420,7 @@
         "percent": 80,
         "threshold": 3
       },
-      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately. Исторический знак отдельного исходного клиента намеренно сохранён; актуальное название указано в подписи."
     },
     {
       "number": 19,

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "checkedOn": "2026-12-12",
-  "policy": "Historical MDIS source establishes past customer relationship only. Current public card requires an existing operating organization/brand with identity matched; not evidence of an active MDIS contract. Preserve all original letters and asset history. Rebranded cards held until current logo and name are ready. No unverified legal succession.",
+  "policy": "Historical MDIS source establishes past customer relationship only. Current public card requires an existing operating organization/brand with identity matched; not evidence of an active MDIS contract. Preserve all original letters and asset history. Rebranded cards held until current logo and name are ready. No unverified legal succession. По решению владельца 12.12.2026 единица каталога — отдельный исходный заказчик МДИС, включая филиалы и самостоятельные исторические клиентские записи. Принадлежность к группе или смена юрлица не повод для объединения; merge только доказанный повтор одной и той же исходной клиентской записи после согласования владельца.",
   "cards": [
     {
       "number": 1,
@@ -142,39 +142,43 @@
     {
       "number": 9,
       "originalName": "ФСК Центр",
-      "status": "merge",
-      "currentName": "Россети",
-      "reason": "Historical ФСК Центр branch, represented by current group card 11.",
+      "status": "keep",
+      "currentName": "Россети – МЭС Центра",
+      "reason": "Действующий филиал ПАО «Россети» – МЭС Центра (историческая карточка ФСК Центр). Сохраняется отдельным заказчиком по решению владельца. Не путать с ПАО «Россети Центр». Филиал подтверждён официальным перечнем географии и закупкой 2026 года. Временно используется знак группы, требуется сверка фирменного блока филиала.",
       "evidence": [
         "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
-        "https://www.rosseti.ru/company/"
+        "https://www.rosseti.ru/company/",
+        "https://www.rosseti.ru/shareholders-and-investors/disclosure-of-information/annual-reports/social-report-2023/page51679835.html",
+        "https://www.b2b-center.ru/search/number/l32616334594-1/"
       ],
-      "public": false,
-      "mergedInto": 11,
+      "public": true,
       "sourceDocuments": [
         "assets/clients/09/detail-assets/787f4efec251e9892ff5.png"
       ],
       "sourcePage": "https://mdis.ru/about/clients/fsk-tsentr/",
       "originalLogo": "assets/clients/09/logo/4bf9a8b1daf57e094db5.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "clientScope": "branch"
     },
     {
       "number": 10,
       "originalName": "МЭС Сибири",
-      "status": "merge",
-      "currentName": "Россети",
-      "reason": "Historical МЭС Сибири branch, represented by current group card 11.",
+      "status": "keep",
+      "currentName": "Россети – МЭС Сибири",
+      "reason": "Действующий филиал ПАО «Россети» – МЭС Сибири; отдельная исходная карточка и письмо МДИС. Не путать с ПАО «Россети Сибирь». Временно используется знак группы, требуется сверка фирменного блока филиала.",
       "evidence": [
-        "https://ar23.rosseti.ru/ru/about-company/geographic-reach"
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "https://www.rosseti.ru/career/training-and-development/corporate-training-centers/",
+        "https://www.b2b-center.ru/search/number/l32616334594-1/"
       ],
-      "public": false,
-      "mergedInto": 11,
+      "public": true,
       "sourceDocuments": [
         "assets/clients/10/detail-assets/21c9034670d6fa3c6a8d.png"
       ],
       "sourcePage": "https://mdis.ru/about/clients/mes-sibiri/",
       "originalLogo": "assets/clients/10/logo/4bf9a8b1daf57e094db5.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "clientScope": "branch"
     },
     {
       "number": 11,
@@ -307,41 +311,44 @@
     {
       "number": 17,
       "originalName": "ОАО ФСК ЕЭС",
-      "status": "merge",
-      "currentName": "Россети",
-      "reason": "Historical ФСК ЕЭС, consolidated with current Россети after reorganisation 09.01.2023.",
+      "status": "keep",
+      "currentName": "ФСК ЕЭС (ныне Россети)",
+      "reason": "Отдельная исходная карточка и два документа МДИС. ПАО «ФСК ЕЭС» переименовано в ПАО «Россети» в октябре 2022 г.; реорганизация завершена 09.01.2023. Сохраняется отдельная историческая клиентская запись с исходным знаком и явным нынешним названием, а не утверждение о двух самостоятельных действующих юрлицах.",
       "evidence": [
         "https://www.rosseti.ru/company/",
-        "https://www.rossetivolga.ru/ru/o_kompanii/press_tsentr/novosti_elektroenergetiki/?id=1657"
+        "https://www.rossetivolga.ru/ru/o_kompanii/press_tsentr/novosti_elektroenergetiki/?id=1657",
+        "https://ar23.rosseti.ru/ru/about-report"
       ],
-      "public": false,
-      "mergedInto": 11,
+      "public": true,
       "sourceDocuments": [
         "assets/clients/17/detail-assets/3f84811bf8ca60d36f30.png",
         "assets/clients/17/detail-assets/730c0fb17db45bf2251f.jpg"
       ],
       "sourcePage": "https://mdis.ru/about/clients/oao-fsk-ees/",
       "originalLogo": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "clientScope": "historical-customer-identity"
     },
     {
       "number": 18,
       "originalName": "Тройка диалог",
-      "status": "merge",
-      "currentName": "Сбербанк КИБ",
-      "reason": "Troika Dialog acquisition and rename; current card 14.",
+      "status": "keep",
+      "currentName": "Тройка Диалог (ныне SberCIB)",
+      "reason": "Отдельная исходная карточка и письмо МДИС. Подтверждена смена названия инвестиционной компании на Сбербанк КИБ; сохраняется исторический знак с явным актуальным названием. Не утверждать существование отдельного действующего юридического лица или нового договора.",
       "evidence": [
         "https://www.garant.ru/products/ipo/prime/doc/70177116/",
-        "https://www.cbr.ru/rbr/insideDKO/doc?id=54440"
+        "https://www.cbr.ru/rbr/insideDKO/doc?id=54440",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1027739007768",
+        "https://cbr.ru/about_br/bankstructute/dkp/tikhonovata/"
       ],
-      "public": false,
-      "mergedInto": 14,
+      "public": true,
       "sourceDocuments": [
         "assets/clients/18/detail-assets/7aeb03907b56b75c6469.jpg"
       ],
       "sourcePage": "https://mdis.ru/about/clients/troyka-dialog/",
       "originalLogo": "assets/clients/18/logo/9775dcbe97dc90e80b81.jpg",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "clientScope": "historical-customer-identity"
     },
     {
       "number": 19,
@@ -643,6 +650,41 @@
         }
       ],
       "note": "Three visually reviewed current brand assets, exact original bytes."
+    },
+    {
+      "date": "2026-12-12",
+      "baseline": "dc7b55a9b8275cb432b021dcd2ac120b6a9a9b2f",
+      "changes": [
+        {
+          "number": 9,
+          "from": "merge",
+          "to": "keep",
+          "previousReason": "Historical ФСК Центр branch, represented by current group card 11.",
+          "previousMergedInto": 11
+        },
+        {
+          "number": 10,
+          "from": "merge",
+          "to": "keep",
+          "previousReason": "Historical МЭС Сибири branch, represented by current group card 11.",
+          "previousMergedInto": 11
+        },
+        {
+          "number": 17,
+          "from": "merge",
+          "to": "keep",
+          "previousReason": "Historical ФСК ЕЭС, consolidated with current Россети after reorganisation 09.01.2023.",
+          "previousMergedInto": 11
+        },
+        {
+          "number": 18,
+          "from": "merge",
+          "to": "keep",
+          "previousReason": "Troika Dialog acquisition and rename; current card 14.",
+          "previousMergedInto": 14
+        }
+      ],
+      "note": "Владелец отменил объединение исходных клиентов по группе/юрлицу. Вернули 4 отдельные записи; 23 карточки в draft, целевые 25."
     }
   ]
 }

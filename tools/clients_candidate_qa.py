@@ -17,6 +17,10 @@ assert all(c["status"] in {"keep","current-brand-verified"} for c in public)
 assert all(not c["public"] for c in revision if c["status"] in {"archive","merge","hold","rebrand"})
 public_ids=[f'client-{c["number"]:02d}' for c in public]
 public_set={c["number"] for c in public}
+# Owner decision: separate original client records must not be collapsed by group or INN.
+assert {9,10,11,14,17,18} <= public_set
+assert all(revision[n-1]["status"]!="merge" and "mergedInto" not in revision[n-1] for n in (9,10,17,18))
+assert len({revision[n-1]["currentName"] for n in (9,10,11,14,17,18)})==6
 assert sum(len(c["documents"]) for c in cards)==42
 aliases=json.loads((base/"review-duplicates.json").read_text())["aliases"]
 assert len(aliases)==6
