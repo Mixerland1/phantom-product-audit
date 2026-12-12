@@ -26,6 +26,12 @@ aliases=json.loads((base/"review-duplicates.json").read_text())["aliases"]
 review_titles=json.loads((base/"review-sender-register.json").read_text())["cards"]
 assert len(review_titles)==42 and len({c["id"] for c in review_titles})==42 and len({c["path"] for c in review_titles})==42
 assert len(aliases)==6
+scan_clean=json.loads((base/"review-scan-cleanup.json").read_text())["cards"]
+assert len(scan_clean)==42 and sum(c["decision"]=="cleaned" for c in scan_clean)==20
+for c, title in zip(scan_clean, review_titles):
+    assert c["id"]==title["id"] and c["original"]==title["path"]
+    assert hashlib.sha256((ROOT/c["original"]).read_bytes()).hexdigest()==c["original_sha256"]
+    assert hashlib.sha256((ROOT/c["display"]).read_bytes()).hexdigest()==c["display_sha256"]
 for pair in aliases:
     assert (ROOT/pair["display"]).is_file()
     assert hashlib.sha256((ROOT/pair["duplicate"]).read_bytes()).hexdigest()==pair["sourceSha256"]

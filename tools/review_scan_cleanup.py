@@ -5,7 +5,7 @@ Run from the repository root with Pillow and NumPy.
 """
 from pathlib import Path
 from PIL import Image, ImageOps, ImageDraw, ImageFilter
-import json, hashlib, re
+import json, hashlib, re, sys
 import numpy as np
 root=Path(__file__).resolve().parents[1]
 base=root/'docs/page-audits/clients'
@@ -80,7 +80,9 @@ def correct(im,mode,gamma):
     return Image.fromarray(np.rint(np.clip(a,0,255)).astype(np.uint8))
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 report=[]; htmlpath=root/'reviews.html'; html=htmlpath.read_text()
-temp=base/'scan-audit-temp';temp.mkdir(exist_ok=True)
+preview='--preview' in sys.argv
+temp=base/'scan-audit-temp'
+if preview: temp.mkdir(exist_ok=True)
 pairs=[]
 for c in cards:
     id=c['id']; original=root/c['path']
@@ -113,7 +115,7 @@ q=q.replace('viewer.locator("img").get_attribute("src")==letters.nth(1).get_attr
 q=q.replace('viewer.locator("img").get_attribute("src")==doc','viewer.locator("img").get_attribute("src")==trigger.locator("img").get_attribute("src")')
 test.write_text(q)
 # Contact sheets for the human visual comparison; never ship these on the site.
-for start in range(0,len(pairs),4):
+for start in (range(0,len(pairs),4) if preview else ()):
     sheet=Image.new('RGB',(1400,1040),'#e1e6eb');draw=ImageDraw.Draw(sheet)
     for i,(id,before,after) in enumerate(pairs[start:start+4]):
         x=i%2*700;y=i//2*520
