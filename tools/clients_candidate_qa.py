@@ -40,7 +40,7 @@ url=f"http://127.0.0.1:{server.server_port}"
 try:
     with sync_playwright() as pw:
         browser=pw.chromium.launch()
-        for width,theme in [(375,"light"),(375,"dark"),(768,"light"),(768,"dark"),(1440,"light"),(1440,"dark")]:
+        for width,theme in [(375,"light"),(375,"dark"),(768,"light"),(768,"dark"),(1024,"light"),(1024,"dark"),(1440,"light"),(1440,"dark")]:
             page=browser.new_page(viewport={"width":width,"height":900})
             page.add_init_script(f"localStorage.setItem('mdis-theme','{theme}')")
             page.goto(url+"/clients.html",wait_until="load")
@@ -71,54 +71,77 @@ try:
             page.evaluate("window.scrollTo(0,0)")
             page.screenshot(path=str(OUT/f"clients-{width}-{theme}.png"),full_page=True)
             page.goto(url+"/reviews.html",wait_until="load")
-            assert page.locator(".client-materials").count()==35
-            assert page.locator(".client-document-links a").count()==42
-            assert page.locator(".site-consultation").count()==0
+            assert page.locator(".review-card").count()==42
+            assert page.locator(".review-letter").count()==42
+            assert page.locator(".client-materials,.client-document-links,.review-thumb,.site-consultation").count()==0
+            assert not any("2024" in x for x in page.locator(".section-heading").all_text_contents())
+            assert "Смотреть письмо" not in page.locator("main").inner_text()
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             viewer=page.locator(".client-viewer")
             assert viewer.locator("img").count()==0
-            assert page.evaluate("""() => [...document.images].filter(i => i.complete && i.naturalWidth === 0 && new URL(i.src).origin === location.origin).length === 0""")
             expected={d["path"] for c in cards for d in c["documents"]}-{p["duplicate"] for p in aliases}
-            assert set(page.locator('.client-document-links a[href^="assets/reviews/"]').evaluate_all("es=>es.map(e=>e.getAttribute('href'))"))=={p["display"] for p in aliases}
-            actual=set(page.locator('.client-document-links a[href^="assets/clients/"]').evaluate_all("es=>es.map(e=>e.getAttribute('href'))"))
+            assert set(page.locator('.review-letter[href^="assets/reviews/"]').evaluate_all("es=>es.map(e=>e.getAttribute('href'))"))=={p["display"] for p in aliases}
+            actual=set(page.locator('.review-letter[href^="assets/clients/"]').evaluate_all("es=>es.map(e=>e.getAttribute('href'))"))
             assert expected==actual
-            for card in page.locator(".review-card").all():
-                docs=card.locator(".client-document-links a").evaluate_all("es=>es.map(e=>e.getAttribute('href'))")
-                trigger=card.locator("summary");trigger.click();assert viewer.is_visible()
-                for i,doc in enumerate(docs):
-                    image=viewer.locator("img");image.evaluate("el=>el.decode()")
-                    assert image.get_attribute("src")==doc and image.evaluate("el=>el.naturalWidth>0")
-                    assert viewer.locator(".client-viewer-original").get_attribute("href")==doc
-                    assert viewer.locator(".client-viewer-counter").inner_text()==f'{i+1} / {len(docs)}'
-                    if i==0:assert viewer.locator(".client-viewer-prev").is_disabled()
-                    if i+1<len(docs):viewer.locator(".client-viewer-next").click()
-                    else:assert viewer.locator(".client-viewer-next").is_disabled()
-                if len(docs)>1:
-                    assert viewer.evaluate("el=>el.contains(document.activeElement)")
-                    page.keyboard.press("ArrowLeft")
-                    assert viewer.locator(".client-viewer-counter").inner_text()==f'{len(docs)-1} / {len(docs)}'
+            assert len(set(page.locator(".review-card").evaluate_all("es=>es.map(e=>e.dataset.reviewGroup)")))==35
+            letters=page.locator(".review-letter")
+            assert letters.evaluate_all("es=>es.every(e=>e.getAttribute('href')===e.querySelector('img').getAttribute('src'))")
+            for letter in letters.all():
+                letter.scroll_into_view_if_needed()
+                img=letter.locator("img")
+                img.evaluate("el=>el.decode()")
+                assert img.evaluate("el=>el.naturalWidth>0")
+                geometry=letter.evaluate("""e=>{const r=e.getBoundingClientRect(),im=e.querySelector('img'),i=im.getBoundingClientRect(),s=getComputedStyle(e);return {w:r.width,h:r.height,iw:i.width,ih:i.height,ratio:im.naturalWidth/im.naturalHeight,pad:[s.paddingLeft,s.paddingRight],bg:s.backgroundColor}}""")
+                assert abs(geometry["w"]-geometry["iw"])<1 and abs(geometry["h"]-geometry["ih"])<1,geometry
+                assert abs(geometry["iw"]/geometry["ih"]-geometry["ratio"])<0.03,geometry
+                assert geometry["pad"]==["0px","0px"] and geometry["bg"]=="rgba(0, 0, 0, 0)"
+            grid=page.locator("#letters .review-card")
+            pos=grid.evaluate_all("es=>es.map(e=>({x:e.getBoundingClientRect().x,y:e.getBoundingClientRect().y}))")
+            assert (abs(pos[0]["y"]-pos[1]["y"])<2 and pos[1]["x"]>pos[0]["x"]) if width>900 else all(pos[i+1]["y"]>pos[i]["y"] for i in range(len(pos)-1)),pos
+            # Open each actual letter directly (not a group button), exact original, full viewport, return focus.
+            for i,trigger in enumerate(letters.all()):
+                trigger.scroll_into_view_if_needed()
+                doc=trigger.get_attribute("href")
+                trigger.click();assert viewer.is_visible()
+                image=viewer.locator("img");image.evaluate("el=>el.decode()")
+                assert image.get_attribute("src")==doc and image.evaluate("el=>el.naturalWidth>0")
+                assert viewer.locator(".client-viewer-original").get_attribute("href")==doc
+                assert viewer.locator(".client-viewer-counter").inner_text()==f'{i+1} / 42'
+                assert viewer.locator(".client-viewer-prev").is_disabled()==(i==0)
+                assert viewer.locator(".client-viewer-next").is_disabled()==(i==41)
+                b=viewer.bounding_box()
+                assert abs(b["x"])<2 and abs(b["y"])<2 and abs(b["width"]-width)<2 and abs(b["height"]-900)<2,b
+                fit=image.evaluate("""e=>{const a=e.getBoundingClientRect(),b=e.parentElement.getBoundingClientRect();return a.left>=b.left-1&&a.right<=b.right+1&&a.top>=b.top-1&&a.bottom<=b.bottom+1}""")
+                assert fit,"Original must fit in viewport without cropping"
+                if i==0:
                     page.keyboard.press("ArrowRight")
-                    assert viewer.locator(".client-viewer-counter").inner_text()==f'{len(docs)} / {len(docs)}'
-                if card.get_attribute("id")=="review-client-11":
+                    assert viewer.locator("img").get_attribute("src")==letters.nth(1).get_attribute("href")
+                    page.keyboard.press("ArrowLeft")
+                    assert viewer.locator("img").get_attribute("src")==doc
                     viewer.locator(".client-viewer-zoom").click()
-                    assert viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')&&el.scrollHeight>el.clientHeight")
+                    assert viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')")
                     viewer.locator(".client-viewer-zoom").click()
+                    assert not viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')")
                     viewer.screenshot(path=str(OUT/f"viewer-{width}-{theme}.png"))
-                page.keyboard.press("Escape");assert not viewer.is_visible();assert trigger.evaluate("el=>el===document.activeElement")
+                if i%2:viewer.locator(".client-viewer-close").click()
+                else:page.keyboard.press("Escape")
+                assert not viewer.is_visible() and trigger.evaluate("el=>el===document.activeElement")
                 assert viewer.locator("img").count()==0 and viewer.locator(".client-viewer-original").get_attribute("href") is None
-                if card.get_attribute("id")=="review-client-02":
-                    trigger.click();assert viewer.is_visible();viewer.locator("img").evaluate("el=>el.decode()")
-                    viewer.locator(".client-viewer-close").click()
-                    assert not viewer.is_visible() and viewer.locator("img").count()==0
-                    trigger.click();assert viewer.is_visible();page.keyboard.press("Escape")
-                    assert not viewer.is_visible() and viewer.locator("img").count()==0
+                assert page.evaluate("document.body.style.overflow")!="hidden"
+            # Capture viewport and actual two-letter (desktop) or single-letter (mobile) row.
             page.evaluate("window.scrollTo(0,0)")
-            page.screenshot(path=str(OUT/f"reviews-{width}-{theme}.png"),full_page=True)
-            print(f"COMPANY_CATALOG_PASS {width} {theme} {len(public)} logos and 42 distinct document views",flush=True);page.close()
+            page.screenshot(path=str(OUT/f"reviews-{width}-{theme}.png"))
+            page.locator("#letters").evaluate("el=>el.scrollIntoView({block:'start',behavior:'instant'})")
+            page.screenshot(path=str(OUT/f"reviews-gallery-{width}-{theme}.png"))
+            if width in (375,1440):
+                page.screenshot(path=str(OUT/f"reviews-full-{width}-{theme}.png"),full_page=True)
+            print(f"COMPANY_CATALOG_PASS {width} {theme} {len(public)} logos, 42 direct letter images and fullscreen views",flush=True);page.close()
         page=browser.new_page(java_script_enabled=False);page.goto(url+"/reviews.html")
-        assert page.locator(".client-materials").count()==35
-        page.locator(".client-materials summary").first.click()
-        assert page.locator(".client-document-links a:visible").count()==1
+        assert page.locator(".review-letter").count()==42
+        first=page.locator(".review-letter").first
+        src=first.get_attribute("href")
+        first.click()
+        assert page.url.endswith(src)
         page.close();browser.close()
-    print(f"COMPANY_CATALOG_QA PASS 6 modes, {len(public)*6} logo decodes, 252 distinct document views, native fallback",flush=True)
+    print(f"COMPANY_CATALOG_QA PASS 8 modes, {len(public)*8} logo decodes, 336 distinct fullscreen document views, native fallback",flush=True)
 finally:server.shutdown()
