@@ -847,6 +847,35 @@
         "ext": "jpg",
         "note": "Official positive blue-on-white lockup of the exact Syktyvkar company. Blue sign and lettering with authentic small inverted subline; no artificial inversion. Native 448×257, better than old 135×80."
       }
+    ],
+    "importedAssets": [
+      {
+        "number": 1,
+        "asset": "assets/clients/01/logo/refined-brand.png",
+        "sha256": "f5e3c2d60fb99e64830034bb94e6dc741d3ff149b40e4a9c5f653cea68b61c26",
+        "size": [
+          712,
+          412
+        ]
+      },
+      {
+        "number": 2,
+        "asset": "assets/clients/02/logo/refined-brand.svg",
+        "sha256": "89faeb02f64a37cee759f8e0670f69fb45945febdafbf397eb4c95b5b0e108bc",
+        "size": [
+          400,
+          280
+        ]
+      },
+      {
+        "number": 26,
+        "asset": "assets/clients/26/logo/refined-brand.jpg",
+        "sha256": "75825ba4ae79c11e9e37d2dc0776bd10d0974a4061e64cebdb3e3e0207960dad",
+        "size": [
+          448,
+          257
+        ]
+      }
     ]
   }
 }
