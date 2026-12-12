@@ -101,5 +101,23 @@
     "promoted": [
       29
     ]
+  },
+  "additionalReview": {
+    "date": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://www.mrsk-1.ru/common/upload/docs/policy_2705.pdf",
+        "disposition": "Cover visually inspected: gradient 2014 mark rather than flat MDIS mark; not substituted."
+      },
+      {
+        "url": "https://www.itweek.ru/upload/iblock/ce7/sokolovsky.pdf",
+        "disposition": "Cover inspected: 2011 rebranded multicolor Troika mark rather than historical green symbol; rejected."
+      },
+      {
+        "url": "https://www.dp.ru/api/v1.0/Issues/pdf/2007/03/22/48_2370_e52dfa33-950f-44e6-8623-0fecfd0cc6b0.pdf",
+        "disposition": "Historical advertisement candidate; PDF could not be opened, not used."
+      }
+    ],
+    "method": "Additional comparisons against original client letter headers; no higher-resolution same-version replacement established in this pass."
   }
 }

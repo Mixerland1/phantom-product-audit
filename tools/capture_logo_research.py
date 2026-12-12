@@ -73,7 +73,8 @@ with ThreadPoolExecutor(max_workers=4) as ex:report=list(ex.map(process,SOURCES)
 pairs=[]
 for row in report:
     n=row["number"]
-    original=Image.open(ROOT/logos[n-1]["display"]).convert("RGBA")
+    original_path=ROOT/logos[n-1]["display"]
+    original=svg_preview(original_path.read_bytes()) if original_path.suffix.lower()==".svg" else Image.open(original_path).convert("RGBA")
     for candidate in row["candidates"]:
         pairs.append((n,original,Image.open(OUT/candidate["preview"]).convert("RGBA"),candidate["preview"]))
 if pairs:

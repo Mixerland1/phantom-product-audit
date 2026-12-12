@@ -28,11 +28,13 @@ try:
                     m=img.evaluate("""e=>{const r=e.getBoundingClientRect();return {w:e.naturalWidth,h:e.naturalHeight,renderW:r.width,renderH:r.height,path:e.getAttribute('src'),filter:getComputedStyle(e).filter};}""")
                     assert m["path"]==c["display"] and m["w"]>0 and m["h"]>0
                     assert m["renderW"]>0 and m["renderH"]>0
-                    assert m["renderW"]<=m["w"]+0.5 and m["renderH"]<=m["h"]+0.5, (c["number"],m)
+                    source_w,source_h=c.get("restorationSourceSize",[m["w"],m["h"]])
+                    assert m["renderW"]<=source_w+0.5 and m["renderH"]<=source_h+0.5, (c["number"],m,"pre-restoration source cap")
                     assert abs(m["renderW"]/m["renderH"]-m["w"]/m["h"])<0.08, (c["number"],m)
                     assert m["filter"]=="none"
-                    density=min(m["w"]/m["renderW"],m["h"]/m["renderH"])
-                    result.append({"number":c["number"],"viewport":width,"theme":theme,**m,"nativePerCssPixel":round(density,3),"retina2x":density>=1.99})
+                    density=min(source_w/m["renderW"],source_h/m["renderH"])
+                    output_density=min(m["w"]/m["renderW"],m["h"]/m["renderH"])
+                    result.append({"number":c["number"],"viewport":width,"theme":theme,**m,"sourceNative":[source_w,source_h],"nativePerCssPixel":round(density,3),"outputPerCssPixel":round(output_density,3),"retina2x":density>=1.99})
                 page.evaluate("window.scrollTo(0,0)")
                 if width==1440:page.screenshot(path=str(OUT/f"logos-2x-{theme}.png"),full_page=True)
                 page.close()
@@ -82,7 +84,7 @@ try:
     summary=[]
     for c in manifest:
         rows=[x for x in result if x["number"]==c["number"]]
-        summary.append({"number":c["number"],"path":c["display"],"native":[rows[0]["w"],rows[0]["h"]],"minNativePerCssPixel":min(x["nativePerCssPixel"] for x in rows),"retina2xAllModes":all(x["retina2x"] for x in rows)})
+        summary.append({"number":c["number"],"path":c["display"],"native":rows[0]["sourceNative"],"displayAssetSize":[rows[0]["w"],rows[0]["h"]],"restored":bool(c.get("restorationSourceSize")),"minOutputPerCssPixel":min(x["outputPerCssPixel"] for x in rows),"minNativePerCssPixel":min(x["nativePerCssPixel"] for x in rows),"retina2xAllModes":all(x["retina2x"] for x in rows)})
     assert next(x for x in summary if x["number"]==27)["native"]==[350,76], "Owner-provided Aeroflot-Nord image must remain at original dimensions"
     assert next(x for x in summary if x["number"]==29)["retina2xAllModes"], "Historical vector AIG must meet 2x at every viewport"
     (OUT/"logo-quality.json").write_text(json.dumps({"checks":len(result),"summary":summary,"measurements":result},ensure_ascii=False,indent=2))
