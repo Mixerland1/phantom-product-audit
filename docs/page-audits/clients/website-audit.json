@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "verifiedOn": "2026-12-11",
+  "verifiedOn": "2026-12-12",
   "sourceManifest": "docs/page-audits/clients/source-manifest.json",
   "cards": [
     {
@@ -41,7 +41,12 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Ижевск, ИНН 1840025644; rejected same-name Krasnoyarsk svyazcom.ru and cable seller svkom.com."
+      "reason": "Ижевск, ИНН 1840025644; 2025 registry confirms identity but no official domain verified. Rejected unrelated Krasnoyarsk svyazcom.ru and svkom.com.",
+      "candidateWebsite": null,
+      "additionalEvidence": [
+        "https://e-ecolog.ru/buh/2025/1840025644"
+      ],
+      "checkedOn": "2026-12-12"
     },
     {
       "number": 6,
@@ -49,7 +54,12 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Exact legal entity ИНН 7728769595 found; official domain needs confirmation."
+      "reason": "Exact entity INN 7728769595 confirmed active in registry as of 17.09.2026, but no official domain verified.",
+      "candidateWebsite": null,
+      "additionalEvidence": [
+        "https://check.tochka.com/company/1117746279892/"
+      ],
+      "checkedOn": "2026-12-12"
     },
     {
       "number": 7,
@@ -110,10 +120,14 @@
     {
       "number": 14,
       "title": "Сбербанк КИБ",
-      "website": "https://sberbank-cib.ru/",
-      "evidence": "https://sberbank-cib.ru/",
+      "website": "https://sbercib.ru/",
+      "evidence": "https://sbercib.ru/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Regulatory website identifies АО Сбербанк КИБ."
+      "reason": "Replaced previous unconfirmed sberbank-cib.ru with the accessible official SberCIB corporate brand project. CBR lists www.sbrf-cib.ru for the legal entity, but that direct site could not be opened by web verification. Link to official brand, not a claim that the project site is the legal entity's disclosure site.",
+      "additionalEvidence": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1027739007768"
+      ],
+      "checkedOn": "2026-12-12"
     },
     {
       "number": 15,
@@ -142,10 +156,15 @@
     {
       "number": 18,
       "title": "Тройка диалог",
-      "website": null,
-      "evidence": null,
-      "status": "unconfirmed",
-      "reason": "Historical Тройка Диалог; assess current legal successor and precise profile page before linking."
+      "website": "https://sbercib.ru/",
+      "evidence": "https://www.garant.ru/products/ipo/prime/doc/70177116/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Government order explanation confirms investment company Troika Dialog renamed ZAO Sberbank CIB; official Sber press confirms acquisition; accessible SberCIB brand site. Historical client name/logo preserved.",
+      "additionalEvidence": [
+        "https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=11010561-1-1&regionID=43",
+        "https://sbercib.ru/"
+      ],
+      "checkedOn": "2026-12-12"
     },
     {
       "number": 19,
@@ -161,7 +180,13 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Historical ERGO Жизнь; current legal successor requires verification."
+      "reason": "CBR decisions under INN 7743504307 confirm same license 3879 for ERGO Life and Rosgosstrakh Life. CBR currently lists rgsl.ru, but direct HTTPS homepage could not be opened by web tool; leave public card unlinked pending reachability check.",
+      "candidateWebsite": "https://rgsl.ru/",
+      "additionalEvidence": [
+        "https://cbr.ru/finorg/foinfo/rbr/?inn=007743504307",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514"
+      ],
+      "checkedOn": "2026-12-12"
     },
     {
       "number": 21,
@@ -177,7 +202,12 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Historical Oвод Nissan/Renault; current official domain not verified."
+      "reason": "The official Kvazar dealer website states that in late 2023 a new Kvazar Nissan dealership opened at the former Ovod Nissan premises. Same location alone is not proof of legal continuity. Former ovod-nissan.ru could not be opened. Keep historical card without link.",
+      "candidateWebsite": null,
+      "additionalEvidence": [
+        "https://kvazar-nissan.ru/about/about-us/"
+      ],
+      "checkedOn": "2026-12-12"
     },
     {
       "number": 23,
@@ -193,7 +223,13 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Original letter Интеком, Санкт-Петербург; exact company/domain needs verification."
+      "reason": "Original letter dated 10.04.2009 includes info@intecom.info and Saint Petersburg address. Government GISP identifies current ООО Интеком, INN 7813344258; industry source lists intecom.info. Direct HTTPS page could not be opened; leave unlinked pending reachability check.",
+      "candidateWebsite": "https://intecom.info/",
+      "additionalEvidence": [
+        "https://gisp.gov.ru/company-catalog/company/11532",
+        "https://xn----8sbbgmckh0cdnhocihne.xn--p1ai/article/dlya_bezuprechnoi_promishlennoi_svyazi?erid=2SDnjd8qRKZ"
+      ],
+      "checkedOn": "2026-12-12"
     },
     {
       "number": 25,
@@ -206,10 +242,14 @@
     {
       "number": 26,
       "title": "Газпром-Сыктывкар",
-      "website": null,
-      "evidence": null,
-      "status": "unconfirmed",
-      "reason": "Letter identifies ОАО Газпром газораспределение Сыктывкар, not Газпром трансгаз or межрегионгаз; verify exact successor."
+      "website": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/",
+      "evidence": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/about/requisites/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Official operating site and requisites explicitly identify AO Gazprom gazoraspredelenie Syktyvkar, INN 1101300468, OGRN 1021100517822, matching original letter entity.",
+      "additionalEvidence": [
+        "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/"
+      ],
+      "checkedOn": "2026-12-12"
     },
     {
       "number": 27,
@@ -233,7 +273,14 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Original Russian ЗАО АИГ страховая и перестраховочная компания; global AIG not assumed current local successor."
+      "reason": "CBR confirms same license 3947 for AIG and GARDIA and official site gardiask.ru. Corporate history describes AIG in Russia and rename to GARDIA. Direct website inaccessible to web tool; do not link until actual reachability is checked.",
+      "candidateWebsite": "https://gardiask.ru/",
+      "additionalEvidence": [
+        "https://www.cbr.ru/finorg/foinfo/rbr/?inn=007710541631",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1047796329250",
+        "https://gardiask.ru/about-us/istoriya-kompanii/"
+      ],
+      "checkedOn": "2026-12-12"
     },
     {
       "number": 30,
