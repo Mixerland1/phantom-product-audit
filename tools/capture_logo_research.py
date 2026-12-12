@@ -9,7 +9,8 @@ import cairosvg,fitz
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"qa-artifacts/logo-source-research";OUT.mkdir(parents=True,exist_ok=True)
 BASE=ROOT/"docs/page-audits/clients"
-SOURCES=json.loads((BASE/"logo-source-research.json").read_text())["candidates"]
+SOURCE_MANIFEST=json.loads((BASE/"logo-source-research.json").read_text())
+SOURCES=SOURCE_MANIFEST.get("currentBrandCandidates") or SOURCE_MANIFEST["candidates"]
 logos=json.loads((BASE/"logo-audit.json").read_text())["cards"]
 def fetch(url,limit):
     req=urllib.request.Request(url,headers={"User-Agent":"MDIS-migration-asset-review/1.0"})
@@ -34,11 +35,11 @@ def save_candidate(number,tag,url,raw,folder):
     preview.save(folder/(stem+"-preview.png"))
     return {"file":str(asset.relative_to(OUT)),"preview":str((folder/(stem+"-preview.png")).relative_to(OUT)),"url":url,"sha256":hashlib.sha256(raw).hexdigest(),"size":list(preview.size),"bytes":len(raw)}
 def process(c):
-    n=c["number"];folder=OUT/f"{n:02d}";folder.mkdir(exist_ok=True)
-    out={"number":n,"source":c["source"],"note":c["note"],"candidates":[]}
+    n=c["number"];folder=OUT/f"{n:02d}"/c.get("id","historical");folder.mkdir(parents=True,exist_ok=True)
+    out={"number":n,"id":c.get("id","historical"),"phase":c.get("phase","historical"),"source":c["source"],"note":c["note"],"candidates":[]}
     try:
         raw,final=fetch(c["url"],12*1024*1024 if c["kind"]=="pdf" else 3*1024*1024)
-        if c["kind"]=="svg":
+        if c["kind"] in {"svg","image"}:
             out["candidates"].append(save_candidate(n,"source",final,raw,folder))
         elif c["kind"]=="pdf":
             doc=fitz.open(stream=raw,filetype="pdf");page=doc[2]
@@ -54,12 +55,12 @@ def process(c):
                 src=img.get("data-src") or img.get("src") or img.get("srcset","").split(",")[0].split(" ")[0]
                 u=urllib.parse.urljoin(final,src)
                 if urllib.parse.urlsplit(u).scheme=="https" and u not in hits:hits.append(u)
-            for svg in soup.select("header svg, a[class*='logo'] svg, [class*='logo'] > svg")[:8]:
+            for svg in soup.select("a[class*='logo'] svg, [class*='logo'] > svg, svg[class*='logo'], header svg")[:12]:
                 try:
                     rawsvg=str(svg).encode()
                     if b"xmlns=" not in rawsvg:rawsvg=rawsvg.replace(b"<svg",b'<svg xmlns="http://www.w3.org/2000/svg"',1)
                     out["candidates"].append(save_candidate(n,f"inline-{len(out['candidates'])+1}",final,rawsvg,folder))
-                except Exception:pass
+                except Exception as e:out.setdefault("assetErrors",[]).append({"url":final,"error":str(e)})
             for pos,u in enumerate(hits[:5]):
                 try:
                     data,f=fetch(u,2*1024*1024)

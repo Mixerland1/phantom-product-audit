@@ -119,5 +119,128 @@
       }
     ],
     "method": "Additional comparisons against original client letter headers; no higher-resolution same-version replacement established in this pass."
-  }
+  },
+  "currentBrandCandidates": [
+    {
+      "number": 11,
+      "id": "rosseti-main",
+      "kind": "site",
+      "url": "https://www.rosseti.ru/",
+      "source": "https://www.rosseti.ru/",
+      "note": "Parent group current identity, not a subsidiary mark; may return security challenge.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 11,
+      "id": "rosseti-report",
+      "kind": "site",
+      "url": "https://ar23.rosseti.ru/ru/",
+      "source": "https://ar23.rosseti.ru/ru/",
+      "note": "Official post-consolidation 2023 report. Inspect standalone parent mark; reject white-on-transparent versions for white tile.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 14,
+      "id": "sbercib-main",
+      "kind": "site",
+      "url": "https://sbercib.ru/",
+      "source": "https://sbercib.ru/",
+      "note": "Current SberCIB brand; compare official header and 2022 vector.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 14,
+      "id": "sbercib-vector",
+      "kind": "svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sberbank_CIB_logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sberbank_CIB_logo.svg",
+      "note": "Previously rejected only because historical identity was required. Now modern identity is intended; compare against current official website.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 20,
+      "id": "rgsl-main",
+      "kind": "site",
+      "url": "https://rgsl.ru/",
+      "source": "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514",
+      "note": "Exact life insurer, not PАО СК Росгосстрах; official endpoint may be inaccessible.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 20,
+      "id": "rgsl-association",
+      "kind": "image",
+      "url": "https://aszh.ru/wp-content/uploads/1721e8f2a8f289be478a1b93f527ea8c-300x188.png",
+      "source": "https://aszh.ru/member-association/full-members/",
+      "note": "Association of life insurers member listing; visible red wordmark, transparent padding; check actual ink dimensions; fallback only.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 20,
+      "id": "rgsl-broker",
+      "kind": "svg",
+      "url": "https://infullbroker.ru/upload/banks_295_b8e4acad-f157-4133-af16-195e8eeb08f5.svg",
+      "source": "https://www.infullbroker.ru/companies/rosgosstrakh-zhizn/documents/",
+      "note": "Secondary exact insurer logo vector; compare against association and official source.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 23,
+      "id": "neela-main",
+      "kind": "site",
+      "url": "https://neelasprings.ru/",
+      "source": "https://neelasprings.ru/",
+      "note": "Current official delivery brand; inspect SVG and header images.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 23,
+      "id": "neela-history",
+      "kind": "site",
+      "url": "https://neelasprings.ru/istoriya_kompanii",
+      "source": "https://www.depotwpf.ru/portfolio/neela_springs_water/",
+      "note": "Current official history, brand-design agency provides independent visual reference for 2022 localization.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 27,
+      "id": "smartavia-official",
+      "kind": "svg",
+      "url": "https://cdn.flysmartavia.com/smart-data/public/site/content/images/info/about/sa-logo.svg",
+      "source": "https://flysmartavia.com/about/logo/",
+      "note": "Exact official downloadable logo for light background, not white variant.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 29,
+      "id": "gardia-main",
+      "kind": "site",
+      "url": "https://gardiask.ru/about-us/istoriya-kompanii/",
+      "source": "https://gardiask.ru/about-us/istoriya-kompanii/",
+      "note": "Official history and current logo; former AIG confirmed by CBR and NSSO.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    },
+    {
+      "number": 29,
+      "id": "gardia-broker",
+      "kind": "svg",
+      "url": "https://infullbroker.ru/upload/47805639-bde3-4b2f-a1ee-be1cb7818fdf.svg",
+      "source": "https://www.infullbroker.ru/companies/gardiya/",
+      "note": "Secondary vector, exact OGRN 1047796329250; compare against official brand.",
+      "phase": "current-brand",
+      "disposition": "Pending byte retrieval and visual approval"
+    }
+  ],
+  "currentBrandPolicy": "Separate from historical candidates. No auto-promotion. Retrieve actual bytes, review visible marks and native density, check safe SVG and preserve historical sources; only then update catalogue and register."
 }
