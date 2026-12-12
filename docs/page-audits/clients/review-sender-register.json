@@ -1,0 +1,344 @@
+{
+  "schema": 1,
+  "date": "2026-12-13",
+  "sourceRevision": "275b6dfb6d818163896ef23b44f08420c5a3a94b",
+  "verification": "All 42 exact original scans individually opened and visually read; sender from letterhead, body, signature, or stamp. Historical brand/legal name and branch as printed, without assuming current legal status or confusing addressee with sender. Dates remain inside scans, not captions. When letterhead and text conflict, use confirmed common name without legal form. Do not infer missing legal form.",
+  "cards": [
+    {
+      "id": "letter-centre",
+      "path": "assets/reviews/mes-centre-2024.png",
+      "previous": "МЭС Центра",
+      "title": "Россети — МЭС Центра",
+      "evidence": "Бланк: Филиал ПАО «Россети» — Магистральные электрические сети Центра; знак «Россети МЭС Центра».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "letter-south",
+      "path": "assets/reviews/mes-south-2024.png",
+      "previous": "МЭС Юга",
+      "title": "Россети — МЭС Юга",
+      "evidence": "Бланк: Филиал ПАО «Россети» — Магистральные электрические сети Юга.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "letter-ural",
+      "path": "assets/reviews/mes-ural-2024.png",
+      "previous": "МЭС Урала",
+      "title": "Россети — МЭС Урала",
+      "evidence": "Бланк: Филиал ПАО «Россети» — Магистральные электрические сети Урала.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "letter-northwest",
+      "path": "assets/reviews/mes-northwest-2024.png",
+      "previous": "МЭС Северо-Запада",
+      "title": "Россети — МЭС Северо-Запада",
+      "evidence": "Бланк: Филиал ПАО «Россети» — Магистральные электрические сети Северо-Запада.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "letter-siberia",
+      "path": "assets/reviews/mes-siberia-2024.png",
+      "previous": "МЭС Сибири",
+      "title": "Россети — МЭС Сибири",
+      "evidence": "Знак «Россети МЭС Сибири»; бланк: филиал ПАО «Федеральная сетевая компания — Россети» — Магистральные электрические сети Сибири. Краткое наименование по знаку.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "letter-volga",
+      "path": "assets/reviews/mes-volga-2024.png",
+      "previous": "МЭС Волги",
+      "title": "Россети — МЭС Волги",
+      "evidence": "Бланк: Филиал ПАО «Россети» — Магистральные электрические сети Волги.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-02",
+      "path": "assets/clients/02/detail-assets/a194f3bc115632970707.png",
+      "previous": "ООО Айтуби",
+      "title": "ООО «Айтуби»",
+      "evidence": "Бланк: ООО «Айтуби».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-03",
+      "path": "assets/clients/03/detail-assets/335ff8c20f764a6ea11a.jpg",
+      "previous": "Саяно-Шушенская ГЭС",
+      "title": "ПАО «РусГидро» — Саяно-Шушенская ГЭС имени П. С. Непорожнего",
+      "evidence": "Бланк и текст: филиал ПАО «РусГидро» — «Саяно-Шушенская ГЭС имени П. С. Непорожнего».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-05",
+      "path": "assets/clients/05/detail-assets/ca257b75ed01f7f67d02.png",
+      "previous": "ООО СвязьКом",
+      "title": "ООО «СвязьКом»",
+      "evidence": "Бланк: ООО «СвязьКом».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-06",
+      "path": "assets/clients/06/detail-assets/b96ee07762f42a0a282e.png",
+      "previous": "ООО «ТТЦ Энергосервис»",
+      "title": "ООО «ТТЦ Энергосервис»",
+      "evidence": "Текст и нижние реквизиты: ООО «ТТЦ Энергосервис».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-07",
+      "path": "assets/clients/07/detail-assets/a60179e6987aabc62f3d.png",
+      "previous": "ООО Техно Форвард",
+      "title": "ООО «Техно Форвард»",
+      "evidence": "Бланк: ООО «Техно Форвард».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-08",
+      "path": "assets/clients/08/detail-assets/b01198915ec29b0cd190.png",
+      "previous": "ООО Комьюнит сервис",
+      "title": "ООО «Комьюнит Сервис»",
+      "evidence": "Бланк и подпись: ООО «Комьюнит Сервис».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-09",
+      "path": "assets/clients/09/detail-assets/787f4efec251e9892ff5.png",
+      "previous": "ФСК Центр",
+      "title": "ПАО «ФСК ЕЭС» — МЭС Центра",
+      "evidence": "Бланк: Магистральные электрические сети Центра — филиал ПАО «ФСК ЕЭС».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-10",
+      "path": "assets/clients/10/detail-assets/21c9034670d6fa3c6a8d.png",
+      "previous": "МЭС Сибири",
+      "title": "ПАО «ФСК ЕЭС» — МЭС Сибири",
+      "evidence": "Бланк: Магистральные электрические сети Сибири — филиал ПАО «ФСК ЕЭС».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-11",
+      "path": "assets/clients/11/detail-assets/fe42faeab2736202e92f.png",
+      "previous": "Россети",
+      "title": "Россети ФСК ЕЭС — МЭС Северо-Запада",
+      "evidence": "Знак «Россети ФСК ЕЭС МЭС Северо-Запада»; бланк: филиал ПАО «ФСК ЕЭС» — Магистральные электрические сети Северо-Запада.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-11-document-2",
+      "path": "assets/clients/11/detail-assets/0560f04510ea30248ae0.png",
+      "previous": "Россети",
+      "title": "Россети ФСК ЕЭС — МЭС Центра",
+      "evidence": "Знак «Россети ФСК ЕЭС МЭС Центра»; бланк: филиал ПАО «ФСК ЕЭС» — Магистральные электрические сети Центра.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-11-document-3",
+      "path": "assets/clients/11/detail-assets/f285f7e2d9bc447e294d.png",
+      "previous": "Россети",
+      "title": "Россети ФСК ЕЭС — МЭС Сибири",
+      "evidence": "Знак «Россети ФСК ЕЭС МЭС Сибири»; бланк: филиал ПАО «ФСК ЕЭС» — Магистральные электрические сети Сибири.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-11-document-4",
+      "path": "assets/clients/11/detail-assets/e72192bfb92e506286eb.png",
+      "previous": "Россети",
+      "title": "Россети ФСК ЕЭС — МЭС Юга",
+      "evidence": "Знак «Россети ФСК ЕЭС МЭС Юга»; бланк: филиал ПАО «ФСК ЕЭС» — Магистральные электрические сети Юга. Дата исходящего письма в бланке не заполнена.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-11-document-5",
+      "path": "assets/clients/11/detail-assets/7e631bb04e6365f8f7fb.png",
+      "previous": "Россети",
+      "title": "ПАО «МРСК Центра» — «Костромаэнерго»",
+      "evidence": "Бланк: Филиал ПАО «МРСК Центра» — «Костромаэнерго». Не МЭС Центра.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-11-document-6",
+      "path": "assets/clients/11/detail-assets/ecc90fed2fb4b60912dc.png",
+      "previous": "Россети",
+      "title": "ПАО «МРСК Центра» — «Смоленскэнерго»",
+      "evidence": "Бланк и текст: филиал ПАО «МРСК Центра» — «Смоленскэнерго». Не МЭС Центра.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-12",
+      "path": "assets/clients/12/detail-assets/8bd48a4ad7cb9e123250.png",
+      "previous": "Информтехника",
+      "title": "АО «Информтехника и Промсвязь»",
+      "evidence": "Бланк и текст: АО «Информтехника и Промсвязь».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-12-document-2",
+      "path": "assets/clients/12/detail-assets/33f73d167dcd4fa4f7d5.png",
+      "previous": "Информтехника",
+      "title": "АО «Информтехника и Связь»",
+      "evidence": "Бланк и текст: АО «Информтехника и Связь». Джубгинская ТЭС — адресат, не отправитель.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-13",
+      "path": "assets/clients/13/detail-assets/032f992441c274f0af43.png",
+      "previous": "ССТ",
+      "title": "ООО «ССТ»",
+      "evidence": "Подпись: заместитель генерального директора ООО «ССТ»; знак ССТ.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-14",
+      "path": "assets/clients/14/detail-assets/66a67fa3ebdf4f861085.png",
+      "previous": "Сбербанк КИБ",
+      "title": "ЗАО «Сбербанк КИБ»",
+      "evidence": "Подпись и нижний колонтитул: ЗАО «Сбербанк КИБ».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-15",
+      "path": "assets/clients/15/detail-assets/240d27f69dbe0e5ddf33.png",
+      "previous": "Авиньон",
+      "title": "ООО «Авиньон»",
+      "evidence": "Первый и последний абзацы: ООО «Авиньон».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-16",
+      "path": "assets/clients/16/detail-assets/cce6de2822024f1167d0.png",
+      "previous": "Артекс",
+      "title": "ОАО «ТК „Артекс“»",
+      "evidence": "Подпись: заместитель генерального директора по качеству ОАО «ТК «Артекс»».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-17",
+      "path": "assets/clients/17/detail-assets/3f84811bf8ca60d36f30.png",
+      "previous": "ОАО ФСК ЕЭС",
+      "title": "ФСК ЕЭС — МЭС Юга",
+      "evidence": "Бланк: МЭС Юга, филиал ОАО «ФСК ЕЭС»; текст: филиал ПАО «ФСК ЕЭС» — МЭС Юга. Расхождение в организационно-правовой форме внутри письма; подпись без ОАО/ПАО, филиал подтверждён.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-17-document-2",
+      "path": "assets/clients/17/detail-assets/730c0fb17db45bf2251f.jpg",
+      "previous": "ОАО ФСК ЕЭС",
+      "title": "ОАО «ФСК ЕЭС» — МЭС Юга",
+      "evidence": "Бланк: Магистральные электрические сети Юга — филиал ОАО «ФСК ЕЭС»; текст подтверждает МЭС Юга.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-18",
+      "path": "assets/clients/18/detail-assets/7aeb03907b56b75c6469.jpg",
+      "previous": "Тройка диалог",
+      "title": "«Тройка Диалог»",
+      "evidence": "Знак, текст и подпись: компания «Тройка Диалог»; организационно-правовая форма не указана.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-19",
+      "path": "assets/clients/19/detail-assets/9eb2f78aac8eb2cd73dc.jpg",
+      "previous": "Московская Служба Спасения",
+      "title": "ЗАО «Московская Служба спасения»",
+      "evidence": "Подпись: технический директор ЗАО «Московская Служба спасения».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-20",
+      "path": "assets/clients/20/detail-assets/796b50cb13979d964470.jpg",
+      "previous": "СК ЭргоЖизнь",
+      "title": "ООО «СК „ЭРГО Жизнь“»",
+      "evidence": "Знак ERGO Жизнь; подпись: директор ИТ-департамента ООО «СК «ЭРГО Жизнь»».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-21",
+      "path": "assets/clients/21/detail-assets/b50b0299361e39d0451e.jpg",
+      "previous": "ООО АНГЕЛ-НСА",
+      "title": "ООО «Ангел-НСА»",
+      "evidence": "Бланк: общество с ограниченной ответственностью «Ангел-НСА».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-22",
+      "path": "assets/clients/22/detail-assets/956a3377cfdd5e162943.jpg",
+      "previous": "Автоцентр Овод",
+      "title": "Автоцентр «ОВОД»",
+      "evidence": "Бланк и подпись: автоцентр ОВОД; организационно-правовая форма не указана.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-23",
+      "path": "assets/clients/23/detail-assets/d08d7098be3e421fd4a4.jpg",
+      "previous": "ООО Нестле ВотерКулерс Сервис",
+      "title": "ООО «Нестле ВотерКулерс Сервис»",
+      "evidence": "Бланк: общество с ограниченной ответственностью «Нестле ВотерКулерс Сервис».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-24",
+      "path": "assets/clients/24/detail-assets/45b8dc82f60eae7b93e0.jpg",
+      "previous": "Интеком",
+      "title": "ООО «Интеком»",
+      "evidence": "Подпись: технический директор ООО «Интеком».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-25",
+      "path": "assets/clients/25/detail-assets/546ee24d6d7c982c5c8c.jpg",
+      "previous": "ГК У-сервис",
+      "title": "ООО «У Сервис +»",
+      "evidence": "Бланк: общество с ограниченной ответственностью «У Сервис +»; подпись и текст: группа компаний «У Сервис +».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-26",
+      "path": "assets/clients/26/detail-assets/c794dbf585c1a77c6d69.jpg",
+      "previous": "Газпром-Сыктывкар",
+      "title": "ОАО «Газпром газораспределение Сыктывкар»",
+      "evidence": "Бланк, текст и подпись: ОАО «Газпром газораспределение Сыктывкар».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-27",
+      "path": "assets/clients/27/detail-assets/695013fbd06e4751c3d8.jpg",
+      "previous": "Аэрофлот-Норд",
+      "title": "ЗАО «Аэрофлот-Норд»",
+      "evidence": "Бланк: закрытое акционерное общество, Аэрофлот Норд; текст: авиакомпания «Аэрофлот-Норд».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-28",
+      "path": "assets/clients/28/detail-assets/05465366fc33e2fa7f71.jpg",
+      "previous": "Автомир",
+      "title": "Дилерский центр «Автомир Nissan»",
+      "evidence": "Первый абзац: дилерский центр «Автомир Nissan»; подпись: директор ТСК «Ниссан – Москва». Организационно-правовая форма не указана.",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-29",
+      "path": "assets/clients/29/detail-assets/ba43551c750f0d7914a5.jpg",
+      "previous": "AIG",
+      "title": "ЗАО «АИГ страховая и перестраховочная компания»",
+      "evidence": "Бланк, текст и подпись: ЗАО «АИГ страховая и перестраховочная компания».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-30",
+      "path": "assets/clients/30/detail-assets/0493fb375bac63866f38.jpg",
+      "previous": "1-С ВИКТОРИЯ",
+      "title": "ООО «1С:Франчайзи Виктория»",
+      "evidence": "Бланк: ООО «1С:Франчайзи ВИКТОРИЯ»; подпись: ООО «1С:Франчайзи Виктория».",
+      "verification": "visually-inspected-exact-scan"
+    },
+    {
+      "id": "review-client-31",
+      "path": "assets/clients/31/detail-assets/ed23673c7f3baa4788cb.jpg",
+      "previous": "Компания «Телесвязь»",
+      "title": "ООО «ТелеСвязь»",
+      "evidence": "Бланк: ООО «ТелеСвязь»; текст: компания «ТелеСвязь».",
+      "verification": "visually-inspected-exact-scan"
+    }
+  ]
+}

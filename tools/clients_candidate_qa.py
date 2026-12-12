@@ -23,6 +23,8 @@ assert all(revision[n-1]["status"]!="merge" and "mergedInto" not in revision[n-1
 assert len({revision[n-1]["currentName"] for n in (9,10,11,14,17,18)})==6
 assert sum(len(c["documents"]) for c in cards)==42
 aliases=json.loads((base/"review-duplicates.json").read_text())["aliases"]
+review_titles=json.loads((base/"review-sender-register.json").read_text())["cards"]
+assert len(review_titles)==42 and len({c["id"] for c in review_titles})==42 and len({c["path"] for c in review_titles})==42
 assert len(aliases)==6
 for pair in aliases:
     assert (ROOT/pair["display"]).is_file()
@@ -79,6 +81,8 @@ try:
             assert page.locator(".review-caption time").count()==0
             assert page.locator(".review-section-head > h2.section-heading").count()==2
             assert page.locator(".review-caption h3").count()==42
+            actual_titles=page.locator(".review-card").evaluate_all("""es=>es.map(e=>({id:e.id,title:e.querySelector("h3").textContent,path:e.querySelector("a").getAttribute("href"),label:e.querySelector("a").getAttribute("aria-label"),alt:e.querySelector("img").alt}))""")
+            assert actual_titles==[{"id":c["id"],"title":c["title"],"path":c["path"],"label":"Открыть письмо — "+c["title"],"alt":"Письмо — "+c["title"]} for c in review_titles]
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             viewer=page.locator(".client-viewer")
             assert viewer.locator("img").count()==0
@@ -172,6 +176,7 @@ try:
                 image=viewer.locator("img");image.evaluate("el=>el.decode()")
                 assert image.get_attribute("src")==doc and image.evaluate("el=>el.naturalWidth>0")
                 assert viewer.locator(".client-viewer-original").get_attribute("href")==doc
+                assert viewer.locator("#client-viewer-title").inner_text()==review_titles[i]["title"]
                 assert viewer.locator(".client-viewer-counter").inner_text()==f'{i+1} / 42'
                 assert viewer.locator(".client-viewer-prev").is_disabled()==(i==0)
                 assert viewer.locator(".client-viewer-next").is_disabled()==(i==41)
