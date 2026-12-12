@@ -49,3 +49,5 @@ Previous 84e37f7 targeted client/review, website, logo research and articles wor
 ## 12.12.2026 — modern assets visual review
 
 Run 49001671521 PASS, artifact 16627983602, 32 actual files across 7 source targets. Reviewed preview pixels: approved exact SberCIB official dark header vector, Neela official 2606×1247 PNG, Smartavia official vector. RGSL association logo has only 226×18 actual ink and differs in color from broker SVG (embedded raster); defer. Rosseti no valid extracted asset; Gardia TLS failure and broker 404. Follow-up sources saved. Branch-only one-shot importer pins artifact and three SHA-256 values; requires search, all 42 review documents, browser and density QA before committing 19-card candidate. No auto-promotion of other assets, no merge. Remove temporary write workflow before final merge.
+
+Three exact reviewed assets imported from artifact 16627983602 (14,23,27); 19 cards; remaining 20 and 29 held, 11 logo refresh pending. Original files and reviews unchanged.

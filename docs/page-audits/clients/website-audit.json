@@ -265,7 +265,7 @@
         "pageTitle": "SberCIB — продукты и аналитика для бизнеса от Сбербанка",
         "error": null
       },
-      "catalogueStatus": "keep",
+      "catalogueStatus": "current-brand-verified",
       "public": true
     },
     {
@@ -422,8 +422,8 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Document original Nestlé WaterCoolers Service; public sanitary registry explicitly confirms former name; same INN 7718151150, active. Current site and new brand found; verify logo.",
       "checkedOn": "2026-12-12",
-      "catalogueStatus": "rebrand",
-      "public": false
+      "catalogueStatus": "current-brand-verified",
+      "public": true
     },
     {
       "number": 24,
@@ -507,8 +507,8 @@
         "pageTitle": "О компании — Smartavia",
         "error": null
       },
-      "catalogueStatus": "rebrand",
-      "public": false
+      "catalogueStatus": "current-brand-verified",
+      "public": true
     },
     {
       "number": 28,

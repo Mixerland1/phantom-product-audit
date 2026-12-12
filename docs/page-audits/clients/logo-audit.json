@@ -267,33 +267,48 @@
     {
       "number": 14,
       "original": "assets/clients/14/logo/17cbff6ab25a4a5b251f.png",
-      "display": "assets/clients/14/logo/display-restored.webp",
-      "status": "conservative-raster-display-restoration",
-      "sha256": "8fb3c73929851f18d024a72beb484eba7b2b55bd37d321a9c14e6b2f1694584c",
-      "crop": [
-        28,
-        28,
-        250,
-        66
-      ],
+      "display": "assets/clients/14/logo/current-brand.svg",
+      "previousDisplay": "assets/clients/14/logo/display-restored.webp",
+      "status": "current-brand-source-verified",
+      "sha256": "de0d449d8acaf5fbbe70e6254492c9829f8733f5a7314a7c999f30f619a1b6d2",
       "size": [
-        444,
-        76
+        139,
+        26
       ],
-      "restorationSource": "assets/clients/14/logo/display.webp",
-      "restorationSourceSha256": "b8a450c2a7b1a8f6ad184ed045466719aa5d13e281c6d8cec200a5d8befc5553",
-      "restorationSourceSize": [
-        222,
-        38
-      ],
-      "restorationMethod": {
-        "scale": 2,
-        "resampling": "Lanczos",
-        "unsharpRadius": 1.25,
-        "percent": 65,
-        "threshold": 3
-      },
-      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      "sourceUrl": "https://sbercib.ru/",
+      "sourceArtifact": 16627983602,
+      "note": "Official dark neutral header mark on white; genuine vector. Exact bytes, no redraw. Original SVG intrinsic 139×26.",
+      "previousAudit": {
+        "number": 14,
+        "original": "assets/clients/14/logo/17cbff6ab25a4a5b251f.png",
+        "display": "assets/clients/14/logo/display-restored.webp",
+        "status": "conservative-raster-display-restoration",
+        "sha256": "8fb3c73929851f18d024a72beb484eba7b2b55bd37d321a9c14e6b2f1694584c",
+        "crop": [
+          28,
+          28,
+          250,
+          66
+        ],
+        "size": [
+          444,
+          76
+        ],
+        "restorationSource": "assets/clients/14/logo/display.webp",
+        "restorationSourceSha256": "b8a450c2a7b1a8f6ad184ed045466719aa5d13e281c6d8cec200a5d8befc5553",
+        "restorationSourceSize": [
+          222,
+          38
+        ],
+        "restorationMethod": {
+          "scale": 2,
+          "resampling": "Lanczos",
+          "unsharpRadius": 1.25,
+          "percent": 65,
+          "threshold": 3
+        },
+        "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      }
     },
     {
       "number": 15,
@@ -462,27 +477,42 @@
     {
       "number": 23,
       "original": "assets/clients/23/logo/ff93694e5840fcad737f.png",
-      "display": "assets/clients/23/logo/display-restored.webp",
-      "status": "conservative-raster-display-restoration",
-      "sha256": "cc8629fa73e843443a79777a4a24e70e7cf246762a503287751833a662fe9318",
+      "display": "assets/clients/23/logo/current-brand.png",
+      "previousDisplay": "assets/clients/23/logo/display-restored.webp",
+      "status": "current-brand-source-verified",
+      "sha256": "1fdb20247dda6fe7179c0acacef7e36512ab6d4e1341c71f6a25a3922ac7c152",
       "size": [
-        300,
-        204
+        2606,
+        1247
       ],
-      "restorationSource": "assets/clients/23/logo/ff93694e5840fcad737f.png",
-      "restorationSourceSha256": "ff93694e5840fcad737fda36448186e299c769b3a68c2234dce9654817ab8db8",
-      "restorationSourceSize": [
-        150,
-        102
-      ],
-      "restorationMethod": {
-        "scale": 2,
-        "resampling": "Lanczos",
-        "unsharpRadius": 1.25,
-        "percent": 55,
-        "threshold": 3
-      },
-      "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      "sourceUrl": "https://static.tildacdn.com/tild3134-3465-4731-b935-373561393438/Neelasprings_main_lo.png",
+      "sourceArtifact": 16627983602,
+      "note": "Official site PNG with blue/orange kingfisher and NEELA SPRINGS lettering. Exact bytes.",
+      "previousAudit": {
+        "number": 23,
+        "original": "assets/clients/23/logo/ff93694e5840fcad737f.png",
+        "display": "assets/clients/23/logo/display-restored.webp",
+        "status": "conservative-raster-display-restoration",
+        "sha256": "cc8629fa73e843443a79777a4a24e70e7cf246762a503287751833a662fe9318",
+        "size": [
+          300,
+          204
+        ],
+        "restorationSource": "assets/clients/23/logo/ff93694e5840fcad737f.png",
+        "restorationSourceSha256": "ff93694e5840fcad737fda36448186e299c769b3a68c2234dce9654817ab8db8",
+        "restorationSourceSize": [
+          150,
+          102
+        ],
+        "restorationMethod": {
+          "scale": 2,
+          "resampling": "Lanczos",
+          "unsharpRadius": 1.25,
+          "percent": 55,
+          "threshold": 3
+        },
+        "note": "Display enhancement from original pixels, not a higher-resolution original. White composition matches logo tile. Native source density reported separately."
+      }
     },
     {
       "number": 24,
@@ -568,15 +598,30 @@
     {
       "number": 27,
       "original": "assets/clients/27/logo/66ae9de5f08c0e630a55.png",
-      "display": "assets/clients/27/logo/aeroflot-nord-owner-full.webp",
-      "status": "owner-reference-original-resolution",
-      "reference": "Owner-provided image(3).webp, original 350×76 bytes preserved; historical wordmark corroborated by original letter.",
-      "sha256": "afa76d62cbb571a6f844e1ef4452ad6a6d5063f29f8a93d00c3fbc7effd0582a",
+      "display": "assets/clients/27/logo/current-brand.svg",
+      "previousDisplay": "assets/clients/27/logo/aeroflot-nord-owner-full.webp",
+      "status": "current-brand-source-verified",
+      "sha256": "93ac90ed1cf50729b6a242bdf5d70566931385e70627ecfde3a9c0f43d801617",
       "size": [
-        350,
-        76
+        408,
+        167
       ],
-      "previousDisplay": "assets/clients/27/logo/aeroflot-nord-owner.webp"
+      "sourceUrl": "https://cdn.flysmartavia.com/smart-data/public/site/content/images/info/about/sa-logo.svg",
+      "sourceArtifact": 16627983602,
+      "note": "Official downloadable light-background logo, gradient wordmark and geometric bird. Exact bytes.",
+      "previousAudit": {
+        "number": 27,
+        "original": "assets/clients/27/logo/66ae9de5f08c0e630a55.png",
+        "display": "assets/clients/27/logo/aeroflot-nord-owner-full.webp",
+        "status": "owner-reference-original-resolution",
+        "reference": "Owner-provided image(3).webp, original 350×76 bytes preserved; historical wordmark corroborated by original letter.",
+        "sha256": "afa76d62cbb571a6f844e1ef4452ad6a6d5063f29f8a93d00c3fbc7effd0582a",
+        "size": [
+          350,
+          76
+        ],
+        "previousDisplay": "assets/clients/27/logo/aeroflot-nord-owner.webp"
+      }
     },
     {
       "number": 28,

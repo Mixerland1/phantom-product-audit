@@ -244,9 +244,9 @@
     {
       "number": 14,
       "originalName": "Сбербанк КИБ",
-      "status": "keep",
-      "currentName": "Сбербанк КИБ",
-      "reason": "Current legal entity, Bank of Russia decision 01.12.2026; current logo refresh required.",
+      "status": "current-brand-verified",
+      "currentName": "SberCIB (Сбербанк КИБ)",
+      "reason": "Current legal entity, Bank of Russia decision 01.12.2026; current logo refresh required. Актуальный логотип визуально проверен 12.12.2026, точный файл из артефакта 16627983602; прежний логотип сохранён.",
       "evidence": [
         "https://www.cbr.ru/rbr/insideDKO/doc?id=54440",
         "https://sbercib.ru/"
@@ -257,7 +257,13 @@
       ],
       "sourcePage": "https://mdis.ru/about/clients/sberbank-kib/",
       "originalLogo": "assets/clients/14/logo/17cbff6ab25a4a5b251f.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "logoEvidence": {
+        "path": "assets/clients/14/logo/current-brand.svg",
+        "source": "https://sbercib.ru/",
+        "sha256": "de0d449d8acaf5fbbe70e6254492c9829f8733f5a7314a7c999f30f619a1b6d2",
+        "artifact": 16627983602
+      }
     },
     {
       "number": 15,
@@ -417,21 +423,27 @@
     {
       "number": 23,
       "originalName": "ООО Нестле ВотерКулерс Сервис",
-      "status": "rebrand",
+      "status": "current-brand-verified",
       "currentName": "Нила Спрингс",
-      "reason": "Document original Nestlé WaterCoolers Service; public sanitary registry explicitly confirms former name; same INN 7718151150, active. Current site and new brand found; verify logo.",
+      "reason": "Document original Nestlé WaterCoolers Service; public sanitary registry explicitly confirms former name; same INN 7718151150, active. Current site and new brand found; verify logo. Актуальный логотип визуально проверен 12.12.2026, точный файл из артефакта 16627983602; прежний логотип сохранён.",
       "evidence": [
         "https://e-ecolog.ru/crc/50.22.04.000.%D0%9C.000108.11.25",
         "https://www.rusprofile.ru/id/4169720",
         "https://neelasprings.ru/"
       ],
-      "public": false,
+      "public": true,
       "sourceDocuments": [
         "assets/clients/23/detail-assets/d08d7098be3e421fd4a4.jpg"
       ],
       "sourcePage": "https://mdis.ru/about/clients/ooo-nestle-voterkulers-servis-/",
       "originalLogo": "assets/clients/23/logo/ff93694e5840fcad737f.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "logoEvidence": {
+        "path": "assets/clients/23/logo/current-brand.png",
+        "source": "https://static.tildacdn.com/tild3134-3465-4731-b935-373561393438/Neelasprings_main_lo.png",
+        "sha256": "1fdb20247dda6fe7179c0acacef7e36512ab6d4e1341c71f6a25a3922ac7c152",
+        "artifact": 16627983602
+      }
     },
     {
       "number": 24,
@@ -490,20 +502,26 @@
     {
       "number": 27,
       "originalName": "Аэрофлот-Норд",
-      "status": "rebrand",
+      "status": "current-brand-verified",
       "currentName": "Smartavia",
-      "reason": "Official carrier history plus Interfax rebrand chain, current commercial airline; current logo required, original Aeroflot-Nord archive preserved.",
+      "reason": "Official carrier history plus Interfax rebrand chain, current commercial airline; current logo required, original Aeroflot-Nord archive preserved. Актуальный логотип визуально проверен 12.12.2026, точный файл из артефакта 16627983602; прежний логотип сохранён.",
       "evidence": [
         "https://flysmartavia.com/about",
         "https://www.interfax.ru/amp/952578"
       ],
-      "public": false,
+      "public": true,
       "sourceDocuments": [
         "assets/clients/27/detail-assets/695013fbd06e4751c3d8.jpg"
       ],
       "sourcePage": "https://mdis.ru/about/clients/aeroflot-nord/",
       "originalLogo": "assets/clients/27/logo/66ae9de5f08c0e630a55.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "logoEvidence": {
+        "path": "assets/clients/27/logo/current-brand.svg",
+        "source": "https://cdn.flysmartavia.com/smart-data/public/site/content/images/info/about/sa-logo.svg",
+        "sha256": "93ac90ed1cf50729b6a242bdf5d70566931385e70627ecfde3a9c0f43d801617",
+        "artifact": 16627983602
+      }
     },
     {
       "number": 28,
@@ -597,6 +615,34 @@
         }
       ],
       "note": "Уточнение владельца и повторная проверка внешних источников. Предыдущий полный снимок доступен по baseline. Сохранять историю последующих ревизий."
+    },
+    {
+      "date": "2026-12-12",
+      "baseline": "dbbc886f9794a2754aa6571081459857ba426374",
+      "changes": [
+        {
+          "number": 14,
+          "from": "keep",
+          "to": "current-brand-verified",
+          "logo": "assets/clients/14/logo/current-brand.svg",
+          "sha256": "de0d449d8acaf5fbbe70e6254492c9829f8733f5a7314a7c999f30f619a1b6d2"
+        },
+        {
+          "number": 23,
+          "from": "rebrand",
+          "to": "current-brand-verified",
+          "logo": "assets/clients/23/logo/current-brand.png",
+          "sha256": "1fdb20247dda6fe7179c0acacef7e36512ab6d4e1341c71f6a25a3922ac7c152"
+        },
+        {
+          "number": 27,
+          "from": "rebrand",
+          "to": "current-brand-verified",
+          "logo": "assets/clients/27/logo/current-brand.svg",
+          "sha256": "93ac90ed1cf50729b6a242bdf5d70566931385e70627ecfde3a9c0f43d801617"
+        }
+      ],
+      "note": "Three visually reviewed current brand assets, exact original bytes."
     }
   ]
 }
