@@ -32,11 +32,26 @@ with urllib.request.urlopen(req,timeout=25) as res:
     raw=res.read(3*1024*1024+1)
 assert len(raw)<=3*1024*1024 and raw.startswith(b"\x89PNG\r\n\x1a\n")
 im=Image.open(io.BytesIO(raw)); im.verify()
-im=Image.open(io.BytesIO(raw)).convert("RGBA"); assert list(im.size)==plan["rgslThumbnailSize"]
+im=Image.open(io.BytesIO(raw)).convert("RGBA")
+v=plan["rgslValidation"]
+w,h=im.size
+assert v["minWidth"]<=w<=v["maxWidth"] and v["aspectMin"]<=w/h<=v["aspectMax"], ("unexpected PNG dimensions",im.size)
+mask=Image.new("L",im.size)
+mask.putdata([255 if a>128 and r>g*1.6 and r>b*1.6 else 0 for r,g,b,a in im.getdata()])
+bbox=mask.getbbox()
+assert bbox and bbox[2]-bbox[0]>=w*0.95 and bbox[3]-bbox[1]>=h*0.95
+grid=mask.crop(bbox).resize(tuple(v["maskGrid"]),Image.Resampling.BOX)
+fingerprint="".join("1" if p>=128 else "0" for p in grid.getdata())
+expected=v["maskFingerprint"]
+assert len(fingerprint)==len(expected)==384
+mismatches=sum(x!=y for x,y in zip(fingerprint,expected))
+assert mismatches<=v["maxMaskMismatches"], ("owner reference contour mismatch",mismatches)
+plan["rgslActualResponse"]={"size":list(im.size),"sha256":sha(raw),"maskMismatches":mismatches}
+print("RGS_REFERENCE_MATCH",json.dumps(plan["rgslActualResponse"]),flush=True)
 # Verify red/transparent wordmark rather than a wrong asset or security page.
 small=im.resize((384,54)); ink=[(r,g,b,a) for r,g,b,a in small.getdata() if a>128 and min(r,g,b)<200]
 assert len(ink)>1000 and sum(r>g*1.6 and r>b*1.6 for r,g,b,a in ink)>len(ink)*0.95
-assets.append((20,raw,list(im.size),url,"Owner-approved red RGS Life wordmark; Wikimedia's exact PNG rendering of the supplied 2018 SVG. Original SVG rejected by safety gate; no active SVG published.",{"sourceFilePage":research["insurerOwnerReferences"]["wikipedia"]["page"]}))
+assets.append((20,raw,list(im.size),url,"Owner-approved red RGS Life wordmark; Wikimedia PNG rendering of the supplied 2018 SVG, actual dimensions and owner-reference silhouette verified. Original SVG rejected by safety gate; no active SVG published.",{"sourceFilePage":research["insurerOwnerReferences"]["wikipedia"]["page"]}))
 for n,raw,size,source,note,extra in assets:
     num=f"{n:02d}"; asset=f"assets/clients/{num}/logo/owner-final-brand.png"; target=ROOT/asset
     assert not target.exists();target.write_bytes(raw)

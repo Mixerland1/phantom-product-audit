@@ -642,6 +642,25 @@
     "rgslThumbnailSize": [
       3840,
       538
-    ]
+    ],
+    "rgslValidation": {
+      "ownerReferenceSha256": "9af3f2ce266cf658896e9241b8f033b11a9a747a858fb574772eaef5436bcce8",
+      "ownerReferenceSize": [
+        1280,
+        180
+      ],
+      "maskGrid": [
+        48,
+        8
+      ],
+      "maskFingerprint": "111100111011110000110000010100010111001000101000111100111011111000010010100100110100101000101000100100100011000000010010100100110000101000101000100100100011000000001111000101010011001111101110111100100011000000011110100100010001101000101001111100100011000000010010100110010000101000101001100000100011111000010010100100010000101000101001100000100011110000100000010100010111001000101110",
+      "minWidth": 960,
+      "maxWidth": 4096,
+      "aspectMin": 7.02,
+      "aspectMax": 7.22,
+      "maxMaskMismatches": 24,
+      "algorithm": "Opaque red pixels r>1.6*g and r>1.6*b; crop ink bounds; BOX 48x8; threshold 128; compare Hamming distance.",
+      "note": "Run 49011205447 stopped at exact PNG size assertion: nominal Wikimedia thumbnail size differs from actual response. Keep source fixed, require safe PNG, bounded resolution, owner reference aspect and pixel silhouette; record actual size/hash. No changes were committed."
+    }
   }
 }
