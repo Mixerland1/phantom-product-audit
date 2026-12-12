@@ -790,5 +790,63 @@
       "note": "Owner requests swap white letters and blue background. Derive candidate from original source pixels with sampled original blue and white background; preserve native resolution, no negative hue or redraw. Compare visually before promoting.",
       "phase": "visual-refinement"
     }
-  ]
+  ],
+  "visualRefinementReview": {
+    "date": "2026-12-12",
+    "run": 49020012581,
+    "artifact": 16635838818,
+    "review": "18 candidate assets retrieved, six relevant previews visually compared with baseline. Selected exact official Russian airport mark, partner vector orange i2b mark, and exact company's official positive Gazprom mark. Rejected airport alternative with added named-airport subtitle (unnecessary change), i2b partner JPG with extra slogan, and low-res local color swap in favor of authentic higher-res official positive version.",
+    "selected": [
+      {
+        "number": 1,
+        "file": "01/khv-press-original/01-source.png",
+        "sha256": "bb2d06b298e66e9a64cb2f6bba728a4261c2132264b87a3f551b01e827dc9e7b",
+        "size": [
+          1200,
+          830
+        ],
+        "crop": [
+          275,
+          209,
+          987,
+          621
+        ],
+        "cropSize": [
+          712,
+          412
+        ],
+        "cropPixelSha256": "e14952c4948599796601fb364e549caefad2de402a4a5dcbb0e430d87367bd71",
+        "source": "https://khv.aero/upload/iblock/2fe/2fe972318aad750f4caf4a12aad40d0d.png",
+        "sourcePage": "https://khv.aero/airport/mass-media/logo/logotipy/",
+        "ext": "png",
+        "note": "Official Russian yellow sunrise mark; native resolution 1200×830; transparent margin only cropped to 712×412, exact RGBA pixels retained. Full original preserved separately."
+      },
+      {
+        "number": 2,
+        "file": "02/i2b-rutoken-vector/02-source.svg",
+        "sha256": "89faeb02f64a37cee759f8e0670f69fb45945febdafbf397eb4c95b5b0e108bc",
+        "size": [
+          400,
+          280
+        ],
+        "source": "https://www.rutoken.ru/resource/partners/it2bsns.svg",
+        "sourcePage": "https://www.rutoken.ru/partners/business/it2bsns.html",
+        "ext": "svg",
+        "note": "Exact orange gradient vector of i2b from official partner profile (same company name, domain and contacts). Path/rect/gradient only, internal fragment reference; viewBox 400×280. No image redraw or raster enlargement."
+      },
+      {
+        "number": 26,
+        "file": "26/gazprom-official/26-image-1.jpg",
+        "sha256": "75825ba4ae79c11e9e37d2dc0776bd10d0974a4061e64cebdb3e3e0207960dad",
+        "size": [
+          448,
+          257
+        ],
+        "source": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/bitrix/templates/komigaz/images/gaz-logo.jpg",
+        "sourcePage": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/",
+        "ext": "jpg",
+        "note": "Official positive blue-on-white lockup of the exact Syktyvkar company. Blue sign and lettering with authentic small inverted subline; no artificial inversion. Native 448×257, better than old 135×80."
+      }
+    ]
+  }
 }
