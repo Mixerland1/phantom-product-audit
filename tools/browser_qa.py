@@ -778,9 +778,11 @@ def inspect_nav(page, filename: str, width: int):
         for anchor in ["foundation","networks","active","modernization","current"]:
             require(page.locator(f".epoch-links a[href='#{anchor}']").count() == 1 and page.locator("#" + anchor).count() == 1, "History period navigation missing: " + anchor)
     if filename == "clients.html":
-        require(page.locator(".client-card").count() == 31, "All original client cards must be present")
+        revision = json.loads((ROOT / "docs/page-audits/clients/client-status-revision.json").read_text())["cards"]
+        expected_ids = [f'client-{c["number"]:02d}' for c in revision if c["public"]]
+        require(page.locator(".client-card").evaluate_all("els=>els.map(e=>e.id)") == expected_ids, "Catalogue must contain exactly the audited current clients")
         require(page.locator(".client-materials, .client-viewer, .client-document-links").count() == 0, "Client catalogue must not contain review galleries")
-        require(page.locator(".client-card .client-tile > .client-logo + h2").count() == 31, "All client captions must be below logo cards")
+        require(page.locator(".client-card .client-tile > .client-logo + h2").count() == len(expected_ids), "All client captions must be below logo cards")
         require(page.locator(".site-consultation, .notice, .fineprint, .request").count() == 0, "Inappropriate CTA or editorial copy remains")
         require(page.locator("nav.solutions-switcher .solutions-switcher-neighbor--next").get_attribute("href") == "reviews.html", "Clients must lead to reviews in agreed sequence")
     if filename == "company.html":

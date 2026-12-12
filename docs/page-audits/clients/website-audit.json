@@ -18,7 +18,9 @@
         "http": 200,
         "pageTitle": "Аэропорт",
         "error": null
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 2,
@@ -35,7 +37,9 @@
         "http": 200,
         "pageTitle": "О компании i2b - Айтуби - ИТ и ИБ услуги для бизнеса",
         "error": null
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 3,
@@ -52,7 +56,9 @@
         "http": 200,
         "pageTitle": "Саяно-Шушенская ГЭС",
         "error": null
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 4,
@@ -74,7 +80,9 @@
         "date": "2026-12-12",
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 5,
@@ -87,7 +95,9 @@
       "additionalEvidence": [
         "https://e-ecolog.ru/buh/2025/1840025644"
       ],
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "archive",
+      "public": false
     },
     {
       "number": 6,
@@ -95,12 +105,15 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Exact entity INN 7728769595 confirmed active in registry as of 17.09.2026, but no official domain verified.",
-      "candidateWebsite": null,
+      "reason": "Letter footer INN 7728769595 OGRN 1117746279892; active 17.09.2026; official domain in Expocentr exhibitor catalogue but direct access unconfirmed.",
+      "candidateWebsite": "https://www.ttc-es.com/",
       "additionalEvidence": [
-        "https://check.tochka.com/company/1117746279892/"
+        "https://check.tochka.com/company/1117746279892/",
+        "https://icatalog.expocentr.ru/ru/exhibitions/671e48b2-bf7a-11eb-80cc-a0d3c1fab97f/exhibitors/92152"
       ],
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 7,
@@ -117,7 +130,9 @@
         "http": 200,
         "pageTitle": "Дистрибьютор NEC в России | SL2100 | SV9100 | SV9300 | Технофорвард",
         "error": null
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 8,
@@ -134,7 +149,9 @@
         "http": null,
         "pageTitle": null,
         "error": "<urlopen error timed out>"
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 9,
@@ -151,7 +168,9 @@
         "http": 200,
         "pageTitle": "Территории присутствия Группы компаний «Россети» – О Компании – Годовой отчет ПАО «Россети» за 2023 г.",
         "error": null
-      }
+      },
+      "catalogueStatus": "merge",
+      "public": false
     },
     {
       "number": 10,
@@ -168,7 +187,9 @@
         "http": 200,
         "pageTitle": "Территории присутствия Группы компаний «Россети» – О Компании – Годовой отчет ПАО «Россети» за 2023 г.",
         "error": null
-      }
+      },
+      "catalogueStatus": "merge",
+      "public": false
     },
     {
       "number": 11,
@@ -190,7 +211,9 @@
         "date": "2026-12-12",
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 12,
@@ -207,15 +230,20 @@
         "http": 200,
         "pageTitle": "ГК Информтехника",
         "error": null
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 13,
       "title": "ССТ",
-      "website": null,
-      "evidence": null,
-      "status": "unconfirmed",
-      "reason": "ССТ ambiguous; match exact identity from 2018 letter before linking."
+      "website": "https://www.cctcom.ru/",
+      "evidence": "https://www.cctcom.ru/rekvizity/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Exact letter 05.09.2018 footer info@cctcom.ru, telephone 495 926-12-40; official same domain/phone and INN 7708502667.",
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 14,
@@ -236,7 +264,9 @@
         "http": 200,
         "pageTitle": "SberCIB — продукты и аналитика для бизнеса от Сбербанка",
         "error": null
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 15,
@@ -244,7 +274,9 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Авиньон Renault Москва; do not confuse with Авилон."
+      "reason": "Авиньон Renault Москва; do not confuse with Авилон.",
+      "catalogueStatus": "archive",
+      "public": false
     },
     {
       "number": 16,
@@ -252,7 +284,9 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Original letter Jaguar/Land Rover Артекс; search result Ростов Артекс Авто is not confirmed as same entity."
+      "reason": "Original letter Jaguar/Land Rover Артекс; search result Ростов Артекс Авто is not confirmed as same entity.",
+      "catalogueStatus": "hold",
+      "public": false
     },
     {
       "number": 17,
@@ -274,7 +308,9 @@
         "date": "2026-12-12",
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
-      }
+      },
+      "catalogueStatus": "merge",
+      "public": false
     },
     {
       "number": 18,
@@ -296,7 +332,9 @@
         "http": 200,
         "pageTitle": "SberCIB — продукты и аналитика для бизнеса от Сбербанка",
         "error": null
-      }
+      },
+      "catalogueStatus": "merge",
+      "public": false
     },
     {
       "number": 19,
@@ -304,7 +342,9 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Historical Московская Служба Спасения; do not substitute unrelated emergency service."
+      "reason": "Historical Московская Служба Спасения; do not substitute unrelated emergency service.",
+      "catalogueStatus": "archive",
+      "public": false
     },
     {
       "number": 20,
@@ -331,7 +371,9 @@
         "date": "2026-12-12",
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
-      }
+      },
+      "catalogueStatus": "rebrand",
+      "public": false
     },
     {
       "number": 21,
@@ -339,7 +381,9 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Historical Ангел-НСА; do not confuse with other Ангел businesses."
+      "reason": "Historical Ангел-НСА; do not confuse with other Ангел businesses.",
+      "catalogueStatus": "archive",
+      "public": false
     },
     {
       "number": 22,
@@ -352,15 +396,20 @@
       "additionalEvidence": [
         "https://kvazar-nissan.ru/about/about-us/"
       ],
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "hold",
+      "public": false
     },
     {
       "number": 23,
       "title": "ООО Нестле ВотерКулерс Сервис",
-      "website": null,
-      "evidence": null,
-      "status": "unconfirmed",
-      "reason": "Historical Нестле ВотерКулерс Сервис; do not substitute Nestlé group without proof."
+      "website": "https://neelasprings.ru/",
+      "evidence": "https://e-ecolog.ru/crc/50.22.04.000.%D0%9C.000108.11.25",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Document original Nestlé WaterCoolers Service; public sanitary registry explicitly confirms former name; same INN 7718151150, active. Current site and new brand found; verify logo.",
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "rebrand",
+      "public": false
     },
     {
       "number": 24,
@@ -382,7 +431,9 @@
         "http": 200,
         "pageTitle": "Главная",
         "error": null
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 25,
@@ -399,7 +450,9 @@
         "http": 200,
         "pageTitle": "Обязательная информация для потребителей | «У Сервис+»",
         "error": null
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 26,
@@ -420,7 +473,9 @@
         "http": 200,
         "pageTitle": "АО \"Газпром газораспределение Сыктывкар\"",
         "error": null
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 27,
@@ -437,7 +492,9 @@
         "http": 200,
         "pageTitle": "О компании — Smartavia",
         "error": null
-      }
+      },
+      "catalogueStatus": "rebrand",
+      "public": false
     },
     {
       "number": 28,
@@ -454,7 +511,9 @@
         "http": 200,
         "pageTitle": "Автомир — официальный дилер автомобилей в Москве, продажа, гарантия, скидки, специальные предложения на новые автомобили",
         "error": null
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 29,
@@ -482,7 +541,9 @@
         "date": "2026-12-12",
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
-      }
+      },
+      "catalogueStatus": "rebrand",
+      "public": false
     },
     {
       "number": 30,
@@ -500,15 +561,20 @@
         "http": null,
         "pageTitle": null,
         "error": "<urlopen error timed out>"
-      }
+      },
+      "catalogueStatus": "keep",
+      "public": true
     },
     {
       "number": 31,
       "title": "Компания «Телесвязь»",
-      "website": null,
-      "evidence": null,
-      "status": "unconfirmed",
-      "reason": "Historical Компания Телесвязь; exact entity/site needs confirmation."
+      "website": "https://teleswyz.ru/",
+      "evidence": "https://teleswyz.ru/about/profile/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Original letter 25.01.2008 domain teleswyz.ru and email public@teleswyz.ru; current TК company same domain/email and official history of Siemens partnership and later rebranding. Brand continuity established; not assertion of identical legal entity or current MDIS contract.",
+      "checkedOn": "2026-12-12",
+      "catalogueStatus": "keep",
+      "public": true
     }
   ],
   "lastNetworkRun": {

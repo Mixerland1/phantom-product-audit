@@ -6,7 +6,11 @@ from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"qa-artifacts/clients-qa";OUT.mkdir(parents=True,exist_ok=True)
-manifest=json.loads((ROOT/"docs/page-audits/clients/logo-audit.json").read_text())["cards"]
+all_logos=json.loads((ROOT/"docs/page-audits/clients/logo-audit.json").read_text())["cards"]
+revision=json.loads((ROOT/"docs/page-audits/clients/client-status-revision.json").read_text())["cards"]
+public={c["number"] for c in revision if c["public"]}
+manifest=[c for c in all_logos if c["number"] in public]
+assert len(manifest)==len(public)
 class Handler(SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
 server=ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Handler,directory=str(ROOT)))
@@ -78,17 +82,18 @@ try:
         mobile=browser.new_context(viewport={"width":375,"height":812},has_touch=True,is_mobile=True,device_scale_factor=2)
         page=mobile.new_page();page.goto(url)
         assert page.evaluate("matchMedia('(hover: hover) and (pointer: fine)').matches")==False
-        page.locator("#client-05 .client-logo").dispatch_event("pointerenter",{"pointerType":"touch"})
-        assert page.locator("#client-05 img").evaluate("e=>e.getAnimations().length")==0
+        page.locator("#client-06 .client-logo").dispatch_event("pointerenter",{"pointerType":"touch"})
+        assert page.locator("#client-06 img").evaluate("e=>e.getAnimations().length")==0
         mobile.close();browser.close()
     summary=[]
     for c in manifest:
         rows=[x for x in result if x["number"]==c["number"]]
         summary.append({"number":c["number"],"path":c["display"],"native":rows[0]["sourceNative"],"displayAssetSize":[rows[0]["w"],rows[0]["h"]],"restored":bool(c.get("restorationSourceSize")),"minOutputPerCssPixel":min(x["outputPerCssPixel"] for x in rows),"minNativePerCssPixel":min(x["nativePerCssPixel"] for x in rows),"retina2xAllModes":all(x["retina2x"] for x in rows)})
-    assert next(x for x in summary if x["number"]==27)["native"]==[350,76], "Owner-provided Aeroflot-Nord image must remain at original dimensions"
-    assert next(x for x in summary if x["number"]==29)["retina2xAllModes"], "Historical vector AIG must meet 2x at every viewport"
+    # Historical logos are now archive assets, verified by checksum in clients_candidate_qa.py.
+    assert {x["number"] for x in summary}==public
+    assert len(result)==len(public)*10
     (OUT/"logo-quality.json").write_text(json.dumps({"checks":len(result),"summary":summary,"measurements":result},ensure_ascii=False,indent=2))
     print("LOGO_QUALITY_SUMMARY "+json.dumps(summary,ensure_ascii=False),flush=True)
-    print("LOGO_MOTION_QA PASS 31 logos, full turn, no loop, no overlap, stable layout, reduced motion and touch disabled",flush=True)
-    print("LOGO_NATIVE_QA PASS 310 measurements, no enlargement above native resolution",flush=True)
+    print(f"LOGO_MOTION_QA PASS {len(public)} logos, full turn, no loop, no overlap, stable layout, reduced motion and touch disabled",flush=True)
+    print(f"LOGO_NATIVE_QA PASS {len(result)} measurements, no enlargement above native resolution",flush=True)
 finally:server.shutdown()

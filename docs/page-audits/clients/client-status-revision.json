@@ -1,0 +1,481 @@
+{
+  "schema": 1,
+  "checkedOn": "2026-12-12",
+  "policy": "Historical MDIS source establishes past customer relationship only. Current public card requires an existing operating organization/brand with identity matched; not evidence of an active MDIS contract. Preserve all original letters and asset history. Rebranded cards held until current logo and name are ready. No unverified legal succession.",
+  "cards": [
+    {
+      "number": 1,
+      "originalName": "АО \"Хабаровский аэропорт\"",
+      "status": "keep",
+      "currentName": "АО «Хабаровский аэропорт»",
+      "reason": "Official current airport and 04.12.2026 tax financial resource.",
+      "evidence": [
+        "https://bo.nalog.gov.ru/organizations-card/1392523",
+        "https://khvaero.ru/airport/"
+      ],
+      "public": true,
+      "sourceDocuments": []
+    },
+    {
+      "number": 2,
+      "originalName": "ООО Айтуби",
+      "status": "keep",
+      "currentName": "ООО «Айтуби»",
+      "reason": "INN 7729663658; active as of 28.09.2026; original letter seal and official domain.",
+      "evidence": [
+        "https://check.tochka.com/company/1107746742938/",
+        "https://it2bsns.ru/o-kompanii/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/02/detail-assets/a194f3bc115632970707.png"
+      ]
+    },
+    {
+      "number": 3,
+      "originalName": "Саяно-Шушенская ГЭС",
+      "status": "keep",
+      "currentName": "Саяно-Шушенская ГЭС",
+      "reason": "Operating power station, official RusHydro site; not a separate legal entity claim.",
+      "evidence": [
+        "https://visit.rushydro.ru/excursions/ssh/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/03/detail-assets/335ff8c20f764a6ea11a.jpg"
+      ]
+    },
+    {
+      "number": 4,
+      "originalName": "Международный аэропорт Тюмень (Рощино)",
+      "status": "keep",
+      "currentName": "Международный аэропорт Тюмень (Рощино)",
+      "reason": "Official operating airport, owner confirmed site.",
+      "evidence": [
+        "https://tjmport.ru/"
+      ],
+      "public": true,
+      "sourceDocuments": []
+    },
+    {
+      "number": 5,
+      "originalName": "ООО СвязьКом",
+      "status": "archive",
+      "currentName": "ООО «СвязьКом»",
+      "reason": "Letter 17.08.2019: Ижевск, Красногеройская 85, оф.90; exact INN 1840025644 liquidated 02.04.2026.",
+      "evidence": [
+        "https://e-ecolog.ru/buh/2023/1840025644"
+      ],
+      "public": false,
+      "sourceDocuments": [
+        "assets/clients/05/detail-assets/ca257b75ed01f7f67d02.png"
+      ]
+    },
+    {
+      "number": 6,
+      "originalName": "ООО «ТТЦ Энергосервис»",
+      "status": "keep",
+      "currentName": "ООО «ТТЦ Энергосервис»",
+      "reason": "Letter footer INN 7728769595 OGRN 1117746279892; active 17.09.2026; official domain in Expocentr exhibitor catalogue but direct access unconfirmed.",
+      "evidence": [
+        "https://check.tochka.com/company/1117746279892/",
+        "https://icatalog.expocentr.ru/ru/exhibitions/671e48b2-bf7a-11eb-80cc-a0d3c1fab97f/exhibitors/92152"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/06/detail-assets/b96ee07762f42a0a282e.png"
+      ]
+    },
+    {
+      "number": 7,
+      "originalName": "ООО Техно Форвард",
+      "status": "keep",
+      "currentName": "ООО «Техно Форвард»",
+      "reason": "Exact commercial brand matched original letter and live official NEC distributor site. No unrelated same-name INN asserted.",
+      "evidence": [
+        "https://www.technoforward.ru/contact-us"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/07/detail-assets/a60179e6987aabc62f3d.png"
+      ]
+    },
+    {
+      "number": 8,
+      "originalName": "ООО Комьюнит сервис",
+      "status": "keep",
+      "currentName": "ООО «Комьюнит Сервис»",
+      "reason": "Letter INN 7715408023, domain kommunit.ru; exact entity active.",
+      "evidence": [
+        "https://www.rusprofile.ru/id/7856519",
+        "https://kommunit.ru/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/08/detail-assets/b01198915ec29b0cd190.png"
+      ]
+    },
+    {
+      "number": 9,
+      "originalName": "ФСК Центр",
+      "status": "merge",
+      "currentName": "Россети",
+      "reason": "Historical ФСК Центр branch, represented by current group card 11.",
+      "evidence": [
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "https://www.rosseti.ru/company/"
+      ],
+      "public": false,
+      "mergedInto": 11,
+      "sourceDocuments": [
+        "assets/clients/09/detail-assets/787f4efec251e9892ff5.png"
+      ]
+    },
+    {
+      "number": 10,
+      "originalName": "МЭС Сибири",
+      "status": "merge",
+      "currentName": "Россети",
+      "reason": "Historical МЭС Сибири branch, represented by current group card 11.",
+      "evidence": [
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach"
+      ],
+      "public": false,
+      "mergedInto": 11,
+      "sourceDocuments": [
+        "assets/clients/10/detail-assets/21c9034670d6fa3c6a8d.png"
+      ]
+    },
+    {
+      "number": 11,
+      "originalName": "Россети",
+      "status": "keep",
+      "currentName": "Россети",
+      "reason": "Current unified group, official 2023 reorganisation. Current logo refresh still required.",
+      "evidence": [
+        "https://www.rosseti.ru/company/",
+        "https://ar23.rosseti.ru/ru/about-company/history-rosseti-group-companies"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/11/detail-assets/fe42faeab2736202e92f.png",
+        "assets/clients/11/detail-assets/0560f04510ea30248ae0.png",
+        "assets/clients/11/detail-assets/f285f7e2d9bc447e294d.png",
+        "assets/clients/11/detail-assets/e72192bfb92e506286eb.png",
+        "assets/clients/11/detail-assets/7e631bb04e6365f8f7fb.png",
+        "assets/clients/11/detail-assets/ecc90fed2fb4b60912dc.png",
+        "assets/clients/11/detail-assets/6458f38e9577116ef990.png",
+        "assets/clients/11/detail-assets/d3747db6a04e923c6301.png",
+        "assets/clients/11/detail-assets/035503e7af995519fc3a.png",
+        "assets/clients/11/detail-assets/e84616d5bf7d38ccc3fe.png",
+        "assets/clients/11/detail-assets/d0190cdb2af5b3ae27e2.png",
+        "assets/clients/11/detail-assets/595047ba003c6a678c14.png"
+      ]
+    },
+    {
+      "number": 12,
+      "originalName": "Информтехника",
+      "status": "keep",
+      "currentName": "Информтехника",
+      "reason": "Current operating telecom group; original letter MiniCom and infotеk.ru, current official site.",
+      "evidence": [
+        "https://new.minicom.ru/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/12/detail-assets/8bd48a4ad7cb9e123250.png",
+        "assets/clients/12/detail-assets/33f73d167dcd4fa4f7d5.png"
+      ]
+    },
+    {
+      "number": 13,
+      "originalName": "ССТ",
+      "status": "keep",
+      "currentName": "ССТ",
+      "reason": "Exact letter 05.09.2018 footer info@cctcom.ru, telephone 495 926-12-40; official same domain/phone and INN 7708502667.",
+      "evidence": [
+        "https://www.cctcom.ru/rekvizity/",
+        "https://www.cctcom.ru/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/13/detail-assets/032f992441c274f0af43.png"
+      ]
+    },
+    {
+      "number": 14,
+      "originalName": "Сбербанк КИБ",
+      "status": "keep",
+      "currentName": "Сбербанк КИБ",
+      "reason": "Current legal entity, Bank of Russia decision 01.12.2026; current logo refresh required.",
+      "evidence": [
+        "https://www.cbr.ru/rbr/insideDKO/doc?id=54440",
+        "https://sbercib.ru/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/14/detail-assets/66a67fa3ebdf4f861085.png"
+      ]
+    },
+    {
+      "number": 15,
+      "originalName": "Авиньон",
+      "status": "archive",
+      "currentName": "Авиньон",
+      "reason": "Letter footer avignon-auto.ru and Renault dealer; domain matches registry email o.k@avignon-auto.ru, INN 7713631241; liquidated 08.08.2024.",
+      "evidence": [
+        "https://reputation.ru/ogrn/1077760033889",
+        "https://check.tochka.com/company/1077760033889/"
+      ],
+      "public": false,
+      "sourceDocuments": [
+        "assets/clients/15/detail-assets/240d27f69dbe0e5ddf33.png"
+      ]
+    },
+    {
+      "number": 16,
+      "originalName": "Артекс",
+      "status": "hold",
+      "currentName": "Артекс",
+      "reason": "Letter footer exact INN 7704039832 and arteks.ru. Court declared bankrupt 25.11.2020; registry aggregators conflict on liquidation vs continued bankruptcy. Do not call operating dealership or assert liquidation; owner clarification needed.",
+      "evidence": [
+        "https://base.garant.ru/69394845/",
+        "https://check.tochka.com/company/1027739128119/",
+        "https://www.moedelo.org/kontragenty/ogrn/1027739128119"
+      ],
+      "public": false,
+      "sourceDocuments": [
+        "assets/clients/16/detail-assets/cce6de2822024f1167d0.png"
+      ]
+    },
+    {
+      "number": 17,
+      "originalName": "ОАО ФСК ЕЭС",
+      "status": "merge",
+      "currentName": "Россети",
+      "reason": "Historical ФСК ЕЭС, consolidated with current Россети after reorganisation 09.01.2023.",
+      "evidence": [
+        "https://www.rosseti.ru/company/",
+        "https://www.rossetivolga.ru/ru/o_kompanii/press_tsentr/novosti_elektroenergetiki/?id=1657"
+      ],
+      "public": false,
+      "mergedInto": 11,
+      "sourceDocuments": [
+        "assets/clients/17/detail-assets/3f84811bf8ca60d36f30.png",
+        "assets/clients/17/detail-assets/730c0fb17db45bf2251f.jpg"
+      ]
+    },
+    {
+      "number": 18,
+      "originalName": "Тройка диалог",
+      "status": "merge",
+      "currentName": "Сбербанк КИБ",
+      "reason": "Troika Dialog acquisition and rename; current card 14.",
+      "evidence": [
+        "https://www.garant.ru/products/ipo/prime/doc/70177116/",
+        "https://www.cbr.ru/rbr/insideDKO/doc?id=54440"
+      ],
+      "public": false,
+      "mergedInto": 14,
+      "sourceDocuments": [
+        "assets/clients/18/detail-assets/7aeb03907b56b75c6469.jpg"
+      ]
+    },
+    {
+      "number": 19,
+      "originalName": "Московская Служба Спасения",
+      "status": "archive",
+      "currentName": "Московская Служба Спасения",
+      "reason": "Letter ZAO and Абельмановская 4а exact match; ceased 10.08.2015 per registry-derived record.",
+      "evidence": [
+        "https://rupep.org/ru/company/7215",
+        "https://www.gos-postavki.ru/company/7736016394-zakrytoe-akcionernoe-obschestvo-moskovskaya-sluzhba-spaseniya-g-moskva-taganskiy-r-n"
+      ],
+      "public": false,
+      "sourceDocuments": [
+        "assets/clients/19/detail-assets/9eb2f78aac8eb2cd73dc.jpg"
+      ]
+    },
+    {
+      "number": 20,
+      "originalName": "СК ЭргоЖизнь",
+      "status": "rebrand",
+      "currentName": "Росгосстрах Жизнь",
+      "reason": "Same INN 7743504307 and license 3879; current active insurer. Need verified current logo before restoring public card; owner confirmed URL.",
+      "evidence": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514",
+        "https://cbr.ru/finorg/foinfo/rbr/?inn=007743504307",
+        "https://rgsl.ru/"
+      ],
+      "public": false,
+      "sourceDocuments": [
+        "assets/clients/20/detail-assets/796b50cb13979d964470.jpg"
+      ]
+    },
+    {
+      "number": 21,
+      "originalName": "ООО АНГЕЛ-НСА",
+      "status": "archive",
+      "currentName": "ООО «Ангел-НСА»",
+      "reason": "Letter ООО Гороховский пер.8; exact INN 7701352564, liquidated.",
+      "evidence": [
+        "https://b2b.house/company/OOO-ANGEL-NSA_5574689d-3e4c-4f01-a5e3-0e9fbcd6dc5f/"
+      ],
+      "public": false,
+      "sourceDocuments": [
+        "assets/clients/21/detail-assets/b50b0299361e39d0451e.jpg"
+      ]
+    },
+    {
+      "number": 22,
+      "originalName": "Автоцентр Овод",
+      "status": "hold",
+      "currentName": "Автоцентр Овод",
+      "reason": "Letter address 3-я Мытищинская 16, Moscow city list confirms ООО Автоцентр-Овод there. Current exact legal status not established; Kvazar at former dealership not proof of succession; ask owner.",
+      "evidence": [
+        "https://base.garant.ru/389997/04bc073d2d67a7b47720f2e69756834f/",
+        "https://kvazar-nissan.ru/about/about-us/"
+      ],
+      "public": false,
+      "sourceDocuments": [
+        "assets/clients/22/detail-assets/956a3377cfdd5e162943.jpg"
+      ]
+    },
+    {
+      "number": 23,
+      "originalName": "ООО Нестле ВотерКулерс Сервис",
+      "status": "rebrand",
+      "currentName": "Нила Спрингс",
+      "reason": "Document original Nestlé WaterCoolers Service; public sanitary registry explicitly confirms former name; same INN 7718151150, active. Current site and new brand found; verify logo.",
+      "evidence": [
+        "https://e-ecolog.ru/crc/50.22.04.000.%D0%9C.000108.11.25",
+        "https://www.rusprofile.ru/id/4169720",
+        "https://neelasprings.ru/"
+      ],
+      "public": false,
+      "sourceDocuments": [
+        "assets/clients/23/detail-assets/d08d7098be3e421fd4a4.jpg"
+      ]
+    },
+    {
+      "number": 24,
+      "originalName": "Интеком",
+      "status": "keep",
+      "currentName": "Интеком",
+      "reason": "Exact original domain and current INN 7813344258; GISP and current site.",
+      "evidence": [
+        "https://gisp.gov.ru/company-catalog/company/11532",
+        "https://www.rusprofile.ru/id/2374630",
+        "https://intecom.info/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/24/detail-assets/45b8dc82f60eae7b93e0.jpg"
+      ]
+    },
+    {
+      "number": 25,
+      "originalName": "ГК У-сервис",
+      "status": "keep",
+      "currentName": "ГК «У Сервис+»",
+      "reason": "Current official group; updated label to present spelling, no additional client claim.",
+      "evidence": [
+        "https://www.uservice.ru/about/",
+        "https://www.uservice.ru/about/info/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/25/detail-assets/546ee24d6d7c982c5c8c.jpg"
+      ]
+    },
+    {
+      "number": 26,
+      "originalName": "Газпром-Сыктывкар",
+      "status": "keep",
+      "currentName": "Газпром газораспределение Сыктывкар",
+      "reason": "Exact operating entity INN 1101300468, current requisites; updated label.",
+      "evidence": [
+        "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/about/requisites/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/26/detail-assets/c794dbf585c1a77c6d69.jpg"
+      ]
+    },
+    {
+      "number": 27,
+      "originalName": "Аэрофлот-Норд",
+      "status": "rebrand",
+      "currentName": "Smartavia",
+      "reason": "Official carrier history plus Interfax rebrand chain, current commercial airline; current logo required, original Aeroflot-Nord archive preserved.",
+      "evidence": [
+        "https://flysmartavia.com/about",
+        "https://www.interfax.ru/amp/952578"
+      ],
+      "public": false,
+      "sourceDocuments": [
+        "assets/clients/27/detail-assets/695013fbd06e4751c3d8.jpg"
+      ]
+    },
+    {
+      "number": 28,
+      "originalName": "Автомир",
+      "status": "keep",
+      "currentName": "Автомир",
+      "reason": "Current operating dealer group official site; original letter brand match.",
+      "evidence": [
+        "https://avtomir.ru/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/28/detail-assets/05465366fc33e2fa7f71.jpg"
+      ]
+    },
+    {
+      "number": 29,
+      "originalName": "AIG",
+      "status": "rebrand",
+      "currentName": "ГАРДИЯ",
+      "reason": "Original AIG letter OGRN 1047796329250; current CBR license 3947 and INN 7710541631; current logo required; owner confirmed site.",
+      "evidence": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1047796329250",
+        "https://www.cbr.ru/finorg/foinfo/rbr/?inn=007710541631",
+        "https://gardiask.ru/"
+      ],
+      "public": false,
+      "sourceDocuments": [
+        "assets/clients/29/detail-assets/ba43551c750f0d7914a5.jpg"
+      ]
+    },
+    {
+      "number": 30,
+      "originalName": "1-С ВИКТОРИЯ",
+      "status": "keep",
+      "currentName": "1С:Франчайзи Виктория",
+      "reason": "Current official 1C partner listing dated 13.10.2026; updated label.",
+      "evidence": [
+        "https://v8.1c.ru/partner/54903/",
+        "https://www.1c-victory.ru/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/30/detail-assets/0493fb375bac63866f38.jpg"
+      ]
+    },
+    {
+      "number": 31,
+      "originalName": "Компания «Телесвязь»",
+      "status": "keep",
+      "currentName": "ТелеСвязь",
+      "reason": "Original letter 25.01.2008 domain teleswyz.ru and email public@teleswyz.ru; current TК company same domain/email and official history of Siemens partnership and later rebranding. Brand continuity established; not assertion of identical legal entity or current MDIS contract.",
+      "evidence": [
+        "https://teleswyz.ru/about/profile/",
+        "https://teleswyz.ru/about/history/"
+      ],
+      "public": true,
+      "sourceDocuments": [
+        "assets/clients/31/detail-assets/ed23673c7f3baa4788cb.jpg"
+      ]
+    }
+  ]
+}
