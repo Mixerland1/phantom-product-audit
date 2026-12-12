@@ -11,7 +11,7 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Owner-provided URL; official page policy explicitly names АО Хабаровский аэропорт.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://khvaero.ru/airport/",
@@ -28,7 +28,7 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Letter logo i2b and email info@it2bsns.ru; exact integrator ООО Айтуби.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://it2bsns.ru/o-kompanii/",
@@ -45,7 +45,7 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Official РусГидро page specifically for Саяно-Шушенская ГЭС; operator logo matches letter.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://visit.rushydro.ru/excursions/ssh/",
@@ -62,14 +62,18 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Official site explicitly named аэропорт Тюмень (Рощино).",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "manual-review",
         "final": "https://tjmport.ru/",
         "http": 200,
         "pageTitle": "",
-        "error": null,
-        "note": "Runner returned empty text; independent web retrieval on 12 December displayed complete official airport site with today's flight information."
+        "error": null
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
       }
     },
     {
@@ -106,7 +110,7 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Original letter technoforward.ru; exact NEC distributor and ООО Техно Форвард.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://www.technoforward.ru/contact-us",
@@ -123,13 +127,13 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Original letter has kommunit.ru and phone +7 495 909 94 48; same commercial contact, current footer names ООО Комьюнит rather than ООО Комьюнит Сервис; link to commercial brand, not claim of legal continuity.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
-        "status": "http-ok",
-        "final": "https://kommunit.ru/",
-        "http": 200,
-        "pageTitle": "Комьюнит | Инженерные IT-решения — Проектирование, поставка, монтаж и обслуживание инженерных ИТ-решений по всей России.",
-        "error": null
+        "status": "unreachable-from-runner",
+        "final": null,
+        "http": null,
+        "pageTitle": null,
+        "error": "<urlopen error timed out>"
       }
     },
     {
@@ -140,7 +144,7 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Official parent group report explicitly describes МЭС Центра; historical ФСК branch logo, not separate regional distributor.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
@@ -157,7 +161,7 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Official parent group report explicitly describes МЭС Сибири; historical branch, not Россети Сибирь distributor.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
@@ -174,14 +178,18 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Official corporate profile.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "manual-review",
         "final": "https://www.rosseti.ru/company/",
         "http": 200,
         "pageTitle": "Проверка безопасности",
-        "error": null,
-        "note": "Runner returned JavaScript security check; official company profile confirmed by indexed source, no bypass attempted."
+        "error": null
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
       }
     },
     {
@@ -192,7 +200,7 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Original Информтехника logo and telecom group identity; official group site.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://new.minicom.ru/",
@@ -221,7 +229,7 @@
       ],
       "checkedOn": "2026-12-12",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://sbercib.ru/",
@@ -254,14 +262,18 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Official history and reorganisation from FSK EES; preserve historic name/logo.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "manual-review",
         "final": "https://www.rosseti.ru/company/",
         "http": 200,
         "pageTitle": "Проверка безопасности",
-        "error": null,
-        "note": "Runner returned JavaScript security check; official company profile confirmed by indexed source, no bypass attempted."
+        "error": null
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
       }
     },
     {
@@ -277,7 +289,7 @@
       ],
       "checkedOn": "2026-12-12",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://sbercib.ru/",
@@ -297,24 +309,28 @@
     {
       "number": 20,
       "title": "СК ЭргоЖизнь",
-      "website": null,
-      "evidence": null,
-      "status": "unconfirmed",
-      "reason": "CBR decisions under INN 7743504307 confirm same license 3879 for ERGO Life and Rosgosstrakh Life. CBR currently lists rgsl.ru, but direct HTTPS homepage could not be opened by web tool; leave public card unlinked pending reachability check.",
-      "candidateWebsite": "https://rgsl.ru/",
+      "website": "https://rgsl.ru/",
+      "evidence": "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514",
+      "status": "confirmed-brand-or-entity",
+      "reason": "CBR decisions under INN 7743504307 confirm same license 3879 for ERGO Life and Rosgosstrakh Life. Official website confirmed by owner manual browser check on 2026-12-12; prior automated failure retained as diagnostic, not a blocking criterion.",
       "additionalEvidence": [
         "https://cbr.ru/finorg/foinfo/rbr/?inn=007743504307",
         "https://www.cbr.ru/finorg/foinfo/?ogrn=1037739821514"
       ],
       "checkedOn": "2026-12-12",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "unreachable-from-runner",
         "final": null,
         "http": null,
         "pageTitle": null,
         "error": "Remote end closed connection without response"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
       }
     },
     {
@@ -359,7 +375,7 @@
       ],
       "checkedOn": "2026-12-12",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://intecom.info/",
@@ -376,7 +392,7 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Official information explicitly identifies ООО У Сервис+; original letter identifies same brand.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://www.uservice.ru/about/info/",
@@ -397,7 +413,7 @@
       ],
       "checkedOn": "2026-12-12",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/",
@@ -414,7 +430,7 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Official corporate history confirms Аэрофлот-Норд → Нордавиа; official Smartavia about page. Preserve original historical name and logo.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://flysmartavia.com/about",
@@ -431,7 +447,7 @@
       "status": "confirmed-brand-or-entity",
       "reason": "Official dealer group Автомир; original logo/letter brand match.",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "http-ok",
         "final": "https://avtomir.ru/",
@@ -443,11 +459,10 @@
     {
       "number": 29,
       "title": "AIG",
-      "website": null,
-      "evidence": null,
-      "status": "unconfirmed",
-      "reason": "CBR confirms same license 3947 for AIG and GARDIA and official site gardiask.ru. Corporate history describes AIG in Russia and rename to GARDIA. Direct website inaccessible to web tool; do not link until actual reachability is checked.",
-      "candidateWebsite": "https://gardiask.ru/",
+      "website": "https://gardiask.ru/",
+      "evidence": "https://www.cbr.ru/finorg/foinfo/?ogrn=1047796329250",
+      "status": "confirmed-brand-or-entity",
+      "reason": "CBR confirms same license 3947 for AIG and GARDIA and official site gardiask.ru. Corporate history describes AIG in Russia and rename to GARDIA. Official website confirmed by owner manual browser check on 2026-12-12; prior automated failure retained as diagnostic, not a blocking criterion.",
       "additionalEvidence": [
         "https://www.cbr.ru/finorg/foinfo/rbr/?inn=007710541631",
         "https://www.cbr.ru/finorg/foinfo/?ogrn=1047796329250",
@@ -455,13 +470,18 @@
       ],
       "checkedOn": "2026-12-12",
       "networkCheck": {
-        "run": 48994672404,
+        "run": 48995677034,
         "date": "2026-12-12",
         "status": "unreachable-from-runner",
         "final": null,
         "http": null,
         "pageTitle": null,
         "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
       }
     },
     {
@@ -473,10 +493,13 @@
       "reason": "Exact company name in official 1C partner directory and direct site; official 1C ERP partner record https://1c.ru/rus/partners/PartnersRatings/ERP/erp-rate-info.jsp?id=54903 lists this domain. Direct current web retrieval on 12 December showed actual company homepage.",
       "checkedOn": "2026-12-12",
       "networkCheck": {
+        "run": 48995677034,
         "date": "2026-12-12",
-        "status": "direct-web-content-confirmed",
-        "final": "https://www.1c-victory.ru/",
-        "note": "CI recheck pending"
+        "status": "unreachable-from-runner",
+        "final": null,
+        "http": null,
+        "pageTitle": null,
+        "error": "<urlopen error timed out>"
       }
     },
     {
@@ -489,15 +512,13 @@
     }
   ],
   "lastNetworkRun": {
-    "run": 48994672404,
-    "artifact": 16624739588,
+    "run": 48995677034,
     "date": "2026-12-12",
-    "previousPublished": 17,
-    "http200": 18,
-    "contentConfirmedByRunner": 15,
+    "previousPublished": 19,
+    "httpOk": 14,
     "manualReview": 3,
-    "unreachable": 2,
-    "noUrl": 11,
-    "note": "HTTP 200 includes unpublished candidate 24; three HTTP responses do not confirm page content. 4 confirmed independently; 11 and 17 security challenge; 20 and 29 remain unlinked. New links 24 and 30 bring total to 19."
+    "unreachable": 4,
+    "noUrl": 10,
+    "note": "Owner separately confirmed five cards (four distinct domains). Intermittent timeout for Kommunit and 1C Victoria does not invalidate previous verified identity and content."
   }
 }
