@@ -1,0 +1,1434 @@
+{
+  "schema": 1,
+  "source_revision": "5f8781c8d9f3596552780cc6aae0fdbca8852164",
+  "cards": [
+    {
+      "id": "letter-centre",
+      "original": "assets/reviews/mes-centre-2024.png",
+      "original_sha256": "375b78bc14f2252678269790d8e4031e696c2837dd808270ccf9fb93e6888bdc",
+      "display": "assets/reviews/clean/letter-centre.webp",
+      "display_sha256": "7e262605f288e4403c778dae3b3b782009586304dff9ba28fbc11ca7a413661e",
+      "source_size": [
+        724,
+        1024
+      ],
+      "display_size": [
+        715,
+        1024
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        9,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "cleaned"
+    },
+    {
+      "id": "letter-south",
+      "original": "assets/reviews/mes-south-2024.png",
+      "original_sha256": "f3be18609aa022f95b4e3a6ef7fd8bdee6bd4b9c5a5b8750069834d708bfe43b",
+      "display": "assets/reviews/mes-south-2024.png",
+      "display_sha256": "f3be18609aa022f95b4e3a6ef7fd8bdee6bd4b9c5a5b8750069834d708bfe43b",
+      "source_size": [
+        724,
+        1023
+      ],
+      "display_size": [
+        724,
+        1023
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        253.0,
+        253.0,
+        253.0
+      ],
+      "paper_rgb_after": [
+        253.0,
+        253.0,
+        253.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "letter-ural",
+      "original": "assets/reviews/mes-ural-2024.png",
+      "original_sha256": "c1fc07f2cfccf1549667777be62c4ec186ae69e2671db4003051bdcf50dd22a5",
+      "display": "assets/reviews/clean/letter-ural.webp",
+      "display_sha256": "acaac2c0cb1eb91185160f9ecc40277c75233b52fcbe9cc8dd5e18b276a7554c",
+      "source_size": [
+        722,
+        1024
+      ],
+      "display_size": [
+        722,
+        992
+      ],
+      "crop_ltrb": [
+        0,
+        32,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "cleaned"
+    },
+    {
+      "id": "letter-northwest",
+      "original": "assets/reviews/mes-northwest-2024.png",
+      "original_sha256": "4ecddca76e8377cff899d60e70f8238819533d6af0106bb7ff34192698558163",
+      "display": "assets/reviews/clean/letter-northwest.webp",
+      "display_sha256": "f0ce23473f7f4728984cab2a63556506a78cec89b9f95a8eab7d546c72089e0b",
+      "source_size": [
+        724,
+        1023
+      ],
+      "display_size": [
+        724,
+        1015
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "cleaned"
+    },
+    {
+      "id": "letter-siberia",
+      "original": "assets/reviews/mes-siberia-2024.png",
+      "original_sha256": "0c4c0ca1b27711b024d8d8d2dc17c0b26a91d14bed55ce0ed02287686588fccb",
+      "display": "assets/reviews/mes-siberia-2024.png",
+      "display_sha256": "0c4c0ca1b27711b024d8d8d2dc17c0b26a91d14bed55ce0ed02287686588fccb",
+      "source_size": [
+        723,
+        1024
+      ],
+      "display_size": [
+        723,
+        1024
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "letter-volga",
+      "original": "assets/reviews/mes-volga-2024.png",
+      "original_sha256": "bb33f16d59868a96499e95cb850a0c18576d20b5d40a7b73b767e52606b1c177",
+      "display": "assets/reviews/clean/letter-volga.webp",
+      "display_sha256": "f8d2807c3fe2a4ad77a5bbdad1004da9e408bbc69ec80e6cf920ae39e246bfdf",
+      "source_size": [
+        723,
+        1024
+      ],
+      "display_size": [
+        723,
+        1000
+      ],
+      "crop_ltrb": [
+        0,
+        24,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-02",
+      "original": "assets/clients/02/detail-assets/a194f3bc115632970707.png",
+      "original_sha256": "a194f3bc1156329707072188cbdb9931ca9a6d04f7c7f4c6a17135b29ddadd21",
+      "display": "assets/reviews/clean/review-client-02.webp",
+      "display_sha256": "c6148b5e10a85fd9c5af2b151cd524c522fb1ca03b605e1f3324ead37a848341",
+      "source_size": [
+        635,
+        900
+      ],
+      "display_size": [
+        635,
+        891
+      ],
+      "crop_ltrb": [
+        0,
+        9,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        254.0,
+        254.0,
+        254.0
+      ],
+      "paper_rgb_after": [
+        254.0,
+        254.0,
+        254.0
+      ],
+      "tone": "none",
+      "gamma": 1.18,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-03",
+      "original": "assets/clients/03/detail-assets/335ff8c20f764a6ea11a.jpg",
+      "original_sha256": "335ff8c20f764a6ea11a19b86ea0cd2f714823ec15a131d200162271c9feb1f9",
+      "display": "assets/clients/03/detail-assets/335ff8c20f764a6ea11a.jpg",
+      "display_sha256": "335ff8c20f764a6ea11a19b86ea0cd2f714823ec15a131d200162271c9feb1f9",
+      "source_size": [
+        726,
+        1024
+      ],
+      "display_size": [
+        726,
+        1024
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-05",
+      "original": "assets/clients/05/detail-assets/ca257b75ed01f7f67d02.png",
+      "original_sha256": "ca257b75ed01f7f67d02d66054a86d87ee633c00486b3dfbb8a6171c520a186d",
+      "display": "assets/clients/05/detail-assets/ca257b75ed01f7f67d02.png",
+      "display_sha256": "ca257b75ed01f7f67d02d66054a86d87ee633c00486b3dfbb8a6171c520a186d",
+      "source_size": [
+        724,
+        1024
+      ],
+      "display_size": [
+        724,
+        1024
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        254.0,
+        254.0,
+        254.0
+      ],
+      "paper_rgb_after": [
+        254.0,
+        254.0,
+        254.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-06",
+      "original": "assets/clients/06/detail-assets/b96ee07762f42a0a282e.png",
+      "original_sha256": "b96ee07762f42a0a282ee07360f4f05955e90e27c49ae0e63a9909e27ef39f5d",
+      "display": "assets/clients/06/detail-assets/b96ee07762f42a0a282e.png",
+      "display_sha256": "b96ee07762f42a0a282ee07360f4f05955e90e27c49ae0e63a9909e27ef39f5d",
+      "source_size": [
+        724,
+        1024
+      ],
+      "display_size": [
+        724,
+        1024
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-07",
+      "original": "assets/clients/07/detail-assets/a60179e6987aabc62f3d.png",
+      "original_sha256": "a60179e6987aabc62f3d16244a684f63e14d91b2241460bf45521aa97849f083",
+      "display": "assets/reviews/clean/review-client-07.webp",
+      "display_sha256": "fc617ae7a846b485f7e822c8c22904c6ece1e0c497a4c6a2780185c5bbe7e84f",
+      "source_size": [
+        723,
+        1024
+      ],
+      "display_size": [
+        711,
+        1024
+      ],
+      "crop_ltrb": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        253.0,
+        253.0,
+        253.0
+      ],
+      "paper_rgb_after": [
+        253.0,
+        253.0,
+        253.0
+      ],
+      "tone": "none",
+      "gamma": 1.1,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-08",
+      "original": "assets/clients/08/detail-assets/b01198915ec29b0cd190.png",
+      "original_sha256": "b01198915ec29b0cd190938c1a84d110562bd9f656e6593376f413fd349990f6",
+      "display": "assets/clients/08/detail-assets/b01198915ec29b0cd190.png",
+      "display_sha256": "b01198915ec29b0cd190938c1a84d110562bd9f656e6593376f413fd349990f6",
+      "source_size": [
+        724,
+        1024
+      ],
+      "display_size": [
+        724,
+        1024
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-09",
+      "original": "assets/clients/09/detail-assets/787f4efec251e9892ff5.png",
+      "original_sha256": "787f4efec251e9892ff5a410872171f166b5514c7cccf2f98f2e903856eeaa4a",
+      "display": "assets/clients/09/detail-assets/787f4efec251e9892ff5.png",
+      "display_sha256": "787f4efec251e9892ff5a410872171f166b5514c7cccf2f98f2e903856eeaa4a",
+      "source_size": [
+        991,
+        1400
+      ],
+      "display_size": [
+        991,
+        1400
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-10",
+      "original": "assets/clients/10/detail-assets/21c9034670d6fa3c6a8d.png",
+      "original_sha256": "21c9034670d6fa3c6a8dbb2735d51c870c3aa896118129060b48fdf4bfcb270a",
+      "display": "assets/clients/10/detail-assets/21c9034670d6fa3c6a8d.png",
+      "display_sha256": "21c9034670d6fa3c6a8dbb2735d51c870c3aa896118129060b48fdf4bfcb270a",
+      "source_size": [
+        990,
+        1400
+      ],
+      "display_size": [
+        990,
+        1400
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-11",
+      "original": "assets/clients/11/detail-assets/fe42faeab2736202e92f.png",
+      "original_sha256": "fe42faeab2736202e92f4a10ae36eed38937e7699c4213bb1d67c30c2d2df204",
+      "display": "assets/reviews/clean/review-client-11.webp",
+      "display_sha256": "dfb2f9198b8dab719ca8a2e41cd843ce342c6beb2f15e3014bcac9ed8bb385a5",
+      "source_size": [
+        990,
+        1400
+      ],
+      "display_size": [
+        975,
+        1385
+      ],
+      "crop_ltrb": [
+        15,
+        0,
+        0,
+        15
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-11-document-2",
+      "original": "assets/clients/11/detail-assets/0560f04510ea30248ae0.png",
+      "original_sha256": "0560f04510ea30248ae0b6134031e99dea07b9da923312a6ba48f36040f0104b",
+      "display": "assets/reviews/clean/review-client-11-document-2.webp",
+      "display_sha256": "2abfb05d2498524f91e90edd5aaa8fca51c02497cdefda60d913d14eff5e9d32",
+      "source_size": [
+        989,
+        1400
+      ],
+      "display_size": [
+        989,
+        1389
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-11-document-3",
+      "original": "assets/clients/11/detail-assets/f285f7e2d9bc447e294d.png",
+      "original_sha256": "f285f7e2d9bc447e294d27cc6a7fb32bc42c1fab5ad3c3b4cf79da8d6ba95153",
+      "display": "assets/reviews/clean/review-client-11-document-3.webp",
+      "display_sha256": "07d928f9a4ba45dfd79f31e00f53ff17e60eec9d3c13474a0939bbf61218e6fd",
+      "source_size": [
+        990,
+        1399
+      ],
+      "display_size": [
+        983,
+        1399
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        7,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-11-document-4",
+      "original": "assets/clients/11/detail-assets/e72192bfb92e506286eb.png",
+      "original_sha256": "e72192bfb92e506286eb2a9634751bf796ba09bbb890c543f0cdf26ac0293fc8",
+      "display": "assets/reviews/clean/review-client-11-document-4.webp",
+      "display_sha256": "d0bc7fcd7d01d01bf4a38b13bc860b5234960e3ea59c5fede00273453b2099d2",
+      "source_size": [
+        991,
+        1400
+      ],
+      "display_size": [
+        986,
+        1386
+      ],
+      "crop_ltrb": [
+        0,
+        14,
+        5,
+        0
+      ],
+      "paper_rgb_before": [
+        252.0,
+        252.0,
+        252.0
+      ],
+      "paper_rgb_after": [
+        252.0,
+        252.0,
+        252.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-11-document-5",
+      "original": "assets/clients/11/detail-assets/7e631bb04e6365f8f7fb.png",
+      "original_sha256": "7e631bb04e6365f8f7fbaad8c957e1e25c149c053fe2480850459ea8187a0041",
+      "display": "assets/reviews/clean/review-client-11-document-5.webp",
+      "display_sha256": "77bc3b6588e22170cedb9d6eacd668acf0aec25a3557711b782b6e6b83cf881f",
+      "source_size": [
+        849,
+        1200
+      ],
+      "display_size": [
+        849,
+        1200
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        252.0,
+        252.0,
+        252.0
+      ],
+      "paper_rgb_after": [
+        252.0,
+        252.0,
+        252.0
+      ],
+      "tone": "none",
+      "gamma": 1.08,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-11-document-6",
+      "original": "assets/clients/11/detail-assets/ecc90fed2fb4b60912dc.png",
+      "original_sha256": "ecc90fed2fb4b60912dce8eefc2fbdba0573d90e8e77f45bb6752d2abe3842b5",
+      "display": "assets/reviews/clean/review-client-11-document-6.webp",
+      "display_sha256": "f12d6c994b16a0a35253c1778eabba4cea126f6704d86b740c40924ff6417c05",
+      "source_size": [
+        849,
+        1200
+      ],
+      "display_size": [
+        849,
+        1188
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        12
+      ],
+      "paper_rgb_before": [
+        243.0,
+        245.0,
+        240.0
+      ],
+      "paper_rgb_after": [
+        250.0,
+        250.0,
+        250.0
+      ],
+      "tone": "global",
+      "gamma": 1.08,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-12",
+      "original": "assets/clients/12/detail-assets/8bd48a4ad7cb9e123250.png",
+      "original_sha256": "8bd48a4ad7cb9e1232502c2468820901b9e84f9846b2f0ea257f8e4543fbab43",
+      "display": "assets/reviews/clean/review-client-12.webp",
+      "display_sha256": "15d06ede0311c17f7da75038132b359fda6362befa0bb9f8a6f46f6b13c0460e",
+      "source_size": [
+        594,
+        840
+      ],
+      "display_size": [
+        584,
+        835
+      ],
+      "crop_ltrb": [
+        10,
+        0,
+        0,
+        5
+      ],
+      "paper_rgb_before": [
+        252.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        250.0,
+        250.0,
+        250.0
+      ],
+      "tone": "local",
+      "gamma": 1.16,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-12-document-2",
+      "original": "assets/clients/12/detail-assets/33f73d167dcd4fa4f7d5.png",
+      "original_sha256": "33f73d167dcd4fa4f7d5561b6b4a7d54699c60b1d0dfe00ed88e2c11a854de7a",
+      "display": "assets/clients/12/detail-assets/33f73d167dcd4fa4f7d5.png",
+      "display_sha256": "33f73d167dcd4fa4f7d5561b6b4a7d54699c60b1d0dfe00ed88e2c11a854de7a",
+      "source_size": [
+        990,
+        1399
+      ],
+      "display_size": [
+        990,
+        1399
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-13",
+      "original": "assets/clients/13/detail-assets/032f992441c274f0af43.png",
+      "original_sha256": "032f992441c274f0af4393afbf9432d6719e88018a2d1d1ac14c62e88cf853fe",
+      "display": "assets/clients/13/detail-assets/032f992441c274f0af43.png",
+      "display_sha256": "032f992441c274f0af4393afbf9432d6719e88018a2d1d1ac14c62e88cf853fe",
+      "source_size": [
+        990,
+        1400
+      ],
+      "display_size": [
+        990,
+        1400
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-14",
+      "original": "assets/clients/14/detail-assets/66a67fa3ebdf4f861085.png",
+      "original_sha256": "66a67fa3ebdf4f8610853d9b09114eda76aded8a8871957052242b2597da8d9d",
+      "display": "assets/reviews/clean/review-client-14.webp",
+      "display_sha256": "c1f28d4c76e5bed17e51630794bdb123c15f350ccca936f444d49e621fe5edd9",
+      "source_size": [
+        988,
+        1400
+      ],
+      "display_size": [
+        985,
+        1385
+      ],
+      "crop_ltrb": [
+        3,
+        0,
+        0,
+        15
+      ],
+      "paper_rgb_before": [
+        247.0,
+        245.0,
+        252.0
+      ],
+      "paper_rgb_after": [
+        251.0,
+        251.0,
+        251.0
+      ],
+      "tone": "local",
+      "gamma": 1.04,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-15",
+      "original": "assets/clients/15/detail-assets/240d27f69dbe0e5ddf33.png",
+      "original_sha256": "240d27f69dbe0e5ddf33f7e874f00b6ef2454524550cbe3d9b70611fdb819aa8",
+      "display": "assets/clients/15/detail-assets/240d27f69dbe0e5ddf33.png",
+      "display_sha256": "240d27f69dbe0e5ddf33f7e874f00b6ef2454524550cbe3d9b70611fdb819aa8",
+      "source_size": [
+        990,
+        1400
+      ],
+      "display_size": [
+        990,
+        1400
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        253.0,
+        253.0,
+        253.0
+      ],
+      "paper_rgb_after": [
+        253.0,
+        253.0,
+        253.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-16",
+      "original": "assets/clients/16/detail-assets/cce6de2822024f1167d0.png",
+      "original_sha256": "cce6de2822024f1167d045f079064fba7852f764450ec496a0ce21984004131c",
+      "display": "assets/reviews/clean/review-client-16.webp",
+      "display_sha256": "efc231480feba00abe082b0b570427d062171cc8a59e3ba8d141e24a0c12aa15",
+      "source_size": [
+        995,
+        1400
+      ],
+      "display_size": [
+        995,
+        1400
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1.28,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-17",
+      "original": "assets/clients/17/detail-assets/3f84811bf8ca60d36f30.png",
+      "original_sha256": "3f84811bf8ca60d36f308386cdd4a7315ff9cc97b54939d1f1fa0d413bdc3cbe",
+      "display": "assets/reviews/clean/review-client-17.webp",
+      "display_sha256": "e8d5659db30378cf2cafbcd3f5539303cd9826f95f939977b0685cf51ce861a6",
+      "source_size": [
+        1004,
+        1400
+      ],
+      "display_size": [
+        1004,
+        1400
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        244.0,
+        242.0,
+        253.0
+      ],
+      "paper_rgb_after": [
+        250.0,
+        250.0,
+        250.0
+      ],
+      "tone": "global",
+      "gamma": 1.06,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-17-document-2",
+      "original": "assets/clients/17/detail-assets/730c0fb17db45bf2251f.jpg",
+      "original_sha256": "730c0fb17db45bf2251fbe645bbb0777928d62363b21f9b5ef9d522c2b3940cd",
+      "display": "assets/clients/17/detail-assets/730c0fb17db45bf2251f.jpg",
+      "display_sha256": "730c0fb17db45bf2251fbe645bbb0777928d62363b21f9b5ef9d522c2b3940cd",
+      "source_size": [
+        585,
+        787
+      ],
+      "display_size": [
+        585,
+        787
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-18",
+      "original": "assets/clients/18/detail-assets/7aeb03907b56b75c6469.jpg",
+      "original_sha256": "7aeb03907b56b75c64695b681152f42e90b234d3554620371c80ce07b6f12810",
+      "display": "assets/reviews/clean/review-client-18.webp",
+      "display_sha256": "d7707c58a569e77f2f3672f74989e4b688b3d53d76960c789b2f2572400f9963",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        520,
+        794
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        46,
+        6
+      ],
+      "paper_rgb_before": [
+        254.0,
+        255.0,
+        241.0
+      ],
+      "paper_rgb_after": [
+        250.0,
+        250.0,
+        250.0
+      ],
+      "tone": "global",
+      "gamma": 1.07,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-19",
+      "original": "assets/clients/19/detail-assets/9eb2f78aac8eb2cd73dc.jpg",
+      "original_sha256": "9eb2f78aac8eb2cd73dc09b71c5dcdaceafd1f146639c8dec3b469fee65f2a99",
+      "display": "assets/clients/19/detail-assets/9eb2f78aac8eb2cd73dc.jpg",
+      "display_sha256": "9eb2f78aac8eb2cd73dc09b71c5dcdaceafd1f146639c8dec3b469fee65f2a99",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-20",
+      "original": "assets/clients/20/detail-assets/796b50cb13979d964470.jpg",
+      "original_sha256": "796b50cb13979d9644707308e568eb01861796644cf782bbe141afa5257d28e2",
+      "display": "assets/clients/20/detail-assets/796b50cb13979d964470.jpg",
+      "display_sha256": "796b50cb13979d9644707308e568eb01861796644cf782bbe141afa5257d28e2",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-21",
+      "original": "assets/clients/21/detail-assets/b50b0299361e39d0451e.jpg",
+      "original_sha256": "b50b0299361e39d0451e388c8159860f2fa2f2afe0e0074ef366c403185e8a02",
+      "display": "assets/clients/21/detail-assets/b50b0299361e39d0451e.jpg",
+      "display_sha256": "b50b0299361e39d0451e388c8159860f2fa2f2afe0e0074ef366c403185e8a02",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-22",
+      "original": "assets/clients/22/detail-assets/956a3377cfdd5e162943.jpg",
+      "original_sha256": "956a3377cfdd5e162943caa30be7a5acdb12d46db83058db2488e8df0cc7fbcb",
+      "display": "assets/reviews/clean/review-client-22.webp",
+      "display_sha256": "7168e70e6be28e951499b3c50e7bacfbc5c9c08e9047dab004a491081d908fa6",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1.12,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-23",
+      "original": "assets/clients/23/detail-assets/d08d7098be3e421fd4a4.jpg",
+      "original_sha256": "d08d7098be3e421fd4a4a887cc0a5915f2735cabf36f940efc968bca5c70c38e",
+      "display": "assets/clients/23/detail-assets/d08d7098be3e421fd4a4.jpg",
+      "display_sha256": "d08d7098be3e421fd4a4a887cc0a5915f2735cabf36f940efc968bca5c70c38e",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-24",
+      "original": "assets/clients/24/detail-assets/45b8dc82f60eae7b93e0.jpg",
+      "original_sha256": "45b8dc82f60eae7b93e0ce7fd5b56e5e726cccfa6b9a90723f9895aa7b89db9f",
+      "display": "assets/clients/24/detail-assets/45b8dc82f60eae7b93e0.jpg",
+      "display_sha256": "45b8dc82f60eae7b93e0ce7fd5b56e5e726cccfa6b9a90723f9895aa7b89db9f",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-25",
+      "original": "assets/clients/25/detail-assets/546ee24d6d7c982c5c8c.jpg",
+      "original_sha256": "546ee24d6d7c982c5c8c94e060586925ccc30b4a728b66715fa8d0a7884e2202",
+      "display": "assets/clients/25/detail-assets/546ee24d6d7c982c5c8c.jpg",
+      "display_sha256": "546ee24d6d7c982c5c8c94e060586925ccc30b4a728b66715fa8d0a7884e2202",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-26",
+      "original": "assets/clients/26/detail-assets/c794dbf585c1a77c6d69.jpg",
+      "original_sha256": "c794dbf585c1a77c6d69f389877b2bbad0d3cde2636fce0b4bc2c00bababe375",
+      "display": "assets/clients/26/detail-assets/c794dbf585c1a77c6d69.jpg",
+      "display_sha256": "c794dbf585c1a77c6d69f389877b2bbad0d3cde2636fce0b4bc2c00bababe375",
+      "source_size": [
+        784,
+        1024
+      ],
+      "display_size": [
+        784,
+        1024
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-27",
+      "original": "assets/clients/27/detail-assets/695013fbd06e4751c3d8.jpg",
+      "original_sha256": "695013fbd06e4751c3d86e9fd7e294a3698c673a446e8f5511ff254550bd5d2f",
+      "display": "assets/reviews/clean/review-client-27.webp",
+      "display_sha256": "227b70976cc54f69f5b3f342e38da921d6c2b82f30e6acf92065d721a94651c3",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        754
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        46
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "cleaned"
+    },
+    {
+      "id": "review-client-28",
+      "original": "assets/clients/28/detail-assets/05465366fc33e2fa7f71.jpg",
+      "original_sha256": "05465366fc33e2fa7f716cb14d3325b8361bae296e4ede09c650b69570a4fed3",
+      "display": "assets/clients/28/detail-assets/05465366fc33e2fa7f71.jpg",
+      "display_sha256": "05465366fc33e2fa7f716cb14d3325b8361bae296e4ede09c650b69570a4fed3",
+      "source_size": [
+        622,
+        800
+      ],
+      "display_size": [
+        622,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-29",
+      "original": "assets/clients/29/detail-assets/ba43551c750f0d7914a5.jpg",
+      "original_sha256": "ba43551c750f0d7914a555a57f783266b6a2c4cba4753f17a8dc177c378b7688",
+      "display": "assets/clients/29/detail-assets/ba43551c750f0d7914a5.jpg",
+      "display_sha256": "ba43551c750f0d7914a555a57f783266b6a2c4cba4753f17a8dc177c378b7688",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-30",
+      "original": "assets/clients/30/detail-assets/0493fb375bac63866f38.jpg",
+      "original_sha256": "0493fb375bac63866f38c6cb99a94b018e5268e55fb45c708f1d4126cabb6aa8",
+      "display": "assets/clients/30/detail-assets/0493fb375bac63866f38.jpg",
+      "display_sha256": "0493fb375bac63866f38c6cb99a94b018e5268e55fb45c708f1d4126cabb6aa8",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "paper_rgb_after": [
+        255.0,
+        255.0,
+        255.0
+      ],
+      "tone": "none",
+      "gamma": 1,
+      "decision": "retain original"
+    },
+    {
+      "id": "review-client-31",
+      "original": "assets/clients/31/detail-assets/ed23673c7f3baa4788cb.jpg",
+      "original_sha256": "ed23673c7f3baa4788cb11952de1c9a98b69e0079e8ad91187b412f86951286f",
+      "display": "assets/reviews/clean/review-client-31.webp",
+      "display_sha256": "eea3e25e6d3e8c355c9a0f11f8c3fb6110ed6264bcf92d4d900ce7ca87d85104",
+      "source_size": [
+        566,
+        800
+      ],
+      "display_size": [
+        566,
+        800
+      ],
+      "crop_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paper_rgb_before": [
+        206.0,
+        201.0,
+        204.0
+      ],
+      "paper_rgb_after": [
+        200.0,
+        195.0,
+        198.0
+      ],
+      "tone": "none",
+      "gamma": 1.13,
+      "decision": "cleaned"
+    }
+  ]
+}

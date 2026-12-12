@@ -26,6 +26,12 @@ aliases=json.loads((base/"review-duplicates.json").read_text())["aliases"]
 review_titles=json.loads((base/"review-sender-register.json").read_text())["cards"]
 assert len(review_titles)==42 and len({c["id"] for c in review_titles})==42 and len({c["path"] for c in review_titles})==42
 assert len(aliases)==6
+scan_clean=json.loads((base/"review-scan-cleanup.json").read_text())["cards"]
+assert len(scan_clean)==42 and sum(c["decision"]=="cleaned" for c in scan_clean)==20
+for c, title in zip(scan_clean, review_titles):
+    assert c["id"]==title["id"] and c["original"]==title["path"]
+    assert hashlib.sha256((ROOT/c["original"]).read_bytes()).hexdigest()==c["original_sha256"]
+    assert hashlib.sha256((ROOT/c["display"]).read_bytes()).hexdigest()==c["display_sha256"]
 for pair in aliases:
     assert (ROOT/pair["display"]).is_file()
     assert hashlib.sha256((ROOT/pair["duplicate"]).read_bytes()).hexdigest()==pair["sourceSha256"]
@@ -92,7 +98,7 @@ try:
             assert expected==actual
             assert len(set(page.locator(".review-card").evaluate_all("es=>es.map(e=>e.dataset.reviewGroup)")))==35
             letters=page.locator(".review-letter")
-            assert letters.evaluate_all("es=>es.every(e=>e.getAttribute('href')===e.querySelector('img').getAttribute('src'))")
+            assert letters.evaluate_all("es=>es.map(e=>e.querySelector('img').getAttribute('src'))")==[c["display"] for c in json.loads((base/"review-scan-cleanup.json").read_text())["cards"]]
             for letter in letters.all():
                 letter.scroll_into_view_if_needed()
                 img=letter.locator("img")
@@ -148,7 +154,7 @@ try:
                     if width==1440:page.screenshot(path=str(OUT/f"reviews-hover-{active_index+1}-{width}-{theme}.png"))
                     print(f"ROW_ZOOM_PASS {width} {theme} position={active_index+1} scale={scale:.3f}",flush=True)
                     active_letter.click()
-                    assert viewer.is_visible() and viewer.locator("img").get_attribute("src")==active_letter.get_attribute("href")
+                    assert viewer.is_visible() and viewer.locator("img").get_attribute("src")==active_letter.locator("img").get_attribute("src")
                     page.keyboard.press("Escape")
                     assert not viewer.is_visible() and page.locator(".review-card[data-review-hover]").count()==0
                     assert active_letter.evaluate("el=>el===document.activeElement")
@@ -174,7 +180,7 @@ try:
                 doc=trigger.get_attribute("href")
                 trigger.click();assert viewer.is_visible()
                 image=viewer.locator("img");image.evaluate("el=>el.decode()")
-                assert image.get_attribute("src")==doc and image.evaluate("el=>el.naturalWidth>0")
+                assert image.get_attribute("src")==trigger.locator("img").get_attribute("src") and image.evaluate("el=>el.naturalWidth>0")
                 assert viewer.locator(".client-viewer-original").get_attribute("href")==doc
                 assert viewer.locator("#client-viewer-title").inner_text()==review_titles[i]["title"]
                 assert viewer.locator(".client-viewer-counter").inner_text()==f'{i+1} / 42'
@@ -186,9 +192,9 @@ try:
                 assert fit,"Original must fit in viewport without cropping"
                 if i==0:
                     page.keyboard.press("ArrowRight")
-                    assert viewer.locator("img").get_attribute("src")==letters.nth(1).get_attribute("href")
+                    assert viewer.locator("img").get_attribute("src")==letters.nth(1).locator("img").get_attribute("src")
                     page.keyboard.press("ArrowLeft")
-                    assert viewer.locator("img").get_attribute("src")==doc
+                    assert viewer.locator("img").get_attribute("src")==trigger.locator("img").get_attribute("src")
                     viewer.locator(".client-viewer-zoom").click()
                     assert viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')")
                     viewer.locator(".client-viewer-zoom").click()
