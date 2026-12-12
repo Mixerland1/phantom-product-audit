@@ -12,7 +12,10 @@ def check(card):
     result={"number":card["number"],"title":card["title"],"url":url,"published":bool(card.get("website"))}
     if not url:return result|{"status":"no-confirmed-url"}
     try:
-        if urllib.parse.urlsplit(url).scheme!="https":raise ValueError("expected HTTPS")
+        scheme=urllib.parse.urlsplit(url).scheme
+        owner_http=(card["number"]==6 and url=="http://ttc-es.com/" and card.get("ownerProvidedUrl",{}).get("httpException") is True)
+        if scheme!="https" and not owner_http:raise ValueError("expected HTTPS")
+        if owner_http:result["ownerHttpException"]=True
         req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; MDISMigrationLinkCheck/1.0)","Accept":"text/html,application/xhtml+xml","Accept-Language":"ru,en;q=0.8"})
         with urllib.request.urlopen(req,timeout=20) as res:
             raw=res.read(1024*1024)

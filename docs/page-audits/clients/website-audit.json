@@ -102,18 +102,25 @@
     {
       "number": 6,
       "title": "ООО «ТТЦ Энергосервис»",
-      "website": null,
-      "evidence": null,
-      "status": "unconfirmed",
-      "reason": "Letter footer INN 7728769595 OGRN 1117746279892; active 17.09.2026; official domain in Expocentr exhibitor catalogue but direct access unconfirmed.",
+      "website": "http://ttc-es.com/",
+      "evidence": "https://icatalog.expocentr.ru/ru/exhibitions/671e48b2-bf7a-11eb-80cc-a0d3c1fab97f/exhibitors/92152",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Letter footer INN 7728769595 OGRN 1117746279892; active 17.09.2026; official domain in Expocentr exhibitor catalogue but direct access unconfirmed. Адрес http://ttc-es.com/ предоставлен владельцем 12.12.2026; домен подтверждён каталогом Экспоцентра и корпоративным email INFO@TTC-ES.COM в реквизитах. Доступность из среды аудита не подтверждена (HTTPS не открывается); не выдавать предоставление URL за ручную проверку доступности. По указанию владельца используем ровно предоставленный HTTP URL как индивидуальное исключение, без обхода TLS и без передачи данных.",
       "candidateWebsite": "https://www.ttc-es.com/",
       "additionalEvidence": [
         "https://check.tochka.com/company/1117746279892/",
-        "https://icatalog.expocentr.ru/ru/exhibitions/671e48b2-bf7a-11eb-80cc-a0d3c1fab97f/exhibitors/92152"
+        "https://icatalog.expocentr.ru/ru/exhibitions/671e48b2-bf7a-11eb-80cc-a0d3c1fab97f/exhibitors/92152",
+        "https://xfirm.ru/company/7728769595"
       ],
       "checkedOn": "2026-12-12",
       "catalogueStatus": "keep",
-      "public": true
+      "public": true,
+      "ownerProvidedUrl": {
+        "date": "2026-12-12",
+        "url": "http://ttc-es.com/",
+        "availability": "not-independently-verified",
+        "httpException": true
+      }
     },
     {
       "number": 7,

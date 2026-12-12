@@ -38,9 +38,15 @@ def process(c):
     n=c["number"];folder=OUT/f"{n:02d}"/c.get("id","historical");folder.mkdir(parents=True,exist_ok=True)
     out={"number":n,"id":c.get("id","historical"),"phase":c.get("phase","historical"),"source":c["source"],"note":c["note"],"candidates":[]}
     try:
-        raw,final=fetch(c["url"],c.get("maxBytes",12*1024*1024 if c["kind"] in {"pdf","pdf-crop"} else 3*1024*1024))
+        raw,final=fetch(c["url"],c.get("maxBytes",12*1024*1024 if c["kind"] in {"pdf","pdf-crop","pdf-page"} else 3*1024*1024))
         if c["kind"] in {"svg","image"}:
             out["candidates"].append(save_candidate(n,"source",final,raw,folder))
+        elif c["kind"]=="pdf-page":
+            doc=fitz.open(stream=raw,filetype="pdf");page=doc[c["page"]]
+            asset=folder/"full-page.png";page.get_pixmap(matrix=fitz.Matrix(2,2),alpha=False).save(str(asset))
+            (folder/"source.pdf").write_bytes(raw)
+            (folder/"page-geometry.json").write_text(json.dumps({"rect":list(page.rect),"blocks":page.get_text("blocks"),"drawings":[list(x["rect"]) for x in page.get_drawings()]},ensure_ascii=False,indent=2))
+            out["candidates"].append({"file":str(asset.relative_to(OUT)),"preview":str(asset.relative_to(OUT)),"url":final,"sha256":hashlib.sha256(asset.read_bytes()).hexdigest(),"size":list(Image.open(asset).size),"sourcePdfSha256":hashlib.sha256(raw).hexdigest(),"page":c["page"]+1,"note":"Full page for visual crop approval; not a publishable logo."})
         elif c["kind"]=="pdf-crop":
             doc=fitz.open(stream=raw,filetype="pdf");page=doc[c["page"]]
             rect=page.rect;clip=fitz.Rect(*[v*d for v,d in zip(c["clip"],[rect.width,rect.height,rect.width,rect.height])])

@@ -438,7 +438,7 @@
       "phase": "current-brand-round2"
     }
   ],
-  "activeResearchPhase": "secondRoundCandidates",
+  "activeResearchPhase": "branchCandidates",
   "secondRoundReview": {
     "date": "2026-12-12",
     "run": 49005022810,
@@ -493,5 +493,56 @@
     "importedCommit": "24c31c42488e5b5912f12943819665a36aff74df",
     "importRun": 49005939269,
     "qaArtifact": 16629409827
-  }
+  },
+  "branchBrandReferences": {
+    "date": "2026-12-12",
+    "ownerProvided": [
+      {
+        "name": "image(3).webp",
+        "size": [
+          760,
+          399
+        ],
+        "sha256": "c9f4bc8f7d0df3262ec424b9437638cdfd1d42c329cd9a966f0a210349f2af5e",
+        "decision": "Correct МЭС Центра reference; prefer official high-quality vector document."
+      },
+      {
+        "name": "image(4).webp",
+        "size": [
+          512,
+          512
+        ],
+        "sha256": "cd6c8acd8eaabb705ca146abd10a90b1cced59d238aab6687d349bb80f109bad",
+        "decision": "Rejected for МЭС Сибири: different entity Россети Сибирь."
+      },
+      {
+        "name": "image(5).webp",
+        "size": [
+          1075,
+          1080
+        ],
+        "sha256": "d2e916f679ef507103fd7e94c9c5be463f80ec26dd2aae0d355f9a4516b490a3",
+        "decision": "Rejected for same identity mismatch."
+      }
+    ],
+    "evidence": [
+      "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+      "https://www.rossetivolga.ru/ru/o_kompanii/press_tsentr/novosti_elektroenergetiki/?id=2205",
+      "https://www.rosseti.ru/career/training-and-development/information-about-the-educational-organization/ptc-mes-siberia/"
+    ],
+    "note": "Reference files inspected and hashes recorded; no claim that they have been uploaded to GitHub."
+  },
+  "branchCandidates": [
+    {
+      "number": 9,
+      "id": "rosseti-branch-brandbook-2025",
+      "kind": "pdf-page",
+      "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+      "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+      "page": 6,
+      "maxBytes": 67108864,
+      "phase": "branch-lockups",
+      "note": "Official page lists exact lockups for 09 and 10; capture full page and text boxes to identify exact crop bounds, do not auto-promote. Source screenshot unavailable via web; direct retrieval from local environment DNS failed."
+    }
+  ]
 }

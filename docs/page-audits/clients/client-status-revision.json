@@ -91,10 +91,11 @@
       "originalName": "ООО «ТТЦ Энергосервис»",
       "status": "keep",
       "currentName": "ООО «ТТЦ Энергосервис»",
-      "reason": "Letter footer INN 7728769595 OGRN 1117746279892; active 17.09.2026; official domain in Expocentr exhibitor catalogue but direct access unconfirmed.",
+      "reason": "Letter footer INN 7728769595 OGRN 1117746279892; active 17.09.2026; official domain in Expocentr exhibitor catalogue but direct access unconfirmed. Адрес http://ttc-es.com/ предоставлен владельцем 12.12.2026; домен подтверждён каталогом Экспоцентра и корпоративным email INFO@TTC-ES.COM в реквизитах. Доступность из среды аудита не подтверждена (HTTPS не открывается); не выдавать предоставление URL за ручную проверку доступности. По указанию владельца используем ровно предоставленный HTTP URL как индивидуальное исключение, без обхода TLS и без передачи данных.",
       "evidence": [
         "https://check.tochka.com/company/1117746279892/",
-        "https://icatalog.expocentr.ru/ru/exhibitions/671e48b2-bf7a-11eb-80cc-a0d3c1fab97f/exhibitors/92152"
+        "https://icatalog.expocentr.ru/ru/exhibitions/671e48b2-bf7a-11eb-80cc-a0d3c1fab97f/exhibitors/92152",
+        "https://xfirm.ru/company/7728769595"
       ],
       "public": true,
       "sourceDocuments": [
@@ -102,7 +103,13 @@
       ],
       "sourcePage": "https://mdis.ru/about/clients/ooo-ttts-energoservis/",
       "originalLogo": "assets/clients/06/logo/5b3c963462fead987fc2.jpg",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "ownerProvidedUrl": {
+        "date": "2026-12-12",
+        "url": "http://ttc-es.com/",
+        "availability": "not-independently-verified",
+        "httpException": true
+      }
     },
     {
       "number": 7,
@@ -144,12 +151,13 @@
       "originalName": "ФСК Центр",
       "status": "keep",
       "currentName": "Россети – МЭС Центра",
-      "reason": "Действующий филиал ПАО «Россети» – МЭС Центра (историческая карточка ФСК Центр). Сохраняется отдельным заказчиком по решению владельца. Не путать с ПАО «Россети Центр». Филиал подтверждён официальным перечнем географии и закупкой 2026 года. Временно используется знак группы, требуется сверка фирменного блока филиала. Обновлён общий знак головной компании из официального брендбука; отдельная подпись филиала сохранена.",
+      "reason": "Действующий филиал ПАО «Россети» – МЭС Центра (историческая карточка ФСК Центр). Сохраняется отдельным заказчиком по решению владельца. Не путать с ПАО «Россети Центр». Филиал подтверждён официальным перечнем географии и закупкой 2026 года. Временно используется знак группы, требуется сверка фирменного блока филиала. Обновлён общий знак головной компании из официального брендбука; отдельная подпись филиала сохранена. ПАО «Россети Сибирь» (бывшая МРСК Сибири) — отдельная дочерняя компания, не филиал МЭС Сибири. Два присланных владельцем знака «Россети Сибирь» не использовать для №10. Официальный брендбук 2025, стр. 7, содержит оба точных фирменных блока МЭС Центра и МЭС Сибири; получение и визуальная проверка оригинала ещё не завершены.",
       "evidence": [
         "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
         "https://www.rosseti.ru/company/",
         "https://www.rosseti.ru/shareholders-and-investors/disclosure-of-information/annual-reports/social-report-2023/page51679835.html",
-        "https://www.b2b-center.ru/search/number/l32616334594-1/"
+        "https://www.b2b-center.ru/search/number/l32616334594-1/",
+        "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
       ],
       "public": true,
       "sourceDocuments": [
@@ -172,11 +180,12 @@
       "originalName": "МЭС Сибири",
       "status": "keep",
       "currentName": "Россети – МЭС Сибири",
-      "reason": "Действующий филиал ПАО «Россети» – МЭС Сибири; отдельная исходная карточка и письмо МДИС. Не путать с ПАО «Россети Сибирь». Временно используется знак группы, требуется сверка фирменного блока филиала. Обновлён общий знак головной компании из официального брендбука; отдельная подпись филиала сохранена.",
+      "reason": "Действующий филиал ПАО «Россети» – МЭС Сибири; отдельная исходная карточка и письмо МДИС. Не путать с ПАО «Россети Сибирь». Временно используется знак группы, требуется сверка фирменного блока филиала. Обновлён общий знак головной компании из официального брендбука; отдельная подпись филиала сохранена. ПАО «Россети Сибирь» (бывшая МРСК Сибири) — отдельная дочерняя компания, не филиал МЭС Сибири. Два присланных владельцем знака «Россети Сибирь» не использовать для №10. Официальный брендбук 2025, стр. 7, содержит оба точных фирменных блока МЭС Центра и МЭС Сибири; получение и визуальная проверка оригинала ещё не завершены.",
       "evidence": [
         "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
         "https://www.rosseti.ru/career/training-and-development/corporate-training-centers/",
-        "https://www.b2b-center.ru/search/number/l32616334594-1/"
+        "https://www.b2b-center.ru/search/number/l32616334594-1/",
+        "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
       ],
       "public": true,
       "sourceDocuments": [
@@ -745,6 +754,11 @@
         }
       ],
       "note": "Three visually reviewed current brand assets, exact original bytes."
+    },
+    {
+      "date": "2026-12-12",
+      "baseline": "3b70ff4cc3491f188f6325bbe54eed27cffdd5ff",
+      "note": "Владелец предоставил URL №06 и три референса филиалов. Добавлен подтверждённый по принадлежности URL; обнаружены точные блоки №09/10 в брендбуке 2025. Замена графики отложена до получения оригинала."
     }
   ]
 }
