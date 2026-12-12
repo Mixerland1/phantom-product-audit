@@ -701,6 +701,9 @@
         ],
         "source": "https://thumb.wikimedia.org/wikipedia/ru/thumb/3/3c/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg/3840px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A1%D0%9A_%D0%A0%D0%93%D0%A1-%D0%96%D0%B8%D0%B7%D0%BD%D1%8C.svg.png"
       }
-    ]
+    ],
+    "importedCommit": "95dd9ec86e04485b6430210181f4dd6824947dfe",
+    "importRun": 49015036834,
+    "qaArtifact": 16633489369
   }
 }
