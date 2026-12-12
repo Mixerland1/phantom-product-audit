@@ -438,5 +438,57 @@
       "phase": "current-brand-round2"
     }
   ],
-  "activeResearchPhase": "secondRoundCandidates"
+  "activeResearchPhase": "secondRoundCandidates",
+  "secondRoundReview": {
+    "date": "2026-12-12",
+    "run": 49005022810,
+    "artifact": 16628929123,
+    "targets": 10,
+    "retrieved": 58,
+    "selected": [
+      {
+        "number": 11,
+        "file": "11/rosseti-brandbook-2023/11-document-crop.png",
+        "sha256": "ec820e4f129fe5720d0d22800c894ad1b19b051ea84171589f07da9dff2a81f3",
+        "size": [
+          1340,
+          435
+        ],
+        "source": "https://www.rosseti-sz.ru/upload/iblock/documents/about/symbolics/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%84%D0%B8%D1%80%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%B8%D0%BB%D1%8F.pdf",
+        "ext": "png",
+        "sourcePdf": "11/rosseti-brandbook-2023/source.pdf",
+        "sourcePdfSha256": "6058e8db641e19b873a1de1eb8957e9947c3c2f16aeb11779e83eb90c838bf89",
+        "page": 5,
+        "note": "Exact reviewed crop rendered from vector outlines in official group brandbook, page 5; no raster on page. Parent group mark, not a subsidiary lockup."
+      },
+      {
+        "number": 20,
+        "file": "20/rgsl-disclosure/20-document-crop.png",
+        "sha256": "eb9c54ca6df58c76e45bc0b090092377f8c8472208af5392a8e62df199d7b79b",
+        "size": [
+          1022,
+          119
+        ],
+        "source": "https://www.unicreditbank.ru/content/dam/cee2020-pws-ru/insurance/Ins_info_RGSZH.pdf",
+        "ext": "png",
+        "sourcePdf": "20/rgsl-disclosure/source.pdf",
+        "sourcePdfSha256": "9c467012a44d022e3a767b592b5ea9654e76ade074d57052a4c10f9fa73e5cfa",
+        "page": 1,
+        "note": "Exact gray/red registered mark from 2021 insurer disclosure, rendered from vector outlines; corroborated by broker. Current association variant red, low density. Live insurer site color not independently confirmed."
+      },
+      {
+        "number": 29,
+        "file": "29/gardia-broker-page/29-image-2.svg",
+        "sha256": "17f07ed34da4a2edfd05a247ca824ee08c9cd3d8eb1ab7218e5d010cde21999f",
+        "size": [
+          734,
+          215
+        ],
+        "source": "https://infullbroker.ru/upload/banks_291_80f93672-d63a-4acc-a1cb-f05868d6afa9.svg",
+        "ext": "svg",
+        "note": "Actual Cyrillic boxed navy/orange vector from exact insurer broker; corroborated by Latin mark on Finuslugi. Official site TLS error persists; no bypass."
+      }
+    ],
+    "reviewed": "Seven relevant previews visually inspected; PDF objects inspected (Rosseti 98 drawing objects, no raster; RGSL 60 drawing objects, two small images elsewhere). Gardia path/rect SVG. Branch-specific lockups not obtained, use parent mark with separate captions."
+  }
 }

@@ -1,0 +1,61 @@
+name: Phantom remaining reviewed logo import
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/phantom-remaining-brand-import.yml'
+      - 'tools/import_remaining_reviewed_brands.py'
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event.pull_request.number == 255 && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'audit/company-client-review-separation-20261211'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16628929123
+          run-id: 49005022810
+          github-token: ${{ github.token }}
+          path: /tmp/reviewed-client-logos
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python tools/import_remaining_reviewed_brands.py /tmp/reviewed-client-logos
+          node tools/build_site_search_index.mjs
+          node tools/build_site_search_index.mjs --check
+      - run: python -m pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python tools/clients_candidate_qa.py
+      - run: python tools/client_logo_quality_qa.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: remaining-reviewed-brand-qa
+          path: qa-artifacts/clients-qa/
+          if-no-files-found: warn
+      - name: Commit only approved changes to draft branch
+        env:
+          EXPECTED: ${{ github.event.pull_request.head.sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$EXPECTED"
+          test "$(git ls-remote origin refs/heads/audit/company-client-review-separation-20261211 | cut -f1)" = "$EXPECTED"
+          git add -- clients.html assets/support/site-search-index-1.json assets/clients/11/logo/current-brand.png assets/clients/20/logo/current-brand.png assets/clients/29/logo/current-brand.svg docs/page-audits/clients/{CLIENT_REGISTER.md,client-status-revision.json,website-audit.json,logo-audit.json,2026-12-11-separation.md}
+          test -z "$(git diff --name-only)"
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import remaining reviewed current logos and restore 25 separate client cards"
+          git push origin HEAD:refs/heads/audit/company-client-review-separation-20261211
