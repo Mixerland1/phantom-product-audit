@@ -7,77 +7,99 @@
       "kind": "svg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AIG_wordmark.svg",
       "source": "https://commons.wikimedia.org/wiki/File:AIG_wordmark.svg",
-      "note": "Historical wordmark, sourced from 2007 company PDF. Verify navy field and white serif letters against MDIS."
+      "note": "Historical wordmark, sourced from 2007 company PDF. Verify navy field and white serif letters against MDIS.",
+      "disposition": "Accepted historical vector; byte-identical source committed."
     },
     {
       "number": 14,
       "kind": "svg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sberbank_CIB_logo.svg",
       "source": "https://commons.wikimedia.org/wiki/File:Sberbank_CIB_logo.svg",
-      "note": "Company source 2022. May be newer identity; compare to original English historical mark before using."
+      "note": "Company source 2022. May be newer identity; compare to original English historical mark before using.",
+      "disposition": "Rejected modern SBER CIB identity rather than original historical SBERBANK CIB."
     },
     {
       "number": 23,
       "kind": "svg",
       "url": "https://cdn.worldvectorlogo.com/logos/nestle-waters.svg",
       "source": "https://worldvectorlogo.com/logo/nestle-waters",
-      "note": "2017 archived vector. Match old oval mark; compare before use."
+      "note": "2017 archived vector. Match old oval mark; compare before use.",
+      "disposition": "Deferred: similar oval mark but flat color fills differ from source gradient version."
     },
     {
       "number": 11,
       "kind": "pdf",
       "url": "https://www.rossetivolga.ru/files/Brand-Book_2017.pdf",
       "source": "https://www.rossetivolga.ru/files/Brand-Book_2017.pdf",
-      "note": "Official 2017 brand book, page 3 shows legacy circle and radial lines, not current square logo. Render page for visual crop approval."
+      "note": "Official 2017 brand book, page 3 shows legacy circle and radial lines, not current square logo. Render page for visual crop approval.",
+      "disposition": "Brand book download exceeded 12 MiB limit or redirected away from HTTPS; Commons 2013 candidate is only 225×66 (same dimensions as MDIS source), not an upgrade."
     },
     {
       "number": 2,
       "kind": "site",
       "url": "https://it2bsns.ru/o-kompanii/",
       "source": "https://it2bsns.ru/o-kompanii/",
-      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution."
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "Rejected three unrelated inline icons, orange logo raster 84×58 is smaller than current 154×104; white 111×77 variant unsuitable."
     },
     {
       "number": 4,
       "kind": "site",
       "url": "https://tjmport.ru/",
       "source": "https://tjmport.ru/",
-      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution."
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "No logo candidate discovered from site DOM."
     },
     {
       "number": 7,
       "kind": "site",
       "url": "https://www.technoforward.ru/contact-us",
       "source": "https://www.technoforward.ru/contact-us",
-      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution."
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "Official combined TechnoForward/NEC banner: crop removes original historic distributor tagline and does not materially improve resolution at actual dimensions; retain current."
     },
     {
       "number": 8,
       "kind": "site",
       "url": "https://kommunit.ru/",
       "source": "https://kommunit.ru/",
-      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution."
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "Only unrelated menu icon retrieved."
     },
     {
       "number": 12,
       "kind": "site",
       "url": "https://new.minicom.ru/",
       "source": "https://new.minicom.ru/",
-      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution."
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "Rejected current 35-year anniversary version; not original logo."
     },
     {
       "number": 25,
       "kind": "site",
       "url": "https://www.uservice.ru/about/info/",
       "source": "https://www.uservice.ru/about/info/",
-      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution."
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "No logo candidate discovered from site DOM."
     },
     {
       "number": 28,
       "kind": "site",
       "url": "https://avtomir.ru/",
       "source": "https://avtomir.ru/",
-      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution."
+      "note": "Discover actual logo assets in confirmed company site; visual identity and historical version must be confirmed before substitution.",
+      "disposition": "Retrieved five automotive manufacturer marks, not Avtomir group logo. Current published alternatives differ from the historical blue globe badge."
     }
-  ]
+  ],
+  "lastRun": {
+    "run": 48991592560,
+    "artifact": 16624032589,
+    "targets": 11,
+    "retrieved": 16,
+    "targetsWithCandidates": 8,
+    "reviewed": "All 16 compared visually in source-comparison.jpg",
+    "promoted": [
+      29
+    ]
+  }
 }

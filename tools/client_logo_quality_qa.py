@@ -83,6 +83,7 @@ try:
     for c in manifest:
         rows=[x for x in result if x["number"]==c["number"]]
         summary.append({"number":c["number"],"path":c["display"],"native":[rows[0]["w"],rows[0]["h"]],"minNativePerCssPixel":min(x["nativePerCssPixel"] for x in rows),"retina2xAllModes":all(x["retina2x"] for x in rows)})
+    assert next(x for x in summary if x["number"]==29)["retina2xAllModes"], "Historical vector AIG must meet 2x at every viewport"
     (OUT/"logo-quality.json").write_text(json.dumps({"checks":len(result),"summary":summary,"measurements":result},ensure_ascii=False,indent=2))
     print("LOGO_QUALITY_SUMMARY "+json.dumps(summary,ensure_ascii=False),flush=True)
     print("LOGO_MOTION_QA PASS 31 logos, full turn, no loop, no overlap, stable layout, reduced motion and touch disabled",flush=True)

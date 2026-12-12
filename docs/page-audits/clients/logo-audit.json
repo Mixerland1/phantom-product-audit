@@ -329,8 +329,17 @@
     {
       "number": 29,
       "original": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
-      "display": "assets/clients/29/logo/dcfce4a0ca73a1debcb1.png",
-      "status": "original-visually-reviewed"
+      "display": "assets/clients/29/logo/aig-historical.svg",
+      "status": "historical-vector-source-verified",
+      "sha256": "69bea245248331a03607f529dd739ea55d78d829e2228d8640ec2787f5bbd416",
+      "size": [
+        800,
+        395
+      ],
+      "reference": "https://commons.wikimedia.org/wiki/File:AIG_wordmark.svg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AIG_wordmark.svg",
+      "sourceArtifact": 16624032589,
+      "note": "Reviewed against MDIS historical blue field and white serif letters; source variant has slightly different blue fill. Original retained. Git blob matches downloaded SVG exactly."
     },
     {
       "number": 30,
