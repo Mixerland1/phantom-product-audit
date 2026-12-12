@@ -106,33 +106,65 @@ try:
             assert len(pos)==6
             assert all(abs(pos[i]["y"]-pos[i//columns*columns]["y"])<2 for i in range(len(pos))),pos
             assert all(pos[i]["y"]>pos[i-columns]["y"] for i in range(columns,len(pos))),pos
-            # Verify real pointer hover without a red outline, reflow, or neighbor collision.
+            # Hover every position in the first row; only that row changes.
+            def letter_boxes(locators):
+                return [l.bounding_box() for l in locators]
+            def row_layout():
+                return page.locator(".review-card").evaluate_all("es=>es.map(e=>[e.offsetLeft,e.offsetTop,e.offsetWidth,e.offsetHeight])")
+            for active_index in range(columns):
+                page.mouse.move(0,0)
+                page.wait_for_timeout(330)
+                active_letter=letters.nth(active_index)
+                active_letter.scroll_into_view_if_needed()
+                page.wait_for_timeout(120)
+                row_letters=[letters.nth(i) for i in range(columns)]
+                base_boxes=letter_boxes(row_letters)
+                layout=row_layout()
+                active_letter.hover()
+                page.wait_for_timeout(360)
+                boxes=letter_boxes(row_letters)
+                if columns>1:
+                    scale=boxes[active_index]["width"]/base_boxes[active_index]["width"]
+                    assert 1.06<scale<=1.245,(width,active_index,scale)
+                    assert page.locator('.review-card[data-review-hover="active"]').count()==1
+                    assert page.locator('.review-card[data-review-hover="neighbor"]').count()==columns-1
+                    for i,b in enumerate(boxes):
+                        if i!=active_index:assert b["width"]<base_boxes[i]["width"],(width,i,b,base_boxes[i])
+                        assert b["x"]>=0 and b["x"]+b["width"]<=width+1
+                    for i in range(columns-1):
+                        assert boxes[i+1]["x"]-boxes[i]["x"]-boxes[i]["width"]>=12,(width,active_index,boxes)
+                    center=lambda b:b["x"]+b["width"]/2
+                    if active_index==0:assert center(boxes[0])>center(base_boxes[0])+1
+                    if active_index==columns-1:assert center(boxes[-1])<center(base_boxes[-1])-1
+                    following=page.locator("#letters .review-card").nth(columns).bounding_box()
+                    assert max(b["y"]+b["height"] for b in boxes)<=following["y"]-17
+                    assert row_layout()==layout,"Hover must not reflow the gallery"
+                    assert active_letter.evaluate("el=>getComputedStyle(el).outlineStyle==='none'")
+                    assert active_letter.evaluate("el=>getComputedStyle(el).cursor==='zoom-in'")
+                    if width==1440:page.screenshot(path=str(OUT/f"reviews-hover-{active_index+1}-{width}-{theme}.png"))
+                    print(f"ROW_ZOOM_PASS {width} {theme} position={active_index+1} scale={scale:.3f}",flush=True)
+                    active_letter.click()
+                    assert viewer.is_visible() and viewer.locator("img").get_attribute("src")==active_letter.get_attribute("href")
+                    page.keyboard.press("Escape")
+                    assert not viewer.is_visible() and page.locator(".review-card[data-review-hover]").count()==0
+                    assert active_letter.evaluate("el=>el===document.activeElement")
+                else:
+                    assert active_letter.evaluate("el=>getComputedStyle(el).transform==='none'")
+                    assert page.locator(".review-card[data-review-hover]").count()==0
+                page.mouse.move(0,0)
+                page.wait_for_timeout(330)
+                assert page.locator(".review-card[data-review-hover]").count()==0
+                assert abs(active_letter.bounding_box()["width"]-base_boxes[active_index]["width"])<1
             first=letters.first
-            first.scroll_into_view_if_needed()
-            page.mouse.move(0,0)
-            page.wait_for_timeout(240)
-            base_box=first.bounding_box()
-            first.hover()
-            page.wait_for_timeout(260)
-            hover_box=first.bounding_box()
-            assert 1.035<hover_box["width"]/base_box["width"]<1.045,(base_box,hover_box)
-            assert first.evaluate("el=>getComputedStyle(el).outlineStyle==='none'"),"Hover must not draw an outline"
-            assert first.evaluate("el=>getComputedStyle(el).cursor==='zoom-in'")
-            assert hover_box["x"]>=0 and hover_box["x"]+hover_box["width"]<=width+1
-            if columns>1:
-                neighbor=letters.nth(1).bounding_box()
-                assert hover_box["x"]+hover_box["width"]<neighbor["x"],(hover_box,neighbor)
-            if width==1440:page.screenshot(path=str(OUT/f"reviews-hover-{width}-{theme}.png"))
-            page.mouse.move(0,0)
-            page.wait_for_timeout(240)
-            assert abs(first.bounding_box()["width"]-base_box["width"])<1
             page.emulate_media(reduced_motion="reduce")
             first.hover()
-            page.wait_for_timeout(50)
+            page.wait_for_timeout(100)
             assert first.evaluate("el=>getComputedStyle(el).transform==='none'")
+            assert page.locator(".review-card[data-review-hover]").count()==0
             page.mouse.move(0,0)
             page.emulate_media(reduced_motion="no-preference")
             # Open each actual letter directly (not a group button), exact original, full viewport, return focus.
+            page.emulate_media(reduced_motion="reduce")
             for i,trigger in enumerate(letters.all()):
                 trigger.scroll_into_view_if_needed()
                 doc=trigger.get_attribute("href")
@@ -162,6 +194,8 @@ try:
                 assert not viewer.is_visible() and trigger.evaluate("el=>el===document.activeElement")
                 assert viewer.locator("img").count()==0 and viewer.locator(".client-viewer-original").get_attribute("href") is None
                 assert page.evaluate("document.body.style.overflow")!="hidden"
+            page.mouse.move(0,0)
+            page.emulate_media(reduced_motion="no-preference")
             # Capture viewport and actual responsive 3/2/1 gallery rows.
             page.evaluate("window.scrollTo(0,0)")
             page.screenshot(path=str(OUT/f"reviews-{width}-{theme}.png"))
