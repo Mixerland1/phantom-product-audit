@@ -284,9 +284,17 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "Original letter Jaguar/Land Rover Артекс; search result Ростов Артекс Авто is not confirmed as same entity.",
-      "catalogueStatus": "hold",
-      "public": false
+      "reason": "Архив: АО «ТК «Артекс», ИНН 7704039832, ОГРН 1027739128119, домен arteks.ru из письма. Судебное дело А40-72000/2018 подтверждает банкротство и конкурсное производство в ноябре 2020 г. Владелец 12.12.2026 сообщил дату статуса 19.11.2020; судебные акты указывают 25/27.11.2020, поэтому точную дату начала процедуры не унифицируем. РБК: убыток 195 846 000 руб. за 2023 г. Реестры расходятся относительно окончательной ликвидации. Действующая дилерская деятельность не подтверждена; исключить из каталога, не утверждать окончательную ликвидацию. Возврат только при новом подтверждении деятельности и идентичности.",
+      "catalogueStatus": "archive",
+      "public": false,
+      "additionalEvidence": [
+        "https://base.garant.ru/69394845/",
+        "https://check.tochka.com/company/1027739128119/",
+        "https://www.moedelo.org/kontragenty/ogrn/1027739128119",
+        "https://companies.rbc.ru/id/1027739128119-ao-torgovaya-kompaniya-arteks/",
+        "https://sudact.ru/arbitral/doc/k5rDQogONJNR/"
+      ],
+      "checkedOn": "2026-12-12"
     },
     {
       "number": 17,
@@ -391,10 +399,16 @@
       "website": null,
       "evidence": null,
       "status": "unconfirmed",
-      "reason": "The official Kvazar dealer website states that in late 2023 a new Kvazar Nissan dealership opened at the former Ovod Nissan premises. Same location alone is not proof of legal continuity. Former ovod-nissan.ru could not be opened. Keep historical card without link.",
+      "reason": "Письмо: Москва, 3-я Мытищинская, 16; исторический ООО Автоцентр-Овод подтверждён московским перечнем (стр. 8). Исторический справочник связывает адрес с www.ovod.ru, auto@ovod.ru и телефоном 495 787-53-53. 12.12.2026 ovod.ru и ovod-pro.ru недоступны при веб-проверке; ovod-nissan.ru перенаправляет на сторонний сайт казино (не публиковать, не открывать вручную ради проверки). Квазар сообщает об открытии своего центра на месте прежнего Nissan Овод в конце 2023 г.; это не доказательство правопреемства и относится к прежней площадке Nissan, не обязательно к адресу письма Renault. Владелец предоставил поисковую выдачу Яндекса, а не подтверждённый официальный сайт. Действующий исходный бизнес не установлен; временно исключить, письмо сохранить. Не утверждать ликвидацию и не добавлять Квазар без подтверждения МДИС.",
       "candidateWebsite": null,
       "additionalEvidence": [
-        "https://kvazar-nissan.ru/about/about-us/"
+        "https://base.garant.ru/389997/04bc073d2d67a7b47720f2e69756834f/",
+        "https://kvazar-nissan.ru/about/about-us/",
+        "https://asktel.ru/moskva/avtosalony_avtocentr/page11/",
+        "https://publishernews.ru/PressRelease/PressReleaseShow.asp?id=131651",
+        "https://ovod.ru/",
+        "https://ovod-pro.ru/",
+        "https://ovod-nissan.ru/"
       ],
       "checkedOn": "2026-12-12",
       "catalogueStatus": "hold",
