@@ -76,6 +76,9 @@ try:
             assert page.locator(".client-materials,.client-document-links,.review-thumb,.site-consultation").count()==0
             assert not any("2024" in x for x in page.locator(".section-heading").all_text_contents())
             assert "Смотреть письмо" not in page.locator("main").inner_text()
+            assert page.locator(".review-caption time").count()==0
+            assert page.locator(".review-section-head > h2.section-heading").count()==2
+            assert page.locator(".review-caption h3").count()==42
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             viewer=page.locator(".client-viewer")
             assert viewer.locator("img").count()==0
@@ -97,7 +100,38 @@ try:
                 assert geometry["pad"]==["0px","0px"] and geometry["bg"]=="rgba(0, 0, 0, 0)"
             grid=page.locator("#letters .review-card")
             pos=grid.evaluate_all("es=>es.map(e=>({x:e.getBoundingClientRect().x,y:e.getBoundingClientRect().y}))")
-            assert (abs(pos[0]["y"]-pos[1]["y"])<2 and pos[1]["x"]>pos[0]["x"]) if width>900 else all(pos[i+1]["y"]>pos[i]["y"] for i in range(len(pos)-1)),pos
+            columns=3 if width>1080 else 2 if width>650 else 1
+            assert sum(abs(p["y"]-pos[0]["y"])<2 for p in pos)==columns,pos
+            assert all(pos[i+1]["x"]>pos[i]["x"] for i in range(columns-1)),pos
+            assert len(pos)==6
+            assert all(abs(pos[i]["y"]-pos[i//columns*columns]["y"])<2 for i in range(len(pos))),pos
+            assert all(pos[i]["y"]>pos[i-columns]["y"] for i in range(columns,len(pos))),pos
+            # Verify real pointer hover without a red outline, reflow, or neighbor collision.
+            first=letters.first
+            first.scroll_into_view_if_needed()
+            page.mouse.move(0,0)
+            page.wait_for_timeout(240)
+            base_box=first.bounding_box()
+            first.hover()
+            page.wait_for_timeout(260)
+            hover_box=first.bounding_box()
+            assert 1.035<hover_box["width"]/base_box["width"]<1.045,(base_box,hover_box)
+            assert first.evaluate("el=>getComputedStyle(el).outlineStyle==='none'"),"Hover must not draw an outline"
+            assert first.evaluate("el=>getComputedStyle(el).cursor==='zoom-in'")
+            assert hover_box["x"]>=0 and hover_box["x"]+hover_box["width"]<=width+1
+            if columns>1:
+                neighbor=letters.nth(1).bounding_box()
+                assert hover_box["x"]+hover_box["width"]<neighbor["x"],(hover_box,neighbor)
+            if width==1440:page.screenshot(path=str(OUT/f"reviews-hover-{width}-{theme}.png"))
+            page.mouse.move(0,0)
+            page.wait_for_timeout(240)
+            assert abs(first.bounding_box()["width"]-base_box["width"])<1
+            page.emulate_media(reduced_motion="reduce")
+            first.hover()
+            page.wait_for_timeout(50)
+            assert first.evaluate("el=>getComputedStyle(el).transform==='none'")
+            page.mouse.move(0,0)
+            page.emulate_media(reduced_motion="no-preference")
             # Open each actual letter directly (not a group button), exact original, full viewport, return focus.
             for i,trigger in enumerate(letters.all()):
                 trigger.scroll_into_view_if_needed()
@@ -128,7 +162,7 @@ try:
                 assert not viewer.is_visible() and trigger.evaluate("el=>el===document.activeElement")
                 assert viewer.locator("img").count()==0 and viewer.locator(".client-viewer-original").get_attribute("href") is None
                 assert page.evaluate("document.body.style.overflow")!="hidden"
-            # Capture viewport and actual two-letter (desktop) or single-letter (mobile) row.
+            # Capture viewport and actual responsive 3/2/1 gallery rows.
             page.evaluate("window.scrollTo(0,0)")
             page.screenshot(path=str(OUT/f"reviews-{width}-{theme}.png"))
             page.locator("#letters").evaluate("el=>el.scrollIntoView({block:'start',behavior:'instant'})")
