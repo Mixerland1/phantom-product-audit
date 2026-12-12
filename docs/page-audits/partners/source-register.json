@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "baseSha": "348067d437f37fa4bb8831f20375c4c214bf23a2",
+  "source": "https://mdis.ru/about/partners/",
+  "scope": "Initial inventory of published partners; no legal identity/contract verification yet",
+  "partners": [
+    {
+      "id": "01",
+      "name": "Комьюнит",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "https://www.kommunit.ru/",
+      "newUrl": "https://kommunit.ru/",
+      "logoUrl": "https://mdis.ru/upload/iblock/5a1/5a13a3aa15cb8eb4f61da2d66279e672.jpg",
+      "status": "review-pending",
+      "note": "Доступность kommunit.ru подтверждена владельцем в аудите клиентов; партнёрская запись отдельная."
+    },
+    {
+      "id": "02",
+      "name": "ССТ",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "http://cctit.ru",
+      "newUrl": "https://www.cctcom.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/c5d/220_79_1/c5d2c9c34a5ec639692f51a93ecbb35e.jpg",
+      "status": "review-pending",
+      "note": "Новый домен совпадает с опубликованным email и официальными реквизитами https://www.cctcom.ru/rekvizity/; сохранить старый адрес как исторический."
+    },
+    {
+      "id": "03",
+      "name": "Netwell",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "https://www.netwell.ru/",
+      "newUrl": "https://www.netwell.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/12c/220_43_1/12c5a7daa0ee453fafce3ede896ed301.png",
+      "status": "review-pending"
+    },
+    {
+      "id": "04",
+      "name": "ИТС ГРУПП",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "https://itsgp.ru/",
+      "newUrl": "https://itsgp.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/e69/220_61_1/jklw8mj6tm2i810kv2gqgh2zr2ae5ish.png",
+      "status": "review-pending"
+    },
+    {
+      "id": "05",
+      "name": "Юнител Инжиниринг",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "www.uni-eng.ru",
+      "newUrl": "https://uni-eng.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/024/220_73_1/0241d40d25927b41e7d887923fa77dfe.jpg",
+      "status": "review-pending"
+    },
+    {
+      "id": "06",
+      "name": "Стройком-А",
+      "region": "Саратов",
+      "group": "russia",
+      "oldUrl": "http://www.stroycom-a.ru",
+      "newUrl": "https://www.stroycom-a.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/2bd/220_54_1/2bdfb13c8913162fa4b9ee71cc6c8406.jpeg",
+      "status": "review-pending"
+    },
+    {
+      "id": "07",
+      "name": "Системлинк",
+      "region": "Санкт-Петербург",
+      "group": "russia",
+      "oldUrl": null,
+      "newUrl": "https://systemlink.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/abb/220_69_1/abb822e62507a74bcb738b4d36a39a86.jpg",
+      "status": "review-pending"
+    },
+    {
+      "id": "08",
+      "name": "Современные технологии (STELBERRY)",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "http://stelberry.ru",
+      "newUrl": "https://stelberry.ru/",
+      "logoUrl": "https://mdis.ru/upload/iblock/592/59231364e4fc74bf3777be442eeba7c0.png",
+      "status": "review-pending"
+    },
+    {
+      "id": "09",
+      "name": "Информтехника и Связь",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "https://www.minicom.ru/",
+      "newUrl": "https://www.minicom.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/b5b/220_45_1/b5be27b97871c29edead0155ccd646a7.png",
+      "status": "review-pending"
+    },
+    {
+      "id": "10",
+      "name": "Арман",
+      "region": "Санкт-Петербург",
+      "group": "russia",
+      "oldUrl": null,
+      "newUrl": "https://arman-engineering.ru/ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/653/220_62_1/653e7059fcdde38fce8c15059e4cc340.png",
+      "status": "review-pending"
+    },
+    {
+      "id": "11",
+      "name": "АТЭК",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "www.atek-rus.ru",
+      "newUrl": "http://www.atek-rus.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/153/220_78_1/1537450d2e0861ae951301cf7123afc8.jpg",
+      "status": "review-pending"
+    },
+    {
+      "id": "12",
+      "name": "Концерн Гудвин (Гудвин Европа)",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "https://goodwin.ru/",
+      "newUrl": "https://goodwin.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/80e/220_51_1/7p3bjoukkpm1oie862lsaxdrvgdts5zy.jpg",
+      "status": "review-pending"
+    },
+    {
+      "id": "13",
+      "name": "НТЦ ЕВРААС",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "https://www.evraas.ru/",
+      "newUrl": "https://www.evraas.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/715/220_88_1/715df0b3e8296d855a540abe44011afa.png",
+      "status": "review-pending"
+    },
+    {
+      "id": "14",
+      "name": "Инностейдж",
+      "region": "Казань",
+      "group": "russia",
+      "oldUrl": "https://innostage-group.ru",
+      "newUrl": "https://innostage-group.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/f5c/220_30_1/f5c62ca0c20427fc44c4610837e444cd.jpg",
+      "status": "review-pending"
+    },
+    {
+      "id": "15",
+      "name": "Фортон",
+      "region": "Красноярск",
+      "group": "russia",
+      "oldUrl": "http://forton24.ru",
+      "newUrl": null,
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/cbd/220_73_1/cbd01087049a485aad81fce1903ad10b.JPG",
+      "status": "review-pending",
+      "note": "Отсутствует ссылка на новой странице. Старый домен и телефон совпадают со справочниками, есть отдельная запись ООО Компания Фортон ИНН 2464242885, но связь и открытая деятельность требуют проверки. Не исключать автоматически."
+    },
+    {
+      "id": "16",
+      "name": "ТЕХПРОМАТОМ",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "https://techpromatom.tilda.ws/",
+      "newUrl": "https://techpromatom.tilda.ws/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/8d2/220_51_1/jbe30f3cs4iddi9keyw9z4ur0d96seq1.jpg",
+      "status": "review-pending"
+    },
+    {
+      "id": "17",
+      "name": "Ленэлектромонтаж",
+      "region": "Москва",
+      "group": "russia",
+      "oldUrl": "https://lem-ltd.ru/",
+      "newUrl": "https://lem-ltd.ru/",
+      "logoUrl": "https://mdis.ru/upload/iblock/d15/aa20ig0rb4x5t3m3gjffz85lj0wwz3rt.jpg",
+      "status": "review-pending"
+    },
+    {
+      "id": "18",
+      "name": "СТК",
+      "region": "Томск",
+      "group": "russia",
+      "oldUrl": "https://stc-tomsk.ru/",
+      "newUrl": "https://stc-tomsk.ru/",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/d80/220_44_1/5ginfok2uam7zt7cmxlbu1glcabn33vj.jpg",
+      "status": "review-pending"
+    },
+    {
+      "id": "19",
+      "name": "ЭНЕРГИЯ РК",
+      "region": "Алматы, Казахстан",
+      "group": "cis",
+      "oldUrl": "http://energy-rk.kz",
+      "newUrl": "http://energy-rk.kz",
+      "logoUrl": "https://mdis.ru/upload/resize_cache/iblock/1a7/220_35_1/1a784f113f80e847fe1d2ca463f4aa6e.JPG",
+      "status": "review-pending"
+    },
+    {
+      "id": "20",
+      "name": "Алси Азия Пейдж",
+      "region": "Алматы, Казахстан",
+      "group": "cis",
+      "oldUrl": "http://www.radio.com.kz",
+      "newUrl": "https://www.radio.com.kz/",
+      "logoUrl": "https://mdis.ru/upload/iblock/b7e/b7ebeb8043de8060bca5cd205228c4e3.png",
+      "status": "review-pending"
+    }
+  ],
+  "documents": [
+    {
+      "id": "astra-mdis",
+      "url": "https://mdis.ru/upload/resize_cache/iblock/fea/230_325_1/5r0sw4gu7zsxdq41x58a3b6w3ra9ufq0.jpg",
+      "label": "Сертификат авторизованного партнёра Астра, ООО МДИС"
+    },
+    {
+      "id": "astra-md",
+      "url": "https://mdis.ru/upload/resize_cache/iblock/330/230_325_1/z3gd04zo6znes9enov7cw4n0b9i7fyp2.jpg",
+      "label": "Сертификат авторизованного партнёра Астра, ООО МД Информационные Системы"
+    },
+    {
+      "id": "evraas-membership",
+      "url": "https://mdis.ru/upload/resize_cache/iblock/04c/230_326_1/04cfd552f64034de7a7763963d8ab4a9.jpg",
+      "label": "Свидетельство членства в ассоциации ЕВРААС"
+    },
+    {
+      "id": "atos-unify",
+      "url": "https://mdis.ru/upload/resize_cache/iblock/016/230_325_1/016481f6a22c60b764219614912a84ed.jpg",
+      "label": "Atos Unify Advanced Technology Partner, исторический документ"
+    },
+    {
+      "id": "microsoft-silver",
+      "url": "https://mdis.ru/local/templates/main/img/partner/microsoft.png",
+      "label": "Исторический знак Microsoft Silver Partner, не действующий статус"
+    }
+  ],
+  "extraDocument": {
+    "id": "microsoft-certificate",
+    "url": "https://mdis.ru/upload/iblock/985/985df4129f4bd2aecfb091594987dfad.pdf",
+    "presentOn": "certificates.html",
+    "note": "Original PDF not accessible via web reader; preserve and inspect separately."
+  },
+  "policy": "Only MDIS published source proves partner relationship; external sources verify identity, current branding and site, not current contract. No automatic exclusions. Exact originals and reduced thumbnails separate. No write to main, no production changes."
+}
