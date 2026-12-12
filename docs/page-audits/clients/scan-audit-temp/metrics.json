@@ -1,0 +1,506 @@
+[
+  {
+    "id": "letter-centre",
+    "size": [
+      724,
+      1024
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "letter-south",
+    "size": [
+      724,
+      1023
+    ],
+    "paper_rgb": [
+      253.0,
+      253.0,
+      253.0
+    ]
+  },
+  {
+    "id": "letter-ural",
+    "size": [
+      722,
+      1024
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "letter-northwest",
+    "size": [
+      724,
+      1023
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "letter-siberia",
+    "size": [
+      723,
+      1024
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "letter-volga",
+    "size": [
+      723,
+      1024
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-02",
+    "size": [
+      635,
+      900
+    ],
+    "paper_rgb": [
+      254.0,
+      254.0,
+      254.0
+    ]
+  },
+  {
+    "id": "review-client-03",
+    "size": [
+      726,
+      1024
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-05",
+    "size": [
+      724,
+      1024
+    ],
+    "paper_rgb": [
+      254.0,
+      254.0,
+      254.0
+    ]
+  },
+  {
+    "id": "review-client-06",
+    "size": [
+      724,
+      1024
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-07",
+    "size": [
+      723,
+      1024
+    ],
+    "paper_rgb": [
+      253.0,
+      253.0,
+      253.0
+    ]
+  },
+  {
+    "id": "review-client-08",
+    "size": [
+      724,
+      1024
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-09",
+    "size": [
+      991,
+      1400
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-10",
+    "size": [
+      990,
+      1400
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-11",
+    "size": [
+      990,
+      1400
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-11-document-2",
+    "size": [
+      989,
+      1400
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-11-document-3",
+    "size": [
+      990,
+      1399
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-11-document-4",
+    "size": [
+      991,
+      1400
+    ],
+    "paper_rgb": [
+      252.0,
+      252.0,
+      252.0
+    ]
+  },
+  {
+    "id": "review-client-11-document-5",
+    "size": [
+      849,
+      1200
+    ],
+    "paper_rgb": [
+      252.0,
+      252.0,
+      252.0
+    ]
+  },
+  {
+    "id": "review-client-11-document-6",
+    "size": [
+      849,
+      1200
+    ],
+    "paper_rgb": [
+      243.0,
+      245.0,
+      240.0
+    ]
+  },
+  {
+    "id": "review-client-12",
+    "size": [
+      594,
+      840
+    ],
+    "paper_rgb": [
+      252.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-12-document-2",
+    "size": [
+      990,
+      1399
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-13",
+    "size": [
+      990,
+      1400
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-14",
+    "size": [
+      988,
+      1400
+    ],
+    "paper_rgb": [
+      247.0,
+      245.0,
+      252.0
+    ]
+  },
+  {
+    "id": "review-client-15",
+    "size": [
+      990,
+      1400
+    ],
+    "paper_rgb": [
+      253.0,
+      253.0,
+      253.0
+    ]
+  },
+  {
+    "id": "review-client-16",
+    "size": [
+      995,
+      1400
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-17",
+    "size": [
+      1004,
+      1400
+    ],
+    "paper_rgb": [
+      244.0,
+      242.0,
+      253.0
+    ]
+  },
+  {
+    "id": "review-client-17-document-2",
+    "size": [
+      585,
+      787
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-18",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      254.0,
+      255.0,
+      241.0
+    ]
+  },
+  {
+    "id": "review-client-19",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-20",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-21",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-22",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-23",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-24",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-25",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-26",
+    "size": [
+      784,
+      1024
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-27",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-28",
+    "size": [
+      622,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-29",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-30",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "id": "review-client-31",
+    "size": [
+      566,
+      800
+    ],
+    "paper_rgb": [
+      206.0,
+      201.0,
+      204.0
+    ]
+  }
+]
