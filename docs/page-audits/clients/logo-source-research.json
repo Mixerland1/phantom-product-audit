@@ -438,7 +438,7 @@
       "phase": "current-brand-round2"
     }
   ],
-  "activeResearchPhase": "finalLogoCandidates",
+  "activeResearchPhase": "visualRefinementCandidates",
   "secondRoundReview": {
     "date": "2026-12-12",
     "run": 49005022810,
@@ -705,5 +705,90 @@
     "importedCommit": "95dd9ec86e04485b6430210181f4dd6824947dfe",
     "importRun": 49015036834,
     "qaArtifact": 16633489369
-  }
+  },
+  "visualRefinementCandidates": [
+    {
+      "number": 1,
+      "id": "khv-press-russian",
+      "kind": "image",
+      "url": "https://khv.aero/upload/resize_cache/iblock/2fe/612_374_1/2fe972318aad750f4caf4a12aad40d0d.png",
+      "source": "https://khv.aero/airport/mass-media/logo/logotipy/",
+      "note": "Official Russian logo, visually matches original yellow sunrise. Inspect native ink extent; crop transparent margin only.",
+      "phase": "visual-refinement"
+    },
+    {
+      "number": 1,
+      "id": "khv-press-original",
+      "kind": "image",
+      "url": "https://khv.aero/upload/iblock/2fe/2fe972318aad750f4caf4a12aad40d0d.png",
+      "source": "https://khv.aero/airport/mass-media/logo/logotipy/",
+      "note": "Possible full-size original path corresponding to official resized asset; reject if unavailable or not identical.",
+      "phase": "visual-refinement"
+    },
+    {
+      "number": 1,
+      "id": "khv-official-header",
+      "kind": "site",
+      "url": "https://khvaero.ru/airport/",
+      "source": "https://khvaero.ru/airport/",
+      "note": "Official header assets; select Russian version only if matching original.",
+      "phase": "visual-refinement"
+    },
+    {
+      "number": 2,
+      "id": "i2b-rutoken-vector",
+      "kind": "svg",
+      "url": "https://www.rutoken.ru/resource/partners/it2bsns.svg",
+      "source": "https://www.rutoken.ru/partners/business/it2bsns.html",
+      "note": "Official partner page lists exact integrator and domain. Review SVG against original orange gradient mark; no redraw.",
+      "phase": "visual-refinement"
+    },
+    {
+      "number": 2,
+      "id": "i2b-infotecs",
+      "kind": "site",
+      "url": "https://infotecs.ru/partners/aytubi_ooo/",
+      "source": "https://infotecs.ru/partners/aytubi_ooo/",
+      "note": "Exact partner profile; compare logo.",
+      "phase": "visual-refinement"
+    },
+    {
+      "number": 2,
+      "id": "i2b-brand-registry",
+      "kind": "site",
+      "url": "https://companies.rbc.ru/trademark/1231693/i2b/",
+      "source": "https://companies.rbc.ru/trademark/1231693/i2b/",
+      "note": "Registered mark of exact owner; inspect asset, not automatic promotion.",
+      "phase": "visual-refinement"
+    },
+    {
+      "number": 2,
+      "id": "i2b-presentation",
+      "kind": "pdf-page",
+      "url": "https://it2bsns.ru/wp-content/uploads/2025/04/it2bs_about_-01.04.2024.pdf",
+      "source": "https://it2bsns.ru/wp-content/uploads/2025/04/it2bs_about_-01.04.2024.pdf",
+      "note": "Official presentation cover, white mark on dark background; compare vector geometry, prefer approved light-background orange asset.",
+      "phase": "visual-refinement",
+      "page": 0,
+      "maxBytes": 25165824
+    },
+    {
+      "number": 26,
+      "id": "gazprom-official",
+      "kind": "site",
+      "url": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/",
+      "source": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/",
+      "note": "Exact Syktyvkar gas distribution company. Prefer original positive blue-on-white lockup; reject Komi or Mezhregiongaz.",
+      "phase": "visual-refinement"
+    },
+    {
+      "number": 26,
+      "id": "gazprom-positive-local",
+      "kind": "positive-raster",
+      "url": "https://xn----8sbfc0bb5ahgfm0ic.xn--p1ai/",
+      "source": "assets/clients/26/logo/ed3df38d98fb5d7b2f73.jpg",
+      "note": "Owner requests swap white letters and blue background. Derive candidate from original source pixels with sampled original blue and white background; preserve native resolution, no negative hue or redraw. Compare visually before promoting.",
+      "phase": "visual-refinement"
+    }
+  ]
 }
