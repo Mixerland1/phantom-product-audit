@@ -34,14 +34,14 @@
     const fixedHeight=target.top-target.box.top;
     const otherWidth=items.reduce((sum,m,i)=>sum+(i===k?0:m.envelope),0);
     const verticalLimit=(safeBottom-safeTop-fixedHeight)/target.h;
-    const horizontalLimit=(target.envelope+otherWidth*.35)/target.w;
-    const scale=Math.min(1.24,verticalLimit,horizontalLimit);
+    const horizontalLimit=(target.envelope+otherWidth*.42)/target.w;
+    const scale=Math.min(1.36,verticalLimit,horizontalLimit);
     if(!(scale>1.015))return;
     const targetWidth=Math.max(target.w*scale,target.cw);
     const delta=targetWidth-target.envelope,shrink=1-delta/otherWidth;
     // Keep original outer row bounds and all baseline gaps. Edge letters grow inward.
     const gaps=items.slice(1).map((m,i)=>m.left-(items[i].left+items[i].envelope));
-    if(gaps.some(g=>g<0)||shrink<.649)return;
+    if(gaps.some(g=>g<0)||shrink<.579)return;
     const expanded=target.h*(scale-1);
     const dy=clamp(-expanded/2,safeTop-target.box.top,safeBottom-(target.top+target.h*scale));
     let cursor=items[0].left;

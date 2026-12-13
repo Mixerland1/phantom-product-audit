@@ -135,7 +135,8 @@ try:
                 boxes=letter_boxes(row_letters)
                 if columns>1:
                     scale=boxes[active_index]["width"]/base_boxes[active_index]["width"]
-                    assert 1.06<scale<=1.245,(width,active_index,scale)
+                    previous={768:[1.185,1.201],1024:[1.135,1.151],1440:[1.172,1.188,1.222]}[width][active_index]
+                    assert 1+1.5*(previous-1)-0.005<=scale<=1.365,(width,active_index,scale,previous)
                     assert page.locator('.review-card[data-review-hover="active"]').count()==1
                     assert page.locator('.review-card[data-review-hover="neighbor"]').count()==columns-1
                     for i,b in enumerate(boxes):
