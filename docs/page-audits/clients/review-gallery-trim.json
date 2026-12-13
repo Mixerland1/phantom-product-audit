@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "source_revision": "66493e6098102a1f1669b76955e89b31b8ae4a65",
+  "cards": [
+    {
+      "id": "letter-centre",
+      "source_display": "assets/reviews/clean/letter-centre.webp",
+      "source_sha256": "7e262605f288e4403c778dae3b3b782009586304dff9ba28fbc11ca7a413661e",
+      "source_size": [
+        715,
+        1024
+      ],
+      "gallery": "assets/reviews/gallery/letter-centre.webp",
+      "gallery_sha256": "fa3c832bf58eed046f2a24b7f1ff8bdc8c58138872df780c6d3880d11052116e",
+      "gallery_size": [
+        715,
+        992
+      ],
+      "removed_rows": [
+        [
+          0,
+          20
+        ],
+        [
+          1012,
+          1024
+        ]
+      ],
+      "suspicious_pixel_fraction": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "review-client-07",
+      "source_display": "assets/reviews/clean/review-client-07.webp",
+      "source_sha256": "fc617ae7a846b485f7e822c8c22904c6ece1e0c497a4c6a2780185c5bbe7e84f",
+      "source_size": [
+        711,
+        1024
+      ],
+      "gallery": "assets/reviews/gallery/review-client-07.webp",
+      "gallery_sha256": "608e461056a1ab13fee3d8a26430177a9db6d25e99bf9bc568d059493bf8c45e",
+      "gallery_size": [
+        711,
+        984
+      ],
+      "removed_rows": [
+        [
+          795,
+          835
+        ]
+      ],
+      "suspicious_pixel_fraction": [
+        0
+      ]
+    },
+    {
+      "id": "review-client-11",
+      "source_display": "assets/reviews/clean/review-client-11.webp",
+      "source_sha256": "dfb2f9198b8dab719ca8a2e41cd843ce342c6beb2f15e3014bcac9ed8bb385a5",
+      "source_size": [
+        975,
+        1385
+      ],
+      "gallery": "assets/reviews/gallery/review-client-11.webp",
+      "gallery_sha256": "9827f88eb90c15534883b5fed7eed8b15eb8876bb1eb934435dd9ebb4f0d27ee",
+      "gallery_size": [
+        975,
+        1354
+      ],
+      "removed_rows": [
+        [
+          0,
+          15
+        ],
+        [
+          1369,
+          1385
+        ]
+      ],
+      "suspicious_pixel_fraction": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "review-client-11-document-3",
+      "source_display": "assets/reviews/clean/review-client-11-document-3.webp",
+      "source_sha256": "07d928f9a4ba45dfd79f31e00f53ff17e60eec9d3c13474a0939bbf61218e6fd",
+      "source_size": [
+        983,
+        1399
+      ],
+      "gallery": "assets/reviews/gallery/review-client-11-document-3.webp",
+      "gallery_sha256": "b3e88dd0622f78a53219d65fd9abaea9e929b2ae334ff944812d501d3f49f337",
+      "gallery_size": [
+        983,
+        1365
+      ],
+      "removed_rows": [
+        [
+          1365,
+          1399
+        ]
+      ],
+      "suspicious_pixel_fraction": [
+        0
+      ]
+    },
+    {
+      "id": "review-client-12",
+      "source_display": "assets/reviews/clean/review-client-12.webp",
+      "source_sha256": "15d06ede0311c17f7da75038132b359fda6362befa0bb9f8a6f46f6b13c0460e",
+      "source_size": [
+        584,
+        835
+      ],
+      "gallery": "assets/reviews/gallery/review-client-12.webp",
+      "gallery_sha256": "0e4abbcce41e02b6af3c8c68bb695c6842704770b6b77380de1bd04e945a6ff5",
+      "gallery_size": [
+        584,
+        775
+      ],
+      "removed_rows": [
+        [
+          665,
+          725
+        ]
+      ],
+      "suspicious_pixel_fraction": [
+        0
+      ]
+    },
+    {
+      "id": "review-client-12-document-2",
+      "source_display": "assets/clients/12/detail-assets/33f73d167dcd4fa4f7d5.png",
+      "source_sha256": "33f73d167dcd4fa4f7d5561b6b4a7d54699c60b1d0dfe00ed88e2c11a854de7a",
+      "source_size": [
+        990,
+        1399
+      ],
+      "gallery": "assets/reviews/gallery/review-client-12-document-2.webp",
+      "gallery_sha256": "33053b01567b31a17203a409515691d791e3e2f4d2263d650791acb6f61f0a06",
+      "gallery_size": [
+        990,
+        1359
+      ],
+      "removed_rows": [
+        [
+          1265,
+          1305
+        ]
+      ],
+      "suspicious_pixel_fraction": [
+        0
+      ]
+    },
+    {
+      "id": "review-client-18",
+      "source_display": "assets/reviews/clean/review-client-18.webp",
+      "source_sha256": "d7707c58a569e77f2f3672f74989e4b688b3d53d76960c789b2f2572400f9963",
+      "source_size": [
+        520,
+        794
+      ],
+      "gallery": "assets/reviews/gallery/review-client-18.webp",
+      "gallery_sha256": "22a5a2e07a61ef580db3224e58b5273b63a76da5320a9d28832b83f8165f83af",
+      "gallery_size": [
+        520,
+        722
+      ],
+      "removed_rows": [
+        [
+          722,
+          794
+        ]
+      ],
+      "suspicious_pixel_fraction": [
+        0
+      ]
+    }
+  ]
+}
