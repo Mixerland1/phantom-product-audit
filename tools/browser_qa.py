@@ -370,6 +370,10 @@ def inspect_nav(page, filename: str, width: int):
         art = page.locator('main > .support-art-hero[data-art="certificates"] > .support-art-motion')
         require(art.count() == 1 and art.evaluate("el=>getComputedStyle(el).backgroundImage.includes('support-certificates-hero.webp')"), "Corporate background must use certificate artwork")
         require(art.locator(".support-art-node").count() == 115, "Corporate background must share all certificate nodes")
+        streaks = art.locator("svg .support-art-streak")
+        require(streaks.count() == 8, "All corporate pages must share eight moving raster-aligned tracks")
+        require(streaks.evaluate_all("es=>es.every(e=>e.getTotalLength()>0&&e.getAttribute('pathLength')==='1000')"), "Corporate streak geometry must be valid")
+        require(streaks.evaluate_all("es=>es.every(e=>matchMedia('(prefers-reduced-motion: reduce)').matches?getComputedStyle(e).animationName==='none':getComputedStyle(e).animationName==='support-art-streak')"), "Track animation must honor reduced motion")
     if filename != "migration-progress.html":
         require(page.locator(".footer").count() >= 1, "Footer missing")
     require(page.locator('.site-call-link').count() == 0,
@@ -813,6 +817,7 @@ def inspect_nav(page, filename: str, width: int):
             require(page.locator(f'a[href="{href}"]').count() >= 1,
                     f"Company missing local destination {href}")
     if filename == "partners.html":
+        require(page.locator("main > .hero .hero-facts, main > .hero .diagram").count() == 0, "Partners hero must not mix categories and project schemes")
         require(page.locator('a[href="company.html"]').count() >= 1,
                 "Partners missing company hub")
         tiles = page.locator("main .partner-catalog .client-card")
