@@ -1,0 +1,188 @@
+{
+  "source": "https://mdis.ru/about/partners/",
+  "base": "1cf68f1fa07be3d8245fc2c1e749973dcc938328",
+  "scope": "original logos; candidate only; contacts and current organization identity require full audit",
+  "items": [
+    {
+      "id": "01",
+      "name": "Компания «Комьюнит»",
+      "region": "Москва",
+      "url": "https://kommunit.ru/",
+      "source_logo": "https://mdis.ru/upload/iblock/5a1/5a13a3aa15cb8eb4f61da2d66279e672.jpg",
+      "local_logo": "assets/partners/01/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "02",
+      "name": "ООО «ССТ»",
+      "region": "Москва",
+      "url": "https://www.cctcom.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/c5d/220_79_1/c5d2c9c34a5ec639692f51a93ecbb35e.jpg",
+      "local_logo": "assets/partners/02/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "03",
+      "name": "Netwell",
+      "region": "Москва",
+      "url": "https://www.netwell.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/12c/220_43_1/12c5a7daa0ee453fafce3ede896ed301.png",
+      "local_logo": "assets/partners/03/logo.png",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "04",
+      "name": "ООО «ИТС ГРУПП»",
+      "region": "Москва",
+      "url": "https://itsgp.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/e69/220_61_1/jklw8mj6tm2i810kv2gqgh2zr2ae5ish.png",
+      "local_logo": "assets/partners/04/logo.png",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "05",
+      "name": "ООО «Юнител Инжиниринг»",
+      "region": "Москва",
+      "url": "https://uni-eng.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/024/220_73_1/0241d40d25927b41e7d887923fa77dfe.jpg",
+      "local_logo": "assets/partners/05/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "06",
+      "name": "ООО «Стройком-А»",
+      "region": "Саратов",
+      "url": "https://www.stroycom-a.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/2bd/220_54_1/2bdfb13c8913162fa4b9ee71cc6c8406.jpeg",
+      "local_logo": "assets/partners/06/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "07",
+      "name": "ООО «Системлинк»",
+      "region": "Санкт-Петербург",
+      "url": "https://systemlink.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/abb/220_69_1/abb822e62507a74bcb738b4d36a39a86.jpg",
+      "local_logo": "assets/partners/07/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "08",
+      "name": "ЗАО «Современные технологии»",
+      "region": "Москва",
+      "url": "https://stelberry.ru/",
+      "source_logo": "https://mdis.ru/upload/iblock/592/59231364e4fc74bf3777be442eeba7c0.png",
+      "local_logo": "assets/partners/08/logo.png",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "09",
+      "name": "АО «Информтехника и Связь»",
+      "region": "Москва",
+      "url": "https://www.minicom.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/b5b/220_45_1/b5be27b97871c29edead0155ccd646a7.png",
+      "local_logo": "assets/partners/09/logo.png",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "10",
+      "name": "ООО «Арман»",
+      "region": "Санкт-Петербург",
+      "url": "https://arman-engineering.ru/ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/653/220_62_1/653e7059fcdde38fce8c15059e4cc340.png",
+      "local_logo": "assets/partners/10/logo.png",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "11",
+      "name": "ООО «АТЭК»",
+      "region": "Москва",
+      "url": "http://www.atek-rus.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/153/220_78_1/1537450d2e0861ae951301cf7123afc8.jpg",
+      "local_logo": "assets/partners/11/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "12",
+      "name": "ООО «Концерн Гудвин (Гудвин Европа)»",
+      "region": "Москва",
+      "url": "https://goodwin.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/80e/220_51_1/7p3bjoukkpm1oie862lsaxdrvgdts5zy.jpg",
+      "local_logo": "assets/partners/12/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "13",
+      "name": "НТЦ «ЕВРААС»",
+      "region": "Москва",
+      "url": "https://www.evraas.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/715/220_88_1/715df0b3e8296d855a540abe44011afa.png",
+      "local_logo": "assets/partners/13/logo.png",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "14",
+      "name": "ООО «Инностейдж»",
+      "region": "Казань",
+      "url": "https://innostage-group.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/f5c/220_30_1/f5c62ca0c20427fc44c4610837e444cd.jpg",
+      "local_logo": "assets/partners/14/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "15",
+      "name": "ООО «Фортон»",
+      "region": "Красноярск",
+      "url": null,
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/cbd/220_73_1/cbd01087049a485aad81fce1903ad10b.JPG",
+      "local_logo": "assets/partners/15/logo.jpg",
+      "source_site": "http://forton24.ru",
+      "site_status": "source website returns PHP fatal error; keep unlinked"
+    },
+    {
+      "id": "16",
+      "name": "АО «ТЕХПРОМАТОМ»",
+      "region": "Москва",
+      "url": "https://techpromatom.tilda.ws/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/8d2/220_51_1/jbe30f3cs4iddi9keyw9z4ur0d96seq1.jpg",
+      "local_logo": "assets/partners/16/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "17",
+      "name": "ООО «Ленэлектромонтаж»",
+      "region": "Москва",
+      "url": "https://lem-ltd.ru/",
+      "source_logo": "https://mdis.ru/upload/iblock/d15/aa20ig0rb4x5t3m3gjffz85lj0wwz3rt.jpg",
+      "local_logo": "assets/partners/17/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "18",
+      "name": "ООО «СТК»",
+      "region": "Томск",
+      "url": "https://stc-tomsk.ru/",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/d80/220_44_1/5ginfok2uam7zt7cmxlbu1glcabn33vj.jpg",
+      "local_logo": "assets/partners/18/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "19",
+      "name": "ЭНЕРГИЯ РК",
+      "region": "Казахстан, Алматы",
+      "url": "http://energy-rk.kz",
+      "source_logo": "https://mdis.ru/upload/resize_cache/iblock/1a7/220_35_1/1a784f113f80e847fe1d2ca463f4aa6e.JPG",
+      "local_logo": "assets/partners/19/logo.jpg",
+      "site_status": "carried from current candidate; verification pending"
+    },
+    {
+      "id": "20",
+      "name": "Алси Азия Пейдж",
+      "region": "Казахстан, Алматы",
+      "url": "https://www.radio.com.kz/",
+      "source_logo": "https://mdis.ru/upload/iblock/b7e/b7ebeb8043de8060bca5cd205228c4e3.png",
+      "local_logo": "assets/partners/20/logo.png",
+      "site_status": "carried from current candidate; verification pending"
+    }
+  ]
+}
