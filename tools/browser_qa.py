@@ -760,6 +760,9 @@ def inspect_nav(page, filename: str, width: int):
         require("скидку" in page.locator("#after-warranty").inner_text(), "Post-warranty exchange discount must be explicit")
         require(page.locator("#software a").count() == 1 and page.locator('#software a[href="support.html"]').count() == 1, "Software updates must link directly to the technical support page")
         require(" ".join(page.locator("#software a").inner_text().split()) == "в техническую поддержку", "Support link must cover the exact requested phrase")
+        require(page.locator("#software a").evaluate("""e=>{const a=getComputedStyle(e),p=getComputedStyle(e.parentElement);return ['fontFamily','fontSize','fontWeight','fontStyle','lineHeight','letterSpacing'].every(k=>a[k]===p[k])}"""), "Inline support link must inherit paragraph typography")
+        require(page.locator("#exchange .mod-icon path").evaluate("""e=>{const b=e.getBBox();return b.x>2&&b.y>2&&b.x+b.width<22&&b.y+b.height<22}"""), "Exchange arrow icon must fit inside the viewBox with safe margins")
+        require(page.locator(".mod-side-brackets").evaluate("""e=>{if(matchMedia('(max-width:650px)').matches)return true;const v=e.viewBox.baseVal;return [...e.querySelectorAll('.mod-connector-line:not([data-bracket=mobile])')].every(p=>{const b=p.getBBox();return b.x>=v.x+1&&b.x+b.width<=v.x+v.width-1&&b.y>=v.y&&b.y+b.height<=v.y+v.height})}"""), "Both complete side brackets must fit inside the padded SVG viewport")
         require(page.locator("#boards a").count() == 0, "No redundant links in equipment card")
         require(page.locator("#minimal-parts-ref").evaluate("""e=>{
           const word=e.closest('.mod-footnote-word'),note=document.querySelector('#minimal-parts-note');
