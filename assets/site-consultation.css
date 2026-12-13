@@ -46,3 +46,7 @@ html[data-theme="dark"] .site-consultation .sc-field textarea:-webkit-autofill{
 }
 @media(max-width:970px){.site-consultation .sc-panel{gap:30px;padding:36px}}
 @media(max-width:640px){.site-consultation{padding:62px 0}.site-consultation .sc-wrap{width:calc(100% - 32px)}.site-consultation .sc-panel,.site-consultation .sc-form{grid-template-columns:1fr}.site-consultation .sc-panel{padding:25px;gap:24px}.site-consultation .sc-field-wide,.site-consultation .sc-note,.site-consultation .sc-form button{grid-column:auto}}
+
+/* A clear, quiet transition only after a cool-gray preceding section. */
+.site-consultation[data-sc-after-soft]{border-top:1px solid #c3d5e5;background:linear-gradient(180deg,rgba(174,209,238,.32) 0,rgba(174,209,238,0) 136px),linear-gradient(114deg,#e7f3fd,#f7fbff 65%,#fff5f7)}
+html[data-theme="dark"] .site-consultation[data-sc-after-soft]{border-top-color:#3a5069;background:linear-gradient(180deg,rgba(70,115,157,.20) 0,rgba(70,115,157,0) 136px),linear-gradient(125deg,#14283f,#241d30)}

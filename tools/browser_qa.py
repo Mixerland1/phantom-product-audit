@@ -1421,6 +1421,19 @@ def main():
                                             "Shared engineer consultation is hidden")
                                     require(page.locator('#site-consultation-form').count() == 1,
                                             "Shared engineer consultation form is missing")
+                                    consultation = page.locator("main > section.site-consultation")
+                                    require(consultation.get_attribute("data-sc-transition-ready") is not None,
+                                            "Shared consultation must classify the previous visible background")
+                                    require(consultation.evaluate("""e=>{
+                                      const s=getComputedStyle(e),soft=e.hasAttribute('data-sc-after-soft');
+                                      return soft?s.borderTopWidth==='1px'&&s.backgroundImage.includes('136px'):s.borderTopWidth==='0px'&&!s.backgroundImage.includes('136px');
+                                    }"""), "Only gray-to-consultation seams receive the subtle separator and top tint")
+                                    if filename in {"modernization.html", "phantom-catalog.html"}:
+                                        require(consultation.get_attribute("data-sc-after-soft") is not None,
+                                                "Gray preceding sections must get a distinct consultation seam")
+                                    if filename == "faq.html":
+                                        require(consultation.get_attribute("data-sc-after-soft") is None,
+                                                "White FAQ preceding section must keep the original seam")
                                 if filename == "certificates.html":
                                     for href in ["attestation-fsk-ees.html", "news.html#news-minprom", "atom-energy.html", "stantsiya-zapisi.html"]:
                                         require(page.locator(f'main a[href="{href}"]').count() == 0, f"Unrequested related link remains: {href}")

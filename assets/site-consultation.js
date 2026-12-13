@@ -1,6 +1,76 @@
 /* Common engineer consultation — same copy/fields/action as phantom-home.html. */
 (() => {
   'use strict';
+  // Match the visible preceding section, not the hidden legacy request block.
+  // Transparent sections inherit the actual painted background of their ancestors.
+  const installTransition = section => {
+    const main = section.parentElement;
+    const rgba = value => {
+      const match = value.match(/^rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\s*\)$/);
+      return match ? [+match[1], +match[2], +match[3], match[4] === undefined ? 1 : +match[4]] : null;
+    };
+    const composite = (a,b) => a.slice(0,3).map((v,i)=>v*a[3]+b[i]*(1-a[3]));
+    const painted = element => {
+      const layers=[];
+      for(let el=element;el;el=el.parentElement){
+        const style=getComputedStyle(el);
+        // A gradient/photo is already a distinct treatment; don't recolor it.
+        if(style.backgroundImage!=='none')return null;
+        const color=rgba(style.backgroundColor);
+        if(color&&color[3]>0)layers.push(color);
+        if(color&&color[3]>=.999)break;
+      }
+      return layers.reverse().reduce((base,layer)=>composite(layer,base),[255,255,255]);
+    };
+    const previous = () => {
+      for(let el=section.previousElementSibling;el;el=el.previousElementSibling){
+        const style=getComputedStyle(el),box=el.getBoundingClientRect();
+        if(el.hidden||style.display==='none'||style.visibility==='hidden'||box.height<8||box.width<main.clientWidth*.85)continue;
+        // The last full-width child can be the actual painted bottom of a wrapper.
+        let tail=el;
+        for(let depth=0;depth<4;depth++){
+          const rect=tail.getBoundingClientRect();
+          const child=[...tail.children].reverse().find(c=>{
+            const b=c.getBoundingClientRect(),s=getComputedStyle(c);
+            return !c.hidden&&s.display!=='none'&&s.visibility!=='hidden'&&b.height>=8&&b.width>=rect.width*.95&&Math.abs(b.bottom-rect.bottom)<2;
+          });
+          if(!child)break;tail=child;
+        }
+        return tail;
+      }
+      return null;
+    };
+    const sync = () => {
+      const el=previous(),color=el&&painted(el);
+      let soft=false;
+      if(color){
+        const [r,g,b]=color,mean=(r+g+b)/3,spread=Math.max(r,g,b)-Math.min(r,g,b);
+        if(document.documentElement.dataset.theme!=='dark'){
+          // White (including near-white) stays unchanged; neutral cool gray gets a seam.
+          soft=mean>=190&&mean<250&&spread<=28;
+        }else{
+          // Compare against the page's actual canvas and paper colors, not light-theme RGB.
+          const probe=document.createElement('span');probe.style.cssText='position:absolute;width:0;height:0;pointer-events:none;visibility:hidden';
+          main.append(probe);
+          const read=value=>{probe.style.backgroundColor=value;return rgba(getComputedStyle(probe).backgroundColor)};
+          const canvas=read('var(--canvas)'),paper=read('var(--paper)');
+          probe.remove();
+          const distance=(a,b)=>Math.hypot(...a.map((v,i)=>v-b[i]));
+          if(canvas&&paper&&canvas[3]>.99&&paper[3]>.99&&distance(canvas.slice(0,3),paper)>2){
+            soft=distance(color,canvas)<distance(color,paper)&&distance(color,canvas)<45;
+          }else soft=!!el.closest('.section-soft,.section-gray,.section-grey,.section.alt,.section.soft');
+        }
+      }
+      section.toggleAttribute('data-sc-after-soft',soft);
+      section.setAttribute('data-sc-transition-ready','');
+    };
+    sync();
+    new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','class']});
+    if(typeof ResizeObserver==='function'){const observer=new ResizeObserver(sync);observer.observe(main);}
+    else window.addEventListener('resize',sync,{passive:true});
+    window.addEventListener('load',sync,{once:true});
+  };
+
   const install = () => {
     const main = document.querySelector('main');
     const footer = document.querySelector('footer.footer');
@@ -55,6 +125,7 @@
         </form>
       </div></div>`;
     main.append(section);
+    installTransition(section);
     const form = section.querySelector('#site-consultation-form');
     form.addEventListener('submit', event => {
       event.preventDefault();
