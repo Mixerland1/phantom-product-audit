@@ -1,0 +1,295 @@
+{
+  "source": "Existing approved certificates.html PDF links on mdis.ru",
+  "source_revision": "9d067845a96462ab3ca62e44a4ca605a5f71465f",
+  "note": "WebP render of first page; no changes to source PDFs. Multi-page preview opens complete PDF, not a truncated fullscreen image.",
+  "documents": [
+    {
+      "id": "certificates-01",
+      "source_pages": 3,
+      "source_bytes": 323926,
+      "source_sha256": "46440a079cd01aed56ae00e24c479e520b9ab280934cfaea6d4017e4c41bdf31",
+      "display_file": "assets/certificates/gallery/certificates-01.webp",
+      "display_dimensions": [
+        1273,
+        1800
+      ],
+      "display_bytes": 89248,
+      "display_sha256": "4aed7f5a705e164f09e1ec510ddf4e9973112a96158c6440acb55492152dbe83",
+      "git_blob": "188b2b90b669c204ec7db7e3c74ba120982f6c68",
+      "source_job": 151153734453,
+      "source_url": "https://mdis.ru/upload/iblock/b54/8rbgykiga4ymrd938tx04asvy6hcs0qy.pdf",
+      "title": "Министерство промышленности и торговли РФ (Минпромторг)",
+      "mode": "cover-native-pdf"
+    },
+    {
+      "id": "certificates-02",
+      "source_pages": 1,
+      "source_bytes": 836381,
+      "source_sha256": "bff8f6cca091e3bbe6e2bdc0fe7359a3208380c4733c4969bc8c95b634f1f5c5",
+      "display_file": "assets/certificates/gallery/certificates-02.webp",
+      "display_dimensions": [
+        566,
+        800
+      ],
+      "display_bytes": 137860,
+      "display_sha256": "978081dd09cf1c6d60caf2064e2dd01c42436a20419d1bf0937341b40f5da0e9",
+      "git_blob": "78b340e035df4655b6df2371bb7cedb11e11e956",
+      "source_job": 151153734192,
+      "source_url": "https://mdis.ru/upload/iblock/f71/frml4uarwusvxblrgjqjw94yyd5xqppo.pdf",
+      "title": "Сертификат соответствия обеспечения транспортной безопасности",
+      "mode": "single-page-fullscreen"
+    },
+    {
+      "id": "certificates-03",
+      "source_pages": 3,
+      "source_bytes": 5991853,
+      "source_sha256": "c778db6fb4d6faa66301f68453bf8212e5228e37e86daf3adb62778b9b74bbb8",
+      "display_file": "assets/certificates/gallery/certificates-03.webp",
+      "display_dimensions": [
+        1273,
+        1800
+      ],
+      "display_bytes": 136146,
+      "display_sha256": "07718f653b573cc0a408874d0e07b2b70aa2d12ab4363bcf1b857cfc018b25eb",
+      "git_blob": "5fbff9e6dfb1a31284a275efd0f5f4918667924e",
+      "source_job": 151153734442,
+      "source_url": "https://mdis.ru/upload/iblock/b9f/b9ff3efe9e2e586ee2a742af52320d48.pdf",
+      "title": "Сертификат ГОСТ Р ИСО 9001-2015",
+      "mode": "cover-native-pdf"
+    },
+    {
+      "id": "certificates-04",
+      "source_pages": 1,
+      "source_bytes": 665144,
+      "source_sha256": "f0d801561ff822acdb71ce201e78aabbbceb2d17e57c66c57876af580119881f",
+      "display_file": "assets/certificates/gallery/certificates-04.webp",
+      "display_dimensions": [
+        1123,
+        1600
+      ],
+      "display_bytes": 138340,
+      "display_sha256": "b30b946aef2c07412d3453f8fe4bea131c40064becd2f7fdca1e6dbd0a38eda9",
+      "git_blob": "e48bf54fc28519f9fac00f94e804c45726ee942d",
+      "source_job": 151153116154,
+      "source_url": "https://mdis.ru/upload/iblock/47b/47b8d56e6cd2d49a307bd71a24a58ba1.pdf",
+      "title": "Декларация таможенного союза",
+      "mode": "single-page-fullscreen"
+    },
+    {
+      "id": "certificates-05",
+      "source_pages": 6,
+      "source_bytes": 1467719,
+      "source_sha256": "bb09f69cebe1772e85fdba2c0e6066050ebc1f7c5d244d9a9caf181eee8b77f9",
+      "display_file": "assets/certificates/gallery/certificates-05.webp",
+      "display_dimensions": [
+        1272,
+        1800
+      ],
+      "display_bytes": 111098,
+      "display_sha256": "298d91c26fc0f50b96e25849ed89d8be8302e0e71990ece44e5d545ac42c3870",
+      "git_blob": "ee2b9e81b36886ec39aabccd4aeaaf2e212f1718",
+      "source_job": 151153734392,
+      "source_url": "https://mdis.ru/upload/iblock/3cc/3cc9a8dd1831a74bfc5f86e8761306df.pdf",
+      "title": "Декларация о соответствии",
+      "mode": "cover-native-pdf"
+    },
+    {
+      "id": "certificates-06",
+      "source_pages": 1,
+      "source_bytes": 94456,
+      "source_sha256": "fa221348bb65fd192fc9bd82439cd1318cd8116d55ccbb05924fe1cfbe896174",
+      "display_file": "assets/certificates/gallery/certificates-06.webp",
+      "display_dimensions": [
+        1315,
+        1800
+      ],
+      "display_bytes": 133940,
+      "display_sha256": "892ee3b592553ec81a806f716c45d2db74c0109fa327ddd5af3d444780b6ff2e",
+      "git_blob": "70c9b0b067db74017c87776530c8bece487725c8",
+      "source_job": 151153116178,
+      "source_url": "https://mdis.ru/upload/iblock/985/985df4129f4bd2aecfb091594987dfad.pdf",
+      "title": "Сертификат партнёра Microsoft",
+      "mode": "single-page-fullscreen"
+    },
+    {
+      "id": "software-registration-01",
+      "source_pages": 1,
+      "source_bytes": 741714,
+      "source_sha256": "9f923912b17b447438d25345cd059eec2e9584f09d26787e05fad9c07f050592",
+      "display_file": "assets/certificates/gallery/software-registration-01.webp",
+      "display_dimensions": [
+        991,
+        1400
+      ],
+      "display_bytes": 143504,
+      "display_sha256": "7ab76c9d960342f13d8d933da9aca5531e626e01a33c0681bb063cb751cd46c8",
+      "git_blob": "8329e7f6a8f163f65aa419d11454608c27e846fd",
+      "source_job": 151153116065,
+      "source_url": "https://mdis.ru/upload/iblock/582/58200aacefd24962b3cdade4dfd621a0.pdf",
+      "title": "Свидетельство об официальной регистрации программы для ЭВМ",
+      "mode": "single-page-fullscreen"
+    },
+    {
+      "id": "software-registration-02",
+      "source_pages": 1,
+      "source_bytes": 1186247,
+      "source_sha256": "4e698d0a730fbeba0d5d25653936cd278cdf0d771343da94b64e8c0ea65e30a2",
+      "display_file": "assets/certificates/gallery/software-registration-02.webp",
+      "display_dimensions": [
+        849,
+        1200
+      ],
+      "display_bytes": 140546,
+      "display_sha256": "d0bbf2f73fcaef16935aa5dd5e2e355ff3592d25ee429e42c7c7a1bc8da162b2",
+      "git_blob": "fcca356917221acc7290cbaeae51a236742a00f4",
+      "source_job": 151153116124,
+      "source_url": "https://mdis.ru/upload/iblock/592/59268aa0052ed61e5cc370b940282a69.pdf",
+      "title": "Свидетельство о государственной регистрации программы для ЭВМ «ФАНТОМ»",
+      "mode": "single-page-fullscreen"
+    },
+    {
+      "id": "software-registration-03",
+      "source_pages": 1,
+      "source_bytes": 2189456,
+      "source_sha256": "ac2ad47fa9104c08cc87e784b457f500e5cd3544406fc0f628762e7a2a0af8f0",
+      "display_file": "assets/certificates/gallery/software-registration-03.webp",
+      "display_dimensions": [
+        982,
+        1400
+      ],
+      "display_bytes": 133984,
+      "display_sha256": "453fe8b580e503b7daacb62a419f9dc86cfe126ed13fdeae7019ca56e7e6db4d",
+      "git_blob": "1ebce595cf5b47b51ffdbd4e3665e918386771bd",
+      "source_job": 151153116127,
+      "source_url": "https://mdis.ru/upload/iblock/bfc/bfc30a88e75d6246b82c462189c2a899.pdf",
+      "title": "Свидетельство о государственной регистрации программы для ЭВМ «ФАНТОМ»",
+      "mode": "single-page-fullscreen"
+    },
+    {
+      "id": "licenses-01",
+      "source_pages": 4,
+      "source_bytes": 1350020,
+      "source_sha256": "a3c62858977a5d48290d69f45a371dbe42cf90994b2440d6dddd1db2afb0a6fd",
+      "display_file": "assets/certificates/gallery/licenses-01.webp",
+      "display_dimensions": [
+        982,
+        1400
+      ],
+      "display_bytes": 125802,
+      "display_sha256": "dd77085c6bf8ddb6253b68d12949f6d8ca76ca8295a127e3e0a567e864c3a6d5",
+      "git_blob": "99aacfc4c8b8ab04ac93d21543ed492824b14948",
+      "source_job": 151153734351,
+      "source_url": "https://mdis.ru/upload/iblock/99e/99ea840402b07382543d836c3952e4c0.pdf",
+      "title": "Изготовление оборудования для ядерных установок",
+      "mode": "cover-native-pdf"
+    },
+    {
+      "id": "licenses-02",
+      "source_pages": 4,
+      "source_bytes": 1361953,
+      "source_sha256": "21defebabcea29193c56cb60d92c82cfd91640d90b6458cea2fb2494d0034196",
+      "display_file": "assets/certificates/gallery/licenses-02.webp",
+      "display_dimensions": [
+        984,
+        1400
+      ],
+      "display_bytes": 143744,
+      "display_sha256": "2e8548780eb405eebb2df8ced79db7dbb1b4bd397d578274dd3edb825659875b",
+      "git_blob": "6b77b42b4350a93e3c62a2cfd49febfbe5e54997",
+      "source_job": 151153734405,
+      "source_url": "https://mdis.ru/upload/iblock/a39/a39e6ca9f46f2d8b70fa67f1df0c30e0.pdf",
+      "title": "Конструирование оборудования для ядерных установок",
+      "mode": "cover-native-pdf"
+    },
+    {
+      "id": "diplomas-01",
+      "source_pages": 1,
+      "source_bytes": 116617,
+      "source_sha256": "7f29ea8766842586a6679a9a8654b950a06743dff68a149fc9cf0efc0f48b3a0",
+      "display_file": "assets/certificates/gallery/diplomas-01.webp",
+      "display_dimensions": [
+        1315,
+        1800
+      ],
+      "display_bytes": 120418,
+      "display_sha256": "fb5792eb154e4561aedffdc7ad747e47b6fa120147a723e821dacbc31d061c05",
+      "git_blob": "61c8e68e14164ae4d78d5fdec8229750643757b2",
+      "source_job": 151153116087,
+      "source_url": "https://mdis.ru/upload/iblock/dff/dff33a58a90211ff68ec95ce6311285f.pdf",
+      "title": "«Связь на море и реке – 2004»",
+      "mode": "single-page-fullscreen"
+    },
+    {
+      "id": "diplomas-02",
+      "source_pages": 1,
+      "source_bytes": 118026,
+      "source_sha256": "a31bf751d707c8d08f25a1970d1747e8c418c8124988bc21b3a14356089e5cd4",
+      "display_file": "assets/certificates/gallery/diplomas-02.webp",
+      "display_dimensions": [
+        1315,
+        1800
+      ],
+      "display_bytes": 121258,
+      "display_sha256": "3c7361b9b9f14f33ce1830b26410218d259065c5570fc7f41012acbea2464d8d",
+      "git_blob": "11cbae3448b4d7b03d78881b2d31fee32d41be04",
+      "source_job": 151153116031,
+      "source_url": "https://mdis.ru/upload/iblock/11f/11ff038dfa7ca4b4b1b3f932b0c3437e.pdf",
+      "title": "«Информационные технологии»",
+      "mode": "single-page-fullscreen"
+    },
+    {
+      "id": "diplomas-03",
+      "source_pages": 1,
+      "source_bytes": 183128,
+      "source_sha256": "f2b0c447d3ca5570a23158c134d71c6c5bc42b16e54586c3b039521ecfaee2ea",
+      "display_file": "assets/certificates/gallery/diplomas-03.webp",
+      "display_dimensions": [
+        1169,
+        1600
+      ],
+      "display_bytes": 132628,
+      "display_sha256": "5aa8dfcbde101d988e16d3db5a0cf00b7b477b8c1aad75b0866333fb7169e0c2",
+      "git_blob": "0e6d4458fb36fe6f15dcf8e9cc6138a1738c1ec5",
+      "source_job": 151153116158,
+      "source_url": "https://mdis.ru/upload/iblock/e35/e35bfffe9761ec67923cd5e0c8f4876c.pdf",
+      "title": "«Информационные технологии в ТЭК»",
+      "mode": "single-page-fullscreen"
+    },
+    {
+      "id": "diplomas-04",
+      "source_pages": 1,
+      "source_bytes": 195172,
+      "source_sha256": "652e120f252ad88100d2f5e6dba5902b900007b26eb10ab38cca1c80ab02777d",
+      "display_file": "assets/certificates/gallery/diplomas-04.webp",
+      "display_dimensions": [
+        1315,
+        1800
+      ],
+      "display_bytes": 139050,
+      "display_sha256": "3e66858af8f0a2d4afea3c60da53734cbf8735699977fb478e79ae25a141fb46",
+      "git_blob": "cd96725ee720eab432d220ba09729db794a6b802",
+      "source_job": 151153116122,
+      "source_url": "https://mdis.ru/upload/iblock/dbc/dbca74aa76d559bde0e9a9a8cdf137b8.pdf",
+      "title": "«Трансроссия»",
+      "mode": "single-page-fullscreen"
+    },
+    {
+      "id": "diplomas-05",
+      "source_pages": 1,
+      "source_bytes": 235017,
+      "source_sha256": "625923e710009fd2632ed73d8737370715e90c43d7a32f1bb357e0cafc860eed",
+      "display_file": "assets/certificates/gallery/diplomas-05.webp",
+      "display_dimensions": [
+        1023,
+        1400
+      ],
+      "display_bytes": 139432,
+      "display_sha256": "d5c6db7b10eb13329f879a476019f3a383897d9667ca8f36701537bb21f6d74e",
+      "git_blob": "1be9981a8c2b5ab6cff5ba5dabb641fe17724d9d",
+      "source_job": 151153116123,
+      "source_url": "https://mdis.ru/upload/iblock/f05/f056e3ce7a2e74c594c628670b65586f.pdf",
+      "title": "Евро-Азиатская ассоциация производителей товаров и услуг в области безопасности",
+      "mode": "single-page-fullscreen"
+    }
+  ]
+}

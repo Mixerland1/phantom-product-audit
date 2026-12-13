@@ -3,7 +3,7 @@
   const dialog=document.querySelector('.client-viewer');
   if(!dialog||typeof dialog.showModal!=='function')return;
   const title=dialog.querySelector('h2'),frame=dialog.querySelector('.client-viewer-frame'),stage=dialog.querySelector('.client-viewer-stage'),counter=dialog.querySelector('.client-viewer-counter'),prev=dialog.querySelector('.client-viewer-prev'),next=dialog.querySelector('.client-viewer-next'),close=dialog.querySelector('.client-viewer-close'),minus=dialog.querySelector('.client-viewer-minus'),plus=dialog.querySelector('.client-viewer-plus'),error=dialog.querySelector('.client-viewer-error');
-  const links=[...document.querySelectorAll('.review-letter')];
+  const links=[...document.querySelectorAll('.review-letter:not([data-native-pdf])')];
   let pos=0,trigger=null,oldOverflow='',image=null,returnX=0,returnY=0;
   let zoomStep=0;const maxStep=8;
   // A scrollable stage is never smaller than the viewport or the scaled image.
