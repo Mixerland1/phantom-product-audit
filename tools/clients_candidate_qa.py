@@ -212,7 +212,7 @@ try:
                 assert viewer.locator(".client-viewer-next").is_disabled()==(i==41)
                 b=viewer.bounding_box()
                 assert abs(b["x"])<2 and abs(b["y"])<2 and abs(b["width"]-width)<2 and abs(b["height"]-900)<2,b
-                fit=image.evaluate("""e=>{const a=e.getBoundingClientRect(),b=e.parentElement.getBoundingClientRect();return a.left>=b.left-1&&a.right<=b.right+1&&a.top>=b.top-1&&a.bottom<=b.bottom+1}""")
+                fit=image.evaluate("""e=>{const a=e.getBoundingClientRect(),b=e.closest('.client-viewer-frame').getBoundingClientRect();return a.left>=b.left-1&&a.right<=b.right+1&&a.top>=b.top-1&&a.bottom<=b.bottom+1}""")
                 assert fit,"Original must fit in viewport without cropping"
                 if i==0:
                     page.keyboard.press("ArrowRight")
@@ -227,12 +227,26 @@ try:
                     assert viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')")
                     first_width=image.bounding_box()["width"]
                     assert first_width>fit_width
-                    plus.click()
-                    assert image.bounding_box()["width"]>first_width
-                    minus.click()
-                    assert abs(image.bounding_box()["width"]-first_width)<2
-                    minus.click()
-                    assert minus.is_disabled() and not viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')")
+                    frame=viewer.locator(".client-viewer-frame")
+                    geometry="""e=>{const f=e.closest('.client-viewer-frame'),a=e.getBoundingClientRect(),b=f.getBoundingClientRect();return {dx:a.left+a.width/2-b.left-f.clientLeft-f.clientWidth/2,dy:a.top+a.height/2-b.top-f.clientTop-f.clientHeight/2,w:a.width,h:a.height,cw:f.clientWidth,ch:f.clientHeight}}"""
+                    def assert_centered():
+                        g=image.evaluate(geometry)
+                        assert abs(g["dx"])<2 and abs(g["dy"])<2, (width,theme,g)
+                    assert_centered()
+                    for step in range(2,9):
+                        plus.click()
+                        assert_centered()
+                    assert plus.is_disabled()
+                    frame.evaluate("f=>f.scrollTo({left:0,top:0,behavior:'instant'})")
+                    assert image.evaluate("e=>{const f=e.closest('.client-viewer-frame'),a=e.getBoundingClientRect(),b=f.getBoundingClientRect();return a.left>=b.left-2&&a.top>=b.top-2}")
+                    frame.evaluate("f=>f.scrollTo({left:f.scrollWidth,top:f.scrollHeight,behavior:'instant'})")
+                    assert image.evaluate("e=>{const f=e.closest('.client-viewer-frame'),a=e.getBoundingClientRect(),b=f.getBoundingClientRect();return a.right<=b.left+f.clientLeft+f.clientWidth+2&&a.bottom<=b.top+f.clientTop+f.clientHeight+2}")
+                    frame.evaluate("f=>f.scrollTo({left:(f.scrollWidth-f.clientWidth)/2,top:(f.scrollHeight-f.clientHeight)/2,behavior:'instant'})")
+                    for step in range(7,-1,-1):
+                        minus.click()
+                        assert_centered()
+                    assert minus.is_disabled() and not frame.evaluate("el=>el.classList.contains('is-zoomed')")
+                    assert abs(image.bounding_box()["width"]-fit_width)<2
                     viewer.screenshot(path=str(OUT/f"viewer-{width}-{theme}.png"))
                 if i%3==0:image.click()
                 elif i%3==1:viewer.locator(".client-viewer-close").click()
