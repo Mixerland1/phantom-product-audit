@@ -22,17 +22,6 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install pillow
       - run: python tools/import_partner_logos.py
-      - name: Export public source image bytes for repository import
-        run: |
-          python - <<'PY'
-          import base64, json, pathlib, hashlib
-          for item in json.loads(pathlib.Path("docs/page-audits/partners/logo-sources.json").read_text())["items"]:
-              data = pathlib.Path(item["local_logo"]).read_bytes()
-              encoded = base64.b64encode(data).decode("ascii")
-              print("PARTNER_BYTES", item["id"], len(data), hashlib.sha256(data).hexdigest())
-              for index in range(0, len(encoded), 2048):
-                  print("PARTNER_CHUNK", item["id"], index // 2048, encoded[index:index+2048])
-          PY
       - uses: actions/upload-artifact@v4
         with:
           name: partner-source-logos

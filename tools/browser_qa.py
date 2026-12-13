@@ -815,6 +815,20 @@ def inspect_nav(page, filename: str, width: int):
     if filename == "partners.html":
         require(page.locator('a[href="company.html"]').count() >= 1,
                 "Partners missing company hub")
+        tiles = page.locator("main .partner-catalog .client-card")
+        require(tiles.count() == 20, "Exactly 20 source partner cards required")
+        require(page.locator("main #russia .client-card").count() == 18 and page.locator("main #cis .client-card").count() == 2,
+                "Partner groups must preserve 18 Russia and 2 CIS records")
+        require(page.locator("main .partner-catalog .client-card > a.client-tile[target='_blank']").count() == 20,
+                "Every complete card must be an external link")
+        require(page.locator("main .partner-catalog .client-card > a.client-tile[href='https://forton.optima-24.ru/']").count() == 1,
+                "Forton must use the owner-confirmed URL")
+        require(page.locator("main .partner-catalog .partner-link, main .partner-catalog button").count() == 0,
+                "Partner cards must not use separate website buttons")
+        logos = page.locator("main .partner-catalog .client-logo img")
+        require(logos.count() == 20, "Every partner card must contain a logo")
+        require(logos.evaluate_all("async es => (await Promise.all(es.map(async e => { e.loading='eager'; try { await e.decode(); return e.naturalWidth > 0 && e.naturalHeight > 0; } catch { return false; } }))).every(Boolean)"),
+                "All partner logos must load from local assets")
     if filename == "contacts.html":
         require(page.locator('.site-nav > a[href="contacts.html"][aria-current="page"]').count() == 1,
                 "Contacts current-page navigation state is missing")
