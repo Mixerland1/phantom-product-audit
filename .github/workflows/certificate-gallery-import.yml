@@ -19,32 +19,12 @@ jobs:
             url: https://mdis.ru/upload/iblock/f71/frml4uarwusvxblrgjqjw94yyd5xqppo.pdf
           - id: certificates-03
             url: https://mdis.ru/upload/iblock/b9f/b9ff3efe9e2e586ee2a742af52320d48.pdf
-          - id: certificates-04
-            url: https://mdis.ru/upload/iblock/47b/47b8d56e6cd2d49a307bd71a24a58ba1.pdf
           - id: certificates-05
             url: https://mdis.ru/upload/iblock/3cc/3cc9a8dd1831a74bfc5f86e8761306df.pdf
-          - id: certificates-06
-            url: https://mdis.ru/upload/iblock/985/985df4129f4bd2aecfb091594987dfad.pdf
-          - id: software-registration-01
-            url: https://mdis.ru/upload/iblock/582/58200aacefd24962b3cdade4dfd621a0.pdf
-          - id: software-registration-02
-            url: https://mdis.ru/upload/iblock/592/59268aa0052ed61e5cc370b940282a69.pdf
-          - id: software-registration-03
-            url: https://mdis.ru/upload/iblock/bfc/bfc30a88e75d6246b82c462189c2a899.pdf
           - id: licenses-01
             url: https://mdis.ru/upload/iblock/99e/99ea840402b07382543d836c3952e4c0.pdf
           - id: licenses-02
             url: https://mdis.ru/upload/iblock/a39/a39e6ca9f46f2d8b70fa67f1df0c30e0.pdf
-          - id: diplomas-01
-            url: https://mdis.ru/upload/iblock/dff/dff33a58a90211ff68ec95ce6311285f.pdf
-          - id: diplomas-02
-            url: https://mdis.ru/upload/iblock/11f/11ff038dfa7ca4b4b1b3f932b0c3437e.pdf
-          - id: diplomas-03
-            url: https://mdis.ru/upload/iblock/e35/e35bfffe9761ec67923cd5e0c8f4876c.pdf
-          - id: diplomas-04
-            url: https://mdis.ru/upload/iblock/dbc/dbca74aa76d559bde0e9a9a8cdf137b8.pdf
-          - id: diplomas-05
-            url: https://mdis.ru/upload/iblock/f05/f056e3ce7a2e74c594c628670b65586f.pdf
     steps:
       - run: python -m pip install pymupdf pillow
       - name: Render source page without editing
@@ -62,16 +42,13 @@ jobs:
           assert raw.startswith(b'%PDF') and len(raw)<=40000000
           doc=fitz.open(stream=raw,filetype='pdf')
           print('SOURCE',os.environ['DOC_ID'],doc.page_count,len(raw),hashlib.sha256(raw).hexdigest())
-          if doc.page_count!=1:
-              print('MULTIPAGE',doc.page_count)
-              raise SystemExit(0)
           page=doc[0]
           scale=1800/max(page.rect.width,page.rect.height)
           pix=page.get_pixmap(matrix=fitz.Matrix(scale,scale),alpha=False)
           im=Image.frombytes('RGB',(pix.width,pix.height),pix.samples)
-          for size in (1800,1600,1400,1200):
+          for size in (1800,1600,1400,1200,1000,900,800):
               copy=im.copy();copy.thumbnail((size,size))
-              for quality in (90,85,80,74,68,60,52):
+              for quality in (90,85,80,74,68,60,52,44,36):
                   out=io.BytesIO();copy.save(out,format='WEBP',quality=quality,method=6)
                   b=out.getvalue()
                   if len(b)<=145000:break
