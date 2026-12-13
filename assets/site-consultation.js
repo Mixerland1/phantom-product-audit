@@ -61,6 +61,9 @@
           }else soft=!!el.closest('.section-soft,.section-gray,.section-grey,.section.alt,.section.soft');
         }
       }
+      // Known page-level override for a deliberately gray section; otherwise use the painted background.
+      const explicit=el?.closest('[data-sc-preceding]')?.dataset.scPreceding;
+      if(explicit==='soft'||explicit==='white')soft=explicit==='soft';
       section.toggleAttribute('data-sc-after-soft',soft);
       section.setAttribute('data-sc-transition-ready','');
     };

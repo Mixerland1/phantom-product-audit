@@ -762,7 +762,7 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#software a").count() == 1 and page.locator('#software a[href="support.html"]').count() == 1, "Software updates must link directly to the technical support page")
         require(" ".join(page.locator("#software a").inner_text().split()) == "в техническую поддержку", "Support link must cover the exact requested phrase")
         require(page.locator("#software a").evaluate("""e=>{const a=getComputedStyle(e),p=getComputedStyle(e.parentElement);return ['fontFamily','fontSize','fontWeight','fontStyle','lineHeight','letterSpacing'].every(k=>a[k]===p[k])}"""), "Inline support link must inherit paragraph typography")
-        require(page.locator("#exchange .mod-icon path").evaluate_all("""es=>es.length===2&&es[0].getAttribute('d')===es[1].getAttribute('d')&&es[1].getAttribute('transform')==='rotate(180 12 12)'&&es.every(e=>{const b=e.getBBox();return b.x>2&&b.y>2&&b.x+b.width<22&&b.y+b.height<22})"""), "Exchange icon must have two identical arrows rotated exactly 180 degrees")
+        require(page.locator("#exchange .mod-icon path").evaluate_all("""es=>es.length===4&&es.map(e=>e.getAttribute('d')).join('|')==='M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8|M21 3v5h-5|M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16|M8 16H3v5'"""), "Exchange must use standard Lucide refresh-cw artwork")
         require(page.locator(".mod-side-brackets").evaluate("""svg=>{
           if(matchMedia('(max-width:650px)').matches)return true;
           const cards=[...svg.parentElement.querySelectorAll(':scope > .mod-card')];
@@ -1426,7 +1426,7 @@ def main():
                                             "Shared consultation must classify the previous visible background")
                                     require(consultation.evaluate("""e=>{
                                       const s=getComputedStyle(e),soft=e.hasAttribute('data-sc-after-soft');
-                                      return soft?s.borderTopWidth==='1px'&&s.backgroundImage.includes('136px'):s.borderTopWidth==='0px'&&!s.backgroundImage.includes('136px');
+                                      return soft?s.borderTopWidth==='2px'&&s.backgroundImage.includes('160px'):s.borderTopWidth==='0px'&&!s.backgroundImage.includes('160px');
                                     }"""), "Only gray-to-consultation seams receive the subtle separator and top tint")
                                     if filename in {"modernization.html", "phantom-catalog.html"}:
                                         require(consultation.get_attribute("data-sc-after-soft") is not None,
