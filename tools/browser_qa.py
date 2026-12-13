@@ -755,7 +755,15 @@ def inspect_nav(page, filename: str, width: int):
         require("Замена плат, обновление ПО и ремонт оборудования" in " ".join(page.locator(".hero-subtitle").inner_text().split()), "Modernization hero must communicate replacement, updates and repair")
         require("доплатить разницу" in " ".join(page.locator("#exchange").inner_text().split()), "Warranty price difference must be explicit")
         require("скидку" in page.locator("#after-warranty").inner_text(), "Post-warranty exchange discount must be explicit")
-        require(page.locator("#software a, #boards a").count() == 0, "Owner removed redundant contacts and related links from direction cards")
+        require(page.locator("#software a").count() == 1 and page.locator('#software a[href="support.html"]').count() == 1, "Software updates must link directly to the technical support page")
+        require(" ".join(page.locator("#software a").inner_text().split()) == "в техническую поддержку", "Support link must cover the exact requested phrase")
+        require(page.locator("#boards a").count() == 0, "No redundant links in equipment card")
+        require(page.locator("#minimal-parts-ref").evaluate("""e=>{
+          const word=e.closest('.mod-footnote-word'),note=document.querySelector('#minimal-parts-note');
+          return word&&getComputedStyle(word).whiteSpace==='nowrap'&&word.parentElement.parentElement.matches('.mod-checks li')
+             &&e.parentElement.tagName==='SUP'&&getComputedStyle(e).textDecorationLine==='none'
+             &&note.querySelector('a[href="#minimal-parts-ref"]')&&getComputedStyle(note,'::before').height==='1px';
+        }"""), "Footnote marker must stay beside its word, with separator above the note and a return link")
         require(page.locator("#service .mod-plan").count() == 2, "Both official post-warranty contracts must remain")
         require("Бесплатная замена плат" in " ".join(page.locator("#service").inner_text().split()), "Full contract must preserve free board replacement")
         require("67" in page.locator("#case .mod-kpi").inner_text(), "Keep the confirmed 67-site case")
