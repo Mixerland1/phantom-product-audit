@@ -11,7 +11,7 @@
     const link=links[pos],src=link.getAttribute('href');
     title.textContent=link.closest('.review-card').querySelector('h3').textContent;
     if(!image){image=document.createElement('img');image.addEventListener('error',()=>{error.hidden=false;});image.addEventListener('load',()=>{error.hidden=true;});}
-    image.alt=link.querySelector('img').alt;image.src=link.querySelector('img').getAttribute('src')||src;if(!image.isConnected)frame.append(image);original.href=src;
+    image.alt=link.querySelector('img').alt;image.src=link.dataset.viewerSrc||link.querySelector('img').getAttribute('src')||src;if(!image.isConnected)frame.append(image);original.href=src;
     counter.textContent=(pos+1)+' / '+links.length;
     const focused=document.activeElement,first=pos===0,last=pos===links.length-1;
     if(focused===next&&last&&!first){prev.disabled=false;prev.focus({preventScroll:true});}

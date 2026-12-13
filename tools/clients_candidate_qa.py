@@ -28,6 +28,18 @@ assert len(review_titles)==42 and len({c["id"] for c in review_titles})==42 and 
 assert len(aliases)==6
 scan_clean=json.loads((base/"review-scan-cleanup.json").read_text())["cards"]
 assert len(scan_clean)==42 and sum(c["decision"]=="cleaned" for c in scan_clean)==20
+trim_cards=json.loads((base/"review-gallery-trim.json").read_text())["cards"]
+trim={c["id"]:c for c in trim_cards}
+assert len(trim)==len(trim_cards)==7
+for c in trim_cards:
+    assert hashlib.sha256((ROOT/c["gallery"]).read_bytes()).hexdigest()==c["gallery_sha256"]
+    assert hashlib.sha256((ROOT/c["source_display"]).read_bytes()).hexdigest()==c["source_sha256"]
+    assert all(v==0 for v in c["suspicious_pixel_fraction"])
+    assert c["source_size"][0]==c["gallery_size"][0]
+    assert c["source_size"][1]-c["gallery_size"][1]==sum(hi-lo for lo,hi in c["removed_rows"])
+assert all(trim[c["id"]]["source_display"]==c["display"] for c in scan_clean if c["id"] in trim)
+gallery_sources=[trim[c["id"]]["gallery"] if c["id"] in trim else c["display"] for c in scan_clean]
+viewer_sources=[c["display"] for c in scan_clean]
 for c, title in zip(scan_clean, review_titles):
     assert c["id"]==title["id"] and c["original"]==title["path"]
     assert hashlib.sha256((ROOT/c["original"]).read_bytes()).hexdigest()==c["original_sha256"]
@@ -102,7 +114,8 @@ try:
             assert expected==actual
             assert len(set(page.locator(".review-card").evaluate_all("es=>es.map(e=>e.dataset.reviewGroup)")))==35
             letters=page.locator(".review-letter")
-            assert letters.evaluate_all("es=>es.map(e=>e.querySelector('img').getAttribute('src'))")==[c["display"] for c in json.loads((base/"review-scan-cleanup.json").read_text())["cards"]]
+            assert letters.evaluate_all("es=>es.map(e=>e.querySelector('img').getAttribute('src'))")==gallery_sources
+            assert letters.evaluate_all("es=>es.map(e=>e.dataset.viewerSrc||e.querySelector('img').getAttribute('src'))")==viewer_sources
             for letter in letters.all():
                 letter.scroll_into_view_if_needed()
                 img=letter.locator("img")
@@ -164,7 +177,7 @@ try:
                     if width==1440:page.screenshot(path=str(OUT/f"reviews-hover-{active_index+1}-{width}-{theme}.png"))
                     print(f"ROW_ZOOM_PASS {width} {theme} position={active_index+1} scale={scale:.3f}",flush=True)
                     active_letter.click()
-                    assert viewer.is_visible() and viewer.locator("img").get_attribute("src")==active_letter.locator("img").get_attribute("src")
+                    assert viewer.is_visible() and viewer.locator("img").get_attribute("src")==viewer_sources[active_index]
                     page.keyboard.press("Escape")
                     assert not viewer.is_visible() and page.locator(".review-card[data-review-hover]").count()==0
                     assert active_letter.evaluate("el=>el===document.activeElement")
@@ -191,7 +204,7 @@ try:
                 doc=trigger.get_attribute("href")
                 trigger.click();assert viewer.is_visible()
                 image=viewer.locator("img");image.evaluate("el=>el.decode()")
-                assert image.get_attribute("src")==trigger.locator("img").get_attribute("src") and image.evaluate("el=>el.naturalWidth>0")
+                assert image.get_attribute("src")==viewer_sources[i] and image.evaluate("el=>el.naturalWidth>0")
                 assert viewer.locator(".client-viewer-original").get_attribute("href")==doc
                 assert viewer.locator("#client-viewer-title").inner_text()==review_titles[i]["title"]
                 assert viewer.locator(".client-viewer-counter").inner_text()==f'{i+1} / 42'
@@ -203,9 +216,9 @@ try:
                 assert fit,"Original must fit in viewport without cropping"
                 if i==0:
                     page.keyboard.press("ArrowRight")
-                    assert viewer.locator("img").get_attribute("src")==letters.nth(1).locator("img").get_attribute("src")
+                    assert viewer.locator("img").get_attribute("src")==viewer_sources[1]
                     page.keyboard.press("ArrowLeft")
-                    assert viewer.locator("img").get_attribute("src")==trigger.locator("img").get_attribute("src")
+                    assert viewer.locator("img").get_attribute("src")==viewer_sources[i]
                     viewer.locator(".client-viewer-zoom").click()
                     assert viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')")
                     viewer.locator(".client-viewer-zoom").click()
