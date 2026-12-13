@@ -726,6 +726,14 @@ def inspect_nav(page, filename: str, width: int):
         require("Архивная версия ПО для ОС до Windows 7." in " ".join(page.locator("#software").inner_text().split()), "Confirmed Phantom 2.3 lifecycle wording must be precise")
         require("архивн" not in page.locator("#situations").inner_text().lower(), "No generalized archival labels for modernization")
         require(page.locator('a[href="history.html#modernization"]').count() >= 1, "Modernization case should link to local history")
+        require(page.locator("#situations .mod-card").count() == 4, "Modernization must present four compact directions")
+        require("доплатить разницу" in " ".join(page.locator("#exchange").inner_text().split()), "Warranty price difference must be explicit")
+        require("скидку" in page.locator("#after-warranty").inner_text(), "Post-warranty exchange discount must be explicit")
+        require(page.locator('#software a[href="mailto:support@mdis.ru"]').count() == 1, "Software updates must link directly to support")
+        require(page.locator("#service .mod-plan").count() == 2, "Both official post-warranty contracts must remain")
+        require("Бесплатная замена плат" in " ".join(page.locator("#service").inner_text().split()), "Full contract must preserve free board replacement")
+        require(page.locator('a[href="news-selective-upgrade.html"]').count() == 1, "Modernization case should link to the specific news")
+        require(page.locator(".site-consultation").count() == 1, "Modernization must have one unified consultation")
     if filename == "training.html":
         require(page.locator("#programs .training-card").count() == 4, "Four original training programs must remain")
         require("архивн" not in page.locator("#programs").inner_text().lower(), "No archival labels for training programs")
@@ -1002,7 +1010,7 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#diplomas .review-card").count() == 5 and page.locator("#diplomas .review-letter img").count() == 5, "Five original awards must be displayed as images")
         require(page.locator("#diplomas .review-letter[target]").count() == 0, "Award documents must not open another tab on normal click")
         require(page.locator("#diplomas .review-caption").evaluate_all("es=>es.every(e=>e.children.length===1&&e.firstElementChild.tagName==='H3')"), "Only award titles in captions")
-        require(page.locator("#diplomas .review-caption h3").all_inner_texts() == ["Информационные технологии","Связь на море и реке","ЕВРААС","Трансроссия","Информационные технологии в ТЭК"], "Award captions must not repeat quotes or year")
+        require(page.locator("#diplomas .review-caption h3").all_inner_texts() == ["Информационные технологии","Связь на море и реке","ЕВРААС","TransRussia","Информационные технологии в ТЭК"], "Award captions must not repeat quotes or year")
         require(page.locator("#diplomas .review-grid").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length") == (3 if width>1080 else 2 if width>650 else 1), "Award layout must be 3+2 desktop, 2+2+1 tablet, one column mobile")
         require(page.locator("#diplomas .review-letter img").evaluate_all("async es=>{await Promise.all(es.map(e=>{e.loading='eager';return e.decode()}));const hs=es.map(e=>e.getBoundingClientRect().height);return es.every(e=>e.naturalWidth>0)&&Math.max(...hs)-Math.min(...hs)<2}"), "All cropped awards must load at equal display height")
         require(page.locator("#diplomas .review-grid").evaluate("g=>{const es=[...g.children].map(e=>e.getBoundingClientRect()),b=g.getBoundingClientRect(),n=getComputedStyle(g).gridTemplateColumns.split(' ').length;if(n===1)return true;const tail=es.slice(n===3?3:4);return Math.abs((tail[0].left+tail[tail.length-1].right)/2-(b.left+b.right)/2)<2}"), "Last row must be centered")
@@ -1479,17 +1487,17 @@ def main():
                                     require(page.locator('[data-legacy]').count() == 0,
                                             "Historical duplicate attributes must not appear in the progress table")
                                     filter_counts = page.locator('.filter-count').all_text_contents()
-                                    require(filter_counts == ["53", "19", "1", "33"],
+                                    require(filter_counts == ["53", "22", "0", "31"],
                                             "Filters must count only the 53 relevant pages")
                                     metric_values = page.locator(".metrics .metric").all_text_contents()
                                     require(len(metric_values) == 4
                                             and "53" in metric_values[0] and "Страниц сайта" in metric_values[0]
-                                            and "19" in metric_values[1] and "Готовы" in metric_values[1]
-                                            and "1" in metric_values[2] and "В работе" in metric_values[2]
-                                            and "34" in metric_values[3] and "Не готовы" in metric_values[3],
+                                            and "22" in metric_values[1] and "Готовы" in metric_values[1]
+                                            and "0" in metric_values[2] and "В работе" in metric_values[2]
+                                            and "31" in metric_values[3] and "Не готовы" in metric_values[3],
                                             "Migration dashboard must show all four current summary metrics")
-                                    require(page.locator(".metric--not-ready").get_attribute("title") == "1 страница в работе и 33 без статуса готовности",
-                                            "Not-ready total must explain that it includes active pages")
+                                    require(page.locator(".metric--not-ready").get_attribute("title") == "31 страница без статуса готовности",
+                                            "Not-ready total must match unassigned pages when no work is active")
                                     ready_metric_color = page.locator(".metric--ready strong").evaluate("(el) => getComputedStyle(el).color")
                                     ready_check_color = page.locator(".check.ready").first.evaluate("(el) => getComputedStyle(el).color")
                                     require(ready_metric_color == ready_check_color,
@@ -1517,14 +1525,14 @@ def main():
                                     require(header_titles == ["№", "Страница", "Старый сайт", "Новый сайт", "Код", "Перенесена", "Статус"],
                                             "Migration comparison table must have seven clear column names")
                                     ready_rows = page.locator('tr.page-row[data-ready="true"]')
-                                    require(ready_rows.count() == 19,
-                                            "Only nineteen agreed pages must be ready")
+                                    require(ready_rows.count() == 22,
+                                            "Only twenty-two agreed pages must be ready")
                                     ready_files = ready_rows.locator(".page-file").all_text_contents()
-                                    require(set(ready_files) == {"company.html", "phantom-home.html", "contacts.html", "electroenergetika.html", "news.html", "support.html", "faq.html", "connection-schemes.html", "certificates.html", "support-phantom-4.html", "support-phantom-cross.html", "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "requisites.html", "articles.html", "history.html", "clients.html"},
-                                            "Ready flags must match the nineteen owner-approved pages")
-                                    require(ready_rows.locator(".check.ready").count() == 19,
+                                    require(set(ready_files) == {"company.html", "phantom-home.html", "contacts.html", "electroenergetika.html", "news.html", "support.html", "faq.html", "connection-schemes.html", "certificates.html", "support-phantom-4.html", "support-phantom-cross.html", "support-phantom-active.html", "support-phantom-2.html", "support-phantom-ultra.html", "support-stantsiya-zapisi.html", "requisites.html", "articles.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html"},
+                                            "Ready flags must match the twenty-two owner-approved pages")
+                                    require(ready_rows.locator(".check.ready").count() == 22,
                                             "Each ready page must have a visible checkmark")
-                                    require(ready_rows.locator(".ready-status").count() == 19,
+                                    require(ready_rows.locator(".ready-status").count() == 22,
                                             "Each finished page needs a textual ready status")
                                     require(all(text.strip() == "✓Готово" for text in ready_rows.locator(".ready-status").all_text_contents()),
                                             "Ready statuses must display a green check followed by the word Готово")
@@ -1603,21 +1611,21 @@ def main():
                                             "Registry text search must support row numbers")
                                     page.locator("#page-search").fill("")
                                     page.locator('button[data-filter="ready"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 19,
-                                            "Ready filter must show nineteen pages")
+                                    require(page.locator("tr.page-row:visible").count() == 22,
+                                            "Ready filter must show twenty-two pages")
                                     page.locator('button[data-filter="pending"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 1,
-                                            "Exactly one active page must be visible")
+                                    require(page.locator("tr.page-row:visible").count() == 0,
+                                            "No active pages after owner acceptance")
                                     work_rows = page.locator('tr.page-row[data-progress="true"]')
-                                    require(work_rows.count() == 1 and work_rows.locator(".page-number").inner_text() == "53",
-                                            "Only reviews are reopened by owner")
-                                    require(page.locator('.work-status').count() == 1 and work_rows.locator(".work-status").inner_text().strip() == "В работе",
-                                            "Exactly one active work badge required")
+                                    require(work_rows.count() == 0,
+                                            "No page is currently marked in progress")
+                                    require(page.locator('.work-status').count() == 0,
+                                            "No active work badges after acceptance")
                                     require(page.locator(".legend-work").count() == 1,
                                             "Yellow status must be explained in the legend")
                                     page.locator('button[data-filter="queued"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 33,
-                                            "Unassigned filter should show remaining 33 pages")
+                                    require(page.locator("tr.page-row:visible").count() == 31,
+                                            "Unassigned filter should show remaining 31 pages")
                                     require(page.locator('button[data-filter="archive"]').count() == 0,
                                             "Archive filter must not be present")
                                     page.locator('button[data-filter="all"]').click()

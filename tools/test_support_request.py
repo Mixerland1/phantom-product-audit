@@ -558,7 +558,9 @@ try:
                         assert " ".join(hero.locator(".hero-subtitle").text_content().split())=="Соответствие нормативным и отраслевым требованиям"
                         assert hero.locator(".lead").is_visible()
                         assert page.locator("#types .document-index").evaluate("(el)=>getComputedStyle(el).gridTemplateColumns.split(' ').length")==1
-                        assert page.locator("#diplomas article.doc").count()==5
+                        assert page.locator("#diplomas article.review-card").count()==5
+                        assert page.locator("main article.review-card").count()==16
+                        assert page.locator("main article.review-card a[data-viewer-pages]").evaluate_all("es=>es.reduce((n,e)=>n+e.dataset.viewerPages.trim().split(/\\s+/).length,0)")==31
                         assert page.locator('main a[href^="https://mdis.ru/upload/iblock/"][href$=".pdf"]').count()==19
                         transport=page.locator('#declarations a[href="https://mdis.ru/upload/iblock/f71/frml4uarwusvxblrgjqjw94yyd5xqppo.pdf"]')
                         assert transport.count()==1 and transport.is_visible()
