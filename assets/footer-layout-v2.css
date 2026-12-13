@@ -71,3 +71,13 @@ html[data-theme="dark"] #site-footer .footer-contact-zone::after{
 /* Minimum pointer targets for compact support and legal links. */
 #site-footer .footer-contact-zone .footer-support > a,
 #site-footer .footer-contact-zone .footer-support .footer-legal a{display:inline-flex;align-items:center;min-height:24px;min-width:24px}
+
+/* Unified corporate blue logo accent: header, footer and catalogue cards.
+   Brand artwork and non-logo navigation accents are deliberately unchanged. */
+:root{--logo-accent:#357cc4;--logo-accent-ring:rgba(53,124,196,.20)}
+html[data-theme="dark"]{--logo-accent:#80beff;--logo-accent-ring:rgba(92,166,243,.26)}
+html body .client-tile:is(a):is(:hover,:focus-visible,:active) .client-logo{border-color:var(--logo-accent);box-shadow:0 0 0 3px var(--logo-accent-ring)}
+html body .client-tile:is(a):is(:hover,:focus-visible,:active) :is(h2,h3){color:var(--logo-accent)}
+html body a.client-tile:focus-visible{outline:none}
+html body .site-header a.site-brand:is(:hover,:focus-visible,:active),html body #site-footer .footer-logos a:is(:hover,:focus-visible,:active){outline:2px solid var(--logo-accent);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 5px var(--logo-accent-ring)}
+@media(forced-colors:active){html body a.client-tile:focus-visible{outline:2px solid Highlight;outline-offset:3px}}
