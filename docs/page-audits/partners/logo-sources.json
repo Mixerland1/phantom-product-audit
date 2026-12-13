@@ -133,11 +133,11 @@
       "id": "15",
       "name": "ООО «Фортон»",
       "region": "Красноярск",
-      "url": null,
+      "url": "https://forton.optima-24.ru/",
       "source_logo": "https://mdis.ru/upload/resize_cache/iblock/cbd/220_73_1/cbd01087049a485aad81fce1903ad10b.JPG",
       "local_logo": "assets/partners/15/logo.jpg",
       "source_site": "http://forton24.ru",
-      "site_status": "source website returns PHP fatal error; keep unlinked"
+      "site_status": "URL confirmed by owner 13.12.2026; known TLS certificate issue accepted by owner; independent connectivity not verified; no TLS bypass"
     },
     {
       "id": "16",
