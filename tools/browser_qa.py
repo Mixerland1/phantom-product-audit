@@ -377,6 +377,7 @@ def inspect_nav(page, filename: str, width: int):
         require(streaks.evaluate_all("es=>es.every(e=>e.getAttribute('d').split('L').length>30)"), "Corporate tracks must be densely sampled, not shortcut curves")
         locked = art.locator("svg .support-art-streak[data-track-locked]")
         require(locked.count() == 3, "Upper red and both phases of the continuous right track must be locked")
+        require(locked.evaluate_all("es=>es.every(e=>e.getAttribute('data-track-refinement')==='bounded-raster')"), "Locked tracks must use bounded centerline correction without branch search")
         require(locked.evaluate_all("""es=>es.every(e=>{
           const p=e.getAttribute('d').match(/(?:M|L)[0-9.]+ [0-9.]+/g).map(s=>s.slice(1).split(' ').map(Number));
           return p.length>100&&p.every((q,i)=>i===0||(q[0]>p[i-1][0]&&Math.hypot(q[0]-p[i-1][0],q[1]-p[i-1][1])<2.53));
