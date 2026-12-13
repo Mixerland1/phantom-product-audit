@@ -372,6 +372,9 @@ def inspect_nav(page, filename: str, width: int):
         require(art.locator(".support-art-node").count() == 115, "Corporate background must share all certificate nodes")
         streaks = art.locator("svg .support-art-streak")
         require(streaks.count() == 8, "All corporate pages must share eight moving raster-aligned tracks")
+        page.wait_for_function("() => document.querySelector('.support-art-tracks')?.getAttribute('data-track-alignment') !== 'pending'")
+        require(art.locator(".support-art-tracks").get_attribute("data-track-alignment") == "raster", "Corporate streaks must use pixel-traced original artwork on the HTTP preview")
+        require(streaks.evaluate_all("es=>es.every(e=>e.getAttribute('d').split('L').length>30)"), "Corporate tracks must be densely sampled, not shortcut curves")
         require(streaks.evaluate_all("es=>es.every(e=>e.getTotalLength()>0&&e.getAttribute('pathLength')==='1000')"), "Corporate streak geometry must be valid")
         require(streaks.evaluate_all("es=>es.every(e=>matchMedia('(prefers-reduced-motion: reduce)').matches?getComputedStyle(e).animationName==='none':getComputedStyle(e).animationName==='support-art-streak')"), "Track animation must honor reduced motion")
     if filename != "migration-progress.html":
