@@ -1,0 +1,218 @@
+name: Render all certificate pages
+on:
+  pull_request:
+    paths: ['.github/workflows/certificate-all-pages.yml']
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - id: certificates-01
+            page: 1
+            pages: 3
+            url: https://mdis.ru/upload/iblock/b54/8rbgykiga4ymrd938tx04asvy6hcs0qy.pdf
+            sha: 46440a079cd01aed56ae00e24c479e520b9ab280934cfaea6d4017e4c41bdf31
+          - id: certificates-01
+            page: 2
+            pages: 3
+            url: https://mdis.ru/upload/iblock/b54/8rbgykiga4ymrd938tx04asvy6hcs0qy.pdf
+            sha: 46440a079cd01aed56ae00e24c479e520b9ab280934cfaea6d4017e4c41bdf31
+          - id: certificates-01
+            page: 3
+            pages: 3
+            url: https://mdis.ru/upload/iblock/b54/8rbgykiga4ymrd938tx04asvy6hcs0qy.pdf
+            sha: 46440a079cd01aed56ae00e24c479e520b9ab280934cfaea6d4017e4c41bdf31
+          - id: certificates-02
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/f71/frml4uarwusvxblrgjqjw94yyd5xqppo.pdf
+            sha: bff8f6cca091e3bbe6e2bdc0fe7359a3208380c4733c4969bc8c95b634f1f5c5
+          - id: certificates-03
+            page: 1
+            pages: 3
+            url: https://mdis.ru/upload/iblock/b9f/b9ff3efe9e2e586ee2a742af52320d48.pdf
+            sha: c778db6fb4d6faa66301f68453bf8212e5228e37e86daf3adb62778b9b74bbb8
+          - id: certificates-03
+            page: 2
+            pages: 3
+            url: https://mdis.ru/upload/iblock/b9f/b9ff3efe9e2e586ee2a742af52320d48.pdf
+            sha: c778db6fb4d6faa66301f68453bf8212e5228e37e86daf3adb62778b9b74bbb8
+          - id: certificates-03
+            page: 3
+            pages: 3
+            url: https://mdis.ru/upload/iblock/b9f/b9ff3efe9e2e586ee2a742af52320d48.pdf
+            sha: c778db6fb4d6faa66301f68453bf8212e5228e37e86daf3adb62778b9b74bbb8
+          - id: certificates-04
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/47b/47b8d56e6cd2d49a307bd71a24a58ba1.pdf
+            sha: f0d801561ff822acdb71ce201e78aabbbceb2d17e57c66c57876af580119881f
+          - id: certificates-05
+            page: 1
+            pages: 6
+            url: https://mdis.ru/upload/iblock/3cc/3cc9a8dd1831a74bfc5f86e8761306df.pdf
+            sha: bb09f69cebe1772e85fdba2c0e6066050ebc1f7c5d244d9a9caf181eee8b77f9
+          - id: certificates-05
+            page: 2
+            pages: 6
+            url: https://mdis.ru/upload/iblock/3cc/3cc9a8dd1831a74bfc5f86e8761306df.pdf
+            sha: bb09f69cebe1772e85fdba2c0e6066050ebc1f7c5d244d9a9caf181eee8b77f9
+          - id: certificates-05
+            page: 3
+            pages: 6
+            url: https://mdis.ru/upload/iblock/3cc/3cc9a8dd1831a74bfc5f86e8761306df.pdf
+            sha: bb09f69cebe1772e85fdba2c0e6066050ebc1f7c5d244d9a9caf181eee8b77f9
+          - id: certificates-05
+            page: 4
+            pages: 6
+            url: https://mdis.ru/upload/iblock/3cc/3cc9a8dd1831a74bfc5f86e8761306df.pdf
+            sha: bb09f69cebe1772e85fdba2c0e6066050ebc1f7c5d244d9a9caf181eee8b77f9
+          - id: certificates-05
+            page: 5
+            pages: 6
+            url: https://mdis.ru/upload/iblock/3cc/3cc9a8dd1831a74bfc5f86e8761306df.pdf
+            sha: bb09f69cebe1772e85fdba2c0e6066050ebc1f7c5d244d9a9caf181eee8b77f9
+          - id: certificates-05
+            page: 6
+            pages: 6
+            url: https://mdis.ru/upload/iblock/3cc/3cc9a8dd1831a74bfc5f86e8761306df.pdf
+            sha: bb09f69cebe1772e85fdba2c0e6066050ebc1f7c5d244d9a9caf181eee8b77f9
+          - id: certificates-06
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/985/985df4129f4bd2aecfb091594987dfad.pdf
+            sha: fa221348bb65fd192fc9bd82439cd1318cd8116d55ccbb05924fe1cfbe896174
+          - id: software-registration-01
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/582/58200aacefd24962b3cdade4dfd621a0.pdf
+            sha: 9f923912b17b447438d25345cd059eec2e9584f09d26787e05fad9c07f050592
+          - id: software-registration-02
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/592/59268aa0052ed61e5cc370b940282a69.pdf
+            sha: 4e698d0a730fbeba0d5d25653936cd278cdf0d771343da94b64e8c0ea65e30a2
+          - id: software-registration-03
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/bfc/bfc30a88e75d6246b82c462189c2a899.pdf
+            sha: ac2ad47fa9104c08cc87e784b457f500e5cd3544406fc0f628762e7a2a0af8f0
+          - id: licenses-01
+            page: 1
+            pages: 4
+            url: https://mdis.ru/upload/iblock/99e/99ea840402b07382543d836c3952e4c0.pdf
+            sha: a3c62858977a5d48290d69f45a371dbe42cf90994b2440d6dddd1db2afb0a6fd
+          - id: licenses-01
+            page: 2
+            pages: 4
+            url: https://mdis.ru/upload/iblock/99e/99ea840402b07382543d836c3952e4c0.pdf
+            sha: a3c62858977a5d48290d69f45a371dbe42cf90994b2440d6dddd1db2afb0a6fd
+          - id: licenses-01
+            page: 3
+            pages: 4
+            url: https://mdis.ru/upload/iblock/99e/99ea840402b07382543d836c3952e4c0.pdf
+            sha: a3c62858977a5d48290d69f45a371dbe42cf90994b2440d6dddd1db2afb0a6fd
+          - id: licenses-01
+            page: 4
+            pages: 4
+            url: https://mdis.ru/upload/iblock/99e/99ea840402b07382543d836c3952e4c0.pdf
+            sha: a3c62858977a5d48290d69f45a371dbe42cf90994b2440d6dddd1db2afb0a6fd
+          - id: licenses-02
+            page: 1
+            pages: 4
+            url: https://mdis.ru/upload/iblock/a39/a39e6ca9f46f2d8b70fa67f1df0c30e0.pdf
+            sha: 21defebabcea29193c56cb60d92c82cfd91640d90b6458cea2fb2494d0034196
+          - id: licenses-02
+            page: 2
+            pages: 4
+            url: https://mdis.ru/upload/iblock/a39/a39e6ca9f46f2d8b70fa67f1df0c30e0.pdf
+            sha: 21defebabcea29193c56cb60d92c82cfd91640d90b6458cea2fb2494d0034196
+          - id: licenses-02
+            page: 3
+            pages: 4
+            url: https://mdis.ru/upload/iblock/a39/a39e6ca9f46f2d8b70fa67f1df0c30e0.pdf
+            sha: 21defebabcea29193c56cb60d92c82cfd91640d90b6458cea2fb2494d0034196
+          - id: licenses-02
+            page: 4
+            pages: 4
+            url: https://mdis.ru/upload/iblock/a39/a39e6ca9f46f2d8b70fa67f1df0c30e0.pdf
+            sha: 21defebabcea29193c56cb60d92c82cfd91640d90b6458cea2fb2494d0034196
+          - id: diplomas-01
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/dff/dff33a58a90211ff68ec95ce6311285f.pdf
+            sha: 7f29ea8766842586a6679a9a8654b950a06743dff68a149fc9cf0efc0f48b3a0
+          - id: diplomas-02
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/11f/11ff038dfa7ca4b4b1b3f932b0c3437e.pdf
+            sha: a31bf751d707c8d08f25a1970d1747e8c418c8124988bc21b3a14356089e5cd4
+          - id: diplomas-03
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/e35/e35bfffe9761ec67923cd5e0c8f4876c.pdf
+            sha: f2b0c447d3ca5570a23158c134d71c6c5bc42b16e54586c3b039521ecfaee2ea
+          - id: diplomas-04
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/dbc/dbca74aa76d559bde0e9a9a8cdf137b8.pdf
+            sha: 652e120f252ad88100d2f5e6dba5902b900007b26eb10ab38cca1c80ab02777d
+          - id: diplomas-05
+            page: 1
+            pages: 1
+            url: https://mdis.ru/upload/iblock/f05/f056e3ce7a2e74c594c628670b65586f.pdf
+            sha: 625923e710009fd2632ed73d8737370715e90c43d7a32f1bb357e0cafc860eed
+    steps:
+      - run: python -m pip install pymupdf pillow numpy
+      - env:
+          ID: ${{ matrix.id }}
+          PAGE: ${{ matrix.page }}
+          PAGES: ${{ matrix.pages }}
+          URL: ${{ matrix.url }}
+          SHA: ${{ matrix.sha }}
+        run: |
+          python - <<'PY'
+          import urllib.request, os, io, base64, hashlib, fitz, numpy as np
+          from PIL import Image
+          url=os.environ['URL']
+          assert url.startswith('https://mdis.ru/upload/')
+          with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=45) as r:
+              raw=r.read(40000001)
+          assert hashlib.sha256(raw).hexdigest()==os.environ['SHA']
+          doc=fitz.open(stream=raw,filetype='pdf')
+          assert len(doc)==int(os.environ['PAGES'])
+          n=int(os.environ['PAGE'])
+          p=doc[n-1]
+          k=1800/max(p.rect.width,p.rect.height)
+          pix=p.get_pixmap(matrix=fitz.Matrix(k,k),alpha=False)
+          im=Image.frombytes('RGB',(pix.width,pix.height),pix.samples)
+          # Conservative trim: remove only contiguous near-white exterior strips.
+          # Never remove printed content or rewrite document pixels.
+          arr=np.asarray(im)
+          ink=(arr.min(axis=2)<230)
+          row=ink.mean(axis=1); col=ink.mean(axis=0)
+          H,W=ink.shape
+          def edge(a):
+              hits=np.flatnonzero(a>0.001)
+              if not len(hits): return 0,len(a)
+              return max(0,min(int(hits[0])-5,int(len(a)*.12))),min(len(a),max(int(hits[-1])+6,int(len(a)*.88)))
+          t,b=edge(row);l,r=edge(col)
+          crop=im.crop((l,t,r,b))
+          # Keep aspect ratio and scale each page independently.
+          for size in (1800,1600,1400,1200,1000,900,800,700):
+              copy=crop.copy();copy.thumbnail((size,size))
+              for quality in (90,82,74,66,56,46,36):
+                  out=io.BytesIO();copy.save(out,format='WEBP',quality=quality,method=4)
+                  data=out.getvalue()
+                  if len(data)<=120000:break
+              if len(data)<=120000:break
+          assert len(data)<=120000
+          print('PAGE_META',os.environ['ID'],n,copy.width,copy.height,len(data),hashlib.sha256(data).hexdigest(),W,H,l,t,r,b)
+          enc=base64.b64encode(data).decode()
+          for i in range(0,len(enc),2048):print('PAGE_CHUNK',i//2048,enc[i:i+2048])
+          PY
