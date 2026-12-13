@@ -1,0 +1,103 @@
+{
+  "source": "https://mdis.ru/about/partners/",
+  "note": "High resolution images retrieved from actual source URLs. Four certificate display JPEGs are compressed copies; Microsoft is exact source file. Original source URLs, size and hashes retained; no claim that compressed files are byte-identical originals.",
+  "documents": [
+    {
+      "id": "astra-mdis",
+      "title": "Астра — ООО «МДИС»",
+      "source_url": "https://mdis.ru/upload/iblock/fea/5r0sw4gu7zsxdq41x58a3b6w3ra9ufq0.jpg",
+      "source_dimensions": [
+        1241,
+        1754
+      ],
+      "source_bytes": 450239,
+      "source_sha256": "73eb474fac825e38a670a3c76e405617ce5e2ad176a9abca7db7fedd65d2ef3e",
+      "display_file": "assets/partners/documents/astra-mdis.jpg",
+      "display_dimensions": [
+        1132,
+        1600
+      ],
+      "display_sha256": "022a79843f4a2bc6e7bd320e266b65202142832fa51ad08a113bf897f2fd566c",
+      "git_blob": "cb736611e321fc4108c59893a0e425aeb6cd4dbb",
+      "display_mode": "display-copy"
+    },
+    {
+      "id": "astra-md",
+      "title": "Астра — ООО «МД Информационные Системы»",
+      "source_url": "https://mdis.ru/upload/iblock/330/z3gd04zo6znes9enov7cw4n0b9i7fyp2.jpg",
+      "source_dimensions": [
+        1241,
+        1754
+      ],
+      "source_bytes": 472517,
+      "source_sha256": "335650f8d9154161b039ace74ed6165645147ded3a33018ef8de145f4d187a1e",
+      "display_file": "assets/partners/documents/astra-md.jpg",
+      "display_dimensions": [
+        1132,
+        1600
+      ],
+      "display_sha256": "518265b150f3b0583a61083aad5e7f9afecd4e27ceeb71fc4a59e7969f4133b5",
+      "git_blob": "059c30c72d232452fcf50b1d7e3db952e1407ad4",
+      "display_mode": "display-copy"
+    },
+    {
+      "id": "evraas",
+      "title": "Свидетельство ЕВРААС",
+      "source_url": "https://mdis.ru/upload/iblock/04c/04cfd552f64034de7a7763963d8ab4a9.jpg",
+      "source_dimensions": [
+        1638,
+        2322
+      ],
+      "source_bytes": 5002580,
+      "source_sha256": "7af5a7ab5198196538b08bef25a4856128d9d71ccac385310892ec0385e019e3",
+      "display_file": "assets/partners/documents/evraas.jpg",
+      "display_dimensions": [
+        988,
+        1400
+      ],
+      "display_sha256": "e9b99c94e8bcbe94f080ebbb7ef86f4c48b8f27e1a211fde8cfc83c9b669d11f",
+      "git_blob": "f11d7ef2492cb1364c503cc786f17380820c8642",
+      "display_mode": "display-copy"
+    },
+    {
+      "id": "unify",
+      "title": "Atos Unify — сертификат до марта 2023 г.",
+      "source_url": "https://mdis.ru/upload/iblock/016/016481f6a22c60b764219614912a84ed.jpg",
+      "source_dimensions": [
+        1654,
+        2339
+      ],
+      "source_bytes": 729107,
+      "source_sha256": "f7370ddfe68efccdca3a14744b90d631f67c4349a052843746ff713e4885f159",
+      "display_file": "assets/partners/documents/unify.jpg",
+      "display_dimensions": [
+        1131,
+        1600
+      ],
+      "display_sha256": "cd2a307899e7230a93226112350d83f722226d36e0ec88f587f1cf337d703425",
+      "git_blob": "cec1aeea483fa9c1af7dd5e5b92ff6373a96937a",
+      "display_mode": "display-copy",
+      "status_note": "validity ended March 2023"
+    },
+    {
+      "id": "microsoft",
+      "title": "Application Development",
+      "source_url": "https://mdis.ru/local/templates/main/img/partner/microsoft.png",
+      "source_dimensions": [
+        228,
+        173
+      ],
+      "source_bytes": 5884,
+      "source_sha256": "0efbfedd5a126041eea0a320a7d6d0c373a35cd0af5efbdfbeed86cef895e87a",
+      "display_file": "assets/partners/documents/microsoft.png",
+      "display_dimensions": [
+        228,
+        173
+      ],
+      "display_sha256": "0efbfedd5a126041eea0a320a7d6d0c373a35cd0af5efbdfbeed86cef895e87a",
+      "git_blob": "b2696d125425fb8736b7aa69c0032248dbb900d0",
+      "display_mode": "original",
+      "status_note": "legacy Silver designation retired October 2022"
+    }
+  ]
+}

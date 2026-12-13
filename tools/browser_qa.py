@@ -818,8 +818,28 @@ def inspect_nav(page, filename: str, width: int):
                     f"Company missing local destination {href}")
     if filename == "partners.html":
         require(page.locator("main > .hero .hero-facts, main > .hero .diagram").count() == 0, "Partners hero must not mix categories and project schemes")
-        require(page.locator('a[href="company.html"]').count() >= 1,
-                "Partners missing company hub")
+        require(page.locator("main > section:not(.hero)").evaluate_all("es=>es.map(e=>e.id)") == ["technology","microsoft","russia","cis"], "Partners must contain only the four source sections")
+        require(page.locator("main .review-section-head h2.section-heading").count() == 4, "All partner headings must use the centered review pattern")
+        require(page.locator("#technology .review-grid > .review-card").count() == 4, "Preserve all four source certificates including dated Unify")
+        require(page.locator("#microsoft .review-card").count() == 1, "Restore Microsoft source badge")
+        require(page.locator("main .partner-catalog a[href^='tel:'], main .partner-catalog a[href^='mailto:'], main .partner-catalog address").count() == 0, "Partner catalogue must not show contact details")
+        documents=page.locator("main .review-letter")
+        require(documents.count() == 5, "All five source images must be available in the shared viewer")
+        for document in documents.all():
+            document.scroll_into_view_if_needed()
+            document.click()
+            viewer=page.locator("dialog.client-viewer")
+            require(viewer.is_visible(), "Partner certificate must open fullscreen")
+            image=viewer.locator("img")
+            image.evaluate("el=>el.decode()")
+            require(image.get_attribute("src")==document.get_attribute("href"), "Partner viewer must display local source copy")
+            require(viewer.locator(".client-viewer-original").count()==0, "No original button in shared viewer")
+            viewer.locator(".client-viewer-plus").click()
+            require(viewer.locator(".client-viewer-frame.is-zoomed").count()==1, "Plus must enlarge partner document")
+            viewer.locator(".client-viewer-minus").click()
+            require(viewer.locator(".client-viewer-frame.is-zoomed").count()==0, "Minus must restore partner document")
+            image.click()
+            require(not viewer.is_visible(), "Click on open partner document must close viewer")
         tiles = page.locator("main .partner-catalog .client-card")
         require(tiles.count() == 20, "Exactly 20 source partner cards required")
         require(page.locator("main #russia .client-card").count() == 18 and page.locator("main #cis .client-card").count() == 2,
@@ -1288,7 +1308,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "support-consent.html", "news.html", "history.html", "clients.html", "reviews.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
+                                elif filename in {"support.html", "support-consent.html", "news.html", "history.html", "clients.html", "reviews.html", "partners.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Pages excluded by context must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
