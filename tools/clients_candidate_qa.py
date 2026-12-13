@@ -205,7 +205,7 @@ try:
                 trigger.click();assert viewer.is_visible()
                 image=viewer.locator("img");image.evaluate("el=>el.decode()")
                 assert image.get_attribute("src")==viewer_sources[i] and image.evaluate("el=>el.naturalWidth>0")
-                assert viewer.locator(".client-viewer-original").get_attribute("href")==doc
+                assert viewer.locator(".client-viewer-original").count()==0 and trigger.get_attribute("href")==doc
                 assert viewer.locator("#client-viewer-title").inner_text()==review_titles[i]["title"]
                 assert viewer.locator(".client-viewer-counter").inner_text()==f'{i+1} / 42'
                 assert viewer.locator(".client-viewer-prev").is_disabled()==(i==0)
@@ -219,15 +219,26 @@ try:
                     assert viewer.locator("img").get_attribute("src")==viewer_sources[1]
                     page.keyboard.press("ArrowLeft")
                     assert viewer.locator("img").get_attribute("src")==viewer_sources[i]
-                    viewer.locator(".client-viewer-zoom").click()
+                    plus=viewer.locator(".client-viewer-plus");minus=viewer.locator(".client-viewer-minus")
+                    image.evaluate("el=>el.decode()")
+                    assert plus.inner_text()=="+" and minus.inner_text()=="−" and minus.is_disabled()
+                    fit_width=image.bounding_box()["width"]
+                    plus.click()
                     assert viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')")
-                    viewer.locator(".client-viewer-zoom").click()
-                    assert not viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')")
+                    first_width=image.bounding_box()["width"]
+                    assert first_width>fit_width
+                    plus.click()
+                    assert image.bounding_box()["width"]>first_width
+                    minus.click()
+                    assert abs(image.bounding_box()["width"]-first_width)<2
+                    minus.click()
+                    assert minus.is_disabled() and not viewer.locator(".client-viewer-frame").evaluate("el=>el.classList.contains('is-zoomed')")
                     viewer.screenshot(path=str(OUT/f"viewer-{width}-{theme}.png"))
-                if i%2:viewer.locator(".client-viewer-close").click()
+                if i%3==0:image.click()
+                elif i%3==1:viewer.locator(".client-viewer-close").click()
                 else:page.keyboard.press("Escape")
                 assert not viewer.is_visible() and trigger.evaluate("el=>el===document.activeElement")
-                assert viewer.locator("img").count()==0 and viewer.locator(".client-viewer-original").get_attribute("href") is None
+                assert viewer.locator("img").count()==0 and viewer.locator(".client-viewer-original").count()==0
                 assert page.evaluate("document.body.style.overflow")!="hidden"
             page.mouse.move(0,0)
             page.emulate_media(reduced_motion="no-preference")
