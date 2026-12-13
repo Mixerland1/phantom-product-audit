@@ -727,6 +727,7 @@ def inspect_nav(page, filename: str, width: int):
         require(orbit.count() == 1, "Exactly one hardware ripple animation per hero")
         page.wait_for_function("() => document.querySelector('svg[data-ripple-orbits]')?.hasAttribute('data-ripple-ready')")
         require(orbit.locator(".ripple-orbit").count() == 4, "Four hardware ripple orbits")
+        require(orbit.evaluate("e=>Math.abs(Number(getComputedStyle(e).opacity)-.8)<.001"), "Hardware ripple layer must be 20 percent more transparent")
         require(orbit.locator(".ripple-orbit").evaluate_all("""gs=>gs.every(g=>{
           const r=g.querySelector('.ripple-ring'),m=g.querySelector('.ripple-marker');
           if(g.children.length!==2||!r||!m)return false;
