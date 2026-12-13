@@ -1,11 +1,11 @@
-name: Review scan inspection temporary
+name: Review scan trim temporary
 on:
   push:
     branches: [audit/review-scan-inspection-20261213]
 permissions:
   contents: read
 jobs:
-  inspect:
+  trim:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -13,32 +13,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python -m pip install pillow numpy
-      - name: Inspect exact display copies
-        run: |
-          python - <<'PY'
-          import json,base64,io
-          from PIL import Image,ImageDraw
-          import numpy as np
-          cards=json.load(open('docs/page-audits/clients/review-scan-cleanup.json'))['cards']
-          ids={'letter-centre','review-client-07','review-client-11','review-client-11-document-3','review-client-12','review-client-12-document-2','review-client-18'}
-          for c in cards:
-              if c['id'] not in ids: continue
-              im=Image.open(c['display']).convert('RGB');w,h=im.size
-              a=np.asarray(im)
-              # Conservative nearly white entire row, excluding tiny scanner dust only for diagnostics.
-              good=np.mean(a.min(axis=2)>=238,axis=1)>=.998
-              runs=[];start=None
-              for i,g in enumerate(list(good)+[False]):
-                  if g and start is None:start=i
-                  if not g and start is not None:
-                      if i-start>=10:runs.append([start,i])
-                      start=None
-              print('GEOMETRY '+json.dumps({'id':c['id'],'size':[w,h],'white_runs':runs}),flush=True)
-              thumb=im.copy();thumb.thumbnail((500,740))
-              sheet=Image.new('RGB',(thumb.width+50,thumb.height),'white');sheet.paste(thumb,(50,0));d=ImageDraw.Draw(sheet)
-              for y in range(0,h,50):
-                  p=round(y*thumb.height/h);d.line((35,p,49,p),fill='red');d.text((0,p),str(y),fill='black')
-              b=io.BytesIO();sheet.save(b,'JPEG',quality=78)
-              enc=base64.b64encode(b.getvalue()).decode()
-              for i in range(0,len(enc),4000):print('SCAN64 '+c['id']+' '+enc[i:i+4000],flush=True)
-          PY
+      - run: python tools/review_gallery_trim.py --emit
