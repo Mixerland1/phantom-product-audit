@@ -736,7 +736,12 @@ def inspect_nav(page, filename: str, width: int):
         })"""), "One dot or curved streak must lie on each expanding circle, without drift")
         require(orbit.get_attribute("data-ripple-orbits") == ("dot" if filename=="modernization.html" else "streak"), "Correct marker type for each hero")
     if filename == "modernization.html":
-        require("Архивная версия ПО для ОС до Windows 7." in " ".join(page.locator("#software").inner_text().split()), "Confirmed Phantom 2.3 lifecycle wording must be precise")
+        require(page.locator("#software .mod-versions").count() == 0, "Owner removed version-specific installation details from modernization")
+        require("техническую поддержку" in page.locator("#software").inner_text(), "Software update support route must remain")
+        require(page.locator("#minimal-parts-note").inner_text().strip().endswith("Комплектующие оплачивает заказчик"), "Minimum contract excludes customer-paid parts")
+        require(page.locator('a[href="#minimal-parts-note"]').count() == 1, "Minimum contract footnote must have one internal reference")
+        require("2021" not in page.locator("#case").inner_text(), "Owner removed year from modernization case")
+        require(page.locator(".mod-service-card").evaluate("e=>getComputedStyle(e).textAlign==='center'&&getComputedStyle(e).flexDirection==='column'"), "Post-warranty parent card must be centered")
         require("архивн" not in page.locator("#situations").inner_text().lower(), "No generalized archival labels for modernization")
         require(page.locator("#case a").count() == 0, "Owner removed redundant links from the modernization case")
         require("сократить затраты" in page.locator(".mod-hero .lead").inner_text(), "Original modernization cost-saving benefit must remain")
@@ -1508,17 +1513,18 @@ def main():
                                     require(page.locator('[data-legacy]').count() == 0,
                                             "Historical duplicate attributes must not appear in the progress table")
                                     filter_counts = page.locator('.filter-count').all_text_contents()
-                                    require(filter_counts == ["53", "22", "0", "31"],
+                                    require(filter_counts == ["53", "22", "14", "17"],
                                             "Filters must count only the 53 relevant pages")
                                     metric_values = page.locator(".metrics .metric").all_text_contents()
-                                    require(len(metric_values) == 4
+                                    require(len(metric_values) == 5
                                             and "53" in metric_values[0] and "Страниц сайта" in metric_values[0]
                                             and "22" in metric_values[1] and "Готовы" in metric_values[1]
-                                            and "0" in metric_values[2] and "В работе" in metric_values[2]
-                                            and "31" in metric_values[3] and "Не готовы" in metric_values[3],
+                                            and "14" in metric_values[2] and "В работе" in metric_values[2]
+                                            and "31" in metric_values[3] and "Не готовы" in metric_values[3]
+                                            and "41,5%" in metric_values[4] and "Готовность сайта" in metric_values[4],
                                             "Migration dashboard must show all four current summary metrics")
-                                    require(page.locator(".metric--not-ready").get_attribute("title") == "31 страница без статуса готовности",
-                                            "Not-ready total must match unassigned pages when no work is active")
+                                    require(page.locator(".metric--not-ready").get_attribute("title") == "14 страниц в работе и 17 без статуса готовности",
+                                            "Not-ready total must include active and unassigned pages")
                                     ready_metric_color = page.locator(".metric--ready strong").evaluate("(el) => getComputedStyle(el).color")
                                     ready_check_color = page.locator(".check.ready").first.evaluate("(el) => getComputedStyle(el).color")
                                     require(ready_metric_color == ready_check_color,
@@ -1635,18 +1641,18 @@ def main():
                                     require(page.locator("tr.page-row:visible").count() == 22,
                                             "Ready filter must show twenty-two pages")
                                     page.locator('button[data-filter="pending"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 0,
-                                            "No active pages after owner acceptance")
+                                    require(page.locator("tr.page-row:visible").count() == 14,
+                                            "All fourteen product pages must be in progress")
                                     work_rows = page.locator('tr.page-row[data-progress="true"]')
-                                    require(work_rows.count() == 0,
-                                            "No page is currently marked in progress")
-                                    require(page.locator('.work-status').count() == 0,
-                                            "No active work badges after acceptance")
+                                    require(work_rows.count() == 14 and set(work_rows.locator(".page-file").all_text_contents()) == {"phantom-catalog.html", "phantom-micro.html", "phantom-pc-2.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html", "phantom-ultra.html", "phantom-boards.html", "phantom-cross.html", "phantom-active.html", "phantom-monitoring.html", "phantom-asr.html", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"},
+                                            "Exactly the fourteen product pages must be in progress")
+                                    require(page.locator('.work-status').count() == 14,
+                                            "All fourteen active pages have work badges")
                                     require(page.locator(".legend-work").count() == 1,
                                             "Yellow status must be explained in the legend")
                                     page.locator('button[data-filter="queued"]').click()
-                                    require(page.locator("tr.page-row:visible").count() == 31,
-                                            "Unassigned filter should show remaining 31 pages")
+                                    require(page.locator("tr.page-row:visible").count() == 17,
+                                            "Unassigned filter should show remaining 17 pages")
                                     require(page.locator('button[data-filter="archive"]').count() == 0,
                                             "Archive filter must not be present")
                                     page.locator('button[data-filter="all"]').click()
