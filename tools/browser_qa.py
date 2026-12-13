@@ -1428,7 +1428,7 @@ def main():
                                             "Shared consultation must classify the previous visible background")
                                     require(consultation.evaluate("""e=>{
                                       const s=getComputedStyle(e),soft=e.hasAttribute('data-sc-after-soft');
-                                      return soft?s.borderTopWidth==='2px'&&s.backgroundImage.includes('160px'):s.borderTopWidth==='0px'&&!s.backgroundImage.includes('160px');
+                                      return soft?s.borderTopWidth==='1px'&&s.backgroundImage.includes('160px'):s.borderTopWidth==='0px'&&!s.backgroundImage.includes('160px');
                                     }"""), "Only gray-to-consultation seams receive the subtle separator and top tint")
                                     if filename in {"modernization.html", "phantom-catalog.html"}:
                                         require(consultation.get_attribute("data-sc-after-soft") is not None,
