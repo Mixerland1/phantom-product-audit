@@ -821,7 +821,7 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("main > section:not(.hero)").evaluate_all("es=>es.map(e=>e.id)") == ["technology","russia","cis"], "Partners must contain only three owner-approved sections")
         require(page.locator("main .review-section-head h2.section-heading").count() == 3, "All partner headings must use the centered review pattern")
         require(page.locator("#technology .review-grid > .review-card").count() == 5, "Four source certificates plus approved Microsoft card required")
-        require(page.locator("#technology .review-card h3").all_inner_texts() == ["ООО «РусБИТех-Астра»","ООО «РусБИТех-Астра»","Ассоциация ЕВРААС","Atos Unify Technology","Silver Microsoft Partner"], "Partner captions and order must match owner-approved labels")
+        require(page.locator("#technology .review-card h3").all_inner_texts() == ["РусБИТех-Астра","РусБИТех-Астра","Ассоциация ЕВРААС","Atos Unify Technology","Silver Microsoft Partner"], "Partner captions and order must match owner-approved labels")
         require(page.locator("#technology .review-grid").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length") == (3 if width > 1080 else 2 if width > 650 else 1), "Certificate gallery must use 3+2 desktop layout")
         require(page.locator("#microsoft, .partner-history-note").count() == 0, "No separate Microsoft section or status text")
         require(page.locator("#partner-document-microsoft .review-letter img").evaluate("async e=>{await e.decode();return e.naturalWidth===720&&e.naturalHeight===960}"), "Approved Microsoft portrait image required")
