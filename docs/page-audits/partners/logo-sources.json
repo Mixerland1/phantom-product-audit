@@ -183,7 +183,23 @@
       "source_bytes": 4011,
       "source_sha256": "038914b5dcb59e3af9f9742ec60521b0bcc28297937aac391effe3370a397c90",
       "import_run": 49102408443,
-      "git_blob": "6624d367e142c43311f9ae7c3c5aaeae2bca534e"
+      "git_blob": "6624d367e142c43311f9ae7c3c5aaeae2bca534e",
+      "display_logo": "assets/partners/14/current-brand.png",
+      "display_source_page": "https://innostage-group.com/",
+      "display_source_url": "https://static.tildacdn.com/tild3165-6133-4035-a139-323066613031/Innostage.png",
+      "display_source_dimensions": [
+        1500,
+        1125
+      ],
+      "display_dimensions": [
+        1046,
+        146
+      ],
+      "display_source_sha256": "6af8e73bf85064c9bc0d44fee6abd1cfa5ff6d08d6dd3242e5ae5380fe736f65",
+      "display_sha256": "3807a77735f180c7dee8321e974084cb5d8cbdf4bf72ba06097f138c3a8d15b0",
+      "display_git_blob": "b325b5f4b4d68bee6ab3d52e443b87dbdb2ac7fc",
+      "display_import_run": 49129749004,
+      "display_processing": "Crop exterior whitespace of official brand image; no redraw or recolor; historical source retained."
     },
     {
       "id": "15",
