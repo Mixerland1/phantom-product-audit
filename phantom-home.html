@@ -102,15 +102,13 @@
       radial-gradient(ellipse at 54% 40%,rgba(255,255,255,.86) 0,rgba(245,250,255,.82) 48%,rgba(230,242,252,.78) 100%);
       box-shadow:0 22px 58px rgba(38,51,71,.10);isolation:isolate}
     /* Slow concentric ripples behind the server; clipped to its presentation card. */
-    .hero-visual-ripples{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:-1}
-    .hero-visual-ripples i{position:absolute;left:50%;top:50%;width:180%;aspect-ratio:1;border:1px solid rgba(77,139,188,.43);border-radius:50%;transform:translate(-50%,-50%) scale(.08);opacity:0;animation:phantom-server-ripple 24s linear infinite}
-    .hero-visual-ripples i:nth-child(2){animation-delay:-6s}
-    .hero-visual-ripples i:nth-child(3){animation-delay:-12s}
-    .hero-visual-ripples i:nth-child(4){animation-delay:-18s}
-    html[data-theme="dark"] .hero-visual-ripples i{border-color:rgba(145,195,235,.41)}
-    @keyframes phantom-server-ripple{0%{transform:translate(-50%,-50%) scale(.08);opacity:0}15%{opacity:.85}55%{opacity:.65}85%{opacity:.16}100%{transform:translate(-50%,-50%) scale(1);opacity:0}}
-    .hero:not([data-motion-active]) .hero-visual-ripples i{animation-play-state:paused}
-    @media(prefers-reduced-motion:reduce){.hero-visual-ripples i{animation:none;opacity:0}.hero-visual-ripples i:nth-child(2){transform:translate(-50%,-50%) scale(.40);opacity:.65}.hero-visual-ripples i:nth-child(3){transform:translate(-50%,-50%) scale(.60);opacity:.55}}
+    .hero-visual-ripples{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:-1}
+    .hero-visual-ripples .ripple-ring{fill:none;stroke:rgba(77,139,188,.43);stroke-width:1;opacity:.65;vector-effect:non-scaling-stroke}
+    .hero-visual-ripples .ripple-streak{fill:none;stroke:#438ac4;stroke-width:2;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:0;filter:drop-shadow(0 0 2px #79b8e4)}
+    .hero-visual-ripples[data-ripple-ready] .ripple-marker{opacity:1}
+    html[data-theme="dark"] .hero-visual-ripples .ripple-ring{stroke:rgba(145,195,235,.41)}
+    html[data-theme="dark"] .hero-visual-ripples .ripple-streak{stroke:#d2edff}
+    @media(prefers-reduced-motion:reduce){.hero-visual-ripples .ripple-marker{display:none!important}}
     .hero-hardware{width:96%;height:320px;object-fit:contain;position:relative;filter:drop-shadow(0 6px 5px rgba(13,37,58,.16)) drop-shadow(0 20px 19px rgba(13,37,58,.30));transform-origin:50% 50%;animation:phantom-server-breathe 28s ease-in-out infinite;animation-play-state:paused}
     .hero[data-motion-active] .hero-hardware{animation-play-state:running}
     @keyframes phantom-server-breathe{0%,100%{transform:perspective(1200px) translateY(0) rotateY(0deg) scale(1)}25%{transform:perspective(1200px) translateY(-4px) rotateY(-5deg) scale(1.016)}50%{transform:perspective(1200px) translateY(-9px) rotateY(0deg) scale(1.026)}75%{transform:perspective(1200px) translateY(-4px) rotateY(5deg) scale(1.016)}}
@@ -356,7 +354,7 @@
           <div class="button-row"><a class="btn btn-primary" href="phantom-catalog.html">Системы записи «Фантом»</a><a class="btn btn-secondary" href="#contact">Подобрать конфигурацию</a></div>
         </div>
         <div class="hero-visual">
-          <div class="hero-visual-ripples" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <svg class="hero-visual-ripples" data-ripple-orbits="streak" data-ripple-activity="data-motion-active" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><g class="ripple-orbit"><circle class="ripple-ring" cx="240" cy="180" r="35"/><path class="ripple-marker ripple-streak" d=""/></g><g class="ripple-orbit"><circle class="ripple-ring" cx="240" cy="180" r="105"/><path class="ripple-marker ripple-streak" d=""/></g><g class="ripple-orbit"><circle class="ripple-ring" cx="240" cy="180" r="175"/><path class="ripple-marker ripple-streak" d=""/></g><g class="ripple-orbit"><circle class="ripple-ring" cx="240" cy="180" r="245"/><path class="ripple-marker ripple-streak" d=""/></g></svg>
           <div class="hero-visual-label"><span class="status-dot"></span>Сервер «Phantom» уровня&nbsp;5</div>
           <img class="hero-hardware" src="assets/products/phantom-pro-level-5-cutout.png" alt="Сервер Phantom Pro уровня 5" fetchpriority="high" decoding="async">
           <div class="hardware-caption"><strong>Индустриальный сервер 4U/2U</strong><span>До&nbsp;5&nbsp;плат Phantom Dispatcher</span></div>
@@ -843,5 +841,6 @@
     })();
   </script>
 <script src="assets/site-consultation.js?v=20261117-unified-v1"></script>
+<script src="assets/hero-ripple-orbits.js?v=20261213-orbit" defer></script>
 </body>
 </html>

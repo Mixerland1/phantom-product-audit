@@ -722,23 +722,38 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('.solutions-switcher-neighbor--previous[href="index.html"]').count() == 1, "Personal solutions predecessor must be CRM")
         require(page.locator('.solutions-switcher-neighbor--next[href="atom-energy.html"]').count() == 1, "Personal solutions must wrap to first industry")
         require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == "Решения" if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == "Решения", "Personal solutions must belong to Solutions")
+    if filename in {"modernization.html", "phantom-home.html"}:
+        orbit = page.locator("svg[data-ripple-orbits]")
+        require(orbit.count() == 1, "Exactly one hardware ripple animation per hero")
+        page.wait_for_function("() => document.querySelector('svg[data-ripple-orbits]')?.hasAttribute('data-ripple-ready')")
+        require(orbit.locator(".ripple-orbit").count() == 4, "Four hardware ripple orbits")
+        require(orbit.locator(".ripple-orbit").evaluate_all("""gs=>gs.every(g=>{
+          const r=g.querySelector('.ripple-ring'),m=g.querySelector('.ripple-marker');
+          if(g.children.length!==2||!r||!m)return false;
+          const cx=+r.getAttribute('cx'),cy=+r.getAttribute('cy'),radius=+r.getAttribute('r');
+          if(m.tagName.toLowerCase()==='circle')return Math.abs(Math.hypot(+m.getAttribute('cx')-cx,+m.getAttribute('cy')-cy)-radius)<.01;
+          const l=m.getTotalLength();return l>0&&[0,.25,.5,.75,1].every(t=>{const p=m.getPointAtLength(l*t);return Math.abs(Math.hypot(p.x-cx,p.y-cy)-radius)<.05});
+        })"""), "One dot or curved streak must lie on each expanding circle, without drift")
+        require(orbit.get_attribute("data-ripple-orbits") == ("dot" if filename=="modernization.html" else "streak"), "Correct marker type for each hero")
     if filename == "modernization.html":
         require("Архивная версия ПО для ОС до Windows 7." in " ".join(page.locator("#software").inner_text().split()), "Confirmed Phantom 2.3 lifecycle wording must be precise")
         require("архивн" not in page.locator("#situations").inner_text().lower(), "No generalized archival labels for modernization")
-        require(page.locator('a[href="history.html#modernization"]').count() >= 1, "Modernization case should link to local history")
+        require(page.locator("#case a").count() == 0, "Owner removed redundant links from the modernization case")
+        require("сократить затраты" in page.locator(".mod-hero .lead").inner_text(), "Original modernization cost-saving benefit must remain")
         require(page.locator("#situations .mod-directions > .mod-card").count() == 4, "Modernization must present four compact directions")
         require(page.locator("#situations #service > .mod-service-card").count() == 1, "Post-warranty service must be part of modernization")
         require(page.locator("#situations .mod-card").count() == 7, "Modernization requires four directions, one service parent, two plans")
         require(page.locator("#service .mod-connector").count() == 2, "Service must be visually connected to the directions and both plans")
         require(page.locator("main > .hero[data-art='faq'] .support-art-motion").evaluate("e=>getComputedStyle(e).backgroundImage.includes('support-faq-hero.webp')"), "Modernization must reuse FAQ artwork")
-        require(page.locator(".mod-board-rings circle").count() == 4, "Board image must contain four decorative ripples")
+        require(page.locator(".mod-board-rings .ripple-ring").count() == 4, "Board image must contain four decorative ripples")
+        require(page.locator(".mod-board-rings .ripple-dot").count() == 4, "Each board ring must have exactly one orbiting dot")
         require("Замена плат, обновление ПО и ремонт оборудования" in " ".join(page.locator(".hero-subtitle").inner_text().split()), "Modernization hero must communicate replacement, updates and repair")
         require("доплатить разницу" in " ".join(page.locator("#exchange").inner_text().split()), "Warranty price difference must be explicit")
         require("скидку" in page.locator("#after-warranty").inner_text(), "Post-warranty exchange discount must be explicit")
         require(page.locator("#software a, #boards a").count() == 0, "Owner removed redundant contacts and related links from direction cards")
         require(page.locator("#service .mod-plan").count() == 2, "Both official post-warranty contracts must remain")
         require("Бесплатная замена плат" in " ".join(page.locator("#service").inner_text().split()), "Full contract must preserve free board replacement")
-        require(page.locator('a[href="news-selective-upgrade.html"]').count() == 1, "Modernization case should link to the specific news")
+        require("67" in page.locator("#case .mod-kpi").inner_text(), "Keep the confirmed 67-site case")
         require(page.locator(".site-consultation").count() == 1, "Modernization must have one unified consultation")
     if filename == "training.html":
         require(page.locator("#programs .training-card").count() == 4, "Four original training programs must remain")
