@@ -1,0 +1,272 @@
+{
+  "source": "https://mdis.ru/about/partners/",
+  "captured": "2026-12-13",
+  "scope": "Internal source inventory; do not add contact labels or separate website buttons to approved client-style cards. Original high-resolution document URLs and current legal identities not yet verified.",
+  "partners": [
+    {
+      "id": "01",
+      "name": "Компания «Комьюнит»",
+      "source_address": "127106, Москва, ул. Гостиничная, д. 9",
+      "source_phone": "+7 (495) 909-94-48",
+      "source_emails": [
+        "sales@kommunit.ru"
+      ],
+      "source_website": "https://www.kommunit.ru/",
+      "candidate_website": "https://kommunit.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "02",
+      "name": "ООО «ССТ»",
+      "source_address": "111033, Москва, Таможенный проезд, д. 6, стр. 3",
+      "source_phone": "+7 (495) 926-12-40",
+      "source_emails": [
+        "info@cctcom.ru"
+      ],
+      "source_website": "http://cctit.ru",
+      "candidate_website": "https://www.cctcom.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "03",
+      "name": "Netwell",
+      "source_address": "115114, Москва, 1-й Дербеневский пер., 5, БЦ Derbenevskaya Plaza",
+      "source_phone": "+7 (495) 66-239-66",
+      "source_emails": [
+        "info@netwell.ru"
+      ],
+      "source_website": "https://www.netwell.ru/",
+      "candidate_website": "https://www.netwell.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "04",
+      "name": "ООО «ИТС ГРУПП»",
+      "source_address": "127254, Москва, ул. Добролюбова, д. 3, стр. 1",
+      "source_phone": "+7 (495) 143-59-99",
+      "source_emails": [
+        "info@itsgp.ru"
+      ],
+      "source_website": "https://itsgp.ru/",
+      "candidate_website": "https://itsgp.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "05",
+      "name": "ООО «Юнител Инжиниринг»",
+      "source_address": "111024, Москва, ул. 2-я Кабельная, д. 2, стр. 1",
+      "source_phone": "+7 (495) 651-99-98",
+      "source_emails": [
+        "info@uni-eng.ru"
+      ],
+      "source_website": "https://www.uni-eng.ru/",
+      "candidate_website": "https://uni-eng.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "06",
+      "name": "ООО «Стройком-А»",
+      "source_address": "Саратов, ул. Верхняя, д. 17",
+      "source_phone": "(845-2) 72-88-58",
+      "source_emails": [
+        "office@stroycom-a.ru"
+      ],
+      "source_website": "http://www.stroycom-a.ru",
+      "candidate_website": "https://www.stroycom-a.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "07",
+      "name": "ООО «Системлинк»",
+      "source_address": "196158, Санкт-Петербург, Пулковское шоссе, д. 14, литер Е, помещение",
+      "source_phone": "+7 (499) 653-63-26",
+      "source_emails": [
+        "info@systemlink.ru"
+      ],
+      "source_website": null,
+      "candidate_website": "https://systemlink.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "08",
+      "name": "ЗАО «Современные технологии»",
+      "source_address": "Москва, ул. Электродная, 13, стр. 32",
+      "source_phone": "+7 (495) 916-64-29",
+      "source_emails": [
+        "support@stelberry.ru"
+      ],
+      "source_website": "http://stelberry.ru",
+      "candidate_website": "https://stelberry.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "09",
+      "name": "АО «Информтехника и Связь»",
+      "source_address": "Москва, ул. Верхняя Красносельская, д. 2/1, стр. 1",
+      "source_phone": "+7 (495) 662-73-21",
+      "source_emails": [
+        "contact@infotek.ru",
+        "service@infotek.ru"
+      ],
+      "source_website": "https://www.minicom.ru/",
+      "candidate_website": "https://www.minicom.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "10",
+      "name": "ООО «Арман»",
+      "source_address": "199178, Санкт-Петербург, 18-я линия В.О., д. 29, корпус Д (лит. Ж)",
+      "source_phone": "+7 (812) 449-56-20",
+      "source_emails": [
+        "arman@arman-engineering.ru"
+      ],
+      "source_website": null,
+      "candidate_website": "https://arman-engineering.ru/ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "11",
+      "name": "ООО «АТЭК»",
+      "source_address": "108810, Москва, 22-й километр Киевского шоссе, владение 4, стр. 1",
+      "source_phone": "+7 (495) 999-45-05",
+      "source_emails": [
+        "info@atek-rus.ru"
+      ],
+      "source_website": "http://www.atek-rus.ru/",
+      "candidate_website": "http://www.atek-rus.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "12",
+      "name": "ООО «Концерн Гудвин (Гудвин Европа)»",
+      "source_address": "109316, Москва, Волгоградский проспект, д. 42, корп. 5",
+      "source_phone": "+7 (495) 287-44-87",
+      "source_emails": [
+        "info@goodwin.ru"
+      ],
+      "source_website": "https://goodwin.ru/",
+      "candidate_website": "https://goodwin.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "13",
+      "name": "НТЦ «ЕВРААС»",
+      "source_address": "Москва, ул. Автозаводская, д. 13/1",
+      "source_phone": "+7 (495) 748-09-44",
+      "source_emails": [
+        "evraas@evraas.ru"
+      ],
+      "source_website": "https://www.evraas.ru/",
+      "candidate_website": "https://www.evraas.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "14",
+      "name": "ООО «Инностейдж»",
+      "source_address": "420015, Казань, ул. Подлужная, д. 60, оф. 101",
+      "source_phone": "+7 (843) 567-42-90",
+      "source_emails": [
+        "info@innostage-group.ru"
+      ],
+      "source_website": "https://innostage-group.ru",
+      "candidate_website": "https://innostage-group.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "15",
+      "name": "ООО «Фортон»",
+      "source_address": "Красноярск, ул. Складская, 29",
+      "source_phone": "+7 (391) 206-18-18",
+      "source_emails": [
+        "info@forton24.ru"
+      ],
+      "source_website": "http://forton24.ru",
+      "candidate_website": "https://forton.optima-24.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "16",
+      "name": "АО «ТЕХПРОМАТОМ»",
+      "source_address": "101000, Москва, Пресненская набережная, 12",
+      "source_phone": "+7 (495) 221 51 13",
+      "source_emails": [],
+      "source_website": "https://techpromatom.tilda.ws/",
+      "candidate_website": "https://techpromatom.tilda.ws/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "17",
+      "name": "ООО «Ленэлектромонтаж»",
+      "source_address": "108811, Москва, км 22-й (Киевское ш.), д. 4, стр. 1, блок А",
+      "source_phone": "8-499-684-00-16",
+      "source_emails": [],
+      "source_website": "https://lem-ltd.ru/",
+      "candidate_website": "https://lem-ltd.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "18",
+      "name": "ООО «СТК»",
+      "source_address": "634067, Томск, пр-т Комсомольский, 62, стр. 2",
+      "source_phone": "+7 (3822) 905-610",
+      "source_emails": [],
+      "source_website": "https://stc-tomsk.ru/",
+      "candidate_website": "https://stc-tomsk.ru/",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "19",
+      "name": "ЭНЕРГИЯ РК",
+      "source_address": "Казахстан, 050060, Алматы, ул. 20-линии, 39, офис 310А",
+      "source_phone": "+7 (727) 246-04-20",
+      "source_emails": [
+        "info@energy-rk.kz"
+      ],
+      "source_website": "http://energy-rk.kz",
+      "candidate_website": "http://energy-rk.kz",
+      "verification": "published by MДИС; not independently verified as current"
+    },
+    {
+      "id": "20",
+      "name": "Алси Азия Пейдж",
+      "source_address": "Казахстан, 050051, Алматы, ул. Жандосова, дом 34 А",
+      "source_phone": "+7 (727) 297-11-97",
+      "source_emails": [
+        "sales@radio.com.kz"
+      ],
+      "source_website": "http://www.radio.com.kz",
+      "candidate_website": "https://www.radio.com.kz/",
+      "verification": "published by MДИС; not independently verified as current"
+    }
+  ],
+  "technology_documents": [
+    {
+      "id": "astra-mdis",
+      "name": "Астра — авторизованный партнёр ООО «МДИС»",
+      "thumbnail": "https://mdis.ru/upload/resize_cache/iblock/fea/230_325_1/5r0sw4gu7zsxdq41x58a3b6w3ra9ufq0.jpg",
+      "note": "source image: validity until 31.12.2026; source alt mentions 2027, discrepancy must not be silently resolved"
+    },
+    {
+      "id": "astra-md",
+      "name": "Астра — авторизованный партнёр ООО «МД Информационные Системы»",
+      "thumbnail": "https://mdis.ru/upload/resize_cache/iblock/330/230_325_1/z3gd04zo6znes9enov7cw4n0b9i7fyp2.jpg",
+      "note": "source image: validity until 31.12.2026; source alt mentions 2027"
+    },
+    {
+      "id": "evraas",
+      "name": "Свидетельство ЕВРААС",
+      "thumbnail": "https://mdis.ru/upload/resize_cache/iblock/04c/230_326_1/04cfd552f64034de7a7763963d8ab4a9.jpg",
+      "note": "membership certificate, no current-status inference"
+    },
+    {
+      "id": "unify",
+      "name": "Atos Unify — Advanced Technology Partner",
+      "thumbnail": "https://mdis.ru/upload/resize_cache/iblock/016/230_325_1/016481f6a22c60b764219614912a84ed.jpg",
+      "note": "historical certificate; source image validity ends March 2023; do not present as current"
+    }
+  ],
+  "microsoft": {
+    "source_claim": "Silver partner, Application Development",
+    "status": "historical program designation; current partner status not verified; owner decision pending"
+  }
+}
