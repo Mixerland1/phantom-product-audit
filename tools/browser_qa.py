@@ -739,7 +739,7 @@ def inspect_nav(page, filename: str, width: int):
     if filename == "modernization.html":
         require(page.locator("#software .mod-versions").count() == 0, "Owner removed version-specific installation details from modernization")
         require("техническую поддержку" in page.locator("#software").inner_text(), "Software update support route must remain")
-        require("регулярно выпускает новые версии" in page.locator("#software p").inner_text(), "Mention regular software releases as requested by owner")
+        require("регулярно выпускаем новые версии" in page.locator("#software p").inner_text().lower(), "Mention regular software releases as requested by owner")
         require(page.locator("#boards p").inner_text().startswith("Адаптируем"), "Avoid repeating the equipment expansion heading in the body")
         require(page.locator("#minimal-parts-note").inner_text().strip().endswith("Комплектующие оплачивает заказчик"), "Minimum contract excludes customer-paid parts")
         require(page.locator('a[href="#minimal-parts-note"]').count() == 1, "Minimum contract footnote must have one internal reference")
