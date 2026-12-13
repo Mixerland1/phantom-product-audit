@@ -12,16 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - id: astra-mdis
-            file: 5r0sw4gu7zsxdq41x58a3b6w3ra9ufq0.jpg
-          - id: astra-md
-            file: z3gd04zo6znes9enov7cw4n0b9i7fyp2.jpg
           - id: evraas
             file: 04cfd552f64034de7a7763963d8ab4a9.jpg
-          - id: unify
-            file: 016481f6a22c60b764219614912a84ed.jpg
-          - id: microsoft
-            file: microsoft.png
     steps:
       - run: python -m pip install pillow beautifulsoup4
       - name: Fetch source document
@@ -61,8 +53,8 @@ jobs:
           if len(raw)<=145000:
               b=raw; ext={'JPEG':'jpg','PNG':'png','WEBP':'webp'}[im.format]; mode='original'
           else:
-              im=im.convert('RGB'); im.thumbnail((1400,1600)); out=io.BytesIO()
-              for quality in (90,85,80,74,68):
+              im=im.convert('RGB'); im.thumbnail((1000,1400)); out=io.BytesIO()
+              for quality in (90,85,80,74,68,60,52,45,38):
                   out=io.BytesIO(); im.save(out,format='JPEG',quality=quality,optimize=True)
                   if len(out.getvalue())<=145000: break
               b=out.getvalue(); ext='jpg'; mode='display-copy'
