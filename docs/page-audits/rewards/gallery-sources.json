@@ -1,44 +1,74 @@
 {
   "source": "https://mdis.ru/about/rewards/",
   "revision": "6e8ed56a268c267b4cfd0a3dd0760166264d903e",
-  "note": "The five existing local original PDFs were SHA-256 verified against the corresponding source PDFs in certificates/gallery-sources.json. Reuse those already manually cropped images, with no duplication or document content edits.",
+  "note": "The five existing local original PDFs were SHA-256 verified against the corresponding source PDFs in certificates/gallery-sources.json. Reuse those already manually cropped images, with no duplication or document content edits. Three diplomas received a second visually reviewed crop; both galleries share the same new files. Original PDFs and previous renders remain intact.",
   "documents": [
     {
       "id": "diploma-1",
-      "title": "«Информационные технологии»",
+      "title": "Информационные технологии",
       "original_pdf": "assets/awards/award-2002-information-technology.pdf",
       "original_sha256": "a31bf751d707c8d08f25a1970d1747e8c418c8124988bc21b3a14356089e5cd4",
       "same_source_as": "diplomas-02",
-      "display_file": "assets/certificates/gallery/pages/diplomas-02-01.webp",
+      "display_file": "assets/certificates/gallery/pages/diplomas-02-01-trim-v2.webp",
       "display_dimensions": [
-        1170,
-        1710
+        1040,
+        1490
       ],
-      "display_sha256": "d58b342215d20b03a82e72474938079dd9f33bc80fbca13946f378d2a48a7ca0",
+      "display_sha256": "b447a481593f145fe57c33dd74e08c76afaeebb38f9619cfa85611af8ca2ce79",
       "crop_at_1800": [
         80,
         55,
         1250,
         1765
+      ],
+      "previous_display": {
+        "file": "assets/certificates/gallery/pages/diplomas-02-01.webp",
+        "dimensions": [
+          1170,
+          1710
+        ],
+        "sha256": "d58b342215d20b03a82e72474938079dd9f33bc80fbca13946f378d2a48a7ca0"
+      },
+      "display_git_blob": "5081d066786f94a4c988e6ac8f3c9c593d1ce0bb",
+      "additional_crop_in_previous_render": [
+        65,
+        85,
+        1105,
+        1575
       ]
     },
     {
       "id": "diploma-2",
-      "title": "«Связь на море и реке – 2004»",
+      "title": "Связь на море и реке",
       "original_pdf": "assets/awards/award-2004-sea-and-river.pdf",
       "original_sha256": "7f29ea8766842586a6679a9a8654b950a06743dff68a149fc9cf0efc0f48b3a0",
       "same_source_as": "diplomas-01",
-      "display_file": "assets/certificates/gallery/pages/diplomas-01-01.webp",
+      "display_file": "assets/certificates/gallery/pages/diplomas-01-01-trim-v2.webp",
       "display_dimensions": [
-        1185,
-        1765
+        1130,
+        1675
       ],
-      "display_sha256": "f34f5f1b40cf59eadefd8cb75e8be108eb2ade07cad88a433d891569d1c327a9",
+      "display_sha256": "d44fe6c355d2d20041327a415e48523551434e5a10ead64725fa60a774038615",
       "crop_at_1800": [
         90,
         15,
         1275,
         1780
+      ],
+      "previous_display": {
+        "file": "assets/certificates/gallery/pages/diplomas-01-01.webp",
+        "dimensions": [
+          1185,
+          1765
+        ],
+        "sha256": "f34f5f1b40cf59eadefd8cb75e8be108eb2ade07cad88a433d891569d1c327a9"
+      },
+      "display_git_blob": "e569f2638eed8840b31df312db2697370afcd055",
+      "additional_crop_in_previous_render": [
+        25,
+        35,
+        1155,
+        1710
       ]
     },
     {
@@ -47,22 +77,37 @@
       "original_pdf": "assets/awards/award-2008-euraas.pdf",
       "original_sha256": "625923e710009fd2632ed73d8737370715e90c43d7a32f1bb357e0cafc860eed",
       "same_source_as": "diplomas-05",
-      "display_file": "assets/certificates/gallery/pages/diplomas-05-01.webp",
+      "display_file": "assets/certificates/gallery/pages/diplomas-05-01-trim-v2.webp",
       "display_dimensions": [
-        1128,
-        1600
+        1067,
+        1543
       ],
-      "display_sha256": "0028e08d2e39af30bced2944be5b0cb035f9cfd067327102c719d9957beac53a",
+      "display_sha256": "6bc86500c05022fc678fc08b40f7619de385da12d86ddf4c47ce3e90c48f8c94",
       "crop_at_1800": [
         16,
         8,
         1274,
         1792
+      ],
+      "previous_display": {
+        "file": "assets/certificates/gallery/pages/diplomas-05-01.webp",
+        "dimensions": [
+          1128,
+          1600
+        ],
+        "sha256": "0028e08d2e39af30bced2944be5b0cb035f9cfd067327102c719d9957beac53a"
+      },
+      "display_git_blob": "1f89bd622e6ebf1762867323cf0ea6575672a3b7",
+      "additional_crop_in_previous_render": [
+        35,
+        32,
+        1102,
+        1575
       ]
     },
     {
       "id": "diploma-4",
-      "title": "«Трансроссия»",
+      "title": "Трансроссия",
       "original_pdf": "assets/awards/award-2008-transrussia.pdf",
       "original_sha256": "652e120f252ad88100d2f5e6dba5902b900007b26eb10ab38cca1c80ab02777d",
       "same_source_as": "diplomas-04",
@@ -81,7 +126,7 @@
     },
     {
       "id": "diploma-5",
-      "title": "«Информационные технологии в ТЭК»",
+      "title": "Информационные технологии в ТЭК",
       "original_pdf": "assets/awards/award-2011-itenergy.pdf",
       "original_sha256": "f2b0c447d3ca5570a23158c134d71c6c5bc42b16e54586c3b039521ecfaee2ea",
       "same_source_as": "diplomas-03",
