@@ -1,10 +1,10 @@
 {
   "source": "https://mdis.ru/about/partners/",
-  "note": "High resolution images retrieved from actual source URLs. Four certificate display JPEGs are compressed copies; Microsoft is exact source file. Original source URLs, size and hashes retained; no claim that compressed files are byte-identical originals.",
+  "note": "Source MДИС document copies preserved; Microsoft original retained alongside matching higher-resolution generic badge. Source URLs and hashes recorded.",
   "documents": [
     {
       "id": "astra-mdis",
-      "title": "Астра — ООО «МДИС»",
+      "title": "ООО «РусБИТех-Астра»",
       "source_url": "https://mdis.ru/upload/iblock/fea/5r0sw4gu7zsxdq41x58a3b6w3ra9ufq0.jpg",
       "source_dimensions": [
         1241,
@@ -23,7 +23,7 @@
     },
     {
       "id": "astra-md",
-      "title": "Астра — ООО «МД Информационные Системы»",
+      "title": "ООО «РусБИТех-Астра»",
       "source_url": "https://mdis.ru/upload/iblock/330/z3gd04zo6znes9enov7cw4n0b9i7fyp2.jpg",
       "source_dimensions": [
         1241,
@@ -42,7 +42,7 @@
     },
     {
       "id": "evraas",
-      "title": "Свидетельство ЕВРААС",
+      "title": "Ассоциация ЕВРААС",
       "source_url": "https://mdis.ru/upload/iblock/04c/04cfd552f64034de7a7763963d8ab4a9.jpg",
       "source_dimensions": [
         1638,
@@ -61,7 +61,7 @@
     },
     {
       "id": "unify",
-      "title": "Atos Unify — сертификат до марта 2023 г.",
+      "title": "Atos Unify Technology",
       "source_url": "https://mdis.ru/upload/iblock/016/016481f6a22c60b764219614912a84ed.jpg",
       "source_dimensions": [
         1654,
@@ -89,15 +89,25 @@
       ],
       "source_bytes": 5884,
       "source_sha256": "0efbfedd5a126041eea0a320a7d6d0c373a35cd0af5efbdfbeed86cef895e87a",
-      "display_file": "assets/partners/documents/microsoft.png",
+      "display_file": "assets/partners/documents/microsoft-display.png",
       "display_dimensions": [
-        228,
-        173
+        933,
+        586
       ],
-      "display_sha256": "0efbfedd5a126041eea0a320a7d6d0c373a35cd0af5efbdfbeed86cef895e87a",
-      "git_blob": "b2696d125425fb8736b7aa69c0032248dbb900d0",
-      "display_mode": "original",
-      "status_note": "legacy Silver designation retired October 2022"
+      "display_sha256": "80a46c450d8f76da1abea21e33a9814eaa2d7225eb6c16b4a0e4af70d9f64c88",
+      "git_blob": "40f8d19b041597976fa3d7d002482d547c31752c",
+      "display_mode": "matching generic historical badge cropped from higher-resolution third-party source; no company-specific claims from that source",
+      "status_note": "Owner directs restoration of present-tense wording from MДИС source. Microsoft retired legacy competency designations; present company-specific status not independently verified.",
+      "original_local_file": "assets/partners/documents/microsoft.png",
+      "original_git_blob": "b2696d125425fb8736b7aa69c0032248dbb900d0",
+      "original_sha256": "0efbfedd5a126041eea0a320a7d6d0c373a35cd0af5efbdfbeed86cef895e87a",
+      "display_source_url": "https://www.bluefrontier.co.uk/images/news/2017-07-03/microsoft-silver-partner-hero.jpg",
+      "display_source_page": "https://www.bluefrontier.co.uk/latest-news/microsoft-silver-partner",
+      "display_source_sha256": "760080e529df04587502f6277842168ac3c33607435cc3ad2eccfeab352eb235",
+      "display_source_dimensions": [
+        1520,
+        665
+      ]
     }
   ]
 }
