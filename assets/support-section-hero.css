@@ -39,5 +39,6 @@ html[data-theme=dark] .support-art-hero :is(.faq-index,.hero-panel){background:r
 html[data-theme=dark] .support-art-streak{stroke:#b7e5ff;opacity:.85}
 html[data-theme=dark] .support-art-streak.accent{stroke:#ffd5de}
 .support-art-hero[data-art-active] .support-art-streak{animation-play-state:running}
-@keyframes support-art-streak{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+.support-art-streak[data-track-locked]{stroke-dasharray:25 1025;--streak-start:25;--streak-end:-1000}
+@keyframes support-art-streak{from{stroke-dashoffset:var(--streak-start,1000)}to{stroke-dashoffset:var(--streak-end,0)}}
 @media(prefers-reduced-motion:reduce){.support-art-streak{animation:none!important;display:none!important}}

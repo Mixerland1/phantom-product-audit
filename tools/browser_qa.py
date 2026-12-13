@@ -375,6 +375,14 @@ def inspect_nav(page, filename: str, width: int):
         page.wait_for_function("() => document.querySelector('.support-art-tracks')?.getAttribute('data-track-alignment') !== 'pending'")
         require(art.locator(".support-art-tracks").get_attribute("data-track-alignment") == "raster", "Corporate streaks must use pixel-traced original artwork on the HTTP preview")
         require(streaks.evaluate_all("es=>es.every(e=>e.getAttribute('d').split('L').length>30)"), "Corporate tracks must be densely sampled, not shortcut curves")
+        locked = art.locator("svg .support-art-streak[data-track-locked]")
+        require(locked.count() == 3, "Upper red and both phases of the continuous right track must be locked")
+        require(locked.evaluate_all("""es=>es.every(e=>{
+          const p=e.getAttribute('d').match(/(?:M|L)[0-9.]+ [0-9.]+/g).map(s=>s.slice(1).split(' ').map(Number));
+          return p.length>100&&p.every((q,i)=>i===0||(q[0]>p[i-1][0]&&Math.hypot(q[0]-p[i-1][0],q[1]-p[i-1][1])<2.53));
+        })"""), "Locked streak paths must be monotone and continuous, without branch jumps")
+        require(art.locator('[data-track-id="right-continuous-a"]').get_attribute("d") == art.locator('[data-track-id="right-continuous-b"]').get_attribute("d"), "Right red-white-red line must not have a gap between phases")
+        require(locked.evaluate_all("es=>es.every(e=>getComputedStyle(e).getPropertyValue('--streak-start').trim()==='25'&&getComputedStyle(e).getPropertyValue('--streak-end').trim()==='-1000')"), "Locked tracks must traverse the whole line without mid-route wrap")
         require(streaks.evaluate_all("es=>es.every(e=>e.getTotalLength()>0&&e.getAttribute('pathLength')==='1000')"), "Corporate streak geometry must be valid")
         require(streaks.evaluate_all("es=>es.every(e=>matchMedia('(prefers-reduced-motion: reduce)').matches?getComputedStyle(e).animationName==='none':getComputedStyle(e).animationName==='support-art-streak')"), "Track animation must honor reduced motion")
     if filename != "migration-progress.html":
