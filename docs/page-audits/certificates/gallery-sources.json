@@ -1,7 +1,7 @@
 {
   "source": "Existing approved certificates.html PDF links on mdis.ru",
   "source_revision": "9d067845a96462ab3ca62e44a4ca605a5f71465f",
-  "note": "All source PDF hashes verified before rendering. All 31 pages stored locally; original PDF links retained for fallback. Digital registry extract preserves page geometry; scanned margins trimmed conservatively, with reviewed manual crop rectangles for seven scans. No rewriting of document content, stamps or colors. Three diploma covers received the same second visually reviewed crop as the awards page. Original page files and PDFs preserved.",
+  "note": "All source PDF hashes verified before rendering. All 31 pages stored locally; original PDF links retained for fallback. Digital registry extract preserves page geometry; scanned margins trimmed conservatively, with reviewed manual crop rectangles for seven scans. No rewriting of document content, stamps or colors. Three diploma covers received the same second visually reviewed crop as the awards page. Original page files and PDFs preserved. 2026-12-13: restored five first-page displays from retained, visually inspected prior covers without recompression; first EVM paper has a reversible display-only highlight color correction. Original source URLs, previous renders and all subsequent pages retained.",
   "documents": [
     {
       "id": "certificates-01",
@@ -134,14 +134,14 @@
       "source_pages": 3,
       "source_bytes": 5991853,
       "source_sha256": "c778db6fb4d6faa66301f68453bf8212e5228e37e86daf3adb62778b9b74bbb8",
-      "display_file": "assets/certificates/gallery/pages/certificates-03-01.webp",
+      "display_file": "assets/certificates/gallery/pages/certificates-03-01-full-v3.webp",
       "display_dimensions": [
-        1128,
-        1600
+        1273,
+        1800
       ],
-      "display_bytes": 116056,
-      "display_sha256": "81051925ed12a66966ac94b258db6dfe9f1b80cdfe3d97ca3ecce02b2ef71d24",
-      "git_blob": "66ebf1ffe93c2741a708a38552fda69618481a23",
+      "display_bytes": 136146,
+      "display_sha256": "07718f653b573cc0a408874d0e07b2b70aa2d12ab4363bcf1b857cfc018b25eb",
+      "git_blob": "5fbff9e6dfb1a31284a275efd0f5f4918667924e",
       "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/b9f/b9ff3efe9e2e586ee2a742af52320d48.pdf",
       "title": "Сертификат ГОСТ Р ИСО 9001-2015",
@@ -158,20 +158,32 @@
       "pages": [
         {
           "page": 1,
-          "file": "assets/certificates/gallery/pages/certificates-03-01.webp",
+          "file": "assets/certificates/gallery/pages/certificates-03-01-full-v3.webp",
           "dimensions": [
-            1128,
-            1600
+            1273,
+            1800
           ],
-          "bytes": 116056,
-          "sha256": "81051925ed12a66966ac94b258db6dfe9f1b80cdfe3d97ca3ecce02b2ef71d24",
-          "git_blob": "66ebf1ffe93c2741a708a38552fda69618481a23",
-          "crop_at_1800": [
-            12,
-            10,
-            1261,
-            1781
-          ]
+          "bytes": 136146,
+          "sha256": "07718f653b573cc0a408874d0e07b2b70aa2d12ab4363bcf1b857cfc018b25eb",
+          "git_blob": "5fbff9e6dfb1a31284a275efd0f5f4918667924e",
+          "restored_from": "assets/certificates/gallery/certificates-03.webp",
+          "previous_render": {
+            "page": 1,
+            "file": "assets/certificates/gallery/pages/certificates-03-01.webp",
+            "dimensions": [
+              1128,
+              1600
+            ],
+            "bytes": 116056,
+            "sha256": "81051925ed12a66966ac94b258db6dfe9f1b80cdfe3d97ca3ecce02b2ef71d24",
+            "git_blob": "66ebf1ffe93c2741a708a38552fda69618481a23",
+            "crop_at_1800": [
+              12,
+              10,
+              1261,
+              1781
+            ]
+          }
         },
         {
           "page": 2,
@@ -476,21 +488,22 @@
             1788
           ]
         }
-      ]
+      ],
+      "display_adjustment": "Page-only SVG highlight white-balance filter, in thumbnail and viewer; file and source PDF unchanged."
     },
     {
       "id": "software-registration-02",
       "source_pages": 1,
       "source_bytes": 1186247,
       "source_sha256": "4e698d0a730fbeba0d5d25653936cd278cdf0d771343da94b64e8c0ea65e30a2",
-      "display_file": "assets/certificates/gallery/pages/software-registration-02-01.webp",
+      "display_file": "assets/certificates/gallery/pages/software-registration-02-01-full-v3.webp",
       "display_dimensions": [
-        801,
+        849,
         1200
       ],
-      "display_bytes": 107870,
-      "display_sha256": "75ab311093af26b900e6d7830e6ff96635a303d18b6730e25cb961e968e69703",
-      "git_blob": "34edac68242f44caf47007d1a82f1a8b18a29ae6",
+      "display_bytes": 140546,
+      "display_sha256": "d0bbf2f73fcaef16935aa5dd5e2e355ff3592d25ee429e42c7c7a1bc8da162b2",
+      "git_blob": "fcca356917221acc7290cbaeae51a236742a00f4",
       "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/592/59268aa0052ed61e5cc370b940282a69.pdf",
       "title": "Свидетельство о государственной регистрации программы для ЭВМ ФАНТОМ",
@@ -507,20 +520,32 @@
       "pages": [
         {
           "page": 1,
-          "file": "assets/certificates/gallery/pages/software-registration-02-01.webp",
+          "file": "assets/certificates/gallery/pages/software-registration-02-01-full-v3.webp",
           "dimensions": [
-            801,
+            849,
             1200
           ],
-          "bytes": 107870,
-          "sha256": "75ab311093af26b900e6d7830e6ff96635a303d18b6730e25cb961e968e69703",
-          "git_blob": "34edac68242f44caf47007d1a82f1a8b18a29ae6",
-          "crop_at_1800": [
-            90,
-            72,
-            1192,
-            1722
-          ]
+          "bytes": 140546,
+          "sha256": "d0bbf2f73fcaef16935aa5dd5e2e355ff3592d25ee429e42c7c7a1bc8da162b2",
+          "git_blob": "fcca356917221acc7290cbaeae51a236742a00f4",
+          "restored_from": "assets/certificates/gallery/software-registration-02.webp",
+          "previous_render": {
+            "page": 1,
+            "file": "assets/certificates/gallery/pages/software-registration-02-01.webp",
+            "dimensions": [
+              801,
+              1200
+            ],
+            "bytes": 107870,
+            "sha256": "75ab311093af26b900e6d7830e6ff96635a303d18b6730e25cb961e968e69703",
+            "git_blob": "34edac68242f44caf47007d1a82f1a8b18a29ae6",
+            "crop_at_1800": [
+              90,
+              72,
+              1192,
+              1722
+            ]
+          }
         }
       ]
     },
@@ -529,14 +554,14 @@
       "source_pages": 1,
       "source_bytes": 2189456,
       "source_sha256": "ac2ad47fa9104c08cc87e784b457f500e5cd3544406fc0f628762e7a2a0af8f0",
-      "display_file": "assets/certificates/gallery/pages/software-registration-03-01.webp",
+      "display_file": "assets/certificates/gallery/pages/software-registration-03-01-full-v3.webp",
       "display_dimensions": [
-        926,
+        982,
         1400
       ],
-      "display_bytes": 112640,
-      "display_sha256": "a1c4bc4f3c857d1edf00a9aef69c04e448d4150379b141d6c2ce599bde539fab",
-      "git_blob": "c874ea2c2ef9c45bd0b0c9b73ed9cc348df4a9fa",
+      "display_bytes": 133984,
+      "display_sha256": "453fe8b580e503b7daacb62a419f9dc86cfe126ed13fdeae7019ca56e7e6db4d",
+      "git_blob": "1ebce595cf5b47b51ffdbd4e3665e918386771bd",
       "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/bfc/bfc30a88e75d6246b82c462189c2a899.pdf",
       "title": "Свидетельство о государственной регистрации программы для ЭВМ ФАНТОМ",
@@ -553,20 +578,32 @@
       "pages": [
         {
           "page": 1,
-          "file": "assets/certificates/gallery/pages/software-registration-03-01.webp",
+          "file": "assets/certificates/gallery/pages/software-registration-03-01-full-v3.webp",
           "dimensions": [
-            926,
+            982,
             1400
           ],
-          "bytes": 112640,
-          "sha256": "a1c4bc4f3c857d1edf00a9aef69c04e448d4150379b141d6c2ce599bde539fab",
-          "git_blob": "c874ea2c2ef9c45bd0b0c9b73ed9cc348df4a9fa",
-          "crop_at_1800": [
-            80,
-            13,
-            1221,
-            1738
-          ]
+          "bytes": 133984,
+          "sha256": "453fe8b580e503b7daacb62a419f9dc86cfe126ed13fdeae7019ca56e7e6db4d",
+          "git_blob": "1ebce595cf5b47b51ffdbd4e3665e918386771bd",
+          "restored_from": "assets/certificates/gallery/software-registration-03.webp",
+          "previous_render": {
+            "page": 1,
+            "file": "assets/certificates/gallery/pages/software-registration-03-01.webp",
+            "dimensions": [
+              926,
+              1400
+            ],
+            "bytes": 112640,
+            "sha256": "a1c4bc4f3c857d1edf00a9aef69c04e448d4150379b141d6c2ce599bde539fab",
+            "git_blob": "c874ea2c2ef9c45bd0b0c9b73ed9cc348df4a9fa",
+            "crop_at_1800": [
+              80,
+              13,
+              1221,
+              1738
+            ]
+          }
         }
       ]
     },
@@ -575,14 +612,14 @@
       "source_pages": 4,
       "source_bytes": 1350020,
       "source_sha256": "a3c62858977a5d48290d69f45a371dbe42cf90994b2440d6dddd1db2afb0a6fd",
-      "display_file": "assets/certificates/gallery/pages/licenses-01-01.webp",
+      "display_file": "assets/certificates/gallery/pages/licenses-01-01-full-v3.webp",
       "display_dimensions": [
-        985,
+        982,
         1400
       ],
-      "display_bytes": 137330,
-      "display_sha256": "404ed4cd6de4fa6cf2a0c46d168118d56d32325d37ee178889b761f6923521c3",
-      "git_blob": "183b544ad51dc266f92ce4ed23e3ac2c1622eafe",
+      "display_bytes": 125802,
+      "display_sha256": "dd77085c6bf8ddb6253b68d12949f6d8ca76ca8295a127e3e0a567e864c3a6d5",
+      "git_blob": "99aacfc4c8b8ab04ac93d21543ed492824b14948",
       "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/99e/99ea840402b07382543d836c3952e4c0.pdf",
       "title": "Изготовление оборудования для ядерных установок",
@@ -599,20 +636,32 @@
       "pages": [
         {
           "page": 1,
-          "file": "assets/certificates/gallery/pages/licenses-01-01.webp",
+          "file": "assets/certificates/gallery/pages/licenses-01-01-full-v3.webp",
           "dimensions": [
-            985,
+            982,
             1400
           ],
-          "bytes": 137330,
-          "sha256": "404ed4cd6de4fa6cf2a0c46d168118d56d32325d37ee178889b761f6923521c3",
-          "git_blob": "183b544ad51dc266f92ce4ed23e3ac2c1622eafe",
-          "crop_at_1800": [
-            0,
-            8,
-            1259,
-            1797
-          ]
+          "bytes": 125802,
+          "sha256": "dd77085c6bf8ddb6253b68d12949f6d8ca76ca8295a127e3e0a567e864c3a6d5",
+          "git_blob": "99aacfc4c8b8ab04ac93d21543ed492824b14948",
+          "restored_from": "assets/certificates/gallery/licenses-01.webp",
+          "previous_render": {
+            "page": 1,
+            "file": "assets/certificates/gallery/pages/licenses-01-01.webp",
+            "dimensions": [
+              985,
+              1400
+            ],
+            "bytes": 137330,
+            "sha256": "404ed4cd6de4fa6cf2a0c46d168118d56d32325d37ee178889b761f6923521c3",
+            "git_blob": "183b544ad51dc266f92ce4ed23e3ac2c1622eafe",
+            "crop_at_1800": [
+              0,
+              8,
+              1259,
+              1797
+            ]
+          }
         },
         {
           "page": 2,
@@ -672,14 +721,14 @@
       "source_pages": 4,
       "source_bytes": 1361953,
       "source_sha256": "21defebabcea29193c56cb60d92c82cfd91640d90b6458cea2fb2494d0034196",
-      "display_file": "assets/certificates/gallery/pages/licenses-02-01.webp",
+      "display_file": "assets/certificates/gallery/pages/licenses-02-01-full-v3.webp",
       "display_dimensions": [
-        846,
-        1200
+        984,
+        1400
       ],
-      "display_bytes": 107292,
-      "display_sha256": "054238b294657da0af38bd22ac190c96f5c5842090b29fa283e27a1d73335c7a",
-      "git_blob": "6fe831963086784a784e54c76322bb3625bb84b0",
+      "display_bytes": 143744,
+      "display_sha256": "2e8548780eb405eebb2df8ced79db7dbb1b4bd397d578274dd3edb825659875b",
+      "git_blob": "6b77b42b4350a93e3c62a2cfd49febfbe5e54997",
       "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/a39/a39e6ca9f46f2d8b70fa67f1df0c30e0.pdf",
       "title": "Конструирование оборудования для ядерных установок",
@@ -696,20 +745,32 @@
       "pages": [
         {
           "page": 1,
-          "file": "assets/certificates/gallery/pages/licenses-02-01.webp",
+          "file": "assets/certificates/gallery/pages/licenses-02-01-full-v3.webp",
           "dimensions": [
-            846,
-            1200
+            984,
+            1400
           ],
-          "bytes": 107292,
-          "sha256": "054238b294657da0af38bd22ac190c96f5c5842090b29fa283e27a1d73335c7a",
-          "git_blob": "6fe831963086784a784e54c76322bb3625bb84b0",
-          "crop_at_1800": [
-            0,
-            13,
-            1259,
-            1799
-          ]
+          "bytes": 143744,
+          "sha256": "2e8548780eb405eebb2df8ced79db7dbb1b4bd397d578274dd3edb825659875b",
+          "git_blob": "6b77b42b4350a93e3c62a2cfd49febfbe5e54997",
+          "restored_from": "assets/certificates/gallery/licenses-02.webp",
+          "previous_render": {
+            "page": 1,
+            "file": "assets/certificates/gallery/pages/licenses-02-01.webp",
+            "dimensions": [
+              846,
+              1200
+            ],
+            "bytes": 107292,
+            "sha256": "054238b294657da0af38bd22ac190c96f5c5842090b29fa283e27a1d73335c7a",
+            "git_blob": "6fe831963086784a784e54c76322bb3625bb84b0",
+            "crop_at_1800": [
+              0,
+              13,
+              1259,
+              1799
+            ]
+          }
         },
         {
           "page": 2,
@@ -947,7 +1008,7 @@
       "git_blob": "ed002ae547ec3493e62455d05878868927fcce1e",
       "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/dbc/dbca74aa76d559bde0e9a9a8cdf137b8.pdf",
-      "title": "Трансроссия",
+      "title": "TransRussia",
       "mode": "in-page-fullscreen-all-pages",
       "previous_cover": {
         "file": "assets/certificates/gallery/diplomas-04.webp",
