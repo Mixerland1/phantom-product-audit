@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Separated client catalogue and all original letter galleries."""
-import hashlib,json,threading,functools
+import hashlib,json,threading,functools,re
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -87,8 +87,12 @@ try:
             assert page.locator(".review-caption time").count()==0
             assert page.locator(".review-section-head > h2.section-heading").count()==2
             assert page.locator(".review-caption h3").count()==42
+            visible_titles=page.locator('main h1,main h2,main h3').all_text_contents()
+            assert all('—' not in t and 'имени П. С. Непорожнего' not in t for t in visible_titles)
+            assert not any(re.search(r'(?iu)(?:^|[\s«„(])(?:и|в|с|к|о|у|а|об|во|со|ко|на|по|за|из|от|до|без|для|при|под|над|про|вне) ',t) for t in visible_titles),visible_titles
+            assert all(not t.endswith('.') for t in visible_titles)
             actual_titles=page.locator(".review-card").evaluate_all("""es=>es.map(e=>({id:e.id,title:e.querySelector("h3").textContent,path:e.querySelector("a").getAttribute("href"),label:e.querySelector("a").getAttribute("aria-label"),alt:e.querySelector("img").alt}))""")
-            assert actual_titles==[{"id":c["id"],"title":c["title"],"path":c["path"],"label":"Открыть письмо — "+c["title"],"alt":"Письмо — "+c["title"]} for c in review_titles]
+            assert actual_titles==[{"id":c["id"],"title":c["title"],"path":c["path"],"label":"Открыть письмо – "+c["title"],"alt":"Письмо – "+c["title"]} for c in review_titles]
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             viewer=page.locator(".client-viewer")
             assert viewer.locator("img").count()==0
@@ -108,6 +112,9 @@ try:
                 assert abs(geometry["w"]-geometry["iw"])<1 and abs(geometry["h"]-geometry["ih"])<1,geometry
                 assert abs(geometry["iw"]/geometry["ih"]-geometry["ratio"])<0.03,geometry
                 assert geometry["pad"]==["0px","0px"] and geometry["bg"]=="rgba(0, 0, 0, 0)"
+            heights=letters.evaluate_all('es=>es.map(e=>e.getBoundingClientRect().height)')
+            assert max(heights)-min(heights)<1,heights
+            assert page.locator('.review-grid').evaluate_all('es=>es.every(e=>{const s=getComputedStyle(e);return parseFloat(s.rowGap)<=2*parseFloat(s.columnGap)||innerWidth<=650})')
             grid=page.locator("#letters .review-card")
             pos=grid.evaluate_all("es=>es.map(e=>({x:e.getBoundingClientRect().x,y:e.getBoundingClientRect().y}))")
             columns=3 if width>1080 else 2 if width>650 else 1
@@ -135,8 +142,8 @@ try:
                 boxes=letter_boxes(row_letters)
                 if columns>1:
                     scale=boxes[active_index]["width"]/base_boxes[active_index]["width"]
-                    previous={768:[1.185,1.201],1024:[1.135,1.151],1440:[1.172,1.188,1.222]}[width][active_index]
-                    assert 1+1.5*(previous-1)-0.005<=scale<=1.365,(width,active_index,scale,previous)
+                    previous={768:[1.298,1.315],1024:[1.218,1.234],1440:[1.277,1.294,1.331]}[width][active_index]
+                    assert 1+1.3*(previous-1)-0.005<=scale<=1.473,(width,active_index,scale,previous)
                     assert page.locator('.review-card[data-review-hover="active"]').count()==1
                     assert page.locator('.review-card[data-review-hover="neighbor"]').count()==columns-1
                     for i,b in enumerate(boxes):
@@ -149,7 +156,9 @@ try:
                     if active_index==columns-1:assert center(boxes[-1])<center(base_boxes[-1])-1
                     following=page.locator("#letters .review-card").nth(columns).bounding_box()
                     assert max(b["y"]+b["height"] for b in boxes)<=following["y"]-17
-                    assert row_layout()==layout,"Hover must not reflow the gallery"
+                    during=row_layout()
+                    assert all(a[:3]==b[:3] for a,b in zip(during[:columns],layout[:columns])),"Active row must stay anchored"
+                    assert all(a[0]==b[0] and a[2]==b[2] for a,b in zip(during,layout)),"Column layout must not change"
                     assert active_letter.evaluate("el=>getComputedStyle(el).outlineStyle==='none'")
                     assert active_letter.evaluate("el=>getComputedStyle(el).cursor==='zoom-in'")
                     if width==1440:page.screenshot(path=str(OUT/f"reviews-hover-{active_index+1}-{width}-{theme}.png"))
@@ -166,6 +175,7 @@ try:
                 page.wait_for_timeout(330)
                 assert page.locator(".review-card[data-review-hover]").count()==0
                 assert abs(active_letter.bounding_box()["width"]-base_boxes[active_index]["width"])<1
+                assert row_layout()==layout,"Grid must return to the compact baseline"
             first=letters.first
             page.emulate_media(reduced_motion="reduce")
             first.hover()

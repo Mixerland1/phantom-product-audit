@@ -8,7 +8,7 @@
       "id": "letter-centre",
       "path": "assets/reviews/mes-centre-2024.png",
       "previous": "МЭС Центра",
-      "title": "Россети — МЭС Центра",
+      "title": "Россети – МЭС Центра",
       "evidence": "Бланк: Филиал ПАО «Россети» — Магистральные электрические сети Центра; знак «Россети МЭС Центра».",
       "verification": "visually-inspected-exact-scan"
     },
@@ -16,7 +16,7 @@
       "id": "letter-south",
       "path": "assets/reviews/mes-south-2024.png",
       "previous": "МЭС Юга",
-      "title": "Россети — МЭС Юга",
+      "title": "Россети – МЭС Юга",
       "evidence": "Бланк: Филиал ПАО «Россети» — Магистральные электрические сети Юга.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -24,7 +24,7 @@
       "id": "letter-ural",
       "path": "assets/reviews/mes-ural-2024.png",
       "previous": "МЭС Урала",
-      "title": "Россети — МЭС Урала",
+      "title": "Россети – МЭС Урала",
       "evidence": "Бланк: Филиал ПАО «Россети» — Магистральные электрические сети Урала.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -32,7 +32,7 @@
       "id": "letter-northwest",
       "path": "assets/reviews/mes-northwest-2024.png",
       "previous": "МЭС Северо-Запада",
-      "title": "Россети — МЭС Северо-Запада",
+      "title": "Россети – МЭС Северо-Запада",
       "evidence": "Бланк: Филиал ПАО «Россети» — Магистральные электрические сети Северо-Запада.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -40,7 +40,7 @@
       "id": "letter-siberia",
       "path": "assets/reviews/mes-siberia-2024.png",
       "previous": "МЭС Сибири",
-      "title": "Россети — МЭС Сибири",
+      "title": "Россети – МЭС Сибири",
       "evidence": "Знак «Россети МЭС Сибири»; бланк: филиал ПАО «Федеральная сетевая компания — Россети» — Магистральные электрические сети Сибири. Краткое наименование по знаку.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -48,7 +48,7 @@
       "id": "letter-volga",
       "path": "assets/reviews/mes-volga-2024.png",
       "previous": "МЭС Волги",
-      "title": "Россети — МЭС Волги",
+      "title": "Россети – МЭС Волги",
       "evidence": "Бланк: Филиал ПАО «Россети» — Магистральные электрические сети Волги.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -64,7 +64,7 @@
       "id": "review-client-03",
       "path": "assets/clients/03/detail-assets/335ff8c20f764a6ea11a.jpg",
       "previous": "Саяно-Шушенская ГЭС",
-      "title": "ПАО «РусГидро» — Саяно-Шушенская ГЭС имени П. С. Непорожнего",
+      "title": "ПАО «РусГидро» – Саяно-Шушенская ГЭС",
       "evidence": "Бланк и текст: филиал ПАО «РусГидро» — «Саяно-Шушенская ГЭС имени П. С. Непорожнего».",
       "verification": "visually-inspected-exact-scan"
     },
@@ -104,7 +104,7 @@
       "id": "review-client-09",
       "path": "assets/clients/09/detail-assets/787f4efec251e9892ff5.png",
       "previous": "ФСК Центр",
-      "title": "ПАО «ФСК ЕЭС» — МЭС Центра",
+      "title": "ПАО «ФСК ЕЭС» – МЭС Центра",
       "evidence": "Бланк: Магистральные электрические сети Центра — филиал ПАО «ФСК ЕЭС».",
       "verification": "visually-inspected-exact-scan"
     },
@@ -112,7 +112,7 @@
       "id": "review-client-10",
       "path": "assets/clients/10/detail-assets/21c9034670d6fa3c6a8d.png",
       "previous": "МЭС Сибири",
-      "title": "ПАО «ФСК ЕЭС» — МЭС Сибири",
+      "title": "ПАО «ФСК ЕЭС» – МЭС Сибири",
       "evidence": "Бланк: Магистральные электрические сети Сибири — филиал ПАО «ФСК ЕЭС».",
       "verification": "visually-inspected-exact-scan"
     },
@@ -120,7 +120,7 @@
       "id": "review-client-11",
       "path": "assets/clients/11/detail-assets/fe42faeab2736202e92f.png",
       "previous": "Россети",
-      "title": "Россети ФСК ЕЭС — МЭС Северо-Запада",
+      "title": "Россети ФСК ЕЭС – МЭС Северо-Запада",
       "evidence": "Знак «Россети ФСК ЕЭС МЭС Северо-Запада»; бланк: филиал ПАО «ФСК ЕЭС» — Магистральные электрические сети Северо-Запада.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -128,7 +128,7 @@
       "id": "review-client-11-document-2",
       "path": "assets/clients/11/detail-assets/0560f04510ea30248ae0.png",
       "previous": "Россети",
-      "title": "Россети ФСК ЕЭС — МЭС Центра",
+      "title": "Россети ФСК ЕЭС – МЭС Центра",
       "evidence": "Знак «Россети ФСК ЕЭС МЭС Центра»; бланк: филиал ПАО «ФСК ЕЭС» — Магистральные электрические сети Центра.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -136,7 +136,7 @@
       "id": "review-client-11-document-3",
       "path": "assets/clients/11/detail-assets/f285f7e2d9bc447e294d.png",
       "previous": "Россети",
-      "title": "Россети ФСК ЕЭС — МЭС Сибири",
+      "title": "Россети ФСК ЕЭС – МЭС Сибири",
       "evidence": "Знак «Россети ФСК ЕЭС МЭС Сибири»; бланк: филиал ПАО «ФСК ЕЭС» — Магистральные электрические сети Сибири.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -144,7 +144,7 @@
       "id": "review-client-11-document-4",
       "path": "assets/clients/11/detail-assets/e72192bfb92e506286eb.png",
       "previous": "Россети",
-      "title": "Россети ФСК ЕЭС — МЭС Юга",
+      "title": "Россети ФСК ЕЭС – МЭС Юга",
       "evidence": "Знак «Россети ФСК ЕЭС МЭС Юга»; бланк: филиал ПАО «ФСК ЕЭС» — Магистральные электрические сети Юга. Дата исходящего письма в бланке не заполнена.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -152,7 +152,7 @@
       "id": "review-client-11-document-5",
       "path": "assets/clients/11/detail-assets/7e631bb04e6365f8f7fb.png",
       "previous": "Россети",
-      "title": "ПАО «МРСК Центра» — «Костромаэнерго»",
+      "title": "ПАО «МРСК Центра» – «Костромаэнерго»",
       "evidence": "Бланк: Филиал ПАО «МРСК Центра» — «Костромаэнерго». Не МЭС Центра.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -160,7 +160,7 @@
       "id": "review-client-11-document-6",
       "path": "assets/clients/11/detail-assets/ecc90fed2fb4b60912dc.png",
       "previous": "Россети",
-      "title": "ПАО «МРСК Центра» — «Смоленскэнерго»",
+      "title": "ПАО «МРСК Центра» – «Смоленскэнерго»",
       "evidence": "Бланк и текст: филиал ПАО «МРСК Центра» — «Смоленскэнерго». Не МЭС Центра.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -168,7 +168,7 @@
       "id": "review-client-12",
       "path": "assets/clients/12/detail-assets/8bd48a4ad7cb9e123250.png",
       "previous": "Информтехника",
-      "title": "АО «Информтехника и Промсвязь»",
+      "title": "АО «Информтехника и Промсвязь»",
       "evidence": "Бланк и текст: АО «Информтехника и Промсвязь».",
       "verification": "visually-inspected-exact-scan"
     },
@@ -176,7 +176,7 @@
       "id": "review-client-12-document-2",
       "path": "assets/clients/12/detail-assets/33f73d167dcd4fa4f7d5.png",
       "previous": "Информтехника",
-      "title": "АО «Информтехника и Связь»",
+      "title": "АО «Информтехника и Связь»",
       "evidence": "Бланк и текст: АО «Информтехника и Связь». Джубгинская ТЭС — адресат, не отправитель.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -216,7 +216,7 @@
       "id": "review-client-17",
       "path": "assets/clients/17/detail-assets/3f84811bf8ca60d36f30.png",
       "previous": "ОАО ФСК ЕЭС",
-      "title": "ФСК ЕЭС — МЭС Юга",
+      "title": "ФСК ЕЭС – МЭС Юга",
       "evidence": "Бланк: МЭС Юга, филиал ОАО «ФСК ЕЭС»; текст: филиал ПАО «ФСК ЕЭС» — МЭС Юга. Расхождение в организационно-правовой форме внутри письма; подпись без ОАО/ПАО, филиал подтверждён.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -224,7 +224,7 @@
       "id": "review-client-17-document-2",
       "path": "assets/clients/17/detail-assets/730c0fb17db45bf2251f.jpg",
       "previous": "ОАО ФСК ЕЭС",
-      "title": "ОАО «ФСК ЕЭС» — МЭС Юга",
+      "title": "ОАО «ФСК ЕЭС» – МЭС Юга",
       "evidence": "Бланк: Магистральные электрические сети Юга — филиал ОАО «ФСК ЕЭС»; текст подтверждает МЭС Юга.",
       "verification": "visually-inspected-exact-scan"
     },
@@ -288,7 +288,7 @@
       "id": "review-client-25",
       "path": "assets/clients/25/detail-assets/546ee24d6d7c982c5c8c.jpg",
       "previous": "ГК У-сервис",
-      "title": "ООО «У Сервис +»",
+      "title": "ООО «У Сервис +»",
       "evidence": "Бланк: общество с ограниченной ответственностью «У Сервис +»; подпись и текст: группа компаний «У Сервис +».",
       "verification": "visually-inspected-exact-scan"
     },
@@ -320,7 +320,7 @@
       "id": "review-client-29",
       "path": "assets/clients/29/detail-assets/ba43551c750f0d7914a5.jpg",
       "previous": "AIG",
-      "title": "ЗАО «АИГ страховая и перестраховочная компания»",
+      "title": "ЗАО «АИГ страховая и перестраховочная компания»",
       "evidence": "Бланк, текст и подпись: ЗАО «АИГ страховая и перестраховочная компания».",
       "verification": "visually-inspected-exact-scan"
     },

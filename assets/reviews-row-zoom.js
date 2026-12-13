@@ -1,11 +1,10 @@
-/* Focus a letter by redistributing only its own row; layout and original links stay intact. */
+/* Focus a letter by redistributing its row and reserving vertical space only on hover. Original links stay intact. */
 (() => {
   const media=matchMedia('(min-width:651px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
   const grids=[...document.querySelectorAll('.review-grid')];
   let active=null,row=[],lastX=null,lastY=null;
-  const props=['--review-x','--review-y','--review-scale','--review-caption-x','--review-caption-scale'];
+  const props=['--review-x','--review-y','--review-scale','--review-caption-x','--review-caption-scale','--review-expand'];
   const px=n=>n.toFixed(3)+'px';
-  const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
   function reset(){
     for(const card of row){card.removeAttribute('data-review-hover');for(const p of props)card.style.removeProperty(p);}
     active=null;row=[];
@@ -26,31 +25,26 @@
     const index=cards.indexOf(card),start=Math.floor(index/cols)*cols;
     const items=cards.slice(start,start+cols).map(measure),k=index-start,target=items[k];
     if(items.length<2||items.some(m=>!(m.w>0&&m.h>0&&m.envelope>0)))return;
-    const gridBox=grid.getBoundingClientRect();
-    const previous=cards.slice(Math.max(0,start-cols),start),following=cards.slice(start+cols,start+2*cols);
-    // Keep at least 20px between the active letter/caption and rows above/below.
-    const safeTop=previous.length?Math.max(...previous.map(c=>c.getBoundingClientRect().bottom))+20:gridBox.top;
-    const safeBottom=following.length?Math.min(...following.map(c=>c.getBoundingClientRect().top))-20:gridBox.bottom;
-    const fixedHeight=target.top-target.box.top;
     const otherWidth=items.reduce((sum,m,i)=>sum+(i===k?0:m.envelope),0);
-    const verticalLimit=(safeBottom-safeTop-fixedHeight)/target.h;
-    const horizontalLimit=(target.envelope+otherWidth*.42)/target.w;
-    const scale=Math.min(1.36,verticalLimit,horizontalLimit);
+    // Expand only the active row vertically, keeping compact normal spacing.
+    const horizontalLimit=(target.envelope+otherWidth*.57)/target.w;
+    const scale=Math.min(1.468,horizontalLimit);
     if(!(scale>1.015))return;
     const targetWidth=Math.max(target.w*scale,target.cw);
     const delta=targetWidth-target.envelope,shrink=1-delta/otherWidth;
     // Keep original outer row bounds and all baseline gaps. Edge letters grow inward.
     const gaps=items.slice(1).map((m,i)=>m.left-(items[i].left+items[i].envelope));
-    if(gaps.some(g=>g<0)||shrink<.579)return;
+    if(gaps.some(g=>g<0)||shrink<.429)return;
     const expanded=target.h*(scale-1);
-    const dy=clamp(-expanded/2,safeTop-target.box.top,safeBottom-(target.top+target.h*scale));
+    const dy=0;
     let cursor=items[0].left;
     row=items.map(m=>m.card);active=card;
     items.forEach((m,i)=>{
       const s=i===k?scale:shrink,ew=i===k?targetWidth:m.envelope*s,newCenter=cursor+ew/2,dx=newCenter-m.center;
       m.card.style.setProperty('--review-x',px(dx-(m.w*(s-1))/2));
       m.card.style.setProperty('--review-caption-x',px(dx));
-      m.card.style.setProperty('--review-y',px(i===k?dy:0));
+      m.card.style.setProperty('--review-y',px(dy));
+      m.card.style.setProperty('--review-expand',px(i===k?expanded:0));
       m.card.style.setProperty('--review-scale',s.toFixed(5));
       m.card.style.setProperty('--review-caption-scale',(i===k?1:s).toFixed(5));
       m.card.setAttribute('data-review-hover',i===k?'active':'neighbor');
