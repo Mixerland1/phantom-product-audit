@@ -1,6 +1,6 @@
 {
   "source": "https://mdis.ru/about/partners/",
-  "note": "Source MДИС document copies preserved; Microsoft original retained alongside matching higher-resolution generic badge. Source URLs and hashes recorded.",
+  "note": "Four source certificate display copies and owner-approved Microsoft graphic card. Original MДИС badge and previous higher-resolution badge are preserved.",
   "documents": [
     {
       "id": "astra-mdis",
@@ -81,7 +81,7 @@
     },
     {
       "id": "microsoft",
-      "title": "Application Development",
+      "title": "Silver Microsoft Partner",
       "source_url": "https://mdis.ru/local/templates/main/img/partner/microsoft.png",
       "source_dimensions": [
         228,
@@ -89,15 +89,15 @@
       ],
       "source_bytes": 5884,
       "source_sha256": "0efbfedd5a126041eea0a320a7d6d0c373a35cd0af5efbdfbeed86cef895e87a",
-      "display_file": "assets/partners/documents/microsoft-display.png",
+      "display_file": "assets/partners/documents/microsoft-silver-card.webp",
       "display_dimensions": [
-        933,
-        586
+        720,
+        960
       ],
-      "display_sha256": "80a46c450d8f76da1abea21e33a9814eaa2d7225eb6c16b4a0e4af70d9f64c88",
-      "git_blob": "40f8d19b041597976fa3d7d002482d547c31752c",
-      "display_mode": "matching generic historical badge cropped from higher-resolution third-party source; no company-specific claims from that source",
-      "status_note": "Owner directs restoration of present-tense wording from MДИС source. Microsoft retired legacy competency designations; present company-specific status not independently verified.",
+      "display_sha256": "30755578a546c54743fcfd0f24fa972186a695f23d2bf549d428c761b142c025",
+      "git_blob": "bd490d8b7ecfea62e8dc6b89174114f4f083c804",
+      "display_mode": "Owner-approved generated graphic card, not an original certificate or evidence of current status. Optimized WebP from the approved portrait image (1086×1448).",
+      "status_note": "Original legacy MДИС badge retained. Separate present-tense status claim removed at owner request; no new claim about current partner status.",
       "original_local_file": "assets/partners/documents/microsoft.png",
       "original_git_blob": "b2696d125425fb8736b7aa69c0032248dbb900d0",
       "original_sha256": "0efbfedd5a126041eea0a320a7d6d0c373a35cd0af5efbdfbeed86cef895e87a",
@@ -107,7 +107,11 @@
       "display_source_dimensions": [
         1520,
         665
-      ]
+      ],
+      "previous_display_file": "assets/partners/documents/microsoft-display.png",
+      "previous_display_sha256": "80a46c450d8f76da1abea21e33a9814eaa2d7225eb6c16b4a0e4af70d9f64c88",
+      "previous_display_git_blob": "40f8d19b041597976fa3d7d002482d547c31752c",
+      "approved_design_generation_id": "9c21c676-b781-426d-a28f-0efb426022d1"
     }
   ]
 }
