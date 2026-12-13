@@ -984,9 +984,34 @@ def inspect_nav(page, filename: str, width: int):
                 actual = hashlib.sha256(Path(saved.path()).read_bytes()).hexdigest()
                 require(actual == checksum, f"Requisites PDF checksum mismatch: {href}")
     if filename == "rewards.html":
-        require(page.locator(".rewards-nav").count() == 0, "Obsolete rewards nav remains")
-        require(page.locator('a[href^="assets/awards/"][type="application/pdf"]').count() == 5,
-                "Five local award documents missing")
+        require(page.locator("main > section:not(.hero)").evaluate_all("es=>es.map(e=>e.id)") == ["diplomas"], "Awards must contain only the source award gallery")
+        require(page.locator("main .hero-facts, main .hero-archive, main .hero-links, main .note, main #related, main details, .site-consultation").count() == 0, "Unrelated and redundant awards sections must not return")
+        require(page.locator('a[href^="assets/awards/"][type="application/pdf"]').count() == 5, "Five local award originals must remain available")
+        require(page.locator("#diplomas .review-card").count() == 5 and page.locator("#diplomas .review-letter img").count() == 5, "Five original awards must be displayed as images")
+        require(page.locator("#diplomas .review-letter[target]").count() == 0, "Award documents must not open another tab on normal click")
+        require(page.locator("#diplomas .review-caption").evaluate_all("es=>es.every(e=>e.children.length===1&&e.firstElementChild.tagName==='H3')"), "Only award titles in captions")
+        require(page.locator("#diplomas .review-grid").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length") == (3 if width>1080 else 2 if width>650 else 1), "Award layout must be 3+2 desktop, 2+2+1 tablet, one column mobile")
+        require(page.locator("#diplomas .review-letter img").evaluate_all("async es=>{await Promise.all(es.map(e=>{e.loading='eager';return e.decode()}));const hs=es.map(e=>e.getBoundingClientRect().height);return es.every(e=>e.naturalWidth>0)&&Math.max(...hs)-Math.min(...hs)<2}"), "All cropped awards must load at equal display height")
+        require(page.locator("#diplomas .review-grid").evaluate("g=>{const es=[...g.children].map(e=>e.getBoundingClientRect()),b=g.getBoundingClientRect(),n=getComputedStyle(g).gridTemplateColumns.split(' ').length;if(n===1)return true;const tail=es.slice(n===3?3:4);return Math.abs((tail[0].left+tail[tail.length-1].right)/2-(b.left+b.right)/2)<2}"), "Last row must be centered")
+        trigger=page.locator("#diplomas .review-letter").first
+        trigger.scroll_into_view_if_needed()
+        trigger.evaluate("e=>e.click()")
+        viewer=page.locator("dialog.client-viewer")
+        require(viewer.is_visible(), "Award must open in the shared fullscreen viewer")
+        image=viewer.locator("img")
+        image.evaluate("el=>el.decode()")
+        require(image.get_attribute("src")==trigger.get_attribute("data-viewer-src"), "Viewer source must match selected award")
+        before=image.bounding_box()["width"]
+        viewer.locator(".client-viewer-plus").click()
+        require(image.bounding_box()["width"]>before, "Plus must enlarge the award")
+        require(image.evaluate("e=>{const f=e.closest('.client-viewer-frame'),a=e.getBoundingClientRect(),b=f.getBoundingClientRect();return Math.abs(a.left+a.width/2-b.left-f.clientLeft-f.clientWidth/2)<3}"), "Zoom must preserve horizontal center")
+        viewer.locator(".client-viewer-minus").click()
+        require(abs(image.bounding_box()["width"]-before)<2, "Minus must restore fit")
+        viewer.locator(".client-viewer-next").click()
+        image.evaluate("el=>el.decode()")
+        require(viewer.locator(".client-viewer-counter").inner_text()=="2 / 5", "Navigation between awards must work")
+        image.click()
+        require(not viewer.is_visible(), "Clicking an open award must close viewer")
     if filename == "reviews.html":
         require(page.locator('a[href^="assets/reviews/"]').count() == 6,
                 "Six local customer letter scans missing")
@@ -1312,7 +1337,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "support-consent.html", "news.html", "history.html", "clients.html", "reviews.html", "partners.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
+                                elif filename in {"support.html", "support-consent.html", "news.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Pages excluded by context must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
