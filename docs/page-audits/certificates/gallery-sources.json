@@ -1,295 +1,1002 @@
 {
   "source": "Existing approved certificates.html PDF links on mdis.ru",
   "source_revision": "9d067845a96462ab3ca62e44a4ca605a5f71465f",
-  "note": "WebP render of first page; no changes to source PDFs. Multi-page preview opens complete PDF, not a truncated fullscreen image.",
+  "note": "All source PDF hashes verified before rendering. All 31 pages stored locally; original PDF links retained for fallback. Digital registry extract preserves page geometry; scanned margins trimmed conservatively, with reviewed manual crop rectangles for seven scans. No rewriting of document content, stamps or colors.",
   "documents": [
     {
       "id": "certificates-01",
       "source_pages": 3,
       "source_bytes": 323926,
       "source_sha256": "46440a079cd01aed56ae00e24c479e520b9ab280934cfaea6d4017e4c41bdf31",
-      "display_file": "assets/certificates/gallery/certificates-01.webp",
+      "display_file": "assets/certificates/gallery/pages/certificates-01-01.webp",
       "display_dimensions": [
         1273,
         1800
       ],
-      "display_bytes": 89248,
-      "display_sha256": "4aed7f5a705e164f09e1ec510ddf4e9973112a96158c6440acb55492152dbe83",
-      "git_blob": "188b2b90b669c204ec7db7e3c74ba120982f6c68",
-      "source_job": 151153734453,
+      "display_bytes": 89806,
+      "display_sha256": "691ae3f35ecf7833670da8a943fca57a6c0e157bb2cbc618aa5976c90db43479",
+      "git_blob": "b9375e5a6777f27e5d2b6e5b6fdddd6fa8b29196",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/b54/8rbgykiga4ymrd938tx04asvy6hcs0qy.pdf",
       "title": "Министерство промышленности и торговли РФ (Минпромторг)",
-      "mode": "cover-native-pdf"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/certificates-01.webp",
+        "dimensions": [
+          1273,
+          1800
+        ],
+        "sha256": "4aed7f5a705e164f09e1ec510ddf4e9973112a96158c6440acb55492152dbe83",
+        "git_blob": "188b2b90b669c204ec7db7e3c74ba120982f6c68"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/certificates-01-01.webp",
+          "dimensions": [
+            1273,
+            1800
+          ],
+          "bytes": 89806,
+          "sha256": "691ae3f35ecf7833670da8a943fca57a6c0e157bb2cbc618aa5976c90db43479",
+          "git_blob": "b9375e5a6777f27e5d2b6e5b6fdddd6fa8b29196",
+          "crop_at_1800": [
+            0,
+            0,
+            1273,
+            1800
+          ]
+        },
+        {
+          "page": 2,
+          "file": "assets/certificates/gallery/pages/certificates-01-02.webp",
+          "dimensions": [
+            1800,
+            1273
+          ],
+          "bytes": 129980,
+          "sha256": "59f3e6e6ce33556405bee523547af3d6178d401dea19d959b5f96146ec8db84d",
+          "git_blob": "a90f7c0353beede5f549ab8efa3845e224892f20",
+          "crop_at_1800": [
+            0,
+            0,
+            1800,
+            1273
+          ]
+        },
+        {
+          "page": 3,
+          "file": "assets/certificates/gallery/pages/certificates-01-03.webp",
+          "dimensions": [
+            1800,
+            1273
+          ],
+          "bytes": 34736,
+          "sha256": "a5051cf44052bcd5235511de30688fcb0b98d4a91c77b73dfcdace0868bf058f",
+          "git_blob": "7e8daef5d7baad856688319b959811cd31c79320",
+          "crop_at_1800": [
+            0,
+            0,
+            1800,
+            1273
+          ]
+        }
+      ]
     },
     {
       "id": "certificates-02",
       "source_pages": 1,
       "source_bytes": 836381,
       "source_sha256": "bff8f6cca091e3bbe6e2bdc0fe7359a3208380c4733c4969bc8c95b634f1f5c5",
-      "display_file": "assets/certificates/gallery/certificates-02.webp",
+      "display_file": "assets/certificates/gallery/pages/certificates-02-01.webp",
       "display_dimensions": [
-        566,
-        800
+        718,
+        1000
       ],
-      "display_bytes": 137860,
-      "display_sha256": "978081dd09cf1c6d60caf2064e2dd01c42436a20419d1bf0937341b40f5da0e9",
-      "git_blob": "78b340e035df4655b6df2371bb7cedb11e11e956",
-      "source_job": 151153734192,
+      "display_bytes": 270900,
+      "display_sha256": "64b48427d8ef0cfb2f71394484dab63c7acd9796e9c80f11af7429ba2ff3231c",
+      "git_blob": "40510a6edb16e4aa10a28039230103f2ff4c720b",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/f71/frml4uarwusvxblrgjqjw94yyd5xqppo.pdf",
       "title": "Сертификат соответствия обеспечения транспортной безопасности",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/certificates-02.webp",
+        "dimensions": [
+          566,
+          800
+        ],
+        "sha256": "978081dd09cf1c6d60caf2064e2dd01c42436a20419d1bf0937341b40f5da0e9",
+        "git_blob": "78b340e035df4655b6df2371bb7cedb11e11e956"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/certificates-02-01.webp",
+          "dimensions": [
+            718,
+            1000
+          ],
+          "bytes": 270900,
+          "sha256": "64b48427d8ef0cfb2f71394484dab63c7acd9796e9c80f11af7429ba2ff3231c",
+          "git_blob": "40510a6edb16e4aa10a28039230103f2ff4c720b",
+          "crop_at_1800": [
+            12,
+            42,
+            1260,
+            1781
+          ]
+        }
+      ]
     },
     {
       "id": "certificates-03",
       "source_pages": 3,
       "source_bytes": 5991853,
       "source_sha256": "c778db6fb4d6faa66301f68453bf8212e5228e37e86daf3adb62778b9b74bbb8",
-      "display_file": "assets/certificates/gallery/certificates-03.webp",
+      "display_file": "assets/certificates/gallery/pages/certificates-03-01.webp",
       "display_dimensions": [
-        1273,
-        1800
+        1128,
+        1600
       ],
-      "display_bytes": 136146,
-      "display_sha256": "07718f653b573cc0a408874d0e07b2b70aa2d12ab4363bcf1b857cfc018b25eb",
-      "git_blob": "5fbff9e6dfb1a31284a275efd0f5f4918667924e",
-      "source_job": 151153734442,
+      "display_bytes": 116056,
+      "display_sha256": "81051925ed12a66966ac94b258db6dfe9f1b80cdfe3d97ca3ecce02b2ef71d24",
+      "git_blob": "66ebf1ffe93c2741a708a38552fda69618481a23",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/b9f/b9ff3efe9e2e586ee2a742af52320d48.pdf",
       "title": "Сертификат ГОСТ Р ИСО 9001-2015",
-      "mode": "cover-native-pdf"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/certificates-03.webp",
+        "dimensions": [
+          1273,
+          1800
+        ],
+        "sha256": "07718f653b573cc0a408874d0e07b2b70aa2d12ab4363bcf1b857cfc018b25eb",
+        "git_blob": "5fbff9e6dfb1a31284a275efd0f5f4918667924e"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/certificates-03-01.webp",
+          "dimensions": [
+            1128,
+            1600
+          ],
+          "bytes": 116056,
+          "sha256": "81051925ed12a66966ac94b258db6dfe9f1b80cdfe3d97ca3ecce02b2ef71d24",
+          "git_blob": "66ebf1ffe93c2741a708a38552fda69618481a23",
+          "crop_at_1800": [
+            12,
+            10,
+            1261,
+            1781
+          ]
+        },
+        {
+          "page": 2,
+          "file": "assets/certificates/gallery/pages/certificates-03-02.webp",
+          "dimensions": [
+            1128,
+            1600
+          ],
+          "bytes": 102864,
+          "sha256": "f5e8d0186ce20724c2764654faaa779351fa37396591ee0e4574c8d71bce93ab",
+          "git_blob": "b45f149e728793187440beb3910f67a16ad64c59",
+          "crop_at_1800": [
+            12,
+            10,
+            1261,
+            1781
+          ]
+        },
+        {
+          "page": 3,
+          "file": "assets/certificates/gallery/pages/certificates-03-03.webp",
+          "dimensions": [
+            1064,
+            1582
+          ],
+          "bytes": 116828,
+          "sha256": "f417355a058b43188e6fa7ac4726f6a3bf1ef8396b0724a184e68bad885449a8",
+          "git_blob": "05a8d30f3d0b57043aba8116da917e14b27cd5ff",
+          "crop_at_1800": [
+            152,
+            74,
+            1216,
+            1656
+          ]
+        }
+      ]
     },
     {
       "id": "certificates-04",
       "source_pages": 1,
       "source_bytes": 665144,
       "source_sha256": "f0d801561ff822acdb71ce201e78aabbbceb2d17e57c66c57876af580119881f",
-      "display_file": "assets/certificates/gallery/certificates-04.webp",
+      "display_file": "assets/certificates/gallery/pages/certificates-04-01.webp",
       "display_dimensions": [
-        1123,
-        1600
+        992,
+        1400
       ],
-      "display_bytes": 138340,
-      "display_sha256": "b30b946aef2c07412d3453f8fe4bea131c40064becd2f7fdca1e6dbd0a38eda9",
-      "git_blob": "e48bf54fc28519f9fac00f94e804c45726ee942d",
-      "source_job": 151153116154,
+      "display_bytes": 109762,
+      "display_sha256": "66e0103bdb105d7be00026766e97957c7707ab24ef9877af0abb2ff6ba22862d",
+      "git_blob": "29359ddb500dd126c6eba688f3eefa48797f7f35",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/47b/47b8d56e6cd2d49a307bd71a24a58ba1.pdf",
       "title": "Декларация таможенного союза",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/certificates-04.webp",
+        "dimensions": [
+          1123,
+          1600
+        ],
+        "sha256": "b30b946aef2c07412d3453f8fe4bea131c40064becd2f7fdca1e6dbd0a38eda9",
+        "git_blob": "e48bf54fc28519f9fac00f94e804c45726ee942d"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/certificates-04-01.webp",
+          "dimensions": [
+            992,
+            1400
+          ],
+          "bytes": 109762,
+          "sha256": "66e0103bdb105d7be00026766e97957c7707ab24ef9877af0abb2ff6ba22862d",
+          "git_blob": "29359ddb500dd126c6eba688f3eefa48797f7f35",
+          "crop_at_1800": [
+            6,
+            21,
+            1241,
+            1764
+          ]
+        }
+      ]
     },
     {
       "id": "certificates-05",
       "source_pages": 6,
       "source_bytes": 1467719,
       "source_sha256": "bb09f69cebe1772e85fdba2c0e6066050ebc1f7c5d244d9a9caf181eee8b77f9",
-      "display_file": "assets/certificates/gallery/certificates-05.webp",
+      "display_file": "assets/certificates/gallery/pages/certificates-05-01.webp",
       "display_dimensions": [
-        1272,
-        1800
+        1102,
+        1572
       ],
-      "display_bytes": 111098,
-      "display_sha256": "298d91c26fc0f50b96e25849ed89d8be8302e0e71990ece44e5d545ac42c3870",
-      "git_blob": "ee2b9e81b36886ec39aabccd4aeaaf2e212f1718",
-      "source_job": 151153734392,
+      "display_bytes": 111544,
+      "display_sha256": "06ad4e3c6f7bcf22623143bd42c21236e2f2c58139d21c21185627f147439bea",
+      "git_blob": "8c52db2a8eb8cf016678f583a16bad027959f5e1",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/3cc/3cc9a8dd1831a74bfc5f86e8761306df.pdf",
       "title": "Декларация о соответствии",
-      "mode": "cover-native-pdf"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/certificates-05.webp",
+        "dimensions": [
+          1272,
+          1800
+        ],
+        "sha256": "298d91c26fc0f50b96e25849ed89d8be8302e0e71990ece44e5d545ac42c3870",
+        "git_blob": "ee2b9e81b36886ec39aabccd4aeaaf2e212f1718"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/certificates-05-01.webp",
+          "dimensions": [
+            1102,
+            1572
+          ],
+          "bytes": 111544,
+          "sha256": "06ad4e3c6f7bcf22623143bd42c21236e2f2c58139d21c21185627f147439bea",
+          "git_blob": "8c52db2a8eb8cf016678f583a16bad027959f5e1",
+          "crop_at_1800": [
+            116,
+            130,
+            1218,
+            1702
+          ]
+        },
+        {
+          "page": 2,
+          "file": "assets/certificates/gallery/pages/certificates-05-02.webp",
+          "dimensions": [
+            777,
+            1200
+          ],
+          "bytes": 119496,
+          "sha256": "66cad13676d6eef491c03511d41638aa963095baf930207d6ed820634ab7e55e",
+          "git_blob": "a322f976d04127b1c6fd01e8574f58f60ddc764c",
+          "crop_at_1800": [
+            114,
+            93,
+            1193,
+            1760
+          ]
+        },
+        {
+          "page": 3,
+          "file": "assets/certificates/gallery/pages/certificates-05-03.webp",
+          "dimensions": [
+            920,
+            1400
+          ],
+          "bytes": 115404,
+          "sha256": "0d2ca6dcd0554382d67dd4f01dd9dd36303e98c3541180e29f22418dad232e81",
+          "git_blob": "ae317d80923d43e979c8698110e98573a1280509",
+          "crop_at_1800": [
+            116,
+            91,
+            1179,
+            1708
+          ]
+        },
+        {
+          "page": 4,
+          "file": "assets/certificates/gallery/pages/certificates-05-04.webp",
+          "dimensions": [
+            1052,
+            1600
+          ],
+          "bytes": 111888,
+          "sha256": "e1c9939085b566098bf990ea942e3c555d83969d9771f232ecb09ca22a7b39c1",
+          "git_blob": "e05f5734e1e5eca747ad7e40ad8adea616f74ee4",
+          "crop_at_1800": [
+            85,
+            92,
+            1185,
+            1765
+          ]
+        },
+        {
+          "page": 5,
+          "file": "assets/certificates/gallery/pages/certificates-05-05.webp",
+          "dimensions": [
+            902,
+            1400
+          ],
+          "bytes": 110480,
+          "sha256": "e6e7dbf612800e4c72a86abd1fd7914d850bd27302bd4f0fcfac234061cbc71b",
+          "git_blob": "c5a1b36942e1f0790aa932405551c2d845caa500",
+          "crop_at_1800": [
+            85,
+            91,
+            1179,
+            1789
+          ]
+        },
+        {
+          "page": 6,
+          "file": "assets/certificates/gallery/pages/certificates-05-06.webp",
+          "dimensions": [
+            914,
+            1400
+          ],
+          "bytes": 110030,
+          "sha256": "2ec7727c19aeae9c6f0a816ba94053d29d488968379b1400cce38edd0a8ff51d",
+          "git_blob": "cecd1a0b688e00041e2c79246779c5cefc7c5a56",
+          "crop_at_1800": [
+            71,
+            92,
+            1178,
+            1788
+          ]
+        }
+      ]
     },
     {
       "id": "certificates-06",
       "source_pages": 1,
       "source_bytes": 94456,
       "source_sha256": "fa221348bb65fd192fc9bd82439cd1318cd8116d55ccbb05924fe1cfbe896174",
-      "display_file": "assets/certificates/gallery/certificates-06.webp",
+      "display_file": "assets/certificates/gallery/pages/certificates-06-01.webp",
       "display_dimensions": [
-        1315,
-        1800
+        1262,
+        1784
       ],
-      "display_bytes": 133940,
-      "display_sha256": "892ee3b592553ec81a806f716c45d2db74c0109fa327ddd5af3d444780b6ff2e",
-      "git_blob": "70c9b0b067db74017c87776530c8bece487725c8",
-      "source_job": 151153116178,
+      "display_bytes": 116200,
+      "display_sha256": "5581d039612419aba554f6b3f3d7b885e3b17857bce9b7c7de746dd4bba28659",
+      "git_blob": "3220a160a524e8ce7091b91584db3c26b5523cd8",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/985/985df4129f4bd2aecfb091594987dfad.pdf",
       "title": "Сертификат партнёра Microsoft",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/certificates-06.webp",
+        "dimensions": [
+          1315,
+          1800
+        ],
+        "sha256": "892ee3b592553ec81a806f716c45d2db74c0109fa327ddd5af3d444780b6ff2e",
+        "git_blob": "70c9b0b067db74017c87776530c8bece487725c8"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/certificates-06-01.webp",
+          "dimensions": [
+            1262,
+            1784
+          ],
+          "bytes": 116200,
+          "sha256": "5581d039612419aba554f6b3f3d7b885e3b17857bce9b7c7de746dd4bba28659",
+          "git_blob": "3220a160a524e8ce7091b91584db3c26b5523cd8",
+          "crop_at_1800": [
+            31,
+            6,
+            1293,
+            1790
+          ]
+        }
+      ]
     },
     {
       "id": "software-registration-01",
       "source_pages": 1,
       "source_bytes": 741714,
       "source_sha256": "9f923912b17b447438d25345cd059eec2e9584f09d26787e05fad9c07f050592",
-      "display_file": "assets/certificates/gallery/software-registration-01.webp",
+      "display_file": "assets/certificates/gallery/pages/software-registration-01-01.webp",
       "display_dimensions": [
-        991,
-        1400
+        1130,
+        1600
       ],
-      "display_bytes": 143504,
-      "display_sha256": "7ab76c9d960342f13d8d933da9aca5531e626e01a33c0681bb063cb751cd46c8",
-      "git_blob": "8329e7f6a8f163f65aa419d11454608c27e846fd",
-      "source_job": 151153116065,
+      "display_bytes": 133590,
+      "display_sha256": "0420149a87eb723ebe3843e53006ecc4a7429db5a741a421eadfb3c353be6c23",
+      "git_blob": "2d4ead78b34f958913433eb88a78be94fbaeb05a",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/582/58200aacefd24962b3cdade4dfd621a0.pdf",
       "title": "Свидетельство об официальной регистрации программы для ЭВМ",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/software-registration-01.webp",
+        "dimensions": [
+          991,
+          1400
+        ],
+        "sha256": "7ab76c9d960342f13d8d933da9aca5531e626e01a33c0681bb063cb751cd46c8",
+        "git_blob": "8329e7f6a8f163f65aa419d11454608c27e846fd"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/software-registration-01-01.webp",
+          "dimensions": [
+            1130,
+            1600
+          ],
+          "bytes": 133590,
+          "sha256": "0420149a87eb723ebe3843e53006ecc4a7429db5a741a421eadfb3c353be6c23",
+          "git_blob": "2d4ead78b34f958913433eb88a78be94fbaeb05a",
+          "crop_at_1800": [
+            10,
+            12,
+            1264,
+            1788
+          ]
+        }
+      ]
     },
     {
       "id": "software-registration-02",
       "source_pages": 1,
       "source_bytes": 1186247,
       "source_sha256": "4e698d0a730fbeba0d5d25653936cd278cdf0d771343da94b64e8c0ea65e30a2",
-      "display_file": "assets/certificates/gallery/software-registration-02.webp",
+      "display_file": "assets/certificates/gallery/pages/software-registration-02-01.webp",
       "display_dimensions": [
-        849,
+        801,
         1200
       ],
-      "display_bytes": 140546,
-      "display_sha256": "d0bbf2f73fcaef16935aa5dd5e2e355ff3592d25ee429e42c7c7a1bc8da162b2",
-      "git_blob": "fcca356917221acc7290cbaeae51a236742a00f4",
-      "source_job": 151153116124,
+      "display_bytes": 107870,
+      "display_sha256": "75ab311093af26b900e6d7830e6ff96635a303d18b6730e25cb961e968e69703",
+      "git_blob": "34edac68242f44caf47007d1a82f1a8b18a29ae6",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/592/59268aa0052ed61e5cc370b940282a69.pdf",
       "title": "Свидетельство о государственной регистрации программы для ЭВМ «ФАНТОМ»",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/software-registration-02.webp",
+        "dimensions": [
+          849,
+          1200
+        ],
+        "sha256": "d0bbf2f73fcaef16935aa5dd5e2e355ff3592d25ee429e42c7c7a1bc8da162b2",
+        "git_blob": "fcca356917221acc7290cbaeae51a236742a00f4"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/software-registration-02-01.webp",
+          "dimensions": [
+            801,
+            1200
+          ],
+          "bytes": 107870,
+          "sha256": "75ab311093af26b900e6d7830e6ff96635a303d18b6730e25cb961e968e69703",
+          "git_blob": "34edac68242f44caf47007d1a82f1a8b18a29ae6",
+          "crop_at_1800": [
+            90,
+            72,
+            1192,
+            1722
+          ]
+        }
+      ]
     },
     {
       "id": "software-registration-03",
       "source_pages": 1,
       "source_bytes": 2189456,
       "source_sha256": "ac2ad47fa9104c08cc87e784b457f500e5cd3544406fc0f628762e7a2a0af8f0",
-      "display_file": "assets/certificates/gallery/software-registration-03.webp",
+      "display_file": "assets/certificates/gallery/pages/software-registration-03-01.webp",
       "display_dimensions": [
-        982,
+        926,
         1400
       ],
-      "display_bytes": 133984,
-      "display_sha256": "453fe8b580e503b7daacb62a419f9dc86cfe126ed13fdeae7019ca56e7e6db4d",
-      "git_blob": "1ebce595cf5b47b51ffdbd4e3665e918386771bd",
-      "source_job": 151153116127,
+      "display_bytes": 112640,
+      "display_sha256": "a1c4bc4f3c857d1edf00a9aef69c04e448d4150379b141d6c2ce599bde539fab",
+      "git_blob": "c874ea2c2ef9c45bd0b0c9b73ed9cc348df4a9fa",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/bfc/bfc30a88e75d6246b82c462189c2a899.pdf",
       "title": "Свидетельство о государственной регистрации программы для ЭВМ «ФАНТОМ»",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/software-registration-03.webp",
+        "dimensions": [
+          982,
+          1400
+        ],
+        "sha256": "453fe8b580e503b7daacb62a419f9dc86cfe126ed13fdeae7019ca56e7e6db4d",
+        "git_blob": "1ebce595cf5b47b51ffdbd4e3665e918386771bd"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/software-registration-03-01.webp",
+          "dimensions": [
+            926,
+            1400
+          ],
+          "bytes": 112640,
+          "sha256": "a1c4bc4f3c857d1edf00a9aef69c04e448d4150379b141d6c2ce599bde539fab",
+          "git_blob": "c874ea2c2ef9c45bd0b0c9b73ed9cc348df4a9fa",
+          "crop_at_1800": [
+            80,
+            13,
+            1221,
+            1738
+          ]
+        }
+      ]
     },
     {
       "id": "licenses-01",
       "source_pages": 4,
       "source_bytes": 1350020,
       "source_sha256": "a3c62858977a5d48290d69f45a371dbe42cf90994b2440d6dddd1db2afb0a6fd",
-      "display_file": "assets/certificates/gallery/licenses-01.webp",
+      "display_file": "assets/certificates/gallery/pages/licenses-01-01.webp",
       "display_dimensions": [
-        982,
+        985,
         1400
       ],
-      "display_bytes": 125802,
-      "display_sha256": "dd77085c6bf8ddb6253b68d12949f6d8ca76ca8295a127e3e0a567e864c3a6d5",
-      "git_blob": "99aacfc4c8b8ab04ac93d21543ed492824b14948",
-      "source_job": 151153734351,
+      "display_bytes": 137330,
+      "display_sha256": "404ed4cd6de4fa6cf2a0c46d168118d56d32325d37ee178889b761f6923521c3",
+      "git_blob": "183b544ad51dc266f92ce4ed23e3ac2c1622eafe",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/99e/99ea840402b07382543d836c3952e4c0.pdf",
       "title": "Изготовление оборудования для ядерных установок",
-      "mode": "cover-native-pdf"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/licenses-01.webp",
+        "dimensions": [
+          982,
+          1400
+        ],
+        "sha256": "dd77085c6bf8ddb6253b68d12949f6d8ca76ca8295a127e3e0a567e864c3a6d5",
+        "git_blob": "99aacfc4c8b8ab04ac93d21543ed492824b14948"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/licenses-01-01.webp",
+          "dimensions": [
+            985,
+            1400
+          ],
+          "bytes": 137330,
+          "sha256": "404ed4cd6de4fa6cf2a0c46d168118d56d32325d37ee178889b761f6923521c3",
+          "git_blob": "183b544ad51dc266f92ce4ed23e3ac2c1622eafe",
+          "crop_at_1800": [
+            0,
+            8,
+            1259,
+            1797
+          ]
+        },
+        {
+          "page": 2,
+          "file": "assets/certificates/gallery/pages/licenses-01-02.webp",
+          "dimensions": [
+            718,
+            1200
+          ],
+          "bytes": 117782,
+          "sha256": "745c9d388ce86cc9e32ad0ee9b501bd1f7caf7b67aa46e0e10b78388624fca8a",
+          "git_blob": "d624f113273193a89902108d930a1a5b33a52e5e",
+          "crop_at_1800": [
+            108,
+            21,
+            1157,
+            1773
+          ]
+        },
+        {
+          "page": 3,
+          "file": "assets/certificates/gallery/pages/licenses-01-03.webp",
+          "dimensions": [
+            722,
+            1200
+          ],
+          "bytes": 114296,
+          "sha256": "bc3c0348df5fdb04170ac0a1dd5a76686c2f3358931787e890fbead6655ec4ee",
+          "git_blob": "65b81f22fcf32dbb3baabb24abb610dd2e744156",
+          "crop_at_1800": [
+            109,
+            20,
+            1155,
+            1759
+          ]
+        },
+        {
+          "page": 4,
+          "file": "assets/certificates/gallery/pages/licenses-01-04.webp",
+          "dimensions": [
+            1043,
+            1562
+          ],
+          "bytes": 119724,
+          "sha256": "24527ef23caf64f3c7f30567a2509c1606305d742b46f5c411b50aaa5329e72c",
+          "git_blob": "00c9d8d0560a814df66c69b1c74288b10d18f1a4",
+          "crop_at_1800": [
+            109,
+            22,
+            1152,
+            1584
+          ]
+        }
+      ]
     },
     {
       "id": "licenses-02",
       "source_pages": 4,
       "source_bytes": 1361953,
       "source_sha256": "21defebabcea29193c56cb60d92c82cfd91640d90b6458cea2fb2494d0034196",
-      "display_file": "assets/certificates/gallery/licenses-02.webp",
+      "display_file": "assets/certificates/gallery/pages/licenses-02-01.webp",
       "display_dimensions": [
-        984,
-        1400
+        846,
+        1200
       ],
-      "display_bytes": 143744,
-      "display_sha256": "2e8548780eb405eebb2df8ced79db7dbb1b4bd397d578274dd3edb825659875b",
-      "git_blob": "6b77b42b4350a93e3c62a2cfd49febfbe5e54997",
-      "source_job": 151153734405,
+      "display_bytes": 107292,
+      "display_sha256": "054238b294657da0af38bd22ac190c96f5c5842090b29fa283e27a1d73335c7a",
+      "git_blob": "6fe831963086784a784e54c76322bb3625bb84b0",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/a39/a39e6ca9f46f2d8b70fa67f1df0c30e0.pdf",
       "title": "Конструирование оборудования для ядерных установок",
-      "mode": "cover-native-pdf"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/licenses-02.webp",
+        "dimensions": [
+          984,
+          1400
+        ],
+        "sha256": "2e8548780eb405eebb2df8ced79db7dbb1b4bd397d578274dd3edb825659875b",
+        "git_blob": "6b77b42b4350a93e3c62a2cfd49febfbe5e54997"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/licenses-02-01.webp",
+          "dimensions": [
+            846,
+            1200
+          ],
+          "bytes": 107292,
+          "sha256": "054238b294657da0af38bd22ac190c96f5c5842090b29fa283e27a1d73335c7a",
+          "git_blob": "6fe831963086784a784e54c76322bb3625bb84b0",
+          "crop_at_1800": [
+            0,
+            13,
+            1259,
+            1799
+          ]
+        },
+        {
+          "page": 2,
+          "file": "assets/certificates/gallery/pages/licenses-02-02.webp",
+          "dimensions": [
+            863,
+            1400
+          ],
+          "bytes": 114134,
+          "sha256": "4ab86e9e582518323e12b1d1cd20944eb7de49e5425077d865ddcd95cc9d6380",
+          "git_blob": "a8ad18a89f9eb25883043bed4523389839002cb6",
+          "crop_at_1800": [
+            112,
+            24,
+            1194,
+            1779
+          ]
+        },
+        {
+          "page": 3,
+          "file": "assets/certificates/gallery/pages/licenses-02-03.webp",
+          "dimensions": [
+            814,
+            1200
+          ],
+          "bytes": 118742,
+          "sha256": "60fc7039cbec6bfeae52b1868c7dcc2b4bc09cb26ea6d8c4b5fd1e844898bc3c",
+          "git_blob": "01745844ba00f87cda9dd09af39b81d368357084",
+          "crop_at_1800": [
+            36,
+            18,
+            1217,
+            1759
+          ]
+        },
+        {
+          "page": 4,
+          "file": "assets/certificates/gallery/pages/licenses-02-04.webp",
+          "dimensions": [
+            935,
+            1400
+          ],
+          "bytes": 108022,
+          "sha256": "c46d8d3633f5c502ae1bfa29c2e50561adc545e17f49ffe5e1a94b00727ec673",
+          "git_blob": "4ba2a957422092ed57ef603c26a6becfa6000e27",
+          "crop_at_1800": [
+            111,
+            22,
+            1154,
+            1584
+          ]
+        }
+      ]
     },
     {
       "id": "diplomas-01",
       "source_pages": 1,
       "source_bytes": 116617,
       "source_sha256": "7f29ea8766842586a6679a9a8654b950a06743dff68a149fc9cf0efc0f48b3a0",
-      "display_file": "assets/certificates/gallery/diplomas-01.webp",
+      "display_file": "assets/certificates/gallery/pages/diplomas-01-01.webp",
       "display_dimensions": [
-        1315,
-        1800
+        1185,
+        1765
       ],
-      "display_bytes": 120418,
-      "display_sha256": "fb5792eb154e4561aedffdc7ad747e47b6fa120147a723e821dacbc31d061c05",
-      "git_blob": "61c8e68e14164ae4d78d5fdec8229750643757b2",
-      "source_job": 151153116087,
+      "display_bytes": 126686,
+      "display_sha256": "f34f5f1b40cf59eadefd8cb75e8be108eb2ade07cad88a433d891569d1c327a9",
+      "git_blob": "39b7fea5e23be3d01c9c6e9eb8e0ba043dd52c69",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/dff/dff33a58a90211ff68ec95ce6311285f.pdf",
       "title": "«Связь на море и реке – 2004»",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/diplomas-01.webp",
+        "dimensions": [
+          1315,
+          1800
+        ],
+        "sha256": "fb5792eb154e4561aedffdc7ad747e47b6fa120147a723e821dacbc31d061c05",
+        "git_blob": "61c8e68e14164ae4d78d5fdec8229750643757b2"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/diplomas-01-01.webp",
+          "dimensions": [
+            1185,
+            1765
+          ],
+          "bytes": 126686,
+          "sha256": "f34f5f1b40cf59eadefd8cb75e8be108eb2ade07cad88a433d891569d1c327a9",
+          "git_blob": "39b7fea5e23be3d01c9c6e9eb8e0ba043dd52c69",
+          "crop_at_1800": [
+            90,
+            15,
+            1275,
+            1780
+          ]
+        }
+      ]
     },
     {
       "id": "diplomas-02",
       "source_pages": 1,
       "source_bytes": 118026,
       "source_sha256": "a31bf751d707c8d08f25a1970d1747e8c418c8124988bc21b3a14356089e5cd4",
-      "display_file": "assets/certificates/gallery/diplomas-02.webp",
+      "display_file": "assets/certificates/gallery/pages/diplomas-02-01.webp",
       "display_dimensions": [
-        1315,
-        1800
+        1170,
+        1710
       ],
-      "display_bytes": 121258,
-      "display_sha256": "3c7361b9b9f14f33ce1830b26410218d259065c5570fc7f41012acbea2464d8d",
-      "git_blob": "11cbae3448b4d7b03d78881b2d31fee32d41be04",
-      "source_job": 151153116031,
+      "display_bytes": 127766,
+      "display_sha256": "d58b342215d20b03a82e72474938079dd9f33bc80fbca13946f378d2a48a7ca0",
+      "git_blob": "d3b73584c72d7d61dfeefa121d04e0dc664d7025",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/11f/11ff038dfa7ca4b4b1b3f932b0c3437e.pdf",
       "title": "«Информационные технологии»",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/diplomas-02.webp",
+        "dimensions": [
+          1315,
+          1800
+        ],
+        "sha256": "3c7361b9b9f14f33ce1830b26410218d259065c5570fc7f41012acbea2464d8d",
+        "git_blob": "11cbae3448b4d7b03d78881b2d31fee32d41be04"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/diplomas-02-01.webp",
+          "dimensions": [
+            1170,
+            1710
+          ],
+          "bytes": 127766,
+          "sha256": "d58b342215d20b03a82e72474938079dd9f33bc80fbca13946f378d2a48a7ca0",
+          "git_blob": "d3b73584c72d7d61dfeefa121d04e0dc664d7025",
+          "crop_at_1800": [
+            80,
+            55,
+            1250,
+            1765
+          ]
+        }
+      ]
     },
     {
       "id": "diplomas-03",
       "source_pages": 1,
       "source_bytes": 183128,
       "source_sha256": "f2b0c447d3ca5570a23158c134d71c6c5bc42b16e54586c3b039521ecfaee2ea",
-      "display_file": "assets/certificates/gallery/diplomas-03.webp",
+      "display_file": "assets/certificates/gallery/pages/diplomas-03-01.webp",
       "display_dimensions": [
-        1169,
-        1600
+        1269,
+        1784
       ],
-      "display_bytes": 132628,
-      "display_sha256": "5aa8dfcbde101d988e16d3db5a0cf00b7b477b8c1aad75b0866333fb7169e0c2",
-      "git_blob": "0e6d4458fb36fe6f15dcf8e9cc6138a1738c1ec5",
-      "source_job": 151153116158,
+      "display_bytes": 125638,
+      "display_sha256": "c4dab963cfbfd1c3cc24f16188fcc3d32529572842556b67b610b32eb7b8b9d8",
+      "git_blob": "39f9fe64dea6f64bbb1ae0e42410334ad1bb2d62",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/e35/e35bfffe9761ec67923cd5e0c8f4876c.pdf",
       "title": "«Информационные технологии в ТЭК»",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/diplomas-03.webp",
+        "dimensions": [
+          1169,
+          1600
+        ],
+        "sha256": "5aa8dfcbde101d988e16d3db5a0cf00b7b477b8c1aad75b0866333fb7169e0c2",
+        "git_blob": "0e6d4458fb36fe6f15dcf8e9cc6138a1738c1ec5"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/diplomas-03-01.webp",
+          "dimensions": [
+            1269,
+            1784
+          ],
+          "bytes": 125638,
+          "sha256": "c4dab963cfbfd1c3cc24f16188fcc3d32529572842556b67b610b32eb7b8b9d8",
+          "git_blob": "39f9fe64dea6f64bbb1ae0e42410334ad1bb2d62",
+          "crop_at_1800": [
+            9,
+            6,
+            1278,
+            1790
+          ]
+        }
+      ]
     },
     {
       "id": "diplomas-04",
       "source_pages": 1,
       "source_bytes": 195172,
       "source_sha256": "652e120f252ad88100d2f5e6dba5902b900007b26eb10ab38cca1c80ab02777d",
-      "display_file": "assets/certificates/gallery/diplomas-04.webp",
+      "display_file": "assets/certificates/gallery/pages/diplomas-04-01.webp",
       "display_dimensions": [
-        1315,
-        1800
+        1277,
+        1788
       ],
-      "display_bytes": 139050,
-      "display_sha256": "3e66858af8f0a2d4afea3c60da53734cbf8735699977fb478e79ae25a141fb46",
-      "git_blob": "cd96725ee720eab432d220ba09729db794a6b802",
-      "source_job": 151153116122,
+      "display_bytes": 134844,
+      "display_sha256": "87f675137029ee30a9e30e842c88b5cec26366fac5682af1fad2a47c63771802",
+      "git_blob": "ed002ae547ec3493e62455d05878868927fcce1e",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/dbc/dbca74aa76d559bde0e9a9a8cdf137b8.pdf",
       "title": "«Трансроссия»",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/diplomas-04.webp",
+        "dimensions": [
+          1315,
+          1800
+        ],
+        "sha256": "3e66858af8f0a2d4afea3c60da53734cbf8735699977fb478e79ae25a141fb46",
+        "git_blob": "cd96725ee720eab432d220ba09729db794a6b802"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/diplomas-04-01.webp",
+          "dimensions": [
+            1277,
+            1788
+          ],
+          "bytes": 134844,
+          "sha256": "87f675137029ee30a9e30e842c88b5cec26366fac5682af1fad2a47c63771802",
+          "git_blob": "ed002ae547ec3493e62455d05878868927fcce1e",
+          "crop_at_1800": [
+            10,
+            6,
+            1287,
+            1794
+          ]
+        }
+      ]
     },
     {
       "id": "diplomas-05",
       "source_pages": 1,
       "source_bytes": 235017,
       "source_sha256": "625923e710009fd2632ed73d8737370715e90c43d7a32f1bb357e0cafc860eed",
-      "display_file": "assets/certificates/gallery/diplomas-05.webp",
+      "display_file": "assets/certificates/gallery/pages/diplomas-05-01.webp",
       "display_dimensions": [
-        1023,
-        1400
+        1128,
+        1600
       ],
-      "display_bytes": 139432,
-      "display_sha256": "d5c6db7b10eb13329f879a476019f3a383897d9667ca8f36701537bb21f6d74e",
-      "git_blob": "1be9981a8c2b5ab6cff5ba5dabb641fe17724d9d",
-      "source_job": 151153116123,
+      "display_bytes": 141124,
+      "display_sha256": "0028e08d2e39af30bced2944be5b0cb035f9cfd067327102c719d9957beac53a",
+      "git_blob": "fba9c81ec64494b226be09c299d816c284294649",
+      "source_job": null,
       "source_url": "https://mdis.ru/upload/iblock/f05/f056e3ce7a2e74c594c628670b65586f.pdf",
       "title": "Евро-Азиатская ассоциация производителей товаров и услуг в области безопасности",
-      "mode": "single-page-fullscreen"
+      "mode": "in-page-fullscreen-all-pages",
+      "previous_cover": {
+        "file": "assets/certificates/gallery/diplomas-05.webp",
+        "dimensions": [
+          1023,
+          1400
+        ],
+        "sha256": "d5c6db7b10eb13329f879a476019f3a383897d9667ca8f36701537bb21f6d74e",
+        "git_blob": "1be9981a8c2b5ab6cff5ba5dabb641fe17724d9d"
+      },
+      "pages": [
+        {
+          "page": 1,
+          "file": "assets/certificates/gallery/pages/diplomas-05-01.webp",
+          "dimensions": [
+            1128,
+            1600
+          ],
+          "bytes": 141124,
+          "sha256": "0028e08d2e39af30bced2944be5b0cb035f9cfd067327102c719d9957beac53a",
+          "git_blob": "fba9c81ec64494b226be09c299d816c284294649",
+          "crop_at_1800": [
+            16,
+            8,
+            1274,
+            1792
+          ]
+        }
+      ]
     }
+  ],
+  "render_runs": [
+    49140935571,
+    49141283022
   ]
 }

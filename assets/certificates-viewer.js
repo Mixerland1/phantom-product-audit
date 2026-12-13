@@ -1,4 +1,4 @@
-/* Direct original letter links; viewport-filling accessible viewer, native link fallback. */
+/* Certificate gallery: complete local page sequence, stable viewport fit and native PDF fallback. */
 (() => {
   const dialog=document.querySelector('.client-viewer');
   if(!dialog||typeof dialog.showModal!=='function')return;
@@ -18,8 +18,8 @@
   function applyZoom(anchor={x:.5,y:.5}){
     const zoomed=zoomStep>0;frame.classList.toggle('is-zoomed',zoomed);
     if(image&&image.naturalWidth&&image.naturalHeight){
-      const fit=Math.min(frame.clientWidth/image.naturalWidth,frame.clientHeight/image.naturalHeight);
-      const width=image.naturalWidth*fit*(1+zoomStep*.25),height=width*image.naturalHeight/image.naturalWidth;
+      const fit=Math.min(frame.offsetWidth/image.naturalWidth,frame.offsetHeight/image.naturalHeight);
+      const scale=fit*(1+zoomStep*.25),width=Math.max(1,Math.floor(image.naturalWidth*scale)),height=Math.max(1,Math.floor(image.naturalHeight*scale));
       stage.style.width='max(100%, '+Math.ceil(width)+'px)';
       stage.style.height='max(100%, '+Math.ceil(height)+'px)';
       image.style.width=width+'px';
@@ -34,13 +34,17 @@
     minus.disabled=zoomStep===0;plus.disabled=zoomStep===maxStep;
   }
   function resetZoom(){zoomStep=0;applyZoom();}
-  function changeZoom(delta){const anchor=zoomAnchor();zoomStep=Math.max(0,Math.min(maxStep,zoomStep+delta));applyZoom(anchor);if(document.activeElement===minus&&minus.disabled)plus.focus({preventScroll:true});else if(document.activeElement===plus&&plus.disabled)minus.focus({preventScroll:true});}
+  function changeZoom(delta){if(!image||!image.complete||!image.naturalWidth)return;const anchor=zoomAnchor();zoomStep=Math.max(0,Math.min(maxStep,zoomStep+delta));applyZoom(anchor);if(document.activeElement===minus&&minus.disabled)plus.focus({preventScroll:true});else if(document.activeElement===plus&&plus.disabled)minus.focus({preventScroll:true});}
   function render(){
-    resetZoom();error.hidden=true;
+    if(image){image.remove();image=null;}
+    resetZoom();error.hidden=true;plus.disabled=true;
     const link=links[pos],pages=link.dataset.viewerPages.split(' ');
     title.textContent=link.closest('.review-card').querySelector('h3').textContent;
-    if(!image){image=document.createElement('img');image.addEventListener('error',()=>{error.hidden=false;});image.addEventListener('load',()=>{error.hidden=true;applyZoom();});image.addEventListener('click',closeViewer);}
-    image.alt=link.querySelector('img').alt;image.src=pages[page];if(!image.isConnected)stage.append(image);
+    const current=document.createElement('img');image=current;
+    current.alt=title.textContent+' — страница '+(page+1);current.style.visibility='hidden';
+    current.addEventListener('error',()=>{if(image===current){error.hidden=false;plus.disabled=true;}});
+    current.addEventListener('load',()=>{if(image===current){error.hidden=true;applyZoom();current.style.visibility='visible';}});
+    current.addEventListener('click',closeViewer);stage.append(current);current.src=pages[page];
     counter.textContent=(page+1)+' / '+pages.length;
     const focused=document.activeElement,first=page===0,last=page===pages.length-1;
     if(focused===next&&last&&!first){prev.disabled=false;prev.focus({preventScroll:true});}
