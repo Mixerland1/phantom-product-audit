@@ -33,7 +33,8 @@
           621
         ],
         "cropPixelSha256": "e14952c4948599796601fb364e549caefad2de402a4a5dcbb0e430d87367bd71"
-      }
+      },
+      "displayName": "Хабаровский аэропорт"
     },
     {
       "number": 2,
@@ -59,7 +60,8 @@
         "sha256": "89faeb02f64a37cee759f8e0670f69fb45945febdafbf397eb4c95b5b0e108bc",
         "sourceSha256": "89faeb02f64a37cee759f8e0670f69fb45945febdafbf397eb4c95b5b0e108bc",
         "artifact": 16635838818
-      }
+      },
+      "displayName": "Айтуби"
     },
     {
       "number": 3,
@@ -133,7 +135,8 @@
         "url": "http://ttc-es.com/",
         "availability": "not-independently-verified",
         "httpException": true
-      }
+      },
+      "displayName": "ТТЦ Энергосервис"
     },
     {
       "number": 7,
@@ -150,7 +153,8 @@
       ],
       "sourcePage": "https://mdis.ru/about/clients/ooo-tekhno-forvard/",
       "originalLogo": "assets/clients/07/logo/e54f1263054d298f0d74.jpg",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "displayName": "Техно Форвард"
     },
     {
       "number": 8,
@@ -168,7 +172,8 @@
       ],
       "sourcePage": "https://mdis.ru/about/clients/Comunite-service/",
       "originalLogo": "assets/clients/08/logo/86316289f94b17896f1c.jpg",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "displayName": "Комьюнит Сервис"
     },
     {
       "number": 9,
@@ -580,7 +585,8 @@
       ],
       "sourcePage": "https://mdis.ru/about/clients/gk-u-servis/",
       "originalLogo": "assets/clients/25/logo/8bbbcc3ed8f472bb9b5b.png",
-      "lastStatusCheck": "2026-12-12"
+      "lastStatusCheck": "2026-12-12",
+      "displayName": "ГК У Сервис+"
     },
     {
       "number": 26,

@@ -58,7 +58,8 @@
       "previous": "ООО Айтуби",
       "title": "ООО «Айтуби»",
       "evidence": "Бланк: ООО «Айтуби».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Айтуби"
     },
     {
       "id": "review-client-03",
@@ -66,7 +67,8 @@
       "previous": "Саяно-Шушенская ГЭС",
       "title": "ПАО «РусГидро» – Саяно-Шушенская ГЭС",
       "evidence": "Бланк и текст: филиал ПАО «РусГидро» — «Саяно-Шушенская ГЭС имени П. С. Непорожнего».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "РусГидро – Саяно-Шушенская ГЭС"
     },
     {
       "id": "review-client-05",
@@ -74,7 +76,8 @@
       "previous": "ООО СвязьКом",
       "title": "ООО «СвязьКом»",
       "evidence": "Бланк: ООО «СвязьКом».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "СвязьКом"
     },
     {
       "id": "review-client-06",
@@ -82,7 +85,8 @@
       "previous": "ООО «ТТЦ Энергосервис»",
       "title": "ООО «ТТЦ Энергосервис»",
       "evidence": "Текст и нижние реквизиты: ООО «ТТЦ Энергосервис».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "ТТЦ Энергосервис"
     },
     {
       "id": "review-client-07",
@@ -90,7 +94,8 @@
       "previous": "ООО Техно Форвард",
       "title": "ООО «Техно Форвард»",
       "evidence": "Бланк: ООО «Техно Форвард».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Техно Форвард"
     },
     {
       "id": "review-client-08",
@@ -98,7 +103,8 @@
       "previous": "ООО Комьюнит сервис",
       "title": "ООО «Комьюнит Сервис»",
       "evidence": "Бланк и подпись: ООО «Комьюнит Сервис».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Комьюнит Сервис"
     },
     {
       "id": "review-client-09",
@@ -106,7 +112,8 @@
       "previous": "ФСК Центр",
       "title": "ПАО «ФСК ЕЭС» – МЭС Центра",
       "evidence": "Бланк: Магистральные электрические сети Центра — филиал ПАО «ФСК ЕЭС».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "ФСК ЕЭС – МЭС Центра"
     },
     {
       "id": "review-client-10",
@@ -114,7 +121,8 @@
       "previous": "МЭС Сибири",
       "title": "ПАО «ФСК ЕЭС» – МЭС Сибири",
       "evidence": "Бланк: Магистральные электрические сети Сибири — филиал ПАО «ФСК ЕЭС».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "ФСК ЕЭС – МЭС Сибири"
     },
     {
       "id": "review-client-11",
@@ -154,7 +162,8 @@
       "previous": "Россети",
       "title": "ПАО «МРСК Центра» – «Костромаэнерго»",
       "evidence": "Бланк: Филиал ПАО «МРСК Центра» — «Костромаэнерго». Не МЭС Центра.",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "МРСК Центра – Костромаэнерго"
     },
     {
       "id": "review-client-11-document-6",
@@ -162,7 +171,8 @@
       "previous": "Россети",
       "title": "ПАО «МРСК Центра» – «Смоленскэнерго»",
       "evidence": "Бланк и текст: филиал ПАО «МРСК Центра» — «Смоленскэнерго». Не МЭС Центра.",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "МРСК Центра – Смоленскэнерго"
     },
     {
       "id": "review-client-12",
@@ -170,7 +180,8 @@
       "previous": "Информтехника",
       "title": "АО «Информтехника и Промсвязь»",
       "evidence": "Бланк и текст: АО «Информтехника и Промсвязь».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Информтехника и Промсвязь"
     },
     {
       "id": "review-client-12-document-2",
@@ -178,7 +189,8 @@
       "previous": "Информтехника",
       "title": "АО «Информтехника и Связь»",
       "evidence": "Бланк и текст: АО «Информтехника и Связь». Джубгинская ТЭС — адресат, не отправитель.",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Информтехника и Связь"
     },
     {
       "id": "review-client-13",
@@ -186,7 +198,8 @@
       "previous": "ССТ",
       "title": "ООО «ССТ»",
       "evidence": "Подпись: заместитель генерального директора ООО «ССТ»; знак ССТ.",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "ССТ"
     },
     {
       "id": "review-client-14",
@@ -194,7 +207,8 @@
       "previous": "Сбербанк КИБ",
       "title": "ЗАО «Сбербанк КИБ»",
       "evidence": "Подпись и нижний колонтитул: ЗАО «Сбербанк КИБ».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Сбербанк КИБ"
     },
     {
       "id": "review-client-15",
@@ -202,7 +216,8 @@
       "previous": "Авиньон",
       "title": "ООО «Авиньон»",
       "evidence": "Первый и последний абзацы: ООО «Авиньон».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Авиньон"
     },
     {
       "id": "review-client-16",
@@ -210,7 +225,8 @@
       "previous": "Артекс",
       "title": "ОАО «ТК „Артекс“»",
       "evidence": "Подпись: заместитель генерального директора по качеству ОАО «ТК «Артекс»».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "ТК Артекс"
     },
     {
       "id": "review-client-17",
@@ -226,7 +242,8 @@
       "previous": "ОАО ФСК ЕЭС",
       "title": "ОАО «ФСК ЕЭС» – МЭС Юга",
       "evidence": "Бланк: Магистральные электрические сети Юга — филиал ОАО «ФСК ЕЭС»; текст подтверждает МЭС Юга.",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "ФСК ЕЭС – МЭС Юга"
     },
     {
       "id": "review-client-18",
@@ -234,7 +251,8 @@
       "previous": "Тройка диалог",
       "title": "«Тройка Диалог»",
       "evidence": "Знак, текст и подпись: компания «Тройка Диалог»; организационно-правовая форма не указана.",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Тройка Диалог"
     },
     {
       "id": "review-client-19",
@@ -242,7 +260,8 @@
       "previous": "Московская Служба Спасения",
       "title": "ЗАО «Московская Служба спасения»",
       "evidence": "Подпись: технический директор ЗАО «Московская Служба спасения».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Московская Служба спасения"
     },
     {
       "id": "review-client-20",
@@ -250,7 +269,8 @@
       "previous": "СК ЭргоЖизнь",
       "title": "ООО «СК „ЭРГО Жизнь“»",
       "evidence": "Знак ERGO Жизнь; подпись: директор ИТ-департамента ООО «СК «ЭРГО Жизнь»».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "СК ЭРГО Жизнь"
     },
     {
       "id": "review-client-21",
@@ -258,7 +278,8 @@
       "previous": "ООО АНГЕЛ-НСА",
       "title": "ООО «Ангел-НСА»",
       "evidence": "Бланк: общество с ограниченной ответственностью «Ангел-НСА».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Ангел-НСА"
     },
     {
       "id": "review-client-22",
@@ -266,7 +287,8 @@
       "previous": "Автоцентр Овод",
       "title": "Автоцентр «ОВОД»",
       "evidence": "Бланк и подпись: автоцентр ОВОД; организационно-правовая форма не указана.",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Автоцентр ОВОД"
     },
     {
       "id": "review-client-23",
@@ -274,7 +296,8 @@
       "previous": "ООО Нестле ВотерКулерс Сервис",
       "title": "ООО «Нестле ВотерКулерс Сервис»",
       "evidence": "Бланк: общество с ограниченной ответственностью «Нестле ВотерКулерс Сервис».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Нестле ВотерКулерс Сервис"
     },
     {
       "id": "review-client-24",
@@ -282,7 +305,8 @@
       "previous": "Интеком",
       "title": "ООО «Интеком»",
       "evidence": "Подпись: технический директор ООО «Интеком».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Интеком"
     },
     {
       "id": "review-client-25",
@@ -290,7 +314,8 @@
       "previous": "ГК У-сервис",
       "title": "ООО «У Сервис +»",
       "evidence": "Бланк: общество с ограниченной ответственностью «У Сервис +»; подпись и текст: группа компаний «У Сервис +».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "У Сервис +"
     },
     {
       "id": "review-client-26",
@@ -298,7 +323,8 @@
       "previous": "Газпром-Сыктывкар",
       "title": "ОАО «Газпром газораспределение Сыктывкар»",
       "evidence": "Бланк, текст и подпись: ОАО «Газпром газораспределение Сыктывкар».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Газпром газораспределение Сыктывкар"
     },
     {
       "id": "review-client-27",
@@ -306,7 +332,8 @@
       "previous": "Аэрофлот-Норд",
       "title": "ЗАО «Аэрофлот-Норд»",
       "evidence": "Бланк: закрытое акционерное общество, Аэрофлот Норд; текст: авиакомпания «Аэрофлот-Норд».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Аэрофлот-Норд"
     },
     {
       "id": "review-client-28",
@@ -314,7 +341,8 @@
       "previous": "Автомир",
       "title": "Дилерский центр «Автомир Nissan»",
       "evidence": "Первый абзац: дилерский центр «Автомир Nissan»; подпись: директор ТСК «Ниссан – Москва». Организационно-правовая форма не указана.",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "Дилерский центр Автомир Nissan"
     },
     {
       "id": "review-client-29",
@@ -322,7 +350,8 @@
       "previous": "AIG",
       "title": "ЗАО «АИГ страховая и перестраховочная компания»",
       "evidence": "Бланк, текст и подпись: ЗАО «АИГ страховая и перестраховочная компания».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "АИГ страховая и перестраховочная компания"
     },
     {
       "id": "review-client-30",
@@ -330,7 +359,8 @@
       "previous": "1-С ВИКТОРИЯ",
       "title": "ООО «1С:Франчайзи Виктория»",
       "evidence": "Бланк: ООО «1С:Франчайзи ВИКТОРИЯ»; подпись: ООО «1С:Франчайзи Виктория».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "1С:Франчайзи Виктория"
     },
     {
       "id": "review-client-31",
@@ -338,7 +368,8 @@
       "previous": "Компания «Телесвязь»",
       "title": "ООО «ТелеСвязь»",
       "evidence": "Бланк: ООО «ТелеСвязь»; текст: компания «ТелеСвязь».",
-      "verification": "visually-inspected-exact-scan"
+      "verification": "visually-inspected-exact-scan",
+      "displayTitle": "ТелеСвязь"
     }
   ]
 }

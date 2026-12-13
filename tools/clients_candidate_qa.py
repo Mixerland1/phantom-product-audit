@@ -24,6 +24,8 @@ assert len({revision[n-1]["currentName"] for n in (9,10,11,14,17,18)})==6
 assert sum(len(c["documents"]) for c in cards)==42
 aliases=json.loads((base/"review-duplicates.json").read_text())["aliases"]
 review_titles=json.loads((base/"review-sender-register.json").read_text())["cards"]
+# Display captions may omit legal forms; source sender titles and evidence are retained.
+review_titles=[{**c,"title":c.get("displayTitle",c["title"])} for c in review_titles]
 assert len(review_titles)==42 and len({c["id"] for c in review_titles})==42 and len({c["path"] for c in review_titles})==42
 assert len(aliases)==6
 scan_clean=json.loads((base/"review-scan-cleanup.json").read_text())["cards"]
@@ -81,7 +83,7 @@ try:
                 logo.scroll_into_view_if_needed();logo.evaluate("el=>el.decode()")
                 assert logo.evaluate("el=>el.naturalWidth>0") and logo.get_attribute("src")==l["display"]
                 assert card.locator(".client-logo + h2").count()==1
-                assert card.locator("h2").inner_text()==revision[c["number"]-1]["currentName"]
+                assert card.locator("h2").inner_text()==revision[c["number"]-1].get("displayName",revision[c["number"]-1]["currentName"])
                 assert card.locator(".client-logo").evaluate("el=>getComputedStyle(el).backgroundColor==='rgb(255, 255, 255)'")
                 tile=card.locator(".client-tile")
                 if s["website"]:
