@@ -46,7 +46,7 @@ def process(c):
     assert np.array_equal(np.asarray(Image.open(dst).convert('RGB')),b),c['id']
     return {'id':c['id'],'source_display':c['display'],'source_sha256':sha(src),'source_size':[w,h],
             'gallery':dst.relative_to(ROOT).as_posix(),'gallery_sha256':sha(dst),'gallery_size':[w,b.shape[0]],
-            'removed_rows':PLAN[c['id']],'suspicious_pixel_fraction':metrics}
+            'removed_rows':[list(span) for span in PLAN[c['id']]],'suspicious_pixel_fraction':metrics}
 cards=json.loads((BASE/'review-scan-cleanup.json').read_text())['cards']
 records=[process(c) for c in cards if c['id'] in PLAN]
 assert len(records)==len(PLAN)
