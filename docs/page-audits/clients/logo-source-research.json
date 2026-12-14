@@ -967,5 +967,105 @@
         "note": "Document crop candidate, not native raster master; inspect actual paths/images and page before promotion."
       }
     ]
+  },
+  "additionalClientResearch": {
+    "date": "2026-12-14",
+    "targets": [
+      {
+        "number": 34,
+        "name": "Роснефть",
+        "urls": [
+          "https://www.rosneft.ru/about/Glance/",
+          "https://www.rosneft.ru/",
+          "https://rosneft.ru/"
+        ]
+      },
+      {
+        "number": 35,
+        "name": "РЖД",
+        "urls": [
+          "https://company.rzd.ru/",
+          "https://www.rzd.ru/"
+        ]
+      },
+      {
+        "number": 36,
+        "name": "Росэнергоатом",
+        "urls": [
+          "https://www.rosenergoatom.ru/",
+          "https://www.nts-ees.ru/"
+        ]
+      },
+      {
+        "number": 37,
+        "name": "Мосэнерго",
+        "urls": [
+          "https://www.mosenergo.ru/"
+        ]
+      },
+      {
+        "number": 38,
+        "name": "ДГК",
+        "urls": [
+          "https://www.dvgk.ru/company/about/",
+          "https://www.dvgk.ru/"
+        ]
+      },
+      {
+        "number": 39,
+        "name": "МЭС Северо-Запада",
+        "urls": [
+          "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf"
+        ]
+      },
+      {
+        "number": 40,
+        "name": "МЭС Востока",
+        "urls": [
+          "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf"
+        ]
+      },
+      {
+        "number": 41,
+        "name": "Атомстройэкспорт",
+        "urls": [
+          "https://www.ase-ec.ru/",
+          "https://ase-ec.ru/"
+        ]
+      },
+      {
+        "number": 42,
+        "name": "ЦУП",
+        "urls": [
+          "https://www.tsniimash.ru/",
+          "https://tsniimash.ru/"
+        ]
+      },
+      {
+        "number": 43,
+        "name": "Сбербанк",
+        "urls": [
+          "https://www.sberbank.ru/",
+          "https://www.sberbank.com/"
+        ]
+      },
+      {
+        "number": 44,
+        "name": "Газпром",
+        "urls": [
+          "https://www.gazprom.ru/",
+          "https://www.gazprom.com/"
+        ]
+      },
+      {
+        "number": 45,
+        "name": "Райффайзенбанк",
+        "urls": [
+          "https://www.raiffeisen.ru/",
+          "https://www.raiffeisen.ru/about/"
+        ]
+      }
+    ],
+    "policy": "Candidates only, exact brand visual check before publication; official company or association sources; no invented logos."
   }
 }

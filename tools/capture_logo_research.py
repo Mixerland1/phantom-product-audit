@@ -108,23 +108,80 @@ def process(c):
                 except Exception as e:out.setdefault("assetErrors",[]).append({"url":u,"error":str(e)})
     except Exception as e:out["error"]=str(e)
     print("LOGO_SOURCE "+json.dumps(out,ensure_ascii=False),flush=True);return out
-with ThreadPoolExecutor(max_workers=4) as ex:report=list(ex.map(process,SOURCES))
-(OUT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
-# Contact sheet gives actual source pixels, not inferred matches.
-pairs=[]
-for row in report:
-    n=row["number"]
-    original_path=ROOT/logos[n-1]["display"]
-    original=svg_preview(original_path.read_bytes()) if original_path.suffix.lower()==".svg" else Image.open(original_path).convert("RGBA")
-    for candidate in row["candidates"]:
-        pairs.append((n,original,Image.open(OUT/candidate["preview"]).convert("RGBA"),candidate["preview"]))
-if pairs:
-    sheet=Image.new("RGB",(900,180*len(pairs)),"#eee");draw=ImageDraw.Draw(sheet)
-    for i,(n,original,candidate,label) in enumerate(pairs):
-        for j,im in enumerate((original,candidate)):
-            im=im.copy();im.thumbnail((420,140));bg=Image.new("RGBA",im.size,"white");bg.alpha_composite(im)
-            sheet.paste(bg.convert("RGB"),(j*450+(450-im.width)//2,i*180+24))
-        draw.text((8,i*180+4),f"{n:02d} original",fill="black")
-        draw.text((458,i*180+4),label,fill="black")
-    sheet.save(OUT/"source-comparison.jpg",quality=94)
-print("LOGO_RESEARCH_SUMMARY "+json.dumps({"targets":len(SOURCES),"retrieved":sum(len(r["candidates"]) for r in report),"targetsWithCandidates":sum(bool(r["candidates"]) for r in report)}),flush=True)
+
+# Scoped follow-up: candidates for additional clients confirmed in MDIS publications.
+import base64
+targets=SOURCE_MANIFEST["additionalClientResearch"]["targets"]
+def candidate_png(n,raw,url,label):
+    if b"<svg" in raw[:500]:
+        try: im=svg_preview(raw)
+        except Exception as e: raise ValueError(f"svg: {e}")
+    else:
+        im=Image.open(io.BytesIO(raw)).convert("RGBA")
+    if min(im.size)<12:raise ValueError("too small")
+    native=list(im.size)
+    im.thumbnail((1000,500))
+    bg=Image.new("RGBA",im.size,"white");bg.alpha_composite(im)
+    im=bg.convert("RGB")
+    # Keep the actual source geometry; no logo redrawing.
+    buf=io.BytesIO();im.save(buf,format="PNG",optimize=True);png=buf.getvalue()
+    meta={"number":n,"url":url,"label":label,"sourceSha256":hashlib.sha256(raw).hexdigest(),"sha256":hashlib.sha256(png).hexdigest(),"sourceSize":native,"size":list(im.size)}
+    # Print bounded image data to permit visual review in connector; all images are public.
+    print("CANDIDATE "+json.dumps(meta,ensure_ascii=False)+" DATA "+base64.b64encode(png).decode("ascii"),flush=True)
+    (OUT/f"{n}-{hashlib.sha256(png).hexdigest()[:12]}.png").write_bytes(png)
+    return meta
+def discover(t):
+    n=t["number"]; found=[]; errors=[]
+    if n in (39,40):
+        if n==40:return {"number":n,"note":"shared page with 39"}
+        try:
+            raw,url=fetch(t["urls"][0],64*1024*1024);doc=fitz.open(stream=raw,filetype="pdf");page=doc[6]
+            pix=page.get_pixmap(matrix=fitz.Matrix(1.7,1.7),alpha=False)
+            png=pix.tobytes("png")
+            # Full page needed for exact branch crop bounds.
+            meta={"number":39,"url":url,"page":7,"rect":list(page.rect),"sourcePdfSha256":hashlib.sha256(raw).hexdigest()}
+            print("BRANCH_PAGE "+json.dumps(meta)+" DATA "+base64.b64encode(png).decode(),flush=True)
+            (OUT/"branch-full.png").write_bytes(png)
+        except Exception as e:errors.append(str(e))
+        return {"number":n,"errors":errors}
+    for page in t["urls"]:
+        try:
+            raw,final=fetch(page,5*1024*1024);soup=BeautifulSoup(raw,"html.parser")
+            assets=[]
+            for img in soup.select("img[src], img[data-src], img[srcset], object[data], embed[src]"):
+                attrs=" ".join(str(img.get(k,"")) for k in ("src","data-src","srcset","class","alt","id","title"))
+                parent=" ".join(str(img.parent.get(k,"")) for k in ("id","class","title")) if img.parent and hasattr(img.parent,"get") else ""
+                if not re.search(r"logo|логотип|brand|rosenergoatom|росэнергоатом|rosneft|mosenergo|gazprom|raiffeisen|sber|dvgk|дгк|rzd|атомстрой|tsniimash",attrs+" "+parent,re.I):continue
+                if n==36 and "nts-ees.ru" in final and not re.search(r"росэнергоатом|rosenergoatom|реа",attrs,re.I):continue
+                src=img.get("data-src") or img.get("src") or img.get("data") or img.get("srcset","").split(",")[0].split(" ")[0]
+                u=urllib.parse.urljoin(final,src)
+                if u.startswith("https://") and u not in assets:assets.append(u)
+            for svg in soup.select("a[class*='logo'] svg, [class*='logo'] > svg, svg[class*='logo'], header svg, a[aria-label*='логотип'] svg")[:8]:
+                try:
+                    ss=str(svg)
+                    if "xmlns=" not in ss:ss=ss.replace("<svg",'<svg xmlns="http://www.w3.org/2000/svg"',1)
+                    if "<use" in ss:
+                        # External sprite or inline symbol.
+                        use=svg.find("use");ref=use.get("href") or use.get("xlink:href") if use else None
+                        if ref and "#" in ref:
+                            src,frag=ref.split("#",1)
+                            source=soup
+                            if src:
+                                raw2,_=fetch(urllib.parse.urljoin(final,src),4*1024*1024);source=BeautifulSoup(raw2,"xml")
+                            sym=source.find(id=frag)
+                            if sym:
+                                ss='<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+str(sym.get("viewBox") or svg.get("viewBox") or "0 0 300 100")+'">'+''.join(map(str,sym.contents))+'</svg>'
+                    found.append(candidate_png(n,ss.encode(),final,"inline-svg"))
+                except Exception as e:errors.append(str(e))
+                if len(found)>=3:break
+            for u in assets[:10]:
+                if len(found)>=4:break
+                try:
+                    b,f=fetch(u,3*1024*1024);found.append(candidate_png(n,b,f,"image"))
+                except Exception as e:errors.append(str(e))
+            if found:break
+        except Exception as e:errors.append(str(e))
+    return {"number":n,"found":found,"errors":errors[:12]}
+with ThreadPoolExecutor(max_workers=6) as ex: report=list(ex.map(discover,targets))
+(OUT/"additional-clients.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+for item in report:print("ADDITIONAL_CLIENT_RESULT "+json.dumps(item,ensure_ascii=False),flush=True)
