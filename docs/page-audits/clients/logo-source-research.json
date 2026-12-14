@@ -2134,61 +2134,10 @@
     ],
     "retryTargets": [
       {
-        "number": 34,
-        "kind": "commons",
-        "file": "Rosneft.svg",
-        "source": "https://commons.wikimedia.org/wiki/File:Rosneft.svg"
-      },
-      {
         "number": 44,
         "kind": "commons",
-        "file": "Gazprom_logo_in_russian_languaje.svg",
-        "source": "https://commons.wikimedia.org/wiki/File:Gazprom_logo_in_russian_languaje.svg"
-      },
-      {
-        "number": 45,
-        "kind": "commons",
-        "file": "Raiffeisen_Bank_2022_RU_Logo.svg",
-        "source": "https://commons.wikimedia.org/wiki/File:Raiffeisen_Bank_2022_RU_Logo.svg"
-      },
-      {
-        "number": 42,
-        "kind": "pdf",
-        "url": "https://xn--80ajufr.xn--d1acj3b/api/files/link/download?link=pQqpiEUU3Z3rJyML_gAwzF7OaIHOf2AVjOZ8wkwMfbtm4UVWM8BXzAMloa4lPB8gxDvs8j0TxkNKn227OCLHrwJ29YzJdP1xBpVpkLDdR8qokAI91ZrWFWuSS6LabXcizkWtNNufgEspEuaVhAtXhOPw4jY7Kgq78ff8MrY0NIoGLizfMjF6WyVoEISCLUrplwpyb5S2m7_rwZ5L8pz55D8EpmM_Q8ef88t7s6h1lgqZFIphzmtz3qUEO9zV1MOs2lmepSOP-lPkMd2i9flUWmV0n0BkvcakzLKbU9XZ7mMmoCl0eVV8NfIKjDW53HrJeDpIyVnGWzpduNh0Q7PY1R6lzdHYndw2cPWpAZkDhYdLage6nqkvQajjVTU76H1OavVgAXS4mkkRAhJysuQg7C1WzcCoyjK8bUa9K7wyaHE4xXdoM9Xl-nuB0kpUMSmoTNJ2ZpJqZAZ9FxYIAt9k6Sdu7Djl6KiuGD8KsAzTmy79RmSkTzcq5poINEnV7mc5XBpQSObm8ktSp9snvZ-tO_tH58qA0jqXrSPdgS2h-hT0zeM9HFIRdfRQks2QHCHc042FyvC0UHNihn9IlEcbKJQUQfd9jZPhhqirzRGb1RwIMrULGugkXcBtoxlFDXQ9r95mipmAWhF7ZNLycPb_uTIR5_RlWaOylASTfN6x3JpoGIDJfAeucucZAvZA8HkBkWnsCC4aE6SmViOACLngnX2wd903gSe-F3t9iz5jD-xsZE8NMPsaQN1Tq-gNU3TQJM2kFiZzdjCz-dBqmqE1sg",
-        "page": 23,
-        "clip": [
-          0.306,
-          0.285,
-          0.418,
-          0.485
-        ],
-        "source": "https://xn--80ajufr.xn--d1acj3b/api/files/link/download?link=pQqpiEUU3Z3rJyML_gAwzF7OaIHOf2AVjOZ8wkwMfbtm4UVWM8BXzAMloa4lPB8gxDvs8j0TxkNKn227OCLHrwJ29YzJdP1xBpVpkLDdR8qokAI91ZrWFWuSS6LabXcizkWtNNufgEspEuaVhAtXhOPw4jY7Kgq78ff8MrY0NIoGLizfMjF6WyVoEISCLUrplwpyb5S2m7_rwZ5L8pz55D8EpmM_Q8ef88t7s6h1lgqZFIphzmtz3qUEO9zV1MOs2lmepSOP-lPkMd2i9flUWmV0n0BkvcakzLKbU9XZ7mMmoCl0eVV8NfIKjDW53HrJeDpIyVnGWzpduNh0Q7PY1R6lzdHYndw2cPWpAZkDhYdLage6nqkvQajjVTU76H1OavVgAXS4mkkRAhJysuQg7C1WzcCoyjK8bUa9K7wyaHE4xXdoM9Xl-nuB0kpUMSmoTNJ2ZpJqZAZ9FxYIAt9k6Sdu7Djl6KiuGD8KsAzTmy79RmSkTzcq5poINEnV7mc5XBpQSObm8ktSp9snvZ-tO_tH58qA0jqXrSPdgS2h-hT0zeM9HFIRdfRQks2QHCHc042FyvC0UHNihn9IlEcbKJQUQfd9jZPhhqirzRGb1RwIMrULGugkXcBtoxlFDXQ9r95mipmAWhF7ZNLycPb_uTIR5_RlWaOylASTfN6x3JpoGIDJfAeucucZAvZA8HkBkWnsCC4aE6SmViOACLngnX2wd903gSe-F3t9iz5jD-xsZE8NMPsaQN1Tq-gNU3TQJM2kFiZzdjCz-dBqmqE1sg#page=24"
-      },
-      {
-        "number": 46,
-        "kind": "pdf",
-        "url": "https://www.akademgorodok2.ru/wp-content/uploads/2019/08/roscosmos-identity.pdf",
-        "page": 2,
-        "clip": [
-          0.277,
-          0.356,
-          0.721,
-          0.417
-        ],
-        "source": "https://www.akademgorodok2.ru/wp-content/uploads/2019/08/roscosmos-identity.pdf#page=3"
-      },
-      {
-        "number": 45,
-        "kind": "pdf",
-        "url": "https://www.raiffeisen.ru/static/common/payroll/pdf/transit-acc.pdf",
-        "page": 11,
-        "clip": [
-          0.082,
-          0.159,
-          0.248,
-          0.239
-        ],
-        "source": "https://www.raiffeisen.ru/static/common/payroll/pdf/transit-acc.pdf#page=12"
+        "file": "Gazprom_logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gazprom_logo.svg"
       }
     ]
   }
