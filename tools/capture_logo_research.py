@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 import cairosvg,fitz
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"qa-artifacts/logo-source-research";OUT.mkdir(parents=True,exist_ok=True)
-targets=json.loads((ROOT/"docs/page-audits/clients/logo-source-research.json").read_text())["completeBrandResearch"]["targets"]
+targets=json.loads((ROOT/"docs/page-audits/clients/logo-source-research.json").read_text())["completeBrandResearch"]["retryTargets"]
 def fetch(url,limit=64*1024*1024):
     req=urllib.request.Request(url,headers={"User-Agent":"MDIS-migration-asset-review/1.0 (public company logo review)"})
     with urllib.request.urlopen(req,timeout=12) as res:
@@ -70,8 +70,9 @@ def document(group):
 groups={}
 for t in targets:
     if t["kind"]=="pdf":groups.setdefault(t["url"],[]).append(t)
-with ThreadPoolExecutor(max_workers=16) as ex:
-    jobs=[ex.submit(individual,t) for t in targets if t["kind"]!="pdf"]+[ex.submit(document,g) for g in groups.values()]
-    results=[j.result() for j in jobs]
+with ThreadPoolExecutor(max_workers=4) as ex:
+    jobs=[ex.submit(document,g) for g in groups.values()]
+    # Sequential Commons requests to avoid concurrent rate limits.
+    results=[individual(t) for t in targets if t["kind"]!="pdf"]+[j.result() for j in jobs]
 (OUT/"report.json").write_text(json.dumps(results,ensure_ascii=False,indent=2))
 print("RESEARCH_COMPLETE",flush=True)
