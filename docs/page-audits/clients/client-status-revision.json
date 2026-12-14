@@ -404,7 +404,7 @@
       "originalLogo": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
       "lastStatusCheck": "2026-12-12",
       "clientScope": "historical-customer-identity",
-      "displayName": "ФСК ЕЭС (Россети)"
+      "displayName": "ФСК ЕЭС – Россети"
     },
     {
       "number": 18,
@@ -2088,10 +2088,10 @@
       "number": 61,
       "originalName": "ПАО «Россети Кубань»",
       "currentName": "Филиал ПАО «Россети Юг» – Кубаньэнерго",
-      "displayName": "Россети Кубань (Кубаньэнерго)",
+      "displayName": "Россети Кубань – Кубаньэнерго",
       "status": "keep",
       "public": true,
-      "reason": "Самостоятельный исходный заказчик; АО «Россети Кубань» присоединено к ПАО «Россети Юг» в качестве филиала «Кубаньэнерго» в 2025 году. Не утверждаем существование прежнего юрлица. Official successor branch page; historical Rosseti Kuban name and mark retained.",
+      "reason": "Самостоятельный исходный заказчик; АО «Россети Кубань» присоединено к ПАО «Россети Юг» в качестве филиала «Кубаньэнерго» в 2025 году. Не утверждаем существование прежнего юрлица. Official successor branch page; historical Rosseti Kuban name and mark retained. По указанию владельца прежний знак оставлен в исторической группе; действующий филиал отдельно показан как представление правопреемника этой же исходной записи (№64).",
       "evidence": [
         "https://mdis.ru/solution/electro/",
         "https://www.rosseti-kuban.ru/press-tsentr/novosti-kompanii/news-20251201104927-167685/",
@@ -2135,7 +2135,9 @@
           272.78207446289065
         ],
         "renderScale": 8
-      }
+      },
+      "historical": true,
+      "successorDisplayId": 64
     },
     {
       "number": 62,
@@ -2239,6 +2241,55 @@
           333.40031323242187
         ],
         "renderScale": 8
+      }
+    },
+    {
+      "number": 64,
+      "originalName": "ПАО «Россети Кубань»",
+      "currentName": "Филиал ПАО «Россети Юг» – Кубаньэнерго",
+      "displayName": "Кубаньэнерго",
+      "status": "keep",
+      "public": true,
+      "reason": "Современное представление исходного заказчика №61 после присоединения к ПАО «Россети Юг». Не новый независимый заказчик и не утверждение о новом договоре. Актуальный фирменный знак ПАО «Россети Юг» из официального годового отчёта за 2025 г. Используется для карточки филиала «Кубаньэнерго». Отдельный современный знак филиала не подтверждён: официальный сайт филиала и головной сайт вернули HTTP 403 в исследовательском runner. Не считать знак самостоятельной эмблемой филиала. Исходная графика без перерисовки.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://www.rosseti-kuban.ru/press-tsentr/novosti-kompanii/news-20251201104927-167685/",
+        "https://www.rosseti-kuban.ru/",
+        "https://kubanenergo.rosseti-yug.ru/",
+        "https://rosseti-yug.ru/novosti/rosseti-yug-i-rosseti-kuban-zavershili-obedinenie/",
+        "https://ar2025.rosseti-yug.ru/ru/0/3/index.html"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "relatedPage": "electroenergetika.html",
+      "successorOf": 61,
+      "representation": "current-successor",
+      "logoEvidence": {
+        "path": "assets/clients/64/logo/official-parent-current.png",
+        "source": "https://ar2025.rosseti-yug.ru/ru/0/3/index.html",
+        "url": "https://ar2025.rosseti-yug.ru/ru/0/3/index.html",
+        "sha256": "fa6ebc37bc2b9b0f2a8e0d3e058e5d42637f049738a2be72b1041fc2c415173d",
+        "sourceSha256": "e3e44e28aec40130b999193aa45eec766ada413b25954870e85d7a11378af689",
+        "size": [
+          784,
+          246
+        ],
+        "sourceSize": [
+          1000,
+          428
+        ],
+        "crop": [
+          108,
+          91,
+          892,
+          337
+        ],
+        "kind": "inline-svg",
+        "sourceRun": 49280034639,
+        "sourceJob": 151620162902,
+        "note": "Актуальный фирменный знак ПАО «Россети Юг» из официального годового отчёта за 2025 г. Используется для карточки филиала «Кубаньэнерго». Отдельный современный знак филиала не подтверждён: официальный сайт филиала и головной сайт вернули HTTP 403 в исследовательском runner. Не считать знак самостоятельной эмблемой филиала. Исходная графика без перерисовки."
       }
     }
   ],
@@ -2956,6 +3007,42 @@
         "42": "Центр управления полётами",
         "61": "Россети Кубань (Кубаньэнерго)"
       }
+    },
+    {
+      "date": "2026-12-14",
+      "note": "В исторических подписях единое среднее тире без скобок. Отдельная карточка современного филиала Кубаньэнерго №64 связана с исходной исторической карточкой №61, не новый заказчик. Актуальный официальный знак головной компании, отдельный знак филиала не подтверждён.",
+      "displayNames": {
+        "17": "ФСК ЕЭС – Россети",
+        "18": "Тройка Диалог – SBER CIB",
+        "61": "Россети Кубань – Кубаньэнерго"
+      },
+      "successor": {
+        "number": 64,
+        "successorOf": 61,
+        "logo": "assets/clients/64/logo/official-parent-current.png"
+      },
+      "groups": [
+        {
+          "id": "federal",
+          "count": 11
+        },
+        {
+          "id": "industry",
+          "count": 18
+        },
+        {
+          "id": "regional",
+          "count": 8
+        },
+        {
+          "id": "rosseti-branches",
+          "count": 17
+        },
+        {
+          "id": "historical",
+          "count": 3
+        }
+      ]
     }
   ],
   "catalogueOrder": [
@@ -3004,6 +3091,7 @@
     56,
     58,
     59,
+    64,
     62,
     9,
     10,
@@ -3084,6 +3172,7 @@
         56,
         58,
         59,
+        64,
         62,
         9,
         10,
