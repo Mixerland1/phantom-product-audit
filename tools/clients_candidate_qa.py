@@ -18,14 +18,15 @@ public=[c for c in revision if c["public"]]
 assert all(c["status"] in {"keep","current-brand-verified"} for c in public)
 assert all(not c["public"] for c in revision if c["status"] in {"archive","merge","hold","rebrand"})
 order=revision_data["catalogueOrder"]
-assert len(order)==len(public)==57 and set(order)=={c["number"] for c in public}
+assert len(order)==len(public)==56 and set(order)=={c["number"] for c in public}
 assert order[:10]==[32,11,34,44,35,43,33,49,36,46]
 groups=revision_data["catalogueGroups"]
 assert [g["id"] for g in groups]==["federal","industry","regional","rosseti-branches"]
-assert [len(g["clients"]) for g in groups]==[12,20,18,7]
+assert [len(g["clients"]) for g in groups]==[12,19,18,7]
 assert [n for g in groups for n in g["clients"]]==order
 public_ids=[f'client-{n:02d}' for n in order]
 public_set={c["number"] for c in public}
+assert 48 not in public_set and revision[47]["status"]=="archive"
 assert all(not c.get("logoPending") and not c.get("previewOnly") for c in public)
 assert all(sites[n-1]["website"] and logos[n-1]["display"] for n in public_set)
 # Owner decision: separate original client records must not be collapsed by group or INN.
@@ -82,8 +83,8 @@ try:
             page.goto(url+"/clients.html",wait_until="load")
             assert page.locator("html").get_attribute("data-theme")==theme
             assert page.locator(".client-card").evaluate_all("els=>els.map(e=>e.id)")==public_ids
-            assert page.locator(".client-card .client-logo img").count()==57
-            assert page.locator(".client-card a.client-tile").count()==57
+            assert page.locator(".client-card .client-logo img").count()==56
+            assert page.locator(".client-card a.client-tile").count()==56
             assert page.locator(".client-materials,.client-viewer,.site-consultation").count()==0
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             assert page.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="requisites.html"
@@ -92,7 +93,12 @@ try:
             columns=5 if width>1080 else 4 if width>650 else 2
             for group in groups:
                 section=page.locator("#"+group["id"])
-                assert section.locator(":scope > h2.client-group-heading").inner_text()==group["title"]
+                heading=section.locator(":scope > h2.client-group-heading")
+                assert heading.inner_text()==group["title"]
+                style=heading.evaluate("""el=>{const s=getComputedStyle(el),a=getComputedStyle(el,'::after');return {size:parseFloat(s.fontSize),weight:s.fontWeight,align:s.textAlign,stroke:[a.width,a.height,a.marginTop],color:a.backgroundColor,red:getComputedStyle(document.documentElement).getPropertyValue('--red').trim()}}""")
+                assert abs(style["size"]-(25 if width<=650 else min(39,max(25,width*.0315))))<.1,style
+                assert style["weight"]=="750" and style["align"]=="center" and style["stroke"]==["44px","3px","14px"],style
+                assert style["color"]=="rgb(227, 15, 45)",style
                 assert section.locator(".client-card").evaluate_all("els=>els.map(e=>e.id)")==[f'client-{n:02d}' for n in group["clients"]]
                 rows=section.locator(".client-card").evaluate_all("""els=>{const rows=[];for(const e of els){const y=e.getBoundingClientRect().top;let r=rows.find(r=>Math.abs(r.y-y)<2);if(!r){r={y,n:0};rows.push(r)}r.n++}return rows.map(r=>r.n)}""")
                 count=len(group["clients"])

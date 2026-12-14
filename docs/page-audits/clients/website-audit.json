@@ -1613,9 +1613,9 @@
       "title": "Сименс",
       "website": "https://www.siemens.com/global/en.html",
       "status": "confirmed-brand-or-entity",
-      "reason": "Не установлено точное юрлицо исторического заказчика. Global official Siemens corporate site, not a Russian successor; historical customer label retained.",
-      "catalogueStatus": "keep",
-      "public": true,
+      "reason": "Не установлено точное юрлицо исторического заказчика. Global official Siemens corporate site, not a Russian successor; historical customer label retained. Исключён из публичного каталога по указанию владельца; результат проверки и адрес сохранены как архивные.",
+      "catalogueStatus": "archive",
+      "public": false,
       "networkCheck": {
         "number": 48,
         "title": "Сименс",
@@ -2253,11 +2253,11 @@
   },
   "combinedVerification": {
     "date": "2026-12-14",
-    "published": 57,
-    "automatedHttpOk": 33,
+    "published": 56,
+    "automatedHttpOk": 32,
     "ownerConfirmedRemaining": 24,
     "unconfirmed": 0,
     "status": "all-published-destinations-confirmed",
-    "note": "Combined results: recorded per-card automated HTTP OK and owner-reported manual success. Not an automated network PASS for all addresses."
+    "note": "After owner's removal of Siemens; historic network results remain unchanged. 32 automatic HTTP OK + 24 owner confirmations."
   }
 }
