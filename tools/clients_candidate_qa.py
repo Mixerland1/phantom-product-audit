@@ -115,7 +115,8 @@ try:
                 count=len(group["clients"])
                 expected_rows=[columns]*(count//columns)+([count%columns] if count%columns else [])
                 if width>1080 and group["id"] in {"federal","rosseti-branches"}:
-                    expected_rows=[5,3,3] if group["id"]=="federal" else [5,5,3,3]
+                    expected_rows=[4,4,3] if group["id"]=="federal" else [4,4,4,4]
+                    assert section.locator(".client-card").evaluate_all("""els=>{const width=els[0].parentElement.getBoundingClientRect().width;return els.every(e=>Math.abs(e.getBoundingClientRect().width-(width-48)/5)<1)}"""),(width,group["id"],"card width changed")
                     assert section.locator(".client-card").evaluate_all("""els=>{const grid=els[0].parentElement.getBoundingClientRect();const rows=[];for(const e of els){const r=e.getBoundingClientRect();let row=rows.find(x=>Math.abs(x.y-r.top)<2);if(!row){row={y:r.top,left:r.left,right:r.right};rows.push(row)}else{row.left=Math.min(row.left,r.left);row.right=Math.max(row.right,r.right)}}return rows.every(row=>Math.abs((row.left+row.right)/2-(grid.left+grid.right)/2)<2)}"""),(width,group["id"],"row not centered")
                 assert rows==expected_rows,(width,group["id"],rows)
                 assert section.locator(".client-card").evaluate_all("""els=>{const grid=els[0].parentElement.getBoundingClientRect();const lastY=els.at(-1).getBoundingClientRect().top;const last=els.map(e=>e.getBoundingClientRect()).filter(r=>Math.abs(r.top-lastY)<2);return Math.abs((last[0].left+last.at(-1).right)/2-(grid.left+grid.right)/2)<2}"""),(width,group["id"],"last row not centered")
