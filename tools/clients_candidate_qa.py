@@ -22,8 +22,10 @@ assert len(order)==len(public)==56 and set(order)=={c["number"] for c in public}
 assert order[:10]==[32,11,34,44,35,43,33,49,36,46]
 groups=revision_data["catalogueGroups"]
 assert [g["id"] for g in groups]==["federal","industry","regional","rosseti-branches"]
-assert [len(g["clients"]) for g in groups]==[12,19,18,7]
+assert [len(g["clients"]) for g in groups]==[12,19,8,17]
 assert [n for g in groups for n in g["clients"]]==order
+assert set(groups[3]["clients"])=={9,10,39,40,51,52,53,54,55,56,57,58,59,60,61,62,63}
+assert not any("Россети" in revision[n-1].get("displayName",revision[n-1]["currentName"]) for n in groups[2]["clients"])
 public_ids=[f'client-{n:02d}' for n in order]
 public_set={c["number"] for c in public}
 assert 48 not in public_set and revision[47]["status"]=="archive"
