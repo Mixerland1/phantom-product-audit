@@ -21,11 +21,14 @@ order=revision_data["catalogueOrder"]
 assert len(order)==len(public)==56 and set(order)=={c["number"] for c in public}
 assert order[:10]==[32,11,34,44,35,43,33,49,36,46]
 groups=revision_data["catalogueGroups"]
-assert [g["id"] for g in groups]==["federal","industry","regional","rosseti-branches"]
-assert [len(g["clients"]) for g in groups]==[12,19,8,17]
+assert [g["id"] for g in groups]==["federal","industry","regional","rosseti-branches","historical"]
+assert [len(g["clients"]) for g in groups]==[11,18,8,16,3]
 assert [n for g in groups for n in g["clients"]]==order
-assert set(groups[3]["clients"])=={9,10,39,40,51,52,53,54,55,56,57,58,59,60,61,62,63}
+assert set(groups[3]["clients"])=={9,10,39,40,51,52,53,54,55,56,57,58,59,60,62,63}
 assert not any("Россети" in revision[n-1].get("displayName",revision[n-1]["currentName"]) for n in groups[2]["clients"])
+assert groups[4]["clients"]==[17,18,61]
+assert groups[3]["title"]=="Группа компаний «Россети»"
+assert {n:revision[n-1]["displayName"] for n in (14,17,18,42,61)}=={14:"SBER CIB",17:"ФСК ЕЭС (Россети)",18:"Тройка Диалог – SBER CIB",42:"Центр управления полётами",61:"Россети Кубань (Кубаньэнерго)"}
 public_ids=[f'client-{n:02d}' for n in order]
 public_set={c["number"] for c in public}
 assert 48 not in public_set and revision[47]["status"]=="archive"
@@ -91,7 +94,8 @@ try:
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             assert page.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="requisites.html"
             assert page.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="reviews.html"
-            assert page.locator(".client-group").count()==4
+            assert page.locator(".client-group").count()==5
+            assert "ныне" not in page.locator("main").inner_text().lower()
             columns=5 if width>1080 else 4 if width>650 else 2
             for group in groups:
                 section=page.locator("#"+group["id"])

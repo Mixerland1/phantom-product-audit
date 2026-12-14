@@ -337,7 +337,8 @@
         "source": "https://sbercib.ru/",
         "sha256": "de0d449d8acaf5fbbe70e6254492c9829f8733f5a7314a7c999f30f619a1b6d2",
         "artifact": 16627983602
-      }
+      },
+      "displayName": "SBER CIB"
     },
     {
       "number": 15,
@@ -402,7 +403,8 @@
       "sourcePage": "https://mdis.ru/about/clients/oao-fsk-ees/",
       "originalLogo": "assets/clients/17/logo/82cedb0d1cc26e4020ba.png",
       "lastStatusCheck": "2026-12-12",
-      "clientScope": "historical-customer-identity"
+      "clientScope": "historical-customer-identity",
+      "displayName": "ФСК ЕЭС (Россети)"
     },
     {
       "number": 18,
@@ -423,7 +425,8 @@
       "sourcePage": "https://mdis.ru/about/clients/troyka-dialog/",
       "originalLogo": "assets/clients/18/logo/9775dcbe97dc90e80b81.jpg",
       "lastStatusCheck": "2026-12-12",
-      "clientScope": "historical-customer-identity"
+      "clientScope": "historical-customer-identity",
+      "displayName": "Тройка Диалог – SBER CIB"
     },
     {
       "number": 19,
@@ -1142,7 +1145,7 @@
       "number": 42,
       "originalName": "Центр управления полётами (Королёв)",
       "currentName": "Центр управления полётами (Королёв)",
-      "displayName": "Центр управления полётами (Королёв)",
+      "displayName": "Центр управления полётами",
       "status": "keep",
       "public": true,
       "reason": "Контракт 2004; наименование исторического заказчика сохранено без утверждения о конкретном современном юрлице. Официальная отдельная ссылка и знак требуют проверки. Official institutional page of flight-control center; URL documented, current direct access timed out; do not claim HTTP PASS.",
@@ -2085,7 +2088,7 @@
       "number": 61,
       "originalName": "ПАО «Россети Кубань»",
       "currentName": "Филиал ПАО «Россети Юг» – Кубаньэнерго",
-      "displayName": "Россети Кубань (ныне Кубаньэнерго)",
+      "displayName": "Россети Кубань (Кубаньэнерго)",
       "status": "keep",
       "public": true,
       "reason": "Самостоятельный исходный заказчик; АО «Россети Кубань» присоединено к ПАО «Россети Юг» в качестве филиала «Кубаньэнерго» в 2025 году. Не утверждаем существование прежнего юрлица. Official successor branch page; historical Rosseti Kuban name and mark retained.",
@@ -2915,6 +2918,44 @@
           "count": 17
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "note": "По замечанию владельца упрощены публичные подписи №14,17,18,42,61: удалено «ныне», SBER CIB без дополнительных скобок, ЦУП без города. Отдельная группа «Исторические клиенты» для трёх карточек с историческими логотипами и подтверждёнными адресами правопреемников. Прочие ребрендинги уже используют актуальные знаки, не дублировать. Название «Группа компаний «Россети»» сохраняет исходное написание бренда.",
+      "groups": [
+        {
+          "id": "federal",
+          "title": "Федеральные компании",
+          "count": 11
+        },
+        {
+          "id": "industry",
+          "title": "Отраслевые организации",
+          "count": 18
+        },
+        {
+          "id": "regional",
+          "title": "Региональные компании",
+          "count": 8
+        },
+        {
+          "id": "rosseti-branches",
+          "title": "Группа компаний «Россети»",
+          "count": 16
+        },
+        {
+          "id": "historical",
+          "title": "Исторические клиенты",
+          "count": 3
+        }
+      ],
+      "displayNames": {
+        "14": "SBER CIB",
+        "17": "ФСК ЕЭС (Россети)",
+        "18": "Тройка Диалог – SBER CIB",
+        "42": "Центр управления полётами",
+        "61": "Россети Кубань (Кубаньэнерго)"
+      }
     }
   ],
   "catalogueOrder": [
@@ -2929,7 +2970,6 @@
     36,
     46,
     47,
-    17,
     50,
     37,
     41,
@@ -2940,7 +2980,6 @@
     3,
     27,
     20,
-    18,
     28,
     25,
     29,
@@ -2965,7 +3004,6 @@
     56,
     58,
     59,
-    61,
     62,
     9,
     10,
@@ -2973,7 +3011,10 @@
     40,
     51,
     52,
-    53
+    53,
+    17,
+    18,
+    61
   ],
   "catalogueGroups": [
     {
@@ -2990,8 +3031,7 @@
         49,
         36,
         46,
-        47,
-        17
+        47
       ]
     },
     {
@@ -3008,7 +3048,6 @@
         3,
         27,
         20,
-        18,
         28,
         25,
         29,
@@ -3035,7 +3074,7 @@
     },
     {
       "id": "rosseti-branches",
-      "title": "Компании и филиалы «Россетей»",
+      "title": "Группа компаний «Россети»",
       "clients": [
         54,
         60,
@@ -3045,7 +3084,6 @@
         56,
         58,
         59,
-        61,
         62,
         9,
         10,
@@ -3054,6 +3092,15 @@
         51,
         52,
         53
+      ]
+    },
+    {
+      "id": "historical",
+      "title": "Исторические клиенты",
+      "clients": [
+        17,
+        18,
+        61
       ]
     }
   ]
