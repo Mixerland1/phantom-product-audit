@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedOn": "2026-12-12",
+  "checkedOn": "2026-12-14",
   "policy": "Historical MDIS source establishes past customer relationship only. Current public card requires an existing operating organization/brand with identity matched; not evidence of an active MDIS contract. Preserve all original letters and asset history. Rebranded cards held until current logo and name are ready. No unverified legal succession. По решению владельца 12.12.2026 единица каталога — отдельный исходный заказчик МДИС, включая филиалы и самостоятельные исторические клиентские записи. Принадлежность к группе или смена юрлица не повод для объединения; merge только доказанный повтор одной и той же исходной клиентской записи после согласования владельца.",
   "cards": [
     {
@@ -725,6 +725,86 @@
       "sourcePage": "https://mdis.ru/about/clients/kompaniya-telesvyaz/",
       "originalLogo": "assets/clients/31/logo/6aece8cfe539ea65d793.jpg",
       "lastStatusCheck": "2026-12-12"
+    },
+    {
+      "number": 32,
+      "originalName": "ГК «Росатом»",
+      "currentName": "ГК «Росатом»",
+      "displayName": "Росатом",
+      "status": "keep",
+      "public": true,
+      "reason": "Старый сайт МДИС прямо называет ГК «Росатом» постоянным заказчиком; отраслевые материалы описывают сотрудничество и проекты АЭС. Это не утверждение о конкретном действующем договоре. Официальный домен подтверждён, прямой HTTP из среды аудита не подтверждён.",
+      "evidence": [
+        "https://mdis.ru/vacancies/",
+        "https://mdis.ru/solution/atom_icon/",
+        "https://www.rosatom.ru/",
+        "https://t.me/rosatomru"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/vacancies/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoEvidence": {
+        "path": "assets/clients/32/logo/official-document.png",
+        "source": "https://www.report.rosatom.ru/go/2020/rea_2020_old.pdf",
+        "sha256": "5201543cc31a5fa0a33f8d1e268426a98efda4d7199fd93c0b6301937c7b141c",
+        "sourcePdfSha256": "c88a5aeb0859b0874213e836f05e7daa430018491733c012732a3112e9323df1",
+        "sourcePage": 1,
+        "clip": [
+          24.77482177734375,
+          51.50555053710938,
+          114.09457397460936,
+          137.56545776367187
+        ],
+        "renderScale": 5,
+        "sourceRun": 49254527305,
+        "sourceJob": 151532703540,
+        "size": [
+          448,
+          431
+        ],
+        "note": "Официальный полноцветный знак, извлечён из PDF без перерисовки; исходная страница и полученный PNG визуально проверены. Размер результата рендера, не заявка на нативное разрешение растра."
+      }
+    },
+    {
+      "number": 33,
+      "originalName": "АО «Системный оператор Единой энергетической системы»",
+      "currentName": "АО «Системный оператор Единой энергетической системы»",
+      "displayName": "Системный оператор (СО ЕЭС)",
+      "status": "keep",
+      "public": true,
+      "reason": "Старый сайт МДИС прямо называет АО «СО ЕЭС» постоянным заказчиком, история подтверждает комплексное обновление на 67 объектах; официальный сайт идентифицирован. Это не утверждение о конкретном действующем договоре.",
+      "evidence": [
+        "https://mdis.ru/vacancies/",
+        "https://mdis.ru/about/history/",
+        "https://www.so-ups.ru/",
+        "https://www.so-ups.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/vacancies/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoEvidence": {
+        "path": "assets/clients/33/logo/official-document.png",
+        "source": "https://www.so-ups.ru/fileadmin/files/graph/Logo/logo_so_ups_all_new.pdf",
+        "sha256": "85dbd8dc080332a4b6a6f600da042c75d50baaa1082d1185993433540e3aed1f",
+        "sourcePdfSha256": "31a29b918add4b693d6fec3197b363ef119e6b1b4f249a9a00872150f3fcb156",
+        "sourcePage": 1,
+        "clip": [
+          91.67243835449219,
+          167.5360643310547,
+          435.14644439697264,
+          327.4951207275391
+        ],
+        "renderScale": 5,
+        "sourceRun": 49254527305,
+        "sourceJob": 151532703540,
+        "size": [
+          1718,
+          801
+        ],
+        "note": "Официальный полноцветный знак, извлечён из PDF без перерисовки; исходная страница и полученный PNG визуально проверены. Размер результата рендера, не заявка на нативное разрешение растра."
+      }
     }
   ],
   "history": [
@@ -942,6 +1022,52 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "previousMain": "931a951f99d5854929b310e549e211c9b54f7060",
+      "note": "По указанию владельца добавлены 32/33 из опубликованных материалов МДИС; порядок первого ряда 32,11,33,14,01. Все исходные записи, оригинальные письма и архивы сохранены.",
+      "changes": [
+        {
+          "number": 32,
+          "status": "keep",
+          "public": true
+        },
+        {
+          "number": 33,
+          "status": "keep",
+          "public": true
+        }
+      ]
     }
+  ],
+  "catalogueOrder": [
+    32,
+    11,
+    33,
+    14,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    17,
+    18,
+    20,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
   ]
 }

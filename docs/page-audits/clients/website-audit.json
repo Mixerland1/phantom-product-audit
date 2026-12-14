@@ -621,6 +621,38 @@
         "status": "unreachable-from-runner",
         "error": "SSL certificate verification failed"
       }
+    },
+    {
+      "number": 32,
+      "title": "ГК «Росатом»",
+      "website": "https://www.rosatom.ru/",
+      "evidence": "https://t.me/rosatomru",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Старый сайт МДИС прямо называет ГК «Росатом» постоянным заказчиком; отраслевые материалы описывают сотрудничество и проекты АЭС. Это не утверждение о конкретном действующем договоре. Официальный домен подтверждён, прямой HTTP из среды аудита не подтверждён.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "date": "2026-12-14",
+        "status": "official-domain-confirmed-direct-unavailable",
+        "note": "Не заявляется новый HTTP PASS из runner."
+      }
+    },
+    {
+      "number": 33,
+      "title": "АО «Системный оператор Единой энергетической системы»",
+      "website": "https://www.so-ups.ru/",
+      "evidence": "https://www.so-ups.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Старый сайт МДИС прямо называет АО «СО ЕЭС» постоянным заказчиком, история подтверждает комплексное обновление на 67 объектах; официальный сайт идентифицирован. Это не утверждение о конкретном действующем договоре.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "date": "2026-12-14",
+        "status": "official-page-reviewed",
+        "note": "Не заявляется новый HTTP PASS из runner."
+      }
     }
   ],
   "lastNetworkRun": {
