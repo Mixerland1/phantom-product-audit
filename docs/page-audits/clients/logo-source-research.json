@@ -1229,5 +1229,285 @@
       }
     ],
     "note": "Rejected unrelated search icons; official exact logo pending for other clients. Do not auto-promote."
+  },
+  "completeBrandResearch": {
+    "date": "2026-12-14",
+    "targets": [
+      {
+        "number": 34,
+        "kind": "commons",
+        "file": "Rosneft.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rosneft.svg"
+      },
+      {
+        "number": 35,
+        "kind": "commons",
+        "file": "RZD.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:RZD.svg"
+      },
+      {
+        "number": 41,
+        "kind": "image",
+        "url": "https://corpmedia.ru/images/cache/320x200/00/34/13419.jpg",
+        "source": "https://corpmedia.ru/akmr/members/?id=14813"
+      },
+      {
+        "number": 43,
+        "kind": "commons",
+        "file": "Sberbank_Logo_2020.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sberbank_Logo_2020.svg"
+      },
+      {
+        "number": 44,
+        "kind": "commons",
+        "file": "Gazprom_logo_in_russian_languaje.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gazprom_logo_in_russian_languaje.svg"
+      },
+      {
+        "number": 45,
+        "kind": "commons",
+        "file": "Raiffeisen_Bank_2022_RU_Logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Raiffeisen_Bank_2022_RU_Logo.svg"
+      },
+      {
+        "number": 46,
+        "kind": "commons",
+        "file": "Основной_вариант_логотипа_Госкорпорации_«Роскосмос».png",
+        "source": "https://commons.wikimedia.org/wiki/File:Основной_вариант_логотипа_Госкорпорации_«Роскосмос».png"
+      },
+      {
+        "number": 47,
+        "kind": "commons",
+        "file": "New_emblem_of_the_Russian_Ministry_of_Emergency_Situations.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:New_emblem_of_the_Russian_Ministry_of_Emergency_Situations.svg"
+      },
+      {
+        "number": 48,
+        "kind": "commons",
+        "file": "Siemens-logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Siemens-logo.svg"
+      },
+      {
+        "number": 49,
+        "kind": "pdf",
+        "url": "https://dp.rushydro.ru/upload/iblock/cb5/ewu9z5cs8eyng4dffwwpas8wp2ob0r8m.pdf",
+        "page": 6,
+        "clip": [
+          0.014,
+          0.031,
+          0.119,
+          0.087
+        ],
+        "source": "https://dp.rushydro.ru/upload/iblock/cb5/ewu9z5cs8eyng4dffwwpas8wp2ob0r8m.pdf#page=7"
+      },
+      {
+        "number": 50,
+        "kind": "image",
+        "url": "https://www.ra-national.ru/wp-content/uploads/2026/03/tplusgroup_3x1.png",
+        "source": "https://www.ra-national.ru/t-plus/"
+      },
+      {
+        "number": 39,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+        "page": 6,
+        "clip": [
+          0.097,
+          0.376,
+          0.277,
+          0.411
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+      },
+      {
+        "number": 40,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+        "page": 6,
+        "clip": [
+          0.097,
+          0.249,
+          0.242,
+          0.285
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+      },
+      {
+        "number": 51,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+        "page": 6,
+        "clip": [
+          0.097,
+          0.123,
+          0.242,
+          0.159
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+      },
+      {
+        "number": 52,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+        "page": 6,
+        "clip": [
+          0.518,
+          0.249,
+          0.662,
+          0.285
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+      },
+      {
+        "number": 53,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+        "page": 6,
+        "clip": [
+          0.097,
+          0.628,
+          0.242,
+          0.664
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7"
+      },
+      {
+        "number": 54,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "page": 5,
+        "clip": [
+          0.225,
+          0.209,
+          0.464,
+          0.254
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6"
+      },
+      {
+        "number": 55,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "page": 4,
+        "clip": [
+          0.224,
+          0.441,
+          0.435,
+          0.491
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5"
+      },
+      {
+        "number": 56,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "page": 5,
+        "clip": [
+          0.225,
+          0.062,
+          0.419,
+          0.107
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6"
+      },
+      {
+        "number": 57,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "page": 5,
+        "clip": [
+          0.225,
+          0.427,
+          0.416,
+          0.471
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6"
+      },
+      {
+        "number": 58,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "page": 4,
+        "clip": [
+          0.225,
+          0.68,
+          0.435,
+          0.731
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5"
+      },
+      {
+        "number": 59,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "page": 5,
+        "clip": [
+          0.225,
+          0.134,
+          0.448,
+          0.178
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6"
+      },
+      {
+        "number": 60,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "page": 4,
+        "clip": [
+          0.231,
+          0.838,
+          0.498,
+          0.887
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5"
+      },
+      {
+        "number": 61,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "page": 5,
+        "clip": [
+          0.225,
+          0.28,
+          0.416,
+          0.324
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6"
+      },
+      {
+        "number": 62,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "page": 4,
+        "clip": [
+          0.225,
+          0.275,
+          0.435,
+          0.326
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5"
+      },
+      {
+        "number": 63,
+        "kind": "pdf",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "page": 5,
+        "clip": [
+          0.225,
+          0.351,
+          0.416,
+          0.396
+        ],
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6"
+      },
+      {
+        "number": 42,
+        "kind": "site",
+        "url": "https://tsniimash.ru/science/scientific-and-technical-centers/flight-control-center-fcc/about-fcc/",
+        "source": "https://tsniimash.ru/science/scientific-and-technical-centers/flight-control-center-fcc/about-fcc/"
+      }
+    ],
+    "notes": "Direct verified brand file candidates, official Rosseti brandbook crops, source and digest recorded. No auto-promotion; visual approval required. 2019 historical marks marked as such."
   }
 }
