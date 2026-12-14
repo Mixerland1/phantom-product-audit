@@ -822,10 +822,32 @@
       "sourcePage": "https://mdis.ru/news/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-rosneft-vankor.html"
+      "relatedPage": "news-rosneft-vankor.html",
+      "logoEvidence": {
+        "path": "assets/clients/34/logo/verified-source.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Rosneft.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rosneft.svg",
+        "sha256": "ccd29aa5d71d516818bc2d118cfdc8cceeec3bde8a6ee4da68d4949fc56bc116",
+        "sourceSha256": "7e21f5c6cd55043f6f3026148798019faa9ea8a98f8a8bbd728e23823e6cb08c",
+        "sourceSize": [
+          1000,
+          588
+        ],
+        "size": [
+          800,
+          470
+        ],
+        "crop": [
+          0,
+          0,
+          1000,
+          588
+        ],
+        "kind": "commons",
+        "sourceRun": 49267245185,
+        "sourceJob": 151576067106,
+        "note": "Published Rosneft Russian-language mark, source attributes artwork to Rosneft; rasterized authentic source (green/yellow variant)."
+      }
     },
     {
       "number": 35,
@@ -845,10 +867,32 @@
       "sourcePage": "https://mdis.ru/news/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-rzd-project.html"
+      "relatedPage": "news-rzd-project.html",
+      "logoEvidence": {
+        "path": "assets/clients/35/logo/verified-source.png",
+        "source": "https://commons.wikimedia.org/wiki/File:RZD.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/RZD.svg",
+        "sha256": "50cb3189db184470bc4b033f60bcf51d73fc6c6f59e092e63defc245334a3c5f",
+        "sourceSha256": "1047fa222df7157fd2b804116b2cc74fc1dbe0eb71f588f07611f33dfc88ef34",
+        "size": [
+          800,
+          127
+        ],
+        "sourceSize": [
+          1000,
+          159
+        ],
+        "crop": [
+          0,
+          0,
+          1000,
+          159
+        ],
+        "kind": "commons",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Authentic brand artwork from Wikimedia repository, original author/source recorded on linked file page; rasterized/cropped without redraw."
+      }
     },
     {
       "number": 36,
@@ -963,10 +1007,40 @@
       "sourcePage": "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-rosseti-northwest.html"
+      "relatedPage": "news-rosseti-northwest.html",
+      "logoEvidence": {
+        "path": "assets/clients/39/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+        "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+        "sha256": "3f780976c718e13dc19d7f99949c22ffc99edb832f9948ed7d8884f820c23f07",
+        "sourceSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+        "size": [
+          800,
+          197
+        ],
+        "sourceSize": [
+          859,
+          237
+        ],
+        "crop": [
+          15,
+          16,
+          848,
+          221
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 7,
+        "clip": [
+          57.74173065185547,
+          316.5505537109375,
+          164.89133392333986,
+          346.0166956787109
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 40,
@@ -985,10 +1059,40 @@
       "sourcePage": "https://mdis.ru/about/history/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-rosseti-east-training.html"
+      "relatedPage": "news-rosseti-east-training.html",
+      "logoEvidence": {
+        "path": "assets/clients/40/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+        "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+        "sha256": "1f4a83baf83c9a86c8bf88446e4e0d87272c4a7ec759b6b371b36106ba476959",
+        "sourceSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+        "size": [
+          651,
+          205
+        ],
+        "sourceSize": [
+          692,
+          243
+        ],
+        "crop": [
+          15,
+          21,
+          666,
+          226
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 7,
+        "clip": [
+          57.74173065185547,
+          209.63055285644532,
+          144.05668884277344,
+          239.93858459472654
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 41,
@@ -997,19 +1101,42 @@
       "displayName": "Атомстройэкспорт",
       "status": "keep",
       "public": true,
-      "reason": "Контракт 2006 на производство и установку системы на АЭС Куданкулам. Современное название АО «Атомстройэкспорт»; официальный сайт дивизиона.",
+      "reason": "Контракт 2006 на производство и установку системы на АЭС Куданкулам. Современное название АО «Атомстройэкспорт»; официальный сайт дивизиона. Exact official domain listed in membership profile (without www); direct HTTP verification pending.",
       "evidence": [
         "https://mdis.ru/about/history/",
-        "https://www.ase-ec.ru/"
+        "https://www.ase-ec.ru/",
+        "https://corpmedia.ru/akmr/members/?id=14813"
       ],
       "sourceDocuments": [],
       "sourcePage": "https://mdis.ru/about/history/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "history.html"
+      "relatedPage": "history.html",
+      "logoEvidence": {
+        "path": "assets/clients/41/logo/verified-source.png",
+        "source": "https://corpmedia.ru/akmr/members/?id=14813",
+        "url": "https://corpmedia.ru/images/cache/320x200/00/34/13419.jpg",
+        "sha256": "2a20aeb88bc2580e080a8387f3373e83fd091f68922a56e9489de17966bbe884",
+        "sourceSha256": "f4229c3833b1deca603841a6f89765aad6ee1fb2d79bf2d053fc6fe8b44aaa4c",
+        "size": [
+          237,
+          109
+        ],
+        "sourceSize": [
+          320,
+          200
+        ],
+        "crop": [
+          41,
+          45,
+          278,
+          154
+        ],
+        "kind": "image",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Actual published brand mark from named organization profile; cropped white margins, no enlargement."
+      }
     },
     {
       "number": 42,
@@ -1018,18 +1145,49 @@
       "displayName": "Центр управления полётами (Королёв)",
       "status": "keep",
       "public": true,
-      "reason": "Контракт 2004; наименование исторического заказчика сохранено без утверждения о конкретном современном юрлице. Официальная отдельная ссылка и знак требуют проверки.",
+      "reason": "Контракт 2004; наименование исторического заказчика сохранено без утверждения о конкретном современном юрлице. Официальная отдельная ссылка и знак требуют проверки. Official institutional page of flight-control center; URL documented, current direct access timed out; do not claim HTTP PASS.",
       "evidence": [
-        "https://mdis.ru/about/history/"
+        "https://mdis.ru/about/history/",
+        "https://tsniimash.ru/science/scientific-and-technical-centers/flight-control-center-fcc/about-fcc/"
       ],
       "sourceDocuments": [],
       "sourcePage": "https://mdis.ru/about/history/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "history.html"
+      "relatedPage": "history.html",
+      "logoEvidence": {
+        "path": "assets/clients/42/logo/verified-source.png",
+        "url": "https://xn--80ajufr.xn--d1acj3b/api/files/link/download?link=pQqpiEUU3Z3rJyML_gAwzF7OaIHOf2AVjOZ8wkwMfbtm4UVWM8BXzAMloa4lPB8gxDvs8j0TxkNKn227OCLHrwJ29YzJdP1xBpVpkLDdR8qokAI91ZrWFWuSS6LabXcizkWtNNufgEspEuaVhAtXhOPw4jY7Kgq78ff8MrY0NIoGLizfMjF6WyVoEISCLUrplwpyb5S2m7_rwZ5L8pz55D8EpmM_Q8ef88t7s6h1lgqZFIphzmtz3qUEO9zV1MOs2lmepSOP-lPkMd2i9flUWmV0n0BkvcakzLKbU9XZ7mMmoCl0eVV8NfIKjDW53HrJeDpIyVnGWzpduNh0Q7PY1R6lzdHYndw2cPWpAZkDhYdLage6nqkvQajjVTU76H1OavVgAXS4mkkRAhJysuQg7C1WzcCoyjK8bUa9K7wyaHE4xXdoM9Xl-nuB0kpUMSmoTNJ2ZpJqZAZ9FxYIAt9k6Sdu7Djl6KiuGD8KsAzTmy79RmSkTzcq5poINEnV7mc5XBpQSObm8ktSp9snvZ-tO_tH58qA0jqXrSPdgS2h-hT0zeM9HFIRdfRQks2QHCHc042FyvC0UHNihn9IlEcbKJQUQfd9jZPhhqirzRGb1RwIMrULGugkXcBtoxlFDXQ9r95mipmAWhF7ZNLycPb_uTIR5_RlWaOylASTfN6x3JpoGIDJfAeucucZAvZA8HkBkWnsCC4aE6SmViOACLngnX2wd903gSe-F3t9iz5jD-xsZE8NMPsaQN1Tq-gNU3TQJM2kFiZzdjCz-dBqmqE1sg",
+        "source": "https://xn--80ajufr.xn--d1acj3b/api/files/link/download?link=pQqpiEUU3Z3rJyML_gAwzF7OaIHOf2AVjOZ8wkwMfbtm4UVWM8BXzAMloa4lPB8gxDvs8j0TxkNKn227OCLHrwJ29YzJdP1xBpVpkLDdR8qokAI91ZrWFWuSS6LabXcizkWtNNufgEspEuaVhAtXhOPw4jY7Kgq78ff8MrY0NIoGLizfMjF6WyVoEISCLUrplwpyb5S2m7_rwZ5L8pz55D8EpmM_Q8ef88t7s6h1lgqZFIphzmtz3qUEO9zV1MOs2lmepSOP-lPkMd2i9flUWmV0n0BkvcakzLKbU9XZ7mMmoCl0eVV8NfIKjDW53HrJeDpIyVnGWzpduNh0Q7PY1R6lzdHYndw2cPWpAZkDhYdLage6nqkvQajjVTU76H1OavVgAXS4mkkRAhJysuQg7C1WzcCoyjK8bUa9K7wyaHE4xXdoM9Xl-nuB0kpUMSmoTNJ2ZpJqZAZ9FxYIAt9k6Sdu7Djl6KiuGD8KsAzTmy79RmSkTzcq5poINEnV7mc5XBpQSObm8ktSp9snvZ-tO_tH58qA0jqXrSPdgS2h-hT0zeM9HFIRdfRQks2QHCHc042FyvC0UHNihn9IlEcbKJQUQfd9jZPhhqirzRGb1RwIMrULGugkXcBtoxlFDXQ9r95mipmAWhF7ZNLycPb_uTIR5_RlWaOylASTfN6x3JpoGIDJfAeucucZAvZA8HkBkWnsCC4aE6SmViOACLngnX2wd903gSe-F3t9iz5jD-xsZE8NMPsaQN1Tq-gNU3TQJM2kFiZzdjCz-dBqmqE1sg#page=24",
+        "sha256": "2ccb4c35014d0cac967a7195089a54c114fde911928a16ae6d29e122b09dd186",
+        "sourceSha256": "c13a2d6d98cf2856257950d15cd34b1a6508c8056c13187483262a778867abc6",
+        "sourceSize": [
+          861,
+          865
+        ],
+        "size": [
+          483,
+          500
+        ],
+        "crop": [
+          53,
+          46,
+          804,
+          823
+        ],
+        "kind": "pdf",
+        "page": 24,
+        "clip": [
+          293.76,
+          153.89999999999998,
+          401.28,
+          261.9
+        ],
+        "renderScale": 8,
+        "sourceRun": 49267245185,
+        "sourceJob": 151576067106,
+        "note": "Historical flight-control center emblem extracted from public educational presentation (page 24); visibly low native source detail, no redraw."
+      }
     },
     {
       "number": 43,
@@ -1047,10 +1205,32 @@
       "sourcePage": "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-article-crm.html"
+      "relatedPage": "news-article-crm.html",
+      "logoEvidence": {
+        "path": "assets/clients/43/logo/verified-source.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Sberbank_Logo_2020.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sberbank_Logo_2020.svg",
+        "sha256": "cf20e9a4f14ef01a287fdc72909167d8fda0ed5b2ae62315469a55e9ebf1fabb",
+        "sourceSha256": "501968785ee67e79fadb585a4dacd7dcd898b75a96e0e13da9873ef5eb92633f",
+        "size": [
+          800,
+          124
+        ],
+        "sourceSize": [
+          1000,
+          167
+        ],
+        "crop": [
+          0,
+          2,
+          999,
+          157
+        ],
+        "kind": "commons",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Authentic brand artwork from Wikimedia repository, original author/source recorded on linked file page; rasterized/cropped without redraw."
+      }
     },
     {
       "number": 44,
@@ -1068,10 +1248,32 @@
       "sourcePage": "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-article-crm.html"
+      "relatedPage": "news-article-crm.html",
+      "logoEvidence": {
+        "path": "assets/clients/44/logo/verified-source.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Gazprom_logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gazprom_logo.svg",
+        "sha256": "ca70196e927db9f9e02ed2feb9958b9e4892ebc8ece53bf1c85863aa08b59078",
+        "sourceSha256": "684aab487e42ab490ca24b9e12c4772335738ba1f3f0dc252af220a588f556f7",
+        "sourceSize": [
+          1000,
+          495
+        ],
+        "size": [
+          800,
+          385
+        ],
+        "crop": [
+          14,
+          14,
+          986,
+          482
+        ],
+        "kind": "commons",
+        "sourceRun": 49268050019,
+        "sourceJob": 151578827692,
+        "note": "Parent-company Gazprom flame mark with Latin wordmark. Rejected mislabeled Gazprom Neft candidate; original SVG source history identifies Gazprom."
+      }
     },
     {
       "number": 45,
@@ -1090,10 +1292,40 @@
       "sourcePage": "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-article-crm.html"
+      "relatedPage": "news-article-crm.html",
+      "logoEvidence": {
+        "path": "assets/clients/45/logo/verified-source.png",
+        "url": "https://www.raiffeisen.ru/static/common/payroll/pdf/transit-acc.pdf",
+        "source": "https://www.raiffeisen.ru/static/common/payroll/pdf/transit-acc.pdf#page=12",
+        "sha256": "4a9a61a1f1907c561b394350805aa6fe85426f3552841d05cc15ada7da266780",
+        "sourceSha256": "2c4489a4b43f53fb146baa34d954a981e8db8e380b94c5e5f699d455deadfa7c",
+        "sourceSize": [
+          1276,
+          347
+        ],
+        "size": [
+          800,
+          218
+        ],
+        "crop": [
+          0,
+          0,
+          1276,
+          347
+        ],
+        "kind": "pdf",
+        "page": 12,
+        "clip": [
+          78.72,
+          85.86,
+          238.07999999999998,
+          129.06
+        ],
+        "renderScale": 8,
+        "sourceRun": 49267245185,
+        "sourceJob": 151576067106,
+        "note": "Current bank brand block from bank's own published document, yellow field preserved."
+      }
     },
     {
       "number": 46,
@@ -1111,10 +1343,40 @@
       "sourcePage": "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-article-corporate-security.html"
+      "relatedPage": "news-article-corporate-security.html",
+      "logoEvidence": {
+        "path": "assets/clients/46/logo/verified-source.png",
+        "url": "https://www.akademgorodok2.ru/wp-content/uploads/2019/08/roscosmos-identity.pdf",
+        "source": "https://www.akademgorodok2.ru/wp-content/uploads/2019/08/roscosmos-identity.pdf#page=3",
+        "sha256": "333734de1d84be11b049f26c2396639c832cda70b195fca35664a44a309e33b7",
+        "sourceSha256": "f0289ad6df0e3f846834f1e6435adb648ac27df26872324640ddaf5536645f5b",
+        "sourceSize": [
+          2115,
+          412
+        ],
+        "size": [
+          800,
+          118
+        ],
+        "crop": [
+          41,
+          60,
+          2060,
+          359
+        ],
+        "kind": "pdf",
+        "page": 3,
+        "clip": [
+          164.8914522705078,
+          299.71284521484375,
+          429.19399670410155,
+          351.06813610839845
+        ],
+        "renderScale": 8,
+        "sourceRun": 49267245185,
+        "sourceJob": 151576067106,
+        "note": "Roscosmos corporate identity manual, original published brand block, no redraw."
+      }
     },
     {
       "number": 47,
@@ -1132,10 +1394,32 @@
       "sourcePage": "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-article-corporate-security.html"
+      "relatedPage": "news-article-corporate-security.html",
+      "logoEvidence": {
+        "path": "assets/clients/47/logo/verified-source.png",
+        "source": "https://commons.wikimedia.org/wiki/File:New_emblem_of_the_Russian_Ministry_of_Emergency_Situations.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/New_emblem_of_the_Russian_Ministry_of_Emergency_Situations.svg",
+        "sha256": "cc3d1c1d651bb3fe7d57f749d7b818167759b5242dec7c0e27b07f1f7af298d6",
+        "sourceSha256": "1d6145a1df9d4d4645f8a060f21ed0d1c1eecc0b62472c8adb06135ecbb29388",
+        "size": [
+          369,
+          500
+        ],
+        "sourceSize": [
+          1000,
+          1362
+        ],
+        "crop": [
+          0,
+          5,
+          999,
+          1358
+        ],
+        "kind": "commons",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Authentic brand artwork from Wikimedia repository, original author/source recorded on linked file page; rasterized/cropped without redraw."
+      }
     },
     {
       "number": 48,
@@ -1143,10 +1427,11 @@
       "currentName": "Siemens (историческое упоминание)",
       "status": "keep",
       "public": true,
-      "reason": "Назван клиентом в старой статье, однако российский бизнес был свёрнут; точная организация-заказчик не идентифицирована. Не подменять современным юрлицом. По новому прямому указанию владельца показать как исторического клиента, без ссылки на современное российское юрлицо.",
+      "reason": "Назван клиентом в старой статье, однако российский бизнес был свёрнут; точная организация-заказчик не идентифицирована. Не подменять современным юрлицом. По новому прямому указанию владельца показать как исторического клиента, без ссылки на современное российское юрлицо. Global official Siemens corporate site, not a Russian successor; historical customer label retained.",
       "evidence": [
         "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
-        "https://press.siemens.com/global/en/pressrelease/siemens-wind-down-russian-business"
+        "https://press.siemens.com/global/en/pressrelease/siemens-wind-down-russian-business",
+        "https://www.siemens.com/global/en.html"
       ],
       "sourceDocuments": [],
       "sourcePage": "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
@@ -1154,9 +1439,31 @@
       "lastStatusCheck": "2026-12-14",
       "displayName": "Siemens (исторический клиент)",
       "historical": true,
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Exact historical entity not identified; historical label mandatory; no current-contract assertion."
+      "logoEvidence": {
+        "path": "assets/clients/48/logo/verified-source.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Siemens-logo.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Siemens-logo.svg",
+        "sha256": "f75117d1c412e7490cf9ec2b2525e02b41dd42a1f6107284a31992a5c03580b5",
+        "sourceSha256": "9aecdd21358888517612816505e9dd31250d9ee63a4b7c48bdab05164af75bb9",
+        "size": [
+          800,
+          128
+        ],
+        "sourceSize": [
+          1000,
+          238
+        ],
+        "crop": [
+          32,
+          44,
+          964,
+          193
+        ],
+        "kind": "commons",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Authentic brand artwork from Wikimedia repository, original author/source recorded on linked file page; rasterized/cropped without redraw."
+      }
     },
     {
       "number": 49,
@@ -1175,10 +1482,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/49/logo/verified-source.png",
+        "source": "https://dp.rushydro.ru/upload/iblock/cb5/ewu9z5cs8eyng4dffwwpas8wp2ob0r8m.pdf#page=7",
+        "url": "https://dp.rushydro.ru/upload/iblock/cb5/ewu9z5cs8eyng4dffwwpas8wp2ob0r8m.pdf",
+        "sha256": "28ce61fe8bdc449fa93bc2185f879757502078b3821e89fa7c5092b7b5fb0223",
+        "sourceSha256": "00ccb12f18d8e5371ed764f347e5108284fe91ceea6971f88bbc2bc067f5735e",
+        "size": [
+          787,
+          221
+        ],
+        "sourceSize": [
+          839,
+          252
+        ],
+        "crop": [
+          22,
+          16,
+          809,
+          237
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 7,
+        "clip": [
+          13.96835986328125,
+          17.398439697265626,
+          118.73105883789061,
+          48.82787915039062
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 50,
@@ -1197,10 +1534,32 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/50/logo/verified-source.png",
+        "source": "https://www.ra-national.ru/t-plus/",
+        "url": "https://www.ra-national.ru/wp-content/uploads/2026/03/tplusgroup_3x1.png",
+        "sha256": "455162fe05d74f79e1b610e1e6da6a920252be3fe6b988402d413a72f91f6491",
+        "sourceSha256": "bc87151d1fc1d38d3073d71706c71e5e2f96d06c392f09bb673d9c3c04dfa097",
+        "size": [
+          163,
+          99
+        ],
+        "sourceSize": [
+          300,
+          100
+        ],
+        "crop": [
+          53,
+          1,
+          216,
+          100
+        ],
+        "kind": "image",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Actual published brand mark from named organization profile; cropped white margins, no enlargement."
+      }
     },
     {
       "number": 51,
@@ -1219,10 +1578,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/51/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+        "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+        "sha256": "a74db9be5d7b94e9e8a11692593e05756bc34b96fe37dfd25e15f43cdb41c2c3",
+        "sourceSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+        "size": [
+          651,
+          204
+        ],
+        "sourceSize": [
+          692,
+          243
+        ],
+        "crop": [
+          15,
+          20,
+          666,
+          224
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 7,
+        "clip": [
+          57.74173065185547,
+          103.55244177246094,
+          144.05668884277344,
+          133.8604735107422
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 52,
@@ -1241,10 +1630,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/52/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+        "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+        "sha256": "44e5a7bfb004a13a247c7e4380172def30df003e7e3aa1225490a0a27eabcb29",
+        "sourceSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+        "size": [
+          650,
+          205
+        ],
+        "sourceSize": [
+          687,
+          243
+        ],
+        "crop": [
+          17,
+          21,
+          667,
+          226
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 7,
+        "clip": [
+          308.3527471923828,
+          209.63055285644532,
+          394.07242980957034,
+          239.93858459472654
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 53,
@@ -1263,10 +1682,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/53/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+        "url": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf",
+        "sha256": "1abb8a1442a484803ec47e0b964d4e5e3074649fbd22a01ad0e78fcc8b4866d2",
+        "sourceSha256": "5dac6a91e9bf291ce99afe699989c3a5a314adf23a88ed27bad3bcb4ca721591",
+        "size": [
+          651,
+          205
+        ],
+        "sourceSize": [
+          692,
+          244
+        ],
+        "crop": [
+          15,
+          20,
+          666,
+          225
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 7,
+        "clip": [
+          57.74173065185547,
+          528.7067758789062,
+          144.05668884277344,
+          559.0148076171876
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 54,
@@ -1285,10 +1734,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/54/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "sha256": "d7918287545eb1e9e9f61b09a1ad1ba5b3a962baa3be0f56941f403f6955614e",
+        "sourceSha256": "b26fad1831adbf7db4428a98ed51576d226f2b9efe8a608261ee7c8f50d533a7",
+        "size": [
+          800,
+          200
+        ],
+        "sourceSize": [
+          1139,
+          304
+        ],
+        "crop": [
+          17,
+          8,
+          1124,
+          285
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 6,
+        "clip": [
+          133.94700164794924,
+          175.96127642822265,
+          276.2284833984375,
+          213.84767565917969
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 55,
@@ -1307,10 +1786,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/55/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "sha256": "3aabdf9335855841e66c014ef7f245235dc0be741d2940caebbe97fee022d0e4",
+        "sourceSha256": "b26fad1831adbf7db4428a98ed51576d226f2b9efe8a608261ee7c8f50d533a7",
+        "size": [
+          800,
+          251
+        ],
+        "sourceSize": [
+          1006,
+          338
+        ],
+        "crop": [
+          28,
+          26,
+          981,
+          325
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 5,
+        "clip": [
+          133.351681640625,
+          371.28671246337893,
+          258.96420318603515,
+          413.3827116088867
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 56,
@@ -1329,10 +1838,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/56/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "sha256": "259e1f856ca6067fb1b4d2b3aafe56a95d0daa93c5fe768d6f138ebf4f73d4f0",
+        "sourceSha256": "b26fad1831adbf7db4428a98ed51576d226f2b9efe8a608261ee7c8f50d533a7",
+        "size": [
+          800,
+          259
+        ],
+        "sourceSize": [
+          925,
+          304
+        ],
+        "crop": [
+          29,
+          16,
+          899,
+          298
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 6,
+        "clip": [
+          133.94700164794924,
+          52.19903894042969,
+          249.43908306884765,
+          90.08543817138671
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 57,
@@ -1351,10 +1890,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/57/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "sha256": "a3cedb8b2688d7b01191ea2717b7c21292137a7a85df34d7acb2b46638b59bae",
+        "sourceSha256": "b26fad1831adbf7db4428a98ed51576d226f2b9efe8a608261ee7c8f50d533a7",
+        "size": [
+          800,
+          251
+        ],
+        "sourceSize": [
+          911,
+          298
+        ],
+        "crop": [
+          17,
+          8,
+          882,
+          279
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 6,
+        "clip": [
+          133.94700164794924,
+          359.4998327026367,
+          247.65312304687498,
+          396.54431195068355
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 58,
@@ -1373,10 +1942,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/58/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "sha256": "9f1a19c76a6b304eb4b94b1f61d705f2772f7ee53dda6ff39234e910249530f5",
+        "sourceSha256": "b26fad1831adbf7db4428a98ed51576d226f2b9efe8a608261ee7c8f50d533a7",
+        "size": [
+          800,
+          251
+        ],
+        "sourceSize": [
+          1001,
+          344
+        ],
+        "crop": [
+          17,
+          28,
+          969,
+          327
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 5,
+        "clip": [
+          133.94700164794924,
+          572.5055883789063,
+          258.96420318603515,
+          615.4435075073242
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 59,
@@ -1395,10 +1994,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/59/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "sha256": "e648d91a0f8c2ce4d7d227bfd0200c3dd09ef2ba27e0c74520cc5078bc361d6d",
+        "sourceSha256": "b26fad1831adbf7db4428a98ed51576d226f2b9efe8a608261ee7c8f50d533a7",
+        "size": [
+          800,
+          213
+        ],
+        "sourceSize": [
+          1063,
+          297
+        ],
+        "crop": [
+          17,
+          11,
+          1034,
+          282
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 6,
+        "clip": [
+          133.94700164794924,
+          112.81727770996095,
+          266.70336328125,
+          149.86175695800782
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 60,
@@ -1417,10 +2046,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/60/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "sha256": "79472afbf62330c7e69a2781e42af357e86ebd2184d732c9a8324d868633d20b",
+        "sourceSha256": "b26fad1831adbf7db4428a98ed51576d226f2b9efe8a608261ee7c8f50d533a7",
+        "size": [
+          800,
+          191
+        ],
+        "sourceSize": [
+          1272,
+          331
+        ],
+        "crop": [
+          21,
+          22,
+          1241,
+          314
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Authentic 2019 group brand standard uses grammatical historical name; replacement with current lockup desired.",
+        "page": 5,
+        "clip": [
+          137.51892169189455,
+          705.5289456787109,
+          296.4693636474609,
+          746.7830248413086
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 61,
@@ -1429,20 +2088,51 @@
       "displayName": "Россети Кубань (ныне Кубаньэнерго)",
       "status": "keep",
       "public": true,
-      "reason": "Самостоятельный исходный заказчик; АО «Россети Кубань» присоединено к ПАО «Россети Юг» в качестве филиала «Кубаньэнерго» в 2025 году. Не утверждаем существование прежнего юрлица.",
+      "reason": "Самостоятельный исходный заказчик; АО «Россети Кубань» присоединено к ПАО «Россети Юг» в качестве филиала «Кубаньэнерго» в 2025 году. Не утверждаем существование прежнего юрлица. Official successor branch page; historical Rosseti Kuban name and mark retained.",
       "evidence": [
         "https://mdis.ru/solution/electro/",
         "https://www.rosseti-kuban.ru/press-tsentr/novosti-kompanii/news-20251201104927-167685/",
-        "https://www.rosseti-kuban.ru/"
+        "https://www.rosseti-kuban.ru/",
+        "https://kubanenergo.rosseti-yug.ru/"
       ],
       "sourceDocuments": [],
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/61/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "sha256": "1eeae78068d0f11199e0c01a47178a267780fbbe26e092f8d47356e9e47eda1c",
+        "sourceSha256": "b26fad1831adbf7db4428a98ed51576d226f2b9efe8a608261ee7c8f50d533a7",
+        "size": [
+          800,
+          251
+        ],
+        "sourceSize": [
+          911,
+          298
+        ],
+        "crop": [
+          17,
+          16,
+          882,
+          287
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Historical exact Rosseti Kuban mark, current successor link.",
+        "page": 6,
+        "clip": [
+          133.94700164794924,
+          235.73759521484376,
+          247.65312304687498,
+          272.78207446289065
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 62,
@@ -1461,10 +2151,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/62/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "sha256": "3675c488ac3162e682c9e08a0ec4f2a57b20cb4a3bf1b4092f10be902d63c4c1",
+        "sourceSha256": "b26fad1831adbf7db4428a98ed51576d226f2b9efe8a608261ee7c8f50d533a7",
+        "size": [
+          800,
+          251
+        ],
+        "sourceSize": [
+          1001,
+          344
+        ],
+        "crop": [
+          17,
+          21,
+          969,
+          320
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 5,
+        "clip": [
+          133.94700164794924,
+          231.527995300293,
+          258.96420318603515,
+          274.46591442871096
+        ],
+        "renderScale": 8
+      }
     },
     {
       "number": 63,
@@ -1483,10 +2203,40 @@
       "sourcePage": "https://mdis.ru/solution/electro/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "electroenergetika.html"
+      "relatedPage": "electroenergetika.html",
+      "logoEvidence": {
+        "path": "assets/clients/63/logo/verified-source.png",
+        "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+        "url": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf",
+        "sha256": "2cae675153b7fd428b40159d1483c809e065b51d84ffa90db1225e25e8e7757e",
+        "sourceSha256": "b26fad1831adbf7db4428a98ed51576d226f2b9efe8a608261ee7c8f50d533a7",
+        "size": [
+          800,
+          255
+        ],
+        "sourceSize": [
+          911,
+          304
+        ],
+        "crop": [
+          17,
+          17,
+          882,
+          293
+        ],
+        "kind": "pdf",
+        "sourceRun": 49266031739,
+        "sourceJob": 151571873931,
+        "note": "Exact published brand block from source document, no redraw; rendered dimensions are not original raster resolution.",
+        "page": 6,
+        "clip": [
+          133.94700164794924,
+          295.5139140014648,
+          247.65312304687498,
+          333.40031323242187
+        ],
+        "renderScale": 8
+      }
     }
   ],
   "history": [
@@ -1895,6 +2645,181 @@
         {
           "number": 38,
           "logo": "verified"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "previousMain": "bec466d9a5e30c0dbb456a7a9bae3aad8b2249f4",
+      "note": "22 previously missing logos actually reviewed and added; all 57 cards now have explicit destination links, including global Siemens and official flight-control center institutional page. 5 remaining source retrievals pending.",
+      "changes": [
+        {
+          "number": 48,
+          "logo": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Siemens-logo.svg",
+          "sha256": "f75117d1c412e7490cf9ec2b2525e02b41dd42a1f6107284a31992a5c03580b5"
+        },
+        {
+          "number": 43,
+          "logo": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Sberbank_Logo_2020.svg",
+          "sha256": "cf20e9a4f14ef01a287fdc72909167d8fda0ed5b2ae62315469a55e9ebf1fabb"
+        },
+        {
+          "number": 35,
+          "logo": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:RZD.svg",
+          "sha256": "50cb3189db184470bc4b033f60bcf51d73fc6c6f59e092e63defc245334a3c5f"
+        },
+        {
+          "number": 47,
+          "logo": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:New_emblem_of_the_Russian_Ministry_of_Emergency_Situations.svg",
+          "sha256": "cc3d1c1d651bb3fe7d57f749d7b818167759b5242dec7c0e27b07f1f7af298d6"
+        },
+        {
+          "number": 41,
+          "logo": "verified",
+          "source": "https://corpmedia.ru/akmr/members/?id=14813",
+          "sha256": "2a20aeb88bc2580e080a8387f3373e83fd091f68922a56e9489de17966bbe884"
+        },
+        {
+          "number": 49,
+          "logo": "verified",
+          "source": "https://dp.rushydro.ru/upload/iblock/cb5/ewu9z5cs8eyng4dffwwpas8wp2ob0r8m.pdf#page=7",
+          "sha256": "28ce61fe8bdc449fa93bc2185f879757502078b3821e89fa7c5092b7b5fb0223"
+        },
+        {
+          "number": 39,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+          "sha256": "3f780976c718e13dc19d7f99949c22ffc99edb832f9948ed7d8884f820c23f07"
+        },
+        {
+          "number": 40,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+          "sha256": "1f4a83baf83c9a86c8bf88446e4e0d87272c4a7ec759b6b371b36106ba476959"
+        },
+        {
+          "number": 51,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+          "sha256": "a74db9be5d7b94e9e8a11692593e05756bc34b96fe37dfd25e15f43cdb41c2c3"
+        },
+        {
+          "number": 52,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+          "sha256": "44e5a7bfb004a13a247c7e4380172def30df003e7e3aa1225490a0a27eabcb29"
+        },
+        {
+          "number": 53,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2025/11/5/220_liniya_brendbuk_volga_2025.pdf#page=7",
+          "sha256": "1abb8a1442a484803ec47e0b964d4e5e3074649fbd22a01ad0e78fcc8b4866d2"
+        },
+        {
+          "number": 54,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+          "sha256": "d7918287545eb1e9e9f61b09a1ad1ba5b3a962baa3be0f56941f403f6955614e"
+        },
+        {
+          "number": 55,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5",
+          "sha256": "3aabdf9335855841e66c014ef7f245235dc0be741d2940caebbe97fee022d0e4"
+        },
+        {
+          "number": 56,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+          "sha256": "259e1f856ca6067fb1b4d2b3aafe56a95d0daa93c5fe768d6f138ebf4f73d4f0"
+        },
+        {
+          "number": 57,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+          "sha256": "a3cedb8b2688d7b01191ea2717b7c21292137a7a85df34d7acb2b46638b59bae"
+        },
+        {
+          "number": 58,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5",
+          "sha256": "9f1a19c76a6b304eb4b94b1f61d705f2772f7ee53dda6ff39234e910249530f5"
+        },
+        {
+          "number": 59,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+          "sha256": "e648d91a0f8c2ce4d7d227bfd0200c3dd09ef2ba27e0c74520cc5078bc361d6d"
+        },
+        {
+          "number": 60,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5",
+          "sha256": "79472afbf62330c7e69a2781e42af357e86ebd2184d732c9a8324d868633d20b"
+        },
+        {
+          "number": 61,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+          "sha256": "1eeae78068d0f11199e0c01a47178a267780fbbe26e092f8d47356e9e47eda1c"
+        },
+        {
+          "number": 62,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=5",
+          "sha256": "3675c488ac3162e682c9e08a0ec4f2a57b20cb4a3bf1b4092f10be902d63c4c1"
+        },
+        {
+          "number": 63,
+          "logo": "verified",
+          "source": "https://www.rossetivolga.ru/i/files/2019/6/28/style_guide_2019.pdf#page=6",
+          "sha256": "2cae675153b7fd428b40159d1483c809e065b51d84ffa90db1225e25e8e7757e"
+        },
+        {
+          "number": 50,
+          "logo": "verified",
+          "source": "https://www.ra-national.ru/t-plus/",
+          "sha256": "455162fe05d74f79e1b610e1e6da6a920252be3fe6b988402d413a72f91f6491"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "note": "Last five authentic brand marks installed; all 57 published cards now have local logos and destination links. Gazprom Neft candidate explicitly rejected.",
+      "changes": [
+        {
+          "number": 34,
+          "logo": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Rosneft.svg",
+          "sha256": "ccd29aa5d71d516818bc2d118cfdc8cceeec3bde8a6ee4da68d4949fc56bc116"
+        },
+        {
+          "number": 45,
+          "logo": "verified",
+          "source": "https://www.raiffeisen.ru/static/common/payroll/pdf/transit-acc.pdf#page=12",
+          "sha256": "4a9a61a1f1907c561b394350805aa6fe85426f3552841d05cc15ada7da266780"
+        },
+        {
+          "number": 42,
+          "logo": "verified",
+          "source": "https://xn--80ajufr.xn--d1acj3b/api/files/link/download?link=pQqpiEUU3Z3rJyML_gAwzF7OaIHOf2AVjOZ8wkwMfbtm4UVWM8BXzAMloa4lPB8gxDvs8j0TxkNKn227OCLHrwJ29YzJdP1xBpVpkLDdR8qokAI91ZrWFWuSS6LabXcizkWtNNufgEspEuaVhAtXhOPw4jY7Kgq78ff8MrY0NIoGLizfMjF6WyVoEISCLUrplwpyb5S2m7_rwZ5L8pz55D8EpmM_Q8ef88t7s6h1lgqZFIphzmtz3qUEO9zV1MOs2lmepSOP-lPkMd2i9flUWmV0n0BkvcakzLKbU9XZ7mMmoCl0eVV8NfIKjDW53HrJeDpIyVnGWzpduNh0Q7PY1R6lzdHYndw2cPWpAZkDhYdLage6nqkvQajjVTU76H1OavVgAXS4mkkRAhJysuQg7C1WzcCoyjK8bUa9K7wyaHE4xXdoM9Xl-nuB0kpUMSmoTNJ2ZpJqZAZ9FxYIAt9k6Sdu7Djl6KiuGD8KsAzTmy79RmSkTzcq5poINEnV7mc5XBpQSObm8ktSp9snvZ-tO_tH58qA0jqXrSPdgS2h-hT0zeM9HFIRdfRQks2QHCHc042FyvC0UHNihn9IlEcbKJQUQfd9jZPhhqirzRGb1RwIMrULGugkXcBtoxlFDXQ9r95mipmAWhF7ZNLycPb_uTIR5_RlWaOylASTfN6x3JpoGIDJfAeucucZAvZA8HkBkWnsCC4aE6SmViOACLngnX2wd903gSe-F3t9iz5jD-xsZE8NMPsaQN1Tq-gNU3TQJM2kFiZzdjCz-dBqmqE1sg#page=24",
+          "sha256": "2ccb4c35014d0cac967a7195089a54c114fde911928a16ae6d29e122b09dd186"
+        },
+        {
+          "number": 46,
+          "logo": "verified",
+          "source": "https://www.akademgorodok2.ru/wp-content/uploads/2019/08/roscosmos-identity.pdf#page=3",
+          "sha256": "333734de1d84be11b049f26c2396639c832cda70b195fca35664a44a309e33b7"
+        },
+        {
+          "number": 44,
+          "logo": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Gazprom_logo.svg",
+          "sha256": "ca70196e927db9f9e02ed2feb9958b9e4892ebc8ece53bf1c85863aa08b59078"
         }
       ]
     }

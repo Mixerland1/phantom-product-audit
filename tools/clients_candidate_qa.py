@@ -22,6 +22,8 @@ assert len(order)==len(public)==57 and set(order)=={c["number"] for c in public}
 assert order[:10]==[32,11,34,44,35,43,33,49,36,46]
 public_ids=[f'client-{n:02d}' for n in order]
 public_set={c["number"] for c in public}
+assert all(not c.get("logoPending") and not c.get("previewOnly") for c in public)
+assert all(sites[n-1]["website"] and logos[n-1]["display"] for n in public_set)
 # Owner decision: separate original client records must not be collapsed by group or INN.
 assert {9,10,11,14,17,18} <= public_set
 assert all(revision[n-1]["status"]!="merge" and "mergedInto" not in revision[n-1] for n in (9,10,17,18))
@@ -76,6 +78,8 @@ try:
             page.goto(url+"/clients.html",wait_until="load")
             assert page.locator("html").get_attribute("data-theme")==theme
             assert page.locator(".client-card").evaluate_all("els=>els.map(e=>e.id)")==public_ids
+            assert page.locator(".client-card .client-logo img").count()==57
+            assert page.locator(".client-card a.client-tile").count()==57
             assert page.locator(".client-materials,.client-viewer,.site-consultation").count()==0
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             assert page.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="requisites.html"
@@ -88,12 +92,6 @@ try:
             for c,s,l in zip(revision,sites,logos):
                 if c["number"] not in public_set:continue
                 card=page.locator(f'#client-{c["number"]:02d}');logo=card.locator("img")
-                if c.get("logoPending"):
-                    assert c.get("previewOnly") and l["display"] is None and logo.count()==0
-                    assert card.locator("h2.client-logo--name").inner_text()==c["displayName"]
-                    if s["website"]:assert card.locator("a.client-tile").get_attribute("href")==s["website"]
-                    else:assert card.locator("a").count()==0
-                    continue
                 logo.scroll_into_view_if_needed();logo.evaluate("el=>el.decode()")
                 assert logo.evaluate("el=>el.naturalWidth>0") and logo.get_attribute("src")==l["display"]
                 assert card.locator(".client-logo + h2").count()==1
