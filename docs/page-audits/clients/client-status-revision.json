@@ -2822,6 +2822,32 @@
           "sha256": "ca70196e927db9f9e02ed2feb9958b9e4892ebc8ece53bf1c85863aa08b59078"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "note": "Owner requested four editorial client groups. Federal clients include federal institutions and historical FSK EES; sector-specific companies include cross-regional commercial/industrial organizations; regional includes local organizations and distribution companies, including historical Kuban entity with successor; Rosseti branches contains seven MES records. Ranking retained within groups. No client names, links, logos, statuses or reviews changed.",
+      "groups": [
+        {
+          "id": "federal",
+          "title": "Федеральные компании",
+          "count": 12
+        },
+        {
+          "id": "industry",
+          "title": "Отраслевые организации",
+          "count": 20
+        },
+        {
+          "id": "regional",
+          "title": "Региональные компании",
+          "count": 18
+        },
+        {
+          "id": "rosseti-branches",
+          "title": "Филиалы Россети",
+          "count": 7
+        }
+      ]
     }
   ],
   "catalogueOrder": [
@@ -2836,6 +2862,7 @@
     36,
     46,
     47,
+    17,
     50,
     37,
     41,
@@ -2844,6 +2871,18 @@
     45,
     42,
     3,
+    27,
+    20,
+    18,
+    48,
+    28,
+    25,
+    29,
+    12,
+    13,
+    7,
+    6,
+    2,
     54,
     60,
     55,
@@ -2854,33 +2893,103 @@
     59,
     61,
     62,
+    1,
+    4,
+    26,
+    23,
+    8,
+    24,
+    30,
+    31,
     9,
     10,
     39,
     40,
     51,
     52,
-    53,
-    17,
-    1,
-    4,
-    27,
-    26,
-    20,
-    18,
-    48,
-    28,
-    25,
-    29,
-    23,
-    12,
-    13,
-    8,
-    7,
-    6,
-    2,
-    24,
-    30,
-    31
+    53
+  ],
+  "catalogueGroups": [
+    {
+      "id": "federal",
+      "title": "Федеральные компании",
+      "clients": [
+        32,
+        11,
+        34,
+        44,
+        35,
+        43,
+        33,
+        49,
+        36,
+        46,
+        47,
+        17
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Отраслевые организации",
+      "clients": [
+        50,
+        37,
+        41,
+        38,
+        14,
+        45,
+        42,
+        3,
+        27,
+        20,
+        18,
+        48,
+        28,
+        25,
+        29,
+        12,
+        13,
+        7,
+        6,
+        2
+      ]
+    },
+    {
+      "id": "regional",
+      "title": "Региональные компании",
+      "clients": [
+        54,
+        60,
+        55,
+        57,
+        63,
+        56,
+        58,
+        59,
+        61,
+        62,
+        1,
+        4,
+        26,
+        23,
+        8,
+        24,
+        30,
+        31
+      ]
+    },
+    {
+      "id": "rosseti-branches",
+      "title": "Филиалы Россети",
+      "clients": [
+        9,
+        10,
+        39,
+        40,
+        51,
+        52,
+        53
+      ]
+    }
   ]
 }
