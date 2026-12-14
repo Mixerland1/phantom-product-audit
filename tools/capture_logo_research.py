@@ -114,6 +114,13 @@ with ThreadPoolExecutor(max_workers=4) as ex:report=list(ex.map(process,SOURCES)
 pairs=[]
 for row in report:
     n=row["number"]
+    if n > len(logos):
+        # New entries have no historic original; source page is the comparison reference.
+        for candidate in row["candidates"]:
+            import base64
+            asset=OUT/candidate["file"]
+            print('NEW_CLIENT_LOGO '+str(n)+' '+base64.b64encode(asset.read_bytes()).decode('ascii'),flush=True)
+        continue
     original_path=ROOT/logos[n-1]["display"]
     original=svg_preview(original_path.read_bytes()) if original_path.suffix.lower()==".svg" else Image.open(original_path).convert("RGBA")
     for candidate in row["candidates"]:

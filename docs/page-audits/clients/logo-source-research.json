@@ -438,7 +438,7 @@
       "phase": "current-brand-round2"
     }
   ],
-  "activeResearchPhase": "visualRefinementCandidates",
+  "activeResearchPhase": "newStrategicClientCandidates",
   "secondRoundReview": {
     "date": "2026-12-12",
     "run": 49005022810,
@@ -880,5 +880,38 @@
     "importedCommit": "f1e3e30907d07f1c638a4c01430fce2aa5c545c8",
     "importRun": 49020294626,
     "qaArtifact": 16635439170
-  }
+  },
+  "newStrategicClientCandidates": [
+    {
+      "number": 32,
+      "id": "rosatom-official-report",
+      "kind": "pdf-crop",
+      "url": "https://www.report.rosatom.ru/go/2020/rea_2020_old.pdf",
+      "source": "https://www.report.rosatom.ru/go/2020/rea_2020_old.pdf#page=1",
+      "page": 0,
+      "clip": [
+        0.038,
+        0.079,
+        0.175,
+        0.211
+      ],
+      "maxBytes": 62914560,
+      "note": "Exact full-color Russian vertical group logo on official electricity division report cover; reviewed rendered source page, candidate only."
+    },
+    {
+      "number": 33,
+      "id": "so-ees-official-symbol",
+      "kind": "pdf-crop",
+      "url": "https://www.so-ups.ru/fileadmin/files/graph/Logo/logo_so_ups_all_new.pdf",
+      "source": "https://www.so-ups.ru/about/identities/symbol/",
+      "page": 0,
+      "clip": [
+        0.154,
+        0.199,
+        0.731,
+        0.389
+      ],
+      "note": "Official short horizontal lockup (second variant on page); reviewed rendered source page, candidate only."
+    }
+  ]
 }
