@@ -653,6 +653,225 @@
         "status": "official-page-reviewed",
         "note": "Не заявляется новый HTTP PASS из runner."
       }
+    },
+    {
+      "number": 34,
+      "title": "ПАО «НК «Роснефть»",
+      "website": "https://www.rosneft.ru/about/Glance/",
+      "evidence": "https://www.rosneft.ru/about/Glance/",
+      "status": "candidate-official-domain",
+      "reason": "Поставка МЦКРС на 45 объектов Ванкорского месторождения; 01.10.2024.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 35,
+      "title": "ОАО «РЖД»",
+      "website": "https://company.rzd.ru/",
+      "evidence": "https://company.rzd.ru/",
+      "status": "candidate-official-domain",
+      "reason": "Внедрение в диспетчерском центре Куйбышевской железной дороги (03.12.2020); в истории – Северо-Кавказская железная дорога (2004).",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 36,
+      "title": "АО «Концерн Росэнергоатом»",
+      "website": "https://www.rosenergoatom.ru/",
+      "evidence": "https://www.rosenergoatom.ru/",
+      "status": "candidate-official-domain",
+      "reason": "Прямо назван клиентом; в новостях поставки и модернизация для филиалов: Нововоронежская, Ростовская и Курская АЭС. Не утверждаем, что каждый контракт заключён с головной организацией.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 37,
+      "title": "ПАО «Мосэнерго»",
+      "website": "https://www.mosenergo.ru/",
+      "evidence": "https://www.mosenergo.ru/",
+      "status": "candidate-official-domain",
+      "reason": "На дату новости 25.04.2017 оборудование эксплуатировалось более пяти лет на объектах Мосэнерго.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 38,
+      "title": "АО «Дальневосточная генерирующая компания»",
+      "website": "https://www.dvgk.ru/company/about/",
+      "evidence": "https://www.dvgk.ru/company/about/",
+      "status": "candidate-official-domain",
+      "reason": "Выездной практикум 21–22.09.2021; на старой странице электроэнергетики компания названа среди реализованных решений.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 39,
+      "title": "Филиал ПАО «Россети» – МЭС Северо-Запада",
+      "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "status": "candidate-official-domain",
+      "reason": "Закупка 64 комплектов МЦКРС, 13.02.2025; отдельный филиал, не ПАО «Россети Северо-Запад».",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 40,
+      "title": "Филиал ПАО «Россети» – МЭС Востока",
+      "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "status": "candidate-official-domain",
+      "reason": "Обучение службы эксплуатации 15–19.11.2021; назван среди реализованных проектов в электроэнергетике.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 41,
+      "title": "ЗАО «Атомстройэкспорт»",
+      "website": "https://www.ase-ec.ru/",
+      "evidence": "https://www.ase-ec.ru/",
+      "status": "candidate-official-domain",
+      "reason": "Контракт 2006 на производство и установку системы на АЭС Куданкулам. Современное название АО «Атомстройэкспорт»; официальный сайт дивизиона.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 42,
+      "title": "Центр управления полётами (Королёв)",
+      "website": null,
+      "evidence": "https://mdis.ru/about/history/",
+      "status": "unconfirmed",
+      "reason": "Контракт 2004; наименование исторического заказчика сохранено без утверждения о конкретном современном юрлице. Официальная отдельная ссылка и знак требуют проверки.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 43,
+      "title": "ПАО Сбербанк",
+      "website": "https://www.sberbank.ru/",
+      "evidence": "https://www.sberbank.ru/",
+      "status": "candidate-official-domain",
+      "reason": "Назван клиентом в статье о CRM; отдельная запись от SberCIB.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 44,
+      "title": "ПАО «Газпром»",
+      "website": "https://www.gazprom.ru/",
+      "evidence": "https://www.gazprom.ru/",
+      "status": "candidate-official-domain",
+      "reason": "Назван клиентом в статье о CRM; не подменяем отдельной региональной организацией.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 45,
+      "title": "АО «Райффайзенбанк»",
+      "website": "https://www.raiffeisen.ru/",
+      "evidence": "https://www.raiffeisen.ru/",
+      "status": "candidate-official-domain",
+      "reason": "Назван клиентом в статье о CRM; российское юридическое лицо действует по списку ЦБ на 04.12.2026.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 46,
+      "title": "ГК «Роскосмос»",
+      "website": "https://www.roscosmos.ru/",
+      "evidence": "https://www.roscosmos.ru/",
+      "status": "candidate-official-domain",
+      "reason": "Прямо указан в перечне клиентов в статье о корпоративной безопасности; не отождествляем с контрактом ЦУП 2004.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 47,
+      "title": "МЧС России",
+      "website": "https://mchs.gov.ru/",
+      "evidence": "https://mchs.gov.ru/",
+      "status": "candidate-official-domain",
+      "reason": "Прямо указано в перечне клиентов в статье о корпоративной безопасности; без утверждения о конкретном подразделении.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 48,
+      "title": "Сименс",
+      "website": null,
+      "status": "unconfirmed",
+      "reason": "Не установлено точное юрлицо исторического заказчика.",
+      "catalogueStatus": "hold",
+      "public": false
     }
   ],
   "lastNetworkRun": {

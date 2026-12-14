@@ -8,7 +8,10 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"qa-artifacts/clients-qa";OUT.mkdir(parents=True,exist_ok=True)
 all_logos=json.loads((ROOT/"docs/page-audits/clients/logo-audit.json").read_text())["cards"]
 revision=json.loads((ROOT/"docs/page-audits/clients/client-status-revision.json").read_text())["cards"]
-public={c["number"] for c in revision if c["public"]}
+pending={c["number"] for c in revision if c["public"] and c.get("logoPending")}
+public={c["number"] for c in revision if c["public"] and not c.get("logoPending")}
+assert all(c["display"] is None for c in all_logos if c["number"] in pending)
+print(f"PREVIEW_ONLY: {len(pending)} logo-pending cards; not release acceptance",flush=True)
 manifest=[c for c in all_logos if c["number"] in public]
 assert len(manifest)==len(public)
 class Handler(SimpleHTTPRequestHandler):

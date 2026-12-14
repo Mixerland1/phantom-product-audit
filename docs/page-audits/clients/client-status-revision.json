@@ -805,6 +805,323 @@
         ],
         "note": "Официальный полноцветный знак, извлечён из PDF без перерисовки; исходная страница и полученный PNG визуально проверены. Размер результата рендера, не заявка на нативное разрешение растра."
       }
+    },
+    {
+      "number": 34,
+      "originalName": "ПАО «НК «Роснефть»",
+      "currentName": "ПАО «НК «Роснефть»",
+      "displayName": "Роснефть",
+      "status": "keep",
+      "public": true,
+      "reason": "Поставка МЦКРС на 45 объектов Ванкорского месторождения; 01.10.2024.",
+      "evidence": [
+        "https://mdis.ru/news/",
+        "https://www.rosneft.ru/about/Glance/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-rosneft-vankor.html"
+    },
+    {
+      "number": 35,
+      "originalName": "ОАО «РЖД»",
+      "currentName": "ОАО «РЖД»",
+      "displayName": "РЖД",
+      "status": "keep",
+      "public": true,
+      "reason": "Внедрение в диспетчерском центре Куйбышевской железной дороги (03.12.2020); в истории – Северо-Кавказская железная дорога (2004).",
+      "evidence": [
+        "https://mdis.ru/news/",
+        "https://company.rzd.ru/",
+        "https://mdis.ru/about/history/",
+        "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-rzd-project.html"
+    },
+    {
+      "number": 36,
+      "originalName": "АО «Концерн Росэнергоатом»",
+      "currentName": "АО «Концерн Росэнергоатом»",
+      "displayName": "Росэнергоатом",
+      "status": "keep",
+      "public": true,
+      "reason": "Прямо назван клиентом; в новостях поставки и модернизация для филиалов: Нововоронежская, Ростовская и Курская АЭС. Не утверждаем, что каждый контракт заключён с головной организацией.",
+      "evidence": [
+        "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
+        "https://www.rosenergoatom.ru/",
+        "https://mdis.ru/news/",
+        "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-novovoronezh-npp.html"
+    },
+    {
+      "number": 37,
+      "originalName": "ПАО «Мосэнерго»",
+      "currentName": "ПАО «Мосэнерго»",
+      "displayName": "Мосэнерго",
+      "status": "keep",
+      "public": true,
+      "reason": "На дату новости 25.04.2017 оборудование эксплуатировалось более пяти лет на объектах Мосэнерго.",
+      "evidence": [
+        "https://mdis.ru/news/",
+        "https://www.mosenergo.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-mosenergo-history.html"
+    },
+    {
+      "number": 38,
+      "originalName": "АО «Дальневосточная генерирующая компания»",
+      "currentName": "АО «Дальневосточная генерирующая компания»",
+      "displayName": "Дальневосточная генерирующая компания",
+      "status": "keep",
+      "public": true,
+      "reason": "Выездной практикум 21–22.09.2021; на старой странице электроэнергетики компания названа среди реализованных решений.",
+      "evidence": [
+        "https://mdis.ru/about/history/",
+        "https://www.dvgk.ru/company/about/",
+        "https://mdis.ru/solution/electro/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/about/history/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-dgk-training.html"
+    },
+    {
+      "number": 39,
+      "originalName": "Филиал ПАО «Россети» – МЭС Северо-Запада",
+      "currentName": "Филиал ПАО «Россети» – МЭС Северо-Запада",
+      "displayName": "Россети – МЭС Северо-Запада",
+      "status": "keep",
+      "public": true,
+      "reason": "Закупка 64 комплектов МЦКРС, 13.02.2025; отдельный филиал, не ПАО «Россети Северо-Запад».",
+      "evidence": [
+        "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/",
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "https://mdis.ru/solution/electro/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/filial-pao-rosseti-mes-severo-zapada/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-rosseti-northwest.html"
+    },
+    {
+      "number": 40,
+      "originalName": "Филиал ПАО «Россети» – МЭС Востока",
+      "currentName": "Филиал ПАО «Россети» – МЭС Востока",
+      "displayName": "Россети – МЭС Востока",
+      "status": "keep",
+      "public": true,
+      "reason": "Обучение службы эксплуатации 15–19.11.2021; назван среди реализованных проектов в электроэнергетике.",
+      "evidence": [
+        "https://mdis.ru/about/history/",
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "https://mdis.ru/solution/electro/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/about/history/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-rosseti-east-training.html"
+    },
+    {
+      "number": 41,
+      "originalName": "ЗАО «Атомстройэкспорт»",
+      "currentName": "АО «Атомстройэкспорт»",
+      "displayName": "Атомстройэкспорт",
+      "status": "keep",
+      "public": true,
+      "reason": "Контракт 2006 на производство и установку системы на АЭС Куданкулам. Современное название АО «Атомстройэкспорт»; официальный сайт дивизиона.",
+      "evidence": [
+        "https://mdis.ru/about/history/",
+        "https://www.ase-ec.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/about/history/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "history.html"
+    },
+    {
+      "number": 42,
+      "originalName": "Центр управления полётами (Королёв)",
+      "currentName": "Центр управления полётами (Королёв)",
+      "displayName": "Центр управления полётами (Королёв)",
+      "status": "keep",
+      "public": true,
+      "reason": "Контракт 2004; наименование исторического заказчика сохранено без утверждения о конкретном современном юрлице. Официальная отдельная ссылка и знак требуют проверки.",
+      "evidence": [
+        "https://mdis.ru/about/history/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/about/history/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "history.html"
+    },
+    {
+      "number": 43,
+      "originalName": "ПАО Сбербанк",
+      "currentName": "ПАО Сбербанк",
+      "displayName": "Сбербанк",
+      "status": "keep",
+      "public": true,
+      "reason": "Назван клиентом в статье о CRM; отдельная запись от SberCIB.",
+      "evidence": [
+        "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
+        "https://www.sberbank.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-article-crm.html"
+    },
+    {
+      "number": 44,
+      "originalName": "ПАО «Газпром»",
+      "currentName": "ПАО «Газпром»",
+      "displayName": "Газпром",
+      "status": "keep",
+      "public": true,
+      "reason": "Назван клиентом в статье о CRM; не подменяем отдельной региональной организацией.",
+      "evidence": [
+        "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
+        "https://www.gazprom.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-article-crm.html"
+    },
+    {
+      "number": 45,
+      "originalName": "АО «Райффайзенбанк»",
+      "currentName": "АО «Райффайзенбанк»",
+      "displayName": "Райффайзенбанк",
+      "status": "keep",
+      "public": true,
+      "reason": "Назван клиентом в статье о CRM; российское юридическое лицо действует по списку ЦБ на 04.12.2026.",
+      "evidence": [
+        "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
+        "https://www.raiffeisen.ru/",
+        "https://www.cbr.ru/banking_sector/credit/cowebsites/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-article-crm.html"
+    },
+    {
+      "number": 46,
+      "originalName": "ГК «Роскосмос»",
+      "currentName": "ГК «Роскосмос»",
+      "displayName": "Роскосмос",
+      "status": "keep",
+      "public": true,
+      "reason": "Прямо указан в перечне клиентов в статье о корпоративной безопасности; не отождествляем с контрактом ЦУП 2004.",
+      "evidence": [
+        "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
+        "https://www.roscosmos.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-article-corporate-security.html"
+    },
+    {
+      "number": 47,
+      "originalName": "МЧС России",
+      "currentName": "МЧС России",
+      "displayName": "МЧС России",
+      "status": "keep",
+      "public": true,
+      "reason": "Прямо указано в перечне клиентов в статье о корпоративной безопасности; без утверждения о конкретном подразделении.",
+      "evidence": [
+        "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
+        "https://mchs.gov.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "news-article-corporate-security.html"
+    },
+    {
+      "number": 48,
+      "originalName": "Сименс",
+      "currentName": "Siemens (историческое упоминание)",
+      "status": "hold",
+      "public": false,
+      "reason": "Назван клиентом в старой статье, однако российский бизнес был свёрнут; точная организация-заказчик не идентифицирована. Не подменять современным юрлицом.",
+      "evidence": [
+        "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
+        "https://press.siemens.com/global/en/pressrelease/siemens-wind-down-russian-business"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14"
     }
   ],
   "history": [
@@ -1039,13 +1356,104 @@
           "public": true
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "previousMain": "931a951f99d5854929b310e549e211c9b54f7060",
+      "note": "Additional published client references; 14 provisional text cards in draft, 1 historical hold. Logo verification mandatory before acceptance; no simulated logos.",
+      "changes": [
+        {
+          "number": 34,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 35,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 36,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 37,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 38,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 39,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 40,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 41,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 42,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 43,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 44,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 45,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 46,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 47,
+          "status": "keep",
+          "logoPending": true
+        }
+      ]
     }
   ],
   "catalogueOrder": [
     32,
     11,
+    34,
+    35,
     33,
+    44,
+    43,
+    36,
+    46,
     14,
+    37,
+    38,
+    41,
+    45,
+    47,
+    42,
+    39,
+    40,
     1,
     2,
     3,

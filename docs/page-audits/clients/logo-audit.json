@@ -1001,6 +1001,110 @@
       "sourceRun": 49254527305,
       "sourceJob": 151532703540,
       "note": "Официальный полноцветный знак, извлечён из PDF без перерисовки; исходная страница и полученный PNG визуально проверены. Размер результата рендера, не заявка на нативное разрешение растра."
+    },
+    {
+      "number": 34,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 35,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 36,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 37,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 38,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 39,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 40,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 41,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 42,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 43,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 44,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 45,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 46,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 47,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview; do not use a generated or unrelated logo."
+    },
+    {
+      "number": 48,
+      "original": null,
+      "display": null,
+      "status": "hold"
     }
   ]
 }
