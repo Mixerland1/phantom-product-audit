@@ -2281,5 +2281,51 @@
         "reason": "Actual rendered mark is Gazprom Neft, not parent Gazprom."
       }
     ]
+  },
+  "kubanSuccessorReview": {
+    "date": "2026-12-14",
+    "sourceRuns": [
+      49279887289,
+      49280034639
+    ],
+    "sourceJob": 151620162902,
+    "successorOf": 61,
+    "number": 64,
+    "accepted": {
+      "number": 64,
+      "url": "https://ar2025.rosseti-yug.ru/ru/0/3/index.html",
+      "source": "https://ar2025.rosseti-yug.ru/ru/0/3/index.html",
+      "sha256": "fa6ebc37bc2b9b0f2a8e0d3e058e5d42637f049738a2be72b1041fc2c415173d",
+      "sourceSha256": "e3e44e28aec40130b999193aa45eec766ada413b25954870e85d7a11378af689",
+      "sourceSize": [
+        1000,
+        428
+      ],
+      "size": [
+        784,
+        246
+      ],
+      "crop": [
+        108,
+        91,
+        892,
+        337
+      ],
+      "kind": "inline-svg",
+      "note": "SVG serialization restores case-sensitive attributes"
+    },
+    "asset": "assets/clients/64/logo/official-parent-current.png",
+    "note": "Актуальный фирменный знак ПАО «Россети Юг» из официального годового отчёта за 2025 г. Используется для карточки филиала «Кубаньэнерго». Отдельный современный знак филиала не подтверждён: официальный сайт филиала и головной сайт вернули HTTP 403 в исследовательском runner. Не считать знак самостоятельной эмблемой филиала. Исходная графика без перерисовки.",
+    "attempts": [
+      {
+        "url": "https://kubanenergo.rosseti-yug.ru/",
+        "status": 403
+      },
+      {
+        "url": "https://rosseti-yug.ru/",
+        "status": 403
+      }
+    ],
+    "identity": "https://rosseti-yug.ru/novosti/rosseti-yug-i-rosseti-kuban-zavershili-obedinenie/"
   }
 }

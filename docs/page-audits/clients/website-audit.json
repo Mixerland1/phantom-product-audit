@@ -2134,6 +2134,39 @@
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
       }
+    },
+    {
+      "number": 64,
+      "title": "Филиал ПАО «Россети Юг» – Кубаньэнерго",
+      "website": "https://kubanenergo.rosseti-yug.ru/",
+      "evidence": "https://kubanenergo.rosseti-yug.ru/",
+      "status": "confirmed-brand-or-entity",
+      "reason": "Действующий филиал; тот же URL, который владелец уже подтвердил для карточки №61.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "successorOf": 61,
+      "networkCheck": {
+        "number": 64,
+        "title": "Филиал ПАО «Россети Юг» – Кубаньэнерго",
+        "url": "https://kubanenergo.rosseti-yug.ru/",
+        "published": true,
+        "status": "unreachable-from-runner",
+        "error": "HTTP Error 403: Forbidden",
+        "date": "2026-12-14",
+        "run": 49267245193,
+        "job": 151576067483,
+        "runConclusion": "cancelled; all 63 recorded per-card observations retained",
+        "derivedFrom": 61
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://kubanenergo.rosseti-yug.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Точный адрес совпадает с ранее проверенным владельцем адресом №61. Новая самостоятельная ручная проверка не проводилась.",
+        "derivedFrom": 61
+      }
     }
   ],
   "lastNetworkRun": {
@@ -2253,11 +2286,12 @@
   },
   "combinedVerification": {
     "date": "2026-12-14",
-    "published": 56,
+    "published": 57,
     "automatedHttpOk": 32,
     "ownerConfirmedRemaining": 24,
+    "reusedOwnerConfirmedDestination": 1,
     "unconfirmed": 0,
     "status": "all-published-destinations-confirmed",
-    "note": "After owner's removal of Siemens; historic network results remain unchanged. 32 automatic HTTP OK + 24 owner confirmations."
+    "note": "57 карточек, 56 исходных клиентских записей; №64 использует уже подтверждённый владельцем адрес №61. 32 автоматических подтверждения, 24 ручных подтверждения и 1 повторное использование подтверждённого адреса."
   }
 }

@@ -1888,6 +1888,28 @@
         882,
         293
       ]
+    },
+    {
+      "number": 64,
+      "original": null,
+      "display": "assets/clients/64/logo/official-parent-current.png",
+      "status": "authentic-source-visually-reviewed",
+      "sha256": "fa6ebc37bc2b9b0f2a8e0d3e058e5d42637f049738a2be72b1041fc2c415173d",
+      "size": [
+        784,
+        246
+      ],
+      "sourceSize": [
+        1000,
+        428
+      ],
+      "sourceUrl": "https://ar2025.rosseti-yug.ru/ru/0/3/index.html",
+      "sourcePage": "https://ar2025.rosseti-yug.ru/ru/0/3/index.html",
+      "sourceSha256": "e3e44e28aec40130b999193aa45eec766ada413b25954870e85d7a11378af689",
+      "sourceRun": 49280034639,
+      "sourceJob": 151620162902,
+      "note": "Актуальный фирменный знак ПАО «Россети Юг» из официального годового отчёта за 2025 г. Используется для карточки филиала «Кубаньэнерго». Отдельный современный знак филиала не подтверждён: официальный сайт филиала и головной сайт вернули HTTP 403 в исследовательском runner. Не считать знак самостоятельной эмблемой филиала. Исходная графика без перерисовки.",
+      "brandScope": "parent-company"
     }
   ]
 }
