@@ -51,7 +51,7 @@ def individual(t):
             except Exception as e:print("IMAGE_ERROR "+str(e),flush=True)
         for svg in soup.select("header svg, .header svg, [class*=logo] svg")[:8]:
             try:
-                b=str(svg).encode();save(t,render(b),final,b,{"kind":"inline-svg"})
+                b=str(svg).replace("viewbox=", "viewBox=").replace("preserveaspectratio=", "preserveAspectRatio=").replace("gradientunits=", "gradientUnits=").replace("gradienttransform=", "gradientTransform=").encode();save(t,render(b),final,b,{"kind":"inline-svg","note":"SVG serialization restores case-sensitive attributes"})
             except Exception as e:print("SVG_ERROR "+str(e),flush=True)
         return {"number":t["number"],"site":final}
     except Exception as e:
