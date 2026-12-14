@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 import cairosvg,fitz
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"qa-artifacts/logo-source-research";OUT.mkdir(parents=True,exist_ok=True)
-targets=json.loads((ROOT/"docs/page-audits/clients/logo-source-research.json").read_text())["completeBrandResearch"]["retryTargets"]
+targets=[{"number":64,"kind":"site","url":"https://kubanenergo.rosseti-yug.ru/","source":"https://kubanenergo.rosseti-yug.ru/"},{"number":64,"kind":"site","url":"https://rosseti-yug.ru/","source":"https://rosseti-yug.ru/"},{"number":64,"kind":"site","url":"https://ar2025.rosseti-yug.ru/ru/0/3/index.html","source":"https://ar2025.rosseti-yug.ru/ru/0/3/index.html"}]
 def fetch(url,limit=64*1024*1024):
     req=urllib.request.Request(url,headers={"User-Agent":"MDIS-migration-asset-review/1.0 (public company logo review)"})
     with urllib.request.urlopen(req,timeout=12) as res:
@@ -41,13 +41,18 @@ def individual(t):
         if t["kind"]=="image":
             raw,final=fetch(t["url"],5*1024*1024);return save(t,render(raw),final,raw,{"kind":"image"})
         raw,final=fetch(t["url"],5*1024*1024);soup=BeautifulSoup(raw,"html.parser")
-        for img in soup.select("img[src]"):
+        print("PAGE "+json.dumps({"url":final,"title":soup.title.get_text() if soup.title else "", "images":[{"src":i.get("src"),"alt":i.get("alt"),"class":i.get("class")} for i in soup.select("img[src]")[:40]],"svg":[str(i)[:400] for i in soup.select("header svg, .header svg, [class*=logo] svg")[:8]]},ensure_ascii=False),flush=True)
+        for img in soup.select("img[src]")[:40]:
             attr=" ".join(str(img.get(k,"")) for k in ("src","class","alt","title"))
-            if not re.search(r"цуп|cup|fcc|tsniimash|цниимаш|logo|логотип",attr,re.I):continue
+            if not re.search(r"logo|логотип|brand|rosseti|россети|kuban",attr,re.I):continue
             u=urllib.parse.urljoin(final,img["src"])
             try:
                 b,f=fetch(u,2*1024*1024);save(t,render(b),f,b,{"kind":"site"})
-            except Exception:continue
+            except Exception as e:print("IMAGE_ERROR "+str(e),flush=True)
+        for svg in soup.select("header svg, .header svg, [class*=logo] svg")[:8]:
+            try:
+                b=str(svg).encode();save(t,render(b),final,b,{"kind":"inline-svg"})
+            except Exception as e:print("SVG_ERROR "+str(e),flush=True)
         return {"number":t["number"],"site":final}
     except Exception as e:
         print("SOURCE_ERROR "+json.dumps({"number":t["number"],"error":str(e)},ensure_ascii=False),flush=True)
