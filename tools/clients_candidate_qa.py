@@ -9,13 +9,18 @@ base=ROOT/"docs/page-audits/clients"
 cards=json.loads((base/"source-manifest.json").read_text())["cards"]
 sites=json.loads((base/"website-audit.json").read_text())["cards"]
 logos=json.loads((base/"logo-audit.json").read_text())["cards"]
-assert len(cards)==len(sites)==len(logos)==31
-revision=json.loads((base/"client-status-revision.json").read_text())["cards"]
-assert len(revision)==31 and [c["number"] for c in revision]==list(range(1,32))
+assert len(cards)==31 and [c["number"] for c in cards]==list(range(1,32))
+revision_data=json.loads((base/"client-status-revision.json").read_text())
+revision=revision_data["cards"]
+assert len(revision)==len(sites)==len(logos)==63
+assert [c["number"] for c in revision]==[c["number"] for c in sites]==[c["number"] for c in logos]==list(range(1,64))
 public=[c for c in revision if c["public"]]
 assert all(c["status"] in {"keep","current-brand-verified"} for c in public)
 assert all(not c["public"] for c in revision if c["status"] in {"archive","merge","hold","rebrand"})
-public_ids=[f'client-{c["number"]:02d}' for c in public]
+order=revision_data["catalogueOrder"]
+assert len(order)==len(public)==57 and set(order)=={c["number"] for c in public}
+assert order[:10]==[32,11,34,44,35,43,33,49,36,46]
+public_ids=[f'client-{n:02d}' for n in order]
 public_set={c["number"] for c in public}
 # Owner decision: separate original client records must not be collapsed by group or INN.
 assert {9,10,11,14,17,18} <= public_set
@@ -53,6 +58,9 @@ for c in cards:
     for asset in [c["logo"],*c["documents"]]:
         data=(ROOT/asset["path"]).read_bytes();assert len(data)==asset["bytes"] and hashlib.sha256(data).hexdigest()==asset["sha256"]
 for logo in logos:
+    if logo["display"] is None:
+        assert logo["status"] in {"pending-official-logo-review","hold"}
+        continue
     assert (ROOT/logo["display"]).is_file()
     if "sha256" in logo:assert hashlib.sha256((ROOT/logo["display"]).read_bytes()).hexdigest()==logo["sha256"]
 class H(SimpleHTTPRequestHandler):
@@ -74,12 +82,18 @@ try:
             assert page.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="reviews.html"
             row_count=page.locator(".client-card").evaluate_all("els=>els.filter(e=>Math.abs(e.getBoundingClientRect().top-els[0].getBoundingClientRect().top)<2).length")
             assert row_count==(5 if width>1080 else 4 if width>650 else 2),row_count
-            if len(public)==25 and width>650:
+            if len(public)==57 and width>650:
                 rows=page.locator(".client-card").evaluate_all("""els=>{const rows=[];for(const e of els){const y=e.getBoundingClientRect().top;let r=rows.find(r=>Math.abs(r.y-y)<2);if(!r){r={y,n:0};rows.push(r)}r.n++}return rows.map(r=>r.n)}""")
-                assert rows==([5]*5 if width>1080 else [4]*5+[3,2]),rows
-            for c,s,l in zip(cards,sites,logos):
+                assert rows==([5]*11+[2] if width>1080 else [4]*13+[3,2]),rows
+            for c,s,l in zip(revision,sites,logos):
                 if c["number"] not in public_set:continue
                 card=page.locator(f'#client-{c["number"]:02d}');logo=card.locator("img")
+                if c.get("logoPending"):
+                    assert c.get("previewOnly") and l["display"] is None and logo.count()==0
+                    assert card.locator("h2.client-logo--name").inner_text()==c["displayName"]
+                    if s["website"]:assert card.locator("a.client-tile").get_attribute("href")==s["website"]
+                    else:assert card.locator("a").count()==0
+                    continue
                 logo.scroll_into_view_if_needed();logo.evaluate("el=>el.decode()")
                 assert logo.evaluate("el=>el.naturalWidth>0") and logo.get_attribute("src")==l["display"]
                 assert card.locator(".client-logo + h2").count()==1
