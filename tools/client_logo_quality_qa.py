@@ -10,8 +10,8 @@ all_logos=json.loads((ROOT/"docs/page-audits/clients/logo-audit.json").read_text
 revision=json.loads((ROOT/"docs/page-audits/clients/client-status-revision.json").read_text())["cards"]
 pending={c["number"] for c in revision if c["public"] and c.get("logoPending")}
 public={c["number"] for c in revision if c["public"] and not c.get("logoPending")}
-assert all(c["display"] is None for c in all_logos if c["number"] in pending)
-print(f"PREVIEW_ONLY: {len(pending)} logo-pending cards; not release acceptance",flush=True)
+assert not pending, f"Published logos missing: {sorted(pending)}"
+assert len(public)==57
 manifest=[c for c in all_logos if c["number"] in public]
 assert len(manifest)==len(public)
 class Handler(SimpleHTTPRequestHandler):

@@ -822,10 +822,32 @@
       "sourcePage": "https://mdis.ru/news/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-rosneft-vankor.html"
+      "relatedPage": "news-rosneft-vankor.html",
+      "logoEvidence": {
+        "path": "assets/clients/34/logo/verified-source.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Rosneft.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rosneft.svg",
+        "sha256": "ccd29aa5d71d516818bc2d118cfdc8cceeec3bde8a6ee4da68d4949fc56bc116",
+        "sourceSha256": "7e21f5c6cd55043f6f3026148798019faa9ea8a98f8a8bbd728e23823e6cb08c",
+        "sourceSize": [
+          1000,
+          588
+        ],
+        "size": [
+          800,
+          470
+        ],
+        "crop": [
+          0,
+          0,
+          1000,
+          588
+        ],
+        "kind": "commons",
+        "sourceRun": 49267245185,
+        "sourceJob": 151576067106,
+        "note": "Published Rosneft Russian-language mark, source attributes artwork to Rosneft; rasterized authentic source (green/yellow variant)."
+      }
     },
     {
       "number": 35,
@@ -1132,10 +1154,40 @@
       "sourcePage": "https://mdis.ru/about/history/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "history.html"
+      "relatedPage": "history.html",
+      "logoEvidence": {
+        "path": "assets/clients/42/logo/verified-source.png",
+        "url": "https://xn--80ajufr.xn--d1acj3b/api/files/link/download?link=pQqpiEUU3Z3rJyML_gAwzF7OaIHOf2AVjOZ8wkwMfbtm4UVWM8BXzAMloa4lPB8gxDvs8j0TxkNKn227OCLHrwJ29YzJdP1xBpVpkLDdR8qokAI91ZrWFWuSS6LabXcizkWtNNufgEspEuaVhAtXhOPw4jY7Kgq78ff8MrY0NIoGLizfMjF6WyVoEISCLUrplwpyb5S2m7_rwZ5L8pz55D8EpmM_Q8ef88t7s6h1lgqZFIphzmtz3qUEO9zV1MOs2lmepSOP-lPkMd2i9flUWmV0n0BkvcakzLKbU9XZ7mMmoCl0eVV8NfIKjDW53HrJeDpIyVnGWzpduNh0Q7PY1R6lzdHYndw2cPWpAZkDhYdLage6nqkvQajjVTU76H1OavVgAXS4mkkRAhJysuQg7C1WzcCoyjK8bUa9K7wyaHE4xXdoM9Xl-nuB0kpUMSmoTNJ2ZpJqZAZ9FxYIAt9k6Sdu7Djl6KiuGD8KsAzTmy79RmSkTzcq5poINEnV7mc5XBpQSObm8ktSp9snvZ-tO_tH58qA0jqXrSPdgS2h-hT0zeM9HFIRdfRQks2QHCHc042FyvC0UHNihn9IlEcbKJQUQfd9jZPhhqirzRGb1RwIMrULGugkXcBtoxlFDXQ9r95mipmAWhF7ZNLycPb_uTIR5_RlWaOylASTfN6x3JpoGIDJfAeucucZAvZA8HkBkWnsCC4aE6SmViOACLngnX2wd903gSe-F3t9iz5jD-xsZE8NMPsaQN1Tq-gNU3TQJM2kFiZzdjCz-dBqmqE1sg",
+        "source": "https://xn--80ajufr.xn--d1acj3b/api/files/link/download?link=pQqpiEUU3Z3rJyML_gAwzF7OaIHOf2AVjOZ8wkwMfbtm4UVWM8BXzAMloa4lPB8gxDvs8j0TxkNKn227OCLHrwJ29YzJdP1xBpVpkLDdR8qokAI91ZrWFWuSS6LabXcizkWtNNufgEspEuaVhAtXhOPw4jY7Kgq78ff8MrY0NIoGLizfMjF6WyVoEISCLUrplwpyb5S2m7_rwZ5L8pz55D8EpmM_Q8ef88t7s6h1lgqZFIphzmtz3qUEO9zV1MOs2lmepSOP-lPkMd2i9flUWmV0n0BkvcakzLKbU9XZ7mMmoCl0eVV8NfIKjDW53HrJeDpIyVnGWzpduNh0Q7PY1R6lzdHYndw2cPWpAZkDhYdLage6nqkvQajjVTU76H1OavVgAXS4mkkRAhJysuQg7C1WzcCoyjK8bUa9K7wyaHE4xXdoM9Xl-nuB0kpUMSmoTNJ2ZpJqZAZ9FxYIAt9k6Sdu7Djl6KiuGD8KsAzTmy79RmSkTzcq5poINEnV7mc5XBpQSObm8ktSp9snvZ-tO_tH58qA0jqXrSPdgS2h-hT0zeM9HFIRdfRQks2QHCHc042FyvC0UHNihn9IlEcbKJQUQfd9jZPhhqirzRGb1RwIMrULGugkXcBtoxlFDXQ9r95mipmAWhF7ZNLycPb_uTIR5_RlWaOylASTfN6x3JpoGIDJfAeucucZAvZA8HkBkWnsCC4aE6SmViOACLngnX2wd903gSe-F3t9iz5jD-xsZE8NMPsaQN1Tq-gNU3TQJM2kFiZzdjCz-dBqmqE1sg#page=24",
+        "sha256": "2ccb4c35014d0cac967a7195089a54c114fde911928a16ae6d29e122b09dd186",
+        "sourceSha256": "c13a2d6d98cf2856257950d15cd34b1a6508c8056c13187483262a778867abc6",
+        "sourceSize": [
+          861,
+          865
+        ],
+        "size": [
+          483,
+          500
+        ],
+        "crop": [
+          53,
+          46,
+          804,
+          823
+        ],
+        "kind": "pdf",
+        "page": 24,
+        "clip": [
+          293.76,
+          153.89999999999998,
+          401.28,
+          261.9
+        ],
+        "renderScale": 8,
+        "sourceRun": 49267245185,
+        "sourceJob": 151576067106,
+        "note": "Historical flight-control center emblem extracted from public educational presentation (page 24); visibly low native source detail, no redraw."
+      }
     },
     {
       "number": 43,
@@ -1196,10 +1248,32 @@
       "sourcePage": "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-article-crm.html"
+      "relatedPage": "news-article-crm.html",
+      "logoEvidence": {
+        "path": "assets/clients/44/logo/verified-source.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Gazprom_logo.svg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gazprom_logo.svg",
+        "sha256": "ca70196e927db9f9e02ed2feb9958b9e4892ebc8ece53bf1c85863aa08b59078",
+        "sourceSha256": "684aab487e42ab490ca24b9e12c4772335738ba1f3f0dc252af220a588f556f7",
+        "sourceSize": [
+          1000,
+          495
+        ],
+        "size": [
+          800,
+          385
+        ],
+        "crop": [
+          14,
+          14,
+          986,
+          482
+        ],
+        "kind": "commons",
+        "sourceRun": 49268050019,
+        "sourceJob": 151578827692,
+        "note": "Parent-company Gazprom flame mark with Latin wordmark. Rejected mislabeled Gazprom Neft candidate; original SVG source history identifies Gazprom."
+      }
     },
     {
       "number": 45,
@@ -1218,10 +1292,40 @@
       "sourcePage": "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-article-crm.html"
+      "relatedPage": "news-article-crm.html",
+      "logoEvidence": {
+        "path": "assets/clients/45/logo/verified-source.png",
+        "url": "https://www.raiffeisen.ru/static/common/payroll/pdf/transit-acc.pdf",
+        "source": "https://www.raiffeisen.ru/static/common/payroll/pdf/transit-acc.pdf#page=12",
+        "sha256": "4a9a61a1f1907c561b394350805aa6fe85426f3552841d05cc15ada7da266780",
+        "sourceSha256": "2c4489a4b43f53fb146baa34d954a981e8db8e380b94c5e5f699d455deadfa7c",
+        "sourceSize": [
+          1276,
+          347
+        ],
+        "size": [
+          800,
+          218
+        ],
+        "crop": [
+          0,
+          0,
+          1276,
+          347
+        ],
+        "kind": "pdf",
+        "page": 12,
+        "clip": [
+          78.72,
+          85.86,
+          238.07999999999998,
+          129.06
+        ],
+        "renderScale": 8,
+        "sourceRun": 49267245185,
+        "sourceJob": 151576067106,
+        "note": "Current bank brand block from bank's own published document, yellow field preserved."
+      }
     },
     {
       "number": 46,
@@ -1239,10 +1343,40 @@
       "sourcePage": "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-article-corporate-security.html"
+      "relatedPage": "news-article-corporate-security.html",
+      "logoEvidence": {
+        "path": "assets/clients/46/logo/verified-source.png",
+        "url": "https://www.akademgorodok2.ru/wp-content/uploads/2019/08/roscosmos-identity.pdf",
+        "source": "https://www.akademgorodok2.ru/wp-content/uploads/2019/08/roscosmos-identity.pdf#page=3",
+        "sha256": "333734de1d84be11b049f26c2396639c832cda70b195fca35664a44a309e33b7",
+        "sourceSha256": "f0289ad6df0e3f846834f1e6435adb648ac27df26872324640ddaf5536645f5b",
+        "sourceSize": [
+          2115,
+          412
+        ],
+        "size": [
+          800,
+          118
+        ],
+        "crop": [
+          41,
+          60,
+          2060,
+          359
+        ],
+        "kind": "pdf",
+        "page": 3,
+        "clip": [
+          164.8914522705078,
+          299.71284521484375,
+          429.19399670410155,
+          351.06813610839845
+        ],
+        "renderScale": 8,
+        "sourceRun": 49267245185,
+        "sourceJob": 151576067106,
+        "note": "Roscosmos corporate identity manual, original published brand block, no redraw."
+      }
     },
     {
       "number": 47,
@@ -2650,6 +2784,42 @@
           "logo": "verified",
           "source": "https://www.ra-national.ru/t-plus/",
           "sha256": "455162fe05d74f79e1b610e1e6da6a920252be3fe6b988402d413a72f91f6491"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "note": "Last five authentic brand marks installed; all 57 published cards now have local logos and destination links. Gazprom Neft candidate explicitly rejected.",
+      "changes": [
+        {
+          "number": 34,
+          "logo": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Rosneft.svg",
+          "sha256": "ccd29aa5d71d516818bc2d118cfdc8cceeec3bde8a6ee4da68d4949fc56bc116"
+        },
+        {
+          "number": 45,
+          "logo": "verified",
+          "source": "https://www.raiffeisen.ru/static/common/payroll/pdf/transit-acc.pdf#page=12",
+          "sha256": "4a9a61a1f1907c561b394350805aa6fe85426f3552841d05cc15ada7da266780"
+        },
+        {
+          "number": 42,
+          "logo": "verified",
+          "source": "https://xn--80ajufr.xn--d1acj3b/api/files/link/download?link=pQqpiEUU3Z3rJyML_gAwzF7OaIHOf2AVjOZ8wkwMfbtm4UVWM8BXzAMloa4lPB8gxDvs8j0TxkNKn227OCLHrwJ29YzJdP1xBpVpkLDdR8qokAI91ZrWFWuSS6LabXcizkWtNNufgEspEuaVhAtXhOPw4jY7Kgq78ff8MrY0NIoGLizfMjF6WyVoEISCLUrplwpyb5S2m7_rwZ5L8pz55D8EpmM_Q8ef88t7s6h1lgqZFIphzmtz3qUEO9zV1MOs2lmepSOP-lPkMd2i9flUWmV0n0BkvcakzLKbU9XZ7mMmoCl0eVV8NfIKjDW53HrJeDpIyVnGWzpduNh0Q7PY1R6lzdHYndw2cPWpAZkDhYdLage6nqkvQajjVTU76H1OavVgAXS4mkkRAhJysuQg7C1WzcCoyjK8bUa9K7wyaHE4xXdoM9Xl-nuB0kpUMSmoTNJ2ZpJqZAZ9FxYIAt9k6Sdu7Djl6KiuGD8KsAzTmy79RmSkTzcq5poINEnV7mc5XBpQSObm8ktSp9snvZ-tO_tH58qA0jqXrSPdgS2h-hT0zeM9HFIRdfRQks2QHCHc042FyvC0UHNihn9IlEcbKJQUQfd9jZPhhqirzRGb1RwIMrULGugkXcBtoxlFDXQ9r95mipmAWhF7ZNLycPb_uTIR5_RlWaOylASTfN6x3JpoGIDJfAeucucZAvZA8HkBkWnsCC4aE6SmViOACLngnX2wd903gSe-F3t9iz5jD-xsZE8NMPsaQN1Tq-gNU3TQJM2kFiZzdjCz-dBqmqE1sg#page=24",
+          "sha256": "2ccb4c35014d0cac967a7195089a54c114fde911928a16ae6d29e122b09dd186"
+        },
+        {
+          "number": 46,
+          "logo": "verified",
+          "source": "https://www.akademgorodok2.ru/wp-content/uploads/2019/08/roscosmos-identity.pdf#page=3",
+          "sha256": "333734de1d84be11b049f26c2396639c832cda70b195fca35664a44a309e33b7"
+        },
+        {
+          "number": 44,
+          "logo": "verified",
+          "source": "https://commons.wikimedia.org/wiki/File:Gazprom_logo.svg",
+          "sha256": "ca70196e927db9f9e02ed2feb9958b9e4892ebc8ece53bf1c85863aa08b59078"
         }
       ]
     }
