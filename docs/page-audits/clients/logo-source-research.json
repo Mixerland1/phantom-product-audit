@@ -1067,5 +1067,167 @@
       }
     ],
     "policy": "Candidates only, exact brand visual check before publication; official company or association sources; no invented logos."
+  },
+  "fullClientExpansion": {
+    "date": "2026-12-14",
+    "source": "https://mdis.ru/solution/electro/",
+    "accepted": [
+      {
+        "number": 37,
+        "url": "https://www.mosenergo.ru/d/settingsgeneral/01/1/logo-min.jpg",
+        "label": "image",
+        "sourceSha256": "5cec1ea35d01ae0156cf3593718085452f4d4a2dc277f789adfcd7716a354470",
+        "sha256": "3fce02f3ddbd4f58a1c63b7a5dc36877470d93eb2f01edd76709ef1ee1553e0f",
+        "sourceSize": [
+          180,
+          85
+        ],
+        "size": [
+          180,
+          85
+        ]
+      },
+      {
+        "number": 38,
+        "url": "https://www.dvgk.ru/local/templates/main/img/dvgk-logo.png",
+        "label": "image",
+        "sourceSha256": "873bdc6abccb79b1762d70d7b7ff818a38c1baef6c8d24523f48eca5e6c8a622",
+        "sha256": "db4bc4dc7e4cec5bc5a5bdffd56906f939798fc9ee0dfa9972f83615a378efa0",
+        "sourceSize": [
+          95,
+          44
+        ],
+        "size": [
+          95,
+          44
+        ]
+      },
+      {
+        "number": 36,
+        "url": "https://www.nts-ees.ru/img/logo/rosenergoatom_logo.png",
+        "label": "image",
+        "sourceSha256": "70ec6c69c688b147cc48be1695eb9b55cd68983c2cde276bac561768fc3fd8a6",
+        "sha256": "d92eb17b13a46f977ba1e7f5aaaba3a92d9e87422c2ea13d19702593c19edd5d",
+        "sourceSize": [
+          578,
+          217
+        ],
+        "size": [
+          578,
+          217
+        ]
+      }
+    ],
+    "pending": [
+      {
+        "number": 34,
+        "name": "Роснефть"
+      },
+      {
+        "number": 35,
+        "name": "РЖД"
+      },
+      {
+        "number": 39,
+        "name": "Россети – МЭС Северо-Запада"
+      },
+      {
+        "number": 40,
+        "name": "Россети – МЭС Востока"
+      },
+      {
+        "number": 41,
+        "name": "Атомстройэкспорт"
+      },
+      {
+        "number": 42,
+        "name": "Центр управления полётами (Королёв)"
+      },
+      {
+        "number": 43,
+        "name": "Сбербанк"
+      },
+      {
+        "number": 44,
+        "name": "Газпром"
+      },
+      {
+        "number": 45,
+        "name": "Райффайзенбанк"
+      },
+      {
+        "number": 46,
+        "name": "Роскосмос"
+      },
+      {
+        "number": 47,
+        "name": "МЧС России"
+      },
+      {
+        "number": 48,
+        "name": "Siemens (исторический клиент)"
+      },
+      {
+        "number": 49,
+        "name": "РусГидро"
+      },
+      {
+        "number": 50,
+        "name": "Т Плюс"
+      },
+      {
+        "number": 51,
+        "name": "Россети – МЭС Волги"
+      },
+      {
+        "number": 52,
+        "name": "Россети – МЭС Юга"
+      },
+      {
+        "number": 53,
+        "name": "Россети – МЭС Урала"
+      },
+      {
+        "number": 54,
+        "name": "Россети Московский регион"
+      },
+      {
+        "number": 55,
+        "name": "Россети Юг"
+      },
+      {
+        "number": 56,
+        "name": "Россети Северо-Запад"
+      },
+      {
+        "number": 57,
+        "name": "Россети Урал"
+      },
+      {
+        "number": 58,
+        "name": "Россети Волга"
+      },
+      {
+        "number": 59,
+        "name": "Россети Северный Кавказ"
+      },
+      {
+        "number": 60,
+        "name": "Россети Центр и Приволжье"
+      },
+      {
+        "number": 61,
+        "name": "Россети Кубань (ныне Кубаньэнерго)"
+      },
+      {
+        "number": 62,
+        "name": "Россети Янтарь"
+      },
+      {
+        "number": 63,
+        "name": "Россети Тюмень"
+      }
+    ],
+    "note": "Rejected unrelated search icons; official exact logo pending for other clients. Do not auto-promote."
   }
 }

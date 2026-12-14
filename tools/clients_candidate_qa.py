@@ -12,14 +12,14 @@ logos=json.loads((base/"logo-audit.json").read_text())["cards"]
 assert len(cards)==31 and [c["number"] for c in cards]==list(range(1,32))
 revision_data=json.loads((base/"client-status-revision.json").read_text())
 revision=revision_data["cards"]
-assert len(revision)==len(sites)==len(logos)==48
-assert [c["number"] for c in revision]==[c["number"] for c in sites]==[c["number"] for c in logos]==list(range(1,49))
+assert len(revision)==len(sites)==len(logos)==63
+assert [c["number"] for c in revision]==[c["number"] for c in sites]==[c["number"] for c in logos]==list(range(1,64))
 public=[c for c in revision if c["public"]]
 assert all(c["status"] in {"keep","current-brand-verified"} for c in public)
 assert all(not c["public"] for c in revision if c["status"] in {"archive","merge","hold","rebrand"})
 order=revision_data["catalogueOrder"]
-assert len(order)==len(public)==41 and set(order)=={c["number"] for c in public}
-assert order[:5]==[32,11,34,35,33]
+assert len(order)==len(public)==57 and set(order)=={c["number"] for c in public}
+assert order[:10]==[32,11,34,44,35,43,33,49,36,46]
 public_ids=[f'client-{n:02d}' for n in order]
 public_set={c["number"] for c in public}
 # Owner decision: separate original client records must not be collapsed by group or INN.
@@ -82,9 +82,9 @@ try:
             assert page.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="reviews.html"
             row_count=page.locator(".client-card").evaluate_all("els=>els.filter(e=>Math.abs(e.getBoundingClientRect().top-els[0].getBoundingClientRect().top)<2).length")
             assert row_count==(5 if width>1080 else 4 if width>650 else 2),row_count
-            if len(public)==41 and width>650:
+            if len(public)==57 and width>650:
                 rows=page.locator(".client-card").evaluate_all("""els=>{const rows=[];for(const e of els){const y=e.getBoundingClientRect().top;let r=rows.find(r=>Math.abs(r.y-y)<2);if(!r){r={y,n:0};rows.push(r)}r.n++}return rows.map(r=>r.n)}""")
-                assert rows==([5]*7+[3,3] if width>1080 else [4]*9+[3,2]),rows
+                assert rows==([5]*11+[2] if width>1080 else [4]*13+[3,2]),rows
             for c,s,l in zip(revision,sites,logos):
                 if c["number"] not in public_set:continue
                 card=page.locator(f'#client-{c["number"]:02d}');logo=card.locator("img")

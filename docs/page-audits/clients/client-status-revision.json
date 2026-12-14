@@ -868,10 +868,20 @@
       "sourcePage": "https://mdis.ru/news/integriruem-sistemu-zapisi-telefonnykh-razgovorov-fantom-s-crm-sistemami/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-novovoronezh-npp.html"
+      "relatedPage": "news-novovoronezh-npp.html",
+      "logoEvidence": {
+        "path": "assets/clients/36/logo/official-source.png",
+        "source": "https://www.nts-ees.ru/img/logo/rosenergoatom_logo.png",
+        "sha256": "d92eb17b13a46f977ba1e7f5aaaba3a92d9e87422c2ea13d19702593c19edd5d",
+        "sourceSha256": "70ec6c69c688b147cc48be1695eb9b55cd68983c2cde276bac561768fc3fd8a6",
+        "size": [
+          578,
+          217
+        ],
+        "sourceRun": 49256615980,
+        "sourceJob": 151539794375,
+        "note": "Actual logo from official company site or industry association; visual match reviewed, no redraw or upscale."
+      }
     },
     {
       "number": 37,
@@ -889,10 +899,20 @@
       "sourcePage": "https://mdis.ru/news/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-mosenergo-history.html"
+      "relatedPage": "news-mosenergo-history.html",
+      "logoEvidence": {
+        "path": "assets/clients/37/logo/official-source.png",
+        "source": "https://www.mosenergo.ru/d/settingsgeneral/01/1/logo-min.jpg",
+        "sha256": "3fce02f3ddbd4f58a1c63b7a5dc36877470d93eb2f01edd76709ef1ee1553e0f",
+        "sourceSha256": "5cec1ea35d01ae0156cf3593718085452f4d4a2dc277f789adfcd7716a354470",
+        "size": [
+          180,
+          85
+        ],
+        "sourceRun": 49256615980,
+        "sourceJob": 151539794375,
+        "note": "Actual logo from official company site or industry association; visual match reviewed, no redraw or upscale."
+      }
     },
     {
       "number": 38,
@@ -911,10 +931,20 @@
       "sourcePage": "https://mdis.ru/about/history/",
       "originalLogo": null,
       "lastStatusCheck": "2026-12-14",
-      "logoPending": true,
-      "previewOnly": true,
-      "publicationBlocker": "Official logo not yet visually verified",
-      "relatedPage": "news-dgk-training.html"
+      "relatedPage": "news-dgk-training.html",
+      "logoEvidence": {
+        "path": "assets/clients/38/logo/official-source.png",
+        "source": "https://www.dvgk.ru/local/templates/main/img/dvgk-logo.png",
+        "sha256": "db4bc4dc7e4cec5bc5a5bdffd56906f939798fc9ee0dfa9972f83615a378efa0",
+        "sourceSha256": "873bdc6abccb79b1762d70d7b7ff818a38c1baef6c8d24523f48eca5e6c8a622",
+        "size": [
+          95,
+          44
+        ],
+        "sourceRun": 49256615980,
+        "sourceJob": 151539794375,
+        "note": "Actual logo from official company site or industry association; visual match reviewed, no redraw or upscale."
+      }
     },
     {
       "number": 39,
@@ -1111,9 +1141,9 @@
       "number": 48,
       "originalName": "Сименс",
       "currentName": "Siemens (историческое упоминание)",
-      "status": "hold",
-      "public": false,
-      "reason": "Назван клиентом в старой статье, однако российский бизнес был свёрнут; точная организация-заказчик не идентифицирована. Не подменять современным юрлицом.",
+      "status": "keep",
+      "public": true,
+      "reason": "Назван клиентом в старой статье, однако российский бизнес был свёрнут; точная организация-заказчик не идентифицирована. Не подменять современным юрлицом. По новому прямому указанию владельца показать как исторического клиента, без ссылки на современное российское юрлицо.",
       "evidence": [
         "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
         "https://press.siemens.com/global/en/pressrelease/siemens-wind-down-russian-business"
@@ -1121,7 +1151,342 @@
       "sourceDocuments": [],
       "sourcePage": "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
       "originalLogo": null,
-      "lastStatusCheck": "2026-12-14"
+      "lastStatusCheck": "2026-12-14",
+      "displayName": "Siemens (исторический клиент)",
+      "historical": true,
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Exact historical entity not identified; historical label mandatory; no current-contract assertion."
+    },
+    {
+      "number": 49,
+      "originalName": "ПАО «РусГидро»",
+      "currentName": "ПАО «РусГидро»",
+      "displayName": "РусГидро",
+      "status": "keep",
+      "public": true,
+      "reason": "Названо среди реализованных решений; самостоятельный клиент, отдельно от Саяно-Шушенской ГЭС.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://ar2025.rushydro.ru/strategic-review/situation-in-the-industry.html",
+        "https://rushydro.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 50,
+      "originalName": "ПАО «Т Плюс»",
+      "currentName": "ПАО «Т Плюс»",
+      "displayName": "Т Плюс",
+      "status": "keep",
+      "public": true,
+      "reason": "Названо среди реализованных решений.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://ar2025.rushydro.ru/strategic-review/situation-in-the-industry.html",
+        "https://www.tplusgroup.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 51,
+      "originalName": "Филиал ПАО «Россети» – МЭС Волги",
+      "currentName": "Филиал ПАО «Россети» – МЭС Волги",
+      "displayName": "Россети – МЭС Волги",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельный филиал из списка реализованных проектов.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 52,
+      "originalName": "Филиал ПАО «Россети» – МЭС Юга",
+      "currentName": "Филиал ПАО «Россети» – МЭС Юга",
+      "displayName": "Россети – МЭС Юга",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельный филиал из списка реализованных проектов.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 53,
+      "originalName": "Филиал ПАО «Россети» – МЭС Урала",
+      "currentName": "Филиал ПАО «Россети» – МЭС Урала",
+      "displayName": "Россети – МЭС Урала",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельный филиал из списка реализованных проектов.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+        "https://ar23.rosseti.ru/ru/about-company/geographic-reach"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 54,
+      "originalName": "ПАО «Россети Московский регион»",
+      "currentName": "ПАО «Россети Московский регион»",
+      "displayName": "Россети Московский регион",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://rossetimr.ru/invest_news/securities_all/stock-capital/",
+        "https://rossetimr.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 55,
+      "originalName": "ПАО «Россети Юг»",
+      "currentName": "ПАО «Россети Юг»",
+      "displayName": "Россети Юг",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://ar2025.rosseti-yug.ru/ru/5/1/index.html",
+        "https://rosseti-yug.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 56,
+      "originalName": "ПАО «Россети Северо-Запад»",
+      "currentName": "ПАО «Россети Северо-Запад»",
+      "displayName": "Россети Северо-Запад",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельная распределительная компания, не МЭС Северо-Запада.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://www.rosseti-sz.ru/about/companycontacts/",
+        "https://www.rosseti-sz.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 57,
+      "originalName": "ПАО «Россети Урал»",
+      "currentName": "ПАО «Россети Урал»",
+      "displayName": "Россети Урал",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельная распределительная компания, не МЭС Урала.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://report2024.rosseti-ural.ru/kontaktnaya-informatsiya/",
+        "https://rosseti-ural.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 58,
+      "originalName": "ПАО «Россети Волга»",
+      "currentName": "ПАО «Россети Волга»",
+      "displayName": "Россети Волга",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельная распределительная компания, не МЭС Волги.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://www.rossetivolga.ru/ru/",
+        "https://www.rossetivolga.ru/ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 59,
+      "originalName": "ПАО «Россети Северный Кавказ»",
+      "currentName": "ПАО «Россети Северный Кавказ»",
+      "displayName": "Россети Северный Кавказ",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://www.mrsk-1.ru/about/management/memorandum/",
+        "https://rossetisk.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 60,
+      "originalName": "ПАО «Россети Центр и Приволжье»",
+      "currentName": "ПАО «Россети Центр и Приволжье»",
+      "displayName": "Россети Центр и Приволжье",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://ar2024.mrsk-cp.ru/ru/additional-information/contacts",
+        "https://www.mrsk-cp.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 61,
+      "originalName": "ПАО «Россети Кубань»",
+      "currentName": "Филиал ПАО «Россети Юг» – Кубаньэнерго",
+      "displayName": "Россети Кубань (ныне Кубаньэнерго)",
+      "status": "keep",
+      "public": true,
+      "reason": "Самостоятельный исходный заказчик; АО «Россети Кубань» присоединено к ПАО «Россети Юг» в качестве филиала «Кубаньэнерго» в 2025 году. Не утверждаем существование прежнего юрлица.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://www.rosseti-kuban.ru/press-tsentr/novosti-kompanii/news-20251201104927-167685/",
+        "https://www.rosseti-kuban.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 62,
+      "originalName": "АО «Россети Янтарь»",
+      "currentName": "АО «Россети Янтарь»",
+      "displayName": "Россети Янтарь",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://www.rosseti-yantar.ru/",
+        "https://www.rosseti-yantar.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
+    },
+    {
+      "number": 63,
+      "originalName": "АО «Россети Тюмень»",
+      "currentName": "АО «Россети Тюмень»",
+      "displayName": "Россети Тюмень",
+      "status": "keep",
+      "public": true,
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "evidence": [
+        "https://mdis.ru/solution/electro/",
+        "https://www.te.ru/about/",
+        "https://www.te.ru/"
+      ],
+      "sourceDocuments": [],
+      "sourcePage": "https://mdis.ru/solution/electro/",
+      "originalLogo": null,
+      "lastStatusCheck": "2026-12-14",
+      "logoPending": true,
+      "previewOnly": true,
+      "publicationBlocker": "Official logo not yet visually verified",
+      "relatedPage": "electroenergetika.html"
     }
   ],
   "history": [
@@ -1433,48 +1798,163 @@
           "logoPending": true
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "previousCandidate": "41c555dbcf061af662a573397f7c24e2477ceeda",
+      "note": "Owner requests all 32 additional clients, editorial priority by organization scale, brand recognition and Phantom relevance, not contract value. 57 preview cards; Siemens explicitly historical; Kuban succession retained separately. Three authentic logos promoted after visual review.",
+      "changes": [
+        {
+          "number": 49,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 50,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 51,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 52,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 53,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 54,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 55,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 56,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 57,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 58,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 59,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 60,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 61,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 62,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 63,
+          "status": "keep",
+          "logoPending": true
+        },
+        {
+          "number": 48,
+          "status": "keep",
+          "historical": true
+        },
+        {
+          "number": 36,
+          "logo": "verified"
+        },
+        {
+          "number": 37,
+          "logo": "verified"
+        },
+        {
+          "number": 38,
+          "logo": "verified"
+        }
+      ]
     }
   ],
   "catalogueOrder": [
     32,
     11,
     34,
-    35,
-    33,
     44,
+    35,
     43,
+    33,
+    49,
     36,
     46,
-    14,
-    37,
-    38,
-    41,
-    45,
     47,
+    50,
+    37,
+    41,
+    38,
+    14,
+    45,
     42,
-    39,
-    40,
-    1,
-    2,
     3,
-    4,
-    6,
-    7,
-    8,
+    54,
+    60,
+    55,
+    57,
+    63,
+    56,
+    58,
+    59,
+    61,
+    62,
     9,
     10,
+    39,
+    40,
+    51,
+    52,
+    53,
+    17,
+    1,
+    4,
+    27,
+    26,
+    20,
+    18,
+    48,
+    28,
+    25,
+    29,
+    23,
     12,
     13,
-    17,
-    18,
-    20,
-    23,
+    8,
+    7,
+    6,
+    2,
     24,
-    25,
-    26,
-    27,
-    28,
-    29,
     30,
     31
   ]

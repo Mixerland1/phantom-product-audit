@@ -870,8 +870,233 @@
       "website": null,
       "status": "unconfirmed",
       "reason": "Не установлено точное юрлицо исторического заказчика.",
-      "catalogueStatus": "hold",
-      "public": false
+      "catalogueStatus": "keep",
+      "public": true
+    },
+    {
+      "number": 49,
+      "title": "ПАО «РусГидро»",
+      "website": "https://rushydro.ru/",
+      "evidence": "https://ar2025.rushydro.ru/strategic-review/situation-in-the-industry.html",
+      "status": "candidate-official-domain",
+      "reason": "Названо среди реализованных решений; самостоятельный клиент, отдельно от Саяно-Шушенской ГЭС.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 50,
+      "title": "ПАО «Т Плюс»",
+      "website": "https://www.tplusgroup.ru/",
+      "evidence": "https://ar2025.rushydro.ru/strategic-review/situation-in-the-industry.html",
+      "status": "candidate-official-domain",
+      "reason": "Названо среди реализованных решений.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 51,
+      "title": "Филиал ПАО «Россети» – МЭС Волги",
+      "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "status": "candidate-official-domain",
+      "reason": "Отдельный филиал из списка реализованных проектов.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 52,
+      "title": "Филиал ПАО «Россети» – МЭС Юга",
+      "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "status": "candidate-official-domain",
+      "reason": "Отдельный филиал из списка реализованных проектов.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 53,
+      "title": "Филиал ПАО «Россети» – МЭС Урала",
+      "website": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "evidence": "https://ar23.rosseti.ru/ru/about-company/geographic-reach",
+      "status": "candidate-official-domain",
+      "reason": "Отдельный филиал из списка реализованных проектов.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 54,
+      "title": "ПАО «Россети Московский регион»",
+      "website": "https://rossetimr.ru/",
+      "evidence": "https://rossetimr.ru/invest_news/securities_all/stock-capital/",
+      "status": "candidate-official-domain",
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 55,
+      "title": "ПАО «Россети Юг»",
+      "website": "https://rosseti-yug.ru/",
+      "evidence": "https://ar2025.rosseti-yug.ru/ru/5/1/index.html",
+      "status": "candidate-official-domain",
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 56,
+      "title": "ПАО «Россети Северо-Запад»",
+      "website": "https://www.rosseti-sz.ru/",
+      "evidence": "https://www.rosseti-sz.ru/about/companycontacts/",
+      "status": "candidate-official-domain",
+      "reason": "Отдельная распределительная компания, не МЭС Северо-Запада.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 57,
+      "title": "ПАО «Россети Урал»",
+      "website": "https://rosseti-ural.ru/",
+      "evidence": "https://report2024.rosseti-ural.ru/kontaktnaya-informatsiya/",
+      "status": "candidate-official-domain",
+      "reason": "Отдельная распределительная компания, не МЭС Урала.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 58,
+      "title": "ПАО «Россети Волга»",
+      "website": "https://www.rossetivolga.ru/ru/",
+      "evidence": "https://www.rossetivolga.ru/ru/",
+      "status": "candidate-official-domain",
+      "reason": "Отдельная распределительная компания, не МЭС Волги.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 59,
+      "title": "ПАО «Россети Северный Кавказ»",
+      "website": "https://rossetisk.ru/",
+      "evidence": "https://www.mrsk-1.ru/about/management/memorandum/",
+      "status": "candidate-official-domain",
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 60,
+      "title": "ПАО «Россети Центр и Приволжье»",
+      "website": "https://www.mrsk-cp.ru/",
+      "evidence": "https://ar2024.mrsk-cp.ru/ru/additional-information/contacts",
+      "status": "candidate-official-domain",
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 61,
+      "title": "ПАО «Россети Кубань»",
+      "website": "https://www.rosseti-kuban.ru/",
+      "evidence": "https://www.rosseti-kuban.ru/press-tsentr/novosti-kompanii/news-20251201104927-167685/",
+      "status": "candidate-official-domain",
+      "reason": "Самостоятельный исходный заказчик; АО «Россети Кубань» присоединено к ПАО «Россети Юг» в качестве филиала «Кубаньэнерго» в 2025 году. Не утверждаем существование прежнего юрлица.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 62,
+      "title": "АО «Россети Янтарь»",
+      "website": "https://www.rosseti-yantar.ru/",
+      "evidence": "https://www.rosseti-yantar.ru/",
+      "status": "candidate-official-domain",
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "number": 63,
+      "title": "АО «Россети Тюмень»",
+      "website": "https://www.te.ru/",
+      "evidence": "https://www.te.ru/about/",
+      "status": "candidate-official-domain",
+      "reason": "Отдельная распределительная компания из списка реализованных проектов.",
+      "checkedOn": "2026-12-14",
+      "catalogueStatus": "keep",
+      "public": true,
+      "networkCheck": {
+        "status": "not-reverified-in-runner",
+        "date": "2026-12-14"
+      }
     }
   ],
   "lastNetworkRun": {

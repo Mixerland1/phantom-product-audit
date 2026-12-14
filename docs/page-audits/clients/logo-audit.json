@@ -1019,23 +1019,56 @@
     {
       "number": 36,
       "original": null,
-      "display": null,
-      "status": "pending-official-logo-review",
-      "note": "Text-only preview; do not use a generated or unrelated logo."
+      "display": "assets/clients/36/logo/official-source.png",
+      "status": "authentic-source-visually-reviewed",
+      "note": "Actual logo from official company site or industry association; visual match reviewed, no redraw or upscale.",
+      "sha256": "d92eb17b13a46f977ba1e7f5aaaba3a92d9e87422c2ea13d19702593c19edd5d",
+      "size": [
+        578,
+        217
+      ],
+      "sourceSize": [
+        578,
+        217
+      ],
+      "sourceUrl": "https://www.nts-ees.ru/img/logo/rosenergoatom_logo.png",
+      "sourceSha256": "70ec6c69c688b147cc48be1695eb9b55cd68983c2cde276bac561768fc3fd8a6"
     },
     {
       "number": 37,
       "original": null,
-      "display": null,
-      "status": "pending-official-logo-review",
-      "note": "Text-only preview; do not use a generated or unrelated logo."
+      "display": "assets/clients/37/logo/official-source.png",
+      "status": "authentic-source-visually-reviewed",
+      "note": "Actual logo from official company site or industry association; visual match reviewed, no redraw or upscale.",
+      "sha256": "3fce02f3ddbd4f58a1c63b7a5dc36877470d93eb2f01edd76709ef1ee1553e0f",
+      "size": [
+        180,
+        85
+      ],
+      "sourceSize": [
+        180,
+        85
+      ],
+      "sourceUrl": "https://www.mosenergo.ru/d/settingsgeneral/01/1/logo-min.jpg",
+      "sourceSha256": "5cec1ea35d01ae0156cf3593718085452f4d4a2dc277f789adfcd7716a354470"
     },
     {
       "number": 38,
       "original": null,
-      "display": null,
-      "status": "pending-official-logo-review",
-      "note": "Text-only preview; do not use a generated or unrelated logo."
+      "display": "assets/clients/38/logo/official-source.png",
+      "status": "authentic-source-visually-reviewed",
+      "note": "Actual logo from official company site or industry association; visual match reviewed, no redraw or upscale.",
+      "sha256": "db4bc4dc7e4cec5bc5a5bdffd56906f939798fc9ee0dfa9972f83615a378efa0",
+      "size": [
+        95,
+        44
+      ],
+      "sourceSize": [
+        95,
+        44
+      ],
+      "sourceUrl": "https://www.dvgk.ru/local/templates/main/img/dvgk-logo.png",
+      "sourceSha256": "873bdc6abccb79b1762d70d7b7ff818a38c1baef6c8d24523f48eca5e6c8a622"
     },
     {
       "number": 39,
@@ -1104,7 +1137,113 @@
       "number": 48,
       "original": null,
       "display": null,
-      "status": "hold"
+      "status": "pending-official-logo-review",
+      "note": "Historical client. No simulated logo."
+    },
+    {
+      "number": 49,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 50,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 51,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 52,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 53,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 54,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 55,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 56,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 57,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 58,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 59,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 60,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 61,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 62,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
+    },
+    {
+      "number": 63,
+      "original": null,
+      "display": null,
+      "status": "pending-official-logo-review",
+      "note": "Text-only preview until authentic logo approved."
     }
   ]
 }
