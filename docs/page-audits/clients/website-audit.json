@@ -2141,10 +2141,10 @@
       "website": "https://kubanenergo.rosseti-yug.ru/",
       "evidence": "https://kubanenergo.rosseti-yug.ru/",
       "status": "confirmed-brand-or-entity",
-      "reason": "Действующий филиал; тот же URL, который владелец уже подтвердил для карточки №61.",
+      "reason": "Действующий филиал; тот же URL, который владелец уже подтвердил для карточки №61. Отдельное представление снято по решению владельца; проверенный URL сохранён в истории.",
       "checkedOn": "2026-12-14",
-      "catalogueStatus": "keep",
-      "public": true,
+      "catalogueStatus": "archive",
+      "public": false,
       "successorOf": 61,
       "networkCheck": {
         "number": 64,
@@ -2286,12 +2286,11 @@
   },
   "combinedVerification": {
     "date": "2026-12-14",
-    "published": 57,
+    "published": 56,
     "automatedHttpOk": 32,
     "ownerConfirmedRemaining": 24,
-    "reusedOwnerConfirmedDestination": 1,
     "unconfirmed": 0,
     "status": "all-published-destinations-confirmed",
-    "note": "57 карточек, 56 исходных клиентских записей; №64 использует уже подтверждённый владельцем адрес №61. 32 автоматических подтверждения, 24 ручных подтверждения и 1 повторное использование подтверждённого адреса."
+    "note": "После снятия отдельного представления №64: 32 HTTP OK, 24 ручных подтверждения владельца. Адреса существующих карточек не менялись."
   }
 }
