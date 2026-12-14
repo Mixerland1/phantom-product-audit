@@ -18,21 +18,22 @@ public=[c for c in revision if c["public"]]
 assert all(c["status"] in {"keep","current-brand-verified"} for c in public)
 assert all(not c["public"] for c in revision if c["status"] in {"archive","merge","hold","rebrand"})
 order=revision_data["catalogueOrder"]
-assert len(order)==len(public)==57 and set(order)=={c["number"] for c in public}
+assert len(order)==len(public)==56 and set(order)=={c["number"] for c in public}
 assert order[:10]==[32,11,34,44,35,43,33,49,36,46]
 groups=revision_data["catalogueGroups"]
 assert [g["id"] for g in groups]==["federal","industry","regional","rosseti-branches","historical"]
-assert [len(g["clients"]) for g in groups]==[11,18,8,17,3]
+assert [len(g["clients"]) for g in groups]==[11,18,8,16,3]
 assert [n for g in groups for n in g["clients"]]==order
-assert set(groups[3]["clients"])=={9,10,39,40,51,52,53,54,55,56,57,58,59,60,62,63,64}
+assert set(groups[3]["clients"])=={9,10,39,40,51,52,53,54,55,56,57,58,59,60,62,63}
 assert not any("Россети" in revision[n-1].get("displayName",revision[n-1]["currentName"]) for n in groups[2]["clients"])
 assert groups[4]["clients"]==[17,18,61]
-assert revision[63]["successorOf"]==61 and revision[60]["successorDisplayId"]==64
-assert revision[63]["displayName"]=="Кубаньэнерго" and sites[63]["website"]==sites[60]["website"]
+assert revision[63]["successorOf"]==61 and revision[60]["successorDisplayId"]==55
+assert not revision[63]["public"] and revision[63]["status"]=="archive" and revision[63]["representedBy"]==55
+assert revision[54]["public"] and revision[54]["displayName"]=="Россети Юг"
 assert logos[63]["display"]!=logos[60]["display"] and logos[63]["brandScope"]=="parent-company"
 assert all(" – " in revision[n-1]["displayName"] and "(" not in revision[n-1]["displayName"] for n in groups[4]["clients"])
 assert groups[3]["title"]=="Группа компаний «Россети»"
-assert {n:revision[n-1]["displayName"] for n in (14,17,18,42,61)}=={14:"SBER CIB",17:"ФСК ЕЭС – Россети",18:"Тройка Диалог – SBER CIB",42:"Центр управления полётами",61:"Россети Кубань – Кубаньэнерго"}
+assert {n:revision[n-1]["displayName"] for n in (14,17,18,42,61)}=={14:"SBER CIB",17:"ФСК ЕЭС – Россети",18:"Тройка Диалог – SBER CIB",42:"Центр управления полётами",61:"Россети Кубань – Россети Юг"}
 public_ids=[f'client-{n:02d}' for n in order]
 public_set={c["number"] for c in public}
 assert 48 not in public_set and revision[47]["status"]=="archive"
@@ -92,8 +93,8 @@ try:
             page.goto(url+"/clients.html",wait_until="load")
             assert page.locator("html").get_attribute("data-theme")==theme
             assert page.locator(".client-card").evaluate_all("els=>els.map(e=>e.id)")==public_ids
-            assert page.locator(".client-card .client-logo img").count()==57
-            assert page.locator(".client-card a.client-tile").count()==57
+            assert page.locator(".client-card .client-logo img").count()==56
+            assert page.locator(".client-card a.client-tile").count()==56
             assert page.locator(".client-materials,.client-viewer,.site-consultation").count()==0
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             assert page.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="requisites.html"
