@@ -113,7 +113,11 @@ try:
                 assert section.locator(".client-card").evaluate_all("els=>els.map(e=>e.id)")==[f'client-{n:02d}' for n in group["clients"]]
                 rows=section.locator(".client-card").evaluate_all("""els=>{const rows=[];for(const e of els){const y=e.getBoundingClientRect().top;let r=rows.find(r=>Math.abs(r.y-y)<2);if(!r){r={y,n:0};rows.push(r)}r.n++}return rows.map(r=>r.n)}""")
                 count=len(group["clients"])
-                assert rows==[columns]*(count//columns)+([count%columns] if count%columns else []),(width,group["id"],rows)
+                expected_rows=[columns]*(count//columns)+([count%columns] if count%columns else [])
+                if width>1080 and group["id"] in {"federal","rosseti-branches"}:
+                    expected_rows=[5,3,3] if group["id"]=="federal" else [5,5,3,3]
+                    assert section.locator(".client-card").evaluate_all("""els=>{const grid=els[0].parentElement.getBoundingClientRect();const rows=[];for(const e of els){const r=e.getBoundingClientRect();let row=rows.find(x=>Math.abs(x.y-r.top)<2);if(!row){row={y:r.top,left:r.left,right:r.right};rows.push(row)}else{row.left=Math.min(row.left,r.left);row.right=Math.max(row.right,r.right)}}return rows.every(row=>Math.abs((row.left+row.right)/2-(grid.left+grid.right)/2)<2)}"""),(width,group["id"],"row not centered")
+                assert rows==expected_rows,(width,group["id"],rows)
                 assert section.locator(".client-card").evaluate_all("""els=>{const grid=els[0].parentElement.getBoundingClientRect();const lastY=els.at(-1).getBoundingClientRect().top;const last=els.map(e=>e.getBoundingClientRect()).filter(r=>Math.abs(r.top-lastY)<2);return Math.abs((last[0].left+last.at(-1).right)/2-(grid.left+grid.right)/2)<2}"""),(width,group["id"],"last row not centered")
             for c,s,l in zip(revision,sites,logos):
                 if c["number"] not in public_set:continue
