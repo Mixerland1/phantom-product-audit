@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "verifiedOn": "2026-12-12",
+  "verifiedOn": "2026-12-14",
   "sourceManifest": "docs/page-audits/clients/source-manifest.json",
   "cards": [
     {
@@ -119,12 +119,19 @@
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
       },
       "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://tjmport.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
+      },
+      "catalogueStatus": "keep",
+      "public": true,
+      "previousOwnerManualCheck": {
         "date": "2026-12-12",
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
-      },
-      "catalogueStatus": "keep",
-      "public": true
+      }
     },
     {
       "number": 5,
@@ -201,6 +208,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "http://ttc-es.com/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -367,12 +381,19 @@
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
       },
       "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://www.rosseti.ru/company/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
+      },
+      "catalogueStatus": "current-brand-verified",
+      "public": true,
+      "previousOwnerManualCheck": {
         "date": "2026-12-12",
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
-      },
-      "catalogueStatus": "current-brand-verified",
-      "public": true
+      }
     },
     {
       "number": 12,
@@ -573,12 +594,19 @@
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
       },
       "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://www.rosseti.ru/company/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
+      },
+      "catalogueStatus": "keep",
+      "public": true,
+      "previousOwnerManualCheck": {
         "date": "2026-12-12",
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
-      },
-      "catalogueStatus": "keep",
-      "public": true
+      }
     },
     {
       "number": 18,
@@ -668,12 +696,19 @@
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
       },
       "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://rgsl.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
+      },
+      "catalogueStatus": "current-brand-verified",
+      "public": true,
+      "previousOwnerManualCheck": {
         "date": "2026-12-12",
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
-      },
-      "catalogueStatus": "current-brand-verified",
-      "public": true
+      }
     },
     {
       "number": 21,
@@ -965,12 +1000,19 @@
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
       },
       "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://gardiask.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
+      },
+      "catalogueStatus": "current-brand-verified",
+      "public": true,
+      "previousOwnerManualCheck": {
         "date": "2026-12-12",
         "status": "opens",
         "note": "Owner confirmed all five supplied card URLs open normally. Automated network results retained separately."
-      },
-      "catalogueStatus": "current-brand-verified",
-      "public": true
+      }
     },
     {
       "number": 30,
@@ -1026,9 +1068,11 @@
       "catalogueStatus": "keep",
       "public": true,
       "ownerManualCheck": {
-        "date": "2026-12-12",
+        "date": "2026-12-14",
         "status": "opens",
-        "note": "Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию."
+        "url": "https://teleswyz.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       },
       "networkCheck": {
         "number": 31,
@@ -1041,6 +1085,11 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "previousOwnerManualCheck": {
+        "date": "2026-12-12",
+        "status": "opens",
+        "note": "Владелец прямо подтвердил, что все три сайта открываются отлично; автоматические ошибки не блокируют публикацию."
       }
     },
     {
@@ -1064,6 +1113,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://www.rosatom.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1119,6 +1175,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://www.rosneft.ru/about/Glance/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1142,6 +1205,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://company.rzd.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1165,6 +1235,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://www.rosenergoatom.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1324,6 +1401,13 @@
         "run": 49262898644,
         "job": 151561140936,
         "runConclusion": "cancelled; individual recorded observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://ase-ec.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1358,6 +1442,13 @@
         "run": 49262898644,
         "job": 151561140936,
         "runConclusion": "cancelled; individual recorded observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://tsniimash.ru/science/scientific-and-technical-centers/flight-control-center-fcc/about-fcc/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1381,6 +1472,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://www.sberbank.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1404,6 +1502,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://www.gazprom.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1464,6 +1569,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://www.roscosmos.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1487,6 +1599,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://mchs.gov.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1564,6 +1683,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://rushydro.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1587,6 +1713,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://www.tplusgroup.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1703,6 +1836,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://rossetimr.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1726,6 +1866,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://rosseti-yug.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1782,6 +1929,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://rosseti-ural.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1866,6 +2020,13 @@
         "run": 49267245193,
         "job": 151576067483,
         "runConclusion": "cancelled; all 63 recorded per-card observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://www.mrsk-cp.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1907,6 +2068,13 @@
         "run": 49262898644,
         "job": 151561140936,
         "runConclusion": "cancelled; individual recorded observations retained"
+      },
+      "ownerManualCheck": {
+        "date": "2026-12-14",
+        "status": "opens",
+        "url": "https://kubanenergo.rosseti-yug.ru/",
+        "source": "owner-confirmation-on-preview-stand",
+        "note": "Владелец подтвердил, что сайт открывается корректно при ручной проверке карточки на стенде. Автоматический сетевой результат сохранён отдельно."
       }
     },
     {
@@ -1978,5 +2146,118 @@
     "unreachable": 19,
     "noUrl": 6,
     "note": "Workflow cancelled after all 63 observations logged. Runner TLS/timeouts/403 do not prove destination is invalid. All 57 published cards have explicit links; archived six have no URL."
+  },
+  "lastOwnerManualCheck": {
+    "date": "2026-12-14",
+    "scope": "All 24 published cards that did not have automated HTTP OK",
+    "confirmed": 24,
+    "unconfirmed": 0,
+    "records": [
+      {
+        "number": 4,
+        "url": "https://tjmport.ru/"
+      },
+      {
+        "number": 6,
+        "url": "http://ttc-es.com/"
+      },
+      {
+        "number": 11,
+        "url": "https://www.rosseti.ru/company/"
+      },
+      {
+        "number": 17,
+        "url": "https://www.rosseti.ru/company/"
+      },
+      {
+        "number": 20,
+        "url": "https://rgsl.ru/"
+      },
+      {
+        "number": 29,
+        "url": "https://gardiask.ru/"
+      },
+      {
+        "number": 31,
+        "url": "https://teleswyz.ru/"
+      },
+      {
+        "number": 32,
+        "url": "https://www.rosatom.ru/"
+      },
+      {
+        "number": 34,
+        "url": "https://www.rosneft.ru/about/Glance/"
+      },
+      {
+        "number": 35,
+        "url": "https://company.rzd.ru/"
+      },
+      {
+        "number": 36,
+        "url": "https://www.rosenergoatom.ru/"
+      },
+      {
+        "number": 41,
+        "url": "https://ase-ec.ru/"
+      },
+      {
+        "number": 42,
+        "url": "https://tsniimash.ru/science/scientific-and-technical-centers/flight-control-center-fcc/about-fcc/"
+      },
+      {
+        "number": 43,
+        "url": "https://www.sberbank.ru/"
+      },
+      {
+        "number": 44,
+        "url": "https://www.gazprom.ru/"
+      },
+      {
+        "number": 46,
+        "url": "https://www.roscosmos.ru/"
+      },
+      {
+        "number": 47,
+        "url": "https://mchs.gov.ru/"
+      },
+      {
+        "number": 49,
+        "url": "https://rushydro.ru/"
+      },
+      {
+        "number": 50,
+        "url": "https://www.tplusgroup.ru/"
+      },
+      {
+        "number": 54,
+        "url": "https://rossetimr.ru/"
+      },
+      {
+        "number": 55,
+        "url": "https://rosseti-yug.ru/"
+      },
+      {
+        "number": 57,
+        "url": "https://rosseti-ural.ru/"
+      },
+      {
+        "number": 60,
+        "url": "https://www.mrsk-cp.ru/"
+      },
+      {
+        "number": 61,
+        "url": "https://kubanenergo.rosseti-yug.ru/"
+      }
+    ]
+  },
+  "combinedVerification": {
+    "date": "2026-12-14",
+    "published": 57,
+    "automatedHttpOk": 33,
+    "ownerConfirmedRemaining": 24,
+    "unconfirmed": 0,
+    "status": "all-published-destinations-confirmed",
+    "note": "Combined results: recorded per-card automated HTTP OK and owner-reported manual success. Not an automated network PASS for all addresses."
   }
 }
