@@ -11,7 +11,7 @@ revision=json.loads((ROOT/"docs/page-audits/clients/client-status-revision.json"
 pending={c["number"] for c in revision if c["public"] and c.get("logoPending")}
 public={c["number"] for c in revision if c["public"] and not c.get("logoPending")}
 assert not pending, f"Published logos missing: {sorted(pending)}"
-assert len(public)==57
+assert len(public)==56
 manifest=[c for c in all_logos if c["number"] in public]
 assert len(manifest)==len(public)
 class Handler(SimpleHTTPRequestHandler):
@@ -50,7 +50,7 @@ try:
         page.goto(url);page.mouse.move(0,0)
         first=page.locator("#client-01");tile=first.locator(".client-logo");img=tile.locator("img")
         tile.scroll_into_view_if_needed();img.evaluate("e=>e.decode()")
-        before=first.evaluate("e=>{const a=e.getBoundingClientRect(),b=e.querySelector('h2').getBoundingClientRect();return [a.x,a.y,a.width,a.height,b.x,b.y,b.width,b.height]}")
+        before=first.evaluate("e=>{const a=e.getBoundingClientRect(),b=e.querySelector('h3').getBoundingClientRect();return [a.x,a.y,a.width,a.height,b.x,b.y,b.width,b.height]}")
         tile.hover()
         page.wait_for_function("()=>document.querySelector('#client-01 img').getAnimations().length===1")
         timing=img.evaluate("e=>{const a=e.getAnimations()[0];return {duration:a.effect.getTiming().duration,iterations:a.effect.getTiming().iterations,keyframes:a.effect.getKeyframes().map(k=>k.transform)}}")
@@ -59,7 +59,7 @@ try:
         assert img.evaluate("e=>e.getAnimations().length")==1, "Mouse leave must not cancel"
         tile.hover()
         assert img.evaluate("e=>e.getAnimations().length")==1,"Re-entry must not stack animations"
-        after=first.evaluate("e=>{const a=e.getBoundingClientRect(),b=e.querySelector('h2').getBoundingClientRect();return [a.x,a.y,a.width,a.height,b.x,b.y,b.width,b.height]}")
+        after=first.evaluate("e=>{const a=e.getBoundingClientRect(),b=e.querySelector('h3').getBoundingClientRect();return [a.x,a.y,a.width,a.height,b.x,b.y,b.width,b.height]}")
         assert before==after,"Card and title must stay still"
         page.wait_for_function("()=>document.querySelector('#client-01 img').getAnimations().length===0")
         assert img.evaluate("e=>getComputedStyle(e).transform")== "none"

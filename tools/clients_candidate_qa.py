@@ -18,10 +18,15 @@ public=[c for c in revision if c["public"]]
 assert all(c["status"] in {"keep","current-brand-verified"} for c in public)
 assert all(not c["public"] for c in revision if c["status"] in {"archive","merge","hold","rebrand"})
 order=revision_data["catalogueOrder"]
-assert len(order)==len(public)==57 and set(order)=={c["number"] for c in public}
+assert len(order)==len(public)==56 and set(order)=={c["number"] for c in public}
 assert order[:10]==[32,11,34,44,35,43,33,49,36,46]
+groups=revision_data["catalogueGroups"]
+assert [g["id"] for g in groups]==["federal","industry","regional","rosseti-branches"]
+assert [len(g["clients"]) for g in groups]==[12,19,18,7]
+assert [n for g in groups for n in g["clients"]]==order
 public_ids=[f'client-{n:02d}' for n in order]
 public_set={c["number"] for c in public}
+assert 48 not in public_set and revision[47]["status"]=="archive"
 assert all(not c.get("logoPending") and not c.get("previewOnly") for c in public)
 assert all(sites[n-1]["website"] and logos[n-1]["display"] for n in public_set)
 # Owner decision: separate original client records must not be collapsed by group or INN.
@@ -78,29 +83,39 @@ try:
             page.goto(url+"/clients.html",wait_until="load")
             assert page.locator("html").get_attribute("data-theme")==theme
             assert page.locator(".client-card").evaluate_all("els=>els.map(e=>e.id)")==public_ids
-            assert page.locator(".client-card .client-logo img").count()==57
-            assert page.locator(".client-card a.client-tile").count()==57
+            assert page.locator(".client-card .client-logo img").count()==56
+            assert page.locator(".client-card a.client-tile").count()==56
             assert page.locator(".client-materials,.client-viewer,.site-consultation").count()==0
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             assert page.locator(".solutions-switcher-neighbor--previous").get_attribute("href")=="requisites.html"
             assert page.locator(".solutions-switcher-neighbor--next").get_attribute("href")=="reviews.html"
-            row_count=page.locator(".client-card").evaluate_all("els=>els.filter(e=>Math.abs(e.getBoundingClientRect().top-els[0].getBoundingClientRect().top)<2).length")
-            assert row_count==(5 if width>1080 else 4 if width>650 else 2),row_count
-            if len(public)==57 and width>650:
-                rows=page.locator(".client-card").evaluate_all("""els=>{const rows=[];for(const e of els){const y=e.getBoundingClientRect().top;let r=rows.find(r=>Math.abs(r.y-y)<2);if(!r){r={y,n:0};rows.push(r)}r.n++}return rows.map(r=>r.n)}""")
-                assert rows==([5]*11+[2] if width>1080 else [4]*13+[3,2]),rows
+            assert page.locator(".client-group").count()==4
+            columns=5 if width>1080 else 4 if width>650 else 2
+            for group in groups:
+                section=page.locator("#"+group["id"])
+                heading=section.locator(":scope > h2.client-group-heading")
+                assert heading.inner_text()==group["title"]
+                style=heading.evaluate("""el=>{const s=getComputedStyle(el),a=getComputedStyle(el,'::after');return {size:parseFloat(s.fontSize),weight:s.fontWeight,align:s.textAlign,stroke:[a.width,a.height,a.marginTop],color:a.backgroundColor,red:getComputedStyle(document.documentElement).getPropertyValue('--red').trim()}}""")
+                assert abs(style["size"]-(25 if width<=650 else min(39,max(25,width*.0315))))<.1,style
+                assert style["weight"]=="750" and style["align"]=="center" and style["stroke"]==["44px","3px","14px"],style
+                assert style["color"]=="rgb(227, 15, 45)",style
+                assert section.locator(".client-card").evaluate_all("els=>els.map(e=>e.id)")==[f'client-{n:02d}' for n in group["clients"]]
+                rows=section.locator(".client-card").evaluate_all("""els=>{const rows=[];for(const e of els){const y=e.getBoundingClientRect().top;let r=rows.find(r=>Math.abs(r.y-y)<2);if(!r){r={y,n:0};rows.push(r)}r.n++}return rows.map(r=>r.n)}""")
+                count=len(group["clients"])
+                assert rows==[columns]*(count//columns)+([count%columns] if count%columns else []),(width,group["id"],rows)
+                assert section.locator(".client-card").evaluate_all("""els=>{const grid=els[0].parentElement.getBoundingClientRect();const lastY=els.at(-1).getBoundingClientRect().top;const last=els.map(e=>e.getBoundingClientRect()).filter(r=>Math.abs(r.top-lastY)<2);return Math.abs((last[0].left+last.at(-1).right)/2-(grid.left+grid.right)/2)<2}"""),(width,group["id"],"last row not centered")
             for c,s,l in zip(revision,sites,logos):
                 if c["number"] not in public_set:continue
                 card=page.locator(f'#client-{c["number"]:02d}');logo=card.locator("img")
                 logo.scroll_into_view_if_needed();logo.evaluate("el=>el.decode()")
                 assert logo.evaluate("el=>el.naturalWidth>0") and logo.get_attribute("src")==l["display"]
-                assert card.locator(".client-logo + h2").count()==1
-                assert card.locator("h2").inner_text()==revision[c["number"]-1].get("displayName",revision[c["number"]-1]["currentName"])
+                assert card.locator(".client-logo + h3").count()==1
+                assert card.locator("h3").inner_text()==revision[c["number"]-1].get("displayName",revision[c["number"]-1]["currentName"])
                 assert card.locator(".client-logo").evaluate("el=>getComputedStyle(el).backgroundColor==='rgb(255, 255, 255)'")
                 tile=card.locator(".client-tile")
                 if s["website"]:
                     assert tile.get_attribute("href")==s["website"] and tile.get_attribute("target")=="_blank"
-                    assert card.locator("a").count()==1 and tile.locator("h2").count()==1 and tile.locator("img").count()==1
+                    assert card.locator("a").count()==1 and tile.locator("h3").count()==1 and tile.locator("img").count()==1
                 else:assert card.locator("a").count()==0
             page.evaluate("window.scrollTo(0,0)")
             page.screenshot(path=str(OUT/f"clients-{width}-{theme}.png"),full_page=True)

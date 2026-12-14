@@ -1425,9 +1425,9 @@
       "number": 48,
       "originalName": "Сименс",
       "currentName": "Siemens (историческое упоминание)",
-      "status": "keep",
-      "public": true,
-      "reason": "Назван клиентом в старой статье, однако российский бизнес был свёрнут; точная организация-заказчик не идентифицирована. Не подменять современным юрлицом. По новому прямому указанию владельца показать как исторического клиента, без ссылки на современное российское юрлицо. Global official Siemens corporate site, not a Russian successor; historical customer label retained.",
+      "status": "archive",
+      "public": false,
+      "reason": "Назван клиентом в старой статье, однако российский бизнес был свёрнут; точная организация-заказчик не идентифицирована. Не подменять современным юрлицом. По новому прямому указанию владельца показать как исторического клиента, без ссылки на современное российское юрлицо. Global official Siemens corporate site, not a Russian successor; historical customer label retained. 14.12.2026: по прямому указанию владельца исключён из публичного каталога. Исторический факт, источники и ранее полученный логотип сохранены.",
       "evidence": [
         "https://mdis.ru/news/ispolzuyte-fantom-dlya-korporativnoy-bezopasnosti/",
         "https://press.siemens.com/global/en/pressrelease/siemens-wind-down-russian-business",
@@ -2822,6 +2822,61 @@
           "sha256": "ca70196e927db9f9e02ed2feb9958b9e4892ebc8ece53bf1c85863aa08b59078"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "note": "Owner requested four editorial client groups. Federal clients include federal institutions and historical FSK EES; sector-specific companies include cross-regional commercial/industrial organizations; regional includes local organizations and distribution companies, including historical Kuban entity with successor; Rosseti branches contains seven MES records. Ranking retained within groups. No client names, links, logos, statuses or reviews changed.",
+      "groups": [
+        {
+          "id": "federal",
+          "title": "Федеральные компании",
+          "count": 12
+        },
+        {
+          "id": "industry",
+          "title": "Отраслевые организации",
+          "count": 20
+        },
+        {
+          "id": "regional",
+          "title": "Региональные компании",
+          "count": 18
+        },
+        {
+          "id": "rosseti-branches",
+          "title": "Филиалы Россети",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "note": "Owner removed Siemens from public catalogue and approved merge of four-group layout. Heading metrics aligned with Partners and Reviews pages. All 56 other cards preserved.",
+      "changes": [
+        {
+          "number": 48,
+          "status": "archive",
+          "public": false
+        }
+      ],
+      "groups": [
+        {
+          "id": "federal",
+          "count": 12
+        },
+        {
+          "id": "industry",
+          "count": 19
+        },
+        {
+          "id": "regional",
+          "count": 18
+        },
+        {
+          "id": "rosseti-branches",
+          "count": 7
+        }
+      ]
     }
   ],
   "catalogueOrder": [
@@ -2836,6 +2891,7 @@
     36,
     46,
     47,
+    17,
     50,
     37,
     41,
@@ -2844,6 +2900,17 @@
     45,
     42,
     3,
+    27,
+    20,
+    18,
+    28,
+    25,
+    29,
+    12,
+    13,
+    7,
+    6,
+    2,
     54,
     60,
     55,
@@ -2854,33 +2921,102 @@
     59,
     61,
     62,
+    1,
+    4,
+    26,
+    23,
+    8,
+    24,
+    30,
+    31,
     9,
     10,
     39,
     40,
     51,
     52,
-    53,
-    17,
-    1,
-    4,
-    27,
-    26,
-    20,
-    18,
-    48,
-    28,
-    25,
-    29,
-    23,
-    12,
-    13,
-    8,
-    7,
-    6,
-    2,
-    24,
-    30,
-    31
+    53
+  ],
+  "catalogueGroups": [
+    {
+      "id": "federal",
+      "title": "Федеральные компании",
+      "clients": [
+        32,
+        11,
+        34,
+        44,
+        35,
+        43,
+        33,
+        49,
+        36,
+        46,
+        47,
+        17
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Отраслевые организации",
+      "clients": [
+        50,
+        37,
+        41,
+        38,
+        14,
+        45,
+        42,
+        3,
+        27,
+        20,
+        18,
+        28,
+        25,
+        29,
+        12,
+        13,
+        7,
+        6,
+        2
+      ]
+    },
+    {
+      "id": "regional",
+      "title": "Региональные компании",
+      "clients": [
+        54,
+        60,
+        55,
+        57,
+        63,
+        56,
+        58,
+        59,
+        61,
+        62,
+        1,
+        4,
+        26,
+        23,
+        8,
+        24,
+        30,
+        31
+      ]
+    },
+    {
+      "id": "rosseti-branches",
+      "title": "Филиалы Россети",
+      "clients": [
+        9,
+        10,
+        39,
+        40,
+        51,
+        52,
+        53
+      ]
+    }
   ]
 }
