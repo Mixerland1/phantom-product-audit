@@ -620,6 +620,9 @@ def inspect_nav(page, filename: str, width: int):
                     f"Catalog model card missing route {href}")
         require(page.locator("#comparison table tbody tr").count() == 5, "Catalog comparison must preserve five original models")
         require(page.locator("#boards .small-card").count() == 3, "Catalog must list three board families")
+        require(page.locator("#comparison tbody th a").evaluate_all("(els) => els.map(el => el.getAttribute('href'))") == ["phantom-micro.html", "phantom-pc-2.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html", "phantom-ultra.html"], "Catalog comparison links/order differ from cards")
+        require(page.locator("#boards .small-card a").evaluate_all("(els) => els.map(el => el.getAttribute('href'))") == ["phantom-boards.html#ph200", "phantom-boards.html#ph500", "phantom-boards.html#ph600"], "Catalog board links must target each family")
+        require(page.locator("#platform .small-card h3").first.inner_text().replace("\u00a0", " ") == "Phantom Cross 5.5", "Catalog Cross version mismatch")
         require(page.locator("#platform .small-card").count() == 4, "Catalog must list four Phantom software products")
         require(page.locator("#dispatcher-recording .small-card").count() == 3, "Catalog must list three specialized products")
         expected_catalog = ["", "telephone-recording", "comparison", "boards", "platform", "dispatcher-recording", "site-consultation"]
