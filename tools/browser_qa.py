@@ -797,7 +797,8 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#situations #service > .mod-service-card").count() == 1, "Post-warranty service must be part of modernization")
         require(page.locator("#situations .mod-card").count() == 7, "Modernization requires four directions, one service parent, two plans")
         require(page.locator("#service .mod-connector").count() == 2, "Service must be visually connected to the directions and both plans")
-        page.wait_for_function("() => document.querySelector('.mod-side-brackets')?.hasAttribute('data-brackets-ready')")
+        print(f"TRACE {filename} {width}px: waiting for modernization brackets at browser_qa.py:800", flush=True)
+        page.wait_for_function("() => document.querySelector('.mod-side-brackets')?.hasAttribute('data-brackets-ready')", timeout=10000)
         require(page.locator(".mod-side-brackets .mod-connector-line").evaluate_all("""es=>{const mobile=matchMedia('(max-width:650px)').matches;return es.every(e=>{const enabled=mobile?e.dataset.bracket==='mobile':e.dataset.bracket!=='mobile';return enabled?e.getTotalLength()>0&&getComputedStyle(e).display!=='none':getComputedStyle(e).display==='none'})}"""), "Both direction rows must connect via symmetrical side brackets or mobile vertical links")
         require(page.locator(".mod-side-brackets").evaluate("e=>getComputedStyle(e).pointerEvents==='none'"), "Decorative connectors must not block interaction")
         require(page.locator("main > .hero[data-art='faq'] .support-art-motion").evaluate("e=>getComputedStyle(e).backgroundImage.includes('support-faq-hero.webp')"), "Modernization must reuse FAQ artwork")
@@ -1293,11 +1294,13 @@ def inspect_nav(page, filename: str, width: int):
         require(nav.locator(".solutions-switcher-neighbor--next").get_attribute("href") == cycle[(pos+1)%len(cycle)], "Next route mismatch")
         require(nav.evaluate("(el) => getComputedStyle(el).position") == "sticky", "Support navigation must be sticky")
         nav.evaluate("(el) => window.scrollTo({top: window.scrollY + el.getBoundingClientRect().top - document.querySelector('.site-header').getBoundingClientRect().bottom + 12, behavior: 'instant'})")
+        print(f"TRACE {filename} {width}px: waiting for sticky nav at browser_qa.py:1296", flush=True)
         page.wait_for_function("""() => {
             const nav = document.querySelector('.support-context-switcher');
             const header = document.querySelector('.site-header');
             return Math.abs(nav.getBoundingClientRect().top - header.getBoundingClientRect().bottom) <= 3;
         }""")
+        print(f"TRACE {filename} {width}px: sticky nav ready", flush=True)
         page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
         expected_section = "Документация" if is_documentation else "Поддержка"
         require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == expected_section if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == expected_section, "Current-section highlight mismatch")
