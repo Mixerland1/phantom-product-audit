@@ -41,7 +41,16 @@ function documentationScene(){
  nodes=waveNodes(points,"documentation");
  const routes=["M-40 90 C260 90 340 190 550 190 S950 70 1220 70 S1470 120 1650 120","M-50 600 C210 600 360 420 590 420 S1000 570 1240 570 S1500 420 1660 420","M-40 475 C290 475 380 280 610 280 S950 390 1210 390 S1480 265 1650 265","M450 -40 C480 110 660 190 710 340 S900 620 1200 670"];
  for(const j of [2,6,11,16])routes.push("M"+points[j].map(x=>x.join(" ")).join("L"));
- const track=routes.map((d,i)=>'<path class="land-track'+(i===2?' red':'')+'" d="'+d+'" pathLength="1000"/><path class="land-signal'+(i===2?' red':'')+'" d="'+d+'" pathLength="1000" style="--speed:'+(14+i*2)+'s;--phase:-'+(i*2.8)+'s"/>').join("");
+ const track=routes.map((d,i)=>{
+  const accent=i===2?' red':'',duration=((14+i*2)*1.4).toFixed(1),phase=-(i*2.8*1.4);
+  // Move a small vector marker continuously along the original path, instead
+  // of repainting a filtered dash at each animation tick. Pace by arc length.
+  return '<path class="land-track'+accent+'" d="'+d+'" pathLength="1000"/>'+
+   '<g class="land-signal doc-route-signal'+accent+'">'+
+   '<g class="doc-route-streak"><path class="doc-streak-halo" d="M-5 0H5"/><path class="doc-streak-core" d="M-4 0H4"/>'+
+   '<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.04;.96;1" dur="'+duration+'s" begin="'+phase+'s" repeatCount="indefinite"/></g>'+
+   '<animateMotion path="'+d+'" calcMode="paced" rotate="auto" dur="'+duration+'s" begin="'+phase+'s" repeatCount="indefinite"/></g>';
+ }).join("");
  return '<svg viewBox="0 0 1600 650" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs><linearGradient id="documentation-sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="var(--land-sky)"/><stop offset=".62" stop-color="var(--land-mid)"/><stop offset="1" stop-color="var(--land-deep)"/></linearGradient><linearGradient id="documentation-sheet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="var(--land-facet)" stop-opacity=".85"/><stop offset="1" stop-color="var(--land-ridge)" stop-opacity=".15"/></linearGradient></defs><rect width="1600" height="650" fill="url(#documentation-sky)"/><path d="M0 75Q300 -45 625 135T1600 52V170Q1200 330 850 190T0 210Z" fill="url(#documentation-sheet)"/><path d="M0 480Q410 225 740 395T1600 330V650H0Z" fill="var(--land-deep)" opacity=".15"/><path d="M0 530Q380 365 750 500T1600 390V470Q1160 685 790 575T0 610Z" fill="url(#documentation-sheet)"/><g>'+facets+'<path class="terrain-wire" d="'+wires+'"/>'+nodes+'</g>'+track+'</svg>';
 }
 
@@ -67,7 +76,17 @@ function documentationScene(){
   if(typeof ResizeObserver==="function"){const observer=new ResizeObserver(draw);observer.observe(grid);for(const card of grid.querySelectorAll(":scope > .small-card"))observer.observe(card);}else window.addEventListener("resize",draw);draw();
  }
  const targets=[...layers,...grids],visible=new Set(),reduced=matchMedia("(prefers-reduced-motion: reduce)");
- function sync(){for(const el of targets)el.toggleAttribute("data-landscape-active",visible.has(el)&&!document.hidden&&!reduced.matches);}
+ function sync(){for(const el of targets){
+ const active=visible.has(el)&&!document.hidden&&!reduced.matches;
+ el.toggleAttribute("data-landscape-active",active);
+ if(el.dataset.landscape==="documentation"){
+  const svg=el.querySelector("svg");
+  if(svg&&typeof svg.pauseAnimations==="function"&&typeof svg.unpauseAnimations==="function"){
+   if(active){if(svg.animationsPaused())svg.unpauseAnimations();}
+   else if(!svg.animationsPaused())svg.pauseAnimations();
+  }
+ }
+}}
  if(typeof IntersectionObserver==="function"){const observer=new IntersectionObserver(entries=>{for(const entry of entries)entry.isIntersecting?visible.add(entry.target):visible.delete(entry.target);sync()},{threshold:0});for(const el of targets)observer.observe(el);}else targets.forEach(el=>visible.add(el));
  document.addEventListener("visibilitychange",sync);reduced.addEventListener?reduced.addEventListener("change",sync):reduced.addListener(sync);sync();
 })();
