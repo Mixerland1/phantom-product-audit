@@ -1293,7 +1293,9 @@ def inspect_nav(page, filename: str, width: int):
         require(nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == cycle[(pos-1)%len(cycle)], "Previous route mismatch")
         require(nav.locator(".solutions-switcher-neighbor--next").get_attribute("href") == cycle[(pos+1)%len(cycle)], "Next route mismatch")
         require(nav.evaluate("(el) => getComputedStyle(el).position") == "sticky", "Support navigation must be sticky")
+        print(f"TRACE {filename} {width}px: sticky before {page.evaluate('''() => {const n=document.querySelector('.support-context-switcher'),h=document.querySelector('.site-header');return {scrollY,remaining:document.documentElement.scrollHeight-innerHeight-scrollY,navTop:n.getBoundingClientRect().top,headerBottom:h.getBoundingClientRect().bottom}}''')}", flush=True)
         nav.evaluate("(el) => window.scrollTo({top: window.scrollY + el.getBoundingClientRect().top - document.querySelector('.site-header').getBoundingClientRect().bottom + 12, behavior: 'instant'})")
+        print(f"TRACE {filename} {width}px: sticky after {page.evaluate('''() => {const n=document.querySelector('.support-context-switcher'),h=document.querySelector('.site-header');return {scrollY,remaining:document.documentElement.scrollHeight-innerHeight-scrollY,navTop:n.getBoundingClientRect().top,headerBottom:h.getBoundingClientRect().bottom}}''')}", flush=True)
         print(f"TRACE {filename} {width}px: waiting for sticky nav at browser_qa.py:1296", flush=True)
         page.wait_for_function("""() => {
             const nav = document.querySelector('.support-context-switcher');
@@ -1593,6 +1595,7 @@ def main():
                                       return soft?s.borderTopWidth==='1px'&&s.backgroundImage.includes('160px'):s.borderTopWidth==='0px'&&!s.backgroundImage.includes('160px');
                                     }"""), "Only gray-to-consultation seams receive the subtle separator and top tint")
                                     if filename in {"modernization.html", "phantom-catalog.html"}:
+                                        print(f"TRACE {filename} {width}px: consultation seam {consultation.evaluate('''e=>{const p=e.previousElementSibling;return {soft:e.hasAttribute('data-sc-after-soft'),previous:p?.tagName,previousClass:p?.className,previousBackground:p?getComputedStyle(p).backgroundImage:null,previousColor:p?getComputedStyle(p).backgroundColor:null,explicit:document.querySelectorAll('[data-sc-preceding]').length}}''')}", flush=True)
                                         require(consultation.get_attribute("data-sc-after-soft") is not None,
                                                 "Gray preceding sections must get a distinct consultation seam")
                                     if filename == "faq.html":
@@ -1641,6 +1644,7 @@ def main():
                                     for page_no in range(1,4):
                                         image.evaluate("el=>el.decode()")
                                         require(viewer.locator(".client-viewer-counter").inner_text()==f"{page_no} / 3", "Viewer page position is incorrect")
+                                        print(f"TRACE {filename} {width}px: certificate fit page={page_no} {image.evaluate('''e=>{const f=e.closest('.client-viewer-frame'),a=e.getBoundingClientRect(),b=f.getBoundingClientRect();return {naturalWidth:e.naturalWidth,naturalHeight:e.naturalHeight,imageWidth:a.width,imageHeight:a.height,frameClientWidth:f.clientWidth,frameClientHeight:f.clientHeight,frameWidth:b.width,frameHeight:b.height}}''')}", flush=True)
                                         require(image.evaluate("e=>{const f=e.closest('.client-viewer-frame'),a=e.getBoundingClientRect();return Math.abs(a.width-f.clientWidth)<3||Math.abs(a.height-f.clientHeight)<3}"), "Every page must use maximum fit")
                                         before=image.bounding_box()["width"]
                                         viewer.locator(".client-viewer-plus").click()
