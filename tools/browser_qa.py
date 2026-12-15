@@ -1300,7 +1300,8 @@ def inspect_nav(page, filename: str, width: int):
             require(compact.locator(".support-faq-panel").evaluate("el=>el.getBoundingClientRect().width > el.parentElement.querySelector('.support-hero-copy').getBoundingClientRect().width"), "FAQ panel must be wider than search column")
     if filename == "phantom-home.html":
         require(page.locator("main > .hero > .hero-depth").count() == 0, "Rejected squared homepage background must not return")
-        require(page.locator(".hero").first.evaluate("el=>getComputedStyle(el).backgroundImage.includes('phantom-home-background-v2.svg')"), "Original homepage background must be restored")
+        require(page.locator(".hero").first.evaluate("el=>getComputedStyle(el).backgroundImage.includes('phantom-home-sectors-v3.svg')"), "Static sectional artwork must be the homepage background")
+        require(page.locator(".hero-panel-motion").evaluate("el=>getComputedStyle(el).backgroundColor==='rgba(0, 0, 0, 0)' && getComputedStyle(el,'::after').content==='none'"), "Moving panel layer must not obscure the static image")
         require(page.locator(".hero-panel-motion canvas").count() == 1 and page.locator(".hero-motion-pulse").count() == 4, "Existing panel and signal animation must remain")
     if filename == "phantom-catalog.html" or filename in documentation_cycle:
         kind = "products" if filename == "phantom-catalog.html" else "documentation"
