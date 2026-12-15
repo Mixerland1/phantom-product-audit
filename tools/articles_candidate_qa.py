@@ -48,16 +48,21 @@ def check_page(page, filename, base, width, theme):
     try:
         response = page.goto(base + filename, wait_until="load", timeout=25000)
         require(response and response.ok, f"HTTP: {filename}")
-        page.locator("section.site-consultation").wait_for(state="visible", timeout=10000)
+        if filename != "articles.html":
+            page.locator("section.site-consultation").wait_for(state="visible", timeout=10000)
         require(page.locator("h1").count() == 1, "H1 count")
         require(page.locator("html").get_attribute("data-theme") == theme, "Theme")
         require(page.locator('meta[name="robots"]').get_attribute("content") == "noindex, nofollow", "Robots")
         require(page.locator('meta[name="description"]').get_attribute("content"), "Description")
         require(page.locator(".site-header").count() == 1, "Shared header missing")
         require(page.locator(".footer").count() == 1, "Shared footer missing")
-        require(page.locator("main > section.site-consultation").count() == 1, "Consultation count")
-        require(page.locator("main").evaluate("el=>el.lastElementChild.matches('section.site-consultation')"), "Consultation order")
-        require(page.locator("#site-consultation-form").count() == 1, "Consultation form")
+        if filename == "articles.html":
+            require(page.locator("section.site-consultation, #site-consultation-form").count() == 0, "No consultation on articles hub")
+            require(page.locator('script[src*="site-consultation.js"]').count() == 0, "No consultation script on articles hub")
+        else:
+            require(page.locator("main > section.site-consultation").count() == 1, "Consultation count")
+            require(page.locator("main").evaluate("el=>el.lastElementChild.matches('section.site-consultation')"), "Consultation order")
+            require(page.locator("#site-consultation-form").count() == 1, "Consultation form")
         if filename == "articles.html":
             cards = page.locator("#updates .news-grid > article.news-card")
             require(cards.count() == 17, "Cards")
