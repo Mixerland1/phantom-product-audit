@@ -36,3 +36,9 @@ html[data-theme=dark] .catalog #dispatcher-recording{background:linear-gradient(
 @media(max-width:480px){.catalog .section{scroll-margin-top:calc(var(--site-header-height,58px) + 106px)}}
 @media(max-width:768px){.catalog .catalog-software,.catalog .catalog-specialized{grid-template-columns:1fr;gap:32px}.catalog .card-circuit{inset:-10px -14px;width:calc(100% + 28px);height:calc(100% + 20px)}.phantom-landscape>svg{width:155%;max-width:none;margin-left:-48%}.phantom-landscape:after{background:linear-gradient(90deg,color-mix(in srgb,var(--land-veil) 90%,transparent),color-mix(in srgb,var(--land-veil) 60%,transparent))}.phantom-landscape[data-landscape=documentation]:after{background:color-mix(in srgb,var(--land-veil) 66%,transparent)}}
 @media(prefers-reduced-motion:reduce){.phantom-landscape .land-signal,.catalog .card-signal{display:none!important;animation:none!important}}
+
+/* Documentation: a pale, layered ribbon with a curved fan-shaped mesh instead of the product terrain. */
+.phantom-landscape[data-landscape=documentation]{--land-mid:#c5dbe9;--land-deep:#6686a4;--land-ridge:#b8d0e0;--land-facet:#f4fbff;--land-wire:#f8fdff}
+html[data-theme=dark] .phantom-landscape[data-landscape=documentation]{--land-mid:#304e69;--land-deep:#172d44;--land-ridge:#476e8d;--land-facet:#a3bfd1;--land-wire:#bfd9e9}
+.phantom-landscape[data-landscape=documentation] .terrain-wire{stroke-opacity:.72}
+.phantom-landscape[data-landscape=documentation] .land-signal{stroke-dasharray:6 1014;stroke-width:3.2}
