@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   cookie-consent:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
@@ -35,7 +35,7 @@ jobs:
           python-version: '3.12'
       - name: Install pinned Playwright and Chromium
         run: |
-          python -m pip install playwright==1.57.0
+          python -m pip install playwright==1.66.0
           python -m playwright install --with-deps chromium
       - name: Cookie consent browser regression (no live external requests)
         run: python tools/cookie_consent_qa.py
