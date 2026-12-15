@@ -307,6 +307,30 @@
     })();
   </script>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
+<style id="home-depth-style">
+/* Homepage: quiet engineering architecture underneath the existing moving panels. */
+.hero{background:linear-gradient(112deg,#f8fbff 0%,#ecf4fb 40%,#c9deed 76%,#b1cce1 100%)}
+html[data-theme="dark"] .hero{background:linear-gradient(112deg,#0c1727 0%,#14283d 48%,#25425b 80%,#304e68 100%)}
+.hero-depth{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;color:#5e8caf;mask-image:linear-gradient(90deg,rgba(0,0,0,.06) 0%,rgba(0,0,0,.20) 36%,rgba(0,0,0,.75) 65%,#000 100%)}
+.hero-depth svg{display:block;width:100%;height:100%}
+.hero-depth-wall{opacity:.32}
+.hero-depth-floor{opacity:.43}
+.hero-depth-traces{opacity:.27}
+.hero-depth-nodes{opacity:.52}
+html[data-theme="dark"] .hero-depth{color:#8fb9d8;mask-image:linear-gradient(90deg,rgba(0,0,0,.05),rgba(0,0,0,.20) 36%,rgba(0,0,0,.72) 65%,#000)}
+html[data-theme="dark"] .hero-depth-wall{opacity:.22}
+html[data-theme="dark"] .hero-depth-floor{opacity:.36}
+html[data-theme="dark"] .hero-depth-traces{opacity:.23}
+/* The previous opaque panel background and color veil hid the architecture.
+   Mask only the transparent panel canvas; do not mask the static scene. */
+.hero-panel-motion,html[data-theme="dark"] .hero-panel-motion{background:transparent}
+.hero-panel-motion::after,html[data-theme="dark"] .hero-panel-motion::after{content:none}
+.hero-panel-motion canvas{mask-image:linear-gradient(90deg,rgba(0,0,0,.14) 0%,rgba(0,0,0,.16) 34%,rgba(0,0,0,.26) 56%,rgba(0,0,0,.47) 76%,rgba(0,0,0,.56) 100%)}
+html[data-theme="dark"] .hero-panel-motion canvas{mask-image:linear-gradient(90deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.17) 38%,rgba(0,0,0,.28) 58%,rgba(0,0,0,.51) 78%,rgba(0,0,0,.58) 100%)}
+.hero-motion-glow{opacity:.20}
+html[data-theme="dark"] .hero-motion-glow{opacity:.28}
+@media(max-width:760px){.hero-depth{opacity:.65}.hero-panel-motion canvas,html[data-theme="dark"] .hero-panel-motion canvas{mask-image:linear-gradient(90deg,rgba(0,0,0,.17),rgba(0,0,0,.30))}.hero-motion-glow,html[data-theme="dark"] .hero-motion-glow{opacity:.15}}
+</style>
 </head>
 <body>
   <div class="phantom-intro" aria-hidden="true"><div class="phantom-intro-stage"><div class="phantom-intro-logo-wrap"><img class="phantom-intro-logo" src="assets/logos/phantom-black.svg" alt=""><span class="phantom-intro-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div><p class="phantom-intro-tagline">Системы записи переговоров</p></div></div>
@@ -327,6 +351,20 @@
 
   <main id="content">
     <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-depth" aria-hidden="true"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false" aria-hidden="true">
+<defs>
+<pattern id="home-depth-microgrid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="currentColor" stroke-width=".65"/><circle cx="0" cy="0" r=".95" fill="currentColor"/></pattern>
+<pattern id="home-depth-majorgrid" width="115" height="115" patternUnits="userSpaceOnUse"><path d="M115 0H0V115" fill="none" stroke="currentColor" stroke-width=".85"/></pattern>
+<linearGradient id="home-depth-wall-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".85"/><stop offset=".38" stop-color="#fff" stop-opacity=".8"/><stop offset=".7" stop-color="#fff" stop-opacity=".17"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="home-depth-floor-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".42" stop-color="#fff" stop-opacity=".32"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>
+<mask id="home-depth-wall-mask"><rect width="1600" height="640" fill="url(#home-depth-wall-fade)"/></mask>
+<mask id="home-depth-floor-mask"><rect y="385" width="1600" height="515" fill="url(#home-depth-floor-fade)"/></mask>
+</defs>
+<g class="hero-depth-wall" mask="url(#home-depth-wall-mask)"><rect width="1600" height="640" fill="url(#home-depth-microgrid)"/><rect width="1600" height="640" fill="url(#home-depth-majorgrid)"/></g>
+<g class="hero-depth-floor" mask="url(#home-depth-floor-mask)"><path d="M1055.45 385L-1000 900M1058.78 385L-905 900M1062.10 385L-810 900M1065.42 385L-715 900M1068.75 385L-620 900M1072.08 385L-525 900M1075.40 385L-430 900M1078.72 385L-335 900M1082.05 385L-240 900M1085.38 385L-145 900M1088.70 385L-50 900M1092.03 385L45 900M1095.35 385L140 900M1098.67 385L235 900M1102.00 385L330 900M1105.33 385L425 900M1108.65 385L520 900M1111.97 385L615 900M1115.30 385L710 900M1118.63 385L805 900M1121.95 385L900 900M1125.28 385L995 900M1128.60 385L1090 900M1131.92 385L1185 900M1135.25 385L1280 900M1138.58 385L1375 900M1141.90 385L1470 900M1145.22 385L1565 900M1148.55 385L1660 900M1151.88 385L1755 900M1155.20 385L1850 900M1158.53 385L1945 900M1161.85 385L2040 900M1165.17 385L2135 900M1168.50 385L2230 900M1171.83 385L2325 900M1175.15 385L2420 900M1178.47 385L2515 900M1181.80 385L2610 900M0 385.31H1600M0 386.63H1600M0 389.32H1600M0 393.61H1600M0 399.71H1600M0 407.78H1600M0 417.98H1600M0 430.44H1600M0 445.28H1600M0 462.62H1600M0 482.57H1600M0 505.23H1600M0 530.70H1600M0 559.06H1600M0 590.41H1600M0 624.82H1600M0 662.38H1600M0 703.16H1600M0 747.24H1600M0 794.70H1600M0 845.59H1600M0 900.00H1600" fill="none" stroke="currentColor" stroke-width=".9" vector-effect="non-scaling-stroke"/></g>
+<g class="hero-depth-traces" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"><path d="M690 106H840L865 131H1010L1050 171H1200"/><path d="M1010 42V82L1050 122H1290L1330 162H1600"/><path d="M1350 258H1430L1470 218H1600"/><path d="M780 315H940L980 275H1115"/><path d="M1205 325H1330L1385 270H1510"/></g>
+<g class="hero-depth-nodes" fill="currentColor"><circle cx="840" cy="106" r="2.1"/><circle cx="1050" cy="171" r="2.1"/><circle cx="1050" cy="122" r="2.1"/><circle cx="1330" cy="162" r="2.1"/><circle cx="1430" cy="258" r="2.1"/><circle cx="940" cy="315" r="2.1"/><circle cx="1385" cy="270" r="2.1"/></g>
+</svg></div>
       <div class="hero-motion" aria-hidden="true">
         <div class="hero-motion-scene">
           <div class="hero-panel-motion"><canvas></canvas></div>
