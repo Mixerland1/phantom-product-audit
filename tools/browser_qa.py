@@ -1495,7 +1495,10 @@ def main():
                     require(redirect_page.locator("#rosseti h2").is_visible(), "Retired attestation URL must reach the documents")
                 finally:
                     redirect_page.close()
-                for width, height in VIEWPORTS:
+                selected_width = os.environ.get("PHANTOM_QA_WIDTH")
+                viewports = [vp for vp in VIEWPORTS if str(vp[0]) == selected_width] if selected_width else VIEWPORTS
+                require(viewports, f"Unknown PHANTOM_QA_WIDTH: {selected_width}")
+                for width, height in viewports:
                     for theme in THEMES:
                         context = browser.new_context(
                             viewport={"width": width, "height": height},
