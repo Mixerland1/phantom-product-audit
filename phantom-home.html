@@ -37,9 +37,9 @@
     .btn-secondary{background:var(--paper);border:1px solid #c9d8e8;color:var(--ink)}
     .btn-secondary:hover{border-color:#7fa6c9;background:#f5faff}
     .hero{position:relative;overflow:hidden;background:
-      linear-gradient(90deg,rgba(247,251,255,.99) 0%,rgba(247,251,255,.94) 34%,rgba(247,251,255,.85) 56%,rgba(247,251,255,.77) 76%,rgba(247,251,255,.69) 100%),
-      url("assets/backgrounds/phantom-home-background-v2.svg") center center/cover no-repeat}
-    /* Homepage-only animated background; the original image and theme gradients remain intact. */
+      linear-gradient(90deg,rgba(247,251,255,.98) 0%,rgba(247,251,255,.84) 34%,rgba(247,251,255,.43) 56%,rgba(247,251,255,.14) 76%,rgba(247,251,255,.06) 100%),
+      url("assets/backgrounds/phantom-home-sectors-v3.svg") center center/cover no-repeat}
+    /* Static sectional artwork behind the unchanged moving panels and signals. */
     .hero{isolation:isolate}
     .hero>.wrap{position:relative;z-index:1}
     .hero-motion{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;display:none;--motion-blue:#4f9ad1;--motion-light:#87c8ee;--motion-red:#e30f2d}
@@ -62,13 +62,13 @@
     @media(max-width:760px){.hero-motion svg{opacity:.36}.hero-motion-glow{opacity:.42}.hero-motion-scene{transform:none}}
     @media(prefers-reduced-motion:reduce){.hero[data-motion-ready]>.hero-motion{display:none}}
     /* Reversible moving-panel layer, independent of the existing signal overlay. */
-    .hero-panel-motion{position:absolute;inset:0;display:none;overflow:hidden;pointer-events:none;background:linear-gradient(112deg,#f8faff 4%,#edf3fb 48%,#c9e0f3 100%)}
-    .hero-panel-motion canvas{display:block;width:100%;height:100%}
-    .hero-panel-motion::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(247,251,255,.86) 0%,rgba(247,251,255,.84) 34%,rgba(247,251,255,.74) 56%,rgba(247,251,255,.53) 76%,rgba(247,251,255,.44) 100%)}
+    .hero-panel-motion{position:absolute;inset:0;display:none;overflow:hidden;pointer-events:none;background:transparent}
+    .hero-panel-motion canvas{display:block;width:100%;height:100%;mask-image:linear-gradient(90deg,rgba(0,0,0,.14) 0%,rgba(0,0,0,.16) 34%,rgba(0,0,0,.26) 56%,rgba(0,0,0,.47) 76%,rgba(0,0,0,.56) 100%)}
+    .hero-panel-motion::after{content:none}
     .hero[data-motion-ready][data-panel-ready] .hero-panel-motion{display:block}
-    html[data-theme="dark"] .hero-panel-motion{background:linear-gradient(112deg,#f8faff 4%,#edf3fb 48%,#c9e0f3 100%)}
-    html[data-theme="dark"] .hero-panel-motion::after{background:linear-gradient(90deg,rgba(7,17,31,.85) 0%,rgba(10,24,40,.83) 38%,rgba(13,29,47,.72) 58%,rgba(16,35,55,.49) 78%,rgba(16,35,55,.42) 100%)}
-    @media(max-width:760px){.hero-panel-motion::after{background:linear-gradient(90deg,rgba(247,251,255,.83),rgba(247,251,255,.69))}html[data-theme="dark"] .hero-panel-motion::after{background:linear-gradient(90deg,rgba(7,17,31,.83),rgba(16,35,55,.71))}}
+    html[data-theme="dark"] .hero-panel-motion{background:transparent}
+    html[data-theme="dark"] .hero-panel-motion canvas{mask-image:linear-gradient(90deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.17) 38%,rgba(0,0,0,.28) 58%,rgba(0,0,0,.51) 78%,rgba(0,0,0,.58) 100%)}
+    @media(max-width:760px){.hero-panel-motion canvas,html[data-theme="dark"] .hero-panel-motion canvas{mask-image:linear-gradient(90deg,rgba(0,0,0,.17),rgba(0,0,0,.31))}}
     .phantom-intro{display:none}
     html.phantom-intro-pending{--phantom-intro-bg:#f7f9fc}
     html.phantom-intro-pending body{overflow:hidden;background:var(--phantom-intro-bg)}
@@ -225,7 +225,7 @@
     .footer{background:var(--paper)}
     html[data-theme="dark"]{--ink:#edf4fc;--muted:#b1c1d1;--canvas:#0c1727;--paper:#15253a;--soft:#1c314b;--line:#334860;--flow-line:#526d86}
     html[data-theme="dark"] .preview-note{background:#341d29;color:#e8b8c1;border-color:#63313a}
-    html[data-theme="dark"] .hero{background:linear-gradient(90deg,rgba(7,17,31,.96) 0%,rgba(10,24,40,.88) 38%,rgba(13,29,47,.60) 58%,rgba(16,35,55,.34) 78%,rgba(16,35,55,.22) 100%),url("assets/backgrounds/phantom-home-background-v2.svg") center center/cover no-repeat}
+    html[data-theme="dark"] .hero{background:linear-gradient(90deg,rgba(7,17,31,.98) 0%,rgba(10,24,40,.92) 38%,rgba(13,29,47,.73) 58%,rgba(16,35,55,.60) 78%,rgba(16,35,55,.51) 100%),url("assets/backgrounds/phantom-home-sectors-v3.svg") center center/cover no-repeat}
     html[data-theme="dark"] .hero h1,html[data-theme="dark"] .hero-subtitle,html[data-theme="dark"] .hero-lead{color:var(--ink)}
     html[data-theme="dark"] .hero-visual{background:linear-gradient(145deg,rgba(36,65,93,.84),rgba(21,41,64,.80));border-color:rgba(98,125,151,.56);box-shadow:0 24px 64px rgba(0,0,0,.28)}
     html[data-theme="dark"] .workflow-main{background:linear-gradient(145deg,#24415d,#152940);border-color:var(--line)}

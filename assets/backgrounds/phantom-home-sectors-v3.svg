@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1774" height="887" viewBox="0 0 1774 887" preserveAspectRatio="xMidYMid slice">
+  <title>Phantom — layered architectural blue surfaces</title>
+  <defs>
+    <linearGradient id="base" x1="0" y1=".1" x2="1" y2=".8"><stop stop-color="#f8fbff"/><stop offset=".44" stop-color="#e8f2fa"/><stop offset="1" stop-color="#b5d1e6"/></linearGradient>
+    <linearGradient id="upper" x1=".1" y1="0" x2=".95" y2="1"><stop stop-color="#d8e9f6"/><stop offset=".55" stop-color="#9fc3df"/><stop offset="1" stop-color="#6e9dbf"/></linearGradient>
+    <linearGradient id="upperFace" x1=".1" y1=".1" x2=".95" y2=".9"><stop stop-color="#f1f8fe"/><stop offset=".48" stop-color="#c5dced"/><stop offset="1" stop-color="#a0c1db"/></linearGradient>
+    <linearGradient id="fold" x1=".14" y1=".25" x2=".95" y2=".9"><stop stop-color="#e3f0fa"/><stop offset=".53" stop-color="#a3c6e0"/><stop offset="1" stop-color="#648fb4"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2=".9"><stop stop-color="#f8fcff"/><stop offset=".42" stop-color="#d6e8f6"/><stop offset="1" stop-color="#8cb4d3"/></linearGradient>
+    <linearGradient id="lower" x1=".15" y1=".05" x2=".9" y2="1"><stop stop-color="#d5e8f5"/><stop offset=".55" stop-color="#a9cce5"/><stop offset="1" stop-color="#759fbe"/></linearGradient>
+    <linearGradient id="lowerFacet" x1=".1" y1="0" x2="1" y2="1"><stop stop-color="#f0f8fe"/><stop offset=".56" stop-color="#c3ddef"/><stop offset="1" stop-color="#92b9d6"/></linearGradient>
+    <linearGradient id="foreground" x1=".1" y1=".1" x2=".95" y2="1"><stop stop-color="#eaf4fc"/><stop offset=".58" stop-color="#b5d2e7"/><stop offset="1" stop-color="#8eb3d0"/></linearGradient>
+  </defs>
+  <rect width="1774" height="887" fill="url(#base)"/>
+  <!-- Broad, stationary architectural surfaces; each shape is an area, not a decorative line. -->
+  <path d="M750-70H1830V490C1570 380 1330 285 1120 175C956 90 864 5 750-70Z" fill="url(#upper)"/>
+  <path d="M650-70H1165C1315 25 1530 104 1830 136V298C1515 265 1260 178 1070 76C905-12 780-49 650-70Z" fill="url(#upperFace)"/>
+  <path d="M1830 93V493C1624 437 1498 396 1385 342C1210 258 1102 222 960 237C810 253 704 311 610 350C771 211 922 124 1102 137C1312 151 1510 288 1670 259C1735 247 1797 175 1830 93Z" fill="url(#fold)"/>
+  <path d="M610 350C781 232 927 164 1102 176C1309 190 1507 326 1668 298C1741 286 1797 218 1830 166V206C1781 280 1731 316 1662 328C1497 355 1301 220 1099 207C934 196 781 265 610 350Z" fill="url(#edge)"/>
+  <path d="M-70 818C230 822 490 770 721 674C976 568 1111 466 1360 427C1550 397 1690 418 1830 482V940H-70Z" fill="url(#lower)"/>
+  <path d="M-70 882C281 851 531 779 780 672C1010 573 1193 510 1400 492C1588 475 1710 504 1830 559V665C1650 589 1514 568 1365 590C1167 620 1021 681 791 766C513 869 306 922-70 943Z" fill="url(#lowerFacet)"/>
+  <path d="M496 940C803 832 1000 743 1231 703C1458 665 1627 680 1830 739V940Z" fill="url(#foreground)"/>
+  <path d="M1454 887L1774 714V887Z" fill="#739fbe" opacity=".29"/>
+</svg>
