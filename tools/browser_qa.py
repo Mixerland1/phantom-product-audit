@@ -800,6 +800,20 @@ def inspect_nav(page, filename: str, width: int):
         ]
         actual_training_programs = [" ".join(x.split()) for x in page.locator("#programs .training-card h3").all_text_contents()]
         require(actual_training_programs == expected_training_programs, "Training program names must match original text")
+        program_copy = page.locator("#programs .training-card h3").all_text_contents()
+        require("версия\u00a02.3" in program_copy[0] and "версия\u00a04.9" in program_copy[1], "Version label and number must not wrap separately")
+        require(page.locator("#programs .training-unbreak").count() == 2, "Keep Phantom-Active and its version indivisible")
+        require(page.locator("#programs .training-unbreak").evaluate_all("els=>els.every(e=>getComputedStyle(e).whiteSpace==='nowrap')"), "Technical names must not wrap")
+        require(page.locator("#results #certificate.training-award").count() == 1, "Dedicated certificate panel missing")
+        require(page.locator("#results .training-award h3").inner_text() == "Именной сертификат", "Certificate heading mismatch")
+        require(page.locator("#results a[href='support.html#generations']").count() == 0, "Unnecessary self-study link must not return")
+        award_box = page.locator("#certificate").bounding_box()
+        results_box = page.locator(".training-results").bounding_box()
+        require(award_box is not None and results_box is not None, "Certificate and results must be visible")
+        if width >= 901:
+            require(award_box["x"] >= results_box["x"] + results_box["width"] - 1, "Certificate must sit beside results on desktop")
+        else:
+            require(award_box["y"] >= results_box["y"] + results_box["height"] - 1, "Certificate must follow results on narrow screens")
         require(page.locator("main .training-visual").count() == 0, "Decorative training illustration must not return")
         index = page.locator(".training-index a")
         require(index.evaluate_all("els=>els.map(e=>e.getAttribute('href'))") == ["#programs", "#curriculum", "#formats", "#results"], "Training hero section navigation mismatch")
