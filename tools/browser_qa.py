@@ -1256,7 +1256,22 @@ def inspect_nav(page, filename: str, width: int):
         page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
         expected_section = "Документация" if is_documentation else "Поддержка"
         require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == expected_section if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == expected_section, "Current-section highlight mismatch")
-    if filename == "support.html" or filename in documentation_cycle:
+    if filename in {"support.html", "faq.html", "modernization.html", "training.html"}:
+        compact = page.locator("main > .hero.support-compact-hero[data-art='faq']")
+        require(compact.count() == 1, "Support pages must share compact FAQ artwork")
+        require(compact.locator(".support-art-motion").evaluate("el=>getComputedStyle(el).backgroundImage.includes('support-faq-hero.webp')"), "Shared FAQ artwork must actually render")
+        require(compact.locator(".support-art-route").count() == 4, "Shared FAQ motion routes must remain")
+        require(compact.locator(".support-hero-motion").count() == 0, "Legacy support background must not return")
+        geometry = compact.evaluate("""el=>{const s=getComputedStyle(el),b=el.getBoundingClientRect(),c=el.querySelector(':scope > .wrap').getBoundingClientRect();return {minHeight:parseFloat(s.minHeight),height:b.height,top:c.top-b.top,bottom:b.bottom-c.bottom}}""")
+        require(geometry["top"] >= 20 and geometry["bottom"] >= 20, f"Hero content must remain fully visible: {geometry}")
+        if width >= 901:
+            require(abs(geometry["minHeight"] - 460) <= 1, f"Support desktop minimum height must be 460: {geometry}")
+            require(geometry["height"] < 632, f"Support hero must be shorter than the previous desktop stage: {geometry}")
+        else:
+            require(geometry["minHeight"] == 0, "Support mobile hero must follow content")
+        if filename == "support.html" and width >= 901:
+            require(compact.locator(".support-faq-panel").evaluate("el=>el.getBoundingClientRect().width > el.parentElement.querySelector('.support-hero-copy').getBoundingClientRect().width"), "FAQ panel must be wider than search column")
+    if filename in documentation_cycle:
         require(page.locator("main > .hero.support-hero").evaluate("""el => {
             const s = getComputedStyle(el);
             const gradients = [...s.backgroundImage.matchAll(/(?:linear|radial)-gradient\(/g)].length;
@@ -1264,9 +1279,10 @@ def inspect_nav(page, filename: str, width: int):
                 && gradients === (document.documentElement.dataset.theme === 'dark' ? 4 : 5)
                 && s.backgroundImage.includes('132deg') && s.backgroundImage.includes('153deg');
         }"""), "Corporate background must actually win the CSS cascade in both themes")
-        require(page.locator(".support-search-icon svg").count() == 1, "Search magnifier missing")
         require(page.locator(".support-motion-plate").count() == 0, "Removed prisms remain")
         require(page.locator(".support-motion-track").count() == 8 and page.locator(".support-motion-pulse").count() == 8, "Original animated tracks must remain")
+    if filename == "support.html" or filename in documentation_cycle:
+        require(page.locator(".support-search-icon svg").count() == 1, "Search magnifier missing")
         require(page.locator("#support-search-query").get_attribute("placeholder") == ("Поиск по материалам" if filename in documentation_cycle else "Поиск по сайту"), "Search scope placeholder mismatch")
         require(page.locator("#support-request-form").count() == (1 if filename == "support.html" else 0), "Support form must remain only on support")
         require(page.locator(".support-product").count() == (6 if filename in documentation_cycle else 0), "Product documentation catalog must remain only on documentation")
