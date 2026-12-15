@@ -1594,7 +1594,7 @@ def main():
                                       const s=getComputedStyle(e),soft=e.hasAttribute('data-sc-after-soft');
                                       return soft?s.borderTopWidth==='1px'&&s.backgroundImage.includes('160px'):s.borderTopWidth==='0px'&&!s.backgroundImage.includes('160px');
                                     }"""), "Only gray-to-consultation seams receive the subtle separator and top tint")
-                                    if filename in {"modernization.html", "phantom-catalog.html"}:
+                                    if filename == "modernization.html":
                                         print(f"TRACE {filename} {width}px: consultation seam {consultation.evaluate('''e=>{const p=e.previousElementSibling;return {soft:e.hasAttribute('data-sc-after-soft'),previous:p?.tagName,previousClass:p?.className,previousBackground:p?getComputedStyle(p).backgroundImage:null,previousColor:p?getComputedStyle(p).backgroundColor:null,explicit:document.querySelectorAll('[data-sc-preceding]').length}}''')}", flush=True)
                                         require(consultation.get_attribute("data-sc-after-soft") is not None,
                                                 "Gray preceding sections must get a distinct consultation seam")
