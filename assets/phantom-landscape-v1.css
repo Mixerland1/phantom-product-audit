@@ -61,3 +61,11 @@ html[data-theme=dark] .phantom-landscape[data-landscape]{--node-peak:.86}
 /* Restrained rose accent only on the documentation wave nodes. */
 .phantom-landscape[data-landscape=documentation] .terrain-wave-node{fill:#fff0f5;filter:drop-shadow(0 0 2px #f4c2d4) drop-shadow(0 0 4px #e9a6c1)}
 html[data-theme=dark] .phantom-landscape[data-landscape=documentation] .terrain-wave-node{fill:#ffe9f2;filter:drop-shadow(0 0 2px #edb1ca) drop-shadow(0 0 4px #bc7198)}
+
+/* Documentation signals: light vector markers, native paced motion, no moving dash/filter repaint. */
+.phantom-landscape[data-landscape=documentation] .doc-route-signal{animation:none;stroke-dasharray:none;stroke-dashoffset:0;filter:none;fill:none;stroke:#fff;stroke-linecap:round;opacity:0}
+.phantom-landscape[data-landscape=documentation][data-landscape-active] .doc-route-signal{opacity:1}
+.phantom-landscape[data-landscape=documentation] .doc-route-signal.red{stroke:#ffe4ec}
+.doc-route-signal .doc-streak-halo{stroke-width:6;opacity:.22;vector-effect:non-scaling-stroke}
+.doc-route-signal .doc-streak-core{stroke-width:2.5;vector-effect:non-scaling-stroke}
+@media(prefers-reduced-motion:reduce){.phantom-landscape[data-landscape=documentation] .doc-route-signal{display:none!important}}
