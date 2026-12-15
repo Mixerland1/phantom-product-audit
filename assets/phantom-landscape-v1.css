@@ -82,3 +82,13 @@ html[data-theme=dark] .catalog #boards a.board-photo{border-color:#536477}
 .product-route-signal .doc-streak-halo{stroke-width:6;opacity:.22;vector-effect:non-scaling-stroke}
 .product-route-signal .doc-streak-core{stroke-width:2.5;vector-effect:non-scaling-stroke}
 @media(prefers-reduced-motion:reduce){.phantom-landscape[data-landscape=products] .product-route-signal{display:none!important}}
+
+/* Catalogue board photo: turn in place on hover and return on exit.
+   Preserve optical centring, the shared blue link frame and the original photo. */
+.catalog #boards a.board-photo{overflow:hidden;perspective:650px;isolation:isolate}
+.catalog #boards a.board-photo img{--board-y:-12px;transform:translateY(var(--board-y)) rotateY(0deg);transform-origin:center;transition:transform .75s cubic-bezier(.4,0,.2,1)}
+.catalog #boards a.board-photo img[src*="phantom-ph-500"]{--board-y:10px;transform:translateY(var(--board-y)) rotateY(0deg)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .catalog #boards a.board-photo:hover img{transform:translateY(var(--board-y)) rotateY(180deg)}
+}
+@media(prefers-reduced-motion:reduce){.catalog #boards a.board-photo img{transition:none}}
