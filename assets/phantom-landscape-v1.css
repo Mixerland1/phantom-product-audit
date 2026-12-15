@@ -42,3 +42,18 @@ html[data-theme=dark] .catalog #dispatcher-recording{background:linear-gradient(
 html[data-theme=dark] .phantom-landscape[data-landscape=documentation]{--land-mid:#304e69;--land-deep:#172d44;--land-ridge:#476e8d;--land-facet:#a3bfd1;--land-wire:#bfd9e9}
 .phantom-landscape[data-landscape=documentation] .terrain-wire{stroke-opacity:.72}
 .phantom-landscape[data-landscape=documentation] .land-signal{stroke-dasharray:6 1014;stroke-width:3.2}
+
+/* Coordinated node waves on the exact mesh vertices; no random blinking. */
+.phantom-landscape[data-landscape=products]{--node-period:12s;--node-peak:.98}
+.phantom-landscape[data-landscape=documentation]{--node-period:15s;--node-peak:.98}
+html[data-theme=dark] .phantom-landscape[data-landscape]{--node-peak:.86}
+.phantom-landscape .terrain-wave-node{fill:#fff;opacity:.20;filter:drop-shadow(0 0 2px var(--land-glow)) drop-shadow(0 0 4px var(--land-glow));transform-box:fill-box;transform-origin:center;animation:phantom-node-wave var(--node-period) linear infinite;animation-delay:var(--node-delay,0s);animation-play-state:paused}
+.phantom-landscape[data-landscape-active] .terrain-wave-node{animation-play-state:running}
+@keyframes phantom-node-wave{
+  0%,35%,100%{opacity:.12;transform:scale(.85)}
+  7%{opacity:.40;transform:scale(1.05)}
+  15%{opacity:var(--node-peak,.98);transform:scale(1.65)}
+  23%{opacity:.52;transform:scale(1.18)}
+}
+.phantom-landscape:not([data-landscape-active]) .terrain-wave-node{opacity:.20}
+@media(prefers-reduced-motion:reduce){.phantom-landscape .terrain-wave-node{animation:none!important;opacity:.28;transform:none}}
