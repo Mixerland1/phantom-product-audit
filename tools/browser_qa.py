@@ -624,7 +624,11 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#boards .small-card a").evaluate_all("(els) => els.map(el => el.getAttribute('href'))") == ["phantom-boards.html#ph200", "phantom-boards.html#ph500", "phantom-boards.html#ph600"], "Catalog board links must target each family")
         require(page.locator("#platform .small-card h3").first.inner_text().replace("\u00a0", " ") == "Phantom Cross 5.5", "Catalog Cross version mismatch")
         require(page.locator("#platform .small-card").count() == 4, "Catalog must list four Phantom software products")
-        require(page.locator("#dispatcher-recording .small-card").count() == 3, "Catalog must list three specialized products")
+        require(page.locator("#dispatcher-recording .small-card").count() == 4, "Catalog must list four specialized products including Granulex")
+        require(page.locator('#dispatcher-recording a[href="https://granulex.ru/"]').count() == 1, "Granulex official route missing")
+        require(page.locator("#boards .board-photo img").count() == 3, "Catalog board photos missing")
+        require(page.locator(".catalog-hero-art .cat-track").count() >= 5 and page.locator(".software-circuit .cat-pulse").count() >= 3, "Catalog decorative circuit layers missing")
+        require(page.locator("#comparison .details").count() == 0, "Catalog redundant comparison commentary returned")
         expected_catalog = ["", "telephone-recording", "comparison", "boards", "platform", "dispatcher-recording", "site-consultation"]
         require(page.locator("main > section:not([hidden])").evaluate_all("(els) => els.map(el => el.id)") == expected_catalog, "Catalog should contain only product groups and consultation")
         require(page.locator(".catalog-jump a").count() == 5, "Catalog section links missing")
