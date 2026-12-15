@@ -627,7 +627,9 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#dispatcher-recording .small-card").count() == 4, "Catalog must list four specialized products including Granulex")
         require(page.locator('#dispatcher-recording a[href="https://granulex.ru/"]').count() == 1, "Granulex official route missing")
         require(page.locator("#boards .board-photo img").count() == 3, "Catalog board photos missing")
-        require(page.locator(".catalog-hero-art .cat-track").count() >= 5 and page.locator(".software-circuit .cat-pulse").count() >= 3, "Catalog decorative circuit layers missing")
+        require(page.locator(".phantom-landscape[data-landscape=products] .terrain-wire").count() == 1 and page.locator(".software-circuit .card-track").count() >= 3 and page.locator(".complex-circuit .card-track").count() >= 3, "Catalog decorative circuit layers missing")
+        require(page.locator("main > .hero + .catalog-sticky-nav").count() == 1 and page.locator(".catalog-sticky-nav").evaluate("el => getComputedStyle(el).position") == "sticky", "Catalog sticky navigation missing")
+        require(page.locator(".catalog-sticky-nav .solutions-switcher-neighbor--previous").get_attribute("href") == "pultex.html" and page.locator(".catalog-sticky-nav .solutions-switcher-neighbor--next").get_attribute("href") == "phantom-micro.html", "Catalog sticky navigation routes changed")
         require(page.locator("#comparison .details").count() == 0, "Catalog redundant comparison commentary returned")
         expected_catalog = ["", "telephone-recording", "comparison", "boards", "platform", "dispatcher-recording", "site-consultation"]
         require(page.locator("main > section:not([hidden])").evaluate_all("(els) => els.map(el => el.id)") == expected_catalog, "Catalog should contain only product groups and consultation")
@@ -1278,16 +1280,10 @@ def inspect_nav(page, filename: str, width: int):
             require(geometry["minHeight"] == 0, "Support mobile hero must follow content")
         if filename == "support.html" and width >= 901:
             require(compact.locator(".support-faq-panel").evaluate("el=>el.getBoundingClientRect().width > el.parentElement.querySelector('.support-hero-copy').getBoundingClientRect().width"), "FAQ panel must be wider than search column")
-    if filename in documentation_cycle:
-        require(page.locator("main > .hero.support-hero").evaluate("""el => {
-            const s = getComputedStyle(el);
-            const gradients = [...s.backgroundImage.matchAll(/(?:linear|radial)-gradient\(/g)].length;
-            return s.getPropertyValue('--support-backdrop-revision').trim() === 'corporate-v1'
-                && gradients === (document.documentElement.dataset.theme === 'dark' ? 4 : 5)
-                && s.backgroundImage.includes('132deg') && s.backgroundImage.includes('153deg');
-        }"""), "Corporate background must actually win the CSS cascade in both themes")
-        require(page.locator(".support-motion-plate").count() == 0, "Removed prisms remain")
-        require(page.locator(".support-motion-track").count() == 8 and page.locator(".support-motion-pulse").count() == 8, "Original animated tracks must remain")
+    if filename in documentation_cycle and filename != "connection-schemes.html":
+        require(page.locator(".phantom-landscape[data-landscape=documentation] .terrain-wire").count() == 1, "Documentation wave landscape missing")
+        require(page.locator(".phantom-landscape .land-track").count() == 8 and page.locator(".phantom-landscape .land-signal").count() == 8, "Documentation wave routes missing")
+        require(page.locator(".support-hero-motion").count() == 0, "Previous documentation background returned")
     if filename == "support.html" or filename in documentation_cycle:
         require(page.locator(".support-search-icon svg").count() == 1, "Search magnifier missing")
         require(page.locator("#support-search-query").get_attribute("placeholder") == ("Поиск по материалам" if filename in documentation_cycle else "Поиск по сайту"), "Search scope placeholder mismatch")
