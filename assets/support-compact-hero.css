@@ -1,0 +1,44 @@
+/* Compact first-screen rhythm: only the four pages of the Support menu.
+   Other sections (including Documentation) retain their approved layout. */
+html[data-theme="light"] main > .hero.support-art-hero.support-compact-hero{
+  --support-backdrop-revision: faq-compact-v1;
+  background:linear-gradient(115deg,#fff,#edf6ff);
+}
+html[data-theme="dark"] main > .hero.support-art-hero.support-compact-hero{
+  --support-backdrop-revision: faq-compact-v1;
+  background:radial-gradient(circle at 87% 12%,#254663 0,transparent 38%),linear-gradient(115deg,#111d2f,#1a3049 62%,#243d55);
+}
+main > .hero.support-compact-hero{
+  height:auto;
+  min-height:0;
+  padding-block:36px!important;
+  overflow:hidden;
+}
+@media(min-width:901px){
+  main > .hero.support-compact-hero{
+    display:grid;
+    align-items:center;
+    min-height:460px;
+  }
+  main.support-hub > .hero.support-compact-hero > .hero-in{
+    grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
+    gap:clamp(22px,3vw,40px);
+    padding-block:0;
+  }
+}
+main.support-hub > .hero.support-compact-hero .support-search-slot{max-width:100%;margin-top:22px}
+main.support-hub > .hero.support-compact-hero .support-hero-actions{margin-top:18px}
+main.support-hub > .hero.support-compact-hero .support-faq-panel{padding:clamp(18px,2vw,24px)}
+main.support-hub > .hero.support-compact-hero .support-faq-panel .support-intro{line-height:1.55}
+main.support-hub > .hero.support-compact-hero .support-faq-panel .support-faq-grid{margin-top:14px}
+main.support-hub > .hero.support-compact-hero .support-faq-panel .support-faq-link{padding:12px;gap:8px;min-height:84px}
+@media(max-width:900px){
+  main > .hero.support-compact-hero{padding-block:30px!important}
+  main.support-hub > .hero.support-compact-hero > .hero-in{padding-block:0}
+}
+@media(max-width:600px){
+  main > .hero.support-compact-hero{padding-block:26px!important}
+  main.support-hub > .hero.support-compact-hero .support-search-slot{margin-top:17px}
+  main.support-hub > .hero.support-compact-hero .support-hero-actions{margin-top:14px}
+  main.support-hub > .hero.support-compact-hero .support-faq-panel{padding:14px}
+}
