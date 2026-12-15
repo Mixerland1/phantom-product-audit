@@ -1315,6 +1315,12 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator(".hero").first.evaluate("el=>getComputedStyle(el).backgroundImage.includes('phantom-home-sectors-v4.svg')"), "Static sectional artwork must be the homepage background")
         require(page.locator(".hero-panel-motion").evaluate("el=>getComputedStyle(el).backgroundColor==='rgba(0, 0, 0, 0)' && getComputedStyle(el,'::after').content==='none'"), "Moving panel layer must not obscure the static image")
         require(page.locator(".hero-panel-motion canvas").count() == 1 and page.locator(".hero-motion-pulse").count() == 4, "Existing panel and signal animation must remain")
+        require(page.locator(".hero-adaptive-art").count() == 1, "Adaptive background must remain a single original artwork")
+        if not page.evaluate("matchMedia('(prefers-reduced-motion: reduce)').matches"):
+            page.wait_for_function("document.querySelector('.hero-adaptive-art')?.hasAttribute('data-adaptive-ready')", timeout=15000)
+            require(page.locator(".hero-adaptive-art linearGradient stop").count() == 24, "Adaptive colors must affect the eight original gradient sectors only")
+            require(page.locator(".hero-adaptive-art").evaluate("el=>getComputedStyle(el).pointerEvents==='none' && el.nextElementSibling.matches('.hero-motion')"), "Artwork must stay behind the moving panels")
+
     if filename == "phantom-catalog.html" or filename in documentation_cycle:
         kind = "products" if filename == "phantom-catalog.html" else "documentation"
         wave = page.locator(f'.phantom-landscape[data-landscape="{kind}"] .terrain-wave-node')
