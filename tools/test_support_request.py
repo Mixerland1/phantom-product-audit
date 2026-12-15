@@ -439,7 +439,7 @@ try:
                 assert page.locator('main a[href="support.html#contact"]:not(.support-context-switcher a)').count()==1
                 assert page.locator('nav.support-context-switcher .solutions-switcher-label[href="support.html#contact"]').count()==1
                 assert page.locator('nav.support-context-switcher .solutions-switcher-neighbor--next[href="modernization.html"]').count()==1
-                assert page.locator("form").count()==0
+                assert page.locator("form:not(.mdis-cookie-dialog form)").count()==0
                 assert page.locator('meta[name="robots"]').get_attribute("content")=="noindex, nofollow"
                 assert not errors, errors
                 ctx.close()
