@@ -791,7 +791,22 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#programs .training-card").count() == 4, "Four original training programs must remain")
         require("архивн" not in page.locator("#programs").inner_text().lower(), "No archival labels for training programs")
         require(page.locator("#programs .training-note").count() == 0, "Unsupported training availability disclaimer must not return")
-        require(page.locator('a[href="connection-schemes.html"]').count() >= 1, "Training page lacks connection schemes")
+        require(page.locator('main a[href="connection-schemes.html"]').count() == 0, "Training page must not include unrelated connection schemes")
+        expected_training_programs = [
+            "Внедрение и сопровождение ПО «Фантом» версия 2.3",
+            "Внедрение, интеграция и сопровождение ПО «Фантом» версия 4.9",
+            "Внедрение и интеграция ПО «Phantom-Active» v.4.1512.22",
+            "Подбор конфигурации МЦКРС «Фантом» под техническую задачу",
+        ]
+        actual_training_programs = [" ".join(x.split()) for x in page.locator("#programs .training-card h3").all_text_contents()]
+        require(actual_training_programs == expected_training_programs, "Training program names must match original text")
+        require(page.locator("main .training-visual").count() == 0, "Decorative training illustration must not return")
+        index = page.locator(".training-index a")
+        require(index.evaluate_all("els=>els.map(e=>e.getAttribute('href'))") == ["#programs", "#curriculum", "#formats", "#results"], "Training hero section navigation mismatch")
+        if width == 375:
+            index.first.click()
+            require(page.evaluate("location.hash") == "#programs", "Training hero link did not navigate to programs")
+            page.go_back(wait_until="load", timeout=15000)
         if width == 375:
             page.locator(".solutions-switcher-control").last.click()
             page.wait_for_url("**/faq.html", timeout=15000)
