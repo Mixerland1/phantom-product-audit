@@ -519,6 +519,9 @@ def inspect_nav(page, filename: str, width: int):
                 require(actual == ["company.html", "history.html", "certificates.html", "requisites.html", "clients.html", "reviews.html", "partners.html", "rewards.html"], f"Company routes: {actual}")
                 require(group.locator(".site-menu-all, .site-mobile-all").count() == 0, "Company must have no separate menu footer")
             group.locator("summary").click()
+        # Header checks must not leave the mobile popover covering page controls.
+        mobile.locator(":scope > summary").click()
+        require(mobile.get_attribute("open") is None, "Mobile menu must close after header checks")
     solution_cycle = ["atom-energy.html","electroenergetika.html","industrial.html","commercial.html","aviation-transport.html","government.html","financial.html","auto-dealers.html","telephone-recording.html","dispatcher-recording.html","ip-telephony.html","selective-recording.html","index.html","personal-solutions.html"]
     if filename in solution_cycle or filename == "phantom-home.html":
         switcher = page.locator("nav.solutions-switcher .solutions-switcher-label")
