@@ -1298,6 +1298,18 @@ def inspect_nav(page, filename: str, width: int):
             require(geometry["minHeight"] == 0, "Support mobile hero must follow content")
         if filename == "support.html" and width >= 901:
             require(compact.locator(".support-faq-panel").evaluate("el=>el.getBoundingClientRect().width > el.parentElement.querySelector('.support-hero-copy').getBoundingClientRect().width"), "FAQ panel must be wider than search column")
+    if filename == "phantom-catalog.html" or filename in documentation_cycle:
+        kind = "products" if filename == "phantom-catalog.html" else "documentation"
+        wave = page.locator(f'.phantom-landscape[data-landscape="{kind}"] .terrain-wave-node')
+        require(wave.count() >= 50, "Mesh wave requires sufficient illuminated vertices")
+        require(wave.evaluate_all("""(els, kind) => {
+            const axis = e => kind === 'documentation' ? -Number(e.getAttribute('cy')) : Number(e.getAttribute('cx'));
+            const sorted = els.slice().sort((a,b)=>axis(a)-axis(b));
+            const times = sorted.map(e=>Number(e.dataset.waveArrival));
+            return times.every((t,i)=>Number.isFinite(t)&&(i===0||t>=times[i-1])) &&
+                times[0]===0 && times[times.length-1] >= 8 &&
+                els.every(e=>getComputedStyle(e).animationName==='phantom-node-wave' || matchMedia('(prefers-reduced-motion: reduce)').matches);
+        }""", kind), "Node wave must move upwards in documentation and rightwards in products")
     if filename in documentation_cycle:
         require(page.locator(".phantom-landscape[data-landscape=documentation] .terrain-wire").count() == 1, "Documentation wave landscape missing")
         require(page.locator(".phantom-landscape .land-track").count() == 8 and page.locator(".phantom-landscape .land-signal").count() == 8, "Documentation wave routes missing")
