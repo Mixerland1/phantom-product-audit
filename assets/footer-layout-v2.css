@@ -81,3 +81,19 @@ html body .client-tile:is(a):is(:hover,:focus-visible,:active) :is(h2,h3){color:
 html body a.client-tile:focus-visible{outline:none}
 html body .site-header a.site-brand:is(:hover,:focus-visible,:active),html body #site-footer .footer-logos a:is(:hover,:focus-visible,:active){outline:2px solid var(--logo-accent);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 5px var(--logo-accent-ring)}
 @media(forced-colors:active){html body a.client-tile:focus-visible{outline:2px solid Highlight;outline-offset:3px}}
+
+/* Site-wide interactive frames: same blue as the approved client logos.
+   Keep the red brand, CTA fills, active menu underline, alerts and decorative accents. */
+html body :focus-visible{outline-color:var(--logo-accent)!important}
+html body :is(.product-image,.board-photo,.product,.related-link,.related-card,.link-card,.task,.fact,.pill-link,.chip,.resource,.hub-step,.support-product,.support-faq-link,.training-course,.button--secondary,.history-player-button,.news-card):is(:hover,:focus-visible,:focus-within),
+html body :is(.home-faq-grid,.related-grid,.mon-links,.links,.aviaton-related,.related,.jump,.faq-index-links,.category-chips,.support-schemes-grid,.training-index,.company-links,.epoch-links,.document-index) a:is(:hover,:focus-visible),
+html body article.document-file-card:is(:hover,:focus-within),
+html body .field :is(input,textarea):focus-visible{border-color:var(--logo-accent)!important}
+html body :is(.detail,.industry-link):is(:hover,:focus-visible){border-bottom-color:var(--logo-accent)!important}
+html body :is(.history-wave,.news-card,article.document-file-card):focus-within,
+html body .news-card:target,
+html body :is(.company-map-controls button,.site-menu-all,.site-mobile-all,.button):hover{outline-color:var(--logo-accent)!important}
+html body :is(.context-nav a,.product-parent-link,.product-next-link):is(:hover,:focus-visible) svg,
+html body :is(.solutions-switcher-control,.product-carousel-control):is(:hover,:focus-visible){border-color:var(--logo-accent)!important;background:var(--logo-accent)!important;color:var(--paper)!important;box-shadow:0 0 0 3px var(--logo-accent-ring)!important}
+html body main.catalog :is(a.product-image,a.board-photo):is(:hover,:focus-visible,:active){border-color:var(--logo-accent)!important;box-shadow:0 0 0 3px var(--logo-accent-ring)}
+html body main.catalog :is(a.product-image,a.board-photo):focus-visible{outline:2px solid var(--logo-accent)!important;outline-offset:3px}
