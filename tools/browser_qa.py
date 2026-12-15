@@ -1318,7 +1318,13 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator(".hero-adaptive-art").count() == 1, "Adaptive background must remain a single original artwork")
         if not page.evaluate("matchMedia('(prefers-reduced-motion: reduce)').matches"):
             page.wait_for_function("document.querySelector('.hero-adaptive-art')?.hasAttribute('data-adaptive-ready')", timeout=15000)
-            require(page.locator(".hero-adaptive-art linearGradient stop").count() == 24, "Adaptive colors must affect the eight original gradient sectors only")
+            require(page.locator(".hero-adaptive-art linearGradient stop").count() == 24, "All original gradient stops must be retained")
+            require(page.locator(".hero-adaptive-art").evaluate("""async el=>{
+              const src=new DOMParser().parseFromString(await (await fetch('assets/backgrounds/phantom-home-sectors-v4.svg')).text(),'image/svg+xml');
+              const original=new Map([...src.querySelectorAll('linearGradient')].map(g=>[g.id,[...g.querySelectorAll('stop')].map(s=>s.getAttribute('stop-color'))]));
+              const changed=[...el.querySelectorAll('linearGradient')].filter(g=>[...g.querySelectorAll('stop')].some((s,i)=>s.getAttribute('stop-color')!==original.get(g.id)[i]));
+              return changed.length<=1&&changed.every(g=>g.id===el.dataset.adaptiveSector&&g.id!=='base'&&g.id!=='edge');
+            }"""), "Only one conflicting colored stripe may change; all others must retain their exact original colors")
             require(page.locator(".hero-adaptive-art").evaluate("el=>getComputedStyle(el).pointerEvents==='none' && el.nextElementSibling.matches('.hero-motion')"), "Artwork must stay behind the moving panels")
 
     if filename == "phantom-catalog.html" or filename in documentation_cycle:

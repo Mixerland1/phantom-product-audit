@@ -761,15 +761,42 @@
  }
  return sum.map(v=>v/total);
 }
-      function localGlassTint(panels,x,y){
- let total=0,sum=[0,0,0];
- for(const p of panels){
-  if(p.alpha<.005)continue;
-  const dx=Math.max(0,Math.abs(x-p.x)-p.w/2),dy=Math.max(0,p.y-p.h-y,y-p.y);
-  const w=p.alpha*Math.sqrt(Math.max(1,p.w))/(1+(dx/180)**2+(dy/230)**2)**2;
-  total+=w;for(let k=0;k<3;k++)sum[k]+=w*p.tint[k];
- }
- return total>0?sum.map(v=>v/total):null;
+      function chromaticConflict(a,b){
+  const center=rgb=>{const mean=(rgb[0]+rgb[1]+rgb[2])/3;return rgb.map(v=>v-mean);};
+  const u=center(a),v=center(b),nu=Math.hypot(...u),nv=Math.hypot(...v);
+  if(nu<8||nv<12)return 0;
+  const cosine=u.reduce((s,n,i)=>s+n*v[i],0)/(nu*nv);
+  return Math.max(0,Math.min(1,(cosine-.68)/.32));
+}
+      function conflictForSector(sector,panels){
+  let score=0,weight=0,sum=[0,0,0];
+  for(const [x,y] of sector.samples){
+    // Use the nearest visible foreground panel at this actual artwork point,
+    // not the average color of all 67 panels.
+    const p=panels.find(p=>p.alpha>.12&&p.h>=65&&p.w>=22&&x>=p.x-p.w/2&&x<=p.x+p.w/2&&y>=p.y-p.h&&y<=p.y);
+    if(!p)continue;
+    const w=chromaticConflict(sector.reference,p.tint)*p.alpha;
+    if(w<=0)continue;
+    score+=w;weight+=w;for(let k=0;k<3;k++)sum[k]+=w*p.tint[k];
+  }
+  return {id:sector.id,score:score/Math.max(1,sector.samples.length),tint:weight?sum.map(v=>v/weight):null};
+}
+      function chooseSector(state,candidates,dt){
+  const best=candidates.filter(c=>c.tint&&c.score>=.12).sort((a,b)=>b.score-a.score)[0];
+  const current=candidates.find(c=>c.id===state.id);
+  if(!state.id&&best){state.id=best.id;state.tint=best.tint.slice();}
+  const active=candidates.find(c=>c.id===state.id);
+  const keep=!!(active&&active.tint&&active.score>=.075&&(!best||best.id===state.id||best.score<active.score+.15));
+  const step=Math.min(Math.max(dt,0),250);
+  if(keep){
+    state.amount=Math.min(1,state.amount+step/2400);
+    const k=1-Math.exp(-step/1200);
+    state.tint=state.tint.map((v,i)=>v+(active.tint[i]-v)*k);
+  }else if(state.id){
+    state.amount=Math.max(0,state.amount-step/1800);
+    if(state.amount===0){state.id=null;state.tint=null;}
+  }
+  return state;
 }
       function sectorTone(complement,original,strength){
  const luminance=rgb=>rgb[0]*.2126+rgb[1]*.7152+rgb[2]*.0722;
@@ -777,10 +804,18 @@
  return original.map((v,k)=>Math.max(0,Math.min(255,v*(1-strength)+(complement[k]+delta)*strength)));
 }
       const artLayer=hero.querySelector('.hero-adaptive-art');
-      let artStops=[],artLast=-Infinity,artTheme=null;
+      let artStops=[],artSectors=[],artLast=-Infinity,artTheme=null;
+      const selection={id:null,amount:0,tint:null};
+      function resetSectorColors(){
+        for(const rec of artStops){
+          if(rec.stop.getAttribute('stop-color')!==rec.hex)rec.stop.setAttribute('stop-color',rec.hex);
+        }
+        selection.id=null;selection.amount=0;selection.tint=null;
+        if(artLayer)artLayer.removeAttribute('data-adaptive-sector');
+      }
       function restoreArtwork(){
         if(artLayer)artLayer.removeAttribute('data-adaptive-ready');
-        artLast=-Infinity;
+        resetSectorColors();artLast=-Infinity;
       }
       function setupArtwork(){
         if(!artLayer||!window.fetch||!window.DOMParser)return;
@@ -792,47 +827,56 @@
           const svg=document.importNode(root,true);
           svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');
           artLayer.replaceChildren(svg);
-          // The source is in the same design coordinates as the glass canvas.
-          // Sample each original gradient along its own geometry; no new shapes.
-          const records=[];
+          // Map visible points to their topmost ORIGINAL painted sector.
+          // Shapes, source geometry and gradients are retained exactly.
+          const records=[],sectors=[];
+          const shapes=[...svg.children].filter(e=>e.localName==='path'||e.localName==='rect').reverse();
           for(const gradient of svg.querySelectorAll('linearGradient')){
             const shape=svg.querySelector('[fill="url(#'+gradient.id+')"]');
             if(!shape)continue;
-            const b=shape.getBBox();
-            const x1=Number(gradient.getAttribute('x1')||0),y1=Number(gradient.getAttribute('y1')||0),x2=Number(gradient.getAttribute('x2')||1),y2=Number(gradient.getAttribute('y2')||0);
-            for(const stop of gradient.querySelectorAll('stop')){
-              const t=parseFloat(stop.getAttribute('offset')||0);
+            const stops=[...gradient.querySelectorAll('stop')].map(stop=>{
               const hex=stop.getAttribute('stop-color');
-              if(!/^#[0-9a-f]{6}$/i.test(hex))continue;
-              const original=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16));
-              const x=clamp(b.x+b.width*(x1+(x2-x1)*t),0,W);
-              const y=clamp(b.y+b.height*(y1+(y2-y1)*t),0,H);
-              records.push({stop,x,y,original,current:original.slice(),gradient:gradient.id});
-            }
+              if(!/^#[0-9a-f]{6}$/i.test(hex))throw Error('invalid source palette');
+              return {stop,hex,original:[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)),gradient:gradient.id};
+            });
+            records.push(...stops);
+            // Keep the neutral background and the thin highlight edge unchanged.
+            if(gradient.id!=='base'&&gradient.id!=='edge')sectors.push({id:gradient.id,shape,stops,reference:stops[1].original,samples:[]});
           }
           if(records.length!==24){artLayer.replaceChildren();return;}
-          artStops=records;
+          if(!shapes.every(shape=>typeof shape.isPointInFill==='function'))return;
+          const point=svg.createSVGPoint(),byShape=new Map(sectors.map(s=>[s.shape,s]));
+          for(let y=18;y<H;y+=32)for(let x=610;x<W;x+=32){
+            point.x=x;point.y=y;
+            const top=shapes.find(shape=>shape.isPointInFill(point));
+            const sector=byShape.get(top);
+            if(sector)sector.samples.push([x,y]);
+          }
+          artStops=records;artSectors=sectors.filter(s=>s.samples.length>=3);
           if(!reduced.matches&&hero.hasAttribute('data-motion-ready')&&!document.hidden&&resize())paint();
         }).catch(()=>{restoreArtwork();});
       }
       function adaptArtwork(panels){
         if(!artStops.length||reduced.matches)return;
         const now=elapsed,theme=document.documentElement.dataset.theme;
-        // Update at the existing render cadence, but only once per 100 ms.
-        // Exponential relaxation takes about three seconds; no abrupt recoloring.
-        const dt=Number.isFinite(artLast)?(now-artLast+cycle)%cycle:Infinity;
+        const dt=Number.isFinite(artLast)?(now-artLast+cycle)%cycle:100;
         if(dt<100&&theme===artTheme)return;
-        const blend=Number.isFinite(dt)?1-Math.exp(-Math.min(dt,500)/950):1;
-        const force=!artLayer.hasAttribute('data-adaptive-ready');
+        const visible=panels.slice().sort((a,b)=>b.h-a.h);
+        const candidates=artSectors.map(s=>conflictForSector(s,visible));
+        chooseSector(selection,candidates,dt);
+        const opposite=selection.tint?complementaryTint(selection.tint):null;
         for(const rec of artStops){
-          const glass=localGlassTint(panels,rec.x,rec.y);
-          if(!glass)continue;
-          const opposite=complementaryTint(glass);
-          const strength=rec.gradient==='base'?.38:.86;
-          const target=sectorTone(opposite,rec.original,strength);
-          rec.current=rec.current.map((v,k)=>v+(target[k]-v)*(force?1:blend));
-          rec.stop.setAttribute('stop-color','rgb('+rec.current.map(Math.round).join(',')+')');
+          // Every nonselected stripe keeps its exact original SVG stop colors.
+          // Before another stripe can respond, the previous stripe returns home.
+          let fill=rec.hex;
+          if(opposite&&rec.gradient===selection.id&&selection.amount>0){
+            const color=sectorTone(opposite,rec.original,.84*selection.amount);
+            fill='rgb('+color.map(Math.round).join(',')+')';
+          }
+          if(rec.stop.getAttribute('stop-color')!==fill)rec.stop.setAttribute('stop-color',fill);
         }
+        if(selection.id&&selection.amount>0)artLayer.dataset.adaptiveSector=selection.id;
+        else artLayer.removeAttribute('data-adaptive-sector');
         artLast=now;artTheme=theme;
         artLayer.setAttribute('data-adaptive-ready','');
       }
