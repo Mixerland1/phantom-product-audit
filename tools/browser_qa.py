@@ -763,7 +763,7 @@ def inspect_nav(page, filename: str, width: int):
         require(orbit.count() == 1, "Exactly one hardware ripple animation per hero")
         page.wait_for_function("() => document.querySelector('svg[data-ripple-orbits]')?.hasAttribute('data-ripple-ready')")
         require(orbit.locator(".ripple-orbit").count() == 4, "Four hardware ripple orbits")
-        require(orbit.evaluate("e=>Math.abs(Number(getComputedStyle(e).opacity)-.8)<.001"), "Hardware ripple layer must be 20 percent more transparent")
+        require(orbit.evaluate("e=>Math.abs(Number(getComputedStyle(e).opacity)-(e.dataset.rippleOrbits==='streak'?.64:.8))<.001"), "Hardware ripple opacity must match the page-specific approved value")
         require(orbit.locator(".ripple-orbit").evaluate_all("""gs=>gs.every(g=>{
           const r=g.querySelector('.ripple-ring'),m=g.querySelector('.ripple-marker');
           if(g.children.length!==2||!r||!m)return false;
@@ -772,6 +772,7 @@ def inspect_nav(page, filename: str, width: int):
           const l=m.getTotalLength();return l>0&&[0,.25,.5,.75,1].every(t=>{const p=m.getPointAtLength(l*t);return Math.abs(Math.hypot(p.x-cx,p.y-cy)-radius)<.05});
         })"""), "One dot or curved streak must lie on each expanding circle, without drift")
         require(orbit.get_attribute("data-ripple-orbits") == ("dot" if filename=="modernization.html" else "streak"), "Correct marker type for each hero")
+        require(orbit.get_attribute("data-ripple-cycle-ms") == ("24000" if filename=="modernization.html" else "30000"), "Homepage hardware ripple expansion must be 20 percent slower without changing board animation")
     if filename == "modernization.html":
         require(page.locator("#software .mod-versions").count() == 0, "Owner removed version-specific installation details from modernization")
         require("техническую поддержку" in page.locator("#software").inner_text(), "Software update support route must remain")
@@ -1309,7 +1310,7 @@ def inspect_nav(page, filename: str, width: int):
             require(compact.locator(".support-faq-panel").evaluate("el=>el.getBoundingClientRect().width > el.parentElement.querySelector('.support-hero-copy').getBoundingClientRect().width"), "FAQ panel must be wider than search column")
     if filename == "phantom-home.html":
         require(page.locator("main > .hero > .hero-depth").count() == 0, "Rejected squared homepage background must not return")
-        require(page.locator(".hero").first.evaluate("el=>getComputedStyle(el).backgroundImage.includes('phantom-home-sectors-v3.svg')"), "Static sectional artwork must be the homepage background")
+        require(page.locator(".hero").first.evaluate("el=>getComputedStyle(el).backgroundImage.includes('phantom-home-sectors-v4.svg')"), "Static sectional artwork must be the homepage background")
         require(page.locator(".hero-panel-motion").evaluate("el=>getComputedStyle(el).backgroundColor==='rgba(0, 0, 0, 0)' && getComputedStyle(el,'::after').content==='none'"), "Moving panel layer must not obscure the static image")
         require(page.locator(".hero-panel-motion canvas").count() == 1 and page.locator(".hero-motion-pulse").count() == 4, "Existing panel and signal animation must remain")
     if filename == "phantom-catalog.html" or filename in documentation_cycle:
