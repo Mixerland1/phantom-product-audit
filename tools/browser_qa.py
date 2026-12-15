@@ -636,7 +636,16 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#comparison table tbody tr").count() == 5, "Catalog comparison must preserve five original models")
         require(page.locator("#boards .small-card").count() == 3, "Catalog must list three board families")
         require(page.locator("#comparison tbody th a").evaluate_all("(els) => els.map(el => el.getAttribute('href'))") == ["phantom-micro.html", "phantom-pc-2.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html", "phantom-ultra.html"], "Catalog comparison links/order differ from cards")
-        require(page.locator("#boards .small-card a").evaluate_all("(els) => els.map(el => el.getAttribute('href'))") == ["phantom-boards.html#ph200", "phantom-boards.html#ph500", "phantom-boards.html#ph600"], "Catalog board links must target each family")
+        for family in ("200", "500", "600"):
+            card = page.locator(f'#boards .small-card:has(a.board-photo[href="phantom-boards.html#ph{family}"])')
+            require(card.count() == 1 and card.locator(f'a[href="phantom-boards.html#ph{family}"]').count() == 2, "Board photo and detail must target the same family")
+        require(page.locator("#boards .details").count() == 0, "Detached PCI/PCIe note must not return")
+        require(page.locator(".phantom-landscape[data-landscape=products] .product-route-signal animateMotion").count() == 8, "Catalog signals must use paced SVG motion")
+        require(page.locator(".phantom-landscape[data-landscape=products] .product-route-signal animateMotion").evaluate_all("""els=>els.every(e=>e.getAttribute('calcMode')==='paced' && parseFloat(e.getAttribute('dur'))>=18.2 && e.getAttribute('path')===e.parentElement.previousElementSibling.getAttribute('d'))"""), "Catalog signal trajectory or speed changed")
+        if width > 760:
+            for photo in page.locator("main.catalog a.product-image, main.catalog a.board-photo").all():
+                photo.hover()
+                require(photo.evaluate("""el=>{const s=getComputedStyle(el),expected=document.documentElement.dataset.theme==='dark'?'rgb(128, 190, 255)':'rgb(53, 124, 196)';return s.borderTopColor===expected}"""), "Catalog image hover frame must match corporate blue")
         require(page.locator("#platform .small-card h3").first.inner_text().replace("\u00a0", " ") == "Phantom Cross 5.5", "Catalog Cross version mismatch")
         require(page.locator("#platform .small-card").count() == 4, "Catalog must list four Phantom software products")
         require(page.locator("#dispatcher-recording .small-card").count() == 4, "Catalog must list four specialized products including Granulex")
