@@ -1,0 +1,48 @@
+name: Phantom cookie consent browser QA
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'assets/cookie-consent.*'
+      - 'assets/office-map.js'
+      - 'assets/footer-next.js'
+      - 'assets/site-header.js'
+      - 'assets/footer-layout-v2.css'
+      - 'tools/cookie_consent_qa.py'
+      - '.github/workflows/phantom-cookie-consent-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phantom-cookie-qa-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  cookie-consent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned Playwright and Chromium
+        run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - name: Cookie consent browser regression (no live external requests)
+        run: python tools/cookie_consent_qa.py
+      - name: Upload report and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phantom-cookie-consent-qa
+          path: qa-artifacts/cookie-consent/
+          if-no-files-found: warn

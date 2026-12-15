@@ -176,11 +176,21 @@ try:
                         if rec.get("video_url"):
                             frame = page.locator(".publication-video iframe")
                             assert frame.count() == 1
-                            assert frame.get_attribute("src") == rec["video_url"].replace("/video/", "/play/embed/")
+                            expected = rec["video_url"].replace("/video/", "/play/embed/")
+                            assert frame.get_attribute("data-mdis-video") == expected
+                            assert frame.get_attribute("src") is None and frame.is_hidden(), "Video loaded before consent"
                             assert "autoplay" not in (frame.get_attribute("allow") or "")
                             assert frame.get_attribute("title")
+                            page.locator(".publication-video [data-open-cookie-settings]").click()
+                            page.locator(".mdis-cookie-dialog [name=video]").check()
+                            page.locator(".mdis-cookie-dialog button[type=submit]").click()
+                            frame.wait_for(state="visible")
+                            assert frame.get_attribute("src") == expected
                             box = frame.bounding_box()
                             assert box and abs(box["width"] / box["height"] - 16/9) < .02
+                            page.locator(".mdis-cookie-footer").click()
+                            page.locator(".mdis-cookie-dialog [data-revoke]").click()
+                            assert frame.get_attribute("src") is None and frame.is_hidden(), "Video not revoked"
                         else:
                             assert page.locator(".publication-video iframe").count() == 0
                         assert page.locator('meta[name="robots"]').get_attribute("content") == "noindex, nofollow"

@@ -225,10 +225,17 @@ def inspect_office_map(page, width: int):
             "External route link must open safely in a new tab")
 
     root = page.locator("#office-map .office-local-map")
-    require(root.count() == 1 and root.is_visible(), "Interactive office map missing")
+    require(root.count() == 1, "Interactive office map missing")
+    if not page.evaluate("window.MDISPrivacy.allowed('map')"):
+        require(root.is_hidden() and page.locator("#office-map .office-map-tile").count() == 0, "Map loaded before consent")
+        page.locator("#office-map [data-open-cookie-settings]").click()
+        page.locator(".mdis-cookie-dialog [name=map]").check()
+        page.locator(".mdis-cookie-dialog button[type=submit]").click()
+        root.wait_for(state="visible")
+    require(root.is_visible(), "Consented office map missing")
     require(root.get_attribute("tabindex") == "0", "Map must support keyboard focus")
     require(page.locator("#office-map iframe,#show-office-map").count() == 0,
-            "Map must be immediately available without iframe or extra click")
+            "Consented map must be available without iframe or additional map controls")
     require(root.locator('.office-map-attribution a[href="https://www.openstreetmap.org/copyright"]').is_visible(),
             "OpenStreetMap attribution missing")
     page.wait_for_function("""() => {
