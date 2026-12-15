@@ -162,7 +162,7 @@ try:
                     case["status"] = "PASS"
                 except Exception as exc:
                     case["status"] = "FAIL"
-                    case["failure"] = str(exc)
+                    case["failure"] = __import__('traceback').format_exc()
                 # Independent per-article checks, including after a hub failure.
                 case["articles"] = []
                 for idx, rec in enumerate(records):
