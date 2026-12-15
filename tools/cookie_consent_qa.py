@@ -94,7 +94,7 @@ def browser_context(browser, base, width, theme, blocked=None, motion="reduce"):
     elif blocked == "write":
         ctx.add_init_script("const oldSet = Storage.prototype.setItem; Storage.prototype.setItem = function(key,value){if(key==='mdis-privacy-choice')throw new Error('QA blocked consent write'); return oldSet.call(this,key,value)};")
     page = ctx.new_page()
-    page.on("pageerror", lambda exc: errors.append(str(exc)))
+    page.on("pageerror", lambda exc: errors.append({"page": page.url, "message": str(exc), "stack": exc.stack}))
     page.set_default_timeout(10000)
     return ctx, page, attempted, errors
 
