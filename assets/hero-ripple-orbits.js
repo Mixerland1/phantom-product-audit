@@ -2,15 +2,17 @@
    Board markers are dots; home server markers are short circular arcs. Background routes
    supply the displayed speed. Existing hero visibility/reduced-motion gates are retained. */
 (()=>{"use strict";
-const TAU=Math.PI*2,CYCLE=24000;
+const TAU=Math.PI*2,BASE_CYCLE=24000;
 const opacity=p=>p<.15?p/.15*.85:p<.55?.85-(p-.15)/.4*.20:p<.85?.65-(p-.55)/.3*.49:Math.max(0,.16*(1-p)/.15);
 const reduced=matchMedia("(prefers-reduced-motion: reduce)");
 for(const svg of document.querySelectorAll("svg[data-ripple-orbits]")){
  const hero=svg.closest(".hero"),type=svg.dataset.rippleOrbits,activity=svg.dataset.rippleActivity;
  if(!hero)continue;
+ const requestedRate=Number(svg.dataset.rippleRate),rate=requestedRate>0&&requestedRate<=1?requestedRate:1,CYCLE=BASE_CYCLE/rate;
+ svg.dataset.rippleCycleMs=String(CYCLE);
  const groups=[...svg.querySelectorAll(".ripple-orbit")].map((group,i)=>({ring:group.querySelector(".ripple-ring"),marker:group.querySelector(".ripple-marker"),phase:i*CYCLE/4,theta:[-.95,2.1,3.8,5.4][i]}));
  if(groups.length!==4||groups.some(g=>!g.ring||!g.marker))continue;
- let frame=0,last=0,elapsed=0,geometry=null,speed=40;
+ let frame=0,last=0,elapsed=0,geometry=null,speed=40*rate;
  const set=(el,key,value)=>el.setAttribute(key,Number(value).toFixed(3));
  const measure=()=>{
   const rect=svg.getBoundingClientRect();if(!(rect.width>0&&rect.height>0))return false;
@@ -33,7 +35,7 @@ for(const svg of document.querySelectorAll("svg[data-ripple-orbits]")){
    }
    return total/duration;
   }).filter(v=>Number.isFinite(v)&&v>0).sort((a,b)=>a-b);
-  if(speeds.length)speed=speeds[Math.floor(speeds.length/2)];
+  if(speeds.length)speed=speeds[Math.floor(speeds.length/2)]*rate;
   svg.dataset.rippleSpeed=speed.toFixed(2);return true;
  };
  const paint=(dt=0,still=false)=>{
