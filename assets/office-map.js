@@ -206,6 +206,7 @@
   }
 
   function draw() {
+    if (!window.MDISPrivacy?.allowed("map")) return;
     const width = root.clientWidth;
     const height = root.clientHeight;
     if (!width || !height) return;
@@ -428,6 +429,16 @@
 
   if (typeof ResizeObserver === 'function') new ResizeObserver(draw).observe(root);
   else window.addEventListener('resize', draw);
-  fitRoute();
-  draw();
+  let previouslyAllowed=false;
+  function syncPrivacy() {
+    const allowed=!!window.MDISPrivacy?.allowed('map');
+    if(!allowed){
+      stopZoomAnimation();
+      tiles.forEach(img=>{img.removeAttribute('src');img.remove()});
+      tiles.clear();dragging=null;pointers.clear();pinch=null;
+    }else if(!previouslyAllowed){fitRoute();draw()}
+    previouslyAllowed=allowed;
+  }
+  window.addEventListener('mdis-privacy-change',syncPrivacy);
+  syncPrivacy();
 })();
