@@ -1518,6 +1518,9 @@ def main():
                                     page.route(OFFICE_TILE_URL, fulfill_office_tile)
                                 response = page.goto(base + quote(filename), wait_until="load", timeout=25000)
                                 require(response is not None and response.status == 200, "HTML returned non-200")
+                                if page.locator(".mdis-cookie-banner:not([hidden]) [data-choice=necessary]").count():
+                                    page.locator(".mdis-cookie-banner [data-choice=necessary]").click()
+                                    require(page.locator(".mdis-cookie-banner").is_hidden(), "Necessary-only cookie choice must hide banner")
                                 require(page.locator("h1").count() == 1, "Missing or duplicated H1")
                                 require(page.locator('meta[name="robots"]').get_attribute("content")
                                         == "noindex, nofollow", "Preview noindex missing")
@@ -1567,6 +1570,11 @@ def main():
                                             "Pages excluded by context must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
                                             "Contextually inappropriate consultation script must not be loaded")
+                                elif filename == "training.html":
+                                    require(page.locator("main > section.site-consultation.training-form").count() == 1,
+                                            "Training must retain its own consultation section")
+                                    require(page.locator("main > section.site-consultation.training-form form").count() == 1,
+                                            "Training must retain its own request form")
                                 elif filename != "migration-progress.html":
                                     require(page.locator('main > section.site-consultation').count() == 1,
                                             "Consultation-enabled page must retain its shared engineer consultation section")
