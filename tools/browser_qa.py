@@ -610,6 +610,21 @@ def inspect_nav(page, filename: str, width: int):
                     f"IP telephony missing local route {href}")
         require(page.locator('a[href^="https://mdis.ru/"]').count() == 0,
                 "IP telephony links to old MDIS site")
+    for strip in page.locator("main nav.solutions-switcher, main .product-switcher").all():
+        if strip.is_visible():
+            require(strip.evaluate("""el => {
+                const selectors = el.matches('.product-switcher') ? '.product-parent-link,.product-next-link,.product-carousel-label' : '.solutions-switcher-neighbor,.solutions-switcher-label';
+                const labels = [...el.querySelectorAll(selectors)];
+                const s = getComputedStyle(el);
+                return s.position === 'sticky' && labels.length === 3 && labels.every(x => parseFloat(getComputedStyle(x).fontSize) <= 10) && el.scrollWidth <= el.clientWidth + 2;
+            }"""), f"Shared sticky navigation standard failed on {filename}")
+            require(strip.evaluate("""el => {
+                const toolbar = el.querySelector('.solutions-switcher-toolbar,.product-carousel-toolbar');
+                const row = el.querySelector('.solutions-switcher-layout,.product-switcher-row');
+                if (!toolbar || !row) return false;
+                const b=toolbar.getBoundingClientRect(), r=row.getBoundingClientRect();
+                return Math.abs((b.left+b.right)/2-(r.left+r.right)/2) <= 3 && parseFloat(getComputedStyle(row).columnGap) >= 16;
+            }"""), f"Sticky navigation alignment failed on {filename}")
     if filename == "phantom-catalog.html":
         require(page.locator(".product-card .product-image img").count() == 5,
                 "Catalog must show five individual model images")
@@ -1283,7 +1298,7 @@ def inspect_nav(page, filename: str, width: int):
             require(geometry["minHeight"] == 0, "Support mobile hero must follow content")
         if filename == "support.html" and width >= 901:
             require(compact.locator(".support-faq-panel").evaluate("el=>el.getBoundingClientRect().width > el.parentElement.querySelector('.support-hero-copy').getBoundingClientRect().width"), "FAQ panel must be wider than search column")
-    if filename in documentation_cycle and filename != "connection-schemes.html":
+    if filename in documentation_cycle:
         require(page.locator(".phantom-landscape[data-landscape=documentation] .terrain-wire").count() == 1, "Documentation wave landscape missing")
         require(page.locator(".phantom-landscape .land-track").count() == 8 and page.locator(".phantom-landscape .land-signal").count() == 8, "Documentation wave routes missing")
         require(page.locator(".support-hero-motion").count() == 0, "Previous documentation background returned")
