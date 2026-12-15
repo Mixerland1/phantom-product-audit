@@ -1298,10 +1298,20 @@ def inspect_nav(page, filename: str, width: int):
             require(geometry["minHeight"] == 0, "Support mobile hero must follow content")
         if filename == "support.html" and width >= 901:
             require(compact.locator(".support-faq-panel").evaluate("el=>el.getBoundingClientRect().width > el.parentElement.querySelector('.support-hero-copy').getBoundingClientRect().width"), "FAQ panel must be wider than search column")
+    if filename == "phantom-home.html":
+        depth = page.locator("main > .hero > .hero-depth")
+        require(depth.count() == 1 and depth.locator(".hero-depth-wall,.hero-depth-floor,.hero-depth-traces").count() == 3, "Homepage depth architecture missing")
+        require(depth.evaluate("el=>el.nextElementSibling?.matches('.hero-motion') && getComputedStyle(el).pointerEvents==='none'"), "Depth architecture must be behind existing moving panels")
+        require(page.locator(".hero-panel-motion").evaluate("el=>getComputedStyle(el).backgroundColor==='rgba(0, 0, 0, 0)' && getComputedStyle(el,'::after').content==='none'"), "Panel layer must not cover the background with fog")
+        require(page.locator(".hero-panel-motion canvas").count() == 1 and page.locator(".hero-motion-pulse").count() == 4, "Existing panel and signal animation must remain")
     if filename == "phantom-catalog.html" or filename in documentation_cycle:
         kind = "products" if filename == "phantom-catalog.html" else "documentation"
         wave = page.locator(f'.phantom-landscape[data-landscape="{kind}"] .terrain-wave-node')
         require(wave.count() >= 50, "Mesh wave requires sufficient illuminated vertices")
+        if kind == "documentation":
+            require(wave.first.evaluate("el=>['rgb(255, 240, 245)','rgb(255, 233, 242)'].includes(getComputedStyle(el).fill)"), "Documentation nodes must have a subtle rose tint")
+        else:
+            require(wave.first.evaluate("el=>getComputedStyle(el).fill==='rgb(255, 255, 255)'"), "Product nodes must stay white")
         require(wave.evaluate_all("""(els, kind) => {
             const axis = e => kind === 'documentation' ? -Number(e.getAttribute('cy')) : Number(e.getAttribute('cx'));
             const sorted = els.slice().sort((a,b)=>axis(a)-axis(b));
