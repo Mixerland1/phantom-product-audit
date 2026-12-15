@@ -1,4 +1,21 @@
 "use strict";
+function waveNodes(points,kind){
+ const vertical=kind==="documentation",period=vertical?15:12,travel=vertical?10:8.5;
+ const chosen=[];
+ for(let j=0;j<points.length;j++)for(let i=0;i<points[j].length;i++){
+  const [x,y]=points[j][i];
+  if(x<0||x>1600||y<0||y>650||(i+2*j)%3!==0)continue;
+  chosen.push({x,y,r:(i+j)%5===0?2.45:1.75});
+ }
+ const axis=p=>vertical?-p.y:p.x;
+ const lo=Math.min(...chosen.map(axis)),hi=Math.max(...chosen.map(axis));
+ return chosen.map(p=>{
+  const arrival=(axis(p)-lo)/Math.max(1,hi-lo)*travel;
+  // Negative delay preserves a running periodic wave without a startup blank.
+  const delay=(arrival-period).toFixed(3);
+  return `<circle class="terrain-node terrain-wave-node" cx="${p.x}" cy="${p.y}" r="${p.r}" data-wave-arrival="${arrival.toFixed(3)}" style="--node-delay:${delay}s"/>`;
+ }).join("");
+}
 function scene(kind){
  const product=kind==="products",n=39,m=15,points=[];
  for(let j=0;j<m;j++){let row=[];for(let i=0;i<n;i++){let u=i/(n-1),v=j/(m-1),x=-110+u*1830+(j%2?16:0)+(v-.5)*95;
@@ -8,7 +25,8 @@ function scene(kind){
  const p=(j,i)=>points[j][i].join(" ");
  let facets="",lines="",nodes="";
  for(let j=0;j<m-1;j++)for(let i=0;i<n-1;i++){let o=(.025+((i*13+j*7)%11)*.011).toFixed(3);facets+=`<path class="terrain-facet" opacity="${o}" d="M${p(j,i)}L${p(j,i+1)}L${p(j+1,i+1)}Z"/>`;lines+=`M${p(j,i)}L${p(j+1,i)}L${p(j+1,i+1)}L${p(j,i)}`;}
- for(let j=0;j<m;j++){lines+=`M${points[j].map(x=>x.join(" ")).join("L")}`;for(let i=0;i<n;i++)if((i*7+j*11)%19===0)nodes+=`<circle class="terrain-node" cx="${points[j][i][0]}" cy="${points[j][i][1]}" r="${(i+j)%3===0?2.3:1.4}"/>`;}
+ for(let j=0;j<m;j++){lines+=`M${points[j].map(x=>x.join(" ")).join("L")}`;}
+ nodes=waveNodes(points,"products");
  let routes=product?["M-70 510C220 510 290 410 540 410S770 452 910 338 1130 175 1300 175 1500 94 1660 40","M-30 580C360 580 460 475 720 470S970 440 1110 302 1430 290 1650 160","M300 670C630 585 680 390 890 365S1100 90 1250 90 1500 35 1650 -30","M720 -30C850 95 900 190 1050 205S1290 310 1650 310"]:["M-50 150C230 150 245 370 510 375S750 235 945 235 1300 380 1650 130","M-50 460C180 460 290 290 545 290S740 475 1020 475 1250 240 1650 250","M100 680C380 530 560 590 760 490S1040 355 1220 390 1420 510 1650 440","M720 -50C790 120 1040 100 1135 200S1340 340 1650 350"];
  for(let j of [2,6,10,13])routes.push("M"+points[j].map(x=>x.join(" ")).join("L"));
  let track=routes.map((d,i)=>`<path class="land-track${i===2?" red":""}" d="${d}" pathLength="1000"/><path class="land-signal${i===2?" red":""}" d="${d}" pathLength="1000" style="--speed:${13+i*2}s;--phase:-${i*3.1}s"/>`).join("");
@@ -19,7 +37,8 @@ function documentationScene(){
  for(let j=0;j<m;j++){const v=j/(m-1),row=[];for(let i=0;i<n;i++){const u=i/(n-1),angle=-1.42+u*2.85,rad=120+v*420;const x=1180+Math.cos(angle)*rad-390+Math.sin(v*3.2)*90-140*u;const y=310+Math.sin(angle)*rad*.69+v*65-70*Math.sin(u*5.7);row.push([Math.round(x),Math.round(y)]);}points.push(row);}
  const p=(j,i)=>points[j][i].join(" ");let wires="",facets="",nodes="";
  for(let j=0;j<m-1;j++)for(let i=0;i<n-1;i++){wires+="M"+p(j,i)+"L"+p(j+1,i)+"L"+p(j+1,i+1)+"L"+p(j,i);if((i+j)%3===0)facets+='<path class="terrain-facet" opacity=".14" d="M'+p(j,i)+'L'+p(j,i+1)+'L'+p(j+1,i+1)+'Z"/>';}
- for(let j=0;j<m;j++){wires+="M"+points[j].map(x=>x.join(" ")).join("L");for(let i=0;i<n;i++)if((i*3+j*5)%23===0)nodes+='<circle class="terrain-node" cx="'+points[j][i][0]+'" cy="'+points[j][i][1]+'" r="2"/>';}
+ for(let j=0;j<m;j++){wires+="M"+points[j].map(x=>x.join(" ")).join("L");}
+ nodes=waveNodes(points,"documentation");
  const routes=["M-40 90 C260 90 340 190 550 190 S950 70 1220 70 S1470 120 1650 120","M-50 600 C210 600 360 420 590 420 S1000 570 1240 570 S1500 420 1660 420","M-40 475 C290 475 380 280 610 280 S950 390 1210 390 S1480 265 1650 265","M450 -40 C480 110 660 190 710 340 S900 620 1200 670"];
  for(const j of [2,6,11,16])routes.push("M"+points[j].map(x=>x.join(" ")).join("L"));
  const track=routes.map((d,i)=>'<path class="land-track'+(i===2?' red':'')+'" d="'+d+'" pathLength="1000"/><path class="land-signal'+(i===2?' red':'')+'" d="'+d+'" pathLength="1000" style="--speed:'+(14+i*2)+'s;--phase:-'+(i*2.8)+'s"/>').join("");
