@@ -1299,10 +1299,8 @@ def inspect_nav(page, filename: str, width: int):
         if filename == "support.html" and width >= 901:
             require(compact.locator(".support-faq-panel").evaluate("el=>el.getBoundingClientRect().width > el.parentElement.querySelector('.support-hero-copy').getBoundingClientRect().width"), "FAQ panel must be wider than search column")
     if filename == "phantom-home.html":
-        depth = page.locator("main > .hero > .hero-depth")
-        require(depth.count() == 1 and depth.locator(".hero-depth-wall,.hero-depth-floor,.hero-depth-traces").count() == 3, "Homepage depth architecture missing")
-        require(depth.evaluate("el=>el.nextElementSibling?.matches('.hero-motion') && getComputedStyle(el).pointerEvents==='none'"), "Depth architecture must be behind existing moving panels")
-        require(page.locator(".hero-panel-motion").evaluate("el=>getComputedStyle(el).backgroundColor==='rgba(0, 0, 0, 0)' && getComputedStyle(el,'::after').content==='none'"), "Panel layer must not cover the background with fog")
+        require(page.locator("main > .hero > .hero-depth").count() == 0, "Rejected squared homepage background must not return")
+        require(page.locator(".hero").first.evaluate("el=>getComputedStyle(el).backgroundImage.includes('phantom-home-background-v2.svg')"), "Original homepage background must be restored")
         require(page.locator(".hero-panel-motion canvas").count() == 1 and page.locator(".hero-motion-pulse").count() == 4, "Existing panel and signal animation must remain")
     if filename == "phantom-catalog.html" or filename in documentation_cycle:
         kind = "products" if filename == "phantom-catalog.html" else "documentation"
@@ -1323,6 +1321,9 @@ def inspect_nav(page, filename: str, width: int):
     if filename in documentation_cycle:
         require(page.locator(".phantom-landscape[data-landscape=documentation] .terrain-wire").count() == 1, "Documentation wave landscape missing")
         require(page.locator(".phantom-landscape .land-track").count() == 8 and page.locator(".phantom-landscape .land-signal").count() == 8, "Documentation wave routes missing")
+        require(page.locator(".phantom-landscape .doc-route-signal animateMotion").count() == 8, "Documentation signals must use native paced motion")
+        require(page.locator(".phantom-landscape .doc-route-signal animateMotion").evaluate_all("""els=>els.every(e=>e.getAttribute('calcMode')==='paced' && parseFloat(e.getAttribute('dur'))>=19.6 && e.getAttribute('path')===e.parentElement.previousElementSibling.getAttribute('d'))"""), "Slower signals must follow the exact original routes")
+        require(page.locator(".phantom-landscape .doc-route-signal").first.evaluate("el=>getComputedStyle(el).animationName==='none' && getComputedStyle(el).filter==='none'"), "Moving dash and filter repaint must not return")
         require(page.locator(".support-hero-motion").count() == 0, "Previous documentation background returned")
     if filename == "support.html" or filename in documentation_cycle:
         require(page.locator(".support-search-icon svg").count() == 1, "Search magnifier missing")
