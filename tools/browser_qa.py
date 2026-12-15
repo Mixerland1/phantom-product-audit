@@ -629,6 +629,9 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#boards .board-photo img").count() == 3, "Catalog board photos missing")
         require(page.locator(".phantom-landscape[data-landscape=products] .terrain-wire").count() == 1 and page.locator(".software-circuit .card-track").count() >= 3 and page.locator(".complex-circuit .card-track").count() >= 3, "Catalog decorative circuit layers missing")
         require(page.locator("main > .hero + .catalog-sticky-nav").count() == 1 and page.locator(".catalog-sticky-nav").evaluate("el => getComputedStyle(el).position") == "sticky", "Catalog sticky navigation missing")
+        require(page.locator(".catalog-sticky-nav .solutions-switcher-layout > .solutions-switcher-toolbar > .solutions-switcher-control").count() == 2, "Catalog must use the shared strip layout and two arrow controls")
+        require(page.locator(".catalog-sticky-nav .solutions-switcher-label").get_attribute("data-open-site-menu") == "Продукты", "Catalog strip must open the products menu")
+        require(page.locator(".catalog-sticky-nav .solutions-switcher-neighbor").first.evaluate("el => parseFloat(getComputedStyle(el).fontSize)") <= 10, "Catalog strip typography must match the shared navigation")
         require(page.locator(".catalog-sticky-nav .solutions-switcher-neighbor--previous").get_attribute("href") == "pultex.html" and page.locator(".catalog-sticky-nav .solutions-switcher-neighbor--next").get_attribute("href") == "phantom-micro.html", "Catalog sticky navigation routes changed")
         require(page.locator("#comparison .details").count() == 0, "Catalog redundant comparison commentary returned")
         expected_catalog = ["", "telephone-recording", "comparison", "boards", "platform", "dispatcher-recording", "site-consultation"]
