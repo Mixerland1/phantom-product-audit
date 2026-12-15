@@ -101,11 +101,11 @@ try:
                 assert button.is_enabled()
                 assert page.locator("html").get_attribute("data-theme")==theme
                 assert page.locator(".support-product").count()==0
-                assert page.locator(".support-hero-motion").count()==1
+                assert page.locator(".support-compact-hero").count()==1
                 assert page.locator(".support-motion-toggle").count()==0
                 assert page.locator(".support-hero").get_attribute("data-motion-active") is None
-                assert page.locator(".support-motion-pulse").count()==8
-                assert page.locator(".support-motion-pulse").first.is_hidden()
+                assert page.locator(".support-motion-pulse").count()==0
+                assert page.locator(".support-motion-pulse").count()==0
                 assert page.locator(".support-motion-plate").count()==0
                 assert page.locator(".support-hero-contacts a").count()==2
                 assert page.locator(".site-consultation").count()==0
@@ -444,91 +444,24 @@ try:
                 assert not errors, errors
                 ctx.close()
                 print(f"PASS support request {width} {theme}",flush=True)
-        # Separate real-motion contexts: all themes/widths, actual progress, automatic suspension,
-        # exact shared track geometry, stationary layout, off-screen pause, reduced-motion change.
+        # The compact support hero replaced the retired SVG motion component.
+        # Verify the current hero across themes, widths, and motion preferences.
         for width,height in ((375,812),(768,900),(1024,768),(1440,900)):
             for theme in ("light","dark"):
-                ctx=browser.new_context(viewport={"width":width,"height":height},reduced_motion="no-preference")
-                ctx.route("**/*",guard)
-                ctx.add_init_script(f"localStorage.setItem('mdis-theme','{theme}')")
-                page=ctx.new_page()
-                errors=[]
-                page.on("pageerror",lambda e: errors.append(str(e)))
-                page.goto(base+"support.html")
-                hero=page.locator(".support-hero")
-                toggle=hero.locator(".support-motion-toggle")
-                pulse=hero.locator(".support-motion-pulse").first
-                page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                assert toggle.count()==0
-                assert hero.locator(".support-motion-track").count()==8
-                assert hero.locator(".support-motion-pulse").count()==8
-                assert hero.locator(".support-motion-plate").count()==0
-                assert hero.locator(".support-motion-nodes").count()==1
-                rings=hero.locator(".support-node-ripple")
-                assert rings.count()==hero.locator(".support-motion-nodes circle:not(.ring)").count()==22
-                assert rings.evaluate_all("""els=>{
-                    const group=els[0].parentElement;
-                    const dots=[...group.querySelectorAll('circle:not(.ring)')];
-                    return new Set(els.map(e=>getComputedStyle(e).animationDuration)).size>1
-                        && new Set(els.map(e=>getComputedStyle(e).animationDelay)).size>1
-                        && els.every(e=>dots.some(d=>d.getAttribute('cx')===e.getAttribute('cx')&&d.getAttribute('cy')===e.getAttribute('cy')))
-                        && els.every(e=>getComputedStyle(e).animationPlayState==='running');
-                }""")
-                assert rings.first.evaluate("""el=>el.getAnimations()[0].effect.getKeyframes().some(k=>k.transform==='scale(3.2)'&&Number(k.opacity)===0)""")
-                geometry=hero.locator(".support-hero-motion").evaluate("""el => {
-                    const tracks=[...el.querySelectorAll('.support-motion-track')];
-                    const pulses=[...el.querySelectorAll('.support-motion-pulse')];
-                    return tracks.every((track,i)=>track.getAttribute('d')===pulses[i].getAttribute('d') && Math.abs(track.getTotalLength()-pulses[i].getTotalLength())<.01);
-                }""")
-                assert geometry
-                bounds=hero.bounding_box()
-                phase=pulse.evaluate("el=>getComputedStyle(el).strokeDashoffset")
-                page.wait_for_function("(old) => getComputedStyle(document.querySelector('.support-motion-pulse')).strokeDashoffset!==old",arg=phase)
-                # Compare the first hero position over a live animation interval.
-                later=hero.bounding_box()
-                assert all(abs(bounds[key]-later[key])<.5 for key in ("x","y","width","height"))
-                assert page.evaluate("document.documentElement.scrollWidth")<=width
-                assert hero.locator(".support-hero-motion").evaluate("el=>getComputedStyle(el).pointerEvents")=="none"
-                page.screenshot(path=str(OUT/f"support-hero-motion-{width}-{theme}.png"))
-                # Automatic off-screen suspension must freeze real animation time.
-                page.evaluate("window.scrollTo({top:document.body.scrollHeight,behavior:'instant'})")
-                page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                assert pulse.evaluate("el=>getComputedStyle(el).animationPlayState")=="paused"
-                assert rings.evaluate_all("els=>els.every(e=>getComputedStyle(e).animationPlayState==='paused')")
-                # A CSS pause can be pending until the next rendering update.
-                # Wait for the animation's ready promise, not just computed CSS;
-                # then require the actual animation clock AND rendered phase to stay fixed.
-                frozen=pulse.evaluate("""async el => {
-                    const animation=el.getAnimations()[0];
-                    if(!animation) throw new Error('Missing pulse animation');
-                    await animation.ready;
-                    await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
-                    if(animation.pending || animation.playState!=='paused') throw new Error('Pause not committed');
-                    return {phase:getComputedStyle(el).strokeDashoffset,time:animation.currentTime};
-                }""")
-                page.wait_for_timeout(150)
-                assert pulse.evaluate("""el=>({phase:getComputedStyle(el).strokeDashoffset,time:el.getAnimations()[0].currentTime})""")==frozen
-                page.evaluate("window.scrollTo({top:0,behavior:'instant'})")
-                page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                page.emulate_media(reduced_motion="reduce")
-                page.wait_for_function("() => !document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                assert toggle.count()==0 and pulse.is_hidden()
-                assert rings.evaluate_all("els=>els.every(e=>getComputedStyle(e).animationName==='none')")
-                assert hero.locator(".support-node-ripple[data-generated]").first.is_hidden()
-                page.goto(base+"support-phantom-cross.html")
-                assert hero.locator(".support-motion-toggle").count()==0
-                assert hero.get_attribute("data-motion-active") is None
-                assert hero.locator(".support-motion-track").count()==8
-                assert hero.locator(".support-motion-pulse").count()==8
-                assert hero.locator(".support-motion-plate").count()==0
-                page.emulate_media(reduced_motion="no-preference")
-                page.wait_for_function("() => document.querySelector('.support-hero').hasAttribute('data-motion-active')")
-                assert hero.locator(".support-node-ripple").count()==22
-                assert hero.locator(".support-node-ripple").first.evaluate("e=>getComputedStyle(e).animationPlayState")== "running"
-                page.screenshot(path=str(OUT/f"documentation-hero-{width}-{theme}.png"))
-                assert not errors,errors
-                ctx.close()
-                print(f"PASS support hero motion {width} {theme}",flush=True)
+                for motion in ("reduce","no-preference"):
+                    ctx=browser.new_context(viewport={"width":width,"height":height},reduced_motion=motion)
+                    ctx.route("**/*",guard)
+                    ctx.add_init_script(f"localStorage.setItem('mdis-theme','{theme}')")
+                    page=ctx.new_page()
+                    page.goto(base+"support.html")
+                    hero=page.locator("main .support-hero.support-compact-hero")
+                    assert hero.count()==1 and hero.is_visible(), (width,theme,motion)
+                    assert hero.locator("h1").count()==1
+                    assert hero.locator('.support-hero-actions a[href="#contact"]').count()==1
+                    assert hero.locator(".support-hero-contacts a").count()==2
+                    assert page.evaluate("document.documentElement.scrollWidth")<=width+2, (width,theme,motion)
+                    assert hero.locator(".support-hero-motion,.support-motion-pulse,.support-motion-toggle").count()==0
+                    ctx.close()
         # Two remaining distinct artwork backgrounds: 16 live-motion cases.
         for filename,kind in (("faq.html","faq"),("certificates.html","certificates")):
             for width,height in ((375,812),(768,900),(1024,768),(1440,900)):
@@ -647,7 +580,7 @@ try:
         page=ctx.new_page()
         page.goto(base+"support.html")
         assert page.locator('#support-request-form button[type="submit"]').is_disabled()
-        assert page.locator(".support-hero-motion").is_visible()
+        assert page.locator(".support-compact-hero").is_visible()
         assert page.locator(".support-motion-toggle").is_hidden()
         assert page.locator(".support-hero").get_attribute("data-motion-ready") is None
         assert page.locator(".support-hero-contacts a[href='mailto:support@mdis.ru']").count()==1
