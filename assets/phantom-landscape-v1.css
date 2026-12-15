@@ -69,3 +69,16 @@ html[data-theme=dark] .phantom-landscape[data-landscape=documentation] .terrain-
 .doc-route-signal .doc-streak-halo{stroke-width:6;opacity:.22;vector-effect:non-scaling-stroke}
 .doc-route-signal .doc-streak-core{stroke-width:2.5;vector-effect:non-scaling-stroke}
 @media(prefers-reduced-motion:reduce){.phantom-landscape[data-landscape=documentation] .doc-route-signal{display:none!important}}
+
+/* Catalogue: equal photo hit areas; centre the actual PCB, not the metal mounting bracket. */
+.catalog #boards a.board-photo{align-self:stretch;width:100%;margin-top:0;margin-bottom:20px;padding:14px;border:1px solid #dce5ef;border-radius:9px;overflow:hidden;text-decoration:none}
+html[data-theme=dark] .catalog #boards a.board-photo{border-color:#536477}
+.catalog #boards .board-photo img[src*="phantom-ph-200"],.catalog #boards .board-photo img[src*="phantom-ph-600"]{transform:translateY(-12px)}
+.catalog #boards .board-photo img[src*="phantom-ph-500"]{max-width:93.6%;max-height:92.4%;transform:translateY(10px)}
+/* Use the same paced marker mechanism as documentation, retaining the original routes. */
+.phantom-landscape[data-landscape=products] .product-route-signal{animation:none;stroke-dasharray:none;stroke-dashoffset:0;filter:none;fill:none;stroke:#fff;stroke-linecap:round;opacity:0}
+.phantom-landscape[data-landscape=products][data-landscape-active] .product-route-signal{opacity:1}
+.phantom-landscape[data-landscape=products] .product-route-signal.red{stroke:#ffe4ec}
+.product-route-signal .doc-streak-halo{stroke-width:6;opacity:.22;vector-effect:non-scaling-stroke}
+.product-route-signal .doc-streak-core{stroke-width:2.5;vector-effect:non-scaling-stroke}
+@media(prefers-reduced-motion:reduce){.phantom-landscape[data-landscape=products] .product-route-signal{display:none!important}}

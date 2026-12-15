@@ -29,7 +29,14 @@ function scene(kind){
  nodes=waveNodes(points,"products");
  let routes=product?["M-70 510C220 510 290 410 540 410S770 452 910 338 1130 175 1300 175 1500 94 1660 40","M-30 580C360 580 460 475 720 470S970 440 1110 302 1430 290 1650 160","M300 670C630 585 680 390 890 365S1100 90 1250 90 1500 35 1650 -30","M720 -30C850 95 900 190 1050 205S1290 310 1650 310"]:["M-50 150C230 150 245 370 510 375S750 235 945 235 1300 380 1650 130","M-50 460C180 460 290 290 545 290S740 475 1020 475 1250 240 1650 250","M100 680C380 530 560 590 760 490S1040 355 1220 390 1420 510 1650 440","M720 -50C790 120 1040 100 1135 200S1340 340 1650 350"];
  for(let j of [2,6,10,13])routes.push("M"+points[j].map(x=>x.join(" ")).join("L"));
- let track=routes.map((d,i)=>`<path class="land-track${i===2?" red":""}" d="${d}" pathLength="1000"/><path class="land-signal${i===2?" red":""}" d="${d}" pathLength="1000" style="--speed:${13+i*2}s;--phase:-${i*3.1}s"/>`).join("");
+ let track=routes.map((d,i)=>{
+  const accent=i===2?' red':'',duration=((13+i*2)*1.4).toFixed(1),phase=-(i*3.1*1.4);
+  return '<path class="land-track'+accent+'" d="'+d+'" pathLength="1000"/>'+
+   '<g class="land-signal product-route-signal'+accent+'">'+
+   '<g class="product-route-streak"><path class="doc-streak-halo" d="M-7 0H7"/><path class="doc-streak-core" d="M-5 0H5"/>'+
+   '<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.04;.96;1" dur="'+duration+'s" begin="'+phase+'s" repeatCount="indefinite"/></g>'+
+   '<animateMotion path="'+d+'" calcMode="paced" rotate="auto" dur="'+duration+'s" begin="'+phase+'s" repeatCount="indefinite"/></g>';
+ }).join("");
  return `<svg viewBox="0 0 1600 650" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs><linearGradient id="${kind}-sky" x1="0" x2="1" y1="0" y2=".75"><stop stop-color="var(--land-sky)"/><stop offset=".48" stop-color="var(--land-mid)"/><stop offset="1" stop-color="var(--land-deep)"/></linearGradient><linearGradient id="${kind}-ridge" x1="0" y1="0" x2=".95" y2="1"><stop stop-color="var(--land-ridge)" stop-opacity=".18"/><stop offset=".55" stop-color="var(--land-ridge)" stop-opacity=".55"/><stop offset="1" stop-color="var(--land-deep)" stop-opacity=".82"/></linearGradient></defs><rect width="1600" height="650" fill="url(#${kind}-sky)"/><path d="${product?"M0 450Q340 500 690 390T1300 140L1600 20V650H0Z":"M0 350Q280 170 520 350T990 380 1600 140V650H0Z"}" fill="url(#${kind}-ridge)"/><path d="${product?"M0 590Q280 440 570 535T1120 420 1600 195V650H0Z":"M0 510Q220 350 470 440T920 540 1600 285V650H0Z"}" fill="var(--land-deep)" opacity=".16"/><g>${facets}<path class="terrain-wire" d="${lines}"/>${nodes}</g>${track}</svg>`;
 }
 function documentationScene(){
@@ -79,7 +86,7 @@ function documentationScene(){
  function sync(){for(const el of targets){
  const active=visible.has(el)&&!document.hidden&&!reduced.matches;
  el.toggleAttribute("data-landscape-active",active);
- if(el.dataset.landscape==="documentation"){
+ if(el.dataset.landscape==="documentation"||el.dataset.landscape==="products"){
   const svg=el.querySelector("svg");
   if(svg&&typeof svg.pauseAnimations==="function"&&typeof svg.unpauseAnimations==="function"){
    if(active){if(svg.animationsPaused())svg.unpauseAnimations();}
