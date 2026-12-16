@@ -156,7 +156,7 @@ def viewport_case(browser, base, width, theme):
         geometry(page, width)
         check(banner.evaluate("e=>getComputedStyle(e).position") == "fixed", "Consent card is not floating")
         rect = banner.bounding_box()
-        check(rect["x"] >= 10 and rect["width"] <= 440 and 0 <= 900 - rect["y"] - rect["height"] <= 32, "Consent card not in lower-left corner")
+        check(abs(rect["x"] + rect["width"]/2 - width/2) <= 1 and rect["width"] <= 440 and 0 <= 900 - rect["y"] - rect["height"] <= 32, "Consent card not centered at bottom")
         for selector in ("[data-choice=all]", "[data-choice=necessary]", ".mdis-cookie-gear"):
             button = banner.locator(selector)
             expect(button).to_be_visible()
