@@ -260,6 +260,16 @@ html[data-theme=dark] #office .office-map-modes button[aria-pressed="true"]{back
 @media(max-width:900px){#office .office-panel{height:auto;min-height:0;grid-template-columns:minmax(0,1fr) 190px;overflow:visible;padding:20px 24px}#office .office-map-modes button{height:70px;min-height:70px}#office .office-map-modes img{width:54px;height:54px}}
 @media(max-width:600px){#office .office-panel{grid-template-columns:minmax(0,1fr) 142px;gap:10px;padding:16px}#office .office-panel-copy{gap:12px}#office .office-panel-copy p{font-size:13px}#office .office-map-modes button{height:62px;min-height:62px;font-size:12px}#office .office-map-modes img{width:46px;height:46px}#office .office-actions .btn{font-size:11px;min-height:50px}}
 @media(max-width:390px){#office .office-panel{grid-template-columns:1fr}#office .office-panel-controls{max-width:none}#office .office-map-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#office .office-map-modes-title{grid-column:1/-1}#office .office-actions .btn{min-height:48px}}
+
+/* Yandex Maps external route: compact branded action beneath the mode controls. */
+#office .office-actions .btn{min-height:44px;padding:6px 8px;border:1px solid #c5d8e9;border-radius:9px;background:#f3f8fc;color:#15263a;text-decoration:none}
+#office .office-actions .btn:hover{border-color:#3985c2;background:#e7f2fb}
+#office .office-actions .btn:focus-visible{outline:3px solid #3985c2;outline-offset:2px}
+#office .yandex-maps-brand{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;font-size:13px;font-weight:700}
+#office .yandex-maps-pin{display:block;flex:none;width:21px;height:25px}
+html[data-theme=dark] #office .office-actions .btn{background:#24394e;border-color:#4a6c89;color:#ecf3fb}
+html[data-theme=dark] #office .office-actions .btn:hover{background:#234965;border-color:#79b9eb}
+@media(max-width:600px){#office .office-actions .btn{min-height:43px;padding:5px 4px}#office .yandex-maps-brand{font-size:11px;gap:4px}#office .yandex-maps-pin{width:18px;height:22px}}
 </style>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
 </head>
@@ -313,8 +323,8 @@ html[data-theme=dark] #office .office-map-modes button[aria-pressed="true"]{back
             <button type="button" data-mode="auto" aria-label="На машине к шлагбауму" aria-pressed="false"><img src="assets/icons/office-car.svg" alt="" aria-hidden="true" width="40" height="40"><span>На машине</span></button>
           </div>
           <div class="office-actions">
-            <a class="btn" data-office-route="walk" href="https://yandex.ru/maps/?rtext=~55.763107%2C37.559358&amp;rtt=pd" target="_blank" rel="noopener noreferrer">Маршрут в&nbsp;Яндекс Картах</a>
-            <a class="btn" data-office-route="auto" hidden href="https://yandex.ru/maps/?rtext=~55.763243%2C37.558176&amp;rtt=auto" target="_blank" rel="noopener noreferrer">Маршрут в&nbsp;Яндекс Картах</a>
+            <a class="btn" data-office-route="walk" href="https://yandex.ru/maps/?rtext=~55.763107%2C37.559358&amp;rtt=pd" target="_blank" rel="noopener noreferrer"><span class="yandex-maps-brand"><svg class="yandex-maps-pin" viewBox="0 0 40 48" width="22" height="27" aria-hidden="true" focusable="false"><path fill="#ff4a22" d="M20 2C9.7 2 2 10.1 2 20.2c0 12.2 11.4 19.7 16.1 25.5.9 1.2 2.9 1.2 3.8 0C26.6 39.9 38 32.4 38 20.2 38 10.1 30.3 2 20 2Z"/><circle cx="20" cy="20" r="7.4" fill="#fff"/></svg><span>Яндекс Карты</span></span></a>
+            <a class="btn" data-office-route="auto" hidden href="https://yandex.ru/maps/?rtext=~55.763243%2C37.558176&amp;rtt=auto" target="_blank" rel="noopener noreferrer"><span class="yandex-maps-brand"><svg class="yandex-maps-pin" viewBox="0 0 40 48" width="22" height="27" aria-hidden="true" focusable="false"><path fill="#ff4a22" d="M20 2C9.7 2 2 10.1 2 20.2c0 12.2 11.4 19.7 16.1 25.5.9 1.2 2.9 1.2 3.8 0C26.6 39.9 38 32.4 38 20.2 38 10.1 30.3 2 20 2Z"/><circle cx="20" cy="20" r="7.4" fill="#fff"/></svg><span>Яндекс Карты</span></span></a>
           </div>
         </div>
       </div>
