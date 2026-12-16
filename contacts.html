@@ -177,6 +177,15 @@ html[data-theme="dark"] .contact-motion-2{--flow-color:#f3a5ca}
 .contacts-hero-scene .contact-flow-halo{stroke-width:5;opacity:.20}
 .contacts-hero-scene[data-active] :is(.contact-flow-core,.contact-flow-halo){animation-play-state:running}
 @keyframes contact-flow{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+
+.office-map-marker{filter:none}
+.office-map-marker .office-entrance-pin{width:26px;height:34px;position:absolute;bottom:0;left:4px;filter:drop-shadow(0 2px 2px #0005)}
+.office-entrance-landmarks{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);display:flex;align-items:stretch;gap:3px;white-space:nowrap}
+.office-landmark{display:flex;align-items:center;justify-content:center;gap:3px;padding:4px 5px;background:#fff;color:#344151;border:1px solid #cbd4df;border-radius:5px;font:600 10px/1.1 Arial,sans-serif;box-shadow:0 2px 4px #0002}
+.office-map-marker .office-landmark svg{width:17px;height:17px;flex:none;color:#94643f}
+.office-landmark-mdis{border-color:#e30f2d}
+.office-landmark-mdis img{width:42px;height:25px;object-fit:contain}
+@media(max-width:600px){.office-landmark{font-size:9px;padding:3px}.office-map-marker .office-landmark svg{width:13px;height:13px}.office-landmark-mdis img{width:34px}}
 </style>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
 </head>
@@ -212,7 +221,7 @@ html[data-theme="dark"] .contact-motion-2{--flow-color:#f3a5ca}
 </section>
 <section class="section" id="channels">
   <div class="wrap">
-    <div class="section-head"><p class="eyebrow">Контакты подразделений</p><h2>Продажи и&nbsp;поддержка</h2><p class="section-lead">Напишите нашим специалистам.</p></div>
+    <div class="section-head"><p class="eyebrow">Контакты подразделений</p><h2>Продажи и&nbsp;поддержка</h2><p class="section-lead">Напишите нашим специалистам</p></div>
     <div class="contact-grid">
       <article class="contact-card">
         <h3>Отдел продаж</h3>
@@ -254,8 +263,8 @@ html[data-theme="dark"] .contact-motion-2{--flow-color:#f3a5ca}
             <svg viewBox="0 0 24 24"><path d="M3 21h5v-5h5v-5h5V6h3"/><path d="M5 11V3M2 6l3-3 3 3"/></svg>
           </div>
           <div class="office-map-waypoint office-map-parking" aria-hidden="true">P</div>
-          <div class="office-map-marker" aria-hidden="true">
-            <svg viewBox="0 0 34 44" xmlns="http://www.w3.org/2000/svg"><path d="M17 1C8.2 1 1 8.2 1 17c0 12.5 16 26 16 26s16-13.5 16-26C33 8.2 25.8 1 17 1Z" fill="#e30f2d" stroke="#fff" stroke-width="2"/><circle cx="17" cy="17" r="6" fill="#fff"/></svg>
+          <div class="office-map-marker" role="group" aria-label="Ориентиры у входа: слева Кофейня Галерея, по центру МДИС, справа Хинкали-Gали!">
+            <div class="office-entrance-landmarks"><span class="office-landmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v9a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 7h2a3 3 0 0 1 0 6h-2M2 21h19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Кофейня<br>Галерея</span></span><span class="office-landmark office-landmark-mdis"><img src="assets/logos/mdis.svg" alt="МДИС"></span><span class="office-landmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4l-1 5c4 3 8 6 8 10 0 5-18 5-18 0 0-4 4-7 8-10zM11 8l-3 9m5-9 3 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Хинкали-Gали!</span></span></div><svg class="office-entrance-pin" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 1C8.2 1 1 8.2 1 17c0 12.5 16 26 16 26s16-13.5 16-26C33 8.2 25.8 1 17 1Z" fill="#e30f2d" stroke="#fff" stroke-width="2"/><circle cx="17" cy="17" r="6" fill="#fff"/></svg>
           </div>
           <div class="office-map-modes" role="group" aria-label="Как добраться">
             <button type="button" data-mode="walk" aria-label="Маршрут пешком от метро" aria-pressed="true"><img src="assets/icons/office-pedestrian.svg" alt="" aria-hidden="true" width="70" height="70"></button>
@@ -291,7 +300,7 @@ html[data-theme="dark"] .contact-motion-2{--flow-color:#f3a5ca}
 <script src="assets/footer-next.js?v=20261209-company-order"></script>
 <script src="assets/cookie-consent.js?v=20261216-consent-v4"></script>
 <script src="assets/site-header.js?v=20261209-company-order"></script>
-<script src="assets/office-map.js?v=20261216-mobile-fit"></script>
+<script src="assets/office-map.js?v=20261216-landmarks"></script>
 <script src="assets/site-consultation.js?v=20261214-seam-v2"></script>
 <script>
 (()=>{const layer=document.querySelector('.contacts-hero-scene'),svg=layer.querySelector('svg'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let visible=false;function sync(){const active=visible&&!document.hidden&&!reduced.matches;layer.toggleAttribute('data-active',active);if(typeof svg.pauseAnimations==='function'){if(active)svg.unpauseAnimations();else svg.pauseAnimations();}}if(typeof IntersectionObserver==='function'){new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync()}).observe(layer);}else{visible=true;}document.addEventListener('visibilitychange',sync);if(reduced.addEventListener)reduced.addEventListener('change',sync);else reduced.addListener(sync);sync();})();
