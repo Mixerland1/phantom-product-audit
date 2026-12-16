@@ -112,6 +112,19 @@ def exercise(page, initial):
         results["navigation_escape"]={"ok":escape_closed}
         return opened and parent.get_attribute("open") is None
     record("navigation_open_close",nav)
+    if urlsplit(page.url).path.endswith("/phantom-pro-level-5.html"):
+        base = page.url.rsplit("/", 1)[0]
+        for product in ("phantom-pro-level-5", "phantom-micro", "phantom-pc-2", "phantom-ultra", "phantom-boards", "stantsiya-zapisi", "aviaton"):
+            def anchor():
+                page.goto(base+"/"+product+".html",wait_until="load",timeout=20000)
+                reject=page.get_by_role("button",name="Отклонить",exact=True)
+                if reject.is_visible(): reject.click(timeout=4000)
+                page.locator("main a[href='#request']:visible").first.click(timeout=5000)
+                page.wait_for_function("location.hash === '#request' && document.getElementById('request')?.closest('.site-consultation') !== null")
+                page.wait_for_function("Math.abs(document.getElementById('request').getBoundingClientRect().top - 85) < 8",timeout=6000)
+                return page.locator(".site-consultation form").is_visible()
+            record("consultation_"+product,anchor)
+        page.goto(base+"/phantom-pro-level-5.html",wait_until="load")
     return results
 
 def main():
