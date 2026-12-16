@@ -81,13 +81,16 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .office-local-map[data-mode="auto"] .office-map-route-over{stroke:#e30f2d}
 .office-map-start{position:absolute;z-index:34;width:13px;height:13px;transform:translate(-50%,-50%);border:3px solid #fff;border-radius:50%;background:#1764b7;box-shadow:0 2px 8px #0004;pointer-events:none}
 .office-local-map[data-mode="auto"] .office-map-start{background:#e30f2d}
-.office-map-modes{position:absolute;z-index:55;left:12px;top:12px;display:flex;gap:8px}
-.office-map-modes button{display:grid;place-items:center;width:70px;height:70px;padding:0;border:0;border-radius:0;background:transparent;color:inherit;box-shadow:none;cursor:pointer}
-.office-map-modes img{display:block;width:70px;height:70px;object-fit:contain;flex:none;filter:drop-shadow(0 3px 4px rgba(14,28,46,.52));transition:transform .15s ease,filter .15s ease}
-.office-map-modes button[aria-pressed="true"] img{filter:drop-shadow(0 4px 5px rgba(12,24,40,.62))}
-.office-map-modes button:hover img{transform:scale(1.06)}
-.office-map-modes button:focus-visible{outline:3px solid #e30f2d;outline-offset:2px}
-@media(max-width:600px){.office-map-modes button{width:64px;height:64px}.office-map-modes img{width:64px;height:64px}}
+.office-panel-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.office-panel-address{min-width:0}
+.office-map-modes{display:flex;flex-direction:column;gap:8px;flex:0 0 132px;max-width:132px}
+.office-map-modes-title{font-size:12px;font-weight:700;line-height:1.35;color:var(--muted)}
+.office-map-modes button{display:flex;align-items:center;gap:7px;width:100%;min-height:53px;padding:5px 7px;border:1px solid var(--line);border-radius:9px;background:var(--soft);color:var(--ink);font:700 12px/1.2 inherit;cursor:pointer;text-align:left;transition:border-color .15s,background .15s}
+.office-map-modes img{display:block;width:40px;height:40px;object-fit:contain;flex:none;filter:drop-shadow(0 2px 2px rgba(14,28,46,.18))}
+.office-map-modes button[aria-pressed="true"]{border:2px solid var(--red);background:var(--red-soft)}
+.office-map-modes button:hover{border-color:var(--red)}
+.office-map-modes button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:600px){.office-panel-top{gap:10px}.office-map-modes{flex-basis:116px;max-width:116px}.office-map-modes button{min-height:48px;padding:4px;gap:4px;font-size:11px}.office-map-modes img{width:34px;height:34px}}
 .office-map-unavailable a{color:#bb1230;font-weight:700}
 .office-map-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
 /* Две самостоятельные карточки: фотография входа и инструкция посетителю. */
@@ -259,8 +262,17 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
     <div class="section-head"><p class="eyebrow">Московский офис</p><h2>Где мы находимся</h2></div>
     <div class="office-layout">
       <div class="office-panel">
-        <h3>ООО «МДИС»</h3>
-        <address>123022, Россия, г. Москва,<br>ул. 1905 года, д. 7, стр. 1</address>
+        <div class="office-panel-top">
+          <div class="office-panel-address">
+            <h3>ООО «МДИС»</h3>
+            <address>123022, Россия, г. Москва,<br>ул. 1905 года, д. 7, стр. 1</address>
+          </div>
+          <div class="office-map-modes" role="group" aria-label="Выберите способ добраться">
+            <span class="office-map-modes-title">Показать маршрут:</span>
+            <button type="button" data-mode="walk" aria-label="Пешком от метро" aria-pressed="true"><img src="assets/icons/office-pedestrian.svg" alt="" aria-hidden="true" width="40" height="40"><span>Пешком</span></button>
+            <button type="button" data-mode="auto" aria-label="На машине к шлагбауму" aria-pressed="false"><img src="assets/icons/office-car.svg" alt="" aria-hidden="true" width="40" height="40"><span>На машине</span></button>
+          </div>
+        </div>
         <p data-office-route="walk">Метро «Улица 1905 года», выход №&nbsp;1 к&nbsp;Звенигородскому шоссе.</p>
         <p data-office-route="auto" hidden>Двигайтесь по&nbsp;Звенигородскому шоссе в&nbsp;сторону центра. Съезд к&nbsp;шлагбауму – справа по&nbsp;ходу движения.</p>
         <div class="office-actions">
@@ -285,13 +297,9 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
           <div class="office-map-marker" role="group" aria-label="Ориентиры у входа: слева Хинкали-Gали, по центру МДИС, справа Кофейня «Напротив»">
             <div class="office-entrance-landmarks"><span class="office-landmark">Хинкали-<br>Gали</span><span class="office-landmark office-landmark-mdis"><img src="assets/logos/mdis-owner.svg" alt="МДИС"></span><span class="office-landmark">Кофейня<br>«Напротив»</span></div><svg class="office-entrance-pin" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 1C8.2 1 1 8.2 1 17c0 12.5 16 26 16 26s16-13.5 16-26C33 8.2 25.8 1 17 1Z" fill="#e30f2d" stroke="#fff" stroke-width="2"/><circle cx="17" cy="17" r="6" fill="#fff"/></svg>
           </div>
-          <div class="office-map-modes" role="group" aria-label="Как добраться">
-            <button type="button" data-mode="walk" aria-label="Маршрут пешком от метро" aria-pressed="true"><img src="assets/icons/office-pedestrian.svg" alt="" aria-hidden="true" width="70" height="70"></button>
-            <button type="button" data-mode="auto" aria-label="Маршрут на автомобиле к шлагбауму" aria-pressed="false"><img src="assets/icons/office-car.svg" alt="" aria-hidden="true" width="70" height="70"></button>
-          </div>
           <div class="office-map-attribution">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors</div>
           <div class="office-map-unavailable" hidden><span>Карта временно недоступна. <a href="https://yandex.ru/maps/?ll=37.559358%2C55.763107&amp;pt=37.559358%2C55.763107&amp;z=17" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах</a></span></div>
-          <span class="office-map-sr" id="office-map-help">Маршрут от метро отображается по умолчанию. Две лестницы обозначают спуск и выход из подземного перехода; значок P — парковку для автомобиля. Переключайте маршруты двумя кнопками. Масштаб изменяется колёсиком мыши, карту можно перемещать.</span>
+          <span class="office-map-sr" id="office-map-help">Маршрут от метро отображается по умолчанию. Две лестницы обозначают спуск и выход из подземного перехода; значок P — парковку для автомобиля. Переключатель маршрутов расположен справа от адреса офиса. Масштаб изменяется колёсиком мыши, карту можно перемещать.</span>
         </div>
       </div>
     </div>
@@ -342,7 +350,7 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
 <script src="assets/footer-next.js?v=20261209-company-order"></script>
 <script src="assets/cookie-consent.js?v=20261216-consent-v4"></script>
 <script src="assets/site-header.js?v=20261209-company-order"></script>
-<script src="assets/office-map.js?v=20261216-route-guide"></script>
+<script src="assets/office-map.js?v=20261216-address-toggle"></script>
 <script src="assets/site-consultation.js?v=20261214-seam-v2"></script>
 <script>
 (()=>{const layer=document.querySelector('.contacts-hero-scene'),svg=layer.querySelector('svg'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let visible=false;function sync(){const active=visible&&!document.hidden&&!reduced.matches;layer.toggleAttribute('data-active',active);if(typeof svg.pauseAnimations==='function'){if(active)svg.unpauseAnimations();else svg.pauseAnimations();}}if(typeof IntersectionObserver==='function'){new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync()}).observe(layer);}else{visible=true;}document.addEventListener('visibilitychange',sync);if(reduced.addEventListener)reduced.addEventListener('change',sync);else reduced.addListener(sync);sync();})();
