@@ -76,7 +76,7 @@
   const stairUp = root.querySelector('.office-map-stairs-up');
   const parking = root.querySelector('.office-map-parking');
   const barrierMarker = root.querySelector('.office-map-barrier');
-  const modeButtons = Array.from(root.querySelectorAll('[data-mode]'));
+  const modeButtons = Array.from(document.querySelectorAll('#office .office-map-modes [data-mode]'));
   let routeMode = 'walk';
   const routeGuide = Array.from(document.querySelectorAll('[data-office-route]'));
 
