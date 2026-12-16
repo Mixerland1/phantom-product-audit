@@ -270,6 +270,23 @@ html[data-theme=dark] #office .office-map-modes button[aria-pressed="true"]{back
 html[data-theme=dark] #office .office-actions .btn{background:#24394e;border-color:#4a6c89;color:#ecf3fb}
 html[data-theme=dark] #office .office-actions .btn:hover{background:#234965;border-color:#79b9eb}
 @media(max-width:600px){#office .office-actions .btn{min-height:43px;padding:5px 4px}#office .yandex-maps-brand{font-size:11px;gap:4px}#office .yandex-maps-pin{width:18px;height:22px}}
+
+/* Balanced office panel: copy above, controls across the available width below. */
+#office .office-panel{display:flex;flex-direction:column;justify-content:space-between;gap:18px;height:320px;min-height:320px;padding:24px 28px 20px;overflow:hidden;font-family:inherit}
+#office .office-panel-copy{display:flex;flex-direction:column;gap:13px;min-width:0}
+#office .office-panel-address h3{font-family:inherit;font-size:22px;line-height:1.25;font-weight:700;margin:0 0 12px}
+#office .office-panel-address address{font-family:inherit;font-size:17px;line-height:1.55;font-weight:600;font-style:normal}
+#office .office-panel-copy p{font-family:inherit;font-size:14px;line-height:1.5;font-weight:400;margin:0;max-width:100%}
+#office .office-panel-controls{display:flex;flex-direction:column;gap:8px;width:100%;min-width:0}
+#office .office-map-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%;max-width:none}
+#office .office-map-modes-title{grid-column:1/-1;font-family:inherit;font-size:12px;font-weight:650}
+#office .office-map-modes button{width:100%;height:58px;min-height:58px;display:flex;justify-content:center;gap:6px;padding:5px 7px;font-family:inherit;font-size:13px;font-weight:650;line-height:1.2}
+#office .office-map-modes img{width:44px;height:44px}
+#office .office-actions{display:block;width:100%;margin:0}
+#office .office-actions .btn{min-height:39px;height:39px;width:100%;font-family:inherit;font-size:13px;font-weight:650}
+#office .yandex-maps-brand{font-family:inherit;font-size:13px;font-weight:650}
+@media(max-width:900px){#office .office-panel{height:auto;min-height:0;padding:22px 24px;gap:20px;overflow:visible}#office .office-map-modes button{height:62px;min-height:62px}#office .office-map-modes img{width:48px;height:48px}}
+@media(max-width:600px){#office .office-panel{padding:18px 16px;gap:18px}#office .office-panel-address address{font-size:16px}#office .office-map-modes button{height:58px;min-height:58px;font-size:12px}#office .office-map-modes img{width:43px;height:43px}#office .yandex-maps-brand{font-size:12px}}
 </style>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
 </head>
