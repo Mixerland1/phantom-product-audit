@@ -311,6 +311,12 @@ html[data-theme=dark] #office .office-actions .btn:hover{background:#234965;bord
 #office .yandex-maps-pin{height:40px;width:34px}
 @media(max-width:900px){#office .office-panel{padding:22px 24px;gap:18px}#office .office-panel-controls{grid-template-rows:auto 78px}#office .office-map-modes button,#office .office-actions .btn{height:78px;min-height:78px}#office .office-map-modes img{height:46px;width:46px;flex-basis:46px}}
 @media(max-width:600px){#office .office-panel{padding:18px 16px;gap:16px}#office .office-panel-controls{gap:6px;grid-template-rows:auto 69px}#office .office-map-modes button,#office .office-actions .btn{height:69px;min-height:69px;font-size:11px}#office .office-map-modes img{height:39px;width:39px;flex-basis:39px}#office .yandex-maps-brand{font-size:11px}#office .yandex-maps-pin{height:35px;width:30px}#office .office-copy-line{gap:8px}#office .office-copy-line address{font-size:15px}}
+
+/* Metro: red Moscow Metro ring/M mark matching reference #2; address pin shares the red icon accent. */
+#office .office-copy-icon{stroke:#e31e2f}
+#office .office-copy-icon-metro{width:25px;height:28px;flex:0 0 25px;stroke:none;margin-top:0}
+#office .yandex-maps-pin{width:24px;height:28px}
+@media(max-width:600px){#office .yandex-maps-pin{width:21px;height:25px}#office .office-copy-icon-metro{width:24px;height:27px;flex-basis:24px}}
 </style>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
 </head>
@@ -354,7 +360,7 @@ html[data-theme=dark] #office .office-actions .btn:hover{background:#234965;bord
             <h3>ООО «МДИС»</h3>
             <div class="office-copy-line"><svg class="office-copy-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7.3 7-13a7 7 0 0 0-14 0c0 5.7 7 13 7 13Z"/><circle cx="12" cy="9" r="2.6"/></svg><address>123022, Россия, г. Москва,<br>ул. 1905 года, д. 7, стр. 1</address></div>
           </div>
-          <div class="office-copy-line" data-office-route="walk"><svg class="office-copy-icon office-copy-icon-metro" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 18 4-13 4 8 4-8 4 13M3 20h18"/><path d="M6 18h12"/></svg><p>Метро «Улица 1905 года», выход №&nbsp;1 к&nbsp;Звенигородскому шоссе.</p></div>
+          <div class="office-copy-line" data-office-route="walk"><svg class="office-copy-icon office-copy-icon-metro" viewBox="0 0 48 54" aria-hidden="true"><path d="M8 40C-1 31 3 14 14 7 27-2 45 8 45 24c0 13-11 19-21 29" fill="none" stroke="#e31e2f" stroke-width="4.8" stroke-linecap="round"/><path d="M12 35h8v-3h-3l5-14 5 9 5-9 5 14h-3v3h8v-4h-3L32 13h-5l-5 10-5-10h-5L6 31h6z" fill="#e31e2f" transform="translate(2 0) scale(.92 1)"/></svg><p>Метро «Улица 1905 года», выход №&nbsp;1 к&nbsp;Звенигородскому шоссе.</p></div>
           <div class="office-copy-line" data-office-route="auto" hidden><svg class="office-copy-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7.3 7-13a7 7 0 0 0-14 0c0 5.7 7 13 7 13Z"/><circle cx="12" cy="9" r="2.6"/></svg><p>Двигайтесь по&nbsp;Звенигородскому шоссе в&nbsp;сторону центра. Съезд к&nbsp;шлагбауму – справа по&nbsp;ходу движения.</p></div>
         </div>
         <div class="office-panel-controls">
