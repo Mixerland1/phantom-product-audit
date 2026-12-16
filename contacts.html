@@ -196,6 +196,15 @@ html body main :is(.context-nav,.solutions-switcher,.product-switcher){z-index:9
 /* Explicit viewport clipping for every map layer, including negative Y positions. */
 html body #office-map.map-frame,html body #office-map .office-local-map{clip-path:inset(0 round 12px)!important;overflow:hidden!important;contain:paint!important}
 html body #office-map .office-map-route{overflow:hidden!important;clip-path:inset(0)}
+
+main > #channels.section{padding-block:clamp(28px,3vw,42px)}
+#channels .section-head{margin-bottom:16px}
+#channels .section-lead{margin-bottom:0}
+#channels .contact-card{padding:18px 22px;grid-template-rows:auto 1fr auto auto}
+#channels .contact-card h3{margin-bottom:5px;font-size:21px}
+#channels .contact-card p{margin-bottom:9px;line-height:1.45}
+#channels .contact-card .contact-helper{margin-top:5px}
+@media(max-width:600px){#channels .contact-card{padding:16px}#channels .contact-grid{gap:12px}}
 </style>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
 </head>
@@ -226,25 +235,6 @@ html body #office-map .office-map-route{overflow:hidden!important;clip-path:inse
         <a class="btn" href="mailto:support@mdis.ru">Написать в&nbsp;техподдержку</a>
         <a class="btn btn--outline" href="mailto:sales@mdis.ru">Написать в&nbsp;отдел продаж</a>
       </div>
-    </div>
-  </div>
-</section>
-<section class="section" id="channels">
-  <div class="wrap">
-    <div class="section-head"><p class="eyebrow">Контакты подразделений</p><h2>Продажи и&nbsp;поддержка</h2><p class="section-lead">Напишите нашим специалистам</p></div>
-    <div class="contact-grid">
-      <article class="contact-card">
-        <h3>Отдел продаж</h3>
-        <p>Подбор конфигурации «Фантом», коммерческие предложения, приобретение и&nbsp;внедрение.</p>
-        <a class="contact-link" href="mailto:sales@mdis.ru">sales@mdis.ru</a>
-        <span class="contact-helper"><a href="requisites.html">Реквизиты для&nbsp;договора</a></span>
-      </article>
-      <article class="contact-card">
-        <h3>Техническая поддержка</h3>
-        <p>Помощь в&nbsp;эксплуатации, установке и&nbsp;настройке системы «Фантом», консультации специалистов.</p>
-        <a class="contact-link" href="mailto:support@mdis.ru">support@mdis.ru</a>
-        <span class="contact-helper"><a href="support.html">Документация и&nbsp;база вопросов</a></span>
-      </article>
     </div>
   </div>
 </section>
@@ -301,6 +291,25 @@ html body #office-map .office-map-route{overflow:hidden!important;clip-path:inse
           <p>Перед приездом уточните порядок прохода в&nbsp;офис<br>по&nbsp;телефону <span class="office-phone">+7&nbsp;(495)&nbsp;783-33-79</span>.</p>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="channels">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Контакты подразделений</p><h2>Продажи и&nbsp;поддержка</h2><p class="section-lead">Напишите нашим специалистам</p></div>
+    <div class="contact-grid">
+      <article class="contact-card">
+        <h3>Отдел продаж</h3>
+        <p>Подбор конфигурации, коммерческие предложения, приобретение и&nbsp;внедрение «Фантома».</p>
+        <a class="contact-link" href="mailto:sales@mdis.ru">sales@mdis.ru</a>
+        <span class="contact-helper"><a href="requisites.html">Реквизиты для&nbsp;договора</a></span>
+      </article>
+      <article class="contact-card">
+        <h3>Техническая поддержка</h3>
+        <p>Консультации по&nbsp;установке, настройке и&nbsp;эксплуатации «Фантома».</p>
+        <a class="contact-link" href="mailto:support@mdis.ru">support@mdis.ru</a>
+        <span class="contact-helper"><a href="support.html">Документация и&nbsp;база вопросов</a></span>
+      </article>
     </div>
   </div>
 </section>
