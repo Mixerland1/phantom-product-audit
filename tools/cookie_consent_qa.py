@@ -104,6 +104,11 @@ def go(page, base, name):
     check(response and response.ok, f"HTTP failure on {name}")
     expect(page.locator(".mdis-cookie-banner")).to_have_count(1)
     expect(page.locator(".mdis-cookie-footer")).to_have_count(1)
+    check(page.locator("#site-footer .footer-legal").evaluate("""el=>{
+      const items=[...el.querySelectorAll('a,button.mdis-cookie-footer')];
+      const styles=items.map(e=>{const s=getComputedStyle(e);return [s.fontFamily,s.fontSize,s.fontWeight,s.lineHeight,s.color,s.textDecorationLine,s.textUnderlineOffset,s.textDecorationThickness,s.minHeight].join('|')});
+      return items.length===3 && new Set(styles).size===1;
+    }"""), f"{name}: footer policy links and cookie settings must share typography")
 
 
 def quiet(page, attempted, mark, name):
