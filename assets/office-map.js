@@ -8,7 +8,7 @@
   const marker = root.querySelector('.office-map-marker');
   const unavailable = root.querySelector('.office-map-unavailable');
   const entrance = { lat: 55.763107, lon: 37.559358 };
-  const minZoom = 15;
+  const minZoom = 13;
   const maxZoom = 19;
   const tileSize = 256;
   const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -132,13 +132,14 @@
     }
   }
 
+  let initialFitPending = true;
   function fitRoute() {
     const width = root.clientWidth, height = root.clientHeight;
     if (!width || !height) return;
     stopZoomAnimation();
-    const points = routes.walk.concat(routes.auto, [entrance]);
-    const reservedWidth = Math.max(80, width - 46);
-    const reservedHeight = Math.max(80, height - 86);
+    const points = routes[routeMode].concat([entrance]);
+    const reservedWidth = Math.max(80, width - 88);
+    const reservedHeight = Math.max(80, height - 100);
     let level = minZoom;
     for (let current = maxZoom; current >= minZoom; current -= 0.1) {
       const coords = points.map(function (point) { return project(point, current); });
@@ -150,6 +151,7 @@
         break;
       }
     }
+    initialFitPending = false;
     zoom = Math.max(minZoom, Math.min(maxZoom, level));
     targetZoom = zoom;
     const coords = points.map(function (point) { return project(point, zoom); });
@@ -168,8 +170,9 @@
     modeButtons.forEach(function (button) {
       button.setAttribute('aria-pressed', String(button.dataset.mode === routeMode));
     });
-    // Keep the same map centre and zoom; only the displayed route changes.
-    drawRoute();
+    // Fit the newly selected route, then allow unrestricted manual navigation.
+    initialFitPending = true;
+    draw();
   }
   modeButtons.forEach(function (button) {
     button.addEventListener('click', function () { selectRoute(button.dataset.mode); });
@@ -210,6 +213,7 @@
     const width = root.clientWidth;
     const height = root.clientHeight;
     if (!width || !height) return;
+    if (initialFitPending) fitRoute();
     const visible = new Set();
 
     // Два соседних уровня: старые тайлы остаются под новыми при смене масштаба.
@@ -436,7 +440,7 @@
       stopZoomAnimation();
       tiles.forEach(img=>{img.removeAttribute('src');img.remove()});
       tiles.clear();dragging=null;pointers.clear();pinch=null;
-    }else if(!previouslyAllowed){fitRoute();draw()}
+    }else if(!previouslyAllowed){initialFitPending=true;draw()}
     previouslyAllowed=allowed;
   }
   window.addEventListener('mdis-privacy-change',syncPrivacy);
