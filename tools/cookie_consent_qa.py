@@ -166,6 +166,12 @@ def viewport_case(browser, base, width, theme):
         a, b, g = (button.bounding_box() for button in (all_button, reject_button, gear))
         check(abs(a["width"] - b["width"]) <= 1 and abs(g["width"] - 44) <= 1, "Consent buttons must be equal, settings icon compact")
         check(max(a["y"], b["y"], g["y"]) - min(a["y"], b["y"], g["y"]) <= 1, "All consent controls must share one row")
+        check(all_button.evaluate("e=>[getComputedStyle(e).backgroundColor,getComputedStyle(e).color,getComputedStyle(e).fontWeight]") ==
+              reject_button.evaluate("e=>[getComputedStyle(e).backgroundColor,getComputedStyle(e).color,getComputedStyle(e).fontWeight]"),
+              "Accept and decline must have equal visual weight")
+        expect(banner.locator("a[href='cookie-policy.html']")).to_have_count(1)
+        expect(banner.locator("a[href='cookie-policy.html']")).to_have_text("Подробнее")
+        expect(banner.locator("p").first).not_to_contain_text("Внешние видео и карта")
         gear.focus()
         gear.press("Enter")
         expect(page.locator(".mdis-cookie-dialog")).to_be_visible()
