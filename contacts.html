@@ -192,6 +192,10 @@ html body #office-map.map-frame{position:relative;isolation:isolate;z-index:0;ov
 html body #office-map .office-local-map{position:absolute;isolation:isolate;z-index:0;contain:paint;overflow:hidden}
 html body .site-header{z-index:100!important}
 html body main :is(.context-nav,.solutions-switcher,.product-switcher){z-index:90!important}
+
+/* Explicit viewport clipping for every map layer, including negative Y positions. */
+html body #office-map.map-frame,html body #office-map .office-local-map{clip-path:inset(0 round 12px)!important;overflow:hidden!important;contain:paint!important}
+html body #office-map .office-map-route{overflow:hidden!important;clip-path:inset(0)}
 </style>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
 </head>
