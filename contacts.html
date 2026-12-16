@@ -317,6 +317,17 @@ html[data-theme=dark] #office .office-actions .btn:hover{background:#234965;bord
 #office .office-copy-icon-metro{width:25px;height:28px;flex:0 0 25px;stroke:none;margin-top:0}
 #office .yandex-maps-pin{width:24px;height:28px}
 @media(max-width:600px){#office .yandex-maps-pin{width:21px;height:25px}#office .office-copy-icon-metro{width:24px;height:27px;flex-basis:24px}}
+
+/* Unified address/route typography and quiet separator, matching approved layout. */
+#office .office-panel{--office-body-size:15px;--office-body-weight:500;--office-body-leading:1.48}
+#office .office-panel-address address,
+#office .office-copy-line p,
+#office .office-map-modes-title{font-family:inherit;font-size:var(--office-body-size);font-weight:var(--office-body-weight);line-height:var(--office-body-leading);letter-spacing:normal}
+#office .office-panel-address h3{font-family:inherit;font-size:22px;font-weight:700;line-height:1.25}
+#office .office-panel-controls{border-top:1px solid #cbdceb;padding-top:12px}
+#office .office-map-modes-title{margin:0}
+html[data-theme=dark] #office .office-panel-controls{border-top-color:#466078}
+@media(max-width:600px){#office .office-panel{--office-body-size:14px}#office .office-panel-controls{padding-top:12px}}
 </style>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
 </head>
