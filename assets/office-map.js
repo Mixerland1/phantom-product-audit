@@ -138,8 +138,8 @@
     if (!width || !height) return;
     stopZoomAnimation();
     const points = routes[routeMode].concat([entrance]);
-    const reservedWidth = Math.max(80, width - 88);
-    const reservedHeight = Math.max(80, height - 100);
+    const reservedWidth = Math.max(80, width - 200);
+    const reservedHeight = Math.max(80, height - 120);
     let level = minZoom;
     for (let current = maxZoom; current >= minZoom; current -= 0.1) {
       const coords = points.map(function (point) { return project(point, current); });
