@@ -214,6 +214,10 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
 
 /* Keep the storefront group inside the building on the driving map. */
 
+
+.office-map-barrier{position:absolute;z-index:34;transform:translate(-50%,-100%);display:flex;align-items:center;gap:4px;padding:4px 6px;background:#fff;color:#344151;border:1px solid #e30f2d;border-radius:5px;font:700 11px/1.2 Arial,sans-serif;white-space:nowrap;box-shadow:0 2px 4px #0003;pointer-events:none}
+.office-map-barrier svg{width:24px;height:20px;flex:none}
+.office-local-map[data-mode="walk"] .office-map-barrier{display:none}
 </style>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
 </head>
@@ -272,6 +276,7 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
             <svg viewBox="0 0 24 24"><path d="M3 21h5v-5h5v-5h5V6h3"/><path d="M5 11V3M2 6l3-3 3 3"/></svg>
           </div>
           <div class="office-map-waypoint office-map-parking" aria-hidden="true">P</div>
+          <div class="office-map-barrier"><svg viewBox="0 0 28 24" aria-hidden="true"><path d="M4 21V8M2 21H8" stroke="#344151" stroke-width="3" stroke-linecap="round"/><path d="M4 8H26" stroke="#e30f2d" stroke-width="6"/><path d="M8 5L12 11M17 5L21 11" stroke="#fff" stroke-width="3"/></svg>Шлагбаум</div>
           <div class="office-map-marker" role="group" aria-label="Ориентиры у входа: слева Хинкали Гали, по центру МДИС, справа Кофейня Галерея">
             <div class="office-entrance-landmarks"><span class="office-landmark">Хинкали<br>Гали</span><span class="office-landmark office-landmark-mdis"><img src="assets/logos/mdis-owner.svg" alt="МДИС"></span><span class="office-landmark">Кофейня<br>Галерея</span></div><svg class="office-entrance-pin" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 1C8.2 1 1 8.2 1 17c0 12.5 16 26 16 26s16-13.5 16-26C33 8.2 25.8 1 17 1Z" fill="#e30f2d" stroke="#fff" stroke-width="2"/><circle cx="17" cy="17" r="6" fill="#fff"/></svg>
           </div>
@@ -328,7 +333,7 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
 <script src="assets/footer-next.js?v=20261209-company-order"></script>
 <script src="assets/cookie-consent.js?v=20261216-consent-v4"></script>
 <script src="assets/site-header.js?v=20261209-company-order"></script>
-<script src="assets/office-map.js?v=20261216-geo-landmarks"></script>
+<script src="assets/office-map.js?v=20261216-barrier"></script>
 <script src="assets/site-consultation.js?v=20261214-seam-v2"></script>
 <script>
 (()=>{const layer=document.querySelector('.contacts-hero-scene'),svg=layer.querySelector('svg'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let visible=false;function sync(){const active=visible&&!document.hidden&&!reduced.matches;layer.toggleAttribute('data-active',active);if(typeof svg.pauseAnimations==='function'){if(active)svg.unpauseAnimations();else svg.pauseAnimations();}}if(typeof IntersectionObserver==='function'){new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync()}).observe(layer);}else{visible=true;}document.addEventListener('visibilitychange',sync);if(reduced.addEventListener)reduced.addEventListener('change',sync);else reduced.addListener(sync);sync();})();
