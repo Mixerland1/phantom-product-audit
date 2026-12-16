@@ -11,6 +11,10 @@
   const minZoom = 13;
   const maxZoom = 19;
   const tileSize = 256;
+  // Approximate geographic calibration from the driving-map layout at zoom 18.
+  const referencePin = project(entrance, 18);
+  const storefront = unproject({ x: referencePin.x - 45, y: referencePin.y + 44 }, 18);
+  const landmarks = marker.querySelector('.office-entrance-landmarks');
   const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let zoom = 17;
   let targetZoom = zoom;
@@ -284,6 +288,9 @@
     const pin = project(entrance, zoom);
     marker.style.left = (pin.x - center.x + width / 2) + 'px';
     marker.style.top = (pin.y - center.y + height / 2) + 'px';
+    const shops = project(storefront, zoom);
+    landmarks.style.left = (17 + shops.x - pin.x) + 'px';
+    landmarks.style.top = (44 + shops.y - pin.y) + 'px';
     drawRoute();
   }
 
