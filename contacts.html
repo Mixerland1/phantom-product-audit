@@ -291,7 +291,7 @@ html[data-theme="dark"] .contact-motion-2{--flow-color:#f3a5ca}
 <script src="assets/footer-next.js?v=20261209-company-order"></script>
 <script src="assets/cookie-consent.js?v=20261216-consent-v4"></script>
 <script src="assets/site-header.js?v=20261209-company-order"></script>
-<script src="assets/office-map.js?v=20261216-tunnel-route"></script>
+<script src="assets/office-map.js?v=20261216-mobile-fit"></script>
 <script src="assets/site-consultation.js?v=20261214-seam-v2"></script>
 <script>
 (()=>{const layer=document.querySelector('.contacts-hero-scene'),svg=layer.querySelector('svg'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let visible=false;function sync(){const active=visible&&!document.hidden&&!reduced.matches;layer.toggleAttribute('data-active',active);if(typeof svg.pauseAnimations==='function'){if(active)svg.unpauseAnimations();else svg.pauseAnimations();}}if(typeof IntersectionObserver==='function'){new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync()}).observe(layer);}else{visible=true;}document.addEventListener('visibilitychange',sync);if(reduced.addEventListener)reduced.addEventListener('change',sync);else reduced.addListener(sync);sync();})();
