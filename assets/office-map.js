@@ -8,6 +8,8 @@
   const marker = root.querySelector('.office-map-marker');
   const unavailable = root.querySelector('.office-map-unavailable');
   const entrance = { lat: 55.763107, lon: 37.559358 };
+  // Barrier position calibrated from the supplied map screenshot.
+  const barrier = { lat: 55.763243, lon: 37.558176 };
   const minZoom = 13;
   const maxZoom = 19;
   const tileSize = 256;
@@ -58,9 +60,9 @@
       { lat: 55.76360, lon: 37.55806 },
       { lat: 55.76357, lon: 37.55821 },
       { lat: 55.76355, lon: 37.55826 },
-      { lat: 55.76349, lon: 37.55827 },
-      { lat: 55.76343, lon: 37.55828 },
-      { lat: 55.76338, lon: 37.55828 }
+      { lat: 55.76349, lon: 37.55823 },
+      { lat: 55.76338, lon: 37.55820 },
+      barrier
     ]
   };
 
@@ -73,6 +75,7 @@
   const stairDown = root.querySelector('.office-map-stairs-down');
   const stairUp = root.querySelector('.office-map-stairs-up');
   const parking = root.querySelector('.office-map-parking');
+  const barrierMarker = root.querySelector('.office-map-barrier');
   const modeButtons = Array.from(root.querySelectorAll('[data-mode]'));
   let routeMode = 'walk';
 
@@ -125,7 +128,7 @@
     } else {
       // P — точно посередине воображаемой линии от конца авто-маршрута
       // до входа МДИС, без дополнительного смещения вниз на здание.
-      const lastCar = routes.auto[routes.auto.length - 1];
+      const lastCar = { lat: 55.76338, lon: 37.55828 }; // preserve existing parking anchor
       const midpoint = {
         lat: (lastCar.lat + entrance.lat) / 2,
         lon: (lastCar.lon + entrance.lon) / 2
@@ -133,6 +136,9 @@
       const p = project(midpoint, zoom);
       parking.style.left = (p.x - center.x + width / 2) + 'px';
       parking.style.top = (p.y - center.y + height / 2) + 'px';
+      const gate = project(barrier, zoom);
+      barrierMarker.style.left = (gate.x - center.x + width / 2) + 'px';
+      barrierMarker.style.top = (gate.y - center.y + height / 2) + 'px';
     }
   }
 
