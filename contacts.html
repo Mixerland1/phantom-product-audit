@@ -93,6 +93,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 /* Две самостоятельные карточки: фотография входа и инструкция посетителю. */
 .office-entrance{margin:24px 0 0}
 .office-entrance-media{height:320px;margin:0;overflow:hidden;border:1px solid var(--line);border-radius:13px;background:var(--paper)}
+[data-office-route][hidden]{display:none!important}
+.office-entrance-media{position:relative}
+.office-entrance-media figcaption{position:absolute;bottom:6px;right:8px;padding:2px 5px;border-radius:3px;background:#fff;color:#344151;font:11px/1.3 Arial,sans-serif}
 .office-entrance-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 .office-entrance-label{margin:0;color:var(--red);font-size:12px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
 .office-entrance h3{margin:9px 0 13px;color:var(--ink);font-size:clamp(22px,2.3vw,28px);font-weight:750;line-height:1.25}
@@ -258,9 +261,11 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
       <div class="office-panel">
         <h3>ООО «МДИС»</h3>
         <address>123022, Россия, г. Москва,<br>ул. 1905 года, д. 7, стр. 1</address>
-        <p>Метро «Улица 1905 года», выход №&nbsp;1 к&nbsp;Звенигородскому шоссе.</p>
+        <p data-office-route="walk">Метро «Улица 1905 года», выход №&nbsp;1 к&nbsp;Звенигородскому шоссе.</p>
+        <p data-office-route="auto" hidden>Двигайтесь по&nbsp;Звенигородскому шоссе в&nbsp;сторону центра. Съезд к&nbsp;шлагбауму – справа по&nbsp;ходу движения.</p>
         <div class="office-actions">
-          <a class="btn" href="https://yandex.ru/maps/?rtext=~55.763107%2C37.559358&amp;rtt=auto" target="_blank" rel="noopener noreferrer">Маршрут в&nbsp;Яндекс Картах</a>
+          <a class="btn" data-office-route="walk" href="https://yandex.ru/maps/?rtext=~55.763107%2C37.559358&amp;rtt=pd" target="_blank" rel="noopener noreferrer">Маршрут в&nbsp;Яндекс Картах</a>
+          <a class="btn" data-office-route="auto" hidden href="https://yandex.ru/maps/?rtext=~55.763243%2C37.558176&amp;rtt=auto" target="_blank" rel="noopener noreferrer">Маршрут в&nbsp;Яндекс Картах</a>
         </div>
       </div>
       <div class="map-frame" id="office-map">
@@ -277,12 +282,12 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
           </div>
           <div class="office-map-waypoint office-map-parking" aria-hidden="true">P</div>
           <div class="office-map-barrier"><svg viewBox="0 0 28 24" aria-hidden="true"><path d="M4 21V8M2 21H8" stroke="#344151" stroke-width="3" stroke-linecap="round"/><path d="M4 8H26" stroke="#e30f2d" stroke-width="6"/><path d="M8 5L12 11M17 5L21 11" stroke="#fff" stroke-width="3"/></svg>Шлагбаум</div>
-          <div class="office-map-marker" role="group" aria-label="Ориентиры у входа: слева Хинкали Гали, по центру МДИС, справа Кофейня Галерея">
-            <div class="office-entrance-landmarks"><span class="office-landmark">Хинкали<br>Гали</span><span class="office-landmark office-landmark-mdis"><img src="assets/logos/mdis-owner.svg" alt="МДИС"></span><span class="office-landmark">Кофейня<br>Галерея</span></div><svg class="office-entrance-pin" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 1C8.2 1 1 8.2 1 17c0 12.5 16 26 16 26s16-13.5 16-26C33 8.2 25.8 1 17 1Z" fill="#e30f2d" stroke="#fff" stroke-width="2"/><circle cx="17" cy="17" r="6" fill="#fff"/></svg>
+          <div class="office-map-marker" role="group" aria-label="Ориентиры у входа: слева Хинкали-Gали, по центру МДИС, справа Кофейня «Напротив»">
+            <div class="office-entrance-landmarks"><span class="office-landmark">Хинкали-<br>Gали</span><span class="office-landmark office-landmark-mdis"><img src="assets/logos/mdis-owner.svg" alt="МДИС"></span><span class="office-landmark">Кофейня<br>«Напротив»</span></div><svg class="office-entrance-pin" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 1C8.2 1 1 8.2 1 17c0 12.5 16 26 16 26s16-13.5 16-26C33 8.2 25.8 1 17 1Z" fill="#e30f2d" stroke="#fff" stroke-width="2"/><circle cx="17" cy="17" r="6" fill="#fff"/></svg>
           </div>
           <div class="office-map-modes" role="group" aria-label="Как добраться">
             <button type="button" data-mode="walk" aria-label="Маршрут пешком от метро" aria-pressed="true"><img src="assets/icons/office-pedestrian.svg" alt="" aria-hidden="true" width="70" height="70"></button>
-            <button type="button" data-mode="auto" aria-label="Маршрут на автомобиле к парковке" aria-pressed="false"><img src="assets/icons/office-car.svg" alt="" aria-hidden="true" width="70" height="70"></button>
+            <button type="button" data-mode="auto" aria-label="Маршрут на автомобиле к шлагбауму" aria-pressed="false"><img src="assets/icons/office-car.svg" alt="" aria-hidden="true" width="70" height="70"></button>
           </div>
           <div class="office-map-attribution">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors</div>
           <div class="office-map-unavailable" hidden><span>Карта временно недоступна. <a href="https://yandex.ru/maps/?ll=37.559358%2C55.763107&amp;pt=37.559358%2C55.763107&amp;z=17" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах</a></span></div>
@@ -292,17 +297,21 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
     </div>
     <div class="office-entrance">
       <figure class="office-entrance-media">
-        <img src="assets/office-entrance-mgt-20261118.webp" alt="Вход в&nbsp;здание Московской Газетной Типографии: фасад, двери и&nbsp;указатели входа" width="1200" height="900" loading="lazy" decoding="async">
+        <img data-office-route="walk" src="assets/office-entrance-mgt-20261118.webp" alt="Вход в&nbsp;здание Московской Газетной Типографии: фасад, двери и&nbsp;указатели входа" width="1200" height="900" loading="lazy" decoding="async">
+        <img data-office-route="auto" hidden src="assets/office-entrance-car-20261216.webp" alt="Въезд со стороны Звенигородского шоссе: проезд к шлагбауму" width="1200" height="900" loading="lazy" decoding="async">
+        <figcaption data-office-route="auto" hidden>Иллюстрация по&nbsp;панораме Яндекс Карт</figcaption>
       </figure>
       <div class="office-entrance-details">
         <div>
           <span class="office-entrance-label">Ориентир для&nbsp;посетителей</span>
           <h3>Как нас найти</h3>
-          <p>Вход со&nbsp;стороны Звенигородского шоссе, подъезд Московской Газетной Типографии, рядом с&nbsp;автопарковкой.</p>
+          <p data-office-route="walk">Вход со&nbsp;стороны Звенигородского шоссе, подъезд Московской Газетной Типографии, рядом с&nbsp;автопарковкой.</p>
+          <p data-office-route="auto" hidden>Въезд со&nbsp;Звенигородского шоссе на&nbsp;территорию – через&nbsp;шлагбаум, далее к&nbsp;парковке. Ориентируйтесь на&nbsp;проезд между зданиями, показанный на&nbsp;фото.</p>
         </div>
         <div class="office-meta">
           <strong>Планируете визит?</strong>
-          <p>Перед приездом уточните порядок прохода в&nbsp;офис<br>по&nbsp;телефону <span class="office-phone">+7&nbsp;(495)&nbsp;783-33-79</span>.</p>
+          <p data-office-route="walk">Перед приездом уточните порядок прохода в&nbsp;офис<br>по&nbsp;телефону <span class="office-phone">+7&nbsp;(495)&nbsp;783-33-79</span>.</p>
+          <p data-office-route="auto" hidden>Перед&nbsp;приездом закажите пропуск для&nbsp;автомобиля по&nbsp;телефону <a class="office-phone" href="tel:+74957833379">+7&nbsp;(495)&nbsp;783-33-79</a>.</p>
         </div>
       </div>
     </div>
@@ -333,7 +342,7 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
 <script src="assets/footer-next.js?v=20261209-company-order"></script>
 <script src="assets/cookie-consent.js?v=20261216-consent-v4"></script>
 <script src="assets/site-header.js?v=20261209-company-order"></script>
-<script src="assets/office-map.js?v=20261216-barrier"></script>
+<script src="assets/office-map.js?v=20261216-route-guide"></script>
 <script src="assets/site-consultation.js?v=20261214-seam-v2"></script>
 <script>
 (()=>{const layer=document.querySelector('.contacts-hero-scene'),svg=layer.querySelector('svg'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let visible=false;function sync(){const active=visible&&!document.hidden&&!reduced.matches;layer.toggleAttribute('data-active',active);if(typeof svg.pauseAnimations==='function'){if(active)svg.unpauseAnimations();else svg.pauseAnimations();}}if(typeof IntersectionObserver==='function'){new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync()}).observe(layer);}else{visible=true;}document.addEventListener('visibilitychange',sync);if(reduced.addEventListener)reduced.addEventListener('change',sync);else reduced.addListener(sync);sync();})();
