@@ -112,6 +112,22 @@ def exercise(page, initial):
         results["navigation_escape"]={"ok":escape_closed}
         return opened and parent.get_attribute("open") is None
     record("navigation_open_close",nav)
+    if urlsplit(page.url).path.endswith("/phantom-pro-level-5.html"):
+        def request_anchor():
+            page.locator(".hero a[href='#request']").click(timeout=5000)
+            page.wait_for_function("location.hash === '#request' && document.getElementById('request')?.closest('.site-consultation') !== null")
+            page.wait_for_function("Math.abs(document.getElementById('request').getBoundingClientRect().top - 85) < 8", timeout=6000)
+            return page.locator(".site-consultation form").is_visible()
+        record("l5_consultation_anchor",request_anchor)
+        def product_link(selector, dest):
+            page.locator(selector).click(timeout=5000)
+            page.wait_for_url("**/"+dest,timeout=10000)
+            result=page.locator("main h1").is_visible()
+            page.go_back(wait_until="load",timeout=15000)
+            return result
+        record("l5_dispatcher_route",lambda:product_link("#specification a[href='phantom-boards.html']","phantom-boards.html"))
+        record("l5_previous_product",lambda:product_link(".product-carousel-control:first-child","phantom-pc-2.html"))
+        record("l5_next_product",lambda:product_link(".product-carousel-control:last-child","phantom-pro-level-6.html"))
     return results
 
 def main():
@@ -128,7 +144,7 @@ def main():
     if args.engines is None: args.engines="chromium" if args.profile=="quick" else "chromium,firefox,webkit"
     engine_names=args.engines.split(",")
     if not engine_names or len(set(engine_names))!=len(engine_names) or any(e not in ("chromium","firefox","webkit") for e in engine_names): parser.error("invalid engines")
-    widths=lambda engine: WIDTHS if args.profile=="full" and engine=="chromium" else [WIDTHS[0],WIDTHS[-1]]
+    widths=lambda engine: WIDTHS if (args.profile=="full" or args.page=="phantom-pro-level-5.html") and engine=="chromium" else [WIDTHS[0],WIDTHS[-1]]
     if args.request_file:
         request=json.loads(args.request_file.read_text(encoding="utf-8"))
         if request.get("schema")!=1: parser.error("unsupported audit request schema")
@@ -187,6 +203,9 @@ def main():
                                 response=page.goto(base+"/"+args.page,wait_until="load",timeout=25000)
                                 page.evaluate("document.fonts.ready")
                                 page.wait_for_timeout(800)
+                                if args.page=="phantom-pro-level-5.html":
+                                    reject=page.get_by_role("button",name="Отклонить",exact=True)
+                                    if reject.is_visible(): reject.click(timeout=5000)
                                 case["http"]=response.status if response else None
                                 case["geometry"]=page.evaluate(GEOMETRY)
                                 case["performance"]=page.evaluate(PERFORMANCE)
