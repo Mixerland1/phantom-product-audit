@@ -1,13 +1,15 @@
-/* Compact inline banner: no overlay of navigation, intro or calls to action. */
+/* Floating non-modal consent card; independent of the page layout. */
 .mdis-cookie-banner,.mdis-cookie-dialog,.mdis-privacy-placeholder{--pc-bg:#fff;--pc-ink:#18334d;--pc-muted:#526b81;--pc-line:#c5d6e5;--pc-accent:#357cc4;color:var(--pc-ink);background:var(--pc-bg);font:inherit;box-sizing:border-box}
 html[data-theme=dark] :is(.mdis-cookie-banner,.mdis-cookie-dialog,.mdis-privacy-placeholder){--pc-bg:#17263a;--pc-ink:#e7eef6;--pc-muted:#b8cce0;--pc-line:#49647c;--pc-accent:#80beff}
-.mdis-cookie-banner{width:min(calc(100% - 48px),1180px);margin:12px auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid var(--pc-line);border-radius:12px;padding:12px 16px;box-shadow:0 4px 14px #18334d0b}
-.mdis-cookie-banner p{flex:1 1 270px;margin:0;font-size:13px;line-height:1.45}
+.mdis-cookie-banner{position:fixed;z-index:950;left:max(24px,env(safe-area-inset-left));bottom:max(24px,env(safe-area-inset-bottom));width:min(440px,calc(100% - 48px));max-height:calc(100dvh - 48px);overflow:auto;display:grid;gap:12px;border:1px solid var(--pc-line);border-radius:16px;padding:20px;box-shadow:0 12px 40px #10223630}
+.mdis-cookie-banner h2{margin:0;color:var(--pc-ink);font-size:19px;line-height:1.25;font-weight:750;letter-spacing:-.02em}
+.mdis-cookie-banner p{margin:0;font-size:14px;line-height:1.5;color:var(--pc-muted)}
+
 .mdis-cookie-banner a,.mdis-cookie-dialog a,.mdis-privacy-placeholder a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .mdis-cookie-actions{display:flex;gap:8px;align-items:stretch;flex-wrap:wrap}
 :is(.mdis-cookie-banner,.mdis-cookie-dialog,.mdis-privacy-placeholder) button{font:inherit;font-size:13px;line-height:1.25;font-weight:650;color:var(--pc-ink);background:var(--pc-bg);border:1px solid var(--pc-accent);border-radius:8px;min-height:44px;padding:8px 13px;cursor:pointer}
 .mdis-cookie-banner .mdis-cookie-actions>button:not(.mdis-cookie-gear){flex:1}
-.mdis-cookie-banner .mdis-cookie-gear{width:44px;padding:0;font-size:21px}
+.mdis-cookie-banner .mdis-cookie-gear{justify-self:start;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px;background:transparent;border-color:transparent;text-decoration:underline;text-underline-offset:3px}.mdis-cookie-gear span{font-size:18px;text-decoration:none}.mdis-cookie-banner .mdis-cookie-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mdis-cookie-banner .mdis-cookie-actions button{white-space:normal}
 :is(.mdis-cookie-banner,.mdis-cookie-dialog,.mdis-privacy-placeholder) button:hover{background:var(--pc-line)}
 :is(.mdis-cookie-banner,.mdis-cookie-dialog,.mdis-privacy-placeholder) :is(button,a,input):focus-visible,.mdis-cookie-footer:focus-visible{outline:2px solid var(--pc-accent,#357cc4);outline-offset:3px}
 .mdis-cookie-status{font-size:12px!important;color:var(--pc-muted);flex-basis:100%!important}
@@ -29,8 +31,9 @@ html[data-theme=dark] :is(.mdis-cookie-banner,.mdis-cookie-dialog,.mdis-privacy-
 .mdis-privacy-placeholder{display:grid;place-content:center;text-align:center;justify-items:center;gap:10px;min-height:180px;padding:20px;border:1px solid var(--pc-line);border-radius:10px}
 .mdis-privacy-placeholder p{margin:0;font-size:14px}
 :is(.mdis-cookie-banner,.mdis-cookie-dialog,.mdis-privacy-placeholder,[data-mdis-video],#office-map .office-local-map)[hidden]{display:none!important}
-@media(max-width:600px){.mdis-cookie-banner{width:calc(100% - 28px);padding:10px 12px;gap:8px}.mdis-cookie-banner .mdis-cookie-actions{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px}.mdis-cookie-actions button{padding-inline:6px}.mdis-cookie-dialog{padding:14px}}
+@media(max-width:600px){.mdis-cookie-banner{left:max(12px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));width:calc(100% - 24px);max-height:calc(100dvh - 24px);padding:16px;gap:10px}.mdis-cookie-actions button{padding-inline:6px}.mdis-cookie-dialog{padding:14px}}
 
 #office-map .mdis-privacy-placeholder{height:100%;border:0;border-radius:0}
 
 .mdis-cookie-footer:hover{text-decoration-thickness:2px}
+

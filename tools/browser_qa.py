@@ -1688,6 +1688,20 @@ def main():
                                             "Station support FAQ link is missing")
                                     require(page.locator('main a[href$=".pdf"]').count() == 2,
                                             "Station support must expose two local PDF originals")
+                                if filename in {"privacy-policy.html", "cookie-policy.html"}:
+                                    hero = page.locator("main > .hero.legal-hero.support-art-hero[data-art='certificates']")
+                                    require(hero.count() == 1, "Legal page must use the compact corporate hero")
+                                    require(hero.locator(".support-art-motion").evaluate("el=>getComputedStyle(el).backgroundImage.includes('support-certificates-hero.webp')"),
+                                            "Legal page must share the corporate artwork")
+                                    require(hero.locator("h1").count() == 1 and hero.locator("h1").evaluate("el=>getComputedStyle(el).fontWeight==='750'"),
+                                            "Legal heading must match the corporate hierarchy")
+                                    require(hero.locator("h1").evaluate("el=>parseFloat(getComputedStyle(el,'::after').width)>0"),
+                                            "Legal heading must retain the red accent")
+                                    require(hero.bounding_box()["height"] < 400, "Legal hero must remain compact")
+                                    require(page.locator("main > .legal-document").count() == 1,
+                                            "Legal page must retain the shared document column")
+                                    require(page.locator(".legal-index a").evaluate_all("els=>els.every(e=>document.getElementById(e.hash.slice(1)))"),
+                                            "All legal contents anchors must resolve")
                                 if filename == "privacy-policy.html":
                                     require(page.locator("article.policy-content section.policy-section").count() == 8,
                                             "Privacy policy must retain eight legal sections")
