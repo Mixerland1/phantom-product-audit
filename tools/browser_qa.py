@@ -1573,7 +1573,7 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "support-consent.html", "news.html", "articles.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
+                                elif filename in {"support.html", "support-consent.html", "news.html", "articles.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html", "privacy-policy.html", "cookie-policy.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Pages excluded by context must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
@@ -1689,6 +1689,8 @@ def main():
                                     require(page.locator('main a[href$=".pdf"]').count() == 2,
                                             "Station support must expose two local PDF originals")
                                 if filename in {"privacy-policy.html", "cookie-policy.html"}:
+                                    require(page.locator("main .site-consultation, #site-consultation-form, link[href*='site-consultation.css'], main .legal-foot, main .related-policy").count() == 0,
+                                            "Legal documents must not contain commercial consultation or repeated footer blocks")
                                     hero = page.locator("main > .hero.legal-hero.support-art-hero[data-art='certificates']")
                                     require(hero.count() == 1, "Legal page must use the compact corporate hero")
                                     require(hero.locator(".support-art-motion").evaluate("el=>getComputedStyle(el).backgroundImage.includes('support-certificates-hero.webp')"),
