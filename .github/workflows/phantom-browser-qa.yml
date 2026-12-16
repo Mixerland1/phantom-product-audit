@@ -17,9 +17,9 @@ permissions:
   contents: read
 
 jobs:
-  chromium:
+  preflight:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -38,14 +38,43 @@ jobs:
         run: python tools/final_migration_audit.py
       - name: Support request validation and consent (no actual mail)
         run: python tools/test_support_request.py
-      - name: Original file checks and Chromium on all canonical pages at 4 widths and 2 themes
-        run: python tools/browser_qa.py
-      - name: Upload QA report and failure screenshots
+      - name: Upload preflight evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: phantom-browser-qa
+          name: phantom-browser-preflight
           path: |
             qa-artifacts/
             docs/PHANTOM_FINAL_MIGRATION_46.json
+          if-no-files-found: warn
+
+  browser-shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [375, 768, 1024, 1440]
+    env:
+      PHANTOM_QA_WIDTH: ${{ matrix.width }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Playwright
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Chromium canonical pages at selected width and both themes
+        run: python tools/browser_qa.py
+      - name: Upload viewport QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phantom-browser-qa-${{ matrix.width }}
+          path: qa-artifacts/
           if-no-files-found: warn

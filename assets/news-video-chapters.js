@@ -4,17 +4,23 @@
   const chapters = document.querySelector('.publication-chapters');
   if (!iframe || !chapters) return;
   const origin = 'https://rutube.ru';
-  const base = new URL(iframe.src);
+  let base;
+  try { base = new URL(iframe.dataset.mdisVideo || iframe.getAttribute('src') || ''); }
+  catch (_) { return; }
+  const allowed = () => window.MDISPrivacy?.allowed('video') === true;
   if (base.origin !== origin || !/^\/play\/embed\/[a-f0-9]+\/$/.test(base.pathname)) return;
   let started = false;
   let pending = false;
-  const command = (type, data = {}) => iframe.contentWindow?.postMessage(JSON.stringify({type,data}), origin);
+  const command = (type, data = {}) => { if (allowed()) iframe.contentWindow?.postMessage(JSON.stringify({type,data}), origin); };
+  window.addEventListener('mdis-privacy-change', () => {
+    if (!allowed()) { started = false; pending = false; }
+  });
   function enablePlaybackPermission() {
     const allow = (iframe.getAttribute('allow') || '').split(';').map(s=>s.trim()).filter(Boolean);
     if (!allow.includes('autoplay')) iframe.setAttribute('allow', [...allow,'autoplay'].join('; '));
   }
   window.addEventListener('message', event => {
-    if (event.origin !== origin || event.source !== iframe.contentWindow) return;
+    if (!allowed() || event.origin !== origin || event.source !== iframe.contentWindow) return;
     let message;
     try { message = typeof event.data === 'string' ? JSON.parse(event.data) : event.data; }
     catch (_) { return; }
@@ -31,6 +37,7 @@
     if (!Number.isSafeInteger(seconds) || seconds < 0 || target.origin !== origin ||
         target.pathname !== base.pathname || target.searchParams.get('t') !== String(seconds)) return;
     event.preventDefault();
+    if (!allowed()) { window.MDISPrivacy?.open(); return; }
     enablePlaybackPermission();
     pending = true;
     if (started && iframe.contentWindow) {

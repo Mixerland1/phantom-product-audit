@@ -202,7 +202,8 @@ html[data-theme="dark"] main > .hero.hero--contacts{
         </div>
       </div>
       <div class="map-frame" id="office-map">
-        <div class="office-local-map" data-mode="walk" tabindex="0" role="region" aria-label="Карта: вход в здание МДИС со стороны Звенигородского шоссе" aria-describedby="office-map-help">
+        <div class="mdis-privacy-placeholder"><p>Для&nbsp;просмотра интерактивной карты разрешите внешний картографический сервис OpenStreetMap.</p><button type="button" data-open-cookie-settings>Настройки cookie</button></div>
+        <div class="office-local-map" hidden data-mode="walk" tabindex="0" role="region" aria-label="Карта: вход в здание МДИС со стороны Звенигородского шоссе" aria-describedby="office-map-help">
           <div class="office-map-tiles" aria-hidden="true"></div>
           <svg class="office-map-route" aria-hidden="true"><path class="office-map-route-under"></path><path class="office-map-route-over"></path><path class="office-map-route-tunnel-under"></path><path class="office-map-route-tunnel"></path></svg>
           <div class="office-map-start" aria-hidden="true" hidden></div>
@@ -257,8 +258,9 @@ html[data-theme="dark"] main > .hero.hero--contacts{
 </main>
 <footer class="footer"></footer>
 <script src="assets/footer-next.js?v=20261209-company-order"></script>
+<script src="assets/cookie-consent.js?v=20261215-consent-v1"></script>
 <script src="assets/site-header.js?v=20261209-company-order"></script>
-<script src="assets/office-map.js?v=20261119-waypoint-placement-v14"></script>
+<script src="assets/office-map.js?v=20261215-privacy-gate"></script>
 <script src="assets/site-consultation.js?v=20261214-seam-v2"></script>
 </body>
 </html>

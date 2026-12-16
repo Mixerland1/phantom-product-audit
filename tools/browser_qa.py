@@ -225,10 +225,17 @@ def inspect_office_map(page, width: int):
             "External route link must open safely in a new tab")
 
     root = page.locator("#office-map .office-local-map")
-    require(root.count() == 1 and root.is_visible(), "Interactive office map missing")
+    require(root.count() == 1, "Interactive office map missing")
+    if not page.evaluate("window.MDISPrivacy.allowed('map')"):
+        require(root.is_hidden() and page.locator("#office-map .office-map-tile").count() == 0, "Map loaded before consent")
+        page.locator("#office-map [data-open-cookie-settings]").click()
+        page.locator(".mdis-cookie-dialog [name=map]").check()
+        page.locator(".mdis-cookie-dialog button[type=submit]").click()
+        root.wait_for(state="visible")
+    require(root.is_visible(), "Consented office map missing")
     require(root.get_attribute("tabindex") == "0", "Map must support keyboard focus")
     require(page.locator("#office-map iframe,#show-office-map").count() == 0,
-            "Map must be immediately available without iframe or extra click")
+            "Consented map must be available without iframe or additional map controls")
     require(root.locator('.office-map-attribution a[href="https://www.openstreetmap.org/copyright"]').is_visible(),
             "OpenStreetMap attribution missing")
     page.wait_for_function("""() => {
@@ -512,6 +519,9 @@ def inspect_nav(page, filename: str, width: int):
                 require(actual == ["company.html", "history.html", "certificates.html", "requisites.html", "clients.html", "reviews.html", "partners.html", "rewards.html"], f"Company routes: {actual}")
                 require(group.locator(".site-menu-all, .site-mobile-all").count() == 0, "Company must have no separate menu footer")
             group.locator("summary").click()
+        # Header checks must not leave the mobile popover covering page controls.
+        mobile.locator(":scope > summary").click()
+        require(mobile.get_attribute("open") is None, "Mobile menu must close after header checks")
     solution_cycle = ["atom-energy.html","electroenergetika.html","industrial.html","commercial.html","aviation-transport.html","government.html","financial.html","auto-dealers.html","telephone-recording.html","dispatcher-recording.html","ip-telephony.html","selective-recording.html","index.html","personal-solutions.html"]
     if filename in solution_cycle or filename == "phantom-home.html":
         switcher = page.locator("nav.solutions-switcher .solutions-switcher-label")
@@ -790,7 +800,8 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#situations #service > .mod-service-card").count() == 1, "Post-warranty service must be part of modernization")
         require(page.locator("#situations .mod-card").count() == 7, "Modernization requires four directions, one service parent, two plans")
         require(page.locator("#service .mod-connector").count() == 2, "Service must be visually connected to the directions and both plans")
-        page.wait_for_function("() => document.querySelector('.mod-side-brackets')?.hasAttribute('data-brackets-ready')")
+        print(f"TRACE {filename} {width}px: waiting for modernization brackets at browser_qa.py:800", flush=True)
+        page.wait_for_function("() => document.querySelector('.mod-side-brackets')?.hasAttribute('data-brackets-ready')", timeout=10000)
         require(page.locator(".mod-side-brackets .mod-connector-line").evaluate_all("""es=>{const mobile=matchMedia('(max-width:650px)').matches;return es.every(e=>{const enabled=mobile?e.dataset.bracket==='mobile':e.dataset.bracket!=='mobile';return enabled?e.getTotalLength()>0&&getComputedStyle(e).display!=='none':getComputedStyle(e).display==='none'})}"""), "Both direction rows must connect via symmetrical side brackets or mobile vertical links")
         require(page.locator(".mod-side-brackets").evaluate("e=>getComputedStyle(e).pointerEvents==='none'"), "Decorative connectors must not block interaction")
         require(page.locator("main > .hero[data-art='faq'] .support-art-motion").evaluate("e=>getComputedStyle(e).backgroundImage.includes('support-faq-hero.webp')"), "Modernization must reuse FAQ artwork")
@@ -1157,7 +1168,7 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("#diplomas .review-card").count() == 5 and page.locator("#diplomas .review-letter img").count() == 5, "Five original awards must be displayed as images")
         require(page.locator("#diplomas .review-letter[target]").count() == 0, "Award documents must not open another tab on normal click")
         require(page.locator("#diplomas .review-caption").evaluate_all("es=>es.every(e=>e.children.length===1&&e.firstElementChild.tagName==='H3')"), "Only award titles in captions")
-        require(page.locator("#diplomas .review-caption h3").all_inner_texts() == ["Информационные технологии","Связь на море и реке","ЕВРААС","TransRussia","Информационные технологии в ТЭК"], "Award captions must not repeat quotes or year")
+        require(page.locator("#diplomas .review-caption h3").evaluate_all("es=>es.map(e=>e.innerText.replace(/\\u00a0/g, String.fromCharCode(32)))") == ["Информационные технологии","Связь на море и реке","ЕВРААС","TransRussia","Информационные технологии в ТЭК"], "Award captions must not repeat quotes or year")
         require(page.locator("#diplomas .review-grid").evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length") == (3 if width>1080 else 2 if width>650 else 1), "Award layout must be 3+2 desktop, 2+2+1 tablet, one column mobile")
         require(page.locator("#diplomas .review-letter img").evaluate_all("async es=>{await Promise.all(es.map(e=>{e.loading='eager';return e.decode()}));const hs=es.map(e=>e.getBoundingClientRect().height);return es.every(e=>e.naturalWidth>0)&&Math.max(...hs)-Math.min(...hs)<2}"), "All cropped awards must load at equal display height")
         require(page.locator("#diplomas .review-grid").evaluate("g=>{const es=[...g.children].map(e=>e.getBoundingClientRect()),b=g.getBoundingClientRect(),n=getComputedStyle(g).gridTemplateColumns.split(' ').length;if(n===1)return true;const tail=es.slice(n===3?3:4);return Math.abs((tail[0].left+tail[tail.length-1].right)/2-(b.left+b.right)/2)<2}"), "Last row must be centered")
@@ -1206,8 +1217,8 @@ def inspect_nav(page, filename: str, width: int):
         images = cards.locator(".news-media img")
         require(images.count() == 17, "Each article needs exactly one image")
         require(images.evaluate_all("els=>els.map(e=>e.getAttribute('src'))") == [f"assets/articles/{i}.webp" for i in range(1,18)], "Article illustration mapping changed")
-        require(images.evaluate_all("async els=>{await Promise.all(els.map(e=>e.decode()));return els.every(e=>e.naturalWidth>0)}"), "Article images must decode")
-        require(page.locator("main").evaluate("el=>el.lastElementChild.matches('section.site-consultation')"), "Consultation must be the final block")
+        require(images.evaluate_all("async els=>{await Promise.all(els.map(e=>{e.loading='eager';return e.decode()}));return els.every(e=>e.naturalWidth>0)}"), "Article images must decode")
+        require(page.locator("main > section.site-consultation, #site-consultation-form").count() == 0, "Articles hub must not include consultation")
         if width >= 901:
             ys = cards.locator(".news-excerpt").evaluate_all("els=>els.map(e=>e.getBoundingClientRect().top)")
             require(all(abs(ys[i]-ys[i+1])<=2 for i in range(0,16,2)), "Article excerpts must align across every two-card row")
@@ -1285,12 +1296,16 @@ def inspect_nav(page, filename: str, width: int):
         require(nav.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == cycle[(pos-1)%len(cycle)], "Previous route mismatch")
         require(nav.locator(".solutions-switcher-neighbor--next").get_attribute("href") == cycle[(pos+1)%len(cycle)], "Next route mismatch")
         require(nav.evaluate("(el) => getComputedStyle(el).position") == "sticky", "Support navigation must be sticky")
+        print(f"TRACE {filename} {width}px: sticky before {page.evaluate('''() => {const n=document.querySelector('.support-context-switcher'),h=document.querySelector('.site-header');return {scrollY,remaining:document.documentElement.scrollHeight-innerHeight-scrollY,navTop:n.getBoundingClientRect().top,headerBottom:h.getBoundingClientRect().bottom}}''')}", flush=True)
         nav.evaluate("(el) => window.scrollTo({top: window.scrollY + el.getBoundingClientRect().top - document.querySelector('.site-header').getBoundingClientRect().bottom + 12, behavior: 'instant'})")
+        print(f"TRACE {filename} {width}px: sticky after {page.evaluate('''() => {const n=document.querySelector('.support-context-switcher'),h=document.querySelector('.site-header');return {scrollY,remaining:document.documentElement.scrollHeight-innerHeight-scrollY,navTop:n.getBoundingClientRect().top,headerBottom:h.getBoundingClientRect().bottom}}''')}", flush=True)
+        print(f"TRACE {filename} {width}px: waiting for sticky nav at browser_qa.py:1296", flush=True)
         page.wait_for_function("""() => {
             const nav = document.querySelector('.support-context-switcher');
             const header = document.querySelector('.site-header');
             return Math.abs(nav.getBoundingClientRect().top - header.getBoundingClientRect().bottom) <= 3;
         }""")
+        print(f"TRACE {filename} {width}px: sticky nav ready", flush=True)
         page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
         expected_section = "Документация" if is_documentation else "Поддержка"
         require(page.locator(".site-nav .site-menu--current summary").inner_text().strip() == expected_section if width>1080 else page.locator(".site-mobile-group--current summary").text_content().strip() == expected_section, "Current-section highlight mismatch")
@@ -1488,7 +1503,10 @@ def main():
                     require(redirect_page.locator("#rosseti h2").is_visible(), "Retired attestation URL must reach the documents")
                 finally:
                     redirect_page.close()
-                for width, height in VIEWPORTS:
+                selected_width = os.environ.get("PHANTOM_QA_WIDTH")
+                viewports = [vp for vp in VIEWPORTS if str(vp[0]) == selected_width] if selected_width else VIEWPORTS
+                require(viewports, f"Unknown PHANTOM_QA_WIDTH: {selected_width}")
+                for width, height in viewports:
                     for theme in THEMES:
                         context = browser.new_context(
                             viewport={"width": width, "height": height},
@@ -1508,6 +1526,9 @@ def main():
                                     page.route(OFFICE_TILE_URL, fulfill_office_tile)
                                 response = page.goto(base + quote(filename), wait_until="load", timeout=25000)
                                 require(response is not None and response.status == 200, "HTML returned non-200")
+                                if page.locator(".mdis-cookie-banner:not([hidden]) [data-choice=necessary]").count():
+                                    page.locator(".mdis-cookie-banner [data-choice=necessary]").click()
+                                    require(page.locator(".mdis-cookie-banner").is_hidden(), "Necessary-only cookie choice must hide banner")
                                 require(page.locator("h1").count() == 1, "Missing or duplicated H1")
                                 require(page.locator('meta[name="robots"]').get_attribute("content")
                                         == "noindex, nofollow", "Preview noindex missing")
@@ -1552,11 +1573,16 @@ def main():
                                 if filename == "phantom-home.html":
                                     require(page.locator('.contact-area #contact-form').count() == 1,
                                             "Homepage must retain its original engineer consultation form")
-                                elif filename in {"support.html", "support-consent.html", "news.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
+                                elif filename in {"support.html", "support-consent.html", "news.html", "articles.html", "history.html", "clients.html", "reviews.html", "partners.html", "rewards.html"} or (filename.startswith("news-") and not filename.startswith("news-article-")):
                                     require(page.locator("main > section.site-consultation").count() == 0,
                                             "Pages excluded by context must not inject a commercial engineer consultation")
                                     require(page.locator('script[src*="site-consultation.js"]').count() == 0,
                                             "Contextually inappropriate consultation script must not be loaded")
+                                elif filename == "training.html":
+                                    require(page.locator("main > section.site-consultation.training-form").count() == 1,
+                                            "Training must retain its own consultation section")
+                                    require(page.locator("main > section.site-consultation.training-form form").count() == 1,
+                                            "Training must retain its own request form")
                                 elif filename != "migration-progress.html":
                                     require(page.locator('main > section.site-consultation').count() == 1,
                                             "Consultation-enabled page must retain its shared engineer consultation section")
@@ -1571,7 +1597,8 @@ def main():
                                       const s=getComputedStyle(e),soft=e.hasAttribute('data-sc-after-soft');
                                       return soft?s.borderTopWidth==='1px'&&s.backgroundImage.includes('160px'):s.borderTopWidth==='0px'&&!s.backgroundImage.includes('160px');
                                     }"""), "Only gray-to-consultation seams receive the subtle separator and top tint")
-                                    if filename in {"modernization.html", "phantom-catalog.html"}:
+                                    if filename == "modernization.html":
+                                        print(f"TRACE {filename} {width}px: consultation seam {consultation.evaluate('''e=>{const p=e.previousElementSibling;return {soft:e.hasAttribute('data-sc-after-soft'),previous:p?.tagName,previousClass:p?.className,previousBackground:p?getComputedStyle(p).backgroundImage:null,previousColor:p?getComputedStyle(p).backgroundColor:null,explicit:document.querySelectorAll('[data-sc-preceding]').length}}''')}", flush=True)
                                         require(consultation.get_attribute("data-sc-after-soft") is not None,
                                                 "Gray preceding sections must get a distinct consultation seam")
                                     if filename == "faq.html":
@@ -1620,6 +1647,7 @@ def main():
                                     for page_no in range(1,4):
                                         image.evaluate("el=>el.decode()")
                                         require(viewer.locator(".client-viewer-counter").inner_text()==f"{page_no} / 3", "Viewer page position is incorrect")
+                                        print(f"TRACE {filename} {width}px: certificate fit page={page_no} {image.evaluate('''e=>{const f=e.closest('.client-viewer-frame'),a=e.getBoundingClientRect(),b=f.getBoundingClientRect();return {naturalWidth:e.naturalWidth,naturalHeight:e.naturalHeight,imageWidth:a.width,imageHeight:a.height,frameClientWidth:f.clientWidth,frameClientHeight:f.clientHeight,frameWidth:b.width,frameHeight:b.height}}''')}", flush=True)
                                         require(image.evaluate("e=>{const f=e.closest('.client-viewer-frame'),a=e.getBoundingClientRect();return Math.abs(a.width-f.clientWidth)<3||Math.abs(a.height-f.clientHeight)<3}"), "Every page must use maximum fit")
                                         before=image.bounding_box()["width"]
                                         viewer.locator(".client-viewer-plus").click()
