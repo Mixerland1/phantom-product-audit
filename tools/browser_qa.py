@@ -211,18 +211,39 @@ def inspect_office_map(page, width: int):
     """Test approved map behavior, not live third-party routing or tile availability."""
     from urllib.parse import parse_qs
 
-    link = page.locator(".office-actions a")
-    require(link.count() == 1 and link.is_visible(), "Office route link missing")
-    destination = urlsplit(link.get_attribute("href"))
-    params = parse_qs(destination.query)
-    require(destination.scheme == "https" and destination.netloc == "yandex.ru"
-            and destination.path == "/maps/"
-            and params.get("rtext") == ["~55.763107,37.559358"]
-            and params.get("rtt") == ["auto"],
-            "Yandex route must lead to the approved office entrance coordinates")
-    require(link.get_attribute("target") == "_blank"
-            and {"noopener", "noreferrer"}.issubset(set(link.get_attribute("rel").split())),
-            "External route link must open safely in a new tab")
+    links = page.locator(".office-actions a")
+    require(links.count() == 2, "Both approved route links must exist")
+
+    def assert_guide(mode):
+        other = "auto" if mode == "walk" else "walk"
+        link = page.locator(f'.office-actions a[data-office-route="{mode}"]')
+        require(link.is_visible() and page.locator(f'.office-actions a[data-office-route="{other}"]').is_hidden(),
+                "Only the current external route action may be visible")
+        destination = urlsplit(link.get_attribute("href"))
+        params = parse_qs(destination.query)
+        expected = ("~55.763107,37.559358", "pd") if mode == "walk" else ("~55.763243,37.558176", "auto")
+        require(destination.scheme == "https" and destination.netloc == "yandex.ru"
+                and destination.path == "/maps/" and params.get("rtext") == [expected[0]]
+                and params.get("rtt") == [expected[1]], "Yandex route destination or mode changed")
+        require(link.get_attribute("target") == "_blank"
+                and {"noopener", "noreferrer"}.issubset(set(link.get_attribute("rel").split())),
+                "External route link must open safely in a new tab")
+        require(page.locator(f'.office-panel-copy [data-office-route="{mode}"]').is_visible()
+                and page.locator(f'.office-panel-copy [data-office-route="{other}"]').is_hidden(),
+                "Visitor directions must follow route mode")
+        image = page.locator(f'.office-entrance-media img[data-office-route="{mode}"]')
+        require(image.is_visible() and page.locator(f'.office-entrance-media img[data-office-route="{other}"]').is_hidden()
+                and image.evaluate("async e=>{try{await e.decode();return e.naturalWidth>0}catch{return false}}"),
+                "Mode-specific entrance visual missing")
+        require(page.locator(f'.office-meta [data-office-route="{mode}"]').is_visible()
+                and page.locator(f'.office-meta [data-office-route="{other}"]').is_hidden(),
+                "Visitor instructions must follow mode")
+
+    assert_guide("walk")
+    metro = page.locator('.office-copy-icon-metro')
+    require(metro.count() == 1 and metro.get_attribute("src") == "assets/logos/moscow-metro.svg"
+            and metro.evaluate("async e=>{try{await e.decode();return e.naturalWidth>0}catch{return false}}"),
+            "Approved local metro SVG must load without an external request")
 
     root = page.locator("#office-map .office-local-map")
     require(root.count() == 1, "Interactive office map missing")
@@ -250,8 +271,9 @@ def inspect_office_map(page, width: int):
     marker = root.locator(".office-map-marker")
     stairs = root.locator(".office-map-stairs")
     parking = root.locator(".office-map-parking")
-    walk = root.locator('button[data-mode="walk"]')
-    auto = root.locator('button[data-mode="auto"]')
+    walk = page.locator('#office .office-map-modes button[data-mode="walk"]')
+    auto = page.locator('#office .office-map-modes button[data-mode="auto"]')
+    barrier = root.locator(".office-map-barrier")
 
     def point(locator):
         return locator.evaluate("e => [parseFloat(e.style.left), parseFloat(e.style.top)]")
@@ -280,7 +302,8 @@ def inspect_office_map(page, width: int):
                 "Walking surface/tunnel route not drawn")
         require(near(last_point(surface), point(marker)), "Walking route does not end at office entrance")
         require(stairs.count() == 2 and all(s.is_visible() for s in stairs.all())
-                and parking.is_hidden(), "Walking waypoints incorrect")
+                and parking.is_hidden() and barrier.is_hidden(), "Walking waypoints incorrect")
+        assert_guide("walk")
         require(surface.evaluate("e=>getComputedStyle(e).stroke") == "rgb(23, 100, 183)",
                 "Walking route color incorrect")
 
@@ -297,11 +320,12 @@ def inspect_office_map(page, width: int):
     require(walk.locator('img[src="assets/icons/office-pedestrian.svg"]').count() == 1
             and auto.locator('img[src="assets/icons/office-car.svg"]').count() == 1,
             "Approved map mode icons missing")
-    size = 64 if width <= 600 else 70
-    for button in (walk, auto):
-        box = button.bounding_box()
-        require(box and abs(box["width"]-size)<.5 and abs(box["height"]-size)<.5,
-                "Map mode control size changed")
+    boxes = [control.bounding_box() for control in (walk, auto, page.locator(".office-actions a:visible"))]
+    size = 69 if width <= 600 else 78 if width <= 900 else 70
+    require(all(box and abs(box["height"]-size)<1 and box["width"] >= 44 for box in boxes)
+            and max(box["width"] for box in boxes)-min(box["width"] for box in boxes)<1
+            and max(box["y"] for box in boxes)-min(box["y"] for box in boxes)<1,
+            "Three approved route controls must share one equal-width, equal-height row")
 
     auto.click()
     require(root.get_attribute("data-mode") == "auto"
@@ -309,12 +333,24 @@ def inspect_office_map(page, width: int):
             and walk.get_attribute("aria-pressed") == "false", "Driving mode state incorrect")
     require(surface.get_attribute("d") != walk_path and route_length() > 0
             and not tunnel.get_attribute("d"), "Driving route did not replace walking route")
-    require(camera() == initial_camera, "Switching route moved or zoomed the map")
-    require(parking.is_visible() and all(s.is_hidden() for s in stairs.all()),
+    assert_guide("auto")
+    require(parking.is_visible() and barrier.is_visible() and all(s.is_hidden() for s in stairs.all()),
             "Driving waypoints incorrect")
-    end, pin = last_point(surface), point(marker)
-    midpoint = [(a+b)/2 for a,b in zip(end,pin)]
-    require(near(point(parking), midpoint, .3), "Parking waypoint is not between route end and entrance")
+    require(near(last_point(surface), point(barrier)), "Driving route must end at the approved barrier")
+    require(root.evaluate("""e=>{const b=e.querySelector('.office-map-route-over').getBBox();
+            return b.x>=-1 && b.y>=-1 && b.x+b.width<=e.clientWidth+1 && b.y+b.height<=e.clientHeight+1}"""),
+            "Driving route must refit inside map viewport")
+    # Parking remains at the independently approved geographic midpoint, not
+    # halfway between the new barrier and entrance (PR #344).
+    from math import log, tan, pi
+    def mercator_y(lat):
+        return log(tan(pi / 4 + lat * pi / 360))
+    gate, pin = point(barrier), point(marker)
+    parking_lat = (55.76338 + 55.763107) / 2
+    parking_lon = (37.55828 + 37.559358) / 2
+    expected = [pin[0] + (gate[0]-pin[0])*(parking_lon-37.559358)/(37.558176-37.559358),
+                pin[1] + (gate[1]-pin[1])*(mercator_y(parking_lat)-mercator_y(55.763107))/(mercator_y(55.763243)-mercator_y(55.763107))]
+    require(near(point(parking), expected, .3), "Parking waypoint geographic anchor changed")
     require(surface.evaluate("e=>getComputedStyle(e).stroke") == "rgb(227, 15, 45)",
             "Driving route color incorrect")
     walk.focus()
@@ -1039,11 +1075,12 @@ def inspect_nav(page, filename: str, width: int):
     if filename == "contacts.html":
         require(page.locator('.site-nav > a[href="contacts.html"][aria-current="page"]').count() == 1,
                 "Contacts current-page navigation state is missing")
-        require(page.locator('.hero-phone a[href="tel:+74957833379"]').count() == 0,
-                "Contact hero phone should be displayed as text, not trigger a call")
+        phone = page.locator('.hero-phone a.contact-phone-minimal[href="tel:+74957833379"]')
+        require(phone.count() == 1 and phone.is_visible(),
+                "Owner-approved click-to-call contact phone missing (PR #322)")
         require(page.locator('.hero-phone').count() == 1 and
-                "+7 (495) 783-33-79" in page.locator('.hero-phone').inner_text(),
-                "Plain telephone number missing from contact hero")
+                "+7 (495) 783-33-79" in " ".join(phone.inner_text().split()),
+                "Telephone number missing from contact hero")
         require(page.locator('.hero-actions a[href="mailto:support@mdis.ru"]').count() == 1,
                 "Support email CTA missing from contact hero")
         require(page.locator('.hero-actions a[href="mailto:sales@mdis.ru"]').count() == 1,
@@ -1064,10 +1101,8 @@ def inspect_nav(page, filename: str, width: int):
         require("123022" in page.locator('main address').inner_text(),
                 "Contact address must use verified index 123022")
         inspect_office_map(page, width)
-        require(page.locator('.dept-list > li').count() == 3,
-                "Development, production and quality direct extensions missing")
-        require("783-33-79" in page.locator('#departments .section-lead').inner_text(),
-                "Departments lack main telephone number")
+        require(page.locator('main #departments, main .dept-list').count() == 0,
+                "Removed internal extensions must not reappear (PR #326)")
         if width > 600:
             boxes = [page.locator('.contact-card').nth(i).bounding_box() for i in range(2)]
             require(boxes[0] is not None and boxes[1] is not None,
@@ -1552,10 +1587,16 @@ def main():
                                 if filename != "migration-progress.html":
                                     inspect_mobile_footer_logos(page, width)
                                 inspect_active_underline_hover(page, filename, width)
-                                if filename in ("news.html", "articles.html", "contacts.html"):
-                                    expected_asset = ("news-hero-original-20261117.webp"
-                                                      if filename in ("news.html", "articles.html")
-                                                      else "contacts-hero-original-20261117.webp")
+                                if filename == "contacts.html":
+                                    scene = page.locator("main > .hero .contacts-hero-scene")
+                                    require(scene.count() == 1 and scene.locator("svg").count() == 1
+                                            and scene.locator(".contact-wave-node").count() == 290
+                                            and scene.locator(".contact-flow-core").count() == 3,
+                                            "Approved vector contact hero (PRs #318–323) missing")
+                                    require(scene.get_attribute("data-active") is None,
+                                            "Contact hero motion must pause under reduced-motion")
+                                if filename in ("news.html", "articles.html"):
+                                    expected_asset = "news-hero-original-20261117.webp"
                                     hero_bg = page.locator("main > .hero").evaluate(
                                         "(el) => getComputedStyle(el).backgroundImage")
                                     require(expected_asset in hero_bg,
