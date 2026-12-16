@@ -224,6 +224,25 @@ html[data-theme=dark] #channels .contact-card h3.contact-corner{background:#263b
 .office-map-barrier{position:absolute;z-index:34;transform:translate(-50%,-100%);display:flex;align-items:center;gap:4px;padding:4px 6px;background:#fff;color:#344151;border:1px solid #e30f2d;border-radius:5px;font:700 11px/1.2 Arial,sans-serif;white-space:nowrap;box-shadow:0 2px 4px #0003;pointer-events:none}
 .office-map-barrier svg{width:24px;height:20px;flex:none}
 .office-local-map[data-mode="walk"] .office-map-barrier{display:none}
+
+/* Unified address + map surface: one outline, no nested card borders. */
+#office .office-layout{gap:0;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:var(--paper);grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);align-items:stretch}
+#office .office-panel{min-height:320px;padding:20px 22px 20px 26px;border:0;border-radius:0;background:transparent;gap:12px}
+#office .map-frame{height:320px;min-height:320px;border:0;border-radius:0}
+html body #office-map.map-frame,html body #office-map .office-local-map{clip-path:inset(0)!important}
+#office .office-panel-top{gap:12px;align-items:flex-start}
+#office .office-map-modes{flex:0 0 174px;max-width:174px;gap:8px}
+#office .office-map-modes-title{font-size:13px}
+#office .office-map-modes button{min-height:72px;gap:9px;padding:5px 8px;font-size:14px;border:1px solid #c5d8e9;border-radius:9px;background:#f3f8fc}
+#office .office-map-modes img{width:58px;height:58px}
+#office .office-map-modes button[aria-pressed="true"]{border:2px solid #3985c2;background:#e7f2fb;box-shadow:0 0 0 1px #c4e0f4 inset}
+#office .office-map-modes button:hover{border-color:#3985c2}
+#office .office-map-modes button:focus-visible{outline:3px solid #3985c2;outline-offset:2px}
+html[data-theme=dark] #office .office-map-modes button{background:#24394e;border-color:#4a6c89;color:#ecf3fb}
+html[data-theme=dark] #office .office-map-modes button[aria-pressed="true"]{background:#234965;border-color:#79b9eb;box-shadow:0 0 0 1px #315e80 inset}
+@media(max-width:900px){#office .office-layout{grid-template-columns:minmax(0,1fr)}#office .office-panel{min-height:0;padding:22px 24px}#office .map-frame{height:300px;min-height:300px}}
+@media(max-width:600px){#office .office-panel{padding:18px 16px}#office .office-panel-top{gap:10px}#office .office-map-modes{flex:0 0 138px;max-width:138px}#office .office-map-modes button{min-height:60px;gap:5px;padding:4px;font-size:12px}#office .office-map-modes img{width:46px;height:46px}#office .map-frame{height:280px;min-height:280px}}
+@media(max-width:390px){#office .office-panel-top{flex-wrap:wrap}#office .office-map-modes{flex:1 1 100%;max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#office .office-map-modes-title{grid-column:1/-1}#office .office-map-modes button{justify-content:center}}
 </style>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
 </head>
