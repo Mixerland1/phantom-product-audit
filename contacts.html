@@ -77,7 +77,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .office-map-route-under{stroke:rgba(255,255,255,.98);stroke-width:9.5}
 .office-map-route-over{stroke:#1764b7;stroke-width:5.5;stroke-dasharray:10 7}
 .office-map-route-tunnel-under{stroke:rgba(255,255,255,.7);stroke-width:6}
-.office-map-route-tunnel{stroke:rgba(23,100,183,.58);stroke-width:3;stroke-dasharray:5 8}
+.office-map-route-tunnel{stroke:#c5223b;stroke-width:4;stroke-dasharray:7 6}
 .office-local-map[data-mode="auto"] .office-map-route-over{stroke:#e30f2d}
 .office-map-start{position:absolute;z-index:34;width:13px;height:13px;transform:translate(-50%,-50%);border:3px solid #fff;border-radius:50%;background:#1764b7;box-shadow:0 2px 8px #0004;pointer-events:none}
 .office-local-map[data-mode="auto"] .office-map-start{background:#e30f2d}
@@ -285,22 +285,13 @@ html[data-theme="dark"] .contact-motion-2{--flow-color:#f3a5ca}
     </div>
   </div>
 </section>
-<section class="section" id="departments">
-  <div class="wrap">
-    <div class="section-head"><p class="eyebrow">Другие подразделения</p><h2>Внутренние номера</h2><p class="section-lead">Связаться с&nbsp;подразделениями можно через многоканальный телефон МДИС +7 (495) 783-33-79.</p></div>
-    <ul class="dept-list">
-      <li><strong>Отдел разработки</strong><span>Добавочный 228</span></li>
-      <li><strong>Отдел производства</strong><span>Добавочный 102</span></li>
-      <li><strong>Служба контроля качества</strong><span>Добавочный 225</span></li>
-    </ul>
-  </div>
-</section>
+
 </main>
 <footer class="footer"></footer>
 <script src="assets/footer-next.js?v=20261209-company-order"></script>
 <script src="assets/cookie-consent.js?v=20261216-consent-v4"></script>
 <script src="assets/site-header.js?v=20261209-company-order"></script>
-<script src="assets/office-map.js?v=20261215-privacy-gate"></script>
+<script src="assets/office-map.js?v=20261216-tunnel-route"></script>
 <script src="assets/site-consultation.js?v=20261214-seam-v2"></script>
 <script>
 (()=>{const layer=document.querySelector('.contacts-hero-scene'),svg=layer.querySelector('svg'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let visible=false;function sync(){const active=visible&&!document.hidden&&!reduced.matches;layer.toggleAttribute('data-active',active);if(typeof svg.pauseAnimations==='function'){if(active)svg.unpauseAnimations();else svg.pauseAnimations();}}if(typeof IntersectionObserver==='function'){new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync()}).observe(layer);}else{visible=true;}document.addEventListener('visibilitychange',sync);if(reduced.addEventListener)reduced.addEventListener('change',sync);else reduced.addListener(sync);sync();})();
