@@ -53,7 +53,7 @@
     if(!dialog.open)dialog.showModal();
   }
   window.MDISPrivacy=Object.freeze({allowed,open});
-  const style=document.createElement('link');style.rel='stylesheet';style.href='assets/cookie-consent.css?v=20261216-consent-v4';document.head.append(style);
+  const style=document.createElement('link');style.rel='stylesheet';style.href='assets/cookie-consent.css?v=20261216-consent-v5';document.head.append(style);
   function init(){
     banner=document.createElement('section');banner.className='mdis-cookie-banner';banner.hidden=true;
     banner.setAttribute('aria-label','Управление cookie');
