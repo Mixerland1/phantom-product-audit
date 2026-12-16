@@ -78,6 +78,16 @@
   const barrierMarker = root.querySelector('.office-map-barrier');
   const modeButtons = Array.from(root.querySelectorAll('[data-mode]'));
   let routeMode = 'walk';
+  const routeGuide = Array.from(document.querySelectorAll('[data-office-route]'));
+
+  function syncRouteGuide() {
+    routeGuide.forEach(function (element) {
+      element.hidden = element.dataset.officeRoute !== routeMode;
+    });
+    root.setAttribute('aria-label', routeMode === 'auto'
+      ? 'Карта: въезд к шлагбауму со Звенигородского шоссе'
+      : 'Карта: вход в здание МДИС со стороны Звенигородского шоссе');
+  }
 
   function drawRoute() {
     const points = routes[routeMode];
@@ -177,6 +187,7 @@
     if (next === routeMode) return;
     routeMode = next;
     root.dataset.mode = routeMode;
+    syncRouteGuide();
     modeButtons.forEach(function (button) {
       button.setAttribute('aria-pressed', String(button.dataset.mode === routeMode));
     });
@@ -184,6 +195,7 @@
     initialFitPending = true;
     draw();
   }
+  syncRouteGuide();
   modeButtons.forEach(function (button) {
     button.addEventListener('click', function () { selectRoute(button.dataset.mode); });
   });
