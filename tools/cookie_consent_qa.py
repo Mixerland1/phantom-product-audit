@@ -149,7 +149,9 @@ def viewport_case(browser, base, width, theme):
         expect(banner).to_be_visible()
         check(page.locator("html").get_attribute("data-theme") == theme, "Theme mismatch")
         geometry(page, width)
-        check(banner.evaluate("e=>getComputedStyle(e).position") not in ("fixed","absolute"), "Banner overlays content")
+        check(banner.evaluate("e=>getComputedStyle(e).position") == "fixed", "Consent card is not floating")
+        rect = banner.bounding_box()
+        check(rect["x"] >= 10 and rect["width"] <= 440 and 0 <= 900 - rect["y"] - rect["height"] <= 32, "Consent card not in lower-left corner")
         for selector in ("[data-choice=all]", "[data-choice=necessary]", ".mdis-cookie-gear"):
             button = banner.locator(selector)
             expect(button).to_be_visible()
@@ -332,3 +334,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
