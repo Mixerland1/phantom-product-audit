@@ -16,6 +16,11 @@
 .timeline-item{scroll-margin-top:calc(var(--site-header-height,64px) + 115px)}
 @media(max-width:560px){.history-hero-copy .epoch-links{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px}.history-hero-copy .epoch-links a:last-child{grid-column:1/-1}.section.era{padding:36px 0}.timeline-content>p{font-size:15px}.timeline-content{padding:16px}.timeline-year{padding:0}}
 
+
+/* Compact history intro; keep shared artwork and navigation. */
+main > .hero.hero--history{height:auto;min-height:0;padding:48px 0}
+.history-hero-copy .epoch-links{margin-top:22px}
+@media(max-width:560px){main > .hero.hero--history{padding:30px 0}.history-hero-copy .epoch-links{margin-top:18px}}
 /* Local dark-mode contrast: keep the shared components unchanged. */
 html[data-theme=dark] .demo{color:var(--accent-text)}
 </style>
