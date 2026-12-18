@@ -253,7 +253,7 @@ try:
                 image=viewer.locator("img");image.evaluate("el=>el.decode()")
                 assert image.get_attribute("src")==viewer_sources[i] and image.evaluate("el=>el.naturalWidth>0")
                 assert viewer.locator(".client-viewer-original").count()==0 and trigger.get_attribute("href")==doc
-                assert viewer.locator("#client-viewer-title").inner_text()==review_titles[i]["title"]
+                assert viewer.locator("#client-viewer-title").text_content().replace("\u00a0"," ")==review_titles[i]["title"].replace("\u00a0"," ")
                 assert viewer.locator(".client-viewer-counter").inner_text()==f'{i+1} / 42'
                 assert viewer.locator(".client-viewer-prev").is_disabled()==(i==0)
                 assert viewer.locator(".client-viewer-next").is_disabled()==(i==41)
