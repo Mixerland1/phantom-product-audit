@@ -32,6 +32,16 @@ main > .hero.support-art-hero:is(.hero--company-section,.hero--history) .hero-su
 @media(max-width:900px){main > .hero.support-art-hero:is(.hero--company-section,.hero--history){min-height:0!important;padding-block:36px!important}.hero--company-section .company-hero-copy,.hero--company-section .hero-grid{display:block;padding-inline-end:0}.hero--company-section .company-period-nav{margin-top:20px}}
 @media(max-width:560px){main > .hero.support-art-hero:is(.hero--company-section,.hero--history){padding-block:30px!important}}
 
+
+main > .hero.hero--company-section .company-hero-copy .lead{color:var(--ink);max-width:760px}
+main > .hero.hero--company-section .support-art-motion::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(247,251,255,.78),rgba(247,251,255,.55) 48%,transparent 82%);pointer-events:none}
+html[data-theme=dark] main > .hero.hero--company-section .support-art-motion::after{background:linear-gradient(90deg,rgba(10,22,38,.85),rgba(10,22,38,.55) 48%,transparent 82%)}
+main > .hero.hero--company-section .company-jumps a{background:rgba(255,255,255,.78);color:var(--ink);font-weight:650;min-height:38px;padding:6px 12px}
+html[data-theme=dark] main > .hero.hero--company-section .company-jumps a{background:rgba(16,32,49,.82)}
+main > .hero.hero--company-section .company-jumps a:is(:hover,:focus-visible){color:var(--red);background:var(--paper)}
+@media(min-width:901px){main > .hero.hero--company-section .company-jumps{grid-row:1/4;align-self:center}}
+main > .company-intro{padding-block:32px 12px}
+main > .company-intro + #geography{padding-top:24px}
 </style>
 <script>(function(){try{var t=localStorage.getItem('mdis-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;else if(window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}})();</script>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
@@ -58,13 +68,14 @@ html[data-theme=dark] .hero--company-section :is(.company-jumps,.document-index)
 <section class="hero hero--company-section support-art-hero" data-art="certificates"><div class="support-art-motion" aria-hidden="true"></div><div class="wrap"><div class="company-hero-copy">
 <h1>ООО «МДИС»</h1>
 <p class="hero-subtitle">Системы записи переговоров «Фантом»</p>
-<p class="lead">МДИС – ведущий российский разработчик и&nbsp;производитель современных систем и&nbsp;программных продуктов для&nbsp;регистрации, обработки и&nbsp;хранения данных, передаваемых по&nbsp;линиям связи. Компания работает на&nbsp;рынке специального оборудования с&nbsp;1995&nbsp;года.</p>
-<p class="lead">Оборудование «Фантом» поддерживает аналоговую, цифровую и&nbsp;IP-телефонию, DECT и&nbsp;поток E1.</p>
-<span class="company-anchor" id="competencies" aria-hidden="true"></span><span class="company-anchor" id="production" aria-hidden="true"></span>
-<p class="lead">Продуктовая линейка включает аппаратные и&nbsp;программные решения для&nbsp;записи телефонных и&nbsp;диспетчерских переговоров, в&nbsp;том числе селективной записи.</p>
+<p class="lead">Ведущий российский разработчик и&nbsp;производитель современных систем и&nbsp;программных продуктов для&nbsp;регистрации, обработки и&nbsp;хранения данных, передаваемых по&nbsp;линиям связи. На&nbsp;рынке специального оборудования с&nbsp;1995&nbsp;года.</p>
+
 <nav class="company-jumps" aria-label="Содержание страницы"><a href="#geography">География</a><a href="#mission">Миссия</a><a href="#approach">Подход</a><a href="#principles">Принципы</a></nav>
 </div></div></section>
 
+<section class="company-section company-section--white company-intro"><div class="wrap"><p class="company-copy">Оборудование «Фантом» поддерживает аналоговую, цифровую и&nbsp;IP-телефонию, DECT и&nbsp;поток E1.</p>
+<span class="company-anchor" id="competencies" aria-hidden="true"></span><span class="company-anchor" id="production" aria-hidden="true"></span>
+<p class="company-copy">Продуктовая линейка включает аппаратные и&nbsp;программные решения для&nbsp;записи телефонных и&nbsp;диспетчерских переговоров, в&nbsp;том числе селективной записи.</p></div></section>
 <section class="company-section company-section--white" id="geography"><div class="wrap">
 <span class="company-anchor" id="industries" aria-hidden="true"></span>
 <h2>География</h2>
