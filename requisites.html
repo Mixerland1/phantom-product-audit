@@ -16,16 +16,6 @@
 main[data-documentation-template="phantom4"] #documents article.document-file-card{background:rgba(255,255,255,.80);border-color:rgba(191,218,239,.86)}
 html[data-theme="dark"] main[data-documentation-template="phantom4"] #documents article.document-file-card{background:rgba(27,45,64,.80);border-color:rgba(98,125,151,.56)}
 main[data-documentation-template="phantom4"] #documents article.document-file-card:is(:hover,:focus-within){border-color:var(--support-accent,#c8102e)}
-/* Both downloads are the main hero content; preserve the corporate desktop rhythm. */
-main[data-documentation-template="phantom4"] > .hero.support-art-hero #documents{margin-top:32px;scroll-margin-top:calc(var(--site-header-height,64px) + 18px)}
-@media(min-width:901px){main[data-documentation-template="phantom4"] > .hero.support-art-hero{height:var(--hero-stage-height,632px);min-height:0}}
-@media(max-width:900px){main[data-documentation-template="phantom4"] > .hero.support-art-hero{height:auto;min-height:0;padding-block:32px!important}}
-@media(max-width:700px){main[data-documentation-template="phantom4"] > .hero.support-art-hero{padding-block:24px!important}main[data-documentation-template="phantom4"] > .hero.support-art-hero #documents{margin-top:20px}}
-</style>
-<link rel="stylesheet" href="assets/document-file-cards.css?v=20261209-brochure-versions">
-<link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
-<link rel="stylesheet" href="assets/support-section-hero.css?v=20261213-track-continuous">
-<style>
 main > .hero.hero--company-section{height:auto;min-height:340px;padding-block:44px!important;display:grid;align-items:center}
 .hero--company-section .support-art-motion{background-position:center bottom}
 .hero--company-section :is(.company-jumps,.document-index){display:grid;grid-template-columns:1fr;gap:8px;margin:0}
@@ -40,15 +30,25 @@ html[data-theme=dark] .hero--company-section :is(.company-jumps,.document-index)
 }
 @media(max-width:900px){.hero--company-section :is(.company-jumps,.document-index){grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px}}
 @media(max-width:560px){main > .hero.hero--company-section{min-height:0;padding-block:30px!important}}
+
+/* Corporate first-screen rhythm: compact, content-safe, identical across Company pages. */
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history){box-sizing:border-box;height:auto!important;min-height:340px!important;padding-block:44px!important;display:grid;align-items:center}
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history) > .wrap{width:min(calc(100% - 48px),1180px);margin-inline:auto}
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history) h1{font-size:clamp(35px,4.2vw,52px);line-height:1.08;letter-spacing:-.045em;font-weight:750}
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history) .hero-subtitle{font-size:clamp(20px,2vw,26px);line-height:1.3}
+@media(max-width:900px){main > .hero.support-art-hero:is(.hero--company-section,.hero--history){min-height:0!important;padding-block:36px!important}.hero--company-section .company-hero-copy,.hero--company-section .hero-grid{display:block;padding-inline-end:0}.hero--company-section .company-period-nav{margin-top:20px}}
+@media(max-width:560px){main > .hero.support-art-hero:is(.hero--company-section,.hero--history){padding-block:30px!important}}
+main > #documents.section{padding-block:44px} @media(max-width:560px){main > #documents.section{padding-block:30px}}
 </style></head>
 <body>
 <header class="header"><div class="wrap header-in"><a class="brand" href="phantom-home.html">Phantom</a></div></header>
 <main data-search-scope="materials" data-documentation-template="phantom4">
 <section class="hero hero--company-section support-art-hero" data-art="certificates"><div class="support-art-motion" aria-hidden="true"></div><div class="wrap"><h1>Реквизиты</h1><p class="hero-subtitle">Учётные карточки ООО «МДИС» и ООО «МД Информационные Системы» для&nbsp;оформления договоров, счетов и&nbsp;закупочной документации.</p>
-<section id="documents" aria-labelledby="requisites-documents-title"><h2 id="requisites-documents-title" class="requisites-visually-hidden">Документы для скачивания</h2><div class="doc-grid">
+</div></section>
+<section class="section" id="documents" aria-labelledby="requisites-documents-title"><div class="wrap"><h2 id="requisites-documents-title" class="requisites-visually-hidden">Документы для скачивания</h2><div class="doc-grid">
 <article class="doc-card document-file-card document-file-card--single"><svg class="document-file-icon document-file-icon--pdf" viewBox="0 0 64 80" width="64" height="80" role="img" aria-label="PDF"><path class="document-file-paper" d="M8 3H39L56 20V72Q56 77 51 77H13Q8 77 8 72Z" stroke="currentColor" stroke-width="1.5"/><path d="M39 3V20H56" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18 29H44M18 36H40M18 43H35" stroke="currentColor" stroke-width="2" opacity=".58" stroke-linecap="round"/><rect x="3" y="51" width="58" height="18" rx="3" fill="currentColor"/><text x="32" y="64" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">PDF</text></svg><div class="document-file-content"><h3>ООО «МДИС»</h3><div class="document-file-footer"><span class="document-file-size">368&nbsp;КБ</span><a class="open-link document-file-action" href="assets/requisites/mdis-ooo-mdis.pdf" download="Реквизиты_ООО_МДИС.pdf" type="application/pdf" aria-label="Скачать реквизиты ООО «МДИС» в PDF">Скачать <span aria-hidden="true">↓</span></a></div></div></article>
 <article class="doc-card document-file-card document-file-card--single"><svg class="document-file-icon document-file-icon--pdf" viewBox="0 0 64 80" width="64" height="80" role="img" aria-label="PDF"><path class="document-file-paper" d="M8 3H39L56 20V72Q56 77 51 77H13Q8 77 8 72Z" stroke="currentColor" stroke-width="1.5"/><path d="M39 3V20H56" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18 29H44M18 36H40M18 43H35" stroke="currentColor" stroke-width="2" opacity=".58" stroke-linecap="round"/><rect x="3" y="51" width="58" height="18" rx="3" fill="currentColor"/><text x="32" y="64" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">PDF</text></svg><div class="document-file-content"><h3>ООО «МД Информационные Системы»</h3><div class="document-file-footer"><span class="document-file-size">248&nbsp;КБ</span><a class="open-link document-file-action" href="assets/requisites/mdis-information-systems.pdf" download="Реквизиты_ООО_МД_Информационные_Системы.pdf" type="application/pdf" aria-label="Скачать реквизиты ООО «МД Информационные Системы» в PDF">Скачать <span aria-hidden="true">↓</span></a></div></div></article>
-</div></section></div></section>
+</div></div></section>
 <span id="which" class="legacy-anchor" aria-hidden="true"></span><span id="request" class="legacy-anchor" aria-hidden="true"></span>
 </main>
 <footer class="footer"><div class="wrap footer-in"><a href="mailto:sales@mdis.ru">sales@mdis.ru</a></div></footer>
