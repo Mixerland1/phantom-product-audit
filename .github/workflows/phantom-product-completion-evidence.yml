@@ -36,3 +36,44 @@ jobs:
           name: product-${{ matrix.page }}
           path: qa-product/
           retention-days: 14
+
+  lazy-and-reload-proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c8edca3d9c971f95e49ce0019e570f82f624e48c
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+      - run: python -m pip install playwright==1.57.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Verify actual lazy footer decode and final logo state after theme reload
+        run: |
+          python -m http.server 8765 >/tmp/server.log 2>&1 &
+          python - <<'PY'
+          import time
+          from playwright.sync_api import sync_playwright
+          pages = "phantom-pc-2 phantom-ultra phantom-boards phantom-cross phantom-active phantom-monitoring phantom-asr stantsiya-zapisi aviaton pultex phantom-micro phantom-pro-level-5 phantom-pro-level-6".split()
+          time.sleep(1)
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              for width in [375,768,1024,1440]:
+                  for theme in ["light","dark"]:
+                      for name in pages:
+                          c=b.new_context(viewport={"width":width,"height":900})
+                          page=c.new_page()
+                          c.route("**/*",lambda route: route.continue_() if route.request.url.startswith("http://127.0.0.1:8765/") else route.abort())
+                          page.add_init_script("localStorage.setItem('phantom-theme','" + theme + "')")
+                          page.goto("http://127.0.0.1:8765/"+name+".html",wait_until="load")
+                          for attempt in range(2):
+                              footer=page.locator(".footer-map img")
+                              footer.scroll_into_view_if_needed()
+                              page.wait_for_function("() => {const x=document.querySelector('.footer-map img');return x && x.complete && x.naturalWidth>0}")
+                              page.evaluate("() => Promise.all([...document.images].filter(i=>i.src.includes('/logos/') && i.getBoundingClientRect().width>0).map(i=>i.decode()))")
+                              if attempt==0:
+                                  page.reload(wait_until="load")
+                          print("LAZY_MAP_AND_LOGOS_PASS",name,width,theme,flush=True)
+                          c.close()
+              b.close()
+          PY
