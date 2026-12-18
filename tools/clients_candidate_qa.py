@@ -126,7 +126,7 @@ try:
                 logo.scroll_into_view_if_needed();logo.evaluate("el=>el.decode()")
                 assert logo.evaluate("el=>el.naturalWidth>0") and logo.get_attribute("src")==l["display"]
                 assert card.locator(".client-logo + h3").count()==1
-                assert card.locator("h3").inner_text()==revision[c["number"]-1].get("displayName",revision[c["number"]-1]["currentName"])
+                assert card.locator("h3").text_content().replace("\u00a0"," ")==revision[c["number"]-1].get("displayName",revision[c["number"]-1]["currentName"]).replace("\u00a0"," ")
                 assert card.locator(".client-logo").evaluate("el=>getComputedStyle(el).backgroundColor==='rgb(255, 255, 255)'")
                 tile=card.locator(".client-tile")
                 if s["website"]:
@@ -149,7 +149,9 @@ try:
             assert not any(re.search(r'(?iu)(?:^|[\s«„(])(?:и|в|с|к|о|у|а|об|во|со|ко|на|по|за|из|от|до|без|для|при|под|над|про|вне) ',t) for t in visible_titles),visible_titles
             assert all(not t.endswith('.') for t in visible_titles)
             actual_titles=page.locator(".review-card").evaluate_all("""es=>es.map(e=>({id:e.id,title:e.querySelector("h3").textContent,path:e.querySelector("a").getAttribute("href"),label:e.querySelector("a").getAttribute("aria-label"),alt:e.querySelector("img").alt}))""")
-            assert actual_titles==[{"id":c["id"],"title":c["title"],"path":c["path"],"label":"Открыть письмо – "+c["title"],"alt":"Письмо – "+c["title"]} for c in review_titles]
+            # The exact title words must match; a non-breaking space is typographic only.
+            for item in actual_titles:item["title"]=item["title"].replace("\u00a0"," ")
+            assert actual_titles==[{"id":c["id"],"title":c["title"].replace("\u00a0"," "),"path":c["path"],"label":"Открыть письмо – "+c["title"],"alt":"Письмо – "+c["title"]} for c in review_titles]
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+2")
             viewer=page.locator(".client-viewer")
             assert viewer.locator("img").count()==0
