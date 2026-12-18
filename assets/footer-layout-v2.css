@@ -106,3 +106,17 @@ html body :is(.context-nav a,.product-parent-link,.product-next-link):is(:hover,
 html body :is(.solutions-switcher-control,.product-carousel-control):is(:hover,:focus-visible){border-color:var(--logo-accent)!important;background:var(--logo-accent)!important;color:var(--paper)!important;box-shadow:0 0 0 3px var(--logo-accent-ring)!important}
 html body main.catalog :is(a.product-image,a.board-photo):is(:hover,:focus-visible,:active){border-color:var(--logo-accent)!important;box-shadow:0 0 0 3px var(--logo-accent-ring)}
 html body main.catalog :is(a.product-image,a.board-photo):focus-visible{outline:2px solid var(--logo-accent)!important;outline-offset:3px}
+
+/* Inline editorial links — shared standard; opt in via .prose-link only. */
+html body a.prose-link{
+  color:#28629e;
+  font-weight:400;
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  text-underline-offset:3px;
+  text-decoration-color:currentColor;
+}
+html[data-theme="dark"] body a.prose-link{color:#9acbff}
+html body a.prose-link:hover{color:var(--red,#bd1934)}
+html[data-theme="dark"] body a.prose-link:hover{color:#ff92a3}
+html body a.prose-link:focus-visible{outline:2px solid var(--logo-accent);outline-offset:3px}
