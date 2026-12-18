@@ -1,0 +1,26 @@
+name: Phantom sync package preflight
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '*.html'
+      - 'assets/**'
+      - '**/*.md'
+      - 'tools/install_phantom_sync.ps1'
+      - 'tools/test_phantom_sync_installer.py'
+      - '.github/workflows/phantom-sync-preflight.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sync-package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/test_phantom_sync_installer.py

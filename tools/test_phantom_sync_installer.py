@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Offline regression for the Windows installer payload and history media delivery."""
+"""Offline regression for the Windows installer payload and complete public asset delivery."""
 import base64
 import gzip
 import hashlib
 import json
 import re
 import tempfile
+import subprocess
 from pathlib import Path
 from unittest.mock import patch
 
@@ -17,7 +18,7 @@ payload = gzip.decompress(base64.b64decode(re.sub(r"\s", "", compressed)))
 assert hashlib.sha256(payload).hexdigest() == expected
 ns = {"__name__": "phantom_sync_test"}
 exec(compile(payload, "phantom_sync.py", "exec"), ns)
-assert ns["SCRIPT_VERSION"] == "1.1.0"
+assert ns["SCRIPT_VERSION"] == "1.2.0"
 
 manifest = json.loads((ROOT / "assets/history-audio/manifest.json").read_text())
 tracks = [f"assets/history-audio/{track['file']}" for track in manifest["tracks"]]
@@ -27,9 +28,41 @@ assert set(re.findall(r'<audio\b[^>]*\bsrc="([^"]+)"', html)) == set(tracks)
 assert all(ns["is_site"](name) and (ROOT / name).is_file() for name in tracks)
 assert not ns["is_site"]("tools/hidden.mp3")
 
+# Validate the entire tracked checkout with the actual embedded loader and
+# actual preflight, not just a synthetic audio fixture. No network calls.
+tracked = subprocess.check_output(["git", "-C", str(ROOT), "ls-files", "-z"]).decode("utf-8").split("\0")
+tree = [{"path": name, "type": "blob", "size": (ROOT / name).stat().st_size}
+        for name in tracked if name and (ROOT / name).is_file()]
+def mock_fetch(url):
+    if "/branches/" in url:
+        return {"commit": {"sha": "offline-test"}}
+    return {"truncated": False, "tree": tree}
+with patch.dict(ns, {"fetch_json": mock_fetch}):
+    _, full_site, full_docs = ns["load_tree"]()
+ns["validate_web_content"](full_site, {name: ROOT / name for name in full_site})
+support = sorted(name for name in full_site if ns["is_support_download"](name))
+assert len(support) >= 21
+assert all(any(name.endswith(ext) for name in support) for ext in (".rar", ".zip", ".doc", ".docx"))
+assert "assets/support/support-phantom-2/ac503ee2bb08cfee9be9795d499e50fe.rar" in support
+assert not ns["is_site"]("assets/private.zip")
+assert not ns["is_site"]("tools/private.docx")
+assert not ns["is_site"]("assets/support/unsafe.exe")
+assert set(tracks).issubset(full_site)
+# The size exception is restricted to downloads; otherwise preserve the prior cap.
+oversize = {"path": "assets/private.png", "type": "blob", "size": 26 * 1024 * 1024}
+with patch.dict(ns, {"fetch_json": lambda url: {"commit": {"sha": "offline-test"}} if "/branches/" in url else {"truncated": False, "tree": tree + [oversize]}}):
+    try:
+        ns["load_tree"]()
+    except RuntimeError as error:
+        assert oversize["path"] in str(error)
+    else:
+        raise AssertionError("Oversize non-support file must fail")
+print(f"FULL_SYNC_PREFLIGHT PASS: {len(full_site)} site files, {len(full_docs)} docs, {len(support)} support downloads")
+
+
 with tempfile.TemporaryDirectory() as tmp:
     root = Path(tmp)
-    names = ["history.html", "assets/history-audio.js", "assets/history-audio/manifest.json", *tracks]
+    names = ["history.html", "assets/history-audio.js", "assets/history-audio/manifest.json", *tracks, *support]
     for name in names:
         path = root / name
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -50,6 +83,13 @@ with tempfile.TemporaryDirectory() as tmp:
             assert "1995.mp3" in str(error)
         else:
             raise AssertionError("An invalid MP3 HTTP checksum must prevent success")
+    with patch.dict(ns, {"get_http": lambda url: b"wrong" if url.endswith(".rar") else get_http(url)}):
+        try:
+            ns["verify_http"](site, root)
+        except RuntimeError as error:
+            assert ".rar" in str(error)
+        else:
+            raise AssertionError("An invalid archive HTTP checksum must prevent success")
     page = root / "history.html"
     page.write_text('<!doctype html><html><meta name="robots" content="noindex, nofollow"><h1>History</h1><audio src="assets/history-audio/1995.mp3"></audio></html>', encoding="utf-8")
     try:
@@ -59,4 +99,4 @@ with tempfile.TemporaryDirectory() as tmp:
     else:
         raise AssertionError("Missing MP3 must fail preflight")
 
-print("PHANTOM_SYNC_INSTALLER PASS: 15 selected MP3s, HTTP hash checks, missing/corrupt audio rejection")
+print("PHANTOM_SYNC_INSTALLER PASS: 15 selected MP3s, HTTP hash checks, missing/corrupt audio and archive rejection")
