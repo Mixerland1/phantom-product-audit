@@ -22,6 +22,18 @@ main > .hero.hero--history{height:auto;min-height:0;padding-block:44px!important
 .history-hero-copy .epoch-links{margin-top:22px}
 @media(max-width:560px){main > .hero.hero--history{padding-block:30px!important}.history-hero-copy .epoch-links{margin-top:18px}}
 main > .hero.hero--history .support-art-motion{background-position:center bottom}
+/* History periods: translucent right-hand navigation. */
+.history-hero-copy .epoch-links a{background:rgba(255,255,255,.38);border-color:rgba(255,255,255,.65)}
+html[data-theme=dark] .history-hero-copy .epoch-links a{background:rgba(16,32,49,.48);border-color:rgba(160,190,220,.45)}
+.history-hero-copy .epoch-links a:hover,.history-hero-copy .epoch-links a:focus-visible{background:var(--paper)}
+@media(min-width:901px){
+.history-hero-copy{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,240px);column-gap:clamp(32px,8vw,120px);align-content:center;align-items:center}
+.history-hero-copy h1{grid-column:1;grid-row:1;align-self:end}
+.history-hero-copy .hero-subtitle{grid-column:1;grid-row:2;align-self:start}
+.history-hero-copy .epoch-links{grid-column:2;grid-row:1/3;grid-template-columns:1fr;gap:8px;margin:0}
+.history-hero-copy .epoch-links a{min-height:44px;padding:8px 12px}
+}
+
 /* Local dark-mode contrast: keep the shared components unchanged. */
 html[data-theme=dark] .demo{color:var(--accent-text)}
 </style>
