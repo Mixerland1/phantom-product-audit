@@ -1,5 +1,9 @@
 (()=>{
   const header=document.querySelector('.header');
+  // Remove the retired review banner from all pages using the shared header.
+  for (const banner of document.querySelectorAll('.demo, .demo-bar')) {
+    if (banner.textContent.replace(/\s+/g,' ').trim()==='Версия для согласования') banner.remove();
+  }
   if(!header)return;
 
   // The user-selected theme must survive navigation and a full page reload.
