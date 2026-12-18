@@ -50,6 +50,13 @@ main.requisites-page #documents .document-file-content{flex:1;min-width:0}
 main.requisites-page #documents .document-file-footer{display:flex;align-items:center;flex-wrap:wrap;gap:12px;color:var(--muted)}
 main.requisites-page #documents .document-file-action{margin:0}
 @media(max-width:700px){main.requisites-page #documents .doc-grid{grid-template-columns:1fr}main.requisites-page #documents article.document-file-card{padding:20px;gap:16px}}
+
+main.requisites-page > .hero.support-art-hero{position:relative!important;isolation:isolate;overflow:hidden;height:auto!important;min-height:340px!important}
+main.requisites-page > .hero > .support-art-motion{position:absolute!important;inset:0!important;z-index:0;pointer-events:none;overflow:hidden;background:linear-gradient(90deg,rgba(251,253,255,.82),rgba(243,249,255,.12)),url("assets/backgrounds/support-certificates-hero.webp?v=20261206-motion2") center bottom / cover no-repeat}
+main.requisites-page > .hero > .support-art-motion svg{display:none!important}
+main.requisites-page > .hero > .wrap{position:relative!important;z-index:1!important}
+html[data-theme=dark] main.requisites-page > .hero > .support-art-motion{background:linear-gradient(90deg,rgba(10,22,38,.96),rgba(18,38,57,.48)),url("assets/backgrounds/support-certificates-hero.webp?v=20261206-motion2") center bottom / cover no-repeat}
+@media(max-width:900px){main.requisites-page > .hero.support-art-hero{min-height:0!important}}
 </style></head>
 <body>
 <header class="header"><div class="wrap header-in"><a class="brand" href="phantom-home.html">Phantom</a></div></header>
@@ -67,6 +74,6 @@ main.requisites-page #documents .document-file-action{margin:0}
 <script src="assets/cookie-consent.js?v=20261216-consent-v4"></script>
 <script src="assets/site-header.js?v=20261209-company-order"></script>
 <script src="assets/site-consultation.js?v=20261214-seam-v2"></script>
-<script src="assets/support-section-hero.js?v=20261218-company-bottom"></script>
+
 </body>
 </html>
