@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 06ba107ba29c6266e38fd9fcac56754740b6057f
+          ref: 38bda0b2e31ad139cf095d2a7e725d4f5f5c7cbd
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -29,7 +29,7 @@ jobs:
       - run: npm install --prefix "$RUNNER_TEMP/phantom-audit-deps" --no-audit --no-fund --ignore-scripts axe-core@4.10.3
       - run: node tools/build_site_search_index.mjs --check
       - name: Capture four widths and both themes of exact candidate
-        run: python tools/page_audit_evidence.py --page ${{ matrix.page }}.html --expected-sha 06ba107ba29c6266e38fd9fcac56754740b6057f --profile full --engines chromium --out qa-product --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
+        run: python tools/page_audit_evidence.py --page ${{ matrix.page }}.html --expected-sha 38bda0b2e31ad139cf095d2a7e725d4f5f5c7cbd --profile full --engines chromium --out qa-product --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
