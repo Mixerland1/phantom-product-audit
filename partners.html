@@ -60,6 +60,15 @@ main .review-catalog .review-section-head h2.section-heading{margin:0;text-align
 @media(min-width:651px) and (max-width:1080px){#technology .review-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px;--review-height:min(660px,calc((100cqw - 26px)/2/.75),calc(100svh - 160px))}#technology .review-card:last-child{left:calc(50% + 13px)}}
 @media(max-width:650px){#technology .review-grid{grid-template-columns:minmax(0,1fr);--review-height:min(760px,calc(100cqw/.75))}}
 .partner-documents .review-letter:focus-visible{outline:2px solid var(--logo-accent);outline-offset:4px}
+
+/* Corporate first-screen rhythm: compact, content-safe, identical across Company pages. */
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history){box-sizing:border-box;height:auto!important;min-height:340px!important;padding-block:44px!important;display:grid;align-items:center}
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history) > .wrap{width:min(calc(100% - 48px),1180px);margin-inline:auto}
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history) h1{font-size:clamp(35px,4.2vw,52px);line-height:1.08;letter-spacing:-.045em;font-weight:750}
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history) .hero-subtitle{font-size:clamp(20px,2vw,26px);line-height:1.3}
+@media(max-width:900px){main > .hero.support-art-hero:is(.hero--company-section,.hero--history){min-height:0!important;padding-block:36px!important}.hero--company-section .company-hero-copy,.hero--company-section .hero-grid{display:block;padding-inline-end:0}.hero--company-section .company-period-nav{margin-top:20px}}
+@media(max-width:560px){main > .hero.support-art-hero:is(.hero--company-section,.hero--history){padding-block:30px!important}}
+
 </style>
 <script>(function(){try{var t=localStorage.getItem('mdis-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}})();</script>
 
