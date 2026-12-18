@@ -70,6 +70,15 @@ main>.hero.support-art-hero h1::after{width:54px;height:4px;margin:17px 0 0;bord
 .client-viewer{--accent-text:var(--logo-accent,#357cc4)}
 @media(min-width:1081px){#diplomas .review-card:nth-child(n+4){left:calc(50% + 15px)}}
 @media(min-width:651px) and (max-width:1080px){#diplomas .review-card:last-child{left:calc(50% + 13px)}}
+
+/* Corporate first-screen rhythm: compact, content-safe, identical across Company pages. */
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history){box-sizing:border-box;height:auto!important;min-height:340px!important;padding-block:44px!important;display:grid;align-items:center}
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history) > .wrap{width:min(calc(100% - 48px),1180px);margin-inline:auto}
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history) h1{font-size:clamp(35px,4.2vw,52px);line-height:1.08;letter-spacing:-.045em;font-weight:750}
+main > .hero.support-art-hero:is(.hero--company-section,.hero--history) .hero-subtitle{font-size:clamp(20px,2vw,26px);line-height:1.3}
+@media(max-width:900px){main > .hero.support-art-hero:is(.hero--company-section,.hero--history){min-height:0!important;padding-block:36px!important}.hero--company-section .company-hero-copy,.hero--company-section .hero-grid{display:block;padding-inline-end:0}.hero--company-section .company-period-nav{margin-top:20px}}
+@media(max-width:560px){main > .hero.support-art-hero:is(.hero--company-section,.hero--history){padding-block:30px!important}}
+
 </style>
 <script>(function(){try{var t=localStorage.getItem('mdis-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}})();</script>
 <link rel="stylesheet" href="assets/support-section-hero.css?v=20261213-track-continuous">
