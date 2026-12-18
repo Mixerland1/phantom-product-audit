@@ -3,6 +3,9 @@
 import base64
 import gzip
 import hashlib
+import http.server
+import socket
+import threading
 import json
 import re
 import tempfile
@@ -18,7 +21,7 @@ payload = gzip.decompress(base64.b64decode(re.sub(r"\s", "", compressed)))
 assert hashlib.sha256(payload).hexdigest() == expected
 ns = {"__name__": "phantom_sync_test"}
 exec(compile(payload, "phantom_sync.py", "exec"), ns)
-assert ns["SCRIPT_VERSION"] == "1.2.0"
+assert ns["SCRIPT_VERSION"] == "1.2.1"
 
 manifest = json.loads((ROOT / "assets/history-audio/manifest.json").read_text())
 tracks = [f"assets/history-audio/{track['file']}" for track in manifest["tracks"]]
@@ -100,3 +103,56 @@ with tempfile.TemporaryDirectory() as tmp:
         raise AssertionError("Missing MP3 must fail preflight")
 
 print("PHANTOM_SYNC_INSTALLER PASS: 15 selected MP3s, HTTP hash checks, missing/corrupt audio and archive rejection")
+
+# Exercise actual HTTP framing and connection resets on loopback, without external network.
+requests = {}
+body = b'{"complete": true}'
+class BrokenResponse(http.server.BaseHTTPRequestHandler):
+    def log_message(self, *_):
+        pass
+
+    def do_GET(self):
+        count = requests.get(self.path, 0) + 1
+        requests[self.path] = count
+        if self.path == "/missing":
+            self.send_error(404)
+            return
+        if self.path == "/unavailable" and count == 1:
+            self.send_error(503)
+            return
+        self.send_response(200)
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        if self.path == "/always-truncated" or count == 1 and self.path != "/unavailable":
+            self.wfile.write(body[:3])
+            self.wfile.flush()
+            self.connection.shutdown(socket.SHUT_WR)
+        else:
+            self.wfile.write(body)
+
+server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), BrokenResponse)
+thread = threading.Thread(target=server.serve_forever, daemon=True)
+thread.start()
+base = f"http://127.0.0.1:{server.server_port}"
+logs = []
+try:
+    with patch.dict(ns, {"log": logs.append}), patch("time.sleep"):
+        assert ns["fetch_json"](base + "/json") == {"complete": True}
+        assert ns["fetch_bytes"](base + "/asset") == body
+        assert ns["get_http"](base + "/preview") == body
+        assert ns["fetch_bytes"](base + "/unavailable") == body
+        for path, attempts in (("/always-truncated", 5), ("/missing", 1)):
+            try:
+                ns["fetch_bytes"](base + path)
+            except RuntimeError as error:
+                assert path in str(error)
+            else:
+                raise AssertionError("Failed HTTP must not return success")
+            assert requests[path] == attempts
+    assert all(requests[path] == 2 for path in ("/json", "/asset", "/preview", "/unavailable"))
+    assert any("HTTP RETRY" in line and "/asset" in line for line in logs)
+finally:
+    server.shutdown()
+    server.server_close()
+    thread.join()
+print("HTTP_RETRY PASS: real truncated responses, JSON/raw/preview recovery, 503 recovery, 5-attempt exhaustion, immediate 404")
