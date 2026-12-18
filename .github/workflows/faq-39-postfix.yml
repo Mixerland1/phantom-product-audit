@@ -1,0 +1,166 @@
+name: FAQ №39 post-fix independent audit (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/faq-39-postfix.yml'
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 8b427da4d26a20e90c62b9c5391f018ba9003bca
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+          npm install --prefix "$RUNNER_TEMP/phantom-audit-deps" --no-audit --no-fund --ignore-scripts axe-core@4.10.3
+      - run: python tools/page_audit_evidence.py --page faq.html --expected-sha "8b427da4d26a20e90c62b9c5391f018ba9003bca" --out qa-page-evidence --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: faq-39-postfix-evidence
+          path: qa-page-evidence/
+          retention-days: 14
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 8b427da4d26a20e90c62b9c5391f018ba9003bca
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --prefix "$RUNNER_TEMP/phantom-lighthouse" --ignore-scripts --no-audit --no-fund lighthouse@13.6.0
+      - run: python tools/page_audit_lighthouse.py --page faq.html --request-file .github/phantom-page-audit-request.json --expected-sha "8b427da4d26a20e90c62b9c5391f018ba9003bca" --out qa-lighthouse --lighthouse "$RUNNER_TEMP/phantom-lighthouse/node_modules/.bin/lighthouse"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: faq-39-postfix-lighthouse
+          path: qa-lighthouse/
+          retention-days: 14
+  recheck:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 8b427da4d26a20e90c62b9c5391f018ba9003bca
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+          from functools import partial
+          from threading import Thread
+          from urllib.parse import urlsplit
+          import json,subprocess,re
+          from playwright.sync_api import sync_playwright
+          ROOT=Path.cwd()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="8b427da4d26a20e90c62b9c5391f018ba9003bca"
+          OUT=ROOT/"qa-faq-targeted";OUT.mkdir(exist_ok=True)
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*args):pass
+          server=ThreadingHTTPServer(("127.0.0.1",0),partial(Quiet,directory=str(ROOT)))
+          Thread(target=server.serve_forever,daemon=True).start()
+          base=f"http://127.0.0.1:{server.server_port}/"
+          ids=re.findall(r'<details class="faq-item" id="([^"]+)"',(ROOT/"faq.html").read_text())
+          assert len(ids)==len(set(ids))==40
+          records=[]
+          def save():
+              (OUT/"report.json").write_text(json.dumps({"checkout":"8b427da4d26a20e90c62b9c5391f018ba9003bca","cases":records},ensure_ascii=False,indent=2))
+          def restrict(ctx):
+              ctx.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base) and r.request.method in ("GET","HEAD") else r.abort())
+          def state(page):
+              return page.evaluate("""() => {let e=document.activeElement;let r=e.getBoundingClientRect();let s=getComputedStyle(e);let nav=document.querySelector('.support-context-switcher');let h=document.querySelector('.site-header');let top=Math.max(nav?.getBoundingClientRect().bottom||0,h?.getBoundingClientRect().bottom||0);let x=r.left+r.width/2,y=r.top+r.height/2;let hit=document.elementFromPoint(x,y);return {tag:e.tagName,id:e.closest('details.faq-item')?.id||null,focusVisible:e.matches(':focus-visible'),outline:s.outlineStyle,outlineWidth:s.outlineWidth,outlineColor:s.outlineColor,top:r.top,bottom:r.bottom,navBottom:top,centerHit:!!hit&&(hit===e||e.contains(hit)),viewportHeight:innerHeight}}""")
+          try:
+              with sync_playwright() as pw:
+                  for engine in ("chromium","firefox","webkit"):
+                      browser=getattr(pw,engine).launch()
+                      for width in (375,1440):
+                          for theme in ("light","dark"):
+                              viewport={"width":width,"height":812 if width==375 else 900}
+                              case={"engine":engine,"version":browser.version,"width":width,"theme":theme,"keys":[],"map":{},"pageerrors":[]}
+                              records.append(case)
+                              ctx=browser.new_context(viewport=viewport,color_scheme=theme,reduced_motion="reduce")
+                              restrict(ctx)
+                              page=ctx.new_page()
+                              page.on("pageerror",lambda e:case["pageerrors"].append(str(e)))
+                              page.goto(base+"faq.html",wait_until="load")
+                              seen=set()
+                              # Real Tab traversal, no programmatic focus and no preceding pointer click.
+                              for _ in range(250):
+                                  page.keyboard.press("Tab")
+                                  g=state(page)
+                                  if g["tag"]!="SUMMARY" or g["id"] not in ids or g["id"] in seen:continue
+                                  q=page.locator("#"+g["id"])
+                                  seen.add(g["id"])
+                                  e={"id":g["id"],"initial":g}
+                                  try:
+                                      assert not q.evaluate("e=>e.open")
+                                      page.keyboard.press("Space");assert q.evaluate("e=>e.open")
+                                      page.keyboard.press("Enter");assert not q.evaluate("e=>e.open")
+                                      e["after"]=state(page)
+                                      e["ok"]=g["focusVisible"] and g["outline"]!="none" and g["outlineWidth"]!="0px" and g["centerHit"] and g["top"]>=g["navBottom"]-2 and g["bottom"]<=g["viewportHeight"]+1 and e["after"]["focusVisible"]
+                                      if g["id"] in (ids[0],ids[18],ids[-1]) or not e["ok"]:
+                                          if g["id"] in (ids[0],ids[18],ids[-1]):
+                                              page.keyboard.press("Space")
+                                          page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-{g['id']}.png"))
+                                          if q.evaluate("e=>e.open"):page.keyboard.press("Space")
+                                  except Exception as exc:e.update(ok=False,error=str(exc)[:1000])
+                                  case["keys"].append(e)
+                                  if len(seen)==40:break
+                              ctx.close()
+                              # Fresh context, no historical navigation or racing decode on an unrequested lazy image.
+                              ctx=browser.new_context(viewport=viewport,color_scheme=theme,reduced_motion="reduce")
+                              restrict(ctx);page=ctx.new_page()
+                              requests=[];errors=[]
+                              page.on("requestfailed",lambda r:requests.append({"event":"failed","url":r.url,"failure":r.failure}) if "map2." in r.url else None)
+                              page.on("response",lambda r:requests.append({"event":"response","url":r.url,"status":r.status}) if "map2." in r.url else None)
+                              page.on("pageerror",lambda e:errors.append(str(e)))
+                              try:
+                                  page.goto(base+"faq.html",wait_until="load")
+                                  img=page.locator(".footer-map>img")
+                                  assert img.get_attribute("loading")=="lazy"
+                                  img.scroll_into_view_if_needed()
+                                  page.wait_for_function("""() => {let i=document.querySelector('.footer-map>img');return i?.complete&&i.naturalWidth===2980&&i.naturalHeight===1440}""",timeout=12000)
+                                  case["map"]["natural"]=img.evaluate("e=>[e.naturalWidth,e.naturalHeight]")
+                                  case["map"]["decoded"]=img.evaluate("async e=>{await e.decode();return true}")
+                                  page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-footer.png"))
+                                  case["map"]["ok"]=True
+                              except Exception as exc:case["map"].update(ok=False,error=str(exc)[:1000])
+                              case["map"]["requests"]=requests;case["map"]["pageerrors"]=errors
+                              ctx.close()
+                              case["ok"]=len(seen)==40 and all(x["ok"] for x in case["keys"]) and case["map"]["ok"] and not case["pageerrors"]
+                              save();print("FAQ_RECHECK",engine,width,theme,len(seen),sum(x["ok"] for x in case["keys"]),case["map"]["ok"],flush=True)
+                      browser.close()
+          finally:server.shutdown()
+          print("RECHECK_SUMMARY",json.dumps({"cases":len(records),"passed_cases":sum(x["ok"] for x in records),"keys":sum(len(x["keys"]) for x in records),"passed_keys":sum(e["ok"] for x in records for e in x["keys"]),"maps":sum(x["map"]["ok"] for x in records)}))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: faq-targeted-recheck
+          path: qa-faq-targeted/
+          retention-days: 14
