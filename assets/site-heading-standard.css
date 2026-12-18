@@ -1,0 +1,30 @@
+/* Site headings: visual reference company.html, 19.12.2026.
+   Keep semantic headings and existing links; only major section headings get the centred divider. */
+html{--mdis-heading-ink:#122036;--mdis-page-heading-ink:#203b58;--mdis-subtitle-ink:#38668c;--mdis-heading-line:#dbe2ed}
+html[data-theme="dark"]{--mdis-heading-ink:#f4f7fb;--mdis-page-heading-ink:#f4f7fb;--mdis-subtitle-ink:#b7c6d6;--mdis-heading-line:#344258}
+html body main h1{font-family:Inter,Arial,sans-serif!important;font-size:clamp(35px,4.2vw,52px)!important;font-weight:750!important;line-height:1.08!important;letter-spacing:-.045em!important;color:var(--mdis-page-heading-ink)!important;overflow-wrap:anywhere;min-inline-size:0}
+html body main h1::after{content:""!important;display:block!important;width:54px!important;height:4px!important;margin:19px 0 17px!important;border-radius:99px!important;background:#e30f2d!important}
+main h1 + .accent-rule{display:none!important}
+html body main > .hero .hero-subtitle{font-family:Inter,Arial,sans-serif!important;font-size:clamp(20px,2vw,26px)!important;line-height:1.3!important;letter-spacing:-.013em!important;font-weight:500!important;color:var(--mdis-subtitle-ink)!important}
+html body main :is(h2.mdis-section-title,h2.mdis-section-title-existing,h2.mdis-prose-heading){font-family:Inter,Arial,sans-serif!important;font-size:clamp(25px,3.15vw,39px)!important;font-weight:750!important;line-height:1.19!important;letter-spacing:-.035em!important;color:var(--mdis-heading-ink)!important;overflow-wrap:anywhere}
+html body main h2.mdis-section-title{display:flex!important;align-items:center;justify-content:center;gap:clamp(16px,3vw,36px);text-align:center!important;max-width:none!important;min-width:0;width:100%;margin:0 0 32px}
+main h2.mdis-section-title::before,main h2.mdis-section-title::after{content:""!important;display:block!important;flex:1 1 36px;min-width:0;width:auto!important;height:1px!important;background:var(--mdis-heading-line)!important;margin:0!important;border-radius:0!important}
+main h2.mdis-section-title > .mdis-heading-label{display:block;flex:0 1 auto;min-width:0;max-width:760px;text-wrap:balance;overflow-wrap:anywhere}
+main h2.mdis-section-title > .mdis-heading-label::after,main h2.mdis-section-title-existing::after{content:""!important;display:block!important;width:44px!important;height:3px!important;margin:14px auto 0!important;border-radius:4px!important;background:#e30f2d!important}
+main .review-section-head:has(>h2.mdis-section-title-existing){display:flex;align-items:center;justify-content:center;gap:clamp(16px,3vw,36px);margin:0 0 32px;text-align:center}
+main .review-section-head:has(>h2.mdis-section-title-existing)::before,main .review-section-head:has(>h2.mdis-section-title-existing)::after{content:"";flex:1 1 36px;height:1px;background:var(--mdis-heading-line)}
+main h2.mdis-section-title-existing{flex:0 1 auto;min-width:0;max-width:760px;margin:0!important;text-align:center;text-wrap:balance}
+main :is(.section-head,.section-header,.section-heading,.era-head):has(>h2.mdis-section-title){max-width:none}
+main :is(.section-head,.section-header,.section-heading,.era-head)>h2.mdis-section-title{margin-bottom:0}
+main :is(.section-head,.section-header,.section-heading,.era-head):has(>h2.mdis-section-title)>p:not(.eyebrow){max-width:900px}
+main h2.mdis-local-heading{font-weight:750;overflow-wrap:anywhere}
+main :is(.company-subhead,.publication-copy>h3,.policy-section>h3,.legal-section>h3){font-size:19px;font-weight:700;line-height:1.35}
+@media(max-width:560px){
+ html body main h1::after{width:44px!important;margin:16px 0 15px!important}
+ html body main :is(h2.mdis-section-title,h2.mdis-section-title-existing,h2.mdis-prose-heading){font-size:25px!important}
+ html body main h2.mdis-section-title{gap:12px;margin-bottom:24px}
+ main :is(.section-head,.section-header,.section-heading,.era-head)>h2.mdis-section-title{margin-bottom:0}
+ main h2.mdis-section-title::before,main h2.mdis-section-title::after{flex-basis:10px}
+ main .review-section-head:has(>h2.mdis-section-title-existing){gap:12px;margin-bottom:24px}
+ main .review-section-head:has(>h2.mdis-section-title-existing)::before,main .review-section-head:has(>h2.mdis-section-title-existing)::after{flex-basis:10px}
+}
