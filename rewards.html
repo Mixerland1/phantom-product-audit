@@ -73,11 +73,26 @@ main>.hero.support-art-hero h1::after{width:54px;height:4px;margin:17px 0 0;bord
 </style>
 <script>(function(){try{var t=localStorage.getItem('mdis-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}})();</script>
 <link rel="stylesheet" href="assets/support-section-hero.css?v=20261213-track-continuous">
-</head>
+<style>
+main > .hero.hero--company-section{height:auto;min-height:340px;padding-block:44px!important;display:grid;align-items:center}
+.hero--company-section .support-art-motion{background-position:center bottom}
+.hero--company-section :is(.company-jumps,.document-index){display:grid;grid-template-columns:1fr;gap:8px;margin:0}
+.hero--company-section :is(.company-jumps,.document-index) a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 12px;border:1px solid rgba(255,255,255,.65);border-radius:9px;background:rgba(255,255,255,.50);color:var(--accent-text,var(--red));font-size:14px;font-weight:750;line-height:1.3;text-decoration:none}
+html[data-theme=dark] .hero--company-section :is(.company-jumps,.document-index) a{background:rgba(16,32,49,.48);border-color:rgba(160,190,220,.45)}
+.hero--company-section :is(.company-jumps,.document-index) a:hover,.hero--company-section :is(.company-jumps,.document-index) a:focus-visible{background:var(--paper);text-decoration:underline}
+@media(min-width:901px){
+.hero--company-section .company-hero-copy{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,220px);column-gap:clamp(32px,5vw,80px);padding-inline-end:clamp(48px,6vw,80px)}
+.hero--company-section .company-hero-copy > :not(nav){grid-column:1}
+.hero--company-section .company-jumps{grid-column:2;grid-row:1/7;align-self:center}
+.hero--company-section .hero-grid{grid-template-columns:minmax(0,1fr) minmax(220px,280px);gap:clamp(32px,5vw,80px);padding-inline-end:clamp(48px,6vw,80px)}
+}
+@media(max-width:900px){.hero--company-section :is(.company-jumps,.document-index){grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px}}
+@media(max-width:560px){main > .hero.hero--company-section{min-height:0;padding-block:30px!important}}
+</style></head>
 <body>
 <header class="header"><div class="wrap header-in"><a class="brand" href="phantom-home.html">Фантом</a></div></header>
 <main>
-<section class="hero support-art-hero" data-art="certificates"><div class="support-art-motion" aria-hidden="true"></div><div class="wrap"><h1>Награды</h1></div></section>
+<section class="hero hero--company-section support-art-hero" data-art="certificates"><div class="support-art-motion" aria-hidden="true"></div><div class="wrap"><h1>Награды</h1></div></section>
 <section class="section section--white review-catalog" id="diplomas"><div class="wrap"><div class="review-section-head"><h2 class="section-heading">Дипломы</h2></div><div class="review-grid"><article class="review-card" id="diploma-1" aria-labelledby="diploma-title-1"><div class="review-caption"><h3 id="diploma-title-1">Информационные технологии</h3></div><a class="review-letter" data-viewer-src="assets/certificates/gallery/pages/diplomas-02-01-trim-v2.webp" href="assets/awards/award-2002-information-technology.pdf" type="application/pdf" aria-label="Открыть — Информационные технологии"><img src="assets/certificates/gallery/pages/diplomas-02-01-trim-v2.webp" alt="Информационные технологии" width="1040" height="1490" loading="lazy" decoding="async"></a></article>
 <article class="review-card" id="diploma-2" aria-labelledby="diploma-title-2"><div class="review-caption"><h3 id="diploma-title-2">Связь на&nbsp;море и&nbsp;реке</h3></div><a class="review-letter" data-viewer-src="assets/certificates/gallery/pages/diplomas-01-01-trim-v2.webp" href="assets/awards/award-2004-sea-and-river.pdf" type="application/pdf" aria-label="Открыть — Связь на море и реке"><img src="assets/certificates/gallery/pages/diplomas-01-01-trim-v2.webp" alt="Связь на море и реке" width="1130" height="1675" loading="lazy" decoding="async"></a></article>
 <article class="review-card" id="diploma-3" aria-labelledby="diploma-title-3"><div class="review-caption"><h3 id="diploma-title-3">ЕВРААС</h3></div><a class="review-letter" data-viewer-src="assets/certificates/gallery/pages/diplomas-05-01-trim-v2.webp" href="assets/awards/award-2008-euraas.pdf" type="application/pdf" aria-label="Открыть — ЕВРААС"><img src="assets/certificates/gallery/pages/diplomas-05-01-trim-v2.webp" alt="ЕВРААС" width="1067" height="1543" loading="lazy" decoding="async"></a></article>
@@ -90,7 +105,7 @@ main>.hero.support-art-hero h1::after{width:54px;height:4px;margin:17px 0 0;bord
 <script src="assets/cookie-consent.js?v=20261216-consent-v4"></script>
 <script src="assets/site-header.js?v=20261209-company-order"></script>
 
-<script src="assets/support-section-hero.js?v=20261213-track-centered"></script>
+<script src="assets/support-section-hero.js?v=20261218-company-bottom"></script>
 <script src="assets/clients-viewer.js?v=20261213-centered-stage-v2" defer></script>
 <script src="assets/reviews-row-zoom.js?v=20261213-elastic-v3" defer></script>
 </body></html>

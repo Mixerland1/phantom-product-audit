@@ -27,11 +27,26 @@ html[data-theme=dark]{--ink:#f4f7fb;--muted:#b5c0cf;--canvas:#101928;--paper:#18
 <script>(function(){try{var t=localStorage.getItem('mdis-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;else if(window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}})();</script>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
 <link rel="stylesheet" href="assets/support-section-hero.css?v=20261213-track-continuous">
-</head>
+<style>
+main > .hero.hero--company-section{height:auto;min-height:340px;padding-block:44px!important;display:grid;align-items:center}
+.hero--company-section .support-art-motion{background-position:center bottom}
+.hero--company-section :is(.company-jumps,.document-index){display:grid;grid-template-columns:1fr;gap:8px;margin:0}
+.hero--company-section :is(.company-jumps,.document-index) a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 12px;border:1px solid rgba(255,255,255,.65);border-radius:9px;background:rgba(255,255,255,.50);color:var(--accent-text,var(--red));font-size:14px;font-weight:750;line-height:1.3;text-decoration:none}
+html[data-theme=dark] .hero--company-section :is(.company-jumps,.document-index) a{background:rgba(16,32,49,.48);border-color:rgba(160,190,220,.45)}
+.hero--company-section :is(.company-jumps,.document-index) a:hover,.hero--company-section :is(.company-jumps,.document-index) a:focus-visible{background:var(--paper);text-decoration:underline}
+@media(min-width:901px){
+.hero--company-section .company-hero-copy{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,220px);column-gap:clamp(32px,5vw,80px);padding-inline-end:clamp(48px,6vw,80px)}
+.hero--company-section .company-hero-copy > :not(nav){grid-column:1}
+.hero--company-section .company-jumps{grid-column:2;grid-row:1/7;align-self:center}
+.hero--company-section .hero-grid{grid-template-columns:minmax(0,1fr) minmax(220px,280px);gap:clamp(32px,5vw,80px);padding-inline-end:clamp(48px,6vw,80px)}
+}
+@media(max-width:900px){.hero--company-section :is(.company-jumps,.document-index){grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px}}
+@media(max-width:560px){main > .hero.hero--company-section{min-height:0;padding-block:30px!important}}
+</style></head>
 <body>
 <header class="header"><div class="wrap header-in"><a class="brand" href="phantom-home.html">Фантом</a></div></header>
 <main>
-<section class="hero support-art-hero" data-art="certificates"><div class="support-art-motion" aria-hidden="true"></div><div class="wrap"><div class="company-hero-copy">
+<section class="hero hero--company-section support-art-hero" data-art="certificates"><div class="support-art-motion" aria-hidden="true"></div><div class="wrap"><div class="company-hero-copy">
 <h1>ООО «МДИС»</h1>
 <p class="hero-subtitle">Системы записи переговоров «Фантом»</p>
 <p class="lead">МДИС – ведущий российский разработчик и&nbsp;производитель современных систем и&nbsp;программных продуктов для&nbsp;регистрации, обработки и&nbsp;хранения данных, передаваемых по&nbsp;линиям связи. Компания работает на&nbsp;рынке специального оборудования с&nbsp;1995&nbsp;года.</p>
@@ -99,7 +114,7 @@ html[data-theme=dark]{--ink:#f4f7fb;--muted:#b5c0cf;--canvas:#101928;--paper:#18
 <script src="assets/cookie-consent.js?v=20261216-consent-v4"></script>
 <script src="assets/site-header.js?v=20261209-company-order"></script>
 <script src="assets/site-consultation.js?v=20261214-seam-v2"></script>
-<script src="assets/support-section-hero.js?v=20261213-track-centered"></script>
+<script src="assets/support-section-hero.js?v=20261218-company-bottom"></script>
 <script src="assets/company-geography-data.js?v=20261209-ru"></script>
 <script src="assets/company-geography-map.js?v=20261209-ru-vector"></script>
 </body></html>
