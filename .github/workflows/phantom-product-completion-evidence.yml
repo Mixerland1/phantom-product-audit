@@ -64,9 +64,10 @@ jobs:
                           c=b.new_context(viewport={"width":width,"height":900})
                           page=c.new_page()
                           c.route("**/*",lambda route: route.continue_() if route.request.url.startswith("http://127.0.0.1:8765/") else route.abort())
-                          page.add_init_script("localStorage.setItem('phantom-theme','" + theme + "')")
+                          page.add_init_script("localStorage.setItem('mdis-theme','" + theme + "')")
                           page.goto("http://127.0.0.1:8765/"+name+".html",wait_until="load")
                           for attempt in range(2):
+                              assert page.locator('html').get_attribute('data-theme') == theme
                               footer=page.locator(".footer-map img")
                               footer.scroll_into_view_if_needed()
                               page.wait_for_function("() => {const x=document.querySelector('.footer-map img');return x && x.complete && x.naturalWidth>0}")
