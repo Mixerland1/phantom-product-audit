@@ -1,0 +1,265 @@
+name: FAQ №39 specific audit supplement (draft only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/faq-39-supplement.yml'
+permissions:
+  contents: read
+jobs:
+  faq-interactions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ceab61d73400f4a363fcfb6defb7c06ba12a1c39
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium firefox webkit
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+          from functools import partial
+          from threading import Thread
+          import json,subprocess
+          from playwright.sync_api import sync_playwright
+          ROOT=Path.cwd()
+          assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()=="ceab61d73400f4a363fcfb6defb7c06ba12a1c39"
+          OUT=ROOT/"qa-faq-specific";OUT.mkdir(exist_ok=True)
+          class Quiet(SimpleHTTPRequestHandler):
+              def log_message(self,*args):pass
+          server=ThreadingHTTPServer(("127.0.0.1",0),partial(Quiet,directory=str(ROOT)))
+          Thread(target=server.serve_forever,daemon=True).start()
+          base=f"http://127.0.0.1:{server.server_port}/"
+          items=[i for i in json.loads((ROOT/"assets/support/search-index.json").read_text())["items"] if i["kind"]=="faq"]
+          ids=[i["href"].split("#")[1] for i in items]
+          assert len(ids)==len(set(ids))==39
+          records=[]
+          def save():
+              (OUT/"report.json").write_text(json.dumps({"checkout":"ceab61d73400f4a363fcfb6defb7c06ba12a1c39","cases":records},ensure_ascii=False,indent=2))
+          try:
+              with sync_playwright() as pw:
+                  for engine in ("chromium","firefox","webkit"):
+                      browser=getattr(pw,engine).launch()
+                      for width in (375,1440):
+                          for theme in ("light","dark"):
+                              case={"engine":engine,"version":browser.version,"width":width,"theme":theme,"events":[],"pageerrors":[]}
+                              records.append(case)
+                              ctx=browser.new_context(viewport={"width":width,"height":812 if width==375 else 900},color_scheme=theme,reduced_motion="reduce")
+                              ctx.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base) and r.request.method in ("GET","HEAD") else r.abort())
+                              page=ctx.new_page()
+                              page.on("pageerror",lambda e:case["pageerrors"].append(str(e)))
+                              def record(name,fn):
+                                  try:case["events"].append({"name":name,"ok":True,"evidence":fn()})
+                                  except Exception as e:case["events"].append({"name":name,"ok":False,"error":str(e)[:800]})
+                              def geometry(target):
+                                  return target.evaluate("""e=>{const r=e.getBoundingClientRect();const n=document.querySelector('.support-context-switcher');const h=document.querySelector('.site-header');return {top:r.top,bottom:r.bottom,navBottom:Math.max(n?.getBoundingClientRect().bottom||0,h?.getBoundingClientRect().bottom||0),height:innerHeight,width:document.documentElement.scrollWidth,focused:document.activeElement===e,focusVisible:e.matches(':focus-visible')}}""")
+                              def click_key(id):
+                                  q=page.locator("#"+id);s=q.locator("summary")
+                                  assert not q.evaluate("e=>e.open")
+                                  s.click();assert q.evaluate("e=>e.open")
+                                  assert q.locator(".faq-answer").is_visible()
+                                  s.focus();s.press("Space");assert not q.evaluate("e=>e.open")
+                                  s.press("Enter");assert q.evaluate("e=>e.open")
+                                  g=geometry(s);assert g["focused"] and g["focusVisible"],g
+                                  if id in (ids[0],ids[18],ids[-1]):
+                                      page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-{id}-open.png"))
+                                  s.press("Space");assert not q.evaluate("e=>e.open")
+                                  return g
+                              def deep(id):
+                                  page.goto(base+"faq.html#"+id,wait_until="domcontentloaded")
+                                  page.wait_for_function("id=>{const q=document.getElementById(id);return q?.open&&document.activeElement===q.querySelector('summary')}",arg=id,timeout=5000)
+                                  q=page.locator("#"+id)
+                                  assert q.locator(".faq-answer").is_visible()
+                                  s=q.locator("summary")
+                                  g=geometry(s)
+                                  assert g["top"]>=g["navBottom"]-2 and g["top"]<g["height"] and g["width"]<=width+2,g
+                                  return g
+                              def category(id):
+                                  page.goto(base+"faq.html",wait_until="load")
+                                  a=page.locator(f'.faq-index-links a[href="#{id}"]')
+                                  a.click();page.wait_for_url(base+"faq.html#"+id)
+                                  page.wait_for_function("""id=>{const t=document.getElementById(id).querySelector('h2').getBoundingClientRect();const n=document.querySelector('.support-context-switcher').getBoundingClientRect();return t.top>=n.bottom-2&&t.top<innerHeight}""",arg=id,timeout=4000)
+                                  return page.locator("#"+id+" h2").bounding_box()
+                              def search_handoff():
+                                  page.goto(base+"support.html")
+                                  search=page.locator("#support-search-query")
+                                  search.fill("Как обновить установленную версию Phantom");search.press("Enter")
+                                  result=page.locator('#support-results-list a[href="faq.html#faq-update-version"]')
+                                  result.click();page.wait_for_url(base+"faq.html#faq-update-version")
+                                  page.wait_for_function("document.activeElement===document.querySelector('#faq-update-version summary')",timeout=5000)
+                                  assert page.locator("#faq-update-version").evaluate("e=>e.open")
+                                  page.go_back(wait_until="domcontentloaded");page.wait_for_url(base+"support.html")
+                                  page.go_forward(wait_until="domcontentloaded");page.wait_for_url(base+"faq.html#faq-update-version")
+                                  assert page.locator("#faq-update-version").evaluate("e=>e.open")
+                                  return geometry(page.locator("#faq-update-version summary"))
+                              def map_decode():
+                                  page.goto(base+"faq.html")
+                                  img=page.locator(".footer-map>img")
+                                  assert img.get_attribute("loading")=="lazy"
+                                  img.scroll_into_view_if_needed()
+                                  assert img.evaluate("async e=>{await e.decode();return e.naturalWidth===2980&&e.naturalHeight===1440}")
+                                  page.screenshot(path=str(OUT/f"{engine}-{width}-{theme}-footer.png"))
+                                  return {"src":img.get_attribute("src"),"natural":img.evaluate("e=>[e.naturalWidth,e.naturalHeight]")}
+                              page.goto(base+"faq.html",wait_until="load")
+                              assert page.locator("main details.faq-item").count()==39
+                              for id in ids:record("mouse-keyboard:"+id,lambda id=id:click_key(id))
+                              for id in ids:record("direct:"+id,lambda id=id:deep(id))
+                              for id in ("general","versions","telephony","archive","security","updates","commercial"):record("category:"+id,lambda id=id:category(id))
+                              record("search_handoff_back_forward",search_handoff)
+                              record("lazy_map_decode",map_decode)
+                              case["ok"]=all(e["ok"] for e in case["events"]) and not case["pageerrors"]
+                              save();print("FAQ_CASE",engine,width,theme,len(case["events"]),sum(e["ok"] for e in case["events"]),flush=True)
+                              ctx.close()
+                      browser.close()
+                  # Explicit no-JS fallback: native details remain operable; no shared injection expected.
+                  browser=pw.chromium.launch()
+                  ctx=browser.new_context(java_script_enabled=False,viewport={"width":375,"height":812})
+                  ctx.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
+                  page=ctx.new_page();page.goto(base+"faq.html")
+                  q=page.locator("#faq-system-purpose");q.locator("summary").click()
+                  records.append({"engine":"chromium","mode":"no-js","ok":q.get_attribute("open") is not None and q.locator(".faq-answer").is_visible(),"events":[]})
+                  ctx.close();browser.close();save()
+          finally:server.shutdown()
+          print("FAQ_SPECIFIC",json.dumps({"cases":len(records),"passed_cases":sum(x.get("ok",False) for x in records),"events":sum(len(c["events"]) for c in records),"passed_events":sum(e["ok"] for c in records for e in c["events"])}),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: faq-specific-interaction-evidence
+          path: qa-faq-specific/
+          retention-days: 14
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ceab61d73400f4a363fcfb6defb7c06ba12a1c39
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - run: |
+          cat > "$RUNNER_TEMP/faq-benchmark.json" <<'JSON'
+          {
+            "schema": 1,
+            "page": "faq.html",
+            "benchmark": [
+              {
+                "id": "yeastar-cloud",
+                "url": "https://www.yeastar.com/cloud-pbx-faq/",
+                "host": "yeastar.com",
+                "why": "Dedicated business PBX FAQ; answer findability, groups and support route",
+                "asset_hosts": [
+                  "fonts.googleapis.com",
+                  "fonts.gstatic.com",
+                  "yeastar.com"
+                ]
+              },
+              {
+                "id": "3cx-pricing",
+                "url": "https://www.3cx.com/ordering/pricing/faq/",
+                "host": "3cx.com",
+                "why": "Dedicated commercial FAQ with technical licensing and update questions",
+                "asset_hosts": [
+                  "fonts.googleapis.com",
+                  "fonts.gstatic.com",
+                  "3cx.com"
+                ]
+              },
+              {
+                "id": "asc-recording",
+                "url": "https://www.asctechnologies.com/de/loesungen/technologien/",
+                "host": "asctechnologies.com",
+                "why": "Recording vendor product FAQ; answer density and links, no fact transfer",
+                "asset_hosts": [
+                  "fonts.googleapis.com",
+                  "fonts.gstatic.com"
+                ]
+              },
+              {
+                "id": "verint-recording",
+                "url": "https://www.verint.com/interaction-recording/",
+                "host": "verint.com",
+                "why": "Recording product FAQ; contextual navigation and concise answers",
+                "asset_hosts": [
+                  "fonts.googleapis.com",
+                  "fonts.gstatic.com",
+                  "verint.com"
+                ]
+              }
+            ]
+          }
+          JSON
+          python tools/page_audit_benchmark.py --page faq.html --request-file "$RUNNER_TEMP/faq-benchmark.json" --expected-sha "ceab61d73400f4a363fcfb6defb7c06ba12a1c39" --out qa-faq-benchmark
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: faq-benchmark-evidence
+          path: qa-faq-benchmark/
+          retention-days: 14
+  historical-document-extract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ceab61d73400f4a363fcfb6defb7c06ba12a1c39
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+      - run: |
+          test "$(git rev-parse HEAD)" = "ceab61d73400f4a363fcfb6defb7c06ba12a1c39"
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,subprocess
+          root=Path.cwd()
+          out=root/"qa-faq-original-text";out.mkdir(exist_ok=True)
+          manifest=json.loads((root/"assets/support/pdf-manifest.json").read_text())
+          print("manifest schema",type(manifest).__name__)
+          # Resolve explicit known PDF copies against the pinned file inventory.
+          paths=[
+          ("cross-install","assets/support/support-phantom-cross/ufsw0yer6uaz8jok9f00wn0fwhmlg0ma.pdf","d943197b0eb09846a9fc78bfd43dd7b5bd1111e62f1bc1bf85506707a82b5475"),
+          ("cross-user","assets/support/support-phantom-cross/es1owdwzumimm0pyyhpau6bobufzrsg0.pdf","ebc676e6833f6c8264fe95bd78c58102d22c2de40e7d9a43dddf0e701b8ba9e7"),
+          ("cross-admin","assets/support/support-phantom-cross/2ftg6amvoal6g7xbxv9avi7hqpj0cb2f.pdf","a30c60ad22ea851ba55bf5d9cb7e60faa2964afdbca90c2483845b1925d121c4"),
+          ("phantom4-install","assets/support/support-phantom-4/81f32679b2737352b51b6f3b0318896a.pdf","8fdd776e3bb5c3fca45b587d91ff5a74d15098232d98cc361f89ee9485d44829")]
+          report=[]
+          for name,path,expected in paths:
+              p=root/path;sha=hashlib.sha256(p.read_bytes()).hexdigest();assert sha==expected
+              info=subprocess.check_output(["pdfinfo",str(p)],text=True)
+              (out/(name+"-info.txt")).write_text(info)
+              target=out/(name+".txt")
+              subprocess.run(["pdftotext","-layout",str(p),str(target)],check=True)
+              pages=target.read_text(errors="replace").split("\f")
+              import re
+              patterns=r"NWU|компресси|сжати|кодек|журнал.{0,30}(?:событ|действ)|аудит|Windows Server|Windows 10|WAV|XLSX|DECT|внутренн.{0,15}формат"
+              hits=[]
+              for i,pg in enumerate(pages,1):
+                  m=[l.strip() for l in pg.splitlines() if re.search(patterns,l,re.I)]
+                  if m:hits.append({"page":i,"lines":m})
+              report.append({"name":name,"path":path,"sha256":sha,"pages":len(pages)-1,"matches":hits})
+              # Capture selected source pages as actual render for visual verification, no claim of full inspection.
+              for h in hits[:18]:
+                  n=h["page"]
+                  subprocess.run(["pdftoppm","-f",str(n),"-l",str(n),"-r","105","-png","-singlefile",str(p),str(out/(name+"-p"+str(n)))],check=True)
+          (out/"inventory.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print("FAQ_PDF_EXTRACT",[(x["name"],x["pages"],len(x["matches"])) for x in report],flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: faq-historical-documents-text-and-pages
+          path: qa-faq-original-text/
+          retention-days: 14
