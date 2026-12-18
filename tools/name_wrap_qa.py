@@ -10,7 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 WIDTH = int(os.environ.get("PHANTOM_QA_WIDTH", "375"))
 PAGES = ("phantom-home.html", "company.html", "history.html", "clients.html",
          "requisites.html", "contacts.html", "phantom-catalog.html", "phantom-cross.html",
-         "phantom-active.html", "aviation-transport.html", "news.html", "support.html")
+         "phantom-active.html", "aviation-transport.html", "news.html", "support.html",
+         "phantom-asr.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html")
 
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *args):

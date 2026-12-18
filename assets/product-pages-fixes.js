@@ -37,7 +37,7 @@
       let currentIndex=orderedProducts.findIndex(product=>product.getAttribute('aria-current')==='page');
       if(currentIndex<0)currentIndex=orderedProducts.findIndex(product=>new URL(product.href,window.location.href).pathname===window.location.pathname);
       if(currentIndex<0)currentIndex=0;
-      const productName=product=>product.dataset.menuName||[product.querySelector('b')?.textContent.trim(),product.querySelector('small')?.textContent.trim()].filter(Boolean).join(', ')||product.textContent.replace(/\s+/g,' ').trim();
+      const productName=product=>(product.dataset.menuName||[product.querySelector('b')?.textContent.trim(),product.querySelector('small')?.textContent.trim()].filter(Boolean).join(', ')||product.textContent.replace(/\s+/g,' ').trim()).replace(/\s+/g,' ').trim();
       const productAt=offset=>orderedProducts[(currentIndex+offset+orderedProducts.length)%orderedProducts.length];
       const source=decodeURIComponent(location.pathname).includes('/макеты/');
       const previewPaths={

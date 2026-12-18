@@ -4,3 +4,6 @@
 :where(.client-tile,.product-copy,.support-result-item,.solutions-switcher-neighbor,.footer-details){overflow-wrap:anywhere}
 /* Preserve the second line of the homepage product headings without splitting a model name. */
 .product-copy h3.product-name-two-lines{min-height:2.4em;min-block-size:2lh}
+
+/* Oversized display headings may break only as a last resort on narrow screens. */
+.hero h1{overflow-wrap:anywhere;min-inline-size:0}
