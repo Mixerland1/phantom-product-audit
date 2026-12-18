@@ -60,7 +60,7 @@
     const clock = document.createElement('span'); clock.className='history-player-time';
     const error = document.createElement('p'); error.className='history-player-error';error.hidden=true;error.setAttribute('role','status');
     panel.append(button,wave,clock,error); root.append(panel);
-    let frame = 0, pendingSeek = null;
+    let frame = 0, pendingSeek = null, renderedPlaying = null;
     const duration = () => Number.isFinite(audio.duration) && audio.duration>0 ? audio.duration : row.duration;
     function draw() {
       const total=duration(), current=pendingSeek!==null ? pendingSeek*total : audio.currentTime;
@@ -77,8 +77,11 @@
     }
     function sync() {
       const playing=!audio.paused && !audio.ended;
-      button.setAttribute('aria-label',(playing?'Пауза':'Воспроизвести')+' аудиозапись за '+year+' год');
+      if (renderedPlaying !== playing) {
+        renderedPlaying = playing;
+        button.setAttribute('aria-label',(playing?'Пауза':'Воспроизвести')+' аудиозапись за '+year+' год');
       button.innerHTML=playing?'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM14 5h4v14h-4z"/></svg>':'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l12-7z"/></svg>';
+      }
       cancelAnimationFrame(frame); if(playing) loop(); else draw();
     }
     function failure() {
@@ -87,7 +90,7 @@
       sync();
     }
     button.addEventListener('click',async()=>{
-      if (!audio.paused) { generation++; audio.pause(); return; }
+      if (!audio.paused) { generation++; audio.pause(); sync(); return; }
       const ticket=++generation;
       for (const other of audios) if(other!==audio) other.pause();
       error.hidden=true;
