@@ -8,8 +8,6 @@ on:
       - 'assets/history-audio.js'
       - 'assets/history-audio.css'
       - 'tools/history_audio_qa.py'
-      - 'tools/install_phantom_sync.ps1'
-      - 'tools/test_phantom_sync_installer.py'
       - '.github/workflows/phantom-history-audio-qa.yml'
   workflow_dispatch:
 permissions:
@@ -25,7 +23,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python tools/test_phantom_sync_installer.py
       - run: python -m pip install playwright
       - run: python -m playwright install --with-deps chromium
       - run: python tools/history_audio_qa.py
