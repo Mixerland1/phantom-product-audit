@@ -1,0 +1,9 @@
+/* Names remain whole where they fit. Long official names may wrap within their available width. */
+.phantom-name-unit{display:inline-block;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;word-break:normal;vertical-align:baseline}
+/* Emergency fallback for especially narrow cells, including mobile cards. */
+:where(.client-tile,.product-copy,.support-result-item,.solutions-switcher-neighbor,.footer-details){overflow-wrap:anywhere}
+/* Preserve the second line of the homepage product headings without splitting a model name. */
+.product-copy h3.product-name-two-lines{min-height:2.4em;min-block-size:2lh}
+
+/* Oversized display headings may break only as a last resort on narrow screens. */
+.hero h1{overflow-wrap:anywhere;min-inline-size:0}

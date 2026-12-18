@@ -43,7 +43,18 @@ const list=document.getElementById("support-results-list");
 const clear=document.getElementById("support-search-clear");
 const unavailable=document.getElementById("support-search-unavailable");
 if(!form||!input||!region||!heading||!status||!list||!clear||!unavailable)return;
-const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n;};
+const officialNamePattern=new RegExp("(?<![\\p{L}\\p{N}_])(?:(?:ООО|ПАО|АО|ОАО|ЗАО|ФГУП|ФГБУ|ГКУ|ГБУ|ФКУ|НКО|НПП|НПФ)(?:[ \\t\\u00a0\\u202f])+«[^«»<>\\r\\n]{1,110}»|(?:МЦКРС|ПАК|ПО|СДОП)(?:[ \\t\\u00a0\\u202f])+«Фантом(?:(?:[ \\t\\u00a0\\u202f])+(?:Ультра|КУРЬЕР|G3|[24]))?»|«Фантом(?:[ \\t\\u00a0\\u202f])+(?:Ультра|КУРЬЕР|G3|[24])»|Phantom(?:[ \\t\\u00a0\\u202f])+(?:Active(?:(?:[ \\t\\u00a0\\u202f])+(?:Dispatcher|Channel|OSV|HiPath))?|Cross|Pro(?:(?:[ \\t\\u00a0\\u202f])+(?:уровня|уровень)(?:[ \\t\\u00a0\\u202f])+[56])?|PC(?:(?:[ \\t\\u00a0\\u202f])+2)?|Micro|Ultra|Dispatcher|Logger|Shell|Mon(?:[ \\t\\u00a0\\u202f])+Web(?:[ \\t\\u00a0\\u202f])+App|Web(?:[ \\t\\u00a0\\u202f])+App|Monitoring(?:[ \\t\\u00a0\\u202f])+Agent|Smart(?:[ \\t\\u00a0\\u202f])+Player|Server|VoIP|SMDR|ASR|[245](?:\\.\\d+){0,3})(?:(?:[ \\t\\u00a0\\u202f])+(?:v(?:er\\.)?(?:[ \\t\\u00a0\\u202f])+?)?\\d+(?:\\.\\d+){0,3})?|Astra(?:[ \\t\\u00a0\\u202f])+Linux(?:(?:[ \\t\\u00a0\\u202f])+Special(?:[ \\t\\u00a0\\u202f])+Edition)?(?:(?:[ \\t\\u00a0\\u202f])+\\d+(?:\\.\\d+){0,3})?|(?:ФСК(?:[ \\t\\u00a0\\u202f])+ЕЭС|СО(?:[ \\t\\u00a0\\u202f])+ЕЭС|Россети(?:[ \\t\\u00a0\\u202f])+(?:Московский(?:[ \\t\\u00a0\\u202f])+регион|Центр(?:[ \\t\\u00a0\\u202f])+и(?:[ \\t\\u00a0\\u202f])+Приволжье|Северо-Запад|Северный(?:[ \\t\\u00a0\\u202f])+Кавказ|Кубань|Юг|Урал|Волга|Центр)|МД(?:[ \\t\\u00a0\\u202f])+Информационные(?:[ \\t\\u00a0\\u202f])+Системы|ГК(?:[ \\t\\u00a0\\u202f])+«Росатом»|Т(?:[ \\t\\u00a0\\u202f])+Плюс|Системный(?:[ \\t\\u00a0\\u202f])+оператор(?:[ \\t\\u00a0\\u202f])+Единой(?:[ \\t\\u00a0\\u202f])+энергетической(?:[ \\t\\u00a0\\u202f])+системы|Концерн(?:[ \\t\\u00a0\\u202f])+Росэнергоатом|Росгосстрах(?:[ \\t\\u00a0\\u202f])+Жизнь|ТТЦ(?:[ \\t\\u00a0\\u202f])+Энергосервис|SBER(?:[ \\t\\u00a0\\u202f])+CIB|Атомная(?:[ \\t\\u00a0\\u202f])+электростанция(?:[ \\t\\u00a0\\u202f])+«Куданкулам»))(?![\\p{L}\\p{N}_])","giu");
+function appendOfficialNameText(n,value){
+ const source=String(value);let offset=0;
+ for(const match of source.matchAll(officialNamePattern)){
+  n.append(document.createTextNode(source.slice(offset,match.index)));
+  if(match[0].length<=22)n.append(document.createTextNode(match[0].replace(/\\s+/g,"\\u00a0")));
+  else{const unit=document.createElement("span");unit.className="phantom-name-unit";unit.textContent=match[0];n.append(unit);}
+  offset=match.index+match[0].length;
+ }
+ n.append(document.createTextNode(source.slice(offset)));
+}
+const el=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)appendOfficialNameText(n,value);return n;};
 const materials=document.querySelector("main[data-search-scope]")?.dataset.searchScope==="materials";
 const groups=materials?[["product","Документация по продуктам"],["document","Документы и видео"],["resource","Схемы подключения"]]:[["faq","Вопросы и ответы"],["page","Страницы сайта"],["product","Документация по продуктам"],["document","Документы и видео"],["resource","Сертификаты и схемы"]];
 const size=bytes=>new Intl.NumberFormat("ru-RU",{maximumFractionDigits:2}).format(bytes>=1000000?bytes/1000000:bytes/1000)+(bytes>=1000000?" МБ":" КБ");

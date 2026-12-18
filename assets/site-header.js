@@ -85,16 +85,16 @@
   ];
   const productGroups=[
     {title:'Оборудование',items:[
-      {label:'Phantom MICRO',href:'phantom-micro.html'},
-      {label:'Phantom PC 2',href:paths.pc2},
-      {label:'Phantom Pro уровня 5',href:paths.pro5},
-      {label:'Phantom Pro уровня 6',href:paths.pro6},
-      {label:'Phantom Ultra',href:paths.ultra},
+      {label:'Phantom MICRO',href:'phantom-micro.html'},
+      {label:'Phantom PC 2',href:paths.pc2},
+      {label:'Phantom Pro уровня 5',href:paths.pro5},
+      {label:'Phantom Pro уровня 6',href:paths.pro6},
+      {label:'Phantom Ultra',href:paths.ultra},
       {label:'Интерфейсные платы',href:'phantom-boards.html'}
     ]},
     {title:'Программное обеспечение',items:[
-      {label:'Phantom Cross',href:paths.cross},
-      {label:'Phantom Active',href:'phantom-active.html'},
+      {label:'Phantom Cross',href:paths.cross},
+      {label:'Phantom Active',href:'phantom-active.html'},
       {label:'Мониторинг Phantom',href:'phantom-monitoring.html'},
       {label:'ASR – переговоры в тексте',href:'phantom-asr.html'},
       {label:'Granulex',href:'https://granulex.ru/'}
@@ -141,11 +141,11 @@
   const isDocumentationChild=/\/(?:support-phantom-(?:cross|active|4|2|ultra)|support-stantsiya-zapisi|connection-schemes)\.html$/.test(pathname);
   const isSupportChild=/\/(?:support-consent|faq|modernization|training)\.html$/.test(pathname);
   const documentationItems=[
-    {label:'Phantom Cross',href:'support-phantom-cross.html'},
-    {label:'Phantom Active',href:'support-phantom-active.html'},
-    {label:'Phantom 4',href:'support-phantom-4.html'},
-    {label:'Phantom 2',href:'support-phantom-2.html'},
-    {label:'Phantom Ultra',href:'support-phantom-ultra.html'},
+    {label:'Phantom Cross',href:'support-phantom-cross.html'},
+    {label:'Phantom Active',href:'support-phantom-active.html'},
+    {label:'Phantom 4',href:'support-phantom-4.html'},
+    {label:'Phantom 2',href:'support-phantom-2.html'},
+    {label:'Phantom Ultra',href:'support-phantom-ultra.html'},
     {label:'Станция записи',href:'support-stantsiya-zapisi.html'},
     {label:'Схемы подключения',href:paths.schemes}
   ];
