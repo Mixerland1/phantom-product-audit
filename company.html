@@ -52,7 +52,7 @@ main > .company-intro + #geography{padding-top:24px}
 main > .hero.support-art-hero.hero--company-section .company-hero-copy .hero-subtitle{font-size:clamp(20px,2vw,26px);line-height:1.3;color:var(--muted);font-weight:500;margin:0;max-width:680px}
 @media(min-width:901px){main > .hero.hero--company-section .company-hero-copy h1{grid-column:1;grid-row:1;align-self:end}main > .hero.hero--company-section .company-hero-copy .hero-subtitle{grid-column:1;grid-row:2;align-self:start}}
 
-@media(min-width:901px){main > .hero.hero--company-section .company-hero-copy{grid-template-columns:minmax(0,1fr) minmax(180px,220px);column-gap:clamp(24px,3vw,40px);padding-inline-end:0}main > .hero.support-art-hero.hero--company-section .company-hero-copy .hero-subtitle{max-width:760px;width:100%;font-size:clamp(20px,1.65vw,24px)}}
+@media(min-width:901px){main > .hero.hero--company-section .company-hero-copy{grid-template-columns:minmax(0,1fr) minmax(180px,220px);column-gap:clamp(24px,3vw,40px);padding-inline-end:0}main > .hero.support-art-hero.hero--company-section .company-hero-copy .hero-subtitle{max-width:800px;width:100%;font-size:clamp(20px,1.65vw,24px)}}
 </style>
 <script>(function(){try{var t=localStorage.getItem('mdis-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;else if(window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}})();</script>
 <link rel="stylesheet" href="assets/site-consultation.css?v=20261214-seam-v3">
@@ -74,13 +74,15 @@ html[data-theme=dark] .hero--company-section :is(.company-jumps,.document-index)
 @media(max-width:560px){main > .hero.hero--company-section{min-height:0;padding-block:30px!important}}
 
 /* History is the visual reference; retain a wider copy column for the longer introduction. */
-main > .hero.support-art-hero.hero--company-section .company-hero-copy .hero-subtitle{color:#39617e;font-weight:600;font-size:clamp(20px,2vw,26px);line-height:1.3}
-html[data-theme=dark] main > .hero.support-art-hero.hero--company-section .company-hero-copy .hero-subtitle{color:#ccd8e6}
+main > .hero.support-art-hero.hero--company-section .company-hero-copy .hero-subtitle{color:#38668c;font-weight:500;font-size:clamp(20px,2vw,26px);line-height:1.3;letter-spacing:-.013em}
+html[data-theme=dark] main > .hero.support-art-hero.hero--company-section .company-hero-copy .hero-subtitle{color:#b7c6d6}
 main > .hero.hero--company-section .support-art-motion::after{content:none}
 main > .hero.hero--company-section .company-jumps a{background:rgba(255,255,255,.50);color:var(--accent-text,#c8122f);font-weight:750;min-height:44px;padding:8px 12px}
 html[data-theme=dark] main > .hero.hero--company-section .company-jumps a{background:rgba(16,32,49,.48);color:var(--accent-text,#ff9aaa)}
 main > .hero.hero--company-section .company-jumps a:is(:hover,:focus-visible){background:var(--paper);text-decoration:underline}
 @media(min-width:901px){main > .hero.hero--company-section .company-hero-copy{padding-inline-end:clamp(48px,6vw,80px);column-gap:clamp(24px,3vw,40px)}}
+
+@media(min-width:901px){main > .hero.support-art-hero.hero--company-section{padding-block:36px!important}}
 </style></head>
 <body>
 <header class="header"><div class="wrap header-in"><a class="brand" href="phantom-home.html">Фантом</a></div></header>
