@@ -57,6 +57,15 @@ main.requisites-page > .hero > .support-art-motion svg{display:none!important}
 main.requisites-page > .hero > .wrap{position:relative!important;z-index:1!important}
 html[data-theme=dark] main.requisites-page > .hero > .support-art-motion{background:linear-gradient(90deg,rgba(10,22,38,.96),rgba(18,38,57,.48)),url("assets/backgrounds/support-certificates-hero.webp?v=20261206-motion2") center bottom / cover no-repeat}
 @media(max-width:900px){main.requisites-page > .hero.support-art-hero{min-height:0!important}}
+
+/* Equal document cards: aligned headings and action rows. */
+main.requisites-page #documents article.document-file-card{display:grid;grid-template-columns:52px minmax(0,1fr);grid-template-rows:1fr auto;align-items:start;gap:12px 18px;padding:22px}
+main.requisites-page #documents .document-file-icon{width:48px;height:60px;grid-column:1;grid-row:1}
+main.requisites-page #documents .document-file-content{display:contents}
+main.requisites-page #documents .document-file-content h3{grid-column:2;grid-row:1;font-size:clamp(19px,1.8vw,22px);line-height:1.25;margin:0;align-self:start}
+main.requisites-page #documents .document-file-footer{grid-column:1/-1;grid-row:2;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;gap:10px}
+main.requisites-page #documents .document-file-action{min-height:40px;height:auto;padding:0 16px;margin:0;align-self:center}
+@media(max-width:700px){main.requisites-page #documents article.document-file-card{padding:18px;gap:12px 14px}}
 </style></head>
 <body>
 <header class="header"><div class="wrap header-in"><a class="brand" href="phantom-home.html">Phantom</a></div></header>
