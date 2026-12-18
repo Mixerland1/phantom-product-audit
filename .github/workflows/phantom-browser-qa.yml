@@ -7,6 +7,8 @@ on:
       - '**/*.html'
       - 'assets/**'
       - 'tools/browser_qa.py'
+      - 'tools/name_wrap_qa.py'
+      - 'tools/build_site_search_index.mjs'
       - 'tools/test_support_request.py'
       - 'tools/final_migration_audit.py'
       - 'tools/verify_requisites_pdfs.py'
@@ -32,6 +34,8 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install playwright
           python -m playwright install --with-deps chromium
+      - name: Check site search index
+        run: node tools/build_site_search_index.mjs --check
       - name: Verify PDF-only requisites and original embedded JPEG hashes
         run: python tools/verify_requisites_pdfs.py
       - name: Final migration audit (55 canonical pages, links, original assets)
@@ -69,6 +73,8 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install playwright
           python -m playwright install --with-deps chromium
+      - name: Official name wrapping and home card alignment
+        run: python tools/name_wrap_qa.py
       - name: Chromium canonical pages at selected width and both themes
         run: python tools/browser_qa.py
       - name: Upload viewport QA evidence

@@ -24,14 +24,14 @@
     :pathname==='/'||pathname.endsWith('/index.html');
   // Product cycle follows the local product dropdown; Granulex external.
   const productPages=[
-    {path:'phantom-micro.html',name:'Phantom MICRO'},
-    {path:source?'08_Phantom_PC_2.html':'phantom-pc-2.html',name:'Phantom PC 2'},
-    {path:source?'06_Phantom_Pro_уровень_5.html':'phantom-pro-level-5.html',name:'Phantom Pro уровня 5'},
-    {path:source?'07_Phantom_Pro_уровень_6.html':'phantom-pro-level-6.html',name:'Phantom Pro уровня 6'},
-    {path:source?'09_Фантом_Ультра.html':'phantom-ultra.html',name:'Phantom Ultra'},
+    {path:'phantom-micro.html',name:'Phantom MICRO'},
+    {path:source?'08_Phantom_PC_2.html':'phantom-pc-2.html',name:'Phantom PC 2'},
+    {path:source?'06_Phantom_Pro_уровень_5.html':'phantom-pro-level-5.html',name:'Phantom Pro уровня 5'},
+    {path:source?'07_Phantom_Pro_уровень_6.html':'phantom-pro-level-6.html',name:'Phantom Pro уровня 6'},
+    {path:source?'09_Фантом_Ультра.html':'phantom-ultra.html',name:'Phantom Ultra'},
     {path:'phantom-boards.html',name:'Интерфейсные платы'},
-    {path:'phantom-cross.html',name:'Phantom Cross'},
-    {path:'phantom-active.html',name:'Phantom Active'},
+    {path:'phantom-cross.html',name:'Phantom Cross'},
+    {path:'phantom-active.html',name:'Phantom Active'},
     {path:'phantom-monitoring.html',name:'Мониторинг Phantom'},
     {path:'phantom-asr.html',name:'ASR – переговоры в тексте'},
     {path:'stantsiya-zapisi.html',name:'Станция записи'},
@@ -55,11 +55,11 @@
     {path:'partners.html',name:'Партнёры'}
   ];
   const documentationPages=[
-    {path:'support-phantom-cross.html',name:'Phantom Cross'},
-    {path:'support-phantom-active.html',name:'Phantom Active'},
-    {path:'support-phantom-4.html',name:'Phantom 4'},
-    {path:'support-phantom-2.html',name:'Phantom 2'},
-    {path:'support-phantom-ultra.html',name:'Phantom Ultra'},
+    {path:'support-phantom-cross.html',name:'Phantom Cross'},
+    {path:'support-phantom-active.html',name:'Phantom Active'},
+    {path:'support-phantom-4.html',name:'Phantom 4'},
+    {path:'support-phantom-2.html',name:'Phantom 2'},
+    {path:'support-phantom-ultra.html',name:'Phantom Ultra'},
     {path:'support-stantsiya-zapisi.html',name:'Станция записи'},
     {path:'connection-schemes.html',name:'Схемы подключения'}
   ];
@@ -154,7 +154,7 @@
     switcher.innerHTML='<div class="wrap"><div class="solutions-switcher-layout">'
       +'<a class="solutions-switcher-neighbor solutions-switcher-neighbor--previous" href="#news-cross">Phantom Cross 5.5</a>'
       +'<div class="solutions-switcher-toolbar">'
-      +'<button class="solutions-switcher-control" type="button" aria-label="Последняя новость: Phantom Cross 5.5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>'
+      +'<button class="solutions-switcher-control" type="button" aria-label="Последняя новость: Phantom Cross 5.5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>'
       +'<a class="solutions-switcher-label" href="#updates">Все новости</a>'
       +'<button class="solutions-switcher-control" type="button" aria-label="Следующий раздел: Статьи"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>'
       +'</div><a class="solutions-switcher-neighbor solutions-switcher-neighbor--next" href="articles.html">Статьи</a></div></div>';
@@ -215,7 +215,7 @@
     <div class="footer-contact-zone">
       <div class="footer-map" aria-hidden="true"><img src="assets/map2.0b139232.webp" alt="" loading="lazy" decoding="async"><div class="footer-pin"><i></i><i></i><i></i><b></b></div></div>
       <div class="wrap footer-in footer-next">
-      <div class="footer-details"><b>ООО «МДИС»</b><address>123022, Россия, г. Москва, ул. 1905 года, д. 7, стр. 1</address><a class="footer-directions-link" href="contacts.html">Контакты и&nbsp;схема проезда</a><a class="footer-general-phone" href="tel:+74957833379">+7 (495) 783-33-79</a></div>
+      <div class="footer-details"><b>ООО «МДИС»</b><address>123022, Россия, г. Москва, ул. 1905 года, д. 7, стр. 1</address><a class="footer-directions-link" href="contacts.html">Контакты и&nbsp;схема проезда</a><a class="footer-general-phone" href="tel:+74957833379">+7 (495) 783-33-79</a></div>
       <div class="footer-channel"><b>Отдел продаж</b><a href="mailto:sales@mdis.ru">sales@mdis.ru</a></div>
       <div class="footer-channel footer-support"><b>Техническая поддержка</b><a href="mailto:support@mdis.ru">support@mdis.ru</a><span class="footer-legal"><a href="privacy-policy.html">Конфиденциальность</a><a href="cookie-policy.html">Cookie</a></span></div>
       </div>
