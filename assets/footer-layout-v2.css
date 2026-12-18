@@ -65,8 +65,17 @@ html[data-theme="dark"] #site-footer .footer-contact-zone::after{
 
 @media(prefers-reduced-motion:reduce){#site-footer .footer-pin i{animation:none}}
 
-/* Fine adjustment of office marker on original local map. */
-#site-footer .footer-contact-zone .footer-pin{top:calc(55% - 40px)!important;right:calc(39% - 55px)!important;left:auto!important;transform:none!important}
+/* Office entrance on the original 2980 × 1440 raster map.
+   Contacts anchor: 55.763107, 37.559358; visually calibrated raster pixel (1930, 704).
+   The image uses centered object-fit:cover; scale the offset from its center
+   by the larger of container-width/image-width and container-height/image-height. */
+#site-footer .footer-contact-zone .footer-map{container-type:size}
+#site-footer .footer-contact-zone .footer-pin{
+  left:64.7651%!important;top:48.8889%!important;right:auto!important;
+  left:calc(50% + max(14.7651cqw,30.5556cqh))!important;
+  top:calc(50% - max(.536913cqw,1.111111cqh))!important;
+  transform:translate(-50%,-50%)!important;
+}
 
 /* Minimum pointer targets for compact support and legal links. */
 #site-footer .footer-contact-zone .footer-support > a,
