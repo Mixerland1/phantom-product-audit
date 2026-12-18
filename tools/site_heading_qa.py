@@ -47,12 +47,13 @@ try:
                     const red=existing?x:x.querySelector('.mdis-heading-label');
                     return !red||getComputedStyle(red,'::after').height!=='3px'||getComputedStyle(parent,'::before').height!=='1px'||getComputedStyle(parent,'::after').height!=='1px'||getComputedStyle(x).textAlign!=='center'||x.scrollWidth>x.clientWidth+2
                   }).map(x=>x.textContent.slice(0,120));
-                  return {theme:document.documentElement.dataset.theme,h1:titles.map(x=>({style:properties(x),box:measure(x),bar:getComputedStyle(x,'::after').width})),h2:h2.map(x=>({style:properties(x),text:x.textContent.slice(0,120)})),bad,css:!!document.querySelector('link[href*="site-heading-standard.css"]')};
+                  const subtitle=[...document.querySelectorAll('main > .hero .hero-subtitle')].filter(visible).map(properties);
+                  return {theme:document.documentElement.dataset.theme,subtitle,h1:titles.map(x=>({style:properties(x),box:measure(x),bar:getComputedStyle(x,'::after').width})),h2:h2.map(x=>({style:properties(x),text:x.textContent.slice(0,120)})),bad,css:!!document.querySelector('link[href*="site-heading-standard.css"]')};
                 }""")
             page.goto(base+"company.html",wait_until="domcontentloaded")
             reference=collect()
             assert len(reference["h1"])==1 and reference["h2"]
-            expected1=reference["h1"][0]["style"];expected2=reference["h2"][0]["style"]
+            expected1=reference["h1"][0]["style"];expected2=reference["h2"][0]["style"];expected_subtitle=reference["subtitle"][0]
             for name in pages:
                 try:
                     page.goto(base+name,wait_until="domcontentloaded",timeout=20000)
@@ -67,6 +68,8 @@ try:
                     if h["bar"]!=("44px" if width<=560 else "54px"):fail(name,theme,"wrong H1 accent")
                     for item in now["h2"]:
                         if item["style"]!=expected2:fail(name,theme,("H2 mismatch",item))
+                    for subtitle in now["subtitle"]:
+                        if subtitle!=expected_subtitle:fail(name,theme,("subtitle mismatch",subtitle,expected_subtitle))
                     if now["bad"]:fail(name,theme,("section heading geometry",now["bad"]))
                 except Exception as exc:fail(name,theme,str(exc))
             context.close()

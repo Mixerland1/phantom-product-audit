@@ -106,7 +106,7 @@ try:
                 section=page.locator("#"+group["id"])
                 heading=section.locator(":scope > h2.client-group-heading")
                 assert heading.inner_text()==group["title"]
-                style=heading.evaluate("""el=>{const s=getComputedStyle(el),a=getComputedStyle(el,'::after');return {size:parseFloat(s.fontSize),weight:s.fontWeight,align:s.textAlign,stroke:[a.width,a.height,a.marginTop],color:a.backgroundColor,red:getComputedStyle(document.documentElement).getPropertyValue('--red').trim()}}""")
+                style=heading.evaluate("""el=>{const s=getComputedStyle(el),a=getComputedStyle(el.querySelector('.mdis-heading-label')||el,'::after');return {size:parseFloat(s.fontSize),weight:s.fontWeight,align:s.textAlign,stroke:[a.width,a.height,a.marginTop],color:a.backgroundColor,red:getComputedStyle(document.documentElement).getPropertyValue('--red').trim()}}""")
                 assert abs(style["size"]-(25 if width<=650 else min(39,max(25,width*.0315))))<.1,style
                 assert style["weight"]=="750" and style["align"]=="center" and style["stroke"]==["44px","3px","14px"],style
                 assert style["color"]=="rgb(227, 15, 45)",style
