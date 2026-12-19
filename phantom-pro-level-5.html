@@ -32,6 +32,23 @@
 <link rel="stylesheet" href="assets/phantom-landscape-v1.css?v=20261215-board-flip1">
 <link rel="stylesheet" href="assets/product-visual-standard.css?v=20261219-1">
 <link rel="stylesheet" href="assets/product-section-nav.css?v=20261220-section-order">
+<style id="pro5-delta-layout">
+/* Page-local: one benefits section and independent, content-sized groups. */
+.pro5-benefits > .capacity{margin-top:clamp(20px,3vw,36px);gap:clamp(16px,3vw,32px);grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:stretch}
+.pro5-benefits .capacity-card{padding:clamp(20px,2.5vw,30px)}
+.pro5-benefits .capacity-card h3{font-size:clamp(19px,2vw,24px);line-height:1.25;margin:0}
+.pro5-benefits .capacity-card p{margin-top:12px}
+.pro5-benefits .capacity-list{margin-top:20px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pro5-benefits .capacity-item{padding:12px;min-width:0}
+.pro5-benefits .benefits{gap:12px;align-content:center}
+.pro5-benefits .benefit{display:block;padding:22px 24px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.pro5-benefits .benefit:last-child{border:1px solid var(--line)}
+.pro5-benefits .benefit h3{margin-bottom:8px;min-height:0!important}
+#capabilities .feature h3{min-height:0!important}
+.pro5-spec > .spec{max-width:1000px;margin:clamp(22px,3vw,36px) auto 0}
+@media(max-width:900px){.pro5-benefits > .capacity{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:380px){.pro5-benefits .capacity-item{padding:10px 8px}}
+</style>
 </head>
 <body>
 <header class="header">
@@ -73,7 +90,7 @@
 
 
 <h1><span class="phantom-name-unit">Phantom&nbsp;Pro уровня&nbsp;5</span></h1>
-<p class="lead">Профессиональная система записи телефонных и&nbsp;диспетчерских переговоров. Сервер в&nbsp;индустриальном корпусе 2U/4U поддерживает до&nbsp;пяти интерфейсных плат Phantom; при&nbsp;объединении серверов в&nbsp;сеть ёмкость системы можно увеличивать.</p>
+<p class="lead">Сервер записи телефонных и&nbsp;диспетчерских переговоров. При&nbsp;объединении серверов в&nbsp;сеть ёмкость системы можно увеличивать.</p>
 <div class="hero-actions">
 <a class="button" href="#request">Обсудить конфигурацию</a>
 <a class="button button--ghost" href="#specification">Характеристики</a>
@@ -91,11 +108,13 @@
 </section>
 <nav class="product-section-nav" aria-label="Разделы продукта"><div class="wrap product-section-nav-inner"><a href="#product-description">Описание</a><a href="#product-benefits">Преимущества</a><a href="#capabilities">Применение</a><a href="#specification">Спецификация</a></div></nav>
 
-<section class="section">
-<div class="wrap capacity">
+<section class="section" id="product-benefits">
+<div class="wrap pro5-benefits">
+<p class="eyebrow product-section-rubric">Преимущества</p>
+<h2 class="mdis-section-title"><span class="mdis-heading-label">Ёмкость и&nbsp;расширение системы</span></h2>
+<div class="capacity">
 <div class="capacity-card">
-<p class="eyebrow">Возможности системы</p>
-<h2 class="mdis-local-heading">Предельная ёмкость записи</h2>
+<h3>Предельная ёмкость записи</h3>
 <p>Максимальные значения для&nbsp;каждого типа линий зависят от&nbsp;конфигурации</p>
 <div class="capacity-list">
 <div class="capacity-item">
@@ -117,17 +136,14 @@
 </div>
 <p class="capacity-note">Окончательная спецификация согласовывается с&nbsp;производителем.</p>
 </div>
-<div class="benefits" id="product-benefits">
-<p class="eyebrow product-section-rubric">Преимущества</p><h2 class="mdis-local-heading">Рассчитан на&nbsp;развитие системы</h2>
+<div class="benefits">
 <article class="benefit">
-<div class="benefit-number">01</div>
 <div>
 <h3>Простота переконфигурирования</h3>
 <p>Возможны замена процессора, установка дополнительных дисков, RAID‑массивов, стримеров и&nbsp;другого оборудования</p>
 </div>
 </article>
 <article class="benefit">
-<div class="benefit-number">02</div>
 <div>
 <h3>Индустриальная надёжность</h3>
 <p>Сервер выполнен по&nbsp;стандарту индустриальных компьютеров</p>
@@ -135,20 +151,21 @@
 </article>
 </div>
 </div>
+</div>
 </section>
 <section class="section white" id="capabilities">
 <div class="wrap">
 <div class="section-head">
-<p class="eyebrow product-section-rubric">Применение</p><h2 class="mdis-section-title"><span class="mdis-heading-label">Запись, мониторинг и&nbsp;хранение в&nbsp;одном контуре</span></h2>
+<p class="eyebrow product-section-rubric">Применение</p><h2 class="mdis-section-title"><span class="mdis-heading-label">Запись и&nbsp;мониторинг</span></h2>
 <p class="intro">Сервер регистрирует аналоговые сигналы, потоки E1 и&nbsp;внутренние цифровые линии офисных АТС, включая сигнализацию в&nbsp;D‑канале, с&nbsp;созданием базы данных.</p>
 </div>
 <div class="feature-grid product-dedup-two">
 <article class="feature">
-<h3>Разные<br>источники</h3>
+<h3>Источники сигналов</h3>
 <p>Подключение к&nbsp;телефонным линиям, микрофонам и&nbsp;сигналам с&nbsp;линейных выходов устройств</p>
 </article>
 <article class="feature">
-<h3>Совместимость<br>с&nbsp;АТС</h3>
+<h3>Совместимость с&nbsp;АТС</h3>
 <p>Регистрация линий АТС Элтекс, Протей, Триком, Миником, Искрател, Avaya, Alcatel, Siemens, NEC, LG, Panasonic и&nbsp;других производителей</p>
 </article>
 
@@ -156,10 +173,8 @@
 </div>
 </section>
 <section class="section white" id="specification">
-<div class="wrap spec-layout">
-<aside class="spec-aside">
-<p class="eyebrow product-section-rubric">Спецификация</p><h2 class="mdis-local-heading">Платформа уровня 5</h2>
-</aside>
+<div class="wrap pro5-spec">
+<p class="eyebrow product-section-rubric">Спецификация</p><h2 class="mdis-section-title"><span class="mdis-heading-label">Технические характеристики</span></h2>
 <div class="spec" role="table" aria-label="Характеристики Phantom Pro уровня 5">
 <div class="spec-row" role="row">
 <span role="rowheader">Корпус</span>
