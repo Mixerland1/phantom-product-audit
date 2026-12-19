@@ -630,8 +630,8 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator(".demo").count() == 0,
                 "Autodealers still shows a draft notice")
     if filename == "phantom-micro.html":
-        require(page.locator('img.micro-product-image[src="assets/products/phantom-micro-cutout-20261117.svg"]').count() == 1,
-                "MICRO product image missing")
+        require(page.locator('img.micro-product-image[src="assets/products/phantom-micro-catalog-cutout-20261215.svg"]').count() == 1,
+                "MICRO corrected catalogue cutout missing")
         require(page.locator('a[href="phantom-catalog.html"]').count() >= 1,
                 "MICRO missing catalog backlink")
         require(page.locator(".micro-spec").count() == 1,
