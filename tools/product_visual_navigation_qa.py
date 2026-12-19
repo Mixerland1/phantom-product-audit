@@ -54,8 +54,27 @@ try:
                         assert photo.evaluate("(e) => e.decode().then(() => e.naturalWidth > 0)"), "Photo decode"
                         if any(x in photo.get_attribute("src") for x in ("phantom-active-hero.webp","phantom-ph-200.jpg","phantom-ph-600.jpg")):
                             assert photo.evaluate("(e) => getComputedStyle(e).clipPath !== 'none'"), "Photo mask missing"
-                        if name == "phantom-micro":
-                            assert "catalog-cutout" in photo.get_attribute("src")
+                    if name == "phantom-micro":
+                        # The accepted comparison intentionally contains three other models.
+                        # Verify these exact original images and routes, not a single filename for all.
+                        micro_photo = "assets/products/phantom-micro-catalog-cutout-20261215.svg"
+                        hero_photo = hero.locator("img.micro-product-image")
+                        assert hero_photo.count() == 1
+                        assert hero_photo.get_attribute("src").split("?")[0] == micro_photo
+                        choice = page.locator("#comparison .micro-choice")
+                        assert choice.locator(".micro-model").count() == 4
+                        assert choice.locator(".micro-model--current img").get_attribute("src").split("?")[0] == micro_photo
+                        model_links = {
+                            "phantom-pc-2.html": "assets/products/phantom-pc-2-cutout.png",
+                            "phantom-pro-level-5.html": "assets/products/phantom-pro-level-5-cutout.png",
+                            "phantom-pro-level-6.html": "assets/products/phantom-pro-level-6-open-20261117.webp",
+                        }
+                        assert choice.locator("a.micro-model").count() == len(model_links)
+                        for href, src in model_links.items():
+                            model = choice.locator(f'a.micro-model[href="{href}"]')
+                            assert model.count() == 1
+                            assert model.locator("img").get_attribute("src").split("?")[0] == src
+                        assert photos.count() == 5
                     if page.locator(".mdis-cookie-banner button", has_text="Отклонить").is_visible():
                         page.locator(".mdis-cookie-banner button", has_text="Отклонить").click()
                     page.add_style_tag(content="html{scroll-behavior:auto!important}")
