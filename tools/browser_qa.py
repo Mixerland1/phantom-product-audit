@@ -958,8 +958,8 @@ def inspect_nav(page, filename: str, width: int):
         strip = page.locator("nav.solutions-switcher")
         center = strip.locator(".solutions-switcher-label")
         require(center.count() == 1 and center.get_attribute("href") == filename and center.text_content().strip() == company_labels[pos], "Company strip current page mismatch")
-        require(center.evaluate("(el) => getComputedStyle(el).textTransform") == "uppercase"
-                and center.inner_text().strip() == company_labels[pos].upper(), "Company strip rendered label mismatch")
+        require(center.evaluate("(el) => getComputedStyle(el).textTransform") == "none"
+                and center.inner_text().strip() == company_labels[pos], "Company strip rendered label mismatch")
         require(strip.locator(".solutions-switcher-neighbor--previous").get_attribute("href") == company_cycle[(pos-1)%len(company_cycle)], "Company previous item mismatch")
         require(strip.locator(".solutions-switcher-neighbor--next").get_attribute("href") == company_cycle[(pos+1)%len(company_cycle)], "Company next item mismatch")
     if filename == "news.html":
