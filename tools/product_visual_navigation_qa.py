@@ -63,6 +63,14 @@ try:
                     nav = page.locator("main > .product-section-nav")
                     links = nav.locator("a")
                     assert links.all_text_contents() == ["Описание","Преимущества","Применение","Спецификация"]
+                    rubrics = page.locator("main .product-section-rubric")
+                    assert rubrics.count() == 3
+                    for link in links.all()[1:]:
+                        label=link.inner_text().strip()
+                        section=page.locator(f'[id="{link.get_attribute("href")[1:]}"]')
+                        rubric=section.locator(".product-section-rubric").first
+                        assert rubric.inner_text().casefold() == label.casefold(), f"Rubric mismatch: {label}"
+                        assert rubric.evaluate("""el=>{const s=getComputedStyle(el);return s.textAlign==='left'&&s.fontWeight==='800'&&s.textTransform==='uppercase'&&s.color===(document.documentElement.dataset.theme==='dark'?'rgb(255, 120, 142)':'rgb(200, 16, 46)')&&el.scrollWidth<=el.clientWidth+2}"""), f"Rubric style: {label}"
                     assert nav.evaluate("(e) => getComputedStyle(e).position") == "sticky"
                     assert nav.evaluate("(e) => e.scrollWidth <= e.clientWidth+2")
                     if WIDTH in (375,1440):

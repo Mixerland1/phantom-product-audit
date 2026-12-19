@@ -36,3 +36,20 @@ main > .product-landscape-hero.product-section-target {scroll-margin-top:max(0px
   main > .product-section-nav > .product-section-nav-inner {grid-template-columns:repeat(2,minmax(0,1fr))}
   main > .product-section-nav a {font-size:13px;min-height:40px}
 }
+
+/* Follow the homepage's left-aligned red section rubric. Keep heading text and
+   anchor destinations untouched, including headings inside specification columns. */
+html body main .product-section-rubric {
+  display:block;
+  text-align:left!important;
+  color:#c8102e!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-size:13px!important;
+  font-weight:800!important;
+  letter-spacing:.12em!important;
+  line-height:1.35;
+  text-transform:uppercase;
+  margin:0 0 11px!important;
+  max-width:100%;
+}
+html[data-theme="dark"] body main .product-section-rubric {color:#ff788e!important}
