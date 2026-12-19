@@ -88,6 +88,18 @@ try:
                         assert page.locator("#specification .micro-spec").count() == 1
                         assert page.locator(".hero").get_by_text("До 8", exact=True).count() == 1
                         assert page.locator(".hero").get_by_text("До 20", exact=True).count() == 1
+                    if name == "phantom-ultra":
+                        compare = page.locator("#product-benefits .spec--compare")
+                        assert compare.count() == 1
+                        assert compare.locator("[role=columnheader]").all_text_contents() == ["Параметр", "2U", "3U"]
+                        assert compare.evaluate("""el => {
+                          const r=el.getBoundingClientRect();
+                          return el.scrollWidth <= el.clientWidth+2 &&
+                            [...el.querySelectorAll('[role=columnheader],[role=cell]')].every(c=>{
+                              const b=c.getBoundingClientRect();
+                              return b.left >= r.left-1 && b.right <= r.right+1 && c.scrollWidth <= c.clientWidth+2;
+                            });
+                        }"""), "Both Ultra configurations must fit without horizontal scroll"
                     if name == "phantom-boards":
                         assert page.locator("#families table").count() == 0
                         assert page.locator("#families .board-warning").count() == 1
