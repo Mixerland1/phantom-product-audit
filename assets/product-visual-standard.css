@@ -1,0 +1,22 @@
+/* Product hero uses the exact animated terrain from the accepted catalogue.
+   All foreground content and existing diagrams stay above the decorative layer. */
+html[data-theme] main > .hero.product-landscape-hero {
+  position:relative; isolation:isolate; overflow:hidden;
+  background:var(--canvas, #f5f7fb)!important;
+}
+html[data-theme] main > .hero.product-landscape-hero > .wrap {position:relative;z-index:1}
+
+/* Trace the original product edges, rather than generating new hardware imagery.
+   The catalogue and detail pages use the same untouched PCB photographs. */
+main img[src$="/phantom-active-hero.webp"] {
+  width:min(100%,400px);height:auto;max-height:none;object-fit:contain;
+  clip-path:polygon(51.719% 13.542%,87.344% 12.708%,87.344% 75.625%,77.188% 75.833%,76.875% 80.625%,60.781% 77.083%,60.625% 81.458%,19.375% 86.250%,11.094% 76.042%,11.094% 65.625%,43.594% 62.292%,52.031% 66.042%);
+}
+main img[src$="/phantom-ph-200.jpg"] {
+  height:auto;clip-path:polygon(11.333% 11.055%,15.667% 11.055%,18.000% 13.568%,18.000% 36.181%,80.000% 36.181%,80.000% 75.377%,73.667% 75.377%,73.667% 80.402%,37.000% 80.402%,37.000% 75.879%,25.000% 75.879%,25.000% 80.402%,18.333% 80.402%,18.000% 93.970%,16.000% 93.970%,16.000% 75.377%,14.000% 74.372%,14.000% 39.196%,16.000% 39.196%,16.000% 14.070%,11.333% 12.563%);
+}
+main img[src$="/phantom-ph-600.jpg"] {
+  height:auto;clip-path:polygon(9.972% 7.759%,15.385% 7.759%,16.809% 9.914%,16.809% 33.621%,82.336% 33.621%,82.336% 73.707%,74.074% 74.138%,74.074% 79.741%,36.467% 79.741%,36.467% 74.138%,24.501% 74.138%,24.501% 80.172%,16.809% 80.172%,16.524% 95.690%,15.385% 95.690%,15.385% 74.569%,13.105% 73.707%,13.105% 36.207%,15.385% 36.207%,15.385% 9.914%,9.972% 9.483%);
+}
+main img[src$="/phantom-ph-500.png"] {height:auto}
+.catalog #boards .board-photo img {mix-blend-mode:normal}
