@@ -681,7 +681,7 @@ def inspect_nav(page, filename: str, width: int):
                     f"Catalog model card missing route {href}")
         require(page.locator("#comparison table tbody tr").count() == 5, "Catalog comparison must preserve five original models")
         require(page.locator("#boards .small-card").count() == 3, "Catalog must list three board families")
-        require(page.locator("#comparison tbody th a").evaluate_all("(els) => els.map(el => el.getAttribute('href'))") == ["phantom-micro.html", "phantom-pc-2.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html", "phantom-ultra.html"], "Catalog comparison links/order differ from cards")
+        require(page.locator("#comparison tbody th a").evaluate_all("(els) => els.map(el => el.getAttribute('href'))") == ["phantom-pro-level-6.html", "phantom-pro-level-5.html", "phantom-pc-2.html", "phantom-micro.html", "phantom-ultra.html"], "Catalog comparison links/order differ from cards")
         for family in ("200", "500", "600"):
             card = page.locator(f'#boards .small-card:has(a.board-photo[href="phantom-boards.html#ph{family}"])')
             require(card.count() == 1 and card.locator(f'a[href="phantom-boards.html#ph{family}"]').count() == 2, "Board photo and detail must target the same family")
