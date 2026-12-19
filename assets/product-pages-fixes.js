@@ -90,7 +90,8 @@
       label.className='product-carousel-label';
       label.textContent='Другие продукты';
       toolbar.append(previous,label,next);
-      productNavigation.append(parentLink,toolbar,nextSectionLink);
+      productNavigation.append(parentLink,toolbar);
+      if(carousel.dataset.nextDisabled!=='true')productNavigation.append(nextSectionLink);
       carouselWrap.replaceChild(productNavigation,carousel);
       const goToProduct=product=>{
         window.location.href=source?(product.dataset.sourceHref||product.getAttribute('href')):(product.dataset.previewHref||pageHref(product.getAttribute('href')));

@@ -58,3 +58,9 @@ html[data-theme="dark"] body main .product-section-rubric {color:#ff788e!importa
 @media(min-width:761px) {
   main :is(.feature-grid,.micro-comparison).product-dedup-two {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Consistent vertical rhythm for product content, including mobile layouts.
+   Keep the hero and the shared consultation form on their own layout rules. */
+html body main:has(> .product-section-nav) > section.section:not(#request):not(#contact) {
+  padding-block:clamp(32px,3.8vw,52px);
+}
