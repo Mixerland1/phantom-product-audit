@@ -22,11 +22,14 @@ main > .product-section-nav a[aria-current="location"] {border-color:var(--red,#
 main > .product-section-nav a:focus-visible {
   outline:2px solid currentColor;outline-offset:-4px;border-radius:3px;
 }
+main:has(> .product-section-nav) > section[id],
+main:has(> .product-section-nav) :target,
 main .product-section-target {
-  scroll-margin-top:calc(var(--site-header-height,64px) + var(--product-context-height,0px) + var(--product-section-nav-height,48px) + 12px)!important;
+  scroll-margin-top:calc(var(--site-header-height,64px) + var(--product-context-height,0px) + var(--product-section-nav-height,48px) + 12px - var(--product-scroll-padding,0px))!important;
 }
-main > .product-landscape-hero.product-section-target {scroll-margin-top:var(--site-header-height,64px)!important}
+main > .product-landscape-hero.product-section-target {scroll-margin-top:max(0px,calc(var(--site-header-height,64px) - var(--product-scroll-padding,0px)))!important}
 @media(max-width:600px) {
+  main > .product-section-nav > .product-section-nav-inner {width:calc(100% - 12px);grid-template-columns:.8fr 1.15fr .9fr 1.15fr}
   main > .product-section-nav a {font-size:clamp(11px,3.2vw,14px);min-height:44px;padding-inline:1px}
 }
 @media(max-width:350px) {

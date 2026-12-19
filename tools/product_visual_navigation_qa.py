@@ -39,14 +39,14 @@ try:
             for name in PAGES:
                 try:
                     response = page.goto(base+name+".html", wait_until="load")
-                    assert response.status == 200
-                    assert page.locator("html").get_attribute("data-theme") == theme
+                    assert response.status == 200, "HTTP"
+                    assert page.locator("html").get_attribute("data-theme") == theme, "Theme"
                     assert terrain(page) == reference, "Catalogue SVG differs"
                     hero = page.locator("main > .hero.product-landscape-hero")
-                    assert hero.evaluate("(e) => getComputedStyle(e).backgroundImage") == "none"
-                    assert hero.locator(".phantom-landscape").get_attribute("aria-hidden") == "true"
-                    assert hero.locator(".phantom-landscape").get_attribute("data-landscape-active") is None
-                    assert hero.locator(".wrap").first.evaluate("(e) => +getComputedStyle(e).zIndex >= 1")
+                    assert hero.evaluate("(e) => getComputedStyle(e).backgroundImage") == "none", "Legacy background"
+                    assert hero.locator(".phantom-landscape").get_attribute("aria-hidden") == "true", "Terrain accessibility"
+                    assert hero.locator(".phantom-landscape").get_attribute("data-landscape-active") is None, "Reduced motion"
+                    assert hero.locator(".wrap").first.evaluate("(e) => +getComputedStyle(e).zIndex >= 1"), "Foreground stacking"
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Horizontal overflow"
                     photos = page.locator('main img[src*="assets/products/"]')
                     for photo in photos.all():
@@ -56,8 +56,10 @@ try:
                             assert photo.evaluate("(e) => getComputedStyle(e).clipPath !== 'none'"), "Photo mask missing"
                         if name == "phantom-micro":
                             assert "catalog-cutout" in photo.get_attribute("src")
-                    page.evaluate("window.scrollTo(0,0)")
+                    if page.locator(".mdis-cookie-banner button", has_text="Отклонить").is_visible():
+                        page.locator(".mdis-cookie-banner button", has_text="Отклонить").click()
                     page.add_style_tag(content="html{scroll-behavior:auto!important}")
+                    page.evaluate("window.scrollTo(0,0)")
                     nav = page.locator("main > .product-section-nav")
                     links = nav.locator("a")
                     assert links.all_text_contents() == ["Описание","Преимущества","Применение","Спецификация"]
@@ -69,15 +71,16 @@ try:
                         target_id=link.get_attribute("href")[1:]
                         assert page.locator(f'[id="{target_id}"]').count()==1
                         link.click()
-                        page.wait_for_timeout(120)
-                        assert page.evaluate("location.hash")=="#"+target_id
+                        page.wait_for_function("(id) => location.hash === '#' + id", arg=target_id, timeout=3000)
+                        page.wait_for_timeout(200)
                         target=page.locator(f'[id="{target_id}"]')
                         rect=target.bounding_box()
                         assert rect and rect["y"] < 900 and rect["y"] >= -2, f"Target out of view: {target_id} {rect}"
                         if target_id != "product-description":
                             bounds=nav.bounding_box()
                             assert bounds and rect["y"] >= bounds["y"]+bounds["height"]-3, f"Target hidden beneath tabs: {target_id}"
-                        assert link.get_attribute("aria-current")=="location", f"Active tab mismatch: {target_id}"
+                        assert link.get_attribute("aria-current")=="location", f"Active tab mismatch: {target_id}; rect={rect}; nav={nav.bounding_box()}; active={nav.locator('a[aria-current]').all_text_contents()}"
+                        print("ANCHOR", WIDTH, theme, name, target_id, rect["y"], flush=True)
                     # Test active terrain independently from the reduced-motion snapshots.
                     page.evaluate("window.scrollTo(0,0)")
                     page.emulate_media(reduced_motion="no-preference")
@@ -86,6 +89,8 @@ try:
                     page.wait_for_function("!document.querySelector('.phantom-landscape[data-landscape-active]')")
                     print("PASS", WIDTH, theme, name, "terrain, photos, four anchors", flush=True)
                 except Exception as exc:
+                    import traceback
+                    traceback.print_exc()
                     errors.append((WIDTH, theme, name, str(exc)))
                     print("FAIL", WIDTH, theme, name, str(exc), flush=True)
                     page.screenshot(path=str(OUT/f"{name}-{theme}-error.png"))

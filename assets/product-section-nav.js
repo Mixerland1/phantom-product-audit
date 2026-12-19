@@ -10,6 +10,7 @@
     const sticky = context && ['sticky','fixed'].includes(getComputedStyle(context).position);
     main.style.setProperty('--product-context-height', (sticky ? Math.ceil(context.getBoundingClientRect().height) : 0) + 'px');
     main.style.setProperty('--product-section-nav-height', Math.ceil(nav.getBoundingClientRect().height) + 'px');
+    main.style.setProperty('--product-scroll-padding', (parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0) + 'px');
   };
   measure();
   if ('ResizeObserver' in window) {
@@ -23,10 +24,12 @@
     pending = false;
     const rect = nav.getBoundingClientRect();
     const stickyTop = parseFloat(getComputedStyle(nav).top) || 0;
-    const offset = Math.min(rect.bottom, stickyTop + rect.height) + 18;
+    const offset = Math.min(rect.bottom, stickyTop + rect.height) + 24;
+    const rootPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
     // The four semantic destinations need not be in label order in the original content.
     const visible = entries.map(e => ({...e,top:e.target.getBoundingClientRect().top}))
-      .filter(e => e.top <= offset).sort((a,b) => b.top - a.top);
+      .filter(e => e.top <= Math.max(offset, (parseFloat(getComputedStyle(e.target).scrollMarginTop) || 0) + rootPadding + 12))
+      .sort((a,b) => b.top - a.top);
     const active = visible[0]?.link || links[0];
     links.forEach(link => {
       if (link === active) link.setAttribute('aria-current','location');
