@@ -257,6 +257,23 @@ html body main nav.solutions-switcher .solutions-switcher-neighbor:is(:hover,:fo
 html body main nav.solutions-switcher .solutions-switcher-label:is(:hover,:focus-visible),
 html body main .context-nav a:is(:hover,:focus-visible){color:#b82743}
 html[data-theme=dark] body main :is(nav.solutions-switcher,.context-nav) a:is(:hover,:focus-visible){color:#ff9bb0}
+/* News had its own tablet grid: use the same breakpoint and columns as Company. */
+@media (min-width:701px) and (max-width:900px){
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-layout{
+    grid-template-columns:36px minmax(0,1fr) minmax(136px,1fr) minmax(0,1fr) 36px;
+    grid-template-rows:auto;gap:6px;padding:0;
+  }
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-neighbor--previous{grid-column:2;grid-row:1}
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-neighbor--next{grid-column:4;grid-row:1}
+}
+@media (min-width:481px) and (max-width:700px){
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-layout{
+    grid-template-columns:36px minmax(0,1fr) minmax(0,1fr) 36px;
+    grid-template-rows:auto auto;gap:2px 6px;padding:4px 0;
+  }
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-neighbor--previous{grid-column:2;grid-row:2}
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-neighbor--next{grid-column:3;grid-row:2}
+}
 html body main .product-sector-links{
   display:flex;justify-content:center;flex-wrap:wrap;gap:12px 24px;padding-block:14px;
 }
