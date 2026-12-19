@@ -32,6 +32,23 @@
 <link rel="stylesheet" href="assets/phantom-landscape-v1.css?v=20261215-board-flip1">
 <link rel="stylesheet" href="assets/product-visual-standard.css?v=20261219-1">
 <link rel="stylesheet" href="assets/product-section-nav.css?v=20261220-section-order">
+<style id="pro6-delta-layout">
+/* Page-local: one benefits section and independent, content-sized groups. */
+.pro6-benefits > .capacity{margin-top:clamp(20px,3vw,36px);gap:clamp(16px,3vw,32px);grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:stretch}
+.pro6-benefits .capacity-card{padding:clamp(20px,2.5vw,30px)}
+.pro6-benefits .capacity-card h3{font-size:clamp(19px,2vw,24px);line-height:1.25;margin:0}
+.pro6-benefits .capacity-card p{margin-top:12px}
+.pro6-benefits .capacity-list{margin-top:20px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pro6-benefits .capacity-item{padding:12px;min-width:0}
+.pro6-benefits .benefits{gap:12px;align-content:center}
+.pro6-benefits .benefit{display:block;padding:22px 24px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.pro6-benefits .benefit:last-child{border:1px solid var(--line)}
+.pro6-benefits .benefit h3{margin-bottom:8px;min-height:0!important}
+#capabilities .feature h3{min-height:0!important}
+.pro6-spec > .spec{max-width:1000px;margin:clamp(22px,3vw,36px) auto 0}
+@media(max-width:900px){.pro6-benefits > .capacity{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:380px){.pro6-benefits .capacity-item{padding:10px 8px}}
+</style>
 </head>
 <body>
 <header class="header">
@@ -73,7 +90,7 @@
 
 
 <h1><span class="phantom-name-unit">Phantom&nbsp;Pro уровня&nbsp;6</span></h1>
-<p class="lead">Сервер записи в&nbsp;индустриальном корпусе 4U для&nbsp;проектов с&nbsp;большим числом линий связи. В&nbsp;одном корпусе можно разместить до&nbsp;11 интерфейсных плат Phantom, сохранив потенциал дальнейшего расширения в&nbsp;пределах выбранной конфигурации.</p>
+<p class="lead">Сервер записи переговоров для&nbsp;проектов с&nbsp;большим числом линий связи. Промышленное исполнение для&nbsp;монтажа в&nbsp;стойку и&nbsp;гибкого подбора конфигурации.</p>
 <div class="hero-actions">
 <a class="button" href="#request">Обсудить конфигурацию</a>
 <a class="button button--ghost" href="#specification">Характеристики</a>
@@ -81,7 +98,7 @@
 <ul class="hero-points">
 <li><strong>до&nbsp;11</strong><span>плат «Фантом»</span></li>
 <li><strong>4U</strong><span>для&nbsp;стойки 19″</span></li>
-<li><strong>расширение</strong><span>системы</span></li>
+<li><strong>220 / 48&nbsp;В</strong><span>варианты питания</span></li>
 </ul>
 </div>
 <div class="device product-visual product-visual--photo">
@@ -91,11 +108,13 @@
 </section>
 <nav class="product-section-nav" aria-label="Разделы продукта"><div class="wrap product-section-nav-inner"><a href="#product-description">Описание</a><a href="#product-benefits">Преимущества</a><a href="#capabilities">Применение</a><a href="#specification">Спецификация</a></div></nav>
 
-<section class="section">
-<div class="wrap capacity">
+<section class="section" id="product-benefits">
+<div class="wrap pro6-benefits">
+<p class="eyebrow product-section-rubric">Преимущества</p>
+<h2 class="mdis-section-title"><span class="mdis-heading-label">Ёмкость и&nbsp;расширение системы</span></h2>
+<div class="capacity">
 <div class="capacity-card">
-<p class="eyebrow">Возможности системы</p>
-<h2 class="mdis-local-heading">Предельная ёмкость записи</h2>
+<h3>Предельная ёмкость записи</h3>
 <p>Максимальные значения для&nbsp;каждого типа линий зависят от&nbsp;конфигурации</p>
 <div class="capacity-list">
 <div class="capacity-item">
@@ -117,17 +136,14 @@
 </div>
 <p class="capacity-note">Окончательная спецификация согласовывается с&nbsp;производителем.</p>
 </div>
-<div class="benefits" id="product-benefits">
-<p class="eyebrow product-section-rubric">Преимущества</p><h2 class="mdis-local-heading">Резерв для&nbsp;развития</h2>
+<div class="benefits">
 <article class="benefit">
-<div class="benefit-number">01</div>
 <div>
 <h3>Простота переконфигурирования</h3>
 <p>Замена процессора, установка дополнительных дисков, RAID‑массивов, стримеров и&nbsp;другого оборудования</p>
 </div>
 </article>
 <article class="benefit">
-<div class="benefit-number">02</div>
 <div>
 <h3>Повышенная надёжность</h3>
 <p>Оборудование выполнено в&nbsp;соответствии со&nbsp;стандартом индустриальных компьютеров</p>
@@ -135,31 +151,30 @@
 </article>
 </div>
 </div>
+</div>
 </section>
 <section class="section white" id="capabilities">
 <div class="wrap">
 <div class="section-head">
-<p class="eyebrow product-section-rubric">Применение</p><h2 class="mdis-section-title"><span class="mdis-heading-label">Запись линий связи и&nbsp;управление</span></h2>
-<p class="intro">Сервер поддерживает регистрацию линий АТС Элтекс, Протей, Триком, Миником, Искрател, Avaya, Alcatel, Siemens, NEC, LG, Panasonic и&nbsp;других производителей.</p>
+<p class="eyebrow product-section-rubric">Применение</p><h2 class="mdis-section-title"><span class="mdis-heading-label">Подключение и&nbsp;управление</span></h2>
+
 </div>
 <div class="feature-grid product-dedup-two">
 <article class="feature">
-<h3>Запись<br>линий связи</h3>
-<p>Регистрация аналоговых и&nbsp;цифровых линий, потоков E1 и&nbsp;VoIP в&nbsp;составе проектной конфигурации</p>
+<h3>Подключение к&nbsp;АТС</h3>
+<p>Регистрация линий АТС Элтекс, Протей, Триком, Миником, Искрател, Avaya, Alcatel, Siemens, NEC, LG, Panasonic и&nbsp;других производителей</p>
 </article>
 <article class="feature">
-<h3>Единый<br>доступ</h3>
-<p>Доступ к&nbsp;системе организуется по&nbsp;сети и/или&nbsp;под&nbsp;локальным управлением</p>
+<h3>Доступ к&nbsp;системе</h3>
+<p>Управление системой по&nbsp;сети, локально или&nbsp;обоими способами</p>
 </article>
 
 </div>
 </div>
 </section>
 <section class="section white" id="specification">
-<div class="wrap spec-layout">
-<aside class="spec-aside">
-<p class="eyebrow product-section-rubric">Спецификация</p><h2 class="mdis-local-heading">Платформа уровня 6</h2>
-</aside>
+<div class="wrap pro6-spec">
+<p class="eyebrow product-section-rubric">Спецификация</p><h2 class="mdis-section-title"><span class="mdis-heading-label">Технические характеристики</span></h2>
 <div class="spec" role="table" aria-label="Характеристики Phantom Pro уровня 6">
 <div class="spec-row" role="row">
 <span role="rowheader">Корпус</span>
