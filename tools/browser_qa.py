@@ -604,8 +604,11 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('a[href="support-phantom-cross.html"]').count() >= 1,
                 "Monitoring has no local documentation link")
     if filename == "phantom-asr.html":
-        require(page.locator("ol.process > li.process-node").count() == 5,
-                "ASR process must preserve five ordered technical steps")
+        require(page.locator(".hero .visual .visual-node").count() == 3
+                and page.locator("#workflow ol.process").count() == 0
+                and "АТС" in page.locator("#workflow").inner_text()
+                and "IP-инфраструктуру" in page.locator("#workflow").inner_text(),
+                "ASR must retain its one hero diagram and upstream source details without a duplicate diagram")
     if filename == "selective-recording.html":
         for href in ["phantom-active.html", "ip-telephony.html",
                      "telephone-recording.html"]:

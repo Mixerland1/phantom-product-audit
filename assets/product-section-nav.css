@@ -53,3 +53,8 @@ html body main .product-section-rubric {
   max-width:100%;
 }
 html[data-theme="dark"] body main .product-section-rubric {color:#ff788e!important}
+
+/* Content audit: use the entire row when a redundant third card was removed. */
+@media(min-width:761px) {
+  main :is(.feature-grid,.micro-comparison).product-dedup-two {grid-template-columns:repeat(2,minmax(0,1fr))}
+}

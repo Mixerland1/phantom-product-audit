@@ -63,6 +63,27 @@ try:
                     nav = page.locator("main > .product-section-nav")
                     links = nav.locator("a")
                     assert links.all_text_contents() == ["Описание","Преимущества","Применение","Спецификация"]
+                    if name == "phantom-micro":
+                        assert page.locator("section#interfaces,.micro-pair").count() == 0
+                        assert page.locator("#interfaces").count() == 1
+                        assert page.locator("#specification .micro-spec").count() == 1
+                        assert page.locator(".hero").get_by_text("До 8", exact=True).count() == 1
+                        assert page.locator(".hero").get_by_text("До 20", exact=True).count() == 1
+                    if name == "phantom-boards":
+                        assert page.locator("#families table").count() == 0
+                        assert page.locator("#families .board-warning").count() == 1
+                    if name == "phantom-asr":
+                        assert page.locator("#workflow .process").count() == 0
+                        assert page.locator(".hero .visual-node").count() == 3
+                    if name == "stantsiya-zapisi":
+                        assert page.locator("#workflow .sz-flow").count() == 0
+                        assert page.locator("#lines [role=row]").count() == 4
+                    if name == "aviaton":
+                        assert page.locator(".capacity-list").count() == 0
+                        assert "192" in page.locator(".capacity-note").first.inner_text()
+                    if name == "pultex":
+                        assert page.locator("section#energy").count() == 0
+                        assert page.locator("#industries #energy").count() == 1
                     rubrics = page.locator("main .product-section-rubric")
                     assert rubrics.count() == 3
                     for link in links.all()[1:]:
