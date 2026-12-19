@@ -582,15 +582,10 @@ def inspect_nav(page, filename: str, width: int):
     if filename in product_cycle:
         pos = product_cycle.index(filename)
         prev_product, next_product = product_cycle[(pos-1)%len(product_cycle)], product_cycle[(pos+1)%len(product_cycle)]
-        product_nav = page.locator(".product-switcher")
-        if product_nav.count():
-            require(product_nav.locator(".product-carousel-control").count() == 2, "Product carousel controls missing")
-            for control, destination in zip(product_nav.locator(".product-carousel-control").all(), [prev_product, next_product]):
-                expected_name = {"phantom-micro.html":"Phantom MICRO","phantom-pc-2.html":"Phantom PC 2","phantom-pro-level-5.html":"Phantom Pro уровня 5","phantom-pro-level-6.html":"Phantom Pro уровня 6","phantom-ultra.html":"Phantom Ultra","phantom-boards.html":"Интерфейсные платы","phantom-cross.html":"Phantom Cross","phantom-active.html":"Phantom Active","phantom-monitoring.html":"Мониторинг Phantom","phantom-asr.html":"ASR – переговоры в тексте","stantsiya-zapisi.html":"Станция записи","aviaton.html":"Авиатон","pultex.html":"PultEx"}[destination]
-                require(control.get_attribute("aria-label").endswith(expected_name), "Product arrow order differs from menu")
-        else:
-            require(page.locator(f'.solutions-switcher-neighbor--previous[href="{prev_product}"]').count() == 1, "Previous product mismatch")
-            require(page.locator(f'.solutions-switcher-neighbor--next[href="{next_product}"]').count() == 1, "Next product mismatch")
+        require(page.locator(".product-switcher").count() == 0, "Legacy product strip must not return")
+        require(page.locator(f'.solutions-switcher-neighbor--previous[href="{prev_product}"]').count() == 1, "Previous product mismatch")
+        require(page.locator(f'.solutions-switcher-neighbor--next[href="{next_product}"]').count() == 1, "Next product mismatch")
+        require(page.locator('.solutions-switcher-label[href="phantom-catalog.html"]').count() == 1, "Product catalogue hub missing")
     if filename == "pultex.html":
         require(page.locator('a[href^="https://pultex.pro/wp-content/uploads/"]').count() == 4,
                 "PultEx must link four specific manufacturer documents")
@@ -659,17 +654,18 @@ def inspect_nav(page, filename: str, width: int):
     for strip in page.locator("main nav.solutions-switcher, main .product-switcher").all():
         if strip.is_visible():
             require(strip.evaluate("""el => {
-                const selectors = el.matches('.product-switcher') ? '.product-parent-link,.product-next-link,.product-carousel-label' : '.solutions-switcher-neighbor,.solutions-switcher-label';
-                const labels = [...el.querySelectorAll(selectors)];
+                const labels = [...el.querySelectorAll('.solutions-switcher-neighbor')];
+                const center = el.querySelector('.solutions-switcher-label');
                 const s = getComputedStyle(el);
-                return s.position === 'sticky' && labels.length === 3 && labels.every(x => parseFloat(getComputedStyle(x).fontSize) <= 10) && el.scrollWidth <= el.clientWidth + 2;
+                return el.matches('nav.solutions-switcher') && s.position === 'sticky' && labels.length === 2 && center && labels.every(x => getComputedStyle(x).fontSize === '12px') && getComputedStyle(center).fontSize === '13px' && el.scrollWidth <= el.clientWidth + 2;
             }"""), f"Shared sticky navigation standard failed on {filename}")
             require(strip.evaluate("""el => {
-                const toolbar = el.querySelector('.solutions-switcher-toolbar,.product-carousel-toolbar');
-                const row = el.querySelector('.solutions-switcher-layout,.product-switcher-row');
-                if (!toolbar || !row) return false;
-                const b=toolbar.getBoundingClientRect(), r=row.getBoundingClientRect();
-                return Math.abs((b.left+b.right)/2-(r.left+r.right)/2) <= 3 && parseFloat(getComputedStyle(row).columnGap) >= 16;
+                const center = el.querySelector('.solutions-switcher-label');
+                const row = el.querySelector('.solutions-switcher-layout');
+                if (!center || !row) return false;
+                const b=center.getBoundingClientRect(), r=row.getBoundingClientRect();
+                return Math.abs((b.left+b.right)/2-(r.left+r.right)/2) <= 3 &&
+                    [...el.querySelectorAll('.solutions-switcher-control')].every(x=>getComputedStyle(x).borderRadius==='0px'&&getComputedStyle(x).boxShadow==='none');
             }"""), f"Sticky navigation alignment failed on {filename}")
     if filename == "phantom-catalog.html":
         require(page.locator("#boards a.board-photo").evaluate_all("els=>els.length===3&&els.every(e=>getComputedStyle(e).overflow==='hidden'&&getComputedStyle(e).perspective==='650px')"), "Board flip must be clipped inside photo tiles")
@@ -702,7 +698,7 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator("main > .hero + .catalog-sticky-nav").count() == 1 and page.locator(".catalog-sticky-nav").evaluate("el => getComputedStyle(el).position") == "sticky", "Catalog sticky navigation missing")
         require(page.locator(".catalog-sticky-nav .solutions-switcher-layout > .solutions-switcher-toolbar > .solutions-switcher-control").count() == 2, "Catalog must use the shared strip layout and two arrow controls")
         require(page.locator(".catalog-sticky-nav .solutions-switcher-label").get_attribute("data-open-site-menu") == "Продукты", "Catalog strip must open the products menu")
-        require(page.locator(".catalog-sticky-nav .solutions-switcher-neighbor").first.evaluate("el => parseFloat(getComputedStyle(el).fontSize)") <= 10, "Catalog strip typography must match the shared navigation")
+        require(page.locator(".catalog-sticky-nav .solutions-switcher-neighbor").first.evaluate("el => parseFloat(getComputedStyle(el).fontSize)") == 12, "Catalog strip typography must match the shared navigation")
         require(page.locator(".catalog-sticky-nav .solutions-switcher-neighbor--previous").get_attribute("href") == "pultex.html" and page.locator(".catalog-sticky-nav .solutions-switcher-neighbor--next").get_attribute("href") == "phantom-micro.html", "Catalog sticky navigation routes changed")
         require(page.locator("#comparison .details").count() == 0, "Catalog redundant comparison commentary returned")
         expected_catalog = ["", "telephone-recording", "comparison", "boards", "platform", "dispatcher-recording", "site-consultation"]

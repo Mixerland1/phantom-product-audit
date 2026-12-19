@@ -1,0 +1,38 @@
+name: Phantom context navigation QA
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '*.html'
+      - 'assets/footer-next.js'
+      - "assets/footer-layout-v2.css"
+      - 'tools/context_navigation_qa.py'
+      - '.github/workflows/phantom-context-navigation-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  context:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [375, 768, 1024, 1440]
+    env:
+      PHANTOM_QA_WIDTH: ${{ matrix.width }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: node tools/build_site_search_index.mjs --check
+      - run: python tools/context_navigation_qa.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: context-navigation-${{ matrix.width }}
+          path: qa-artifacts/context-navigation-${{ matrix.width }}
+          if-no-files-found: warn
