@@ -14,7 +14,7 @@ manifest = json.loads((INDEX / "site-search-index.json").read_text())
 pages = [x["href"] for i in range(1, manifest["parts"]+1)
          for x in json.loads((INDEX / f"site-search-index-{i}.json").read_text())["items"]]
 assert len(pages) == manifest["count"] == len(set(pages))
-products = "phantom-micro phantom-pc-2 phantom-pro-level-5 phantom-pro-level-6 phantom-ultra phantom-boards phantom-cross phantom-active phantom-monitoring phantom-asr stantsiya-zapisi aviaton pultex".split()
+products = "phantom-pro-level-6 phantom-pro-level-5 phantom-pc-2 phantom-micro phantom-ultra phantom-boards phantom-cross phantom-active phantom-monitoring phantom-asr stantsiya-zapisi aviaton pultex".split()
 width = int(os.getenv("PHANTOM_QA_WIDTH", "375"))
 out = ROOT / "qa-artifacts" / f"context-navigation-{width}"
 out.mkdir(parents=True, exist_ok=True)
