@@ -1,0 +1,39 @@
+name: Phantom product visual and navigation QA
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '*.html'
+      - 'assets/product-visual-standard.css'
+      - 'assets/product-section-nav.*'
+      - 'assets/phantom-landscape-v1.*'
+      - 'tools/product_visual_navigation_qa.py'
+      - '.github/workflows/phantom-product-visual-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  product:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [375, 768, 1024, 1440]
+    env:
+      PHANTOM_QA_WIDTH: ${{ matrix.width }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: node tools/build_site_search_index.mjs --check
+      - run: python tools/product_visual_navigation_qa.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: product-visual-${{ matrix.width }}
+          path: qa-artifacts/product-visual-${{ matrix.width }}
+          if-no-files-found: warn

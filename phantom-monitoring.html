@@ -65,6 +65,7 @@ main>.hero h1:after{content:"";display:block;width:54px;height:4px;border-radius
 <style>/* Audit: accessible text colors and keyboard focus, scoped to this page. */html[data-theme="dark"] .site-consultation .sc-eyebrow{color:#ff8094}</style>
 <link rel="stylesheet" href="assets/phantom-landscape-v1.css?v=20261215-board-flip1">
 <link rel="stylesheet" href="assets/product-visual-standard.css?v=20261219-1">
+<link rel="stylesheet" href="assets/product-section-nav.css?v=20261219-1">
 </head><body>
 <header class="header"></header>
 <main id="top">
@@ -80,6 +81,8 @@ main>.hero h1:after{content:"";display:block;width:54px;height:4px;border-radius
 <div class="mon-diagram-arrow" aria-hidden="true">↙ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ↘</div>
 <div class="mon-diagram-split"><div class="mon-diagram-branch"><div class="mon-diagram-node">Phantom&nbsp;Mon&nbsp;Web&nbsp;App</div><small>Web-панель мониторинга</small></div><div class="mon-diagram-branch"><div class="mon-diagram-node">Система мониторинга заказчика</div><small>Внешний эксплуатационный контур</small></div></div>
 <small class="mon-diagram-tip">Схема показывает логические роли компонентов; фактический состав зависит от&nbsp;версии и&nbsp;конфигурации.</small></div></div></section>
+<nav class="product-section-nav" aria-label="Разделы продукта"><div class="wrap product-section-nav-inner"><a href="#architecture">Описание</a><a href="#modes">Преимущества</a><a href="#distributed">Применение</a><a href="#parameters">Спецификация</a></div></nav>
+
 <section class="section" id="architecture"><div class="wrap"><div class="section-head"><h2 class="mdis-section-title"><span class="mdis-heading-label">Компоненты мониторинга</span></h2><p class="intro">Phantom&nbsp;Logger и&nbsp;Server выполняют основные функции системы записи. Monitoring Agent и&nbsp;Mon Web App служат для&nbsp;наблюдения за&nbsp;состоянием компонентов; они не&nbsp;заменяют ядро регистрации и&nbsp;архив.</p></div></div></section>
 
 <section class="section" id="modes"><div class="wrap"><div class="section-head"><h2 class="mdis-section-title"><span class="mdis-heading-label">Отдельный Web-интерфейс или&nbsp;внешний мониторинг</span></h2><p class="intro">Модуль рассчитан на&nbsp;два способа использования. Внешний контур определяется инфраструктурой заказчика.</p></div><div class="mon-grid mon-grid--2"><article class="mon-card"><h3>Собственная Web-панель</h3><p>Phantom&nbsp;Mon&nbsp;Web&nbsp;App получает данные по&nbsp;SNMP и&nbsp;отображает состояние системы в&nbsp;отдельном Web-интерфейсе мониторинга.</p></article>
@@ -103,4 +106,5 @@ main>.hero h1:after{content:"";display:block;width:54px;height:4px;border-radius
 <script src="assets/site-header.js?v=20261218-name-wrap"></script>
 <script src="assets/site-consultation.js?v=20261214-seam-v2"></script>
 <script src="assets/phantom-landscape-v1.js?v=20261215-catalog-polish1"></script>
+<script src="assets/product-section-nav.js?v=20261219-1"></script>
 </body></html>
