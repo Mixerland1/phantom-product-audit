@@ -15,9 +15,10 @@
 
   <style>
 .hero .micro-title{font-size:clamp(38px,4.1vw,56px);line-height:1.06;letter-spacing:-.035em}
-.micro-visual{display:grid;align-content:center;gap:12px;min-height:330px;padding:22px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.80);box-shadow:0 22px 58px rgba(38,51,71,.10)}
+.micro-visual{display:grid;align-content:center;gap:12px;min-height:330px;padding:22px;position:relative;isolation:isolate;border:1px solid transparent;background:none}
+.micro-visual::before{content:"";position:absolute;inset:-8% -3%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,rgba(239,246,251,.94) 0%,rgba(230,240,248,.86) 35%,rgba(221,235,246,.48) 58%,rgba(221,235,246,0) 76%)}
 .micro-product-image{display:block;width:100%;max-width:720px;max-height:315px;height:auto;margin:auto;object-fit:contain;filter:drop-shadow(0 16px 19px #18334a29)}
-html[data-theme="dark"] .micro-visual{background:rgba(11,24,41,.80)}
+html[data-theme="dark"] .micro-visual::before{background:radial-gradient(ellipse at 50% 50%,rgba(42,62,82,.94) 0%,rgba(30,49,70,.84) 35%,rgba(21,39,60,.48) 58%,rgba(21,39,60,0) 76%)}
 html[data-theme="dark"] .micro-product-image{filter:drop-shadow(0 15px 19px #0008)}
 .micro-note{margin:20px 0 0;color:var(--muted);line-height:1.65}
 .micro-note a,.micro-comparison a,#one-card a{color:#c8102a;text-underline-offset:3px}
