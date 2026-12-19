@@ -100,6 +100,28 @@
   const isProduct=productIndex!==-1;
   const isSolution=solutionIndex!==-1;
   const isCompany=companyIndex!==-1||isContacts;
+  // Canonical products use the very same context strip as Company. The old
+  // product renderer is still loaded by historical page templates; consume its
+  // output, retaining its additional sector destinations as normal links.
+  const legacyProductStrip=isProduct&&document.querySelector('.product-switcher');
+  if(legacyProductStrip&&hero){
+    const relatedLinks=[...legacyProductStrip.querySelectorAll('.product-parent-link,.product-next-link')]
+      .filter(link=>!link.getAttribute('href')?.endsWith('phantom-catalog.html'));
+    if(relatedLinks.length){
+      const related=document.createElement('nav');
+      related.className='product-sector-links wrap';
+      related.setAttribute('aria-label','Связанные отраслевые решения');
+      for(const oldLink of relatedLinks){
+        const link=document.createElement('a');
+        link.href=oldLink.getAttribute('href');link.textContent=oldLink.textContent.trim();
+        related.append(link);
+      }
+      const main=hero.parentElement;
+      const request=main.querySelector(':scope > #request, :scope > #contact');
+      if(request)request.before(related);else main.append(related);
+    }
+    legacyProductStrip.remove();
+  }
   if(hero&&(isCompany||isDocumentation||isSupport||isProduct||isSolution)&&!document.querySelector('.solutions-switcher')&&!document.querySelector('.product-switcher')){
     const docsContext=()=>isDocumentation;
     const pagesFor=()=>isContacts?contactPages:isCompany?companyPages:docsContext()?documentationPages:isSupport?supportPages:isProduct?productPages:solutionPages;
@@ -112,6 +134,7 @@
     };
     const switcher=document.createElement('nav');
     switcher.className='solutions-switcher';
+    if(legacyProductStrip)switcher.id='product-navigation';
     switcher.setAttribute('aria-label',navigationName);
     switcher.innerHTML=`<div class="wrap"><div class="solutions-switcher-layout"><a class="solutions-switcher-neighbor solutions-switcher-neighbor--previous" href="${pageAt(-1).path}">${pageAt(-1).name}</a><div class="solutions-switcher-toolbar"><button class="solutions-switcher-control" type="button" aria-label="${previousName}" title="${previousName}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><a class="solutions-switcher-label" href="${allLink}">${allLabel}</a><button class="solutions-switcher-control" type="button" aria-label="${nextName}" title="${nextName}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div><a class="solutions-switcher-neighbor solutions-switcher-neighbor--next" href="${pageAt(1).path}">${pageAt(1).name}</a></div></div>`;
     if(isSolution){const hub=switcher.querySelector('.solutions-switcher-label');hub.dataset.openSiteMenu='Решения';hub.setAttribute('aria-label','Открыть меню решений');}
@@ -198,6 +221,64 @@
     style.textContent+="\n/* Compact contextual navigation, shared across all sections. */\nhtml body main :is(.context-nav,.solutions-switcher,.product-switcher){box-shadow:none}\nhtml body main :is(.context-nav,.solutions-switcher,.product-switcher) > .wrap{min-height:50px;padding-block:4px}\nhtml body main nav.solutions-switcher :is(.solutions-switcher-neighbor,.solutions-switcher-label),html body main .product-switcher :is(.product-parent-link,.product-next-link,.product-carousel-label),html body main .context-nav a{font-size:13px;font-weight:550;letter-spacing:normal;text-transform:none;line-height:1.35}\nhtml body main nav.solutions-switcher .solutions-switcher-label,html body main .product-switcher .product-carousel-label{color:var(--ink);font-weight:750;position:relative;padding-block:5px}\nhtml body main nav.solutions-switcher .solutions-switcher-label::after,html body main .product-switcher .product-carousel-label::after{content:\"\";position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:32px;height:2px;background:var(--red)}\nhtml body main nav.solutions-switcher .solutions-switcher-control,html body main .product-switcher .product-carousel-control,html body main .context-nav a svg{border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--muted);width:36px;height:36px;min-width:36px;flex-basis:36px}\nhtml body main nav.solutions-switcher .solutions-switcher-control:is(:hover,:focus-visible),html body main .product-switcher .product-carousel-control:is(:hover,:focus-visible),html body main .context-nav a:is(:hover,:focus-visible) svg{background:transparent;box-shadow:none;color:var(--red)}\nhtml body main nav.solutions-switcher .solutions-switcher-layout{grid-template-columns:36px minmax(0,1fr) minmax(136px,1fr) minmax(0,1fr) 36px;grid-template-rows:auto;gap:6px;padding:0}\nhtml body main nav.solutions-switcher .solutions-switcher-toolbar{display:contents}\nhtml body main nav.solutions-switcher .solutions-switcher-control:first-child{grid-column:1;grid-row:1}\nhtml body main nav.solutions-switcher .solutions-switcher-neighbor--previous{grid-column:2;grid-row:1;justify-self:start;text-align:left}\nhtml body main nav.solutions-switcher .solutions-switcher-label{grid-column:3;grid-row:1;justify-self:center;min-width:0;max-width:100%}\nhtml body main nav.solutions-switcher .solutions-switcher-neighbor--next{grid-column:4;grid-row:1;justify-self:end;text-align:right}\nhtml body main nav.solutions-switcher .solutions-switcher-control:last-child{grid-column:5;grid-row:1}\n@media(max-width:700px){html body main nav.solutions-switcher .solutions-switcher-layout{grid-template-columns:36px minmax(0,1fr) minmax(0,1fr) 36px;grid-template-rows:auto auto;gap:2px 6px;padding-block:4px}html body main nav.solutions-switcher .solutions-switcher-label{grid-column:1/-1;grid-row:1}html body main nav.solutions-switcher .solutions-switcher-control:first-child,html body main nav.solutions-switcher .solutions-switcher-control:last-child,html body main nav.solutions-switcher .solutions-switcher-neighbor--previous,html body main nav.solutions-switcher .solutions-switcher-neighbor--next{grid-row:2}html body main nav.solutions-switcher .solutions-switcher-neighbor--next{grid-column:3}html body main nav.solutions-switcher .solutions-switcher-control:last-child{grid-column:4}html body main nav.solutions-switcher .solutions-switcher-neighbor{font-size:12px;overflow-wrap:anywhere}}\n";
     style.textContent+="\nhtml body main :is(.context-nav,.solutions-switcher,.product-switcher){background:color-mix(in srgb,var(--paper) 35%,var(--canvas) 65%);box-shadow:none}\nhtml body main :is(.context-nav,.solutions-switcher,.product-switcher) > .wrap{min-height:48px;padding-block:3px}\nhtml body main nav.solutions-switcher .solutions-switcher-neighbor,html body main .product-switcher :is(.product-parent-link,.product-next-link),html body main .context-nav a{font-size:12px;font-weight:500;color:var(--muted)}\nhtml body main nav.solutions-switcher .solutions-switcher-label,html body main .product-switcher .product-carousel-label{font-size:13px;font-weight:600;color:var(--ink)}\nhtml body main nav.solutions-switcher .solutions-switcher-neighbor:is(:hover,:focus-visible),html body main .product-switcher :is(.product-parent-link,.product-next-link):is(:hover,:focus-visible),html body main .context-nav a:is(:hover,:focus-visible){color:var(--red)}\n";
     style.textContent+="\nhtml body main :is(nav.solutions-switcher,.product-switcher) :is(.solutions-switcher-control,.product-carousel-control):hover,html body main .context-nav a:hover svg{background:transparent!important;border-color:transparent!important;box-shadow:none!important;color:#3278B5!important;transform:none!important}\nhtml body main :is(nav.solutions-switcher,.product-switcher) :is(.solutions-switcher-control,.product-carousel-control):hover svg{color:#3278B5!important;stroke:currentColor}\nhtml body main :is(nav.solutions-switcher,.product-switcher) :is(.solutions-switcher-control,.product-carousel-control):hover:not(:focus-visible){outline:none!important}\n";
+    style.textContent+=`
+/* Company / Reviews — canonical contextual strip on all public pages. */
+html body main :is(nav.solutions-switcher,.context-nav){
+  --context-bg:color-mix(in srgb,#fff 35%,#f5f8fc 65%);
+  --context-line:#dce6ee;--context-ink:#193048;--context-muted:#61768b;
+  background:var(--context-bg);border-color:var(--context-line);
+  font-family:Inter,Arial,sans-serif;
+}
+html[data-theme=dark] body main :is(nav.solutions-switcher,.context-nav){
+  --context-bg:color-mix(in srgb,#1b2c42 35%,#111c2c 65%);
+  --context-line:#374e64;--context-ink:#edf5fd;--context-muted:#b9cadd;
+}
+html body main nav.solutions-switcher .solutions-switcher-label{
+  color:var(--context-ink);font-family:Inter,Arial,sans-serif;font-size:13px;font-weight:600;line-height:1.35;
+}
+html body main nav.solutions-switcher .solutions-switcher-neighbor,
+html body main .context-nav a{
+  color:var(--context-muted);font-family:Inter,Arial,sans-serif;font-size:12px;font-weight:500;line-height:1.35!important;
+}
+html body main nav.solutions-switcher .solutions-switcher-label::after{background:#e30f2d!important}
+html body main nav.solutions-switcher .solutions-switcher-control,
+html body main .context-nav a svg{
+  border:0!important;border-radius:0!important;background:transparent!important;
+  color:var(--context-muted)!important;box-shadow:none!important;transition:none!important;
+}
+html body main nav.solutions-switcher .solutions-switcher-control:is(:hover,:focus-visible),
+html body main .context-nav a:is(:hover,:focus-visible) svg{
+  color:#3278B5!important;transform:none!important;background:transparent!important;box-shadow:none!important;
+}
+html body main :is(nav.solutions-switcher,.context-nav) :is(a,button):focus-visible{
+  outline:2px solid #e30f2d;outline-offset:3px;
+}
+html body main nav.solutions-switcher .solutions-switcher-neighbor:is(:hover,:focus-visible),
+html body main nav.solutions-switcher .solutions-switcher-label:is(:hover,:focus-visible),
+html body main .context-nav a:is(:hover,:focus-visible){color:#b82743}
+html[data-theme=dark] body main :is(nav.solutions-switcher,.context-nav) a:is(:hover,:focus-visible){color:#ff9bb0}
+/* News had its own tablet grid: use the same breakpoint and columns as Company. */
+@media (min-width:701px) and (max-width:900px){
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-layout{
+    grid-template-columns:36px minmax(0,1fr) minmax(136px,1fr) minmax(0,1fr) 36px;
+    grid-template-rows:auto;gap:6px;padding:0;
+  }
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-neighbor--previous{grid-column:2;grid-row:1}
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-neighbor--next{grid-column:4;grid-row:1}
+}
+@media (min-width:481px) and (max-width:700px){
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-layout{
+    grid-template-columns:36px minmax(0,1fr) minmax(0,1fr) 36px;
+    grid-template-rows:auto auto;gap:2px 6px;padding:4px 0;
+  }
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-neighbor--previous{grid-column:2;grid-row:2}
+  html body main nav.solutions-switcher.news-publication-switcher .solutions-switcher-neighbor--next{grid-column:3;grid-row:2}
+}
+html body main .product-sector-links{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:12px 24px;padding-block:14px;
+}
+html body main .product-sector-links a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+`;
     document.head.appendChild(style);
   }
 
