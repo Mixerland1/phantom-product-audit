@@ -24,10 +24,10 @@
     :pathname==='/'||pathname.endsWith('/index.html');
   // Product cycle follows the local product dropdown; Granulex external.
   const productPages=[
-    {path:'phantom-micro.html',name:'Phantom MICRO'},
-    {path:source?'08_Phantom_PC_2.html':'phantom-pc-2.html',name:'Phantom PC 2'},
-    {path:source?'06_Phantom_Pro_уровень_5.html':'phantom-pro-level-5.html',name:'Phantom Pro уровня 5'},
     {path:source?'07_Phantom_Pro_уровень_6.html':'phantom-pro-level-6.html',name:'Phantom Pro уровня 6'},
+    {path:source?'06_Phantom_Pro_уровень_5.html':'phantom-pro-level-5.html',name:'Phantom Pro уровня 5'},
+    {path:source?'08_Phantom_PC_2.html':'phantom-pc-2.html',name:'Phantom PC 2'},
+    {path:'phantom-micro.html',name:'Phantom MICRO'},
     {path:source?'09_Фантом_Ультра.html':'phantom-ultra.html',name:'Phantom Ultra'},
     {path:'phantom-boards.html',name:'Интерфейсные платы'},
     {path:'phantom-cross.html',name:'Phantom Cross'},

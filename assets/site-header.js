@@ -85,10 +85,10 @@
   ];
   const productGroups=[
     {title:'Оборудование',items:[
-      {label:'Phantom MICRO',href:'phantom-micro.html'},
-      {label:'Phantom PC 2',href:paths.pc2},
-      {label:'Phantom Pro уровня 5',href:paths.pro5},
       {label:'Phantom Pro уровня 6',href:paths.pro6},
+      {label:'Phantom Pro уровня 5',href:paths.pro5},
+      {label:'Phantom PC 2',href:paths.pc2},
+      {label:'Phantom MICRO',href:'phantom-micro.html'},
       {label:'Phantom Ultra',href:paths.ultra},
       {label:'Интерфейсные платы',href:'phantom-boards.html'}
     ]},

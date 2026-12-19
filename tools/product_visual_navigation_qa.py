@@ -7,7 +7,7 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = """phantom-micro phantom-pc-2 phantom-pro-level-5 phantom-pro-level-6
+PAGES = """phantom-pro-level-6 phantom-pro-level-5 phantom-pc-2 phantom-micro
 phantom-ultra phantom-boards phantom-cross phantom-active phantom-monitoring
 phantom-asr stantsiya-zapisi aviaton pultex""".split()
 WIDTH = int(os.environ.get("PHANTOM_QA_WIDTH", "375"))

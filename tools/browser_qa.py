@@ -472,7 +472,7 @@ def inspect_nav(page, filename: str, width: int):
                                     "aviation-transport.html", "government.html", "financial.html", "auto-dealers.html",
                                     "telephone-recording.html", "dispatcher-recording.html", "ip-telephony.html",
                                     "selective-recording.html", "index.html", "personal-solutions.html"] if label == "Решения" else
-                                   ["phantom-micro.html", "phantom-pc-2.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html", "phantom-ultra.html", "phantom-boards.html", "phantom-cross.html",
+                                   ["phantom-pro-level-6.html", "phantom-pro-level-5.html", "phantom-pc-2.html", "phantom-micro.html", "phantom-ultra.html", "phantom-boards.html", "phantom-cross.html",
                                     "phantom-active.html", "phantom-monitoring.html", "phantom-asr.html", "https://granulex.ru/", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"])
                 require(actual == expected_routes, f"{label} routes: {actual}")
             if label == "Решения":
@@ -532,7 +532,7 @@ def inspect_nav(page, filename: str, width: int):
                                     "aviation-transport.html", "government.html", "financial.html", "auto-dealers.html",
                                     "telephone-recording.html", "dispatcher-recording.html", "ip-telephony.html",
                                     "selective-recording.html", "index.html", "personal-solutions.html"] if label == "Решения" else
-                                   ["phantom-micro.html", "phantom-pc-2.html", "phantom-pro-level-5.html", "phantom-pro-level-6.html", "phantom-ultra.html", "phantom-boards.html", "phantom-cross.html",
+                                   ["phantom-pro-level-6.html", "phantom-pro-level-5.html", "phantom-pc-2.html", "phantom-micro.html", "phantom-ultra.html", "phantom-boards.html", "phantom-cross.html",
                                     "phantom-active.html", "phantom-monitoring.html", "phantom-asr.html", "https://granulex.ru/", "stantsiya-zapisi.html", "aviaton.html", "pultex.html"])
                 require(actual == expected_routes, f"{label} routes: {actual}")
             if label == "Решения":
@@ -578,7 +578,7 @@ def inspect_nav(page, filename: str, width: int):
         page.evaluate("document.activeElement?.blur()")
         if width <= 1080:
             page.locator(".site-mobile-menu").evaluate("el=>el.removeAttribute('open')")
-    product_cycle = ["phantom-micro.html","phantom-pc-2.html","phantom-pro-level-5.html","phantom-pro-level-6.html","phantom-ultra.html","phantom-boards.html","phantom-cross.html","phantom-active.html","phantom-monitoring.html","phantom-asr.html","stantsiya-zapisi.html","aviaton.html","pultex.html"]
+    product_cycle = ["phantom-pro-level-6.html","phantom-pro-level-5.html","phantom-pc-2.html","phantom-micro.html","phantom-ultra.html","phantom-boards.html","phantom-cross.html","phantom-active.html","phantom-monitoring.html","phantom-asr.html","stantsiya-zapisi.html","aviaton.html","pultex.html"]
     if filename in product_cycle:
         pos = product_cycle.index(filename)
         prev_product, next_product = product_cycle[(pos-1)%len(product_cycle)], product_cycle[(pos+1)%len(product_cycle)]
