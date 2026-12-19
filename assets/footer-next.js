@@ -238,12 +238,13 @@ html body main nav.solutions-switcher .solutions-switcher-label{
 }
 html body main nav.solutions-switcher .solutions-switcher-neighbor,
 html body main .context-nav a{
-  color:var(--context-muted);font-family:Inter,Arial,sans-serif;font-size:12px;font-weight:500;line-height:1.35;
+  color:var(--context-muted);font-family:Inter,Arial,sans-serif;font-size:12px;font-weight:500;line-height:1.35!important;
 }
+html body main nav.solutions-switcher .solutions-switcher-label::after{background:#e30f2d!important}
 html body main nav.solutions-switcher .solutions-switcher-control,
 html body main .context-nav a svg{
   border:0!important;border-radius:0!important;background:transparent!important;
-  color:var(--context-muted);box-shadow:none!important;
+  color:var(--context-muted)!important;box-shadow:none!important;transition:none!important;
 }
 html body main nav.solutions-switcher .solutions-switcher-control:is(:hover,:focus-visible),
 html body main .context-nav a:is(:hover,:focus-visible) svg{
