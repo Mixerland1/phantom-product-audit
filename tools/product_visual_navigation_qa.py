@@ -207,8 +207,36 @@ try:
                     page.evaluate("window.scrollTo(0,0)")
                     page.emulate_media(reduced_motion="no-preference")
                     page.wait_for_function("!!document.querySelector('.phantom-landscape[data-landscape-active]')")
+                    wave = page.locator("main h1 > .mdis-heading-wave-track")
+                    page.wait_for_function("!!document.querySelector('main h1 > .mdis-heading-wave-track[data-wave-visible]')")
+                    assert wave.get_attribute("aria-hidden")=="true"
+                    assert wave.locator("i").evaluate_all("bars=>bars.map(b=>b.offsetHeight)")==[4,8,18,24,18,8,4]
+                    def sweep(track):
+                        return track.evaluate("""async track => {
+                          const pulse=track.querySelector(".mdis-heading-wave-pulse"), a=pulse.getAnimations()[0];
+                          const timing=a.effect.getTiming(), delay=timing.delay, duration=timing.duration;
+                          const axis=()=>track.getBoundingClientRect(), left=()=>pulse.getBoundingClientRect().left-axis().left;
+                          a.pause(); await a.ready; a.currentTime=delay; const start=left();
+                          a.currentTime=delay+duration*.08; const mid=left();
+                          const centered=[...pulse.children].every(bar=>Math.abs((bar.getBoundingClientRect().top+bar.getBoundingClientRect().bottom)/2-(axis().top+axis().bottom)/2)<1);
+                          a.currentTime=delay+duration*.2; const end=left();
+                          a.currentTime=delay+duration*.08;
+                          return {start,mid,end,width:axis().width,centered,clip:getComputedStyle(track).clipPath};
+                        }""")
+                    sweep_result=sweep(wave)
+                    assert sweep_result["start"]<=-25 and sweep_result["start"]<sweep_result["mid"]<sweep_result["end"] and sweep_result["end"]>=sweep_result["width"]-1 and sweep_result["centered"] and sweep_result["clip"]!="none", sweep_result
+                    if name=="phantom-micro" and WIDTH in (375,1440):
+                        page.screenshot(path=str(OUT/f"heading-wave-h1-{theme}.png"))
+                        target_wave=page.locator("main h2.mdis-section-title .mdis-heading-wave-track").first
+                        target_wave.scroll_into_view_if_needed()
+                        page.wait_for_function("!!document.querySelector('main h2.mdis-section-title .mdis-heading-wave-track[data-wave-visible]')")
+                        assert target_wave.get_attribute("data-wave-visible") is not None
+                        result=sweep(target_wave)
+                        assert result["centered"] and result["end"]>=result["width"]-1
+                        page.screenshot(path=str(OUT/f"heading-wave-h2-{theme}.png"))
                     page.emulate_media(reduced_motion="reduce")
                     page.wait_for_function("!document.querySelector('.phantom-landscape[data-landscape-active]')")
+                    page.wait_for_function("!document.querySelector('.mdis-heading-wave-track')")
                     print("PASS", WIDTH, theme, name, "terrain, photos, four anchors", flush=True)
                 except Exception as exc:
                     import traceback
