@@ -216,33 +216,33 @@ try:
                           const bars=[...pulse.querySelectorAll("i")].filter(b=>getComputedStyle(b).display!=="none");
                           const animations=bars.map(b=>b.getAnimations()[0]);
                           const first=animations[0].effect.getTiming().delay, axis=track.getBoundingClientRect();
-                          const clocks=animations;
-                          clocks.forEach(a=>a.pause());
-                          await Promise.all(clocks.map(a=>a.ready));
-                          const sample=step=>{
-                            clocks.forEach(a=>a.currentTime=first+step*100);
+                          animations.forEach(a=>a.pause());
+                          await Promise.all(animations.map(a=>a.ready));
+                          const sample=ms=>{
+                            animations.forEach(a=>a.currentTime=first+ms);
                             const boxes=bars.map(b=>b.getBoundingClientRect());
-                            return {step,heights:boxes.map(b=>b.height),xs:boxes.map(b=>b.left-axis.left),
+                            return {ms,heights:boxes.map(b=>b.height),xs:boxes.map(b=>b.left-axis.left),
                               centered:boxes.every(b=>Math.abs((b.top+b.bottom)/2-(axis.top+axis.bottom)/2)<1)};
                           };
-                          const frames=Array.from({length:47},(_,i)=>sample(i/2));
+                          const frames=Array.from({length:65},(_,i)=>sample(i*25));
                           const stationary=frames.every(f=>f.xs.every((x,i)=>Math.abs(x-frames[0].xs[i])<.1));
                           const inside=frames.every(f=>f.xs.every(x=>x>=-.1 && x+axis.height<=axis.width+.1));
-                          const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-(axis.width>44?8:6))<.1);
-                          const delays=animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*100)<.1);
-                          sample(7);
+                          const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-(axis.height+1))<.1);
+                          const delays=animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*75)<.1);
+                          sample(400+(bars.length-1)*75/2);
                           return {frames,stationary,spaced,inside,delays,count:bars.length,thick:bars.every(b=>Math.abs(b.getBoundingClientRect().width-axis.height)<.1),clip:getComputedStyle(track).clipPath,
                             centered:frames.every(f=>f.centered)};
                         }""")
                     def check_sweep(result, expected_count):
                         frames=result["frames"]
-                        assert result["count"]==expected_count and result["stationary"] and result["thick"] and result["inside"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", result
-                        peaks=[8,12,18,24,18,12,8]
+                        assert result["count"]==expected_count and result["stationary"] and result["thick"] and result["inside"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", {k:v for k,v in result.items() if k!="frames"}
+                        peaks=[8,11,15,20,24,20,15,11,8] if expected_count==9 else [8,10,12,16,20,24,20,16,12,10,8]
+                        end=(expected_count-1)*75+800
                         for f in frames:
-                            step=f["step"]
+                            ms=f["ms"]
                             expected=[]
                             for i in range(expected_count):
-                                phase=step-i
+                                phase=(ms-i*75)/100
                                 lift=peaks[i]
                                 shape=[0,lift*.3,lift*.65,lift*.9,peaks[i],lift*.9,lift*.65,lift*.3,0]
                                 if 0<=phase<8:
@@ -251,33 +251,29 @@ try:
                                 else:
                                     height=0
                                 expected.append(height)
-                            assert all(abs(a-b)<.12 for a,b in zip(f["heights"],expected)), (step,f["heights"],expected)
-                        assert all(h<.12 for h in frames[0]["heights"]+frames[-1]["heights"])
-                        # No inactive stroke may protrude before its turn or after returning to zero.
+                            assert all(abs(a-b)<.12 for a,b in zip(f["heights"],expected)), (ms,f["heights"],expected)
+                            active=[i for i,h in enumerate(f["heights"]) if h>.12]
+                            if 0<ms<end:
+                                assert active and active==list(range(active[0],active[-1]+1)), f
+                            else:
+                                assert not active, f
                         for i in range(expected_count):
-                            rise=frames[(i+3)*2]
-                            peak=frames[(i+4)*2]
-                            fall=frames[(i+5)*2]
+                            rise=frames[(i*75+300)//25]
+                            peak=frames[(i*75+400)//25]
+                            fall=frames[(i*75+500)//25]
                             assert rise["heights"][i]<peak["heights"][i] and fall["heights"][i]<peak["heights"][i]
                             assert abs(peak["heights"][i]-peaks[i])<.12
-                        # From the first appearance to the last disappearance, the active row is contiguous.
-                        for frame in frames:
-                            active=[i for i,h in enumerate(frame["heights"]) if h>.12]
-                            if .5<=frame["step"]<=13.5:
-                                assert active and active==list(range(active[0],active[-1]+1)), frame
-                            else:
-                                assert not active, frame
-                        # At the middle of the pass there is one continuous, symmetric stepped crest.
-                        middle=frames[14]["heights"]
-                        assert all(abs(a-b)<.12 for a,b in zip(middle,[2.4,7.8,16.2,24,16.2,7.8,2.4])), middle
-                    check_sweep(sweep(wave), 7)
+                        middle=frames[(400+(expected_count-1)*75//2)//25]["heights"]
+                        assert all(abs(a-b)<.12 for a,b in zip(middle,reversed(middle))), middle
+                        assert abs(middle[expected_count//2]-24)<.12, middle
+                    check_sweep(sweep(wave), 9 if WIDTH<=560 else 11)
                     if name=="phantom-micro" and WIDTH in (375,1440):
                         page.screenshot(path=str(OUT/f"heading-wave-h1-{theme}.png"))
                         target_wave=page.locator("main h2.mdis-section-title .mdis-heading-wave-track").first
                         target_wave.scroll_into_view_if_needed()
                         page.wait_for_function("!!document.querySelector('main h2.mdis-section-title .mdis-heading-wave-track[data-wave-visible]')")
                         assert target_wave.get_attribute("data-wave-visible") is not None
-                        check_sweep(sweep(target_wave),7)
+                        check_sweep(sweep(target_wave),11)
                         page.screenshot(path=str(OUT/f"heading-wave-h2-{theme}.png"))
                     page.emulate_media(reduced_motion="reduce")
                     page.wait_for_function("!document.querySelector('.phantom-landscape[data-landscape-active]')")
