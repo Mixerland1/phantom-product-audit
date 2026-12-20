@@ -228,7 +228,7 @@ try:
                           const frames=Array.from({length:41},(_,i)=>sample(i/2));
                           const stationary=frames.every(f=>f.xs.every((x,i)=>Math.abs(x-frames[0].xs[i])<.1));
                           const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-4)<.1);
-                          const delays=gain.effect.getTiming().delay===first && animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*88)<.1);
+                          const delays=Math.abs(gain.effect.getTiming().delay-first)<.1 && animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*88)<.1);
                           sample(9);
                           return {frames,stationary,spaced,delays,count:bars.length,clip:getComputedStyle(track).clipPath,
                             centered:frames.every(f=>f.centered)};
@@ -274,6 +274,8 @@ try:
                     errors.append((WIDTH, theme, name, str(exc)))
                     print("FAIL", WIDTH, theme, name, str(exc), flush=True)
                     page.screenshot(path=str(OUT/f"{name}-{theme}-error.png"))
+                finally:
+                    page.emulate_media(reduced_motion="reduce")
             context.close()
         browser.close()
 finally:
