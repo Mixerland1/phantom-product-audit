@@ -40,9 +40,15 @@
       track.style.setProperty("--mdis-wave-delay", (650 + (index % 4) * 750) + "ms");
       const pulse = document.createElement("span");
       pulse.className = "mdis-heading-wave-pulse";
-      for (let i = 0; i < 9; i++) {
+      const peaks = [8, 12, 18, 24, 18, 12, 8];
+      for (let i = 0; i < peaks.length; i++) {
         const bar = document.createElement("i");
-        bar.style.setProperty("--mdis-wave-offset", (i * 200) + "ms");
+        bar.style.setProperty("--mdis-wave-offset", (i * 100) + "ms");
+        const lift = peaks[i];
+        bar.style.setProperty("--mdis-wave-low", (lift * .3) + "px");
+        bar.style.setProperty("--mdis-wave-peak", peaks[i] + "px");
+        bar.style.setProperty("--mdis-wave-mid", (lift * .65) + "px");
+        bar.style.setProperty("--mdis-wave-high", (lift * .9) + "px");
         pulse.append(bar);
       }
       track.append(pulse);
