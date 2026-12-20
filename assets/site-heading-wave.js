@@ -3,6 +3,7 @@
   "use strict";
   if (!("IntersectionObserver" in window) || !window.matchMedia) return;
   const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const compact = window.matchMedia("(max-width: 560px)");
   const selector = "main h1, main h2.mdis-section-title > .mdis-heading-label, main h2.mdis-section-title-existing";
   let observer = null;
   const tracks = new Map();
@@ -40,10 +41,12 @@
       track.style.setProperty("--mdis-wave-delay", (650 + (index % 4) * 750) + "ms");
       const pulse = document.createElement("span");
       pulse.className = "mdis-heading-wave-pulse";
-      const peaks = [8, 12, 18, 24, 18, 12, 8];
+      const peaks = host.tagName === "H1" && compact.matches
+        ? [8, 11, 15, 20, 24, 20, 15, 11, 8]
+        : [8, 10, 12, 16, 20, 24, 20, 16, 12, 10, 8];
       for (let i = 0; i < peaks.length; i++) {
         const bar = document.createElement("i");
-        bar.style.setProperty("--mdis-wave-offset", (i * 100) + "ms");
+        bar.style.setProperty("--mdis-wave-offset", (i * 75) + "ms");
         const lift = peaks[i];
         bar.style.setProperty("--mdis-wave-low", (lift * .3) + "px");
         bar.style.setProperty("--mdis-wave-peak", peaks[i] + "px");
@@ -62,6 +65,9 @@
   document.addEventListener("visibilitychange", syncVisibility);
   if (preference.addEventListener) preference.addEventListener("change", install);
   else preference.addListener(install);
+  const resize = () => { remove(); install(); };
+  if (compact.addEventListener) compact.addEventListener("change", resize);
+  else compact.addListener(resize);
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", install, {once:true});
   else install();
 })();
