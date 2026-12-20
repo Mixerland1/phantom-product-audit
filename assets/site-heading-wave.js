@@ -46,6 +46,23 @@
       const peaks = host.tagName === "H1" && compact.matches
         ? [8, 11, 15, 20, 24, 20, 15, 11, 8]
         : [8, 10, 12, 16, 20, 24, 20, 16, 12, 10, 8];
+      // A gap may open only when both neighbours extend above the horizontal axis.
+      const thickness = host.tagName === "H1" ? 4 : 3;
+      const crossing = peak => {
+        const ratio = thickness / peak;
+        return ratio <= .3 ? ratio / .3 * 100 : 100 + (ratio - .3) / .35 * 100;
+      };
+      const segment = (kind, offset, openFor) => {
+        const part = document.createElement("span");
+        part.className = "mdis-wave-axis-" + kind;
+        if (offset !== undefined) part.style.setProperty("--mdis-wave-offset", offset + "ms");
+        if (openFor !== undefined) {
+          const stop = openFor / 110;
+          part.style.setProperty("--mdis-wave-gap-ease", `linear(0 0%, 0 ${stop}%, 1 ${stop}%, 1 100%)`);
+        }
+        axis.append(part);
+      };
+      segment("cap");
       for (let i = 0; i < peaks.length; i++) {
         const bar = document.createElement("i");
         bar.style.setProperty("--mdis-wave-offset", (i * 75) + "ms");
@@ -55,7 +72,15 @@
         bar.style.setProperty("--mdis-wave-mid", (lift * .65) + "px");
         bar.style.setProperty("--mdis-wave-high", (lift * .9) + "px");
         pulse.append(bar);
+        segment("base");
+        if (i < peaks.length - 1) {
+          const a = crossing(peaks[i]), b = crossing(peaks[i + 1]);
+          const start = Math.max(i * 75 + a, (i + 1) * 75 + b);
+          const end = Math.min(i * 75 + 800 - a, (i + 1) * 75 + 800 - b);
+          segment("gap", start, end - start);
+        }
       }
+      segment("cap");
       track.append(axis, pulse);
       host.append(track);
       host.classList.add("mdis-wave-ready");
