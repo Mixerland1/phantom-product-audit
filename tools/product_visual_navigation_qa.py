@@ -163,7 +163,7 @@ try:
                             assert page.locator('#specification a[href="phantom-boards.html"]').count() == 1
                             assert "RAM DDR" not in page.locator("#specification").inner_text()
                     if name == "phantom-pc-2":
-                        assert "Стандартные комплектующие офисного ПК широко доступны и сравнительно недороги. Это снижает затраты на оборудование." in " ".join(page.locator("#capabilities").inner_text().split()), "PC 2 small-channel application"
+                        assert "Стандартные комплектующие офисного ПК широко доступны и сравнительно недороги. Это снижает затраты на оборудование и делает Phantom PC 2 выгодным решением для малоканальной записи." in " ".join(page.locator("#capabilities").inner_text().split()), "PC 2 small-channel application"
                         assert "Окончательная спецификация согласовывается" not in page.locator("main").inner_text()
                         assert "Практичное решение для предприятий." in hero.locator(".lead").inner_text().replace("\u00a0", " ")
                         assert "даёт возможность расширять и модернизировать" in hero.locator(".lead").inner_text().replace("\u00a0", " ")
