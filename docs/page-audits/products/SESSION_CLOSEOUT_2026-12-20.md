@@ -1,7 +1,7 @@
 # Контрольная точка продуктового аудита — 20.12.2026
 
-Содержательный main: `d8400f7151eda7b7830c3068b3d6b5fb5d3388bf` (#462 merged), после него возможны только документальные изменения этой контрольной точки и последующие PR. На старте подтверждён `f17cb7e95988a5cee9377d1ed0d1c014c81b0a25` (#456).
-Реестр: 53, готово 28 (52,8%), в работе 12, без статуса 13. Статусы намеренно не менялись: приёмка владельца не поступила. MICRO №24 принят, не открывать повторно.
+Актуальный содержательный main: `0862ca05b4fae1cac73f35ec4a1330890ae5284c` (#478 PC 2 merged). На старте подтверждён `f17cb7e95988a5cee9377d1ed0d1c014c81b0a25` (#456); более ранняя точка #462 — `d8400f7151eda7b7830c3068b3d6b5fb5d3388bf`.
+Реестр: 53, готово 29 (54,7%), в работе 11, без статуса 13. MICRO №24 и PC 2 №27 приняты владельцем, не открывать повторно. Остальные статусы неизменны.
 
 - #432 уже merged (`09d58ac16667e0b72c6de22c040bf7e32d002905`): ранее выполнены 10 QUICK + 3 DELTA. Старые записи о незавершённых QUICK и неслитом #432 устарели. Текущий цикл — DELTA визуальной и содержательной системы на актуальном main, не повтор работы.
 - #458 merged `de6e614befd79834962fc3d6d20d4162d790e588`: только тест продукта MICRO, актуализированы требования к прежней принятой версии, HTML не изменён. Product QA #50548112492 SUCCESS. Общий старый browser runner всё ещё содержит отдельное несовместимое ожидание MICRO.
@@ -10,7 +10,13 @@
 - №27 PC2 #461 merged `fdb7255af77cc170cdbf6abb6a3e66b5244af076`, exact head `24bbd92d9404ff1a58f5c3afcff3946e9e5f6bcf`, [целевой QA](https://github.com/Mixerland1/phantom-product-audit/actions/runs/50549217870) SUCCESS; финальные 4 снимка просмотрены; sync/headings/context/articles/cookie SUCCESS. Общий browser 50549217949 FAIL на прежних страницах, PC2 PASS во всех режимах.
 - №30 Ultra #462 merged `d8400f7151eda7b7830c3068b3d6b5fb5d3388bf`; exact head `f4e1be9d1c5625f5e13757bb6ee5e1fcb26565eb`. Official 2U/3U/32 retained; actual final 1440/375 light/dark screenshots reviewed: both columns 2U/3U visible on mobile, no clipping, independent benefits, centered spec. [Targeted QA](https://github.com/Mixerland1/phantom-product-audit/actions/runs/50549636465) SUCCESS across 4 widths × 2 themes, new column geometry assertion PASS. Sync 50549636468, headings/context/articles/cookie SUCCESS; general browser 50549636484 FAIL on unchanged pages, Ultra PASS all widths/themes. Owner acceptance outstanding. Search shard 9 synchronized.
 - Затем №25 Платы: в baseline 1440 light найдены лишние растянутые секции, 2 карточки в сетке из 3 колонок, повтор совместимости, рубрика применения повторяется; проверить 375 и dark, сделать независимые смысловые группы, сохранить все реальные фото, табличные характеристики, договорённости о применимости legacy, отдельные ID и ссылки. Полный QUICK уже #432, не повторять.
-- Далее Cross → Active → Мониторинг → ASR → Станция записи → Авиатон → PultEx. MICRO пропустить. Старую evidence-only #433 не сливать.
+- Далее Cross → Active → Мониторинг → ASR → Станция записи → Авиатон → PultEx. MICRO и PC 2 пропустить. Старую evidence-only #433 не сливать.
 - Production, серверы, DNS, стенд агент не изменял. Просмотр на стенде — «Обновить Phantom».
+
+## Дополнение: согласование PC 2 и общие примечания
+
+- #476 merged `b3b10134ecf99724b0bf1f7921dd1e7d9ed3783d`: примечания после спецификаций 12 продуктов, MICRO не изменён, индекс и стандарт обновлены; [product QA](https://github.com/Mixerland1/phantom-product-audit/actions/runs/50662136359) 104/104 PASS.
+- #477 merged `b9ba4adb3eb08beb31e12f5a18a48739e4f9e936`: восстановлена мысль старого сайта о доступной аппаратной основе малоканальной записи, индекс PASS, [product QA](https://github.com/Mixerland1/phantom-product-audit/actions/runs/50662743277) 104/104 PASS.
+- #478 merged `0862ca05b4fae1cac73f35ec4a1330890ae5284c`: точный текст владельца «Стандартные комплектующие офисных компьютеров широко доступны и сравнительно недороги. Это делает Phantom PC 2 выгодным решением для небольших систем записи переговоров.» Первый экран сокращён, чтобы сохранить соответствие высоты MICRO; технические данные не менялись. Exact head `40aee16fc87401a0029d16f25a504b069c9630a7`; [product QA](https://github.com/Mixerland1/phantom-product-audit/actions/runs/50664093665) 104/104 PASS; [sync](https://github.com/Mixerland1/phantom-product-audit/actions/runs/50664093653) PASS. Ручной просмотр новых снимков NOT_RUN, общий QA не объявляется PASS. Владелец прямо принял №27 20.12.2026, реестр обновлён только для №27. Следующее — Платы №25, затем остальные страницы меню.
 
 Продолжение: [NEXT_SESSION_PROMPT.md](NEXT_SESSION_PROMPT.md).
