@@ -228,23 +228,23 @@ try:
                           const frames=Array.from({length:47},(_,i)=>sample(i/2));
                           const stationary=frames.every(f=>f.xs.every((x,i)=>Math.abs(x-frames[0].xs[i])<.1));
                           const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-(axis.width>44?8:6))<.1);
-                          const delays=animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*200)<.1);
-                          sample(8);
-                          return {frames,stationary,spaced,delays,count:bars.length,clip:getComputedStyle(track).clipPath,
+                          const delays=animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*100)<.1);
+                          sample(7);
+                          return {frames,stationary,spaced,delays,count:bars.length,thick:bars.every(b=>Math.abs(b.getBoundingClientRect().width-3)<.1),clip:getComputedStyle(track).clipPath,
                             centered:frames.every(f=>f.centered)};
                         }""")
                     def check_sweep(result, expected_count):
                         frames=result["frames"]
-                        assert result["count"]==expected_count and result["stationary"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", result
+                        assert result["count"]==expected_count and result["stationary"] and result["thick"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", result
                         peaks=[8,12,18,24,18,12,8]
                         for f in frames:
                             step=f["step"]
                             expected=[]
                             for i in range(expected_count):
-                                phase=step-i*2
+                                phase=step-i
                                 lift=peaks[i]
-                                shape=[0,lift*4/9,peaks[i],lift*5/9,lift*2/9,0]
-                                if 0<=phase<5:
+                                shape=[0,lift*.3,lift*.65,lift*.9,peaks[i],lift*.9,lift*.65,lift*.3,0]
+                                if 0<=phase<8:
                                     lo=int(phase)
                                     height=shape[lo]+(shape[lo+1]-shape[lo])*(phase-lo)
                                 else:
@@ -254,12 +254,21 @@ try:
                         assert all(h<.12 for h in frames[0]["heights"]+frames[-1]["heights"])
                         # No inactive stroke may protrude before its turn or after returning to zero.
                         for i in range(expected_count):
-                            rise=frames[(i*2+1)*2]
-                            peak=frames[(i*2+2)*2]
-                            fall=frames[(i*2+3)*2]
+                            rise=frames[(i+3)*2]
+                            peak=frames[(i+4)*2]
+                            fall=frames[(i+5)*2]
                             assert rise["heights"][i]<peak["heights"][i] and fall["heights"][i]<peak["heights"][i]
                             assert abs(peak["heights"][i]-peaks[i])<.12
-                            assert sum(h>.12 for h in peak["heights"])<=3
+                        # From the first appearance to the last disappearance, the active row is contiguous.
+                        for frame in frames:
+                            active=[i for i,h in enumerate(frame["heights"]) if h>.12]
+                            if .5<=frame["step"]<=13.5:
+                                assert active and active==list(range(active[0],active[-1]+1)), frame
+                            else:
+                                assert not active, frame
+                        # At the middle of the pass there is one continuous, symmetric stepped crest.
+                        middle=frames[14]["heights"]
+                        assert all(abs(a-b)<.12 for a,b in zip(middle,[2.4,7.8,16.2,24,16.2,7.8,2.4])), middle
                     check_sweep(sweep(wave), 7)
                     if name=="phantom-micro" and WIDTH in (375,1440):
                         page.screenshot(path=str(OUT/f"heading-wave-h1-{theme}.png"))
