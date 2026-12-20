@@ -31,3 +31,6 @@ main img[src$="/phantom-ph-500.png"] {height:auto}
 html[data-theme="dark"] .compact-product-visual::before{background:radial-gradient(ellipse at 50% 50%,rgba(42,62,82,.94) 0%,rgba(30,49,70,.84) 35%,rgba(21,39,60,.48) 58%,rgba(21,39,60,0) 76%)}
 html[data-theme="dark"] .compact-product-visual .product-visual-photo{filter:drop-shadow(0 15px 19px #0008)}
 @media(max-width:560px){.compact-product-visual{padding:17px;min-height:220px}}
+
+/* Specification footnotes follow the accepted MICRO text treatment. */
+main .wrap > .product-spec-note {margin:20px 0 0;color:var(--muted);line-height:1.65}
