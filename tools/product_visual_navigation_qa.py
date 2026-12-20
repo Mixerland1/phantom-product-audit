@@ -214,55 +214,60 @@ try:
                         return track.evaluate("""async track => {
                           const pulse=track.querySelector(".mdis-heading-wave-pulse");
                           const bars=[...pulse.querySelectorAll("i")].filter(b=>getComputedStyle(b).display!=="none");
-                          const animations=bars.map(b=>b.getAnimations()[0]), gain=pulse.getAnimations()[0];
+                          const animations=bars.map(b=>b.getAnimations()[0]), seats=pulse.getAnimations()[0];
                           const first=animations[0].effect.getTiming().delay, axis=track.getBoundingClientRect();
-                          const clocks=[gain,...animations];
+                          const clocks=[seats,...animations];
                           clocks.forEach(a=>a.pause());
                           await Promise.all(clocks.map(a=>a.ready));
                           const sample=step=>{
-                            clocks.forEach(a=>a.currentTime=first+step*88);
+                            clocks.forEach(a=>a.currentTime=first+step*100);
                             const boxes=bars.map(b=>b.getBoundingClientRect());
                             return {step,heights:boxes.map(b=>b.height),xs:boxes.map(b=>b.left-axis.left),
+                              opacity:Number(getComputedStyle(pulse).opacity),
                               centered:boxes.every(b=>Math.abs((b.top+b.bottom)/2-(axis.top+axis.bottom)/2)<1)};
                           };
-                          const frames=Array.from({length:41},(_,i)=>sample(i/2));
+                          const frames=Array.from({length:47},(_,i)=>sample(i/2));
                           const stationary=frames.every(f=>f.xs.every((x,i)=>Math.abs(x-frames[0].xs[i])<.1));
-                          const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-4)<.1);
-                          const delays=Math.abs(gain.effect.getTiming().delay-first)<.1 && animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*88)<.1);
-                          sample(9);
+                          const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-6)<.1);
+                          const delays=Math.abs(seats.effect.getTiming().delay-first)<.1 && animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*200)<.1);
+                          sample(bars.length);
                           return {frames,stationary,spaced,delays,count:bars.length,clip:getComputedStyle(track).clipPath,
                             centered:frames.every(f=>f.centered)};
                         }""")
                     def check_sweep(result, expected_count):
                         frames=result["frames"]
                         assert result["count"]==expected_count and result["stationary"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", result
-                        shape=[0,4,8,18,24,18,8,4,0]
+                        shape=[6,14,24,16,10,6]
                         for f in frames:
                             step=f["step"]
-                            gain=.5+.5*step/9 if step<=9 else 1-.55*(step-9)/11
                             expected=[]
                             for i in range(expected_count):
-                                phase=step-i
-                                if 0<=phase<8:
+                                phase=step-i*2
+                                if 0<=phase<5:
                                     lo=int(phase)
                                     height=shape[lo]+(shape[lo+1]-shape[lo])*(phase-lo)
                                 else:
-                                    height=0
-                                expected.append(height*gain)
+                                    height=6
+                                expected.append(height)
                             assert all(abs(a-b)<.12 for a,b in zip(f["heights"],expected)), (step,f["heights"],expected)
-                        # Not just a travelling profile: each successive crest changes height.
-                        crest=lambda step:max(frames[step*2]["heights"])
-                        assert crest(4)<crest(5)<crest(6)<crest(7)<crest(8)<crest(9), result
-                        assert crest(9)>crest(10)>crest(11)>crest(12)>crest(13)>crest(14), result
-                        assert abs(crest(9)-24)<.12 and crest(20)<.12, result
-                    check_sweep(sweep(wave), 13 if WIDTH>560 else 11)
+                        assert frames[0]["opacity"]<.01 and frames[-1]["opacity"]<.01
+                        # All seat marks remain visible in place while each individual stroke rises and falls.
+                        for i in range(expected_count):
+                            rise=frames[(i*2+1)*2]
+                            peak=frames[(i*2+2)*2]
+                            fall=frames[(i*2+3)*2]
+                            assert rise["opacity"]>.99 and peak["opacity"]>.99 and fall["opacity"]>.99
+                            assert rise["heights"][i]<peak["heights"][i] and fall["heights"][i]<peak["heights"][i]
+                            assert abs(peak["heights"][i]-24)<.12
+                            assert sum(h>6.2 for h in peak["heights"])<=3
+                    check_sweep(sweep(wave), 9 if WIDTH>560 else 7)
                     if name=="phantom-micro" and WIDTH in (375,1440):
                         page.screenshot(path=str(OUT/f"heading-wave-h1-{theme}.png"))
                         target_wave=page.locator("main h2.mdis-section-title .mdis-heading-wave-track").first
                         target_wave.scroll_into_view_if_needed()
                         page.wait_for_function("!!document.querySelector('main h2.mdis-section-title .mdis-heading-wave-track[data-wave-visible]')")
                         assert target_wave.get_attribute("data-wave-visible") is not None
-                        check_sweep(sweep(target_wave),11)
+                        check_sweep(sweep(target_wave),7)
                         page.screenshot(path=str(OUT/f"heading-wave-h2-{theme}.png"))
                     page.emulate_media(reduced_motion="reduce")
                     page.wait_for_function("!document.querySelector('.phantom-landscape[data-landscape-active]')")
