@@ -36,6 +36,13 @@ try:
             page = context.new_page()
             page.goto(base+"phantom-catalog.html", wait_until="load")
             reference = terrain(page)
+            page.goto(base+"phantom-micro.html", wait_until="load")
+            micro_hero = page.locator("main > #product-description")
+            micro_height = micro_hero.bounding_box()["height"]
+            micro_metrics = micro_hero.evaluate("""e => {
+                const h=getComputedStyle(e), v=e.querySelector(".micro-visual"), s=getComputedStyle(v);
+                return [h.minHeight,h.paddingTop,h.paddingBottom,s.minHeight,s.paddingTop,s.backgroundColor,getComputedStyle(v,"::before").backgroundImage];
+            }""")
             for name in PAGES:
                 try:
                     response = page.goto(base+name+".html", wait_until="load")
@@ -54,6 +61,18 @@ try:
                         assert photo.evaluate("(e) => e.decode().then(() => e.naturalWidth > 0)"), "Photo decode"
                         if any(x in photo.get_attribute("src") for x in ("phantom-active-hero.webp","phantom-ph-200.jpg","phantom-ph-600.jpg")):
                             assert photo.evaluate("(e) => getComputedStyle(e).clipPath !== 'none'"), "Photo mask missing"
+                    if name in ("phantom-pc-2","phantom-pro-level-5","phantom-pro-level-6","phantom-ultra"):
+                        visual = hero.locator(".compact-product-visual")
+                        assert visual.count() == 1
+                        metrics = hero.evaluate("""e => {
+                            const h=getComputedStyle(e), v=e.querySelector(".compact-product-visual"), s=getComputedStyle(v);
+                            return [h.minHeight,h.paddingTop,h.paddingBottom,s.minHeight,s.paddingTop,s.backgroundColor,getComputedStyle(v,"::before").backgroundImage];
+                        }""")
+                        assert metrics == micro_metrics, f"MICRO hero style mismatch: {metrics} vs {micro_metrics}"
+                        assert visual.evaluate("(e) => getComputedStyle(e).boxShadow === 'none' && getComputedStyle(e).backgroundImage === 'none'"), "Rectangular photo card returned"
+                        if WIDTH == 1440:
+                            assert abs(hero.bounding_box()["height"] - micro_height) <= 2, "Desktop hero height differs from MICRO"
+                        print("MICRO_HERO_MATCH", WIDTH, theme, name, hero.bounding_box()["height"], flush=True)
                     if name == "phantom-micro":
                         # The accepted comparison intentionally contains three other models.
                         # Verify these exact original images and routes, not a single filename for all.
