@@ -10,6 +10,21 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = """phantom-pro-level-6 phantom-pro-level-5 phantom-pc-2 phantom-micro
 phantom-ultra phantom-boards phantom-cross phantom-active phantom-monitoring
 phantom-asr stantsiya-zapisi aviaton pultex""".split()
+SPEC_NOTES = {
+    "phantom-pc-2": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
+    "phantom-pro-level-5": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
+    "phantom-pro-level-6": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
+    "phantom-ultra": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
+    "phantom-boards": ("#ph600 .product-spec-note", "Тип и количество интерфейсных плат зависят от типа линий связи и конфигурации регистратора."),
+    "phantom-cross": ("#requirements .product-spec-note", "В таблице приведены минимальные требования к серверу установки. Процессор, оперативную память, сеть и архив подбирают с учётом числа каналов, VoIP-трафика, пользователей и размещения компонентов."),
+    "phantom-active": ("#specification .product-spec-note", "В таблице приведены характеристики Phantom Active с Siemens HiPath 4000. Для OpenScape и других совместимых АТС число контролируемых линий, одновременных разговоров и состав функций определяются документацией конкретной интеграции."),
+    "phantom-monitoring": ("#parameters .product-spec-note", "Перечень контролируемых параметров зависит от версии Phantom Cross и конфигурации системы."),
+    "phantom-asr": ("#check .product-spec-note", "Поддерживаемые языки, объём записей и сроки обработки уточняются для конкретного проекта: эти параметры публично не раскрыты полностью."),
+    "stantsiya-zapisi": ("#specification .product-spec-note", "Количество и состав оборудования Станции записи зависят от конфигурации проекта."),
+    "aviaton": ("#specification .product-spec-note", "В ранее поставлявшейся версии количество станций и каналов записи зависело от конфигурации системы."),
+    "pultex": ("#architecture .product-spec-note", "Число диспетчерских рабочих мест, одновременных вызовов и состав оборудования определяются проектом."),
+    "phantom-micro": ("#specification .micro-note", "Количество каналов и состав поставки зависят от выбранной конфигурации."),
+}
 WIDTH = int(os.environ.get("PHANTOM_QA_WIDTH", "375"))
 OUT = ROOT / "qa-artifacts" / f"product-visual-{WIDTH}"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -47,6 +62,12 @@ try:
                 try:
                     response = page.goto(base+name+".html", wait_until="load")
                     assert response.status == 200, "HTTP"
+                    note_selector, note_text = SPEC_NOTES[name]
+                    spec_note = page.locator(note_selector)
+                    assert spec_note.count() == 1 and spec_note.is_visible(), "Specification note missing"
+                    assert " ".join(spec_note.inner_text().split()) == note_text, "Specification note text"
+                    assert spec_note.evaluate("(e) => getComputedStyle(e).marginTop === '20px'"), "Specification note spacing"
+                    assert spec_note.evaluate("(e) => e === e.parentElement.lastElementChild"), "Specification note placement"
                     assert page.locator("html").get_attribute("data-theme") == theme, "Theme"
                     assert terrain(page) == reference, "Catalogue SVG differs"
                     hero = page.locator("main > .hero.product-landscape-hero")
