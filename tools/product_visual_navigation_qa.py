@@ -1,5 +1,6 @@
 """Verify the catalogue terrain, product photo display and four in-page links."""
 import os
+import base64
 from pathlib import Path
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from functools import partial
@@ -25,6 +26,33 @@ errors = []
 
 def terrain(page):
     return page.locator("main > .hero > .phantom-landscape[data-landscape=products] > svg").evaluate("(svg) => svg.outerHTML")
+
+def check_idle_pixels(page, track, label):
+    # Actual elapsed animation, not a manually set clock. The 11s cycle has a long idle window.
+    handle=track.element_handle()
+    page.wait_for_function("""track => {
+      const rule=track.querySelector(".mdis-heading-wave-axis"), a=rule?.getAnimations()[0];
+      if(!track.hasAttribute("data-wave-visible") || !a || a.currentTime===null) return false;
+      const age=(a.currentTime-a.effect.getTiming().delay)%11000;
+      return age>1750 && age<8000 && getComputedStyle(rule).clipPath==="none" &&
+        [...track.querySelectorAll("i")].every(b=>b.getBoundingClientRect().height<.1);
+    }""",arg=handle,timeout=15000)
+    shot=track.locator(".mdis-heading-wave-axis").screenshot(path=str(OUT/f"heading-axis-idle-{label}.png"),animations="allow")
+    pixels=page.evaluate("""async b64 => {
+      const bytes=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
+      const bitmap=await createImageBitmap(new Blob([bytes],{type:"image/png"}));
+      const canvas=document.createElement("canvas"); canvas.width=bitmap.width; canvas.height=bitmap.height;
+      const ctx=canvas.getContext("2d");ctx.drawImage(bitmap,0,0);
+      const data=ctx.getImageData(0,Math.floor(canvas.height/2),canvas.width,1).data;
+      const bad=[];
+      for(let x=4;x<canvas.width-4;x++){
+        const [r,g,b]=data.slice(x*4,x*4+3);
+        if(r<210 || g>55 || b>85) bad.push([x,r,g,b]);
+      }
+      return {width:canvas.width,height:canvas.height,bad};
+    }""",base64.b64encode(shot).decode("ascii"))
+    assert not pixels["bad"], ("Persistent holes in idle red line",label,pixels)
+    print("AXIS_PIXELS_PASS",label,pixels["width"],pixels["height"],flush=True)
 
 try:
     with sync_playwright() as p:
@@ -214,9 +242,9 @@ try:
                         return track.evaluate("""async track => {
                           const pulse=track.querySelector(".mdis-heading-wave-pulse");
                           const bars=[...pulse.querySelectorAll("i")].filter(b=>getComputedStyle(b).display!=="none");
-                          const bases=[...track.querySelectorAll(".mdis-wave-axis-base")], gaps=[...track.querySelectorAll(".mdis-wave-axis-gap")];
+                          const rule=track.querySelector(".mdis-heading-wave-axis");
                           const animations=bars.map(b=>b.getAnimations()[0]);
-                          const clocks=[...animations,...bases.map(b=>b.getAnimations()[0]),...gaps.map(b=>b.getAnimations()[0])];
+                          const cut=rule.getAnimations()[0], clocks=[...animations,cut];
                           const first=animations[0].effect.getTiming().delay, axis=track.getBoundingClientRect();
                           clocks.forEach(a=>a.pause());
                           await Promise.all(clocks.map(a=>a.ready));
@@ -224,8 +252,7 @@ try:
                             clocks.forEach(a=>a.currentTime=first+ms);
                             const boxes=bars.map(b=>b.getBoundingClientRect());
                             return {ms,heights:boxes.map(b=>b.height),xs:boxes.map(b=>b.left-axis.left),
-                              baseOpacity:bases.map(b=>Number(getComputedStyle(b).opacity)),
-                              gapOpacity:gaps.map(b=>Number(getComputedStyle(b).opacity)),
+                              cut:getComputedStyle(rule).clipPath,
                               centered:boxes.every(b=>Math.abs((b.top+b.bottom)/2-(axis.top+axis.bottom)/2)<1)};
                           };
                           const rest=sample(-25);
@@ -233,12 +260,11 @@ try:
                           const stationary=frames.every(f=>f.xs.every((x,i)=>Math.abs(x-frames[0].xs[i])<.1));
                           const inside=frames.every(f=>f.xs.every(x=>x>=-.1 && x+axis.height<=axis.width+.1));
                           const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-(axis.height+1))<.1);
-                          const delays=[animations,bases.map(b=>b.getAnimations()[0]),gaps.map(b=>b.getAnimations()[0])].every(group=>group.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*75)<.1));
-                          const aligned=bases.length===bars.length && gaps.length===bars.length-1 &&
-                            bases.every((b,i)=>Math.abs(b.getBoundingClientRect().left-axis.left-frames[0].xs[i])<.1 && Math.abs(b.getBoundingClientRect().width-axis.height)<.1) &&
-                            gaps.every((b,i)=>Math.abs(b.getBoundingClientRect().left-axis.left-frames[0].xs[i]-axis.height)<.1 && Math.abs(b.getBoundingClientRect().width-1)<.1);
+                          const delays=Math.abs(cut.effect.getTiming().delay-first)<.1 && animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*75)<.1);
+                          const box=rule.getBoundingClientRect();
+                          const aligned=rule.childElementCount===0 && Math.abs(box.left-axis.left)<.1 && Math.abs(box.width-axis.width)<.1 && Math.abs(box.height-axis.height)<.1 && getComputedStyle(rule).backgroundColor==='rgb(227, 15, 45)';
                           sample(400+(bars.length-1)*75/2);
-                          return {frames,rest,aligned,transparent:getComputedStyle(track).backgroundColor==='rgba(0, 0, 0, 0)',stationary,spaced,inside,delays,count:bars.length,thick:bars.every(b=>Math.abs(b.getBoundingClientRect().width-axis.height)<.1),clip:getComputedStyle(track).clipPath,
+                          return {frames,rest,aligned,width:axis.width,thickness:axis.height,transparent:getComputedStyle(track).backgroundColor==='rgba(0, 0, 0, 0)',stationary,spaced,inside,delays,count:bars.length,thick:bars.every(b=>Math.abs(b.getBoundingClientRect().width-axis.height)<.1),clip:getComputedStyle(track).clipPath,
                             centered:frames.every(f=>f.centered)};
                         }""")
                     def check_sweep(result, expected_count):
@@ -246,7 +272,7 @@ try:
                         assert result["count"]==expected_count and result["aligned"] and result["transparent"] and result["stationary"] and result["thick"] and result["inside"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", {k:v for k,v in result.items() if k!="frames"}
                         peaks=[8,11,15,20,24,20,15,11,8] if expected_count==9 else [8,10,12,16,20,24,20,16,12,10,8]
                         end=(expected_count-1)*75+800
-                        assert all(o>.99 for o in result["rest"]["baseOpacity"]+result["rest"]["gapOpacity"])
+                        assert result["rest"]["cut"]=="none"
                         for f in frames:
                             ms=f["ms"]
                             expected=[]
@@ -261,19 +287,20 @@ try:
                                     height=0
                                 expected.append(height)
                             assert all(abs(a-b)<.12 for a,b in zip(f["heights"],expected)), (ms,f["heights"],expected)
-                            # The line is cut under an active stroke and in each adjacent connector.
-                            for i,o in enumerate(f["baseOpacity"]):
-                                age=ms-i*75
-                                if 0<age<800:
-                                    assert o<.01, (ms,i,o)
-                                elif age<0 or age>=800:
-                                    assert o>.99, (ms,i,o)
-                            for i,o in enumerate(f["gapOpacity"]):
-                                age=ms-i*75
-                                if 0<age<875:
-                                    assert o<.01, (ms,i,o)
-                                elif age<0 or age>=875:
-                                    assert o>.99, (ms,i,o)
+                            # Cut only BETWEEN visible strokes, not before or after them.
+                            moving=[i for i,h in enumerate(expected) if h>result["thickness"]]
+                            if all(abs(h-result["thickness"])>.05 for h in expected):
+                                if len(moving)<2:
+                                    assert f["cut"]=="none", (ms,f["cut"])
+                                else:
+                                    left=f["xs"][moving[0]]+result["thickness"]
+                                    right=f["xs"][moving[-1]]
+                                    assert f["cut"].startswith("polygon("), (ms,f["cut"])
+                                    points=f["cut"][8:-1].split(",")
+                                    assert len(points)==8, f["cut"]
+                                    actual_left=float(points[1].strip().split()[0].removesuffix("px"))
+                                    actual_right=float(points[3].strip().split()[0].removesuffix("px"))
+                                    assert abs(actual_left-left)<.12 and abs(actual_right-right)<.12, (ms,f["cut"],left,right)
                             active=[i for i,h in enumerate(f["heights"]) if h>.12]
                             if 0<ms<end:
                                 assert active and active==list(range(active[0],active[-1]+1)), f
@@ -288,6 +315,8 @@ try:
                         middle=frames[(400+(expected_count-1)*75//2)//25]["heights"]
                         assert all(abs(a-b)<.12 for a,b in zip(middle,reversed(middle))), middle
                         assert abs(middle[expected_count//2]-24)<.12, middle
+                    if name=="phantom-micro" and WIDTH in (375,1440):
+                        check_idle_pixels(page,wave,f"h1-{theme}")
                     check_sweep(sweep(wave), 9 if WIDTH<=560 else 11)
                     if name=="phantom-micro" and WIDTH in (375,1440):
                         page.screenshot(path=str(OUT/f"heading-wave-h1-{theme}.png"))
@@ -295,6 +324,7 @@ try:
                         target_wave.scroll_into_view_if_needed()
                         page.wait_for_function("!!document.querySelector('main h2.mdis-section-title .mdis-heading-wave-track[data-wave-visible]')")
                         assert target_wave.get_attribute("data-wave-visible") is not None
+                        check_idle_pixels(page,target_wave,f"h2-{theme}")
                         check_sweep(sweep(target_wave),11)
                         page.screenshot(path=str(OUT/f"heading-wave-h2-{theme}.png"))
                     page.emulate_media(reduced_motion="reduce")
@@ -310,6 +340,19 @@ try:
                 finally:
                     page.emulate_media(reduced_motion="reduce")
             context.close()
+        if WIDTH==1440:
+            # Windows fractional display scaling is a common source of seams in segmented fills.
+            for dpr in (1.25,1.5):
+                context=browser.new_context(viewport={"width":WIDTH,"height":900},device_scale_factor=dpr,color_scheme="light",reduced_motion="no-preference")
+                context.add_init_script("localStorage.setItem('mdis-theme','light')")
+                context.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+                page=context.new_page()
+                page.goto(base+"phantom-micro.html",wait_until="load")
+                for selector,level in [("main h1>.mdis-heading-wave-track","h1"),("main h2.mdis-section-title .mdis-heading-wave-track","h2")]:
+                    track=page.locator(selector).first
+                    track.scroll_into_view_if_needed()
+                    check_idle_pixels(page,track,f"{level}-scale-{dpr}")
+                context.close()
         browser.close()
 finally:
     server.shutdown()

@@ -31,31 +31,87 @@ main :is(.company-subhead,.publication-copy>h3,.policy-section>h3,.legal-section
 
 /* Phantom sound signature: the original divider is the zero axis.
    Nine or eleven fixed strokes with individually assigned symmetric peak heights.
-   Inactive strokes have zero height; the segmented divider opens under an active stroke
-   and between active neighbours, then reunites into the original solid rule. */
+   Inactive strokes have zero height. A single solid axis is clipped only across the
+   interior between visible active strokes, avoiding seams between separately composited line segments. */
 main :is(h1,h2.mdis-section-title-existing,h2.mdis-section-title>.mdis-heading-label).mdis-wave-ready::after{content:none!important;display:none!important}
 html body main .mdis-heading-wave-track{--mdis-wave-length:44px;--mdis-wave-stroke:3px;position:relative!important;display:block!important;box-sizing:border-box!important;width:var(--mdis-wave-length)!important;height:3px!important;min-height:0!important;max-height:none!important;margin:14px auto 0!important;padding:0!important;border:0!important;border-radius:4px!important;background:transparent!important;overflow:visible!important;clip-path:inset(-12px 0 -12px 0);pointer-events:none!important;flex:none!important;line-height:0!important}
 html body main h1>.mdis-heading-wave-track{--mdis-wave-length:54px;--mdis-wave-stroke:4px;height:4px!important;margin:19px 0 17px!important;border-radius:99px!important}
-/* The axis is made of aligned column bases and 1px connectors, rather than
-   an uninterrupted red background crossing the waveform. */
-html body main .mdis-heading-wave-axis{position:absolute!important;inset:0!important;display:flex!important;align-items:stretch!important;gap:0!important;width:100%!important;height:100%!important;margin:0!important;padding:0!important;border:0!important;border-radius:inherit!important;overflow:hidden!important;background:transparent!important;pointer-events:none!important}
-html body main .mdis-heading-wave-axis>span{display:block!important;box-sizing:border-box!important;height:100%!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:#e30f2d!important;opacity:1}
-html body main .mdis-heading-wave-axis>.mdis-wave-axis-cap{flex:1 1 0px!important;min-width:0!important}
-html body main .mdis-heading-wave-axis>.mdis-wave-axis-base{flex:0 0 var(--mdis-wave-stroke)!important;width:var(--mdis-wave-stroke)!important;animation:mdis-wave-axis-base 11s steps(1,end) infinite;animation-delay:calc(var(--mdis-wave-delay,650ms) + var(--mdis-wave-offset,0ms));animation-play-state:paused}
-html body main .mdis-heading-wave-axis>.mdis-wave-axis-gap{flex:0 0 1px!important;width:1px!important;animation:mdis-wave-axis-gap 11s steps(1,end) infinite;animation-delay:calc(var(--mdis-wave-delay,650ms) + var(--mdis-wave-offset,0ms));animation-play-state:paused}
-@keyframes mdis-wave-axis-base{
-  0%{opacity:0}
-  7.2727%,100%{opacity:1}
+/* One continuous painted rectangle. A single hard-edged clip removes the
+   space strictly between the outer visible strokes; never in front of or behind the wave. */
+html body main .mdis-heading-wave-axis{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;margin:0!important;padding:0!important;border:0!important;border-radius:inherit!important;background:#e30f2d!important;clip-path:none;animation:mdis-wave-cut-section 11s steps(1,end) infinite;animation-delay:var(--mdis-wave-delay,650ms);animation-play-state:paused;pointer-events:none!important}
+html body main h1>.mdis-heading-wave-track>.mdis-heading-wave-axis{animation-name:mdis-wave-cut-page}
+@keyframes mdis-wave-cut-section{
+  0.00000000%{clip-path:none}
+  1.59090909%{clip-path:polygon(0 0,3.5px 0,3.5px 100%,4.5px 100%,4.5px 0,100% 0,100% 100%,0 100%)}
+  2.12121212%{clip-path:polygon(0 0,3.5px 0,3.5px 100%,8.5px 100%,8.5px 0,100% 0,100% 100%,0 100%)}
+  2.61363636%{clip-path:polygon(0 0,3.5px 0,3.5px 100%,12.5px 100%,12.5px 0,100% 0,100% 100%,0 100%)}
+  3.18181818%{clip-path:polygon(0 0,3.5px 0,3.5px 100%,16.5px 100%,16.5px 0,100% 0,100% 100%,0 100%)}
+  3.78787879%{clip-path:polygon(0 0,3.5px 0,3.5px 100%,20.5px 100%,20.5px 0,100% 0,100% 100%,0 100%)}
+  4.54545455%{clip-path:polygon(0 0,3.5px 0,3.5px 100%,24.5px 100%,24.5px 0,100% 0,100% 100%,0 100%)}
+  5.34090909%{clip-path:polygon(0 0,3.5px 0,3.5px 100%,28.5px 100%,28.5px 0,100% 0,100% 100%,0 100%)}
+  6.16883117%{clip-path:polygon(0 0,7.5px 0,7.5px 100%,28.5px 100%,28.5px 0,100% 0,100% 100%,0 100%)}
+  6.21212121%{clip-path:polygon(0 0,7.5px 0,7.5px 100%,32.5px 100%,32.5px 0,100% 0,100% 100%,0 100%)}
+  7.04545455%{clip-path:polygon(0 0,11.5px 0,11.5px 100%,36.5px 100%,36.5px 0,100% 0,100% 100%,0 100%)}
+  7.87878788%{clip-path:polygon(0 0,15.5px 0,15.5px 100%,36.5px 100%,36.5px 0,100% 0,100% 100%,0 100%)}
+  7.92207792%{clip-path:polygon(0 0,15.5px 0,15.5px 100%,40.5px 100%,40.5px 0,100% 0,100% 100%,0 100%)}
+  8.75000000%{clip-path:polygon(0 0,19.5px 0,19.5px 100%,40.5px 100%,40.5px 0,100% 0,100% 100%,0 100%)}
+  9.54545455%{clip-path:polygon(0 0,23.5px 0,23.5px 100%,40.5px 100%,40.5px 0,100% 0,100% 100%,0 100%)}
+  10.30303030%{clip-path:polygon(0 0,27.5px 0,27.5px 100%,40.5px 100%,40.5px 0,100% 0,100% 100%,0 100%)}
+  10.90909091%{clip-path:polygon(0 0,31.5px 0,31.5px 100%,40.5px 100%,40.5px 0,100% 0,100% 100%,0 100%)}
+  11.47727273%{clip-path:polygon(0 0,35.5px 0,35.5px 100%,40.5px 100%,40.5px 0,100% 0,100% 100%,0 100%)}
+  11.96969697%{clip-path:polygon(0 0,39.5px 0,39.5px 100%,40.5px 100%,40.5px 0,100% 0,100% 100%,0 100%)}
+  12.50000000%{clip-path:none}
+  100%{clip-path:none}
 }
-@keyframes mdis-wave-axis-gap{
-  0%{opacity:0}
-  7.9545%,100%{opacity:1}
+@keyframes mdis-wave-cut-page{
+  0.00000000%{clip-path:none}
+  1.85064935%{clip-path:polygon(0 0,4px 0,4px 100%,5px 100%,5px 0,100% 0,100% 100%,0 100%)}
+  2.35930736%{clip-path:polygon(0 0,4px 0,4px 100%,10px 100%,10px 0,100% 0,100% 100%,0 100%)}
+  2.80303030%{clip-path:polygon(0 0,4px 0,4px 100%,15px 100%,15px 0,100% 0,100% 100%,0 100%)}
+  3.33333333%{clip-path:polygon(0 0,4px 0,4px 100%,20px 100%,20px 0,100% 0,100% 100%,0 100%)}
+  3.91414141%{clip-path:polygon(0 0,4px 0,4px 100%,25px 100%,25px 0,100% 0,100% 100%,0 100%)}
+  4.69696970%{clip-path:polygon(0 0,4px 0,4px 100%,30px 100%,30px 0,100% 0,100% 100%,0 100%)}
+  5.53030303%{clip-path:polygon(0 0,4px 0,4px 100%,35px 100%,35px 0,100% 0,100% 100%,0 100%)}
+  5.84415584%{clip-path:polygon(0 0,9px 0,9px 100%,35px 100%,35px 0,100% 0,100% 100%,0 100%)}
+  6.45021645%{clip-path:polygon(0 0,9px 0,9px 100%,40px 100%,40px 0,100% 0,100% 100%,0 100%)}
+  6.78571429%{clip-path:polygon(0 0,14px 0,14px 100%,40px 100%,40px 0,100% 0,100% 100%,0 100%)}
+  7.30519481%{clip-path:polygon(0 0,14px 0,14px 100%,45px 100%,45px 0,100% 0,100% 100%,0 100%)}
+  7.64069264%{clip-path:polygon(0 0,19px 0,19px 100%,45px 100%,45px 0,100% 0,100% 100%,0 100%)}
+  8.24675325%{clip-path:polygon(0 0,19px 0,19px 100%,50px 100%,50px 0,100% 0,100% 100%,0 100%)}
+  8.56060606%{clip-path:polygon(0 0,24px 0,24px 100%,50px 100%,50px 0,100% 0,100% 100%,0 100%)}
+  9.39393939%{clip-path:polygon(0 0,29px 0,29px 100%,50px 100%,50px 0,100% 0,100% 100%,0 100%)}
+  10.17676768%{clip-path:polygon(0 0,34px 0,34px 100%,50px 100%,50px 0,100% 0,100% 100%,0 100%)}
+  10.75757576%{clip-path:polygon(0 0,39px 0,39px 100%,50px 100%,50px 0,100% 0,100% 100%,0 100%)}
+  11.28787879%{clip-path:polygon(0 0,44px 0,44px 100%,50px 100%,50px 0,100% 0,100% 100%,0 100%)}
+  11.73160173%{clip-path:polygon(0 0,49px 0,49px 100%,50px 100%,50px 0,100% 0,100% 100%,0 100%)}
+  12.24025974%{clip-path:none}
+  100%{clip-path:none}
+}
+@keyframes mdis-wave-cut-compact{
+  0.00000000%{clip-path:none}
+  1.75619835%{clip-path:polygon(0 0,4px 0,4px 100%,5px 100%,5px 0,100% 0,100% 100%,0 100%)}
+  2.17171717%{clip-path:polygon(0 0,4px 0,4px 100%,10px 100%,10px 0,100% 0,100% 100%,0 100%)}
+  2.65151515%{clip-path:polygon(0 0,4px 0,4px 100%,15px 100%,15px 0,100% 0,100% 100%,0 100%)}
+  3.23232323%{clip-path:polygon(0 0,4px 0,4px 100%,20px 100%,20px 0,100% 0,100% 100%,0 100%)}
+  4.01515152%{clip-path:polygon(0 0,4px 0,4px 100%,25px 100%,25px 0,100% 0,100% 100%,0 100%)}
+  4.89898990%{clip-path:polygon(0 0,4px 0,4px 100%,30px 100%,30px 0,100% 0,100% 100%,0 100%)}
+  5.84415584%{clip-path:polygon(0 0,9px 0,9px 100%,30px 100%,30px 0,100% 0,100% 100%,0 100%)}
+  5.84710744%{clip-path:polygon(0 0,9px 0,9px 100%,35px 100%,35px 0,100% 0,100% 100%,0 100%)}
+  6.88016529%{clip-path:polygon(0 0,14px 0,14px 100%,35px 100%,35px 0,100% 0,100% 100%,0 100%)}
+  6.88311688%{clip-path:polygon(0 0,14px 0,14px 100%,40px 100%,40px 0,100% 0,100% 100%,0 100%)}
+  7.82828283%{clip-path:polygon(0 0,19px 0,19px 100%,40px 100%,40px 0,100% 0,100% 100%,0 100%)}
+  8.71212121%{clip-path:polygon(0 0,24px 0,24px 100%,40px 100%,40px 0,100% 0,100% 100%,0 100%)}
+  9.49494949%{clip-path:polygon(0 0,29px 0,29px 100%,40px 100%,40px 0,100% 0,100% 100%,0 100%)}
+  10.07575758%{clip-path:polygon(0 0,34px 0,34px 100%,40px 100%,40px 0,100% 0,100% 100%,0 100%)}
+  10.55555556%{clip-path:polygon(0 0,39px 0,39px 100%,40px 100%,40px 0,100% 0,100% 100%,0 100%)}
+  10.97107438%{clip-path:none}
+  100%{clip-path:none}
 }
 html body main .mdis-heading-wave-pulse{position:absolute!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:1px!important;left:0!important;top:50%!important;box-sizing:border-box!important;width:100%!important;height:24px!important;margin:0!important;padding:0!important;border:0!important;background:none!important;transform:translateY(-50%);pointer-events:none!important}
 html body main .mdis-heading-wave-pulse>i{display:block!important;flex:0 0 3px!important;width:3px!important;height:0;min-height:0!important;padding:0!important;margin:0!important;border:0!important;background:#e30f2d!important;border-radius:1.5px;animation:mdis-wave-stand-sit 11s linear infinite;animation-delay:calc(var(--mdis-wave-delay,650ms) + var(--mdis-wave-offset,0ms));animation-play-state:paused}
 html body main h1>.mdis-heading-wave-track .mdis-heading-wave-pulse>i{flex-basis:4px!important;width:4px!important;border-radius:2px}
 html:not(.mdis-wave-document-hidden) main .mdis-heading-wave-track[data-wave-visible] .mdis-heading-wave-pulse>i,
-html:not(.mdis-wave-document-hidden) main .mdis-heading-wave-track[data-wave-visible] .mdis-heading-wave-axis>:is(.mdis-wave-axis-base,.mdis-wave-axis-gap){animation-play-state:running}
+html:not(.mdis-wave-document-hidden) main .mdis-heading-wave-track[data-wave-visible] .mdis-heading-wave-axis{animation-play-state:running}
 /* Each stroke rises for 400ms and falls for 400ms. Adjacent strokes
    start 75ms apart, so the active contour is continuous without resting ticks. */
 @keyframes mdis-wave-stand-sit{
@@ -67,9 +123,10 @@ html:not(.mdis-wave-document-hidden) main .mdis-heading-wave-track[data-wave-vis
 }
 @media(max-width:560px){
   html body main h1>.mdis-heading-wave-track{--mdis-wave-length:44px;margin:16px 0 15px!important}
+  html body main h1>.mdis-heading-wave-track>.mdis-heading-wave-axis{animation-name:mdis-wave-cut-compact}
 }
 @media(prefers-reduced-motion:reduce){
   main :is(h1,h2.mdis-section-title-existing,h2.mdis-section-title>.mdis-heading-label).mdis-wave-ready::after{content:""!important;display:block!important}
   html body main .mdis-heading-wave-track{display:none!important}
-  html body main .mdis-heading-wave-pulse>i,html body main .mdis-heading-wave-axis>:is(.mdis-wave-axis-base,.mdis-wave-axis-gap){animation:none!important}
+  html body main .mdis-heading-wave-pulse>i,html body main .mdis-heading-wave-axis{animation:none!important}
 }

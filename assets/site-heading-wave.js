@@ -46,13 +46,6 @@
       const peaks = host.tagName === "H1" && compact.matches
         ? [8, 11, 15, 20, 24, 20, 15, 11, 8]
         : [8, 10, 12, 16, 20, 24, 20, 16, 12, 10, 8];
-      const segment = (kind, offset) => {
-        const part = document.createElement("span");
-        part.className = "mdis-wave-axis-" + kind;
-        if (offset !== undefined) part.style.setProperty("--mdis-wave-offset", offset + "ms");
-        axis.append(part);
-      };
-      segment("cap");
       for (let i = 0; i < peaks.length; i++) {
         const bar = document.createElement("i");
         bar.style.setProperty("--mdis-wave-offset", (i * 75) + "ms");
@@ -62,10 +55,7 @@
         bar.style.setProperty("--mdis-wave-mid", (lift * .65) + "px");
         bar.style.setProperty("--mdis-wave-high", (lift * .9) + "px");
         pulse.append(bar);
-        segment("base", i * 75);
-        if (i < peaks.length - 1) segment("gap", i * 75);
       }
-      segment("cap");
       track.append(axis, pulse);
       host.append(track);
       host.classList.add("mdis-wave-ready");
