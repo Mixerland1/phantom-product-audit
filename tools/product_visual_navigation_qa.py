@@ -127,11 +127,29 @@ try:
                         assert page.locator(".hero").get_by_text("До 20", exact=True).count() == 1
                     if name in ("phantom-ultra", "phantom-pc-2", "phantom-pro-level-5", "phantom-pro-level-6"):
                         assert "ёмкост" not in page.locator("main #product-benefits").inner_text().lower()
-                    if name in ("phantom-ultra", "phantom-pc-2"):
+                    if name in ("phantom-ultra", "phantom-pc-2", "phantom-pro-level-5"):
                         point = page.locator(".hero-points li").nth(2)
-                        expected = ("встроенные", "экран + клавиатура") if name == "phantom-ultra" else ("управление", "по сети / локально")
+                        expected = ("встроенные", "экран + клавиатура") if name == "phantom-ultra" else ("управление", "по сети или локально")
                         assert point.locator("strong").inner_text().replace("\u00a0", " ") == expected[0]
                         assert point.locator("span").inner_text().replace("\u00a0", " ") == expected[1]
+                    if name in ("phantom-pc-2", "phantom-pro-level-5", "phantom-pro-level-6", "phantom-micro"):
+                        platform = page.locator("#specification [role=row]").filter(has=page.get_by_role("rowheader", name="ОС и СУБД", exact=True))
+                        assert platform.count() == 1
+                        cell = platform.locator("[role=cell]")
+                        assert cell.locator("br").count() == 1, "Platform pairs must be on separate lines"
+                        assert cell.inner_text().replace("\u00a0", " ").splitlines() == ["Windows 10 Pro Rus, MS SQL", "Astra Linux, PostgreSQL"]
+                        if name != "phantom-micro":
+                            assert page.locator('#specification a[href="phantom-boards.html"]').count() == 1
+                            assert "RAM DDR" not in page.locator("#specification").inner_text()
+                    if name == "phantom-pc-2":
+                        assert "Практичное решение для предприятий." in hero.locator(".lead").inner_text().replace("\u00a0", " ")
+                        assert "даёт возможность расширять и модернизировать" in hero.locator(".lead").inner_text().replace("\u00a0", " ")
+                    if name == "phantom-boards":
+                        for section in ("ph200", "ph500", "ph600"):
+                            assert all(" / " not in value for value in page.locator("#"+section+" .board-table").all_inner_texts())
+                    if name == "phantom-active":
+                        assert "Стерео или моно" in page.locator("#specification").inner_text().replace("\u00a0", " ")
+                        assert "CSTA и IP-шлюз АТС" in page.locator("#specification").inner_text().replace("\u00a0", " ")
                     if name == "phantom-ultra":
                         compare = page.locator("#product-benefits .spec--compare")
                         assert compare.count() == 1
