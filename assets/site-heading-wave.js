@@ -44,11 +44,11 @@
       for (let i = 0; i < peaks.length; i++) {
         const bar = document.createElement("i");
         bar.style.setProperty("--mdis-wave-offset", (i * 200) + "ms");
-        const lift = peaks[i] - 6;
-        bar.style.setProperty("--mdis-wave-rise", (6 + lift * 4 / 9) + "px");
+        const lift = peaks[i];
+        bar.style.setProperty("--mdis-wave-rise", (lift * 4 / 9) + "px");
         bar.style.setProperty("--mdis-wave-peak", peaks[i] + "px");
-        bar.style.setProperty("--mdis-wave-fall", (6 + lift * 5 / 9) + "px");
-        bar.style.setProperty("--mdis-wave-tail", (6 + lift * 2 / 9) + "px");
+        bar.style.setProperty("--mdis-wave-fall", (lift * 5 / 9) + "px");
+        bar.style.setProperty("--mdis-wave-tail", (lift * 2 / 9) + "px");
         pulse.append(bar);
       }
       track.append(pulse);
