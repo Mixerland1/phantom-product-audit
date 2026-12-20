@@ -71,7 +71,32 @@ try:
                     for subtitle in now["subtitle"]:
                         if subtitle!=expected_subtitle:fail(name,theme,("subtitle mismatch",subtitle,expected_subtitle))
                     if now["bad"]:fail(name,theme,("section heading geometry",now["bad"]))
+                    # Exercise the actual enhancement on every public page, not just reduced-motion CSS.
+                    assert page.locator(".mdis-heading-wave-track").count()==0, "Reduced motion must preserve the original divider"
+                    selector="main h1, main h2.mdis-section-title > .mdis-heading-label, main h2.mdis-section-title-existing"
+                    geometry="""selector => [...document.querySelectorAll(selector)].filter(host=>{
+                      const r=host.getBoundingClientRect();
+                      return r.width>=10 && r.height>=10 && !host.closest("[hidden],[aria-hidden='true']") && getComputedStyle(host).visibility==='visible';
+                    }).map(host=>{
+                      const r=host.getBoundingClientRect(), track=host.querySelector(":scope > .mdis-heading-wave-track");
+                      return {w:r.width,h:r.height, track:track?{w:track.offsetWidth,h:track.offsetHeight,
+                        aria:track.getAttribute("aria-hidden"),bars:track.querySelectorAll("i").length,
+                        pseudo:getComputedStyle(host,"::after").display}:null,h1:host.tagName==="H1"};
+                    })"""
+                    before=page.evaluate(geometry,selector)
+                    page.emulate_media(reduced_motion="no-preference")
+                    page.wait_for_function("n => document.querySelectorAll('.mdis-heading-wave-track').length===n",arg=len(before),timeout=3000)
+                    after=page.evaluate(geometry,selector)
+                    assert len(before)==len(after)
+                    for old,new in zip(before,after):
+                        assert abs(old["w"]-new["w"])<=1 and abs(old["h"]-new["h"])<=1, ("Heading layout changed",old,new)
+                        bar=new["track"]
+                        assert bar and bar["aria"]=="true" and bar["bars"]==7 and bar["pseudo"]=="none"
+                        assert bar["w"]==(54 if new["h1"] and width>560 else 44) and bar["h"]==(4 if new["h1"] else 3)
+                    page.emulate_media(reduced_motion="reduce")
+                    page.wait_for_function("!document.querySelector('.mdis-heading-wave-track')",timeout=3000)
                 except Exception as exc:fail(name,theme,str(exc))
+                finally:page.emulate_media(reduced_motion="reduce")
             context.close()
         browser.close()
 finally:server.shutdown()

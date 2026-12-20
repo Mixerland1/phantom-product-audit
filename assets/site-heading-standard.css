@@ -28,3 +28,27 @@ main :is(.company-subhead,.publication-copy>h3,.policy-section>h3,.legal-section
  main .review-section-head:has(>h2.mdis-section-title-existing){gap:12px;margin-bottom:24px}
  main .review-section-head:has(>h2.mdis-section-title-existing)::before,main .review-section-head:has(>h2.mdis-section-title-existing)::after{flex-basis:10px}
 }
+
+/* Phantom sound signature: the original divider is the zero axis.
+   The seven bars reproduce the proportions of assets/logos/phantom-black.svg.
+   Layout is unchanged; only the clipped, absolute pulse traverses its length. */
+main :is(h1,h2.mdis-section-title-existing,h2.mdis-section-title>.mdis-heading-label).mdis-wave-ready::after{content:none!important;display:none!important}
+html body main .mdis-heading-wave-track{--mdis-wave-length:44px;position:relative!important;display:block!important;box-sizing:border-box!important;width:var(--mdis-wave-length)!important;height:3px!important;min-height:0!important;max-height:none!important;margin:14px auto 0!important;padding:0!important;border:0!important;border-radius:4px!important;background:#e30f2d!important;overflow:visible!important;clip-path:inset(-12px 0 -12px 0);pointer-events:none!important;flex:none!important;line-height:0!important}
+html body main h1>.mdis-heading-wave-track{--mdis-wave-length:54px;height:4px!important;margin:19px 0 17px!important;border-radius:99px!important}
+html body main .mdis-heading-wave-pulse{position:absolute!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:2px!important;left:0!important;top:50%!important;box-sizing:border-box!important;width:26px!important;height:24px!important;margin:0!important;padding:0!important;border:0!important;background:none!important;transform:translate(-26px,-50%);animation:mdis-heading-wave-sweep 11s linear infinite;animation-delay:var(--mdis-wave-delay,650ms);animation-play-state:paused;pointer-events:none!important}
+html body main .mdis-heading-wave-pulse>i{display:block!important;flex:0 0 2px!important;width:2px!important;height:4px!important;min-height:0!important;padding:0!important;margin:0!important;border:0!important;background:#e30f2d!important;border-radius:1px}
+html body main .mdis-heading-wave-pulse>i:is(:nth-child(2),:nth-child(6)){height:8px!important}
+html body main .mdis-heading-wave-pulse>i:is(:nth-child(3),:nth-child(5)){height:18px!important}
+html body main .mdis-heading-wave-pulse>i:nth-child(4){height:24px!important}
+html:not(.mdis-wave-document-hidden) main .mdis-heading-wave-track[data-wave-visible]>.mdis-heading-wave-pulse{animation-play-state:running}
+@keyframes mdis-heading-wave-sweep{
+  0%{transform:translate(-26px,-50%)}
+  16%{transform:translate(var(--mdis-wave-length),-50%)}
+  100%{transform:translate(var(--mdis-wave-length),-50%)}
+}
+@media(max-width:560px){html body main h1>.mdis-heading-wave-track{--mdis-wave-length:44px;margin:16px 0 15px!important}}
+@media(prefers-reduced-motion:reduce){
+  main :is(h1,h2.mdis-section-title-existing,h2.mdis-section-title>.mdis-heading-label).mdis-wave-ready::after{content:""!important;display:block!important}
+  html body main .mdis-heading-wave-track{display:none!important}
+  html body main .mdis-heading-wave-pulse{animation:none!important}
+}
