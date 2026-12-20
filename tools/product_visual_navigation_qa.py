@@ -216,7 +216,7 @@ try:
                           const bars=[...pulse.querySelectorAll("i")].filter(b=>getComputedStyle(b).display!=="none");
                           const bases=[...track.querySelectorAll(".mdis-wave-axis-base")], gaps=[...track.querySelectorAll(".mdis-wave-axis-gap")];
                           const animations=bars.map(b=>b.getAnimations()[0]);
-                          const clocks=[...animations,...bases.map(b=>b.getAnimations()[0]),...gaps.map(b=>b.getAnimations()[0])];
+                          const clocks=[...animations,...gaps.map(b=>b.getAnimations()[0])];
                           const first=animations[0].effect.getTiming().delay, axis=track.getBoundingClientRect();
                           clocks.forEach(a=>a.pause());
                           await Promise.all(clocks.map(a=>a.ready));
@@ -233,12 +233,12 @@ try:
                           const stationary=frames.every(f=>f.xs.every((x,i)=>Math.abs(x-frames[0].xs[i])<.1));
                           const inside=frames.every(f=>f.xs.every(x=>x>=-.1 && x+axis.height<=axis.width+.1));
                           const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-(axis.height+1))<.1);
-                          const delays=[animations,bases.map(b=>b.getAnimations()[0]),gaps.map(b=>b.getAnimations()[0])].every(group=>group.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*75)<.1));
+                          const delays=animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*75)<.1);
                           const aligned=bases.length===bars.length && gaps.length===bars.length-1 &&
                             bases.every((b,i)=>Math.abs(b.getBoundingClientRect().left-axis.left-frames[0].xs[i])<.1 && Math.abs(b.getBoundingClientRect().width-axis.height)<.1) &&
                             gaps.every((b,i)=>Math.abs(b.getBoundingClientRect().left-axis.left-frames[0].xs[i]-axis.height)<.1 && Math.abs(b.getBoundingClientRect().width-1)<.1);
                           sample(400+(bars.length-1)*75/2);
-                          return {frames,rest,aligned,transparent:getComputedStyle(track).backgroundColor==='rgba(0, 0, 0, 0)',stationary,spaced,inside,delays,count:bars.length,thick:bars.every(b=>Math.abs(b.getBoundingClientRect().width-axis.height)<.1),clip:getComputedStyle(track).clipPath,
+                          return {frames,rest,aligned,thickness:axis.height,transparent:getComputedStyle(track).backgroundColor==='rgba(0, 0, 0, 0)',stationary,spaced,inside,delays,count:bars.length,thick:bars.every(b=>Math.abs(b.getBoundingClientRect().width-axis.height)<.1),clip:getComputedStyle(track).clipPath,
                             centered:frames.every(f=>f.centered)};
                         }""")
                     def check_sweep(result, expected_count):
@@ -261,19 +261,13 @@ try:
                                     height=0
                                 expected.append(height)
                             assert all(abs(a-b)<.12 for a,b in zip(f["heights"],expected)), (ms,f["heights"],expected)
-                            # The line is cut under an active stroke and in each adjacent connector.
-                            for i,o in enumerate(f["baseOpacity"]):
-                                age=ms-i*75
-                                if 0<age<800:
-                                    assert o<.01, (ms,i,o)
-                                elif age<0 or age>=800:
-                                    assert o>.99, (ms,i,o)
+                            # No holes ahead of or behind the wave: only between visible neighbours.
+                            assert all(o>.99 for o in f["baseOpacity"]), (ms,f["baseOpacity"])
+                            thickness=result["thickness"]
                             for i,o in enumerate(f["gapOpacity"]):
-                                age=ms-i*75
-                                if 0<age<875:
-                                    assert o<.01, (ms,i,o)
-                                elif age<0 or age>=875:
-                                    assert o>.99, (ms,i,o)
+                                pair=expected[i:i+2]
+                                if all(abs(h-thickness)>.05 for h in pair):
+                                    assert (o<.01 if min(pair)>thickness else o>.99), (ms,i,o,pair)
                             active=[i for i,h in enumerate(f["heights"]) if h>.12]
                             if 0<ms<end:
                                 assert active and active==list(range(active[0],active[-1]+1)), f
