@@ -125,6 +125,13 @@ try:
                         assert page.locator("#specification .micro-spec").count() == 1
                         assert page.locator(".hero").get_by_text("До 8", exact=True).count() == 1
                         assert page.locator(".hero").get_by_text("До 20", exact=True).count() == 1
+                    if name in ("phantom-ultra", "phantom-pc-2", "phantom-pro-level-5", "phantom-pro-level-6"):
+                        assert "ёмкост" not in page.locator("main #product-benefits").inner_text().lower()
+                    if name in ("phantom-ultra", "phantom-pc-2"):
+                        point = page.locator(".hero-points li").nth(2)
+                        expected = ("встроенные", "экран + клавиатура") if name == "phantom-ultra" else ("управление", "по сети / локально")
+                        assert point.locator("strong").inner_text().replace("\u00a0", " ") == expected[0]
+                        assert point.locator("span").inner_text().replace("\u00a0", " ") == expected[1]
                     if name == "phantom-ultra":
                         compare = page.locator("#product-benefits .spec--compare")
                         assert compare.count() == 1
