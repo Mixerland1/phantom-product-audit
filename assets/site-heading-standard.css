@@ -51,7 +51,7 @@ html:not(.mdis-wave-document-hidden) main .mdis-heading-wave-track[data-wave-vis
 }
 @media(max-width:560px){
   html body main h1>.mdis-heading-wave-track{--mdis-wave-length:44px;margin:16px 0 15px!important}
-  html body main h1>.mdis-heading-wave-track>.mdis-heading-wave-pulse{gap:4px!important}
+  html body main h1>.mdis-heading-wave-track>.mdis-heading-wave-pulse{gap:2px!important}
 }
 @media(prefers-reduced-motion:reduce){
   main :is(h1,h2.mdis-section-title-existing,h2.mdis-section-title>.mdis-heading-label).mdis-wave-ready::after{content:""!important;display:block!important}

@@ -227,15 +227,16 @@ try:
                           };
                           const frames=Array.from({length:47},(_,i)=>sample(i/2));
                           const stationary=frames.every(f=>f.xs.every((x,i)=>Math.abs(x-frames[0].xs[i])<.1));
+                          const inside=frames.every(f=>f.xs.every(x=>x>=-.1 && x+axis.height<=axis.width+.1));
                           const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-(axis.width>44?8:6))<.1);
                           const delays=animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*100)<.1);
                           sample(7);
-                          return {frames,stationary,spaced,delays,count:bars.length,thick:bars.every(b=>Math.abs(b.getBoundingClientRect().width-axis.height)<.1),clip:getComputedStyle(track).clipPath,
+                          return {frames,stationary,spaced,inside,delays,count:bars.length,thick:bars.every(b=>Math.abs(b.getBoundingClientRect().width-axis.height)<.1),clip:getComputedStyle(track).clipPath,
                             centered:frames.every(f=>f.centered)};
                         }""")
                     def check_sweep(result, expected_count):
                         frames=result["frames"]
-                        assert result["count"]==expected_count and result["stationary"] and result["thick"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", result
+                        assert result["count"]==expected_count and result["stationary"] and result["thick"] and result["inside"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", result
                         peaks=[8,12,18,24,18,12,8]
                         for f in frames:
                             step=f["step"]
