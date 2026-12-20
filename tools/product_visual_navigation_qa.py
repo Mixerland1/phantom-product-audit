@@ -212,33 +212,49 @@ try:
                     assert wave.get_attribute("aria-hidden")=="true"
                     def sweep(track):
                         return track.evaluate("""async track => {
-                          const bars=[...track.querySelectorAll("i")].filter(b=>getComputedStyle(b).display!=="none");
-                          const animations=bars.map(b=>b.getAnimations()[0]);
+                          const pulse=track.querySelector(".mdis-heading-wave-pulse");
+                          const bars=[...pulse.querySelectorAll("i")].filter(b=>getComputedStyle(b).display!=="none");
+                          const animations=bars.map(b=>b.getAnimations()[0]), gain=pulse.getAnimations()[0];
                           const first=animations[0].effect.getTiming().delay, axis=track.getBoundingClientRect();
-                          animations.forEach(a=>a.pause());
-                          await Promise.all(animations.map(a=>a.ready));
+                          const clocks=[gain,...animations];
+                          clocks.forEach(a=>a.pause());
+                          await Promise.all(clocks.map(a=>a.ready));
                           const sample=step=>{
-                            animations.forEach(a=>a.currentTime=first+step*88);
+                            clocks.forEach(a=>a.currentTime=first+step*88);
                             const boxes=bars.map(b=>b.getBoundingClientRect());
-                            return {heights:boxes.map(b=>Math.round(b.height)),xs:boxes.map(b=>b.left-axis.left),
+                            return {step,heights:boxes.map(b=>b.height),xs:boxes.map(b=>b.left-axis.left),
                               centered:boxes.every(b=>Math.abs((b.top+b.bottom)/2-(axis.top+axis.bottom)/2)<1)};
                           };
-                          const frames=[0,1,2,3,4,7,8,bars.length+8].map(sample);
-                          const peak=frames[5], shifted=frames[6];
+                          const frames=Array.from({length:41},(_,i)=>sample(i/2));
                           const stationary=frames.every(f=>f.xs.every((x,i)=>Math.abs(x-frames[0].xs[i])<.1));
                           const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-4)<.1);
-                          const delays=animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*88)<.1);
-                          sample(7);
+                          const delays=gain.effect.getTiming().delay===first && animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*88)<.1);
+                          sample(9);
                           return {frames,stationary,spaced,delays,count:bars.length,clip:getComputedStyle(track).clipPath,
                             centered:frames.every(f=>f.centered)};
                         }""")
                     def check_sweep(result, expected_count):
                         frames=result["frames"]
-                        def prefix(frame, expected):
-                            assert frame["heights"]==expected+[0]*(expected_count-len(expected)), (frame, expected)
                         assert result["count"]==expected_count and result["stationary"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", result
-                        for frame, expected in zip(frames,[[],[4],[8,4],[18,8,4],[24,18,8,4],[4,8,18,24,18,8,4],[0,4,8,18,24,18,8,4],[]]):
-                            prefix(frame, expected)
+                        shape=[0,4,8,18,24,18,8,4,0]
+                        for f in frames:
+                            step=f["step"]
+                            gain=.5+.5*step/9 if step<=9 else 1-.55*(step-9)/11
+                            expected=[]
+                            for i in range(expected_count):
+                                phase=step-i
+                                if 0<=phase<8:
+                                    lo=int(phase)
+                                    height=shape[lo]+(shape[lo+1]-shape[lo])*(phase-lo)
+                                else:
+                                    height=0
+                                expected.append(height*gain)
+                            assert all(abs(a-b)<.12 for a,b in zip(f["heights"],expected)), (step,f["heights"],expected)
+                        # Not just a travelling profile: each successive crest changes height.
+                        crest=lambda step:max(frames[step*2]["heights"])
+                        assert crest(4)<crest(5)<crest(6)<crest(7)<crest(8)<crest(9), result
+                        assert crest(9)>crest(10)>crest(11)>crest(12)>crest(13)>crest(14), result
+                        assert abs(crest(9)-24)<.12 and crest(20)<.12, result
                     check_sweep(sweep(wave), 13 if WIDTH>560 else 11)
                     if name=="phantom-micro" and WIDTH in (375,1440):
                         page.screenshot(path=str(OUT/f"heading-wave-h1-{theme}.png"))
