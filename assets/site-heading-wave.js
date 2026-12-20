@@ -39,11 +39,20 @@
       track.className = "mdis-heading-wave-track";
       track.setAttribute("aria-hidden", "true");
       track.style.setProperty("--mdis-wave-delay", (650 + (index % 4) * 750) + "ms");
+      const axis = document.createElement("span");
+      axis.className = "mdis-heading-wave-axis";
       const pulse = document.createElement("span");
       pulse.className = "mdis-heading-wave-pulse";
       const peaks = host.tagName === "H1" && compact.matches
         ? [8, 11, 15, 20, 24, 20, 15, 11, 8]
         : [8, 10, 12, 16, 20, 24, 20, 16, 12, 10, 8];
+      const segment = (kind, offset) => {
+        const part = document.createElement("span");
+        part.className = "mdis-wave-axis-" + kind;
+        if (offset !== undefined) part.style.setProperty("--mdis-wave-offset", offset + "ms");
+        axis.append(part);
+      };
+      segment("cap");
       for (let i = 0; i < peaks.length; i++) {
         const bar = document.createElement("i");
         bar.style.setProperty("--mdis-wave-offset", (i * 75) + "ms");
@@ -53,8 +62,11 @@
         bar.style.setProperty("--mdis-wave-mid", (lift * .65) + "px");
         bar.style.setProperty("--mdis-wave-high", (lift * .9) + "px");
         pulse.append(bar);
+        segment("base", i * 75);
+        if (i < peaks.length - 1) segment("gap", i * 75);
       }
-      track.append(pulse);
+      segment("cap");
+      track.append(axis, pulse);
       host.append(track);
       host.classList.add("mdis-wave-ready");
       tracks.set(host, track);

@@ -214,30 +214,39 @@ try:
                         return track.evaluate("""async track => {
                           const pulse=track.querySelector(".mdis-heading-wave-pulse");
                           const bars=[...pulse.querySelectorAll("i")].filter(b=>getComputedStyle(b).display!=="none");
+                          const bases=[...track.querySelectorAll(".mdis-wave-axis-base")], gaps=[...track.querySelectorAll(".mdis-wave-axis-gap")];
                           const animations=bars.map(b=>b.getAnimations()[0]);
+                          const clocks=[...animations,...bases.map(b=>b.getAnimations()[0]),...gaps.map(b=>b.getAnimations()[0])];
                           const first=animations[0].effect.getTiming().delay, axis=track.getBoundingClientRect();
-                          animations.forEach(a=>a.pause());
-                          await Promise.all(animations.map(a=>a.ready));
+                          clocks.forEach(a=>a.pause());
+                          await Promise.all(clocks.map(a=>a.ready));
                           const sample=ms=>{
-                            animations.forEach(a=>a.currentTime=first+ms);
+                            clocks.forEach(a=>a.currentTime=first+ms);
                             const boxes=bars.map(b=>b.getBoundingClientRect());
                             return {ms,heights:boxes.map(b=>b.height),xs:boxes.map(b=>b.left-axis.left),
+                              baseOpacity:bases.map(b=>Number(getComputedStyle(b).opacity)),
+                              gapOpacity:gaps.map(b=>Number(getComputedStyle(b).opacity)),
                               centered:boxes.every(b=>Math.abs((b.top+b.bottom)/2-(axis.top+axis.bottom)/2)<1)};
                           };
+                          const rest=sample(-25);
                           const frames=Array.from({length:65},(_,i)=>sample(i*25));
                           const stationary=frames.every(f=>f.xs.every((x,i)=>Math.abs(x-frames[0].xs[i])<.1));
                           const inside=frames.every(f=>f.xs.every(x=>x>=-.1 && x+axis.height<=axis.width+.1));
                           const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-(axis.height+1))<.1);
-                          const delays=animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*75)<.1);
+                          const delays=[animations,bases.map(b=>b.getAnimations()[0]),gaps.map(b=>b.getAnimations()[0])].every(group=>group.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*75)<.1));
+                          const aligned=bases.length===bars.length && gaps.length===bars.length-1 &&
+                            bases.every((b,i)=>Math.abs(b.getBoundingClientRect().left-axis.left-frames[0].xs[i])<.1 && Math.abs(b.getBoundingClientRect().width-axis.height)<.1) &&
+                            gaps.every((b,i)=>Math.abs(b.getBoundingClientRect().left-axis.left-frames[0].xs[i]-axis.height)<.1 && Math.abs(b.getBoundingClientRect().width-1)<.1);
                           sample(400+(bars.length-1)*75/2);
-                          return {frames,stationary,spaced,inside,delays,count:bars.length,thick:bars.every(b=>Math.abs(b.getBoundingClientRect().width-axis.height)<.1),clip:getComputedStyle(track).clipPath,
+                          return {frames,rest,aligned,transparent:getComputedStyle(track).backgroundColor==='rgba(0, 0, 0, 0)',stationary,spaced,inside,delays,count:bars.length,thick:bars.every(b=>Math.abs(b.getBoundingClientRect().width-axis.height)<.1),clip:getComputedStyle(track).clipPath,
                             centered:frames.every(f=>f.centered)};
                         }""")
                     def check_sweep(result, expected_count):
                         frames=result["frames"]
-                        assert result["count"]==expected_count and result["stationary"] and result["thick"] and result["inside"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", {k:v for k,v in result.items() if k!="frames"}
+                        assert result["count"]==expected_count and result["aligned"] and result["transparent"] and result["stationary"] and result["thick"] and result["inside"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", {k:v for k,v in result.items() if k!="frames"}
                         peaks=[8,11,15,20,24,20,15,11,8] if expected_count==9 else [8,10,12,16,20,24,20,16,12,10,8]
                         end=(expected_count-1)*75+800
+                        assert all(o>.99 for o in result["rest"]["baseOpacity"]+result["rest"]["gapOpacity"])
                         for f in frames:
                             ms=f["ms"]
                             expected=[]
@@ -252,6 +261,19 @@ try:
                                     height=0
                                 expected.append(height)
                             assert all(abs(a-b)<.12 for a,b in zip(f["heights"],expected)), (ms,f["heights"],expected)
+                            # The line is cut under an active stroke and in each adjacent connector.
+                            for i,o in enumerate(f["baseOpacity"]):
+                                age=ms-i*75
+                                if 0<age<800:
+                                    assert o<.01, (ms,i,o)
+                                elif age<0 or age>=800:
+                                    assert o>.99, (ms,i,o)
+                            for i,o in enumerate(f["gapOpacity"]):
+                                age=ms-i*75
+                                if 0<age<875:
+                                    assert o<.01, (ms,i,o)
+                                elif age<0 or age>=875:
+                                    assert o>.99, (ms,i,o)
                             active=[i for i,h in enumerate(f["heights"]) if h>.12]
                             if 0<ms<end:
                                 assert active and active==list(range(active[0],active[-1]+1)), f
