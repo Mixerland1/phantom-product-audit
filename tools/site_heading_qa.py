@@ -80,7 +80,7 @@ try:
                     }).map(host=>{
                       const r=host.getBoundingClientRect(), track=host.querySelector(":scope > .mdis-heading-wave-track");
                       return {w:r.width,h:r.height, track:track?{w:track.offsetWidth,h:track.offsetHeight,
-                        aria:track.getAttribute("aria-hidden"),bars:track.querySelectorAll("i").length,
+                        aria:track.getAttribute("aria-hidden"),bars:[...track.querySelectorAll("i")].filter(i=>getComputedStyle(i).display!=="none").length,
                         pseudo:getComputedStyle(host,"::after").display}:null,h1:host.tagName==="H1"};
                     })"""
                     before=page.evaluate(geometry,selector)
@@ -91,7 +91,7 @@ try:
                     for old,new in zip(before,after):
                         assert abs(old["w"]-new["w"])<=1 and abs(old["h"]-new["h"])<=1, ("Heading layout changed",old,new)
                         bar=new["track"]
-                        assert bar and bar["aria"]=="true" and bar["bars"]==7 and bar["pseudo"]=="none"
+                        assert bar and bar["aria"]=="true" and bar["bars"]==(13 if new["h1"] and width>560 else 11) and bar["pseudo"]=="none"
                         assert bar["w"]==(54 if new["h1"] and width>560 else 44) and bar["h"]==(4 if new["h1"] else 3)
                     page.emulate_media(reduced_motion="reduce")
                     page.wait_for_function("!document.querySelector('.mdis-heading-wave-track')",timeout=3000)

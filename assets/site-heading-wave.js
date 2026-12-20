@@ -40,7 +40,11 @@
       track.style.setProperty("--mdis-wave-delay", (650 + (index % 4) * 750) + "ms");
       const pulse = document.createElement("span");
       pulse.className = "mdis-heading-wave-pulse";
-      for (let i = 0; i < 7; i++) pulse.append(document.createElement("i"));
+      for (let i = 0; i < 13; i++) {
+        const bar = document.createElement("i");
+        bar.style.setProperty("--mdis-wave-offset", (i * 88) + "ms");
+        pulse.append(bar);
+      }
       track.append(pulse);
       host.append(track);
       host.classList.add("mdis-wave-ready");
