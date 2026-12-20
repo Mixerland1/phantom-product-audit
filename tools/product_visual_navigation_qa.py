@@ -228,21 +228,23 @@ try:
                           };
                           const frames=Array.from({length:47},(_,i)=>sample(i/2));
                           const stationary=frames.every(f=>f.xs.every((x,i)=>Math.abs(x-frames[0].xs[i])<.1));
-                          const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-6)<.1);
+                          const spaced=frames[0].xs.every((x,i)=>i===0 || Math.abs(x-frames[0].xs[i-1]-(axis.width>44?8:6))<.1);
                           const delays=Math.abs(seats.effect.getTiming().delay-first)<.1 && animations.every((a,i)=>Math.abs(a.effect.getTiming().delay-first-i*200)<.1);
-                          sample(bars.length);
+                          sample(8);
                           return {frames,stationary,spaced,delays,count:bars.length,clip:getComputedStyle(track).clipPath,
                             centered:frames.every(f=>f.centered)};
                         }""")
                     def check_sweep(result, expected_count):
                         frames=result["frames"]
                         assert result["count"]==expected_count and result["stationary"] and result["spaced"] and result["delays"] and result["centered"] and result["clip"]!="none", result
-                        shape=[6,14,24,16,10,6]
+                        peaks=[8,12,18,24,18,12,8]
                         for f in frames:
                             step=f["step"]
                             expected=[]
                             for i in range(expected_count):
                                 phase=step-i*2
+                                lift=peaks[i]-6
+                                shape=[6,6+lift*4/9,peaks[i],6+lift*5/9,6+lift*2/9,6]
                                 if 0<=phase<5:
                                     lo=int(phase)
                                     height=shape[lo]+(shape[lo+1]-shape[lo])*(phase-lo)
@@ -258,9 +260,9 @@ try:
                             fall=frames[(i*2+3)*2]
                             assert rise["opacity"]>.99 and peak["opacity"]>.99 and fall["opacity"]>.99
                             assert rise["heights"][i]<peak["heights"][i] and fall["heights"][i]<peak["heights"][i]
-                            assert abs(peak["heights"][i]-24)<.12
+                            assert abs(peak["heights"][i]-peaks[i])<.12
                             assert sum(h>6.2 for h in peak["heights"])<=3
-                    check_sweep(sweep(wave), 9 if WIDTH>560 else 7)
+                    check_sweep(sweep(wave), 7)
                     if name=="phantom-micro" and WIDTH in (375,1440):
                         page.screenshot(path=str(OUT/f"heading-wave-h1-{theme}.png"))
                         target_wave=page.locator("main h2.mdis-section-title .mdis-heading-wave-track").first
