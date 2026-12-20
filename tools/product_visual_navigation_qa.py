@@ -98,6 +98,24 @@ try:
                         page.locator(".mdis-cookie-banner button", has_text="Отклонить").click()
                     page.add_style_tag(content="html{scroll-behavior:auto!important}")
                     page.evaluate("window.scrollTo(0,0)")
+                    assert page.locator("main .product-sector-links").count() == 0, "Redundant sector links returned"
+                    context_nav = page.locator("main > nav.solutions-switcher")
+                    assert context_nav.count() == 1, "Product context navigation missing"
+                    assert context_nav.locator(".solutions-switcher-label").get_attribute("href") == "phantom-catalog.html"
+                    if name == "phantom-cross":
+                        assert page.locator('main section a[href="phantom-monitoring.html"]').count() == 1
+                        assert page.locator('main #docs a[href$=".pdf"]').count() == 3
+                    if name == "phantom-monitoring":
+                        assert page.locator('main section a[href="phantom-cross.html"]').count() == 1
+                        assert page.locator('main section a[href="support-phantom-cross.html"]').count() == 1
+                    if name == "phantom-active":
+                        for href in ("selective-recording.html", "ip-telephony.html"):
+                            assert page.locator(f'main section a[href="{href}"]').count() == 1
+                    if name == "aviaton":
+                        assert page.locator('#product-application a[href="aviation-transport.html"]').count() == 1
+                        assert page.locator('#product-application a[href="electroenergetika.html"]').count() == 0
+                    if name == "pultex":
+                        assert page.locator('main section a[href="https://pultex.pro/"]').count() == 1
                     nav = page.locator("main > .product-section-nav")
                     links = nav.locator("a")
                     assert links.all_text_contents() == ["Описание","Преимущества","Применение","Спецификация"]
