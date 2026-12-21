@@ -1080,6 +1080,14 @@ def inspect_nav(page, filename: str, width: int):
         require(page.locator('.hero-phone').count() == 1 and
                 "+7 (495) 783-33-79" in " ".join(phone.inner_text().split()),
                 "Telephone number missing from contact hero")
+        icon = phone.locator('svg.contact-phone-icon')
+        require(icon.count() == 1 and icon.is_visible() and icon.get_attribute("aria-hidden") == "true"
+                and icon.get_attribute("viewBox") == "0 0 64 64" and icon.locator("path").count() == 3,
+                "Contact phone must use a simple handset with two signal arcs")
+        icon_box = icon.bounding_box()
+        require(icon_box is not None and 50 <= icon_box["width"] <= 73
+                and abs(icon_box["width"] - icon_box["height"]) <= 1,
+                "Contact phone icon must stay compact and square")
         require(page.locator('.hero-actions a[href="mailto:support@mdis.ru"]').count() == 1,
                 "Support email CTA missing from contact hero")
         require(page.locator('.hero-actions a[href="mailto:sales@mdis.ru"]').count() == 1,
