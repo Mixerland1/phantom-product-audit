@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = """phantom-pro-level-6 phantom-pro-level-5 phantom-pc-2 phantom-micro
 phantom-ultra phantom-boards phantom-cross phantom-active phantom-monitoring
-phantom-asr stantsiya-zapisi aviaton pultex""".split()
+stantsiya-zapisi aviaton pultex""".split()
 SPEC_NOTES = {
     "phantom-pc-2": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
     "phantom-pro-level-5": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
@@ -19,7 +19,6 @@ SPEC_NOTES = {
     "phantom-cross": ("#requirements .product-spec-note", "В таблице приведены минимальные требования к серверу установки. Процессор, оперативную память, сеть и архив подбирают с учётом числа каналов, VoIP-трафика, пользователей и размещения компонентов."),
     "phantom-active": ("#specification .product-spec-note", "В таблице приведены характеристики Phantom Active с Siemens HiPath 4000. Для OpenScape и других совместимых АТС число контролируемых линий, одновременных разговоров и состав функций определяются документацией конкретной интеграции."),
     "phantom-monitoring": ("#parameters .product-spec-note", "Перечень контролируемых параметров зависит от версии Phantom Cross и конфигурации системы."),
-    "phantom-asr": ("#check .product-spec-note", "Поддерживаемые языки, объём записей и сроки обработки уточняются для конкретного проекта: эти параметры публично не раскрыты полностью."),
     "stantsiya-zapisi": ("#specification .product-spec-note", "Количество и состав оборудования Станции записи зависят от конфигурации проекта."),
     "aviaton": ("#specification .product-spec-note", "В ранее поставлявшейся версии количество станций и каналов записи зависело от конфигурации системы."),
     "pultex": ("#architecture .product-spec-note", "Число диспетчерских рабочих мест, одновременных вызовов и состав оборудования определяются проектом."),
@@ -214,9 +213,6 @@ try:
                     if name == "phantom-boards":
                         assert page.locator("#families table").count() == 0
                         assert page.locator("#families .board-warning").count() == 1
-                    if name == "phantom-asr":
-                        assert page.locator("#workflow .process").count() == 0
-                        assert page.locator(".hero .visual-node").count() == 3
                     if name == "stantsiya-zapisi":
                         assert page.locator("#workflow .sz-flow").count() == 0
                         assert page.locator("#lines [role=row]").count() == 4

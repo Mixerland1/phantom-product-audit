@@ -43,6 +43,11 @@ def mock_fetch(url):
 with patch.dict(ns, {"fetch_json": mock_fetch}):
     _, full_site, full_docs = ns["load_tree"]()
 ns["validate_web_content"](full_site, {name: ROOT / name for name in full_site})
+# The normal updater overwrites the retired ASR product URL rather than leaving stale content.
+assert "phantom-asr.html" in full_site
+redirect = (ROOT / "phantom-asr.html").read_text(encoding="utf-8")
+assert 'content="0; url=dispatcher-recording.html#asr"' in redirect
+assert 'id="asr"' in (ROOT / "dispatcher-recording.html").read_text(encoding="utf-8")
 support = sorted(name for name in full_site if ns["is_support_download"](name))
 assert len(support) >= 21
 assert all(any(name.endswith(ext) for name in support) for ext in (".rar", ".zip", ".doc", ".docx"))

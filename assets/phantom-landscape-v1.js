@@ -69,14 +69,15 @@ function documentationScene(){
   svg.setAttribute("class","card-circuit "+(complex?"complex-circuit":"software-circuit"));svg.setAttribute("aria-hidden","true");svg.setAttribute("focusable","false");grid.prepend(svg);
   let last="";
   function draw(){
-   const b=svg.getBoundingClientRect(),cards=[...grid.querySelectorAll(":scope > .small-card")];if(!b.width||!b.height||cards.length!==4)return;
+   const b=svg.getBoundingClientRect(),cards=[...grid.querySelectorAll(":scope > .small-card")];if(!b.width||!b.height||cards.length!==(complex?4:3))return;
    const r=cards.map(c=>{const x=c.getBoundingClientRect();return {x:x.left-b.left,y:x.top-b.top,w:x.width,h:x.height,cx:x.left-b.left+x.width/2,cy:x.top-b.top+x.height/2}});
    const key=JSON.stringify([b.width,b.height,r]);if(key===last)return;last=key;svg.setAttribute("viewBox","0 0 "+b.width+" "+b.height);
    const a=r[0],c=r[1],d=r[2],e=r[3],L=Math.max(2,a.x-25),R=Math.min(b.width-2,Math.max(...r.map(x=>x.x+x.w))+25);
    let paths=[];
    function link(u,v,side){const p=side+(side===L?12:-12);return complex?"M"+u.cx+" "+u.cy+" C"+side+" "+u.cy+" "+side+" "+u.cy+" "+side+" "+(u.cy+28)+" C"+side+" "+((u.cy+v.cy)/2)+" "+side+" "+(v.cy-28)+" "+side+" "+(v.cy-28)+" S"+side+" "+v.cy+" "+v.cx+" "+v.cy:"M"+u.cx+" "+u.cy+" H"+p+" Q"+side+" "+u.cy+" "+side+" "+(u.cy+12)+" V"+(v.cy-12)+" Q"+side+" "+v.cy+" "+p+" "+v.cy+" H"+v.cx;}
    function horizontal(u,v){const mid=(u.x+u.w+v.x)/2;return complex?"M"+u.cx+" "+u.cy+" C"+mid+" "+(u.cy-65)+" "+mid+" "+(v.cy+65)+" "+v.cx+" "+v.cy:"M"+u.cx+" "+(u.cy-20)+" H"+(mid-12)+" Q"+mid+" "+(u.cy-20)+" "+mid+" "+(u.cy-8)+" V"+(v.cy+8)+" Q"+mid+" "+(v.cy+20)+" "+(mid+12)+" "+(v.cy+20)+" H"+v.cx;}
-   if(Math.abs(a.y-c.y)<10){const my=(a.y+a.h+d.y)/2;paths=[horizontal(a,c),horizontal(d,e),link(a,d,L),link(c,e,R),"M"+a.cx+" "+a.cy+" V"+(my-12)+" Q"+a.cx+" "+my+" "+(a.cx+12)+" "+my+" H"+(e.cx-12)+" Q"+e.cx+" "+my+" "+e.cx+" "+(my+12)+" V"+e.cy];if(complex)paths[4]="M"+c.cx+" "+c.cy+" C"+c.cx+" "+(my+45)+" "+d.cx+" "+(my-45)+" "+d.cx+" "+d.cy;}
+   if(!complex){for(let i=0;i<2;i++)paths.push(Math.abs(r[i].y-r[i+1].y)<10?horizontal(r[i],r[i+1]):link(r[i],r[i+1],i%2?R:L));}
+   else if(Math.abs(a.y-c.y)<10){const my=(a.y+a.h+d.y)/2;paths=[horizontal(a,c),horizontal(d,e),link(a,d,L),link(c,e,R),"M"+a.cx+" "+a.cy+" V"+(my-12)+" Q"+a.cx+" "+my+" "+(a.cx+12)+" "+my+" H"+(e.cx-12)+" Q"+e.cx+" "+my+" "+e.cx+" "+(my+12)+" V"+e.cy];if(complex)paths[4]="M"+c.cx+" "+c.cy+" C"+c.cx+" "+(my+45)+" "+d.cx+" "+(my-45)+" "+d.cx+" "+d.cy;}
    else for(let i=0;i<3;i++)paths.push(link(r[i],r[i+1],i%2?R:L));
    svg.innerHTML=paths.map((d,i)=>'<path class="card-track" d="'+d+'" pathLength="1000"/><path class="card-signal" d="'+d+'" pathLength="1000" style="--speed:'+(10+i*2)+'s;--phase:-'+(i*2.7)+'s"/>').join("");
   }
