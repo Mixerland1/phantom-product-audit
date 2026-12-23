@@ -161,6 +161,23 @@ try:
                         if name != "phantom-micro":
                             assert page.locator('#specification a[href="phantom-boards.html"]').count() == 1
                             assert "RAM DDR" not in page.locator("#specification").inner_text()
+                    if name in ("phantom-pro-level-5", "phantom-pro-level-6"):
+                        # Shared vertical boundaries and equal-height stacks on desktop.
+                        section = page.locator("#product-benefits")
+                        left = section.locator(".capacity-card").bounding_box()
+                        right = section.locator(".capacity > .benefits").bounding_box()
+                        upper = [el.bounding_box() for el in section.locator(".capacity > .benefits > .benefit").all()]
+                        lower = [el.bounding_box() for el in section.locator(".product-dedup-two > .feature").all()]
+                        metrics = [el.bounding_box() for el in section.locator(".capacity-item").all()]
+                        if WIDTH > 900:
+                            near = lambda a, b: abs(a-b) <= 1
+                            assert near(left["width"], right["width"]), "Pro benefit columns differ in width"
+                            assert near(left["y"], upper[0]["y"]) and near(left["y"]+left["height"], upper[-1]["y"]+upper[-1]["height"]), "Pro benefit stack edges do not align"
+                            assert all(near(i["height"], upper[0]["height"]) for i in upper), "Pro benefit cards have unequal height"
+                            for a, b in zip((left, right), lower):
+                                assert near(a["x"], b["x"]) and near(a["width"], b["width"]), "Pro upper and lower columns do not align"
+                            assert near(metrics[0]["height"], metrics[2]["height"]), "Pro capacity rows have unequal height"
+                            assert near(left["y"]+left["height"]-metrics[-1]["y"]-metrics[-1]["height"], metrics[0]["x"]-left["x"]), "Pro capacity grid does not fill the card"
                     if name == "phantom-pro-level-5":
                         capacity = page.locator("#product-benefits .capacity-card")
                         assert capacity.locator("p").count() == 0
