@@ -161,6 +161,47 @@ try:
                         if name != "phantom-micro":
                             assert page.locator('#specification a[href="phantom-boards.html"]').count() == 1
                             assert "RAM DDR" not in page.locator("#specification").inner_text()
+                    if name in ("phantom-pro-level-5", "phantom-pro-level-6"):
+                        # Shared vertical boundaries and equal-height stacks on desktop.
+                        section = page.locator("#product-benefits")
+                        left = section.locator(".capacity-card").bounding_box()
+                        right = section.locator(".capacity > .benefits").bounding_box()
+                        upper = [el.bounding_box() for el in section.locator(".capacity > .benefits > .benefit").all()]
+                        lower = [el.bounding_box() for el in section.locator(".product-dedup-two > .feature").all()]
+                        metrics = [el.bounding_box() for el in section.locator(".capacity-item").all()]
+                        track = section.locator(".capacity > .benefits > .benefit").first
+                        assert track.evaluate("el => getComputedStyle(el, '::before').content") == '""'
+                        assert track.evaluate("el => getComputedStyle(el, '::before').animationName") == "none", "Reduced motion must leave only static tracks"
+                        assert section.locator(".product-dedup-two > .feature").first.evaluate("el => getComputedStyle(el, '::after').content") == '""'
+                        if WIDTH == 1440 and theme == "light":
+                            page.emulate_media(reduced_motion="no-preference")
+                            section.scroll_into_view_if_needed()
+                            page.wait_for_function("document.querySelector('.pro-benefits').hasAttribute('data-pro-motion')")
+                            assert track.evaluate("el => getComputedStyle(el, '::before').animationPlayState") == "running"
+                            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                            page.wait_for_function("!document.querySelector('.pro-benefits').hasAttribute('data-pro-motion')")
+                            assert track.evaluate("el => getComputedStyle(el, '::before').animationPlayState") == "paused"
+                            page.emulate_media(reduced_motion="reduce")
+                        if WIDTH > 900:
+                            near = lambda a, b: abs(a-b) <= 1
+                            assert near(left["width"], right["width"]), "Pro benefit columns differ in width"
+                            assert near(left["y"], upper[0]["y"]) and near(left["y"]+left["height"], upper[-1]["y"]+upper[-1]["height"]), "Pro benefit stack edges do not align"
+                            assert all(near(i["height"], upper[0]["height"]) for i in upper), "Pro benefit cards have unequal height"
+                            for a, b in zip((left, right), lower):
+                                assert near(a["x"], b["x"]) and near(a["width"], b["width"]), "Pro upper and lower columns do not align"
+                            assert near(metrics[0]["height"], metrics[2]["height"]), "Pro capacity rows have unequal height"
+                            assert near(left["y"]+left["height"]-metrics[-1]["y"]-metrics[-1]["height"], metrics[0]["x"]-left["x"]), "Pro capacity grid does not fill the card"
+                    if name in ("phantom-pro-level-5", "phantom-pro-level-6"):
+                        app = page.locator("#capabilities .pro-application-grid")
+                        cards = app.locator(".feature")
+                        assert cards.count() == 3
+                        assert all(value in app.inner_text() for value in ("Энсертико", "ВНИИАС", "9001:2015", "Россети"))
+                        assert app.locator("a[href='certificates.html#rosseti']").count() == 1
+                        if WIDTH > 900:
+                            bounds = [el.bounding_box() for el in cards.all()]
+                            actions = [el.bounding_box() for el in app.locator(".pro-application-links").all()]
+                            assert all(abs(b["width"]-bounds[0]["width"]) <= 1 and abs(b["height"]-bounds[0]["height"]) <= 1 for b in bounds)
+                            assert all(abs(b["y"]-actions[0]["y"]) <= 1 for b in actions), "Pro application actions must align"
                     if name == "phantom-pro-level-5":
                         capacity = page.locator("#product-benefits .capacity-card")
                         assert capacity.locator("p").count() == 0
