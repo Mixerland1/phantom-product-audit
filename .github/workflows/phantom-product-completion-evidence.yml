@@ -1,0 +1,39 @@
+name: Product completion evidence (temporary)
+on:
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/phantom-product-completion-evidence.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      matrix:
+        page: [pultex]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7276ec2c07b6d74b71cb6760cd01ab45b203d3b1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install playwright==1.57.0
+      - run: python -m playwright install --with-deps chromium
+      - run: npm install --prefix "$RUNNER_TEMP/phantom-audit-deps" --no-audit --no-fund --ignore-scripts axe-core@4.10.3
+      - run: node tools/build_site_search_index.mjs --check
+      - name: Capture four widths and both themes of exact candidate
+        run: python tools/page_audit_evidence.py --page ${{ matrix.page }}.html --expected-sha 7276ec2c07b6d74b71cb6760cd01ab45b203d3b1 --profile full --engines chromium --out qa-product --axe-js "$RUNNER_TEMP/phantom-audit-deps/node_modules/axe-core/axe.min.js"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: product-${{ matrix.page }}
+          path: qa-product/
+          retention-days: 14
+
