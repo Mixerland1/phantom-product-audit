@@ -174,6 +174,14 @@ try:
                         capacity = page.locator("#product-benefits .capacity-card")
                         assert capacity.locator("p").count() == 0
                         assert capacity.locator(".capacity-item b").all_inner_texts() == ["88", "132", "22", "30"]
+                        benefits = page.locator("#product-benefits")
+                        assert benefits.locator(".benefit").count() == 3
+                        assert "Подключение новых линий" in benefits.inner_text()
+                        technical = benefits.locator(".pro6-technical-features")
+                        assert technical.locator("article.feature").count() == 2 and "Panasonic" in technical.inner_text()
+                        application = page.locator("#capabilities")
+                        assert "Проверено десятилетиями работы" in application.inner_text()
+                        assert all(application.locator(f"a[href='{path}']").count() == 1 for path in ("clients.html", "reviews.html", "certificates.html"))
                     if name == "phantom-pc-2":
                         assert "Стандартные комплектующие офисных компьютеров широко доступны и сравнительно недороги. Это делает Phantom PC 2 выгодным решением для небольших систем записи переговоров." in " ".join(page.locator("#capabilities").inner_text().split()), "PC 2 small-channel application"
                         assert "Окончательная спецификация согласовывается" not in page.locator("main").inner_text()
