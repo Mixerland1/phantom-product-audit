@@ -150,7 +150,7 @@ try:
                         assert "ёмкост" not in page.locator("main #product-benefits").inner_text().lower()
                     if name in ("phantom-ultra", "phantom-pc-2", "phantom-pro-level-5"):
                         point = page.locator(".hero-points li").nth(2)
-                        expected = ("встроенные", "экран + клавиатура") if name == "phantom-ultra" else ("управление", "по сети или локально")
+                        expected = ("встроенные", "экран + клавиатура") if name == "phantom-ultra" else ("управление", "по сети и локально" if name == "phantom-pro-level-5" else "по сети или локально")
                         assert point.locator("strong").inner_text().replace("\u00a0", " ") == expected[0]
                         assert point.locator("span").inner_text().replace("\u00a0", " ") == expected[1]
                     if name in ("phantom-pc-2", "phantom-pro-level-5", "phantom-pro-level-6", "phantom-micro"):
