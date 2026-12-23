@@ -183,9 +183,9 @@ try:
                         assert "Одновременная запись до 32 линий. Длительное хранение переговоров в архиве. Восстановление хода событий по записям." in page.locator("#product-benefits .benefit").last.inner_text().replace("\u00a0", " ")
                         features = page.locator("#capabilities .feature")
                         assert [t.replace("\u00a0", " ") for t in features.locator("h3").all_inner_texts()] == ["Подключение и контроль линий", "Доступ к архиву", "Объединение регистраторов"]
-                        assert "Возможность аппаратной индикации" in features.nth(0).inner_text()
-                        assert "встроенную акустическую систему" in features.nth(1).inner_text().replace("\u00a0", " ")
-                        assert "неограниченное количество регистраторов" in features.nth(2).inner_text()
+                        assert "Автоматическое информирование оператора о состоянии линий" in features.nth(0).inner_text().replace("\u00a0", " ")
+                        assert "встроенную акустику" in features.nth(1).inner_text().replace("\u00a0", " ")
+                        assert "Регистраторы соединяются по Ethernet. Их количество в единой системе не ограничено." in features.nth(2).inner_text().replace("\u00a0", " ")
                         assert "невозможно установить полнофункциональную систему записи" in page.locator("#capabilities .intro").inner_text().replace("\u00a0", " ")
                         compare = page.locator("#product-benefits .spec--compare")
                         assert compare.count() == 1
