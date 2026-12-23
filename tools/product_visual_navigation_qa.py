@@ -162,6 +162,10 @@ try:
                         if name != "phantom-micro":
                             assert page.locator('#specification a[href="phantom-boards.html"]').count() == 1
                             assert "RAM DDR" not in page.locator("#specification").inner_text()
+                    if name == "phantom-pro-level-6":
+                        capacity = page.locator("#product-benefits .capacity-card")
+                        assert capacity.locator("p").count() == 0
+                        assert capacity.locator(".capacity-item b").all_inner_texts() == ["88", "132", "22", "30"]
                     if name == "phantom-pc-2":
                         assert "Стандартные комплектующие офисных компьютеров широко доступны и сравнительно недороги. Это делает Phantom PC 2 выгодным решением для небольших систем записи переговоров." in " ".join(page.locator("#capabilities").inner_text().split()), "PC 2 small-channel application"
                         assert "Окончательная спецификация согласовывается" not in page.locator("main").inner_text()
