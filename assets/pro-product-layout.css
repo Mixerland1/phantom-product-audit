@@ -39,3 +39,14 @@ html[data-theme="dark"] .pro-benefits{--pro-track:#679ac2}
 @media(prefers-reduced-motion:reduce) and (max-width:900px){
   .pro-benefits .capacity > .benefits > .benefit::before{background-size:1.5px 100%,0 0}
 }
+
+/* Shared proof points for the two Pro models. */
+.pro-application .section-head .intro{max-width:880px;margin:0 auto;text-align:center}
+.pro-application .pro-application-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(20px,3vw,32px)}
+.pro-application .pro-application-grid .feature{display:flex;flex-direction:column;padding:24px}
+.pro-application .pro-application-grid .feature h3{min-height:0!important}
+.pro-application-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin-top:auto;padding-top:16px}
+@media(max-width:900px){
+  .pro-application .pro-application-grid{grid-template-columns:minmax(0,1fr)}
+  .pro-application .section-head .intro{text-align:left}
+}

@@ -178,7 +178,7 @@ try:
                             section.scroll_into_view_if_needed()
                             page.wait_for_function("document.querySelector('.pro-benefits').hasAttribute('data-pro-motion')")
                             assert track.evaluate("el => getComputedStyle(el, '::before').animationPlayState") == "running"
-                            page.evaluate("window.scrollTo(0, 0)")
+                            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
                             page.wait_for_function("!document.querySelector('.pro-benefits').hasAttribute('data-pro-motion')")
                             assert track.evaluate("el => getComputedStyle(el, '::before').animationPlayState") == "paused"
                             page.emulate_media(reduced_motion="reduce")
@@ -191,6 +191,17 @@ try:
                                 assert near(a["x"], b["x"]) and near(a["width"], b["width"]), "Pro upper and lower columns do not align"
                             assert near(metrics[0]["height"], metrics[2]["height"]), "Pro capacity rows have unequal height"
                             assert near(left["y"]+left["height"]-metrics[-1]["y"]-metrics[-1]["height"], metrics[0]["x"]-left["x"]), "Pro capacity grid does not fill the card"
+                    if name in ("phantom-pro-level-5", "phantom-pro-level-6"):
+                        app = page.locator("#capabilities .pro-application-grid")
+                        cards = app.locator(".feature")
+                        assert cards.count() == 3
+                        assert all(value in app.inner_text() for value in ("Энсертико", "ВНИИАС", "9001:2015", "Россети"))
+                        assert app.locator("a[href='certificates.html#rosseti']").count() == 1
+                        if WIDTH > 900:
+                            bounds = [el.bounding_box() for el in cards.all()]
+                            actions = [el.bounding_box() for el in app.locator(".pro-application-links").all()]
+                            assert all(abs(b["width"]-bounds[0]["width"]) <= 1 and abs(b["height"]-bounds[0]["height"]) <= 1 for b in bounds)
+                            assert all(abs(b["y"]-actions[0]["y"]) <= 1 for b in actions), "Pro application actions must align"
                     if name == "phantom-pro-level-5":
                         capacity = page.locator("#product-benefits .capacity-card")
                         assert capacity.locator("p").count() == 0
