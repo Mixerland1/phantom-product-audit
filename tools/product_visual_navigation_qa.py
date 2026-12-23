@@ -176,7 +176,8 @@ try:
                     if name == "phantom-ultra":
                         benefits = page.locator("#product-benefits .benefit h3")
                         assert benefits.all_inner_texts() == ["Автономность", "Промышленное исполнение", "«Чёрный ящик»"]
-                        assert "встроенную акустическую систему" in page.locator("#product-benefits .benefit").last.inner_text().replace("\u00a0", " ")
+                        assert "Одновременная запись до 32 линий. Длительное хранение переговоров в архиве. Восстановление хода событий по записям." in page.locator("#product-benefits .benefit").last.inner_text().replace("\u00a0", " ")
+                        assert "встроенную акустическую систему" in page.locator("#capabilities .feature").first.inner_text().replace("\u00a0", " ")
                         assert "Доступ к архиву" in page.locator("#capabilities .feature").first.inner_text().replace("\u00a0", " ")
                         compare = page.locator("#product-benefits .spec--compare")
                         assert compare.count() == 1
