@@ -174,6 +174,10 @@ try:
                         assert "Стерео или моно" in page.locator("#specification").inner_text().replace("\u00a0", " ")
                         assert "CSTA и IP-шлюз АТС" in page.locator("#specification").inner_text().replace("\u00a0", " ")
                     if name == "phantom-ultra":
+                        mode = hero.locator(".ultra-hero-mode")
+                        assert mode.evaluate("el => getComputedStyle(el).display === 'block'")
+                        if WIDTH >= 768:
+                            assert mode.evaluate("el => { const r=document.createRange(); r.selectNodeContents(el); return r.getClientRects().length === 1; }"), "Black-box sentence must fit on its own line"
                         benefits = page.locator("#product-benefits .benefit h3")
                         assert benefits.all_inner_texts() == ["Автономность", "Промышленное исполнение", "«Чёрный ящик»"]
                         assert "Одновременная запись до 32 линий. Длительное хранение переговоров в архиве. Восстановление хода событий по записям." in page.locator("#product-benefits .benefit").last.inner_text().replace("\u00a0", " ")
