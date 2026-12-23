@@ -162,6 +162,15 @@ try:
                         if name != "phantom-micro":
                             assert page.locator('#specification a[href="phantom-boards.html"]').count() == 1
                             assert "RAM DDR" not in page.locator("#specification").inner_text()
+                    if name == "phantom-pro-level-5":
+                        capacity = page.locator("#product-benefits .capacity-card")
+                        assert capacity.locator("p").count() == 0
+                        assert capacity.locator(".capacity-item b").all_inner_texts() == ["32", "48", "6", "30"]
+                        technical = page.locator("#product-benefits .pro5-technical-features").inner_text()
+                        assert all(value in technical for value in ("D‑канале", "Создание базы данных", "Panasonic"))
+                        application = page.locator("#capabilities")
+                        assert all(value in application.inner_text() for value in ("Энсертико", "ВНИИАС", "9001:2015", "Россети"))
+                        assert application.locator("a[href='certificates.html']").count() == 1
                     if name == "phantom-pro-level-6":
                         capacity = page.locator("#product-benefits .capacity-card")
                         assert capacity.locator("p").count() == 0
