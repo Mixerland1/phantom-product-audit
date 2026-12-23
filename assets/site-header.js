@@ -96,7 +96,6 @@
       {label:'Phantom Cross',href:paths.cross},
       {label:'Phantom Active',href:'phantom-active.html'},
       {label:'Мониторинг Phantom',href:'phantom-monitoring.html'},
-      {label:'ASR – переговоры в тексте',href:'phantom-asr.html'},
       {label:'Granulex',href:'https://granulex.ru/'}
     ]},
     {title:'Специализированные комплексы',items:[

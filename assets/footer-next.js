@@ -33,7 +33,6 @@
     {path:'phantom-cross.html',name:'Phantom Cross'},
     {path:'phantom-active.html',name:'Phantom Active'},
     {path:'phantom-monitoring.html',name:'Мониторинг Phantom'},
-    {path:'phantom-asr.html',name:'ASR – переговоры в тексте'},
     {path:'stantsiya-zapisi.html',name:'Станция записи'},
     {path:source?'11_Готовый_вариант_Авиатон.html':'aviaton.html',name:'Авиатон'},
     {path:'pultex.html',name:'PultEx'}
