@@ -174,6 +174,10 @@ try:
                         assert "Стерео или моно" in page.locator("#specification").inner_text().replace("\u00a0", " ")
                         assert "CSTA и IP-шлюз АТС" in page.locator("#specification").inner_text().replace("\u00a0", " ")
                     if name == "phantom-ultra":
+                        benefits = page.locator("#product-benefits .benefit h3")
+                        assert benefits.all_inner_texts() == ["Автономность", "Промышленное исполнение", "«Чёрный ящик»"]
+                        assert "встроенную акустическую систему" in page.locator("#product-benefits .benefit").last.inner_text().replace("\u00a0", " ")
+                        assert "Доступ к архиву" in page.locator("#capabilities .feature").first.inner_text().replace("\u00a0", " ")
                         compare = page.locator("#product-benefits .spec--compare")
                         assert compare.count() == 1
                         assert compare.locator("[role=columnheader]").all_text_contents() == ["Параметр", "2U", "3U"]
