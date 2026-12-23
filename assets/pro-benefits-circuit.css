@@ -1,0 +1,41 @@
+/* Connections only between the Pro 5/6 advantage cards. */
+.pro-benefits{--pro-gap:36px;--pro-track:#78a7c7}
+html[data-theme="dark"] .pro-benefits{--pro-track:#679ac2}
+.pro-benefits .capacity > .benefits > .benefit,
+.pro-benefits > .product-dedup-two > .feature{position:relative}
+.pro-benefits .capacity > .benefits > .benefit::before,
+.pro-benefits > .product-dedup-two > .feature::after{
+  content:"";position:absolute;pointer-events:none;
+  background-image:radial-gradient(circle closest-side,#fff 20%,#83caff 42%,#4baaff80 65%,transparent),linear-gradient(var(--pro-track),var(--pro-track));
+  background-repeat:no-repeat;animation-duration:2.6s;animation-timing-function:ease-in-out;
+  animation-iteration-count:infinite;animation-direction:alternate;animation-play-state:paused;
+}
+.pro-benefits .capacity > .benefits > .benefit::before{
+  top:50%;right:100%;width:var(--pro-gap);height:10px;transform:translateY(-50%);
+  background-size:10px 10px,100% 1.5px;background-position:0 50%,center;animation-name:pro-signal-h;
+}
+.pro-benefits > .product-dedup-two > .feature::after{
+  left:50%;bottom:100%;width:10px;height:var(--pro-gap);transform:translateX(-50%);
+  background-size:10px 10px,1.5px 100%;background-position:50% 0,center;animation-name:pro-signal-v;
+}
+.pro-benefits .benefit:nth-child(2)::before,.pro-benefits .feature:nth-child(2)::after{animation-delay:-.85s}
+.pro-benefits .benefit:nth-child(3)::before{animation-delay:-1.7s}
+.pro-benefits[data-pro-motion] .capacity > .benefits > .benefit::before,.pro-benefits[data-pro-motion] > .product-dedup-two > .feature::after{animation-play-state:running}
+@keyframes pro-signal-h{to{background-position:100% 50%,center}}
+@keyframes pro-signal-v{to{background-position:50% 100%,center}}
+@media(max-width:900px){
+  .pro-benefits{--pro-gap:24px}
+  .pro-benefits .capacity > .benefits > .benefit::before{
+    top:auto;right:auto;left:50%;bottom:100%;width:10px;height:var(--pro-gap);transform:translateX(-50%);
+    background-size:10px 10px,1.5px 100%;background-position:50% 0,center;animation-name:pro-signal-v
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .pro-benefits .capacity > .benefits > .benefit::before,.pro-benefits > .product-dedup-two > .feature::after{
+    animation:none;background-image:linear-gradient(var(--pro-track),var(--pro-track)),none;background-size:100% 1.5px,0 0;background-position:center
+  }
+  .pro-benefits > .product-dedup-two > .feature::after{background-size:1.5px 100%,0 0}
+}
+@media(prefers-reduced-motion:reduce) and (max-width:900px){
+  .pro-benefits .capacity > .benefits > .benefit::before{background-size:1.5px 100%,0 0}
+}

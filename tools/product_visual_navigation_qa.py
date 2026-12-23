@@ -169,6 +169,19 @@ try:
                         upper = [el.bounding_box() for el in section.locator(".capacity > .benefits > .benefit").all()]
                         lower = [el.bounding_box() for el in section.locator(".product-dedup-two > .feature").all()]
                         metrics = [el.bounding_box() for el in section.locator(".capacity-item").all()]
+                        track = section.locator(".capacity > .benefits > .benefit").first
+                        assert track.evaluate("el => getComputedStyle(el, '::before').content") == '""'
+                        assert track.evaluate("el => getComputedStyle(el, '::before').animationName") == "none", "Reduced motion must leave only static tracks"
+                        assert section.locator(".product-dedup-two > .feature").first.evaluate("el => getComputedStyle(el, '::after').content") == '""'
+                        if WIDTH == 1440 and theme == "light":
+                            page.emulate_media(reduced_motion="no-preference")
+                            section.scroll_into_view_if_needed()
+                            page.wait_for_function("document.querySelector('.pro-benefits').hasAttribute('data-pro-motion')")
+                            assert track.evaluate("el => getComputedStyle(el, '::before').animationPlayState") == "running"
+                            page.evaluate("window.scrollTo(0, 0)")
+                            page.wait_for_function("!document.querySelector('.pro-benefits').hasAttribute('data-pro-motion')")
+                            assert track.evaluate("el => getComputedStyle(el, '::before').animationPlayState") == "paused"
+                            page.emulate_media(reduced_motion="reduce")
                         if WIDTH > 900:
                             near = lambda a, b: abs(a-b) <= 1
                             assert near(left["width"], right["width"]), "Pro benefit columns differ in width"
