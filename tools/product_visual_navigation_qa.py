@@ -185,7 +185,7 @@ try:
                         assert [t.replace("\u00a0", " ") for t in features.locator("h3").all_inner_texts()] == ["Подключение и контроль", "Доступ к архиву 24/7", "Единая система"]
                         assert "Автоматическое информирование оператора о состоянии линий" in features.nth(0).inner_text().replace("\u00a0", " ")
                         assert "встроенную акустику" in features.nth(1).inner_text().replace("\u00a0", " ")
-                        assert "Регистраторы соединяются по Ethernet. Из них можно построить единую систему записи. Количество подключённых устройств может быть любым." in features.nth(2).inner_text().replace("\u00a0", " ")
+                        assert "Регистраторы соединяются по Ethernet. Постройте из них единую систему записи. Подключайте любое количество устройств." in features.nth(2).inner_text().replace("\u00a0", " ")
                         assert "невозможно установить полнофункциональную систему записи" in page.locator("#capabilities .intro").inner_text().replace("\u00a0", " ")
                         compare = page.locator("#product-benefits .spec--compare")
                         assert compare.count() == 1
