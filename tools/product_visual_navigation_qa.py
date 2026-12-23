@@ -177,8 +177,12 @@ try:
                         benefits = page.locator("#product-benefits .benefit h3")
                         assert benefits.all_inner_texts() == ["Автономность", "Промышленное исполнение", "«Чёрный ящик»"]
                         assert "Одновременная запись до 32 линий. Длительное хранение переговоров в архиве. Восстановление хода событий по записям." in page.locator("#product-benefits .benefit").last.inner_text().replace("\u00a0", " ")
-                        assert "встроенную акустическую систему" in page.locator("#capabilities .feature").first.inner_text().replace("\u00a0", " ")
-                        assert "Доступ к архиву" in page.locator("#capabilities .feature").first.inner_text().replace("\u00a0", " ")
+                        features = page.locator("#capabilities .feature")
+                        assert [t.replace("\u00a0", " ") for t in features.locator("h3").all_inner_texts()] == ["Подключение и контроль линий", "Доступ к архиву", "Объединение регистраторов"]
+                        assert "Возможность аппаратной индикации" in features.nth(0).inner_text()
+                        assert "встроенную акустическую систему" in features.nth(1).inner_text().replace("\u00a0", " ")
+                        assert "неограниченное количество регистраторов" in features.nth(2).inner_text()
+                        assert "невозможно установить полнофункциональную систему записи" in page.locator("#capabilities .intro").inner_text().replace("\u00a0", " ")
                         compare = page.locator("#product-benefits .spec--compare")
                         assert compare.count() == 1
                         assert compare.locator("[role=columnheader]").all_text_contents() == ["Параметр", "2U", "3U"]
