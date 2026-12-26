@@ -229,6 +229,24 @@ try:
                         assert "Практичное решение для предприятий." in hero.locator(".lead").inner_text().replace("\u00a0", " ")
                         assert "даёт возможность расширять и модернизировать" in hero.locator(".lead").inner_text().replace("\u00a0", " ")
                     if name == "phantom-boards":
+                        board_visual = hero.locator(".boards-hero-side.compact-product-visual")
+                        assert board_visual.count() == 1
+                        assert board_visual.evaluate("""e => {
+                            const s=getComputedStyle(e), cards=[...e.querySelectorAll('figure')];
+                            const [a,b,c]=cards.map(f=>f.getBoundingClientRect());
+                            const gallery=e.querySelector('.boards-photo-list').getBoundingClientRect();
+                            return cards.length===3 && s.boxShadow==='none' &&
+                                s.backgroundColor==='rgba(0, 0, 0, 0)' && s.backgroundImage==='none' &&
+                                cards.every(f=>{
+                                    const t=getComputedStyle(f), i=f.querySelector('img').getBoundingClientRect();
+                                    return t.backgroundColor==='rgba(0, 0, 0, 0)' && t.borderTopWidth==='0px' &&
+                                        t.boxShadow==='none' && i.width>0 && i.height>0 &&
+                                        i.width<=f.getBoundingClientRect().width+1;
+                                }) &&
+                                Math.abs(a.top-b.top)<=2 && b.left>=a.right &&
+                                c.top>=Math.max(a.bottom,b.bottom)-1 &&
+                                Math.abs((c.left+c.right)/2-(gallery.left+gallery.right)/2)<=2;
+                        }"""), "Boards hero must show two borderless rows (2+1), with the last board centered"
                         for section in ("ph200", "ph500", "ph600"):
                             assert all(" / " not in value for value in page.locator("#"+section+" .board-table").all_inner_texts())
                     if name == "phantom-active":
