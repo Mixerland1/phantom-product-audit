@@ -247,6 +247,26 @@ try:
                                 c.top>=Math.max(a.bottom,b.bottom)-1 &&
                                 Math.abs((c.left+c.right)/2-(gallery.left+gallery.right)/2)<=2;
                         }"""), "Boards hero must show two borderless rows (2+1), with the last board centered"
+                        benefits = page.locator("#processing .boards-benefits .feature")
+                        assert benefits.locator("h3").all_inner_texts() == [
+                            "Экономичность", "Простота установки", "Самостоятельная конфигурация",
+                            "Аппаратная обработка", "Масштабируемость", "Надёжность",
+                        ]
+                        assert benefits.count() == 6
+                        assert benefits.first.evaluate("""e => {
+                            const grid=e.parentElement, columns=getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+                            const expected=innerWidth>1024?3:innerWidth>560?2:1;
+                            return columns===expected && [...grid.children].every(c=>c.scrollWidth<=c.clientWidth+2);
+                        }"""), "Boards benefit grid must fit and adapt to viewport"
+                        board_text = page.locator("#processing").inner_text().replace("\u00a0", " ")
+                        for phrase in ("самое экономичное решение", "компании-интеграторы", "АОН", "DTMF",
+                                       "вычислительной мощности компьютера", "временной синхронизации"):
+                            assert phrase in board_text, f"Missing board benefit: {phrase}"
+                        assert page.locator("#scenarios .boards-applications li").count() == 3
+                        history = page.locator("#ph500").inner_text().replace("\u00a0", " ")
+                        for phrase in ("PH Pro-D4", "первому отечественному решению", "функциональную гибкость",
+                                       "четырёхпроводными линиями"):
+                            assert phrase in history, f"Missing Ph-500 history: {phrase}"
                         for section in ("ph200", "ph500", "ph600"):
                             assert all(" / " not in value for value in page.locator("#"+section+" .board-table").all_inner_texts())
                     if name == "phantom-active":
