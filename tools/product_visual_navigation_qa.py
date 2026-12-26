@@ -263,12 +263,10 @@ try:
                         }"""), "Boards benefit grid must fit and adapt to viewport"
                         board_text = page.locator("#processing").inner_text().replace("\u00a0", " ")
                         hero_text = hero.locator(".lead").inner_text().replace("\u00a0", " ")
-                        for phrase in ("Ключевой принцип разработки МДИС", "сжатие и обработка сигналов на самой плате",
-                                       "без участия центрального процессора", "строить системы большой ёмкости"):
-                            assert phrase in hero_text, f"Missing board hero idea: {phrase}"
-                        assert "строить системы большой ёмкости" not in board_text
+                        assert hero_text == "Платы Phantom соединяют компьютер с линиями связи. Они сжимают и обрабатывают сигнал, не используя вычислительные ресурсы компьютера. На их основе можно строить надёжные системы компьютерной телефонии с большим числом каналов.", "Board hero must use the approved copy"
+                        assert "вычислительные ресурсы компьютера" not in board_text
                         for phrase in ("самое экономичное решение", "компании-интеграторы", "АОН", "DTMF",
-                                       "вычислительной мощности компьютера", "временной синхронизации"):
+                                       "Дополнительные платы увеличивают число каналов", "временной синхронизации"):
                             assert phrase.casefold() in board_text.casefold(), f"Missing board benefit: {phrase}"
                         assert page.locator("#scenarios .boards-applications li").count() == 3
                         history = page.locator("#ph500").inner_text().replace("\u00a0", " ")
