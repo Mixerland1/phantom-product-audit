@@ -15,7 +15,7 @@ SPEC_NOTES = {
     "phantom-pro-level-5": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
     "phantom-pro-level-6": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
     "phantom-ultra": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
-    "phantom-boards": ("#ph600 .product-spec-note", "Тип и количество интерфейсных плат зависят от типа линий связи и конфигурации регистратора. При подборе уточняют доступность модификации, совместимость с АТС, компьютером и ПО «Фантом», форм-фактор, слоты PCI или PCIe, драйверы и электрические параметры линий. Ёмкость и состав компонентов прежних конфигураций не определяют параметры новой поставки."),
+    "phantom-boards": ("#ph600 .product-spec-note", "Платы с одинаковым числом каналов не обязательно взаимозаменяемы: выбор определяется типом линии и интерфейсом компьютерной платформы. Тип и количество интерфейсных плат зависят от типа линий связи и конфигурации регистратора. При подборе уточняют доступность модификации, совместимость с АТС, компьютером и ПО «Фантом», форм-фактор, слоты PCI или PCIe, драйверы и электрические параметры линий. Ёмкость и состав компонентов прежних конфигураций не определяют параметры новой поставки."),
     "phantom-cross": ("#requirements .product-spec-note", "В таблице приведены минимальные требования к серверу установки. Процессор, оперативную память, сеть и архив подбирают с учётом числа каналов, VoIP-трафика, пользователей и размещения компонентов."),
     "phantom-active": ("#specification .product-spec-note", "В таблице приведены характеристики Phantom Active с Siemens HiPath 4000. Для OpenScape и других совместимых АТС число контролируемых линий, одновременных разговоров и состав функций определяются документацией конкретной интеграции."),
     "phantom-monitoring": ("#parameters .product-spec-note", "Перечень контролируемых параметров зависит от версии Phantom Cross и конфигурации системы."),
@@ -301,7 +301,14 @@ try:
                             });
                         }"""), "Both Ultra configurations must fit without horizontal scroll"
                     if name == "phantom-boards":
-                        assert page.locator("#families table").count() == 0
+                        assert page.locator("main > section#families, main > section#computer").count() == 0
+                        assert page.locator("main > .section").first.get_attribute("id") == "processing"
+                        assert hero.locator("#families").count() == 1
+                        assert page.locator("#scenarios #computer").count() == 1
+                        assert hero.locator(".hero-subtitle").count() == 0
+                        assert hero.locator(".hero-actions a").all_inner_texts() == ["Подобрать плату", "Характеристики"]
+                        assert hero.locator(".hero-actions a").last.get_attribute("href") == "#ph200"
+                        assert page.locator(".product-section-nav a").first.get_attribute("href") == "#product-description"
                         assert page.locator("main .board-warning, main .board-note").count() == 0
                         assert page.locator("#ph600 .product-spec-note").count() == 1
                     if name == "stantsiya-zapisi":
