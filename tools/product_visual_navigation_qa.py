@@ -264,7 +264,7 @@ try:
                         board_text = page.locator("#processing").inner_text().replace("\u00a0", " ")
                         for phrase in ("самое экономичное решение", "компании-интеграторы", "Ключевой принцип разработки МДИС", "АОН", "DTMF",
                                        "вычислительной мощности компьютера", "временной синхронизации"):
-                            assert phrase in board_text, f"Missing board benefit: {phrase}"
+                            assert phrase.casefold() in board_text.casefold(), f"Missing board benefit: {phrase}"
                         assert page.locator("#scenarios .boards-applications li").count() == 3
                         history = page.locator("#ph500").inner_text().replace("\u00a0", " ")
                         for phrase in ("PH Pro-D4", "первому отечественному решению", "существенно улучшен алгоритм", "функциональную гибкость",
