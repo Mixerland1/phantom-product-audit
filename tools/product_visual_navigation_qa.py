@@ -262,7 +262,12 @@ try:
                             return columns===expected && [...grid.children].every(c=>c.scrollWidth<=c.clientWidth+2);
                         }"""), "Boards benefit grid must fit and adapt to viewport"
                         board_text = page.locator("#processing").inner_text().replace("\u00a0", " ")
-                        for phrase in ("самое экономичное решение", "компании-интеграторы", "Ключевой принцип разработки МДИС", "АОН", "DTMF",
+                        hero_text = hero.locator(".lead").inner_text().replace("\u00a0", " ")
+                        for phrase in ("Ключевой принцип разработки МДИС", "сжатие и обработка сигналов на самой плате",
+                                       "без участия центрального процессора", "строить системы большой ёмкости"):
+                            assert phrase in hero_text, f"Missing board hero idea: {phrase}"
+                        assert "строить системы большой ёмкости" not in board_text
+                        for phrase in ("самое экономичное решение", "компании-интеграторы", "АОН", "DTMF",
                                        "вычислительной мощности компьютера", "временной синхронизации"):
                             assert phrase.casefold() in board_text.casefold(), f"Missing board benefit: {phrase}"
                         assert page.locator("#scenarios .boards-applications li").count() == 3
