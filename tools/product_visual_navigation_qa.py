@@ -331,6 +331,15 @@ try:
                         assert page.locator(".product-section-nav a").first.get_attribute("href") == "#product-description"
                         assert page.locator("main .board-warning, main .board-note").count() == 0
                         assert page.locator("#ph600 .product-spec-note").count() == 1
+                        assert page.locator("main section#registry, main section#support").count() == 0
+                        assert page.locator('main a[href="support-phantom-2.html"], main a[href="support-phantom-4.html"]').count() == 0
+                        scheme_link = page.locator("#ph600 a#support")
+                        assert scheme_link.count() == 1
+                        assert scheme_link.inner_text() == "Схемы подключения плат (PDF) ↗"
+                        assert scheme_link.get_attribute("target") == "_blank"
+                        scheme_path = scheme_link.get_attribute("href")
+                        assert scheme_path == "assets/support/support-phantom-2/8e6ab4ec6eca1c58000a71dab27d983d.pdf"
+                        assert (ROOT / scheme_path).read_bytes().startswith(b"%PDF-")
                     if name == "stantsiya-zapisi":
                         assert page.locator("#workflow .sz-flow").count() == 0
                         assert page.locator("#lines [role=row]").count() == 4
