@@ -15,7 +15,7 @@ SPEC_NOTES = {
     "phantom-pro-level-5": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
     "phantom-pro-level-6": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
     "phantom-ultra": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
-    "phantom-boards": ("#ph600 .product-spec-note", "Тип и количество интерфейсных плат зависят от типа линий связи и конфигурации регистратора."),
+    "phantom-boards": ("#ph600 .product-spec-note", "Тип и количество интерфейсных плат зависят от типа линий связи и конфигурации регистратора. При подборе уточняют доступность модификации, совместимость с АТС, компьютером и ПО «Фантом», форм-фактор, слоты PCI или PCIe, драйверы и электрические параметры линий. Ёмкость и состав компонентов прежних конфигураций не определяют параметры новой поставки."),
     "phantom-cross": ("#requirements .product-spec-note", "В таблице приведены минимальные требования к серверу установки. Процессор, оперативную память, сеть и архив подбирают с учётом числа каналов, VoIP-трафика, пользователей и размещения компонентов."),
     "phantom-active": ("#specification .product-spec-note", "В таблице приведены характеристики Phantom Active с Siemens HiPath 4000. Для OpenScape и других совместимых АТС число контролируемых линий, одновременных разговоров и состав функций определяются документацией конкретной интеграции."),
     "phantom-monitoring": ("#parameters .product-spec-note", "Перечень контролируемых параметров зависит от версии Phantom Cross и конфигурации системы."),
@@ -259,14 +259,17 @@ try:
                             return columns===expected && [...grid.children].every(c=>c.scrollWidth<=c.clientWidth+2);
                         }"""), "Boards benefit grid must fit and adapt to viewport"
                         board_text = page.locator("#processing").inner_text().replace("\u00a0", " ")
-                        for phrase in ("самое экономичное решение", "компании-интеграторы", "АОН", "DTMF",
+                        for phrase in ("самое экономичное решение", "компании-интеграторы", "Ключевой принцип разработки плат МДИС", "АОН", "DTMF",
                                        "вычислительной мощности компьютера", "временной синхронизации"):
                             assert phrase in board_text, f"Missing board benefit: {phrase}"
                         assert page.locator("#scenarios .boards-applications li").count() == 3
                         history = page.locator("#ph500").inner_text().replace("\u00a0", " ")
-                        for phrase in ("PH Pro-D4", "первому отечественному решению", "функциональную гибкость",
+                        for phrase in ("PH Pro-D4", "первому отечественному решению", "существенно улучшен алгоритм", "функциональную гибкость",
                                        "четырёхпроводными линиями"):
                             assert phrase in history, f"Missing Ph-500 history: {phrase}"
+                        compatibility = page.locator("#ph500 details").first.text_content().replace("\u00a0", " ")
+                        assert "со всеми протоколами крупнейших производителей УАТС, в том числе" in compatibility
+                        assert all(model in compatibility for model in ("Nortel Meridian", "Lucent Definity", "Siemens HiCom", "Ericsson MD 110", "NEC NEAX 7400"))
                         for section in ("ph200", "ph500", "ph600"):
                             assert all(" / " not in value for value in page.locator("#"+section+" .board-table").all_inner_texts())
                     if name == "phantom-active":
@@ -299,7 +302,8 @@ try:
                         }"""), "Both Ultra configurations must fit without horizontal scroll"
                     if name == "phantom-boards":
                         assert page.locator("#families table").count() == 0
-                        assert page.locator("#families .board-warning").count() == 1
+                        assert page.locator("main .board-warning, main .board-note").count() == 0
+                        assert page.locator("#ph600 .product-spec-note").count() == 1
                     if name == "stantsiya-zapisi":
                         assert page.locator("#workflow .sz-flow").count() == 0
                         assert page.locator("#lines [role=row]").count() == 4
