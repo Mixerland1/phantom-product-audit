@@ -15,7 +15,7 @@ SPEC_NOTES = {
     "phantom-pro-level-5": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
     "phantom-pro-level-6": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
     "phantom-ultra": ("#specification .product-spec-note", "Количество плат и состав поставки зависят от выбранной конфигурации."),
-    "phantom-boards": ("#ph600 .product-spec-note", "Одинаковое число каналов не гарантирует взаимозаменяемость: выбор зависит от типа линий, интерфейса подключения и конфигурации регистратора. При подборе уточняют доступность модели, совместимость с АТС и ПО «Фантом», форм-фактор компьютера, слоты PCI или PCIe, драйверы и электрические характеристики линий. Ёмкость и состав компонентов прежних версий не гарантированы для новой поставки."),
+    "phantom-boards": ("#ph600 .product-spec-note", "Тип и количество плат зависят от линий связи и конфигурации регистратора."),
     "phantom-cross": ("#requirements .product-spec-note", "В таблице приведены минимальные требования к серверу установки. Процессор, оперативную память, сеть и архив подбирают с учётом числа каналов, VoIP-трафика, пользователей и размещения компонентов."),
     "phantom-active": ("#specification .product-spec-note", "В таблице приведены характеристики Phantom Active с Siemens HiPath 4000. Для OpenScape и других совместимых АТС число контролируемых линий, одновременных разговоров и состав функций определяются документацией конкретной интеграции."),
     "phantom-monitoring": ("#parameters .product-spec-note", "Перечень контролируемых параметров зависит от версии Phantom Cross и конфигурации системы."),
@@ -273,6 +273,18 @@ try:
                         for phrase in ("PH Pro-D4", "первому отечественному решению", "существенно улучшен алгоритм", "функциональную гибкость",
                                        "поддержка четырёхпроводных"):
                             assert phrase in history, f"Missing Ph-500 history: {phrase}"
+                        for section, expected in {
+                            "ph200": ("ADSP-2185NBST-320", "ATmega8535L-16AI", "Bellcore LSSGR Sec. 6", "Импульсный набор", "Caller ID"),
+                            "ph500": ("ADSP2189M", "300h–340h", "До 16", "Выбирается программно"),
+                            "ph600": ("TMS320C6415", "500 МГц", "−39 до 0 dBm", "40 мс", "ITU-T Q.23", "EIA 464"),
+                        }.items():
+                            section_text = page.locator(f"#{section} table").all_inner_texts()
+                            spec_text = " ".join(section_text).replace("\u00a0", " ")
+                            for phrase in expected:
+                                assert phrase in spec_text, f"Missing {section} specification: {phrase}"
+                        assert page.locator("#ph200 details, #ph600 details").count() == 0
+                        assert page.locator("#ph500 details").count() == 1
+                        assert not any(phrase in page.locator("main").text_content() for phrase in ("прежней аппаратной версии", "ранее описанной", "опубликованной конфигурации", "прежних версий"))
                         compatibility = page.locator("#ph500 details").first.text_content().replace("\u00a0", " ")
                         assert "все протоколы крупнейших производителей УАТС, в том числе" in compatibility
                         assert all(model in compatibility for model in ("Nortel Meridian", "Lucent Definity", "Siemens HiCom", "Ericsson MD 110", "NEC NEAX 7400"))
