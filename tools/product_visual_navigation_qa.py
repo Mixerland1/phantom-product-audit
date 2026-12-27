@@ -341,11 +341,30 @@ try:
                         assert page.locator('main a[href="support-phantom-2.html"], main a[href="support-phantom-4.html"]').count() == 0
                         scheme_link = page.locator("#ph600 a#support")
                         assert scheme_link.count() == 1
-                        assert scheme_link.inner_text() == "Схемы подключения плат (PDF) ↗"
-                        assert scheme_link.get_attribute("target") == "_blank"
-                        scheme_path = scheme_link.get_attribute("href")
-                        assert scheme_path == "assets/support/support-phantom-2/8e6ab4ec6eca1c58000a71dab27d983d.pdf"
-                        assert (ROOT / scheme_path).read_bytes().startswith(b"%PDF-")
+                        assert scheme_link.inner_text() == "Схемы подключения плат →"
+                        assert scheme_link.get_attribute("href") == "connection-schemes.html#board-pinouts"
+                        scheme_page = context.new_page()
+                        try:
+                            scheme_response = scheme_page.goto(base + scheme_link.get_attribute("href"), wait_until="load")
+                            assert scheme_response.status == 200
+                            pinouts = scheme_page.locator("#board-pinouts")
+                            assert pinouts.is_visible()
+                            assert scheme_page.locator("#navigation a[href='#board-pinouts']").count() == 1
+                            assert scheme_page.locator(".scheme-list > li").count() == 4
+                            tables = pinouts.locator("table")
+                            assert tables.count() == 5
+                            expected_pinouts = [[["№ канала","PH-232 (2A)","PH-234 (4A)","PH-236 (6A)","PH-238 (8A)"],["1","1–14 ●","1–14 ●","1–14 ●","1–14 ●"],["2","2–15 ●","2–15 ●","2–15 ●","2–15 ●"],["3","","3–16 ●","","3–16 ●"],["4","","4–17 ●","","4–17 ●"],["5","","","5–18 ●","5–18 ●"],["6","","","6–19 ●","6–19 ●"],["7","","","7–20 ●","7–20 ●"],["8","","","8–21 ●","8–21 ●"]],[["№ канала","PH-523 (3D)","PH-526 (6D)","PH-529 (9D)","PH-5212 (12D)"],["1","13–25 ●","13–25 ●","13–25 ●","13–25 ●"],["2","12–24 ●","12–24 ●","12–24 ●","12–24 ●"],["3","11–23 ●","11–23 ●","11–23 ●","11–23 ●"],["4","","10–22 ●","","10–22 ●"],["5","","9–21 ●","","9–21 ●"],["6","","8–20 ●","","8–20 ●"],["7","","","7–19 ●","7–19 ●"],["8","","","6–18 ●","6–18 ●"],["9","","","5–17 ●","5–17 ●"],["10","","","4–16 ●","4–16 ●"],["11","","","3–15 ●","3–15 ●"],["12","","","2–14 ●","2–14 ●"]],[["Номер канала","Контакты разъёма","RJ45"],["1 in","1–14 ● / ○●","К Rx1"],["1 out","4–17 ● / ○●","К Tx1"],["2 in","7–20 ● / ○●","К Rx2"],["2 out","10–23 ● / ○●","К Tx2"]],[["Направление","RJ45"],["Rx1-Rx2","1,2 ●"],["Tx1-Tx2","4,5 ●"]],[["Направление","RJ45"],["Rx1-Rx2","1,2 ●"],["Tx1-Tx2","4,5 ●"]]]
+                            expected_colors = [[[[],[],[],[],[]],[[],["blue"],["blue"],["blue"],["blue"]],[[],["orange"],["orange"],["orange"],["orange"]],[[],[],["green"],[],["green"]],[[],[],["brown"],[],["brown"]],[[],[],[],["blue"],["blue"]],[[],[],[],["orange"],["orange"]],[[],[],[],["green"],["green"]],[[],[],[],["brown"],["brown"]]],[[[],[],[],[],[]],[[],["blue"],["blue"],["blue"],["blue"]],[[],["orange"],["orange"],["orange"],["orange"]],[[],["green"],["green"],["green"],["green"]],[[],[],["brown"],[],["brown"]],[[],[],["blue"],[],["blue"]],[[],[],["orange"],[],["orange"]],[[],[],[],["green"],["green"]],[[],[],[],["brown"],["brown"]],[[],[],[],["blue"],["blue"]],[[],[],[],["orange"],["orange"]],[[],[],[],["green"],["green"]],[[],[],[],["brown"],["brown"]]],[[[],[],[]],[[],["blue","white","blue"],[]],[[],["orange","white","orange"],[]],[[],["green","white","green"],[]],[[],["brown","white","brown"],[]]],[[[],[]],[[],["blue"]],[[],["orange"]]],[[[],[]],[[],["green"]],[[],["brown"]]]]
+                            for table, expected_rows, expected_markers in zip(tables.all(), expected_pinouts, expected_colors):
+                                actual_rows = table.locator("tr").evaluate_all(r"""rows => rows.map(row => Array.from(row.cells, cell => cell.textContent.replace(/\s+/g,' ').trim()))""")
+                                assert actual_rows == expected_rows, f"Pinout rows differ from guide: {table.get_attribute('aria-label')}"
+                                actual_markers = table.locator("tr").evaluate_all("""rows => rows.map(row => Array.from(row.cells, cell => Array.from(cell.querySelectorAll(".pin-dot"), dot => [...dot.classList].find(c => c !== "pin-dot").replace("pin-", ""))))""")
+                                assert actual_markers == expected_markers, "Pinout wire colors differ from guide"
+                            assert pinouts.locator(".pin-dot").count() == 66
+                            assert pinouts.locator(".pin-dot[role='img'][aria-label]").count() == pinouts.locator(".pin-dot").count()
+                            assert scheme_page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Pinouts overflow viewport"
+                        finally:
+                            scheme_page.close()
                     if name == "stantsiya-zapisi":
                         assert page.locator("#workflow .sz-flow").count() == 0
                         assert page.locator("#lines [role=row]").count() == 4
