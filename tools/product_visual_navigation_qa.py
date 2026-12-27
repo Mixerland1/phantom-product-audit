@@ -268,7 +268,13 @@ try:
                         for phrase in ("самое экономичное решение", "компании-интеграторы", "АОН", "DTMF",
                                        "Дополнительные платы увеличивают число каналов", "временной синхронизации"):
                             assert phrase.casefold() in board_text.casefold(), f"Missing board benefit: {phrase}"
-                        assert page.locator("#scenarios .boards-applications li").count() == 3
+                        assert page.locator("#scenarios h2").inner_text().replace("\u00a0", " ") == "Запись телефонных и диспетчерских переговоров"
+                        applications = page.locator("#scenarios .boards-applications li").all_inner_texts()
+                        assert [text.replace("\u00a0", " ") for text in applications] == [
+                            "Ph-200 – запись переговоров по аналоговым линиям связи.",
+                            "Ph-500 – запись разговоров по цифровым абонентским линиям УАТС, линиям баз DECT и межстанционным линиям ISDN BRI.",
+                            "Ph-600 – запись переговоров в крупных корпоративных системах с подключением к потокам E1.",
+                        ]
                         history = page.locator("#ph500").inner_text().replace("\u00a0", " ")
                         for phrase in ("PH Pro-D4", "первому отечественному решению", "существенно улучшен алгоритм", "функциональную гибкость",
                                        "поддержка четырёхпроводных"):
@@ -324,7 +330,7 @@ try:
                         assert page.locator("main > section#families, main > section#computer").count() == 0
                         assert page.locator("main > .section").first.get_attribute("id") == "processing"
                         assert hero.locator("#families").count() == 1
-                        assert page.locator("#scenarios #computer").count() == 1
+                        assert page.locator("#scenarios #computer").count() == 0
                         assert hero.locator(".hero-subtitle").count() == 0
                         assert hero.locator(".hero-actions a").all_inner_texts() == ["Подобрать плату", "Характеристики"]
                         assert hero.locator(".hero-actions a").last.get_attribute("href") == "#ph200"
