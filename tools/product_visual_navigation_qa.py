@@ -276,9 +276,8 @@ try:
                             "Ph-600 – запись переговоров в крупных корпоративных системах с подключением к потокам E1.",
                         ]
                         history = page.locator("#ph500").inner_text().replace("\u00a0", " ")
-                        for phrase in ("PH Pro-D4", "первому отечественному решению", "существенно улучшен алгоритм", "функциональную гибкость",
-                                       "поддержка четырёхпроводных"):
-                            assert phrase in history, f"Missing Ph-500 history: {phrase}"
+                        assert "Платы Ph-500 пришли на смену PH Pro-D4 – первой отечественной плате для цифровых линий УАТС. Они поддерживают двух- и четырёхпроводные линии и используют усовершенствованный алгоритм обработки сигнала." in history, "Missing approved Ph-500 history"
+                        assert page.locator("#ph500").get_by_role("heading", name="Развитие семейства", exact=True).count() == 0, "Obsolete Ph-500 history heading"
                         for section, expected in {
                             "ph200": ("ADSP-2185NBST-320", "ATmega8535L-16AI", "Bellcore LSSGR Sec. 6", "Импульсный набор", "Caller ID"),
                             "ph500": ("ADSP2189M", "300h–340h", "До 16", "Выбирается программно"),
