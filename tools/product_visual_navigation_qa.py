@@ -339,16 +339,32 @@ try:
                         assert page.locator("#ph600 .product-spec-note").count() == 1
                         assert page.locator("main section#registry, main section#support").count() == 0
                         assert page.locator('main a[href="support-phantom-2.html"], main a[href="support-phantom-4.html"]').count() == 0
-                        scheme_link = page.locator("#ph600 a#support")
-                        assert scheme_link.count() == 1
-                        assert scheme_link.inner_text() == "Схемы подключения плат →"
-                        assert scheme_link.get_attribute("href") == "connection-schemes.html#board-pinouts"
+                        expected_specifications = [[[["Модель","Каналы","Интерфейс ПК"],["PH-232","2","PCI 32-bit v.2.3"],["PH-234","4","PCI 32-bit v.2.3"],["PH-236","6","PCI 32-bit v.2.3"],["PH-238","8","PCI 32-bit v.2.3"],["PH-232 PCI-E","2","PCI-E x1 v.2.1"],["PH-234 PCI-E","4","PCI-E x1 v.2.1"],["PH-236 PCI-E","6","PCI-E x1 v.2.1"],["PH-238 PCI-E","8","PCI-E x1 v.2.1"]],[["Параметр","Значение"],["Каналы","2, 4, 6 или 8"],["Типы входных сигналов","Двухпроводные аналоговые телефонные линии, 2- и 3-проводные микрофоны, линейные выходы аппаратуры"],["Вход","Высокоомный"],["Подключение","Параллельное"],["Сигнальный процессор","ADSP-2185NBST-320"],["Мониторинг телефонных линий","ATmega8535L-16AI"],["Интерфейс ПК","PCI 2.3 или PCI-E 2.1 в зависимости от модификации"],["Разрядность АЦП","16 бит"],["Частота дискретизации","8 или 16 кГц"],["Входной разъём","DB-25"],["Входной предусилитель","Программно регулируемое усиление до 22,5 дБ"],["Входное сопротивление (постоянный ток)","Более 2 МОм"],["Входное сопротивление (переменный ток)","Более 100 кОм"],["Отношение сигнала к шуму","60 дБ"],["Диапазон при 8 кГц","300–3400 Гц"],["Диапазон при 16 кГц","300–6800 Гц"],["Компрессия","μ-law, A-law, GSM 6.10"],["Распознавание DTMF","0–9, *, #, A–D (Bellcore LSSGR Sec. 6)"],["Импульсный набор","10 цифр"],["Определение номера звонящего","АОН по запросу и Caller ID"]]],[[["Модель","Каналы","Интерфейс ПК"],["PH-523","3","PCI 32-bit v.2.3"],["PH-526","6","PCI 32-bit v.2.3"],["PH-529","9","PCI 32-bit v.2.3"],["PH-5212","12","PCI 32-bit v.2.3"]],[["Параметр","Значение"],["Каналы","3, 6, 9 или 12"],["Тип линий","Двух- и четырёхпроводные цифровые абонентские линии УАТС (ISDN BRI и аналогичные интерфейсы)"],["Вход","Высокоомный"],["Плат на систему","До 16"],["Подключение","Параллельное"],["Сигнальные процессоры","Два Analog Devices ADSP2189M"],["Интерфейс ПК","PCI 2.3"],["Базовый адрес","300h–340h"],["Прерывание","Выбирается программно"],["Компрессия","GSM 6.10, μ-law/A-law (ИКМ, 8 кГц); 13–64 кбит/с"],["АРУ","Программно отключаемое и настраиваемое"]]],[[["Модель","Потоки E1","Интерфейс ПК"],["PH-622","1","PCI 32-bit v.2.3"],["PH-624","2","PCI 32-bit v.2.3"]],[["Параметр","Значение"],["Потоки E1","1 или 2"],["Интерфейс линий","E1, ISDN PRI"],["Плат на систему","По числу PCI-слотов"],["Подключение","Параллельное или терминальное"],["Сигнальный процессор","TMS320C6415, 500 МГц"],["Форм-фактор","Низкопрофильная короткая PCI-плата"],["Интерфейс ПК","PCI 2.3"],["Разъём","DB-25"],["Распознавание DTMF","0–9, *, #, A–D (Bellcore LSSGR Sec. 6)"],["Динамический диапазон DTMF","От −39 до 0 dBm на тон"],["Минимальная длительность DTMF-сигнала","40 мс"],["Допустимые отклонения частоты","По ITU-T Q.23"],["Устойчивость к шумам","По Bellcore LSSGR Sec. 6 и EIA 464"],["Компрессия","GSM 6.10, μ-law/A-law (ИКМ, 8 кГц)"],["Сигнализация","Euro ISDN (EDSS1), Q-SIG, CorNet"]]]]
+                        for family, expected_tables in zip(("ph200", "ph500", "ph600"), expected_specifications):
+                            for table, expected_rows in zip(page.locator(f"#{family} table").all(), expected_tables):
+                                actual_rows = table.locator("tr").evaluate_all(r"""rows => rows.map(row => Array.from(row.cells, cell => cell.textContent.replace(/\s+/g,' ').trim()))""")
+                                assert actual_rows == expected_rows, f"Board specification differs: {family}"
+                        expected_links = {
+                            "ph200": "Распиновка Ph-200 →",
+                            "ph500": "Распиновка Ph-500 →",
+                            "ph600": "Распиновка Ph-600 и RJ45 →",
+                        }
+                        for family, label in expected_links.items():
+                            target = f"connection-schemes.html#pinouts-{family}"
+                            scheme_link = page.locator(f"#{family} a.board-inline-link")
+                            assert scheme_link.count() == 1
+                            assert scheme_link.inner_text().replace("\u00a0", " ") == label
+                            assert scheme_link.get_attribute("href") == target
                         scheme_page = context.new_page()
                         try:
                             scheme_response = scheme_page.goto(base + scheme_link.get_attribute("href"), wait_until="load")
                             assert scheme_response.status == 200
+                            assert scheme_page.url.endswith("#pinouts-ph600")
                             pinouts = scheme_page.locator("#board-pinouts")
                             assert pinouts.is_visible()
+                            for family in expected_links:
+                                assert pinouts.locator(f"#pinouts-{family} table").count() == 1
+                                assert pinouts.locator(f"#pinouts-{family}").is_visible()
                             assert scheme_page.locator("#navigation a[href='#board-pinouts']").count() == 1
                             assert scheme_page.locator(".scheme-list > li").count() == 4
                             tables = pinouts.locator("table")
